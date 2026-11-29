@@ -296,6 +296,16 @@ GitHub Actions: `actualizar.yml` 05:37, 13:37 y 19:37 UTC (jugadores, validacion
 - Lo que no entra todavia: MLB dia -> under (abril 2027), LMP doble cartelera y frio (muestra corta), totales LMP por linea
   (la temporada 2026-27 va 55.7 % over en lineas 8-9.5). Medicion: proyecto claude/angulos-beisbol-clima-totales-2026-11-27.md.
 
+## Capa de totales NFL ACTIVADA (29-nov-2026, Alejandro: "si, arriba esa capa")
+- `nucleo/capa_angulos.GRUPOS["nfl_total"]`: VIENTO_10_20 (prior 0.20), NOCHE y SPREAD_LE3 (0.15, pasan el protocolo: z -3.49 y
+  -3.86 contra el cierre 2018-2026), LUNES (0.08), DESCANSO10 (0.06) y BASE (termino constante, 0.06). `FORZAR_ACTIVO`
+  la deja activa aunque la prueba del 30 % reciente salga negativa (z -0.61); el JSON lo marca con "forzado": true.
+- Walk-forward por temporada 2020-26 con estos 6 terminos: +3.87 milesimas de log loss (z 2.13, mitades +5.16/+2.58),
+  ROI EV >= 3 % +12.0 % (n 421, z 2.59); 2024+ -1.72. Se mide en vivo: si en 150 totales NFL con capa el log loss
+  empeora contra Pinnacle con z <= -1.5, se apaga. Medicion: proyecto claude/mineria-nfl-angulos-bayes-2026-11-29.md.
+- Ganador NFL: la capa con 40 angulos empeora (z -1.21): no se activa. Pasan solo como contexto: QB suplente -2.4 pp,
+  perdio cerrado el previo -4.6 pp (los dos en contra del equipo).
+
 ## Montos (27-nov-2026, Alejandro: "mi stake sera de 1000", "tope diario unos 3 mil"; bank 10,000 MXN)
 - Stake FIJO de 1,000 MXN por pick en todas las ligas y niveles (`picks_del_dia.STAKE_FIJO_MXN`; NHL tambien). Tope diario
   3,000 MXN (`TOPE_BANK` 0.30) = maximo 3 picks al dia. La confianza (alta/media/baja) queda como dato; 0 u sigue siendo 0.

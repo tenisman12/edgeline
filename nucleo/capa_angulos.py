@@ -30,17 +30,23 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SALIDA = os.path.join(REPO, "salida", "capa_angulos.json")
 TOPE_LOGIT = 0.35
 FRAC_PRUEBA = 0.30
+FORZAR_ACTIVO = {"nfl_total"}   # grupos aprobados por Alejandro aunque la prueba reciente salga < 0
 
 GRUPOS = {
     "nfl_total": {
         "liga": "nfl", "mercado": "Total", "favorece": "under",
         "angulos": [
             ("VIENTO_10_20", "viento 10-20 mph, aire libre", 0.20),
-            ("NOCHE", "kickoff >= 20:00 ET", 0.08),
+            ("NOCHE", "kickoff >= 20:00 ET", 0.15),
             ("LUNES", "lunes", 0.08),
-            ("SPREAD_LE3", "spread <= 3", 0.08),
+            ("SPREAD_LE3", "spread <= 3", 0.15),
             ("DESCANSO10", "ambos con 10+ dias de descanso", 0.06),
+            ("BASE", "termino base (todos los totales NFL)", 0.06),
         ],
+        # 29-nov-2026 (Alejandro: "si, arriba esa capa"): mineria 2018-2026 (claude/mineria-nfl-angulos-bayes-2026-11-29.md).
+        # Walk-forward por temporada 2020-26 con estos 6 terminos: +3.87 milesimas de log loss (z 2.13, mitades +5.16/+2.58),
+        # ROI EV>=3 % +12.0 % (n 421, z 2.59); 2024+ -1.72. NOCHE y SPREAD_LE3 pasan el protocolo (z -3.49 y -3.86): prior 0.15.
+        # Se activa aunque el 30 % reciente salga negativo; se mide en vivo (FORZAR_ACTIVO).
     },
     "lmp_ganador": {
         "liga": "lmp", "mercado": "Ganador", "favorece": "home",
@@ -107,7 +113,8 @@ def nfl_x(aire, viento_mph, hora_et, lunes, spread_abs, rest_h, rest_a):
             1 if hora_et >= 20 else 0,
             1 if lunes else 0,
             1 if (spread_abs is not None and spread_abs <= 3) else 0,
-            1 if (rest_h is not None and rest_a is not None and rest_h >= 10 and rest_a >= 10) else 0]
+            1 if (rest_h is not None and rest_a is not None and rest_h >= 10 and rest_a >= 10) else 0,
+            1]
 
 
 def filas_lmp():
@@ -215,7 +222,7 @@ def ajustar_grupo(gid, filas):
     return {"liga": g["liga"], "mercado": g["mercado"], "favorece": g["favorece"], "n": n,
             "desde": filas[0][0] if filas else None, "hasta": filas[-1][0] if filas else None,
             "prueba": {"n": len(d), "mejora_logloss_media": round(m, 6), "z": round(z, 2), "corte": filas[corte][0] if d else None},
-            "activo": z >= 0, "angulos": angs}
+            "activo": z >= 0 or gid in FORZAR_ACTIVO, "forzado": gid in FORZAR_ACTIVO and z < 0, "angulos": angs}
 
 
 def ajustar(escribir=True):
