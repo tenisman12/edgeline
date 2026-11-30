@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T14:47:27Z",
+ "generado": "2026-11-30T01:49:38Z",
  "tope_logit": 0.35,
  "metodo": "logistica con offset logit(p mercado sin vig), prior N(0, sd) por angulo, MAP + Laplace; prueba 30 % mas reciente",
  "grupos": {
@@ -293,56 +293,66 @@
    "hasta": "2026-09-28",
    "prueba": {
     "n": 676,
-    "mejora_logloss_media": -0.002607,
-    "z": -0.69,
+    "mejora_logloss_media": -0.002543,
+    "z": -0.61,
     "corte": "2023-12-17"
    },
-   "activo": false,
+   "activo": true,
+   "forzado": true,
    "angulos": [
     {
      "codigo": "VIENTO_10_20",
      "descripcion": "viento 10-20 mph, aire libre",
      "prior_sd": 0.2,
-     "beta": 0.2881,
-     "sd_post": 0.0874,
-     "pp_aprox_50": 7.15,
+     "beta": 0.3087,
+     "sd_post": 0.0911,
+     "pp_aprox_50": 7.66,
      "n_activo": 456
     },
     {
      "codigo": "NOCHE",
      "descripcion": "kickoff >= 20:00 ET",
-     "prior_sd": 0.08,
-     "beta": 0.07,
-     "sd_post": 0.0623,
-     "pp_aprox_50": 1.75,
+     "prior_sd": 0.15,
+     "beta": 0.1448,
+     "sd_post": 0.0855,
+     "pp_aprox_50": 3.61,
      "n_activo": 457
     },
     {
      "codigo": "LUNES",
      "descripcion": "lunes",
      "prior_sd": 0.08,
-     "beta": 0.0414,
-     "sd_post": 0.0724,
-     "pp_aprox_50": 1.03,
+     "beta": 0.0352,
+     "sd_post": 0.073,
+     "pp_aprox_50": 0.88,
      "n_activo": 159
     },
     {
      "codigo": "SPREAD_LE3",
      "descripcion": "spread <= 3",
-     "prior_sd": 0.08,
-     "beta": 0.0715,
-     "sd_post": 0.0537,
-     "pp_aprox_50": 1.79,
+     "prior_sd": 0.15,
+     "beta": 0.1384,
+     "sd_post": 0.0712,
+     "pp_aprox_50": 3.45,
      "n_activo": 830
     },
     {
      "codigo": "DESCANSO10",
      "descripcion": "ambos con 10+ dias de descanso",
      "prior_sd": 0.06,
-     "beta": 0.0223,
+     "beta": 0.0229,
      "sd_post": 0.0587,
-     "pp_aprox_50": 0.56,
+     "pp_aprox_50": 0.57,
      "n_activo": 50
+    },
+    {
+     "codigo": "BASE",
+     "descripcion": "termino base (todos los totales NFL)",
+     "prior_sd": 0.06,
+     "beta": -0.0606,
+     "sd_post": 0.0414,
+     "pp_aprox_50": -1.51,
+     "n_activo": 2253
     }
    ]
   },
@@ -360,6 +370,7 @@
     "corte": "2022-12-27"
    },
    "activo": true,
+   "forzado": false,
    "angulos": [
     {
      "codigo": "LOCAL_PERRO",
