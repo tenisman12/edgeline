@@ -306,6 +306,36 @@ GitHub Actions: `actualizar.yml` 05:37, 13:37 y 19:37 UTC (jugadores, validacion
 - Ganador NFL: la capa con 40 angulos empeora (z -1.21): no se activa. Pasan solo como contexto: QB suplente -2.4 pp,
   perdio cerrado el previo -4.6 pp (los dos en contra del equipo).
 
+## Decision mixta bayesiana + Hanlon, EN SOMBRA (1-dic-2026, Alejandro: "deja armado todo listo")
+No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la capa de angulos en sombra y se mide sola.
+- `nucleo/decision_mixta.py` + `utilidades/decision_mixta.py` (stdlib). Salida `salida/decision_mixta.json`, registro
+  `salida/historial_decision_mixta.csv`, calificacion `--calificar` -> `historial_decision_mixta_calificado.csv` y
+  `decision_mixta_resumen.json` (lista mixta contra lista oficial). Config: `modelos/decision_mixta_config.json`.
+- Probabilidad: previa = mercado sin vig (Pinnacle sd 0.12 logit, consenso 0.18, sin mercado 0.40) + modelo con el
+  peso medido del repo (media = mezcla de siempre; varianza + (w x 0.30)^2) + capa de angulos en sombra + filtro de
+  local perro LMP + osciladores (peso medido 0). Salen p posterior, sd y P(EV > 0).
+- Hanlon: puntaje = (A + 2B) x C. A = EV (10 % = 10), B = P(EV>0) (0.50 = 0, 0.95 = 10), C = eficacia de la liga y
+  el mercado (validado +4 / sin validar +1, CLV hacia el modelo +3, track record positivo +2, capa activa +1,
+  descalibrado = 0). PEARL (todos o nada): pertinencia, economia (cuota en rango, EV > 0), aceptabilidad (reglas del
+  repo: mercados vetados, Pinnacle en ganador LMP/LIDOM/LVBP, brecha < 15 pp), recursos (sin tope desde el 1-dic),
+  disponibilidad (no empezado; `casas_usuario` si se llena).
+- Momento (NHL, MLB): `modelos/capa_momento.json` (entrena `utilidades/entrenar_capa_momento.py`, fuera de Actions).
+  Los angulos predicen el movimiento apertura -> cierre (walk-forward NHL corr 0.25, MLB 0.16); recomienda "apostar ya"
+  o "esperar al cierre" para el lado elegido. Proyecto: claude/angulos-momento-linea-2026-12-01.md.
+- Filtro de local perro LMP: `modelos/filtro_perro_lmp.json` (entrena `utilidades/entrenar_filtro_perro_lmp.py`).
+  Walk-forward 2016-2026 con rasgos de produccion: local perro con EV > 8 % n 329, ROI +10.2 %, z 1.73 (no pasa z 2);
+  los rechazados +0.3 %. Solo corre con precio de mercado en el juego. Proyecto: claude/lmp-modelo-angulos-cuotas-2026-12-01.md.
+- Rasgos as-of con una sola definicion para entrenar y predecir: `nucleo/rasgos_equipo.py`, `nucleo/abridor_asof.py`.
+- Filtro neutro (1-dic-2026, Alejandro: "que no haya rango de cuotas, algo mas neutro"): sin tope de picks ni de bank, sin rango de
+  cuota y sin tope de brecha; entra todo con EV > 0 y P(EV>0) >= 0.70 (`p_ev_pos_min`), ordenado por Hanlon, uno por partido.
+- Sin Pinnacle no se frena (1-dic-2026, Alejandro: "no quiero que eso frene las predicciones"): el ganador de LMP/LIDOM/LVBP pasa PEARL con la cuota que se encuentre en linea (previa con sd de consenso o del modelo).
+- Modelos LMP en sombra (1-dic-2026, Alejandro: "mete los modelos a la sombra"): `nucleo/lmp_sombra.py` + `utilidades/lmp_sombra.py`
+  (momios de semillas/lmp_cuotas_2026.csv; Novibet con `utilidades/leer_novibet.py`) -> salida/lmp_sombra.json e historial_lmp_sombra.csv.
+  Ganador con serie (modelos/lmp_ganador_serie.json): walk-forward EV > 6 % n 703, ROI +9.0 %, z 2.31; 2024+ +5.6 % (z 0.83).
+  Totales residual (modelos/lmp_totales_residual.json): con rasgos de produccion EV > 6 % n 1,116, ROI +3.7 %, z 1.34; 2024+ -3.1 %;
+  subestima el total de 2026-27 (como el motor): solo registro. Entrena `utilidades/entrenar_lmp_sombra.py` (numpy). claude/afinacion-lmp-2026-12-01.md.
+- Para darle dinero: 4 semanas de registro, lista mixta con ROI > lista oficial en el mismo periodo y aprobacion de Alejandro.
+
 ## Montos (27-nov-2026, Alejandro: "mi stake sera de 1000", "tope diario unos 3 mil"; bank 10,000 MXN)
 - Stake FIJO de 1,000 MXN por pick en todas las ligas y niveles (`picks_del_dia.STAKE_FIJO_MXN`; NHL tambien). Tope diario
   3,000 MXN (`TOPE_BANK` 0.30) = maximo 3 picks al dia. La confianza (alta/media/baja) queda como dato; 0 u sigue siendo 0.
