@@ -177,10 +177,12 @@ def evaluar(pk_rec, px_rec, ctx, R, C, ahora):
 
 def elegir(filas, C, oficiales):
     sel, usados, stake_tot = [], set(), 0.0
-    for f in sorted([f for f in filas if f["pearl"]["pasa"]], key=lambda f: -f["hanlon"]["puntaje"]):
-        if f["id"] in usados or len(sel) >= C["max_picks"]:
+    pmin = C.get("p_ev_pos_min") or 0.0
+    for f in sorted([f for f in filas if f["pearl"]["pasa"] and (f.get("p_ev_pos") or 0) >= pmin],
+                    key=lambda f: -f["hanlon"]["puntaje"]):
+        if f["id"] in usados or (C.get("max_picks") and len(sel) >= C["max_picks"]):
             continue
-        if stake_tot + C["stake_mxn"] > C["tope_bank"] * C["bank_mxn"] + 1e-9:
+        if C.get("tope_bank") and stake_tot + C["stake_mxn"] > C["tope_bank"] * C["bank_mxn"] + 1e-9:
             break
         sel.append(dict(f, stake_mxn=C["stake_mxn"], oficial=(f["id"], f["mercado"].split()[0]) in oficiales))
         usados.add(f["id"]); stake_tot += C["stake_mxn"]

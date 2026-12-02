@@ -144,12 +144,14 @@ def hanlon(ev, p_pos, C_ef):
 def pearl(liga, mercado, lado_rec, ev, cuota, contexto, C=None, empezado=False):
     C = C or cfg()
     tipo = "Ganador" if mercado.startswith("Ganador") else "Total"
-    lo, hi = C["cuota_rango_liga"].get(liga, [C["cuota_min"], C["cuota_max"]])
+    lo, hi = (C.get("cuota_rango_liga") or {}).get(liga, [C.get("cuota_min"), C.get("cuota_max")])
+    lo = 1.0 if lo is None else lo
+    hi = 1e9 if hi is None else hi
     fallas = []
     if tipo not in ("Ganador", "Total") or (liga, tipo) in contexto.get("descalibrados", set()):
         fallas.append("P: mercado no pertinente o descalibrado")
     if cuota is None or not (lo <= cuota <= hi):
-        fallas.append("E: cuota %s fuera de %.2f-%.2f" % (cuota, lo, hi))
+        fallas.append("E: sin cuota" if cuota is None else "E: cuota %s fuera de %.2f-%.2f" % (cuota, lo, hi))
     if ev is None or ev <= C["ev_min"]:
         fallas.append("E: EV posterior %s <= %.2f" % (None if ev is None else round(ev, 4), C["ev_min"]))
     ap = (lado_rec.get("_apostable") or {})
@@ -157,7 +159,7 @@ def pearl(liga, mercado, lado_rec, ev, cuota, contexto, C=None, empezado=False):
         fallas.append("A: regla del repo: %s" % ap.get("motivo"))
     if tipo == "Ganador" and liga in C["pinnacle_obligatorio_ganador"] and lado_rec.get("fuente") != "pinnacle":
         fallas.append("A: ganador de %s sin Pinnacle" % liga.upper())
-    if lado_rec.get("brecha_modelo_mercado") is not None and abs(lado_rec["brecha_modelo_mercado"]) >= C["brecha_max"]:
+    if C.get("brecha_max") and lado_rec.get("brecha_modelo_mercado") is not None and abs(lado_rec["brecha_modelo_mercado"]) >= C["brecha_max"]:
         fallas.append("A: brecha modelo-mercado %.1f pp" % (100 * abs(lado_rec["brecha_modelo_mercado"])))
     if empezado:
         fallas.append("L: el juego ya empezó")

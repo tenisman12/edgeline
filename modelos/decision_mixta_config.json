@@ -9,22 +9,18 @@
  "peso_filtro_lmp": 1.0,
  "peso_osciladores": 0.0,
  "sd_osciladores": 0.1,
- "max_picks": 3,
+ "max_picks": null,
  "stake_mxn": 1000,
  "bank_mxn": 10000,
- "tope_bank": 0.3,
- "cuota_min": 1.8,
- "cuota_max": 4.5,
- "cuota_rango_liga": {
-  "nhl": [
-   1.8,
-   2.6
-  ]
- },
- "brecha_max": 0.15,
+ "tope_bank": null,
+ "cuota_min": null,
+ "cuota_max": null,
+ "cuota_rango_liga": {},
+ "brecha_max": null,
  "pinnacle_obligatorio_ganador": [],
  "casas_usuario": [],
  "ev_min": 0.0,
  "respetar_mercados_vetados": true,
- "_nota": "Decision mixta bayesiana + Hanlon EN SOMBRA (nucleo/decision_mixta.py). Cambiar pesos aqui solo con medicion en vivo."
+ "_nota": "Decision mixta EN SOMBRA. Filtro neutro (1-dic-2026, Alejandro): sin tope de picks ni rango de cuota; entra todo lo que tenga EV>0 y P(EV>0) >= p_ev_pos_min, ordenado por Hanlon, uno por partido.",
+ "p_ev_pos_min": 0.7
 }

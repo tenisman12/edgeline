@@ -317,7 +317,7 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
 - Hanlon: puntaje = (A + 2B) x C. A = EV (10 % = 10), B = P(EV>0) (0.50 = 0, 0.95 = 10), C = eficacia de la liga y
   el mercado (validado +4 / sin validar +1, CLV hacia el modelo +3, track record positivo +2, capa activa +1,
   descalibrado = 0). PEARL (todos o nada): pertinencia, economia (cuota en rango, EV > 0), aceptabilidad (reglas del
-  repo: mercados vetados, Pinnacle en ganador LMP/LIDOM/LVBP, brecha < 15 pp), recursos (3 picks, tope 30 % del bank),
+  repo: mercados vetados, Pinnacle en ganador LMP/LIDOM/LVBP, brecha < 15 pp), recursos (sin tope desde el 1-dic),
   disponibilidad (no empezado; `casas_usuario` si se llena).
 - Momento (NHL, MLB): `modelos/capa_momento.json` (entrena `utilidades/entrenar_capa_momento.py`, fuera de Actions).
   Los angulos predicen el movimiento apertura -> cierre (walk-forward NHL corr 0.25, MLB 0.16); recomienda "apostar ya"
@@ -326,6 +326,8 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
   Walk-forward 2016-2026 con rasgos de produccion: local perro con EV > 8 % n 329, ROI +10.2 %, z 1.73 (no pasa z 2);
   los rechazados +0.3 %. Solo corre con precio de mercado en el juego. Proyecto: claude/lmp-modelo-angulos-cuotas-2026-12-01.md.
 - Rasgos as-of con una sola definicion para entrenar y predecir: `nucleo/rasgos_equipo.py`, `nucleo/abridor_asof.py`.
+- Filtro neutro (1-dic-2026, Alejandro: "que no haya rango de cuotas, algo mas neutro"): sin tope de picks ni de bank, sin rango de
+  cuota y sin tope de brecha; entra todo con EV > 0 y P(EV>0) >= 0.70 (`p_ev_pos_min`), ordenado por Hanlon, uno por partido.
 - Sin Pinnacle no se frena (1-dic-2026, Alejandro: "no quiero que eso frene las predicciones"): el ganador de LMP/LIDOM/LVBP pasa PEARL con la cuota que se encuentre en linea (previa con sd de consenso o del modelo).
 - Para darle dinero: 4 semanas de registro, lista mixta con ROI > lista oficial en el mismo periodo y aprobacion de Alejandro.
 
