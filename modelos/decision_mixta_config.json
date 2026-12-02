@@ -1,0 +1,34 @@
+{
+ "sd_mercado": {
+  "pinnacle": 0.12,
+  "consenso": 0.18,
+  "sin_mercado": 0.4
+ },
+ "sd_modelo": 0.3,
+ "sd_capa_angulos": 0.06,
+ "peso_filtro_lmp": 1.0,
+ "peso_osciladores": 0.0,
+ "sd_osciladores": 0.1,
+ "max_picks": 3,
+ "stake_mxn": 1000,
+ "bank_mxn": 10000,
+ "tope_bank": 0.3,
+ "cuota_min": 1.8,
+ "cuota_max": 4.5,
+ "cuota_rango_liga": {
+  "nhl": [
+   1.8,
+   2.6
+  ]
+ },
+ "brecha_max": 0.15,
+ "pinnacle_obligatorio_ganador": [
+  "lmp",
+  "lidom",
+  "lvbp"
+ ],
+ "casas_usuario": [],
+ "ev_min": 0.0,
+ "respetar_mercados_vetados": true,
+ "_nota": "Decision mixta bayesiana + Hanlon EN SOMBRA (nucleo/decision_mixta.py). Cambiar pesos aqui solo con medicion en vivo."
+}
