@@ -39,7 +39,7 @@ CFG_DEF = {
     "cuota_min": 1.80, "cuota_max": 4.50,
     "cuota_rango_liga": {"nhl": [1.80, 2.60]},
     "brecha_max": 0.15,
-    "pinnacle_obligatorio_ganador": ["lmp", "lidom", "lvbp"],
+    "pinnacle_obligatorio_ganador": [],  # 1-dic-2026 Alejandro: sin Pinnacle se predice igual (cuota buscada en linea)
     "casas_usuario": [],
     "ev_min": 0.0,
     "respetar_mercados_vetados": True,

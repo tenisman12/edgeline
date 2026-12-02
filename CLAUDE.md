@@ -326,6 +326,7 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
   Walk-forward 2016-2026 con rasgos de produccion: local perro con EV > 8 % n 329, ROI +10.2 %, z 1.73 (no pasa z 2);
   los rechazados +0.3 %. Solo corre con precio de mercado en el juego. Proyecto: claude/lmp-modelo-angulos-cuotas-2026-12-01.md.
 - Rasgos as-of con una sola definicion para entrenar y predecir: `nucleo/rasgos_equipo.py`, `nucleo/abridor_asof.py`.
+- Sin Pinnacle no se frena (1-dic-2026, Alejandro: "no quiero que eso frene las predicciones"): el ganador de LMP/LIDOM/LVBP pasa PEARL con la cuota que se encuentre en linea (previa con sd de consenso o del modelo).
 - Para darle dinero: 4 semanas de registro, lista mixta con ROI > lista oficial en el mismo periodo y aprobacion de Alejandro.
 
 ## Montos (27-nov-2026, Alejandro: "mi stake sera de 1000", "tope diario unos 3 mil"; bank 10,000 MXN)
