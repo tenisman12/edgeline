@@ -329,6 +329,11 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
 - Filtro neutro (1-dic-2026, Alejandro: "que no haya rango de cuotas, algo mas neutro"): sin tope de picks ni de bank, sin rango de
   cuota y sin tope de brecha; entra todo con EV > 0 y P(EV>0) >= 0.70 (`p_ev_pos_min`), ordenado por Hanlon, uno por partido.
 - Sin Pinnacle no se frena (1-dic-2026, Alejandro: "no quiero que eso frene las predicciones"): el ganador de LMP/LIDOM/LVBP pasa PEARL con la cuota que se encuentre en linea (previa con sd de consenso o del modelo).
+- Modelos LMP en sombra (1-dic-2026, Alejandro: "mete los modelos a la sombra"): `nucleo/lmp_sombra.py` + `utilidades/lmp_sombra.py`
+  (momios de semillas/lmp_cuotas_2026.csv; Novibet con `utilidades/leer_novibet.py`) -> salida/lmp_sombra.json e historial_lmp_sombra.csv.
+  Ganador con serie (modelos/lmp_ganador_serie.json): walk-forward EV > 6 % n 703, ROI +9.0 %, z 2.31; 2024+ +5.6 % (z 0.83).
+  Totales residual (modelos/lmp_totales_residual.json): con rasgos de produccion EV > 6 % n 1,116, ROI +3.7 %, z 1.34; 2024+ -3.1 %;
+  subestima el total de 2026-27 (como el motor): solo registro. Entrena `utilidades/entrenar_lmp_sombra.py` (numpy). claude/afinacion-lmp-2026-12-01.md.
 - Para darle dinero: 4 semanas de registro, lista mixta con ROI > lista oficial en el mismo periodo y aprobacion de Alejandro.
 
 ## Montos (27-nov-2026, Alejandro: "mi stake sera de 1000", "tope diario unos 3 mil"; bank 10,000 MXN)
