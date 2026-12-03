@@ -1,101 +1,131 @@
 {
- "generado": "2026-12-02T12:17:40",
- "escrito": "2026-12-02T12:20:46Z",
+ "generado": "2026-12-03T07:58:24",
+ "escrito": "2026-12-03T08:00:53Z",
  "fechas": [
-  "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ],
  "tz": "America/Mexico_City",
  "ligas": {
   "abl": {
-   "partidos": 1,
-   "con_modelo": 1,
-   "kb": 37,
+   "partidos": 4,
+   "con_modelo": 4,
+   "kb": 142,
    "archivo": "abl.json"
   },
   "ahl": {
-   "partidos": 8,
-   "con_modelo": 8,
-   "kb": 195,
+   "partidos": 9,
+   "con_modelo": 9,
+   "kb": 205,
    "archivo": "ahl.json"
   },
-  "del": {
+  "bundesliga": {
    "partidos": 1,
    "con_modelo": 1,
-   "kb": 23,
+   "kb": 37,
+   "archivo": "bundesliga.json"
+  },
+  "del": {
+   "partidos": 7,
+   "con_modelo": 7,
+   "kb": 158,
    "archivo": "del.json"
   },
   "laliga": {
-   "partidos": 2,
-   "con_modelo": 2,
-   "kb": 84,
+   "partidos": 1,
+   "con_modelo": 1,
+   "kb": 38,
    "archivo": "laliga.json"
   },
   "lidom": {
-   "partidos": 6,
-   "con_modelo": 6,
-   "kb": 212,
+   "partidos": 3,
+   "con_modelo": 3,
+   "kb": 103,
    "archivo": "lidom.json"
   },
   "ligamx": {
-   "partidos": 2,
-   "con_modelo": 2,
-   "kb": 79,
+   "partidos": 1,
+   "con_modelo": 1,
+   "kb": 41,
    "archivo": "ligamx.json"
   },
+  "ligue1": {
+   "partidos": 1,
+   "con_modelo": 1,
+   "kb": 38,
+   "archivo": "ligue1.json"
+  },
   "liiga": {
-   "partidos": 8,
-   "con_modelo": 8,
-   "kb": 186,
+   "partidos": 6,
+   "con_modelo": 6,
+   "kb": 133,
    "archivo": "liiga.json"
   },
   "lmp": {
    "partidos": 11,
    "con_modelo": 11,
-   "kb": 425,
+   "kb": 421,
    "archivo": "lmp.json"
   },
   "lvbp": {
-   "partidos": 7,
-   "con_modelo": 7,
-   "kb": 265,
+   "partidos": 9,
+   "con_modelo": 9,
+   "kb": 346,
    "archivo": "lvbp.json"
   },
-  "mls": {
-   "partidos": 3,
-   "con_modelo": 3,
-   "kb": 120,
-   "archivo": "mls.json"
-  },
   "nba": {
-   "partidos": 14,
-   "con_modelo": 14,
-   "kb": 593,
+   "partidos": 5,
+   "con_modelo": 5,
+   "kb": 214,
    "archivo": "nba.json"
   },
+  "ncaafb": {
+   "partidos": 5,
+   "con_modelo": 5,
+   "kb": 166,
+   "archivo": "ncaafb.json"
+  },
   "ncaamb": {
-   "partidos": 8,
-   "con_modelo": 8,
-   "kb": 287,
+   "partidos": 3,
+   "con_modelo": 3,
+   "kb": 99,
    "archivo": "ncaamb.json"
   },
   "nfl": {
    "partidos": 1,
    "con_modelo": 1,
-   "kb": 60,
+   "kb": 63,
    "archivo": "nfl.json"
   },
   "nhl": {
-   "partidos": 15,
-   "con_modelo": 15,
-   "kb": 522,
-   "archivo": "nhl.json"
+   "partidos": 16,
+   "con_modelo": 16,
+   "kb": 602,
+   "archivo": "nhl.json",
+   "por_dia": {
+    "2026-12-03": {
+     "archivo": "nhl_2026-12-03.json",
+     "partidos": 12,
+     "kb": 457
+    },
+    "2026-12-04": {
+     "archivo": "nhl_2026-12-04.json",
+     "partidos": 4,
+     "kb": 147
+    }
+   }
   },
   "premier": {
-   "partidos": 9,
-   "con_modelo": 9,
-   "kb": 363,
+   "partidos": 1,
+   "con_modelo": 1,
+   "kb": 41,
    "archivo": "premier.json"
+  },
+  "seriea": {
+   "partidos": 1,
+   "con_modelo": 1,
+   "kb": 41,
+   "archivo": "seriea.json"
   },
   "shl": {
    "partidos": 7,
@@ -104,9 +134,9 @@
    "archivo": "shl.json"
   },
   "wta": {
-   "partidos": 24,
-   "con_modelo": 5,
-   "kb": 306,
+   "partidos": 21,
+   "con_modelo": 3,
+   "kb": 252,
    "archivo": "wta.json"
   },
   "atp": {
@@ -114,12 +144,6 @@
    "con_modelo": 0,
    "kb": 0,
    "archivo": "atp.json"
-  },
-  "bundesliga": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "bundesliga.json"
   },
   "champions": {
    "partidos": 0,
@@ -133,35 +157,23 @@
    "kb": 0,
    "archivo": "kbo.json"
   },
-  "ligue1": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "ligue1.json"
-  },
   "mlb": {
    "partidos": 0,
    "con_modelo": 0,
    "kb": 0,
    "archivo": "mlb.json"
   },
-  "ncaafb": {
+  "mls": {
    "partidos": 0,
    "con_modelo": 0,
    "kb": 0,
-   "archivo": "ncaafb.json"
+   "archivo": "mls.json"
   },
   "npb": {
    "partidos": 0,
    "con_modelo": 0,
    "kb": 0,
    "archivo": "npb.json"
-  },
-  "seriea": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "seriea.json"
   }
  },
  "como_leer": "salida/resumen/LEEME.md",
