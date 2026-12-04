@@ -28,16 +28,69 @@ def momios(fecha):
     return out
 
 
+def _norm(t):
+    import unicodedata, re
+    t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+    return set(w for w in re.findall(r"[a-z]+", t) if w not in ("de", "los", "las", "del", "la", "baseball", "team"))
+
+
+def _casar(nombre, equipos):
+    n = _norm(nombre); best = max(equipos, key=lambda e: len(n & _norm(e)))
+    return best if n & _norm(best) else None
+
+
+def momios_auto(fecha, equipos):
+    """sin capturas: momios de salida/cuotas_casas.json (SportsGameOdds y Pinnacle, sport baseball_lmp) del dia CDMX."""
+    r = os.path.join(REPO, "salida", "cuotas_casas.json")
+    if not os.path.exists(r):
+        return {}, None
+    out = {}
+    for e in json.load(io.open(r, encoding="utf-8")).get("eventos", []):
+        if e.get("sport") != "baseball_lmp":
+            continue
+        t = dt.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")) - dt.timedelta(hours=6)
+        if t.date().isoformat() != fecha:
+            continue
+        loc, vis = _casar(e["home_team"], equipos), _casar(e["away_team"], equipos)
+        if not loc or not vis:
+            continue
+        for b in e.get("bookmakers", []):
+            casa = b.get("key")
+            for m in b.get("markets", []):
+                for o in m.get("outcomes", []):
+                    if m["key"] == "h2h":
+                        lado = loc if _casar(o["name"], [loc, vis]) == loc else vis; k = (loc, vis, "ML", lado, "", casa)
+                    elif m["key"] == "totals" and o.get("point") is not None:
+                        k = (loc, vis, "Total", "O" if o["name"].lower().startswith("o") else "U", str(o["point"]), casa)
+                    else:
+                        continue
+                    out[k] = dict(momio=o["price"], captura=e.get("commence_time"))
+    # mejor precio por lado entre todas las casas -> casa "mejor"
+    mejor = {}
+    for k, v in out.items():
+        kk = k[:5] + ("mejor",)
+        if kk not in mejor or dec(v["momio"]) > dec(mejor[kk]["momio"]):
+            mejor[kk] = v
+    out.update(mejor)
+    return out, "mejor"
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--fecha", default=dt.date.today().isoformat())
     ap.add_argument("--abridores", default=""); ap.add_argument("--casa", default="Novibet")
     a = ap.parse_args()
     ab = dict(x.split("=", 1) for x in a.abridores.split(";") if "=" in x)
     M = momios(a.fecha)
-    juegos = sorted({(k[0], k[1]) for k in M})
-    if not juegos:
-        print("sin momios de LMP para %s en %s" % (a.fecha, SEM)); return
     L = LS.Liga("LMP"); A = AB.Abridores("LMP")
+    if not any(k[5] == a.casa for k in M):
+        equipos = sorted({r["local"] for r in L.F[-200:]} | {r["visita"] for r in L.F[-200:]})
+        auto, casa = momios_auto(a.fecha, equipos)
+        if auto:
+            M.update(auto); a.casa = casa
+            print("sin capturas de %s: momios automaticos de cuotas_casas.json (mejor precio)" % a.fecha)
+    juegos = sorted({(k[0], k[1]) for k in M if k[5] == a.casa})
+    if not juegos:
+        print("sin momios de LMP para %s (ni capturas ni cuotas_casas.json)" % a.fecha); return
     temp = int(a.fecha[:4]) if int(a.fecha[5:7]) >= 7 else int(a.fecha[:4]) - 1
     salida = []
     for loc, vis in juegos:
@@ -69,7 +122,7 @@ def main():
         for b in rec["apuestas"]:
             print("%-24s %-14s %-24s cuota %.2f p %.3f EV %+5.1f%%" % (loc[:24], b["mercado"], b["lado"][:24], b["cuota"], b["p"], 100 * b["ev"]))
         print("   total esperado %s | serie %s | abridores %s" % (rec["total_esperado"], serie, rec["abridores"]))
-    json.dump(dict(generado=dt.datetime.utcnow().isoformat() + "Z", fecha=a.fecha, juegos=salida),
+    json.dump(dict(generado=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), fecha=a.fecha, juegos=salida),
               io.open(os.path.join(REPO, "salida", "lmp_sombra.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     nuevo = not os.path.exists(HIST)
     with io.open(HIST, "a", encoding="utf-8", newline="") as fh:
@@ -78,7 +131,7 @@ def main():
             w.writerow(["registrado", "fecha", "local", "visita", "mercado", "lado", "cuota", "p", "ev"])
         for r in salida:
             for b in r["apuestas"]:
-                w.writerow([dt.datetime.utcnow().isoformat(timespec="seconds") + "Z", r["fecha"], r["local"], r["visita"], b["mercado"], b["lado"], b["cuota"], b["p"], b["ev"]])
+                w.writerow([dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), r["fecha"], r["local"], r["visita"], b["mercado"], b["lado"], b["cuota"], b["p"], b["ev"]])
 
 
 if __name__ == "__main__":
