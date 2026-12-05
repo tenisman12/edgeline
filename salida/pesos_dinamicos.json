@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-05T16:02:37Z",
+ "generado": "2026-12-05T22:57:04Z",
  "n0": 300,
  "como_leer": "w_vivo = peso del modelo que mejor predice en vivo (0 = solo Pinnacle, 1 = solo modelo); el peso que se usa = (n * w_vivo + n0 * previo) / (n + n0). z = mejora de log loss de w_vivo contra Pinnacle solo.",
  "pesos": {
   "ncaafb|Ganador": {
    "w_vivo": 0.0,
-   "n": 526,
+   "n": 528,
    "mejora_milesimas": -0.0,
    "z": -0.92,
    "mitades": [
@@ -13,13 +13,13 @@
     -0.0
    ],
    "brier_pinnacle": 0.192,
-   "brier_modelo": 0.2017,
+   "brier_modelo": 0.2018,
    "previo": 0.35,
    "w_usado": 0.127
   },
   "ncaafb|Total": {
    "w_vivo": 0.0,
-   "n": 470,
+   "n": 472,
    "mejora_milesimas": 0.0,
    "z": 1.13,
    "mitades": [
@@ -33,7 +33,7 @@
   },
   "nhl|Ganador": {
    "w_vivo": 0.0,
-   "n": 446,
+   "n": 449,
    "mejora_milesimas": -0.0,
    "z": -0.1,
    "mitades": [
@@ -43,19 +43,19 @@
    "brier_pinnacle": 0.2344,
    "brier_modelo": 0.2378,
    "previo": 0.5,
-   "w_usado": 0.201
+   "w_usado": 0.2
   },
   "nhl|Total": {
    "w_vivo": 0.0,
-   "n": 324,
+   "n": 325,
    "mejora_milesimas": -0.0,
    "z": -1.53,
    "mitades": [
     -0.0,
     -0.0
    ],
-   "brier_pinnacle": 0.2515,
-   "brier_modelo": 0.2558,
+   "brier_pinnacle": 0.2513,
+   "brier_modelo": 0.2555,
    "previo": 0.5,
    "w_usado": 0.24
   },
@@ -89,59 +89,59 @@
   },
   "ncaamb|Ganador": {
    "w_vivo": 0.0,
-   "n": 232,
+   "n": 238,
    "mejora_milesimas": 0.0,
-   "z": 2.04,
+   "z": 1.78,
    "mitades": [
     0.0,
     0.0
    ],
-   "brier_pinnacle": 0.1063,
-   "brier_modelo": 0.1205,
+   "brier_pinnacle": 0.1069,
+   "brier_modelo": 0.121,
    "previo": 0.35,
-   "w_usado": 0.197
+   "w_usado": 0.195
   },
   "ncaamb|Total": {
    "w_vivo": 0.0,
-   "n": 214,
+   "n": 220,
    "mejora_milesimas": 0.0,
    "z": 1.81,
    "mitades": [
     0.0,
     0.0
    ],
-   "brier_pinnacle": 0.2498,
-   "brier_modelo": 0.2821,
+   "brier_pinnacle": 0.2499,
+   "brier_modelo": 0.279,
    "previo": 0.35,
-   "w_usado": 0.204
+   "w_usado": 0.202
   },
   "nhl|Spread": {
    "w_vivo": 1.0,
-   "n": 205,
-   "mejora_milesimas": 143.216,
-   "z": 4.22,
+   "n": 206,
+   "mejora_milesimas": 138.209,
+   "z": 4.05,
    "mitades": [
-    113.443,
-    172.701
+    110.886,
+    165.532
    ],
-   "brier_pinnacle": 0.287,
-   "brier_modelo": 0.2189,
+   "brier_pinnacle": 0.2861,
+   "brier_modelo": 0.2203,
    "previo": 0.5,
-   "w_usado": 0.703
+   "w_usado": 0.704
   },
   "ncaafb|Spread": {
-   "w_vivo": 0.05,
-   "n": 195,
-   "mejora_milesimas": 0.178,
-   "z": 0.15,
+   "w_vivo": 0.1,
+   "n": 196,
+   "mejora_milesimas": 0.322,
+   "z": 0.14,
    "mitades": [
-    2.393,
-    -2.014
+    4.519,
+    -3.874
    ],
-   "brier_pinnacle": 0.2497,
-   "brier_modelo": 0.2689,
+   "brier_pinnacle": 0.2496,
+   "brier_modelo": 0.2679,
    "previo": 0.35,
-   "w_usado": 0.232
+   "w_usado": 0.251
   },
   "atp|Ganador": {
    "w_vivo": 0.55,
@@ -187,17 +187,17 @@
   },
   "liiga|Ganador": {
    "w_vivo": 0.0,
-   "n": 125,
+   "n": 131,
    "mejora_milesimas": -0.0,
-   "z": -0.51,
+   "z": -0.16,
    "mitades": [
     -0.0,
     -0.0
    ],
-   "brier_pinnacle": 0.2276,
-   "brier_modelo": 0.2348,
+   "brier_pinnacle": 0.2327,
+   "brier_modelo": 0.2391,
    "previo": 0.5,
-   "w_usado": 0.353
+   "w_usado": 0.348
   },
   "ahl|Ganador": {
    "w_vivo": 0.1,
@@ -256,18 +256,18 @@
    "w_usado": 0.263
   },
   "liiga|Total": {
-   "w_vivo": 0.65,
-   "n": 84,
-   "mejora_milesimas": 2.512,
-   "z": 0.32,
+   "w_vivo": 0.4,
+   "n": 87,
+   "mejora_milesimas": 0.882,
+   "z": 0.19,
    "mitades": [
-    -14.546,
-    19.569
+    -8.593,
+    10.142
    ],
-   "brier_pinnacle": 0.2464,
-   "brier_modelo": 0.2455,
+   "brier_pinnacle": 0.2471,
+   "brier_modelo": 0.2477,
    "previo": 0.5,
-   "w_usado": 0.533
+   "w_usado": 0.478
   },
   "nba|Spread": {
    "w_vivo": 0.0,
@@ -285,17 +285,31 @@
   },
   "lmp|Ganador": {
    "w_vivo": 1.0,
-   "n": 76,
-   "mejora_milesimas": 13.506,
-   "z": 1.18,
+   "n": 73,
+   "mejora_milesimas": 11.996,
+   "z": 1.01,
    "mitades": [
-    2.079,
-    24.932
+    -1.78,
+    25.399
    ],
-   "brier_pinnacle": 0.2392,
-   "brier_modelo": 0.2326,
+   "brier_pinnacle": 0.2407,
+   "brier_modelo": 0.2348,
    "previo": 0.25,
-   "w_usado": 0.402
+   "w_usado": 0.397
+  },
+  "shl|Ganador": {
+   "w_vivo": 0.8,
+   "n": 66,
+   "mejora_milesimas": 4.336,
+   "z": 0.4,
+   "mitades": [
+    -7.941,
+    16.612
+   ],
+   "brier_pinnacle": 0.2205,
+   "brier_modelo": 0.2182,
+   "previo": 0.5,
+   "w_usado": 0.554
   },
   "premier|Ganador": {
    "w_vivo": 0.0,
@@ -353,33 +367,19 @@
    "previo": 0.25,
    "w_usado": 0.378
   },
-  "shl|Ganador": {
-   "w_vivo": 0.4,
-   "n": 62,
-   "mejora_milesimas": 1.041,
-   "z": 0.2,
-   "mitades": [
-    -4.226,
-    6.307
-   ],
-   "brier_pinnacle": 0.2173,
-   "brier_modelo": 0.2176,
-   "previo": 0.5,
-   "w_usado": 0.483
-  },
   "shl|Total": {
-   "w_vivo": 1.0,
-   "n": 58,
-   "mejora_milesimas": 9.34,
-   "z": 0.9,
+   "w_vivo": 0.7,
+   "n": 62,
+   "mejora_milesimas": 1.755,
+   "z": 0.24,
    "mitades": [
-    1.857,
-    16.823
+    3.13,
+    0.38
    ],
-   "brier_pinnacle": 0.2342,
-   "brier_modelo": 0.2296,
+   "brier_pinnacle": 0.235,
+   "brier_modelo": 0.2344,
    "previo": 0.5,
-   "w_usado": 0.581
+   "w_usado": 0.534
   },
   "ligamx|Ganador": {
    "w_vivo": 0.0,
@@ -423,6 +423,20 @@
    "previo": 0.5,
    "w_usado": 0.568
   },
+  "ncaamb|Spread": {
+   "w_vivo": 0.0,
+   "n": 50,
+   "mejora_milesimas": 0.0,
+   "z": 2.19,
+   "mitades": [
+    0.0,
+    0.0
+   ],
+   "brier_pinnacle": 0.2535,
+   "brier_modelo": 0.3,
+   "previo": 0.35,
+   "w_usado": 0.3
+  },
   "lmp|Total": {
    "w_vivo": 0.1,
    "n": 50,
@@ -436,20 +450,6 @@
    "brier_modelo": 0.2579,
    "previo": 0.25,
    "w_usado": 0.229
-  },
-  "ncaamb|Spread": {
-   "w_vivo": 0.0,
-   "n": 48,
-   "mejora_milesimas": 0.0,
-   "z": 2.19,
-   "mitades": [
-    0.0,
-    0.0
-   ],
-   "brier_pinnacle": 0.253,
-   "brier_modelo": 0.3042,
-   "previo": 0.35,
-   "w_usado": 0.302
   },
   "laliga|Ganador": {
    "w_vivo": 0.0,
