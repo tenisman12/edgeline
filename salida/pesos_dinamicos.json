@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T05:25:02Z",
+ "generado": "2026-12-08T19:03:27Z",
  "n0": 300,
  "como_leer": "w_vivo = peso del modelo que mejor predice en vivo (0 = solo Pinnacle, 1 = solo modelo); el peso que se usa = (n * w_vivo + n0 * previo) / (n + n0). z = mejora de log loss de w_vivo contra Pinnacle solo.",
  "pesos": {
@@ -33,15 +33,15 @@
   },
   "nhl|Ganador": {
    "w_vivo": 0.0,
-   "n": 467,
+   "n": 466,
    "mejora_milesimas": -0.0,
    "z": -0.21,
    "mitades": [
     -0.0,
     0.0
    ],
-   "brier_pinnacle": 0.2326,
-   "brier_modelo": 0.2361,
+   "brier_pinnacle": 0.2327,
+   "brier_modelo": 0.2362,
    "previo": 0.5,
    "w_usado": 0.196
   },
@@ -61,21 +61,21 @@
   },
   "nba|Ganador": {
    "w_vivo": 0.0,
-   "n": 314,
+   "n": 318,
    "mejora_milesimas": -0.0,
    "z": -0.84,
    "mitades": [
     -0.0,
     -0.0
    ],
-   "brier_pinnacle": 0.2082,
-   "brier_modelo": 0.2161,
+   "brier_pinnacle": 0.2084,
+   "brier_modelo": 0.2169,
    "previo": 0.35,
-   "w_usado": 0.171
+   "w_usado": 0.17
   },
   "nba|Total": {
    "w_vivo": 0.0,
-   "n": 259,
+   "n": 261,
    "mejora_milesimas": 0.0,
    "z": 1.58,
    "mitades": [
@@ -83,9 +83,9 @@
     0.0
    ],
    "brier_pinnacle": 0.2502,
-   "brier_modelo": 0.2708,
+   "brier_modelo": 0.2704,
    "previo": 0.35,
-   "w_usado": 0.188
+   "w_usado": 0.187
   },
   "ncaamb|Ganador": {
    "w_vivo": 0.0,
@@ -201,17 +201,17 @@
   },
   "liiga|Ganador": {
    "w_vivo": 0.0,
-   "n": 131,
+   "n": 132,
    "mejora_milesimas": -0.0,
    "z": -0.16,
    "mitades": [
     -0.0,
     -0.0
    ],
-   "brier_pinnacle": 0.2327,
-   "brier_modelo": 0.2391,
+   "brier_pinnacle": 0.2319,
+   "brier_modelo": 0.2382,
    "previo": 0.5,
-   "w_usado": 0.348
+   "w_usado": 0.347
   },
   "nfl|Total": {
    "w_vivo": 0.0,
@@ -256,18 +256,18 @@
    "w_usado": 0.236
   },
   "liiga|Total": {
-   "w_vivo": 0.4,
-   "n": 87,
-   "mejora_milesimas": 0.882,
-   "z": 0.19,
+   "w_vivo": 0.25,
+   "n": 88,
+   "mejora_milesimas": 0.381,
+   "z": 0.13,
    "mitades": [
-    -8.593,
-    10.142
+    -3.497,
+    4.259
    ],
-   "brier_pinnacle": 0.2471,
-   "brier_modelo": 0.2477,
+   "brier_pinnacle": 0.248,
+   "brier_modelo": 0.2493,
    "previo": 0.5,
-   "w_usado": 0.478
+   "w_usado": 0.443
   },
   "nba|Spread": {
    "w_vivo": 0.0,
