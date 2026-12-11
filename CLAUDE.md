@@ -336,6 +336,19 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
   subestima el total de 2026-27 (como el motor): solo registro. Entrena `utilidades/entrenar_lmp_sombra.py` (numpy). claude/afinacion-lmp-2026-12-01.md.
 - Para darle dinero: 4 semanas de registro, lista mixta con ROI > lista oficial en el mismo periodo y aprobacion de Alejandro.
 
+## Recalibracion validada de TODOS los mercados (11-dic-2026, Alejandro: "quiero que quede validado todo ya")
+- `nucleo/recalibrar.py`: cada mercado de `validar_mercados.py` y `validar_futbol_mercados.py` se recalibra walk-forward as-of
+  (Platt p* = sig(a + b logit p_modelo + c logit p_base); conteos T* = a + b T + c base; solo filas previas, 24 meses de
+  precalentamiento, vida media 300 filas) y se califica con el mismo criterio. Cada mercado trae `acierto`, `recal` y `uso`:
+  `modelo` (pasa tal cual), `recalibrado` (pasa asi: plataforma lo aplica en `_recalibrar`, se ve en modelo.recalibracion) o
+  `mercado` (no le gana a la tasa de la liga ni recalibrado: p del modelo solo lectura, decide Pinnacle/consenso, sin pick).
+  En los textos se dice "decide el mercado" o "recalibrado (peso del modelo x, z y)". `EDGELINE_RECAL=0` lo apaga.
+- Nuevos en beisbol: `Over/Under (motor)` y `Total esperado (motor)`. La validacion guarda `bases` (distribucion de total,
+  local, visita, margen por liga) para la tasa base en cualquier linea.
+- Al 11-dic: 91 + 22 recalibrados de 195 (beisbol, hockey, NFL, NBA, NCAA, tenis); futbol 86 + 24 de 256. LMP: todos los
+  over/under pasan (capa z 5.73; motor recalibrado z 6.62; modelo recalibrado z 6.28; carreras local z 3.88, visita 2.09).
+  Liga MX over 2.5 y ambos anotan: decide el mercado (recal z 0.94 y 0.52). Tabla completa: `trabajo/minar/2026-12-11_recalibracion.md`.
+
 ## Montos (27-nov-2026, Alejandro: "mi stake sera de 1000", "tope diario unos 3 mil"; bank 10,000 MXN)
 - Stake FIJO de 1,000 MXN por pick en todas las ligas y niveles (`picks_del_dia.STAKE_FIJO_MXN`; NHL tambien). Tope diario
   3,000 MXN (`TOPE_BANK` 0.30) = maximo 3 picks al dia. La confianza (alta/media/baja) queda como dato; 0 u sigue siendo 0.

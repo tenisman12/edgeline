@@ -38,6 +38,7 @@ PRE_INICIO = {"nhl": "2026-09-29"}
 # VALOR ni se registran como pick. (liga, tipo) con tipo = Ganador | Total | Spread.
 _BEIS = ("mlb", "npb", "kbo", "lmp", "lvbp", "lidom", "abl")
 NO_PUBLICABLE = set()
+RECAL_ACTIVA = os.environ.get("EDGELINE_RECAL", "1") != "0"   # 11-dic-2026: recalibracion validada (nucleo/recalibrar.py)
 for _l in ("ncaafb", "ncaamb"):          # universitario: con prediccion, pero sin validar hasta que lo confirme el walk-forward
     for _t in ("Ganador", "Total", "Spread"):
         NO_PUBLICABLE.add((_l, _t))
@@ -77,7 +78,11 @@ def _aplicar_validacion():
         except Exception:
             return {}
     def pub(d, k):
-        return (d.get(k) or {}).get("estado") == "publicable"
+        # 11-dic-2026: tambien cuenta el mercado que pasa RECALIBRADO (uso "recalibrado"); _pred le aplica la recalibracion
+        x = d.get(k) or {}
+        if RECAL_ACTIVA and x.get("uso") == "recalibrado":
+            return True
+        return x.get("estado") == "publicable"
     def mayoria(d, claves):
         v = [pub(d, k) for k in claves]
         return bool(v) and sum(v) * 2 > len(v)
@@ -655,7 +660,7 @@ CAPA_TOT = {"nhl": ("hockey", "NHL", "hockey"),
             "lvbp": ("beisbol", "LVBP", "beisbol_lvbp"), "lidom": ("beisbol", "LIDOM", "beisbol_lidom")}   # 27-nov-2026
 
 
-def _pred(g, c, fecha, eventos=None):
+def _pred_capas(g, c, fecha, eventos=None):
     """_pred_base + capa de totales (nucleo/capa_totales.py; minado 9-oct-2026, 2026-10-09_capa_totales.md): en las ligas
     donde 'Over/Under (capa)' quedo publicable en la validacion oficial, el total y el p_over salen de la capa
     (T* = a + b*T_modelo + c*media de liga + d*ritmo de los dos equipos + nivel reciente; over/under con los residuos del
@@ -686,6 +691,116 @@ def _pred(g, c, fecha, eventos=None):
         except Exception as e:
             m["motor_carreras"] = {"aplicado": False, "motivo": "error: %s" % str(e)[:120]}
     return m, motivo
+
+
+# ================================================================== recalibracion (11-dic-2026)
+CLAVE_VAL = {"nhl": "hockey", "shl": "hockey_shl", "liiga": "hockey_liiga", "ahl": "hockey_ahl", "del": "hockey_del",
+             "nfl": "nfl", "nba": "nba", "ncaafb": "ncaafb", "ncaamb": "ncaamb", "mlb": "beisbol_mlb", "npb": "beisbol_npb",
+             "kbo": "beisbol_kbo", "lmp": "beisbol_lmp", "lvbp": "beisbol_lvbp", "lidom": "beisbol_lidom", "abl": "beisbol_abl",
+             "atp": "tenis_ATP", "wta": "tenis_WTA"}
+FUT_VAL = {"premier": "Premier", "laliga": "LaLiga", "seriea": "SerieA", "bundesliga": "Bundesliga", "ligue1": "Ligue1",
+           "ligamx": "LigaMX", "mls": "MLS"}
+
+
+def _pred(g, c, fecha, eventos=None):
+    """_pred_capas + recalibracion validada (nucleo/recalibrar.py; 11-dic-2026, Alejandro: "quiero que quede validado todo").
+    Cada probabilidad sale del mercado de la validacion que la produjo: si paso con el modelo queda igual; si paso
+    RECALIBRADA se le aplica su Platt as-of (modelo + tasa historica de la liga); si no paso de ninguna forma, p queda como
+    lectura y la decision sale del mercado (NO_PUBLICABLE -> decidir_v2 w = 0). Se ve en modelo.recalibracion
+    (p del modelo, p base, p usada, peso del modelo y z)."""
+    m, motivo = _pred_capas(g, c, fecha, eventos)
+    if m and RECAL_ACTIVA:
+        try:
+            _recalibrar(g, m)
+        except Exception as e:
+            m["recalibracion"] = {"error": str(e)[:120]}
+    return m, motivo
+
+
+def _recalibrar(g, m):
+    from nucleo import recalibrar as RC
+    liga = g.get("liga"); det = {}
+    if liga in FUT_VAL:
+        cl = "futbol:" + FUT_VAL[liga]
+        def bf(k):
+            r = RC.info(BASE, cl, k); return (r or {}).get("base_final")
+        L = m.get("linea_total")
+        k = "over_%s" % L if L in (1.5, 2.5, 3.5) else None
+        if k and m.get("p_over") is not None and bf(k) is not None:
+            q, d = RC.recalibrar_p(BASE, cl, k, m["p_over"], bf(k))
+            if d: m["p_over"] = round(q, 4); det["Total"] = d
+        # 1X2: solo lo que pasa recalibrado; se renormaliza a 1
+        if m.get("p_draw") is not None:
+            ps = {"1": m["p_home"], "X": m["p_draw"], "2": m["p_away"]}; cambio = False
+            for k in ps:
+                if bf(k) is None:
+                    continue
+                q, d = RC.recalibrar_p(BASE, cl, k, ps[k], bf(k))
+                if d and d["uso"] == "recalibrado":
+                    ps[k] = q; det["1X2 " + k] = d; cambio = True
+            if cambio:
+                t = sum(ps.values())
+                m["p_home"], m["p_draw"], m["p_away"] = (round(ps[k] / t, 4) for k in ("1", "X", "2"))
+        der = m.get("derivados") or {}
+        for k in list(der):
+            if k.startswith("_") or not isinstance(der[k], (int, float)) or bf(k) is None:
+                continue
+            q, d = RC.recalibrar_p(BASE, cl, k, der[k], bf(k))
+            if d: der[k] = round(q, 4); det[k] = d
+        if det: m["recalibracion"] = det
+        return
+    cl = CLAVE_VAL.get(liga)
+    if not cl or g.get("tipo") == "tenis":
+        return
+    # total del partido: el mercado de la validacion que produjo p_over
+    L = m.get("linea_total")
+    if m.get("p_over") is not None and L is not None:
+        mc = m.get("motor_carreras") or {}
+        if mc.get("p_over") is not None:
+            # O/U del motor de carreras (LMP y demas): su propia validacion, "Over/Under (motor)"; queda en motor_carreras
+            q, d = RC.recalibrar_p(BASE, cl, "Over/Under (motor)", mc["p_over"], RC.tasa(BASE, cl, "total", float(L)))
+            if d:
+                det["Over/Under (motor)"] = d
+                if d["uso"] == "recalibrado":
+                    mc["p_over_recal"] = round(q, 4)
+        if mc.get("p_over_capa") is not None:
+            mv = None                                      # MLB apilado capa + motor: validado en modelos/motor_carreras.json
+        elif (m.get("capa_totales") or {}).get("p_over") is not None:
+            mv = "Over/Under (capa)"
+        else:
+            mv = "Over/Under (lineas ~promedio)"
+        if mv:
+            q, d = RC.recalibrar_p(BASE, cl, mv, m["p_over"], RC.tasa(BASE, cl, "total", float(L)))
+            if d: m["p_over"] = round(q, 4); det["Total"] = d
+    # totales por equipo
+    te = m.get("totales_equipo") or {}
+    pref = te.get("prefijo")
+    for lado, nom, serie in (("home", "local", "local"), ("away", "visita", "visita")):
+        if pref and te.get("p_over_" + lado) is not None and te.get("linea_" + lado) is not None:
+            mv = "%s %s O/U" % (pref, nom)
+            q, d = RC.recalibrar_p(BASE, cl, mv, te["p_over_" + lado], RC.tasa(BASE, cl, serie, float(te["linea_" + lado])))
+            if d: te["p_over_" + lado] = round(q, 4); det[mv] = d
+    # spread / run line / puck line del local
+    sp = m.get("spread") or {}
+    if sp.get("p_home") is not None and sp.get("linea_home") is not None:
+        lh = float(sp["linea_home"])
+        if DEPORTE.get(liga) in ("beisbol", "hockey"):
+            mv = ("Run line local -1.5" if DEPORTE.get(liga) == "beisbol" else "Puck line local -1.5") if abs(lh + 1.5) < 1e-9 else None
+        else:
+            mv = "Local cubre margen > %+g" % -lh
+        if mv:
+            q, d = RC.recalibrar_p(BASE, cl, mv, sp["p_home"], RC.tasa(BASE, cl, "margen", -lh, ">"))
+            if d:
+                sp["p_home"] = round(q, 4); sp["p_away"] = round(1 - q, 4); det["Spread"] = d
+    # ganador (ligas sin empate)
+    if m.get("p_home") is not None and m.get("p_draw") is None:
+        b = (((RC._cargar(BASE)["vm"].get("bases") or {}).get(cl) or {}).get("local_gana"))
+        if b:
+            q, d = RC.recalibrar_p(BASE, cl, "Ganador", m["p_home"], b)
+            if d and d["uso"] == "recalibrado":       # ganador sin recalibracion que pase: sale del mercado (decidir_v2.MERCADO_BASE)
+                m["p_home"] = round(q, 4); m["p_away"] = round(1 - q, 4); det["Ganador"] = d
+    if det:
+        m["recalibracion"] = det
 
 
 def _motor_respaldo(g, c, fecha, eventos=None):
