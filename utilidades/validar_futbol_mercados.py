@@ -22,6 +22,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from nucleo import io
 from modelos import futbol as F
 from modelos import futbol_mercados as FM
+from nucleo import recalibrar as RC
 
 S = 6
 LIN_CORNERS = [8.5, 9.5, 10.5, 11.5]
@@ -52,7 +53,7 @@ def esperado(a, b, lg_h, lg_a, lg):
 
 
 class Acum:
-    def __init__(s): s.d = {}
+    def __init__(s, con_pre=True): s.d = {}; s.pre = Acum(False) if con_pre else None
     def add(s, mercado, p, y, pb, pm=None):
         s.d.setdefault(mercado, []).append((p, y, pb, pm))
 
@@ -104,7 +105,7 @@ def sin_vig(*cs):
     return [x / s for x in inv]
 
 
-def liga_run(liga, desde, cuotas):
+def liga_run(liga, desde, cuotas, desde_pre=None):
     juegos = F._juegos(liga)
     eq = {}; sh = sa = 0.0; ng = 0
     cn = {"c": {}, "t": {}}      # corners, tarjetas por equipo
@@ -124,7 +125,8 @@ def liga_run(liga, desde, cuotas):
         if yh[0] is not None and ya[0] is not None:
             th_ = yh[0] + (yh[1] or 0); tt_ = ya[0] + (ya[1] or 0)
         gh1, ga1 = num(h.get("goals_ht")), num(h.get("goals_ht_opp"))
-        evalua = f >= desde and th.n >= 6 and ta.n >= 6
+        evalua = f >= (desde_pre or desde) and th.n >= 6 and ta.n >= 6
+        dest = acum if f >= desde else acum.pre     # precalentamiento: entrena la recalibracion, no se califica
         if evalua:
             est = {"eq": eq, "lg": (lh + la) / 2, "lg_home": lh, "lg_away": la}
             ph, pd, pa, xh, xa, P = F._ensamble(est, th, ta, F.W_ENS)
@@ -145,12 +147,12 @@ def liga_run(liga, desde, cuotas):
                 if k not in real: continue
                 b = base.get(k, [0, 0]); pb = (b[0] + 1) / (b[1] + 2) if b[1] >= 50 else 0.5
                 if b[1] >= 50: pb = b[0] / b[1]
-                acum.add(k, pv, 1 if real[k] else 0, pb, pm.get(k))
+                dest.add(k, pv, 1 if real[k] else 0, pb, pm.get(k))
             # marcador exacto: log-loss vs frecuencia historica de marcadores
             if ncm >= 200:
                 pe = P[int(gh)][int(ga_)] if gh < len(P) and ga_ < len(P) else 1e-6
                 pbse = (cuenta_marc.get((int(gh), int(ga_)), 0) + 0.5) / (ncm + 0.5 * 64)
-                acum.add("marcador_exacto_ll", pe, 1, pbse)
+                dest.add("marcador_exacto_ll", pe, 1, pbse)
             # primer tiempo
             if gh1 is not None and ga1 is not None and ht["gt"] > 500:
                 fr = ht["g"] / ht["gt"]
@@ -159,7 +161,7 @@ def liga_run(liga, desde, cuotas):
                       "1T_over_0.5": gh1 + ga1 > 0, "1T_over_1.5": gh1 + ga1 > 1}
                 for k, pv in M1.items():
                     b = base.get(k, [0, 0]); pb = b[0] / b[1] if b[1] >= 50 else 0.5
-                    acum.add(k, pv, 1 if r1[k] else 0, pb)
+                    dest.add(k, pv, 1 if r1[k] else 0, pb)
             # corners
             if ch is not None and ca is not None and sums["nc"] > 200:
                 lgc = (sums["c_h"] + sums["c_a"]) / (2 * sums["nc"])
@@ -168,7 +170,7 @@ def liga_run(liga, desde, cuotas):
                 for k, pv in FM.conteo(mu, LIN_CORNERS).items():
                     l = float(k.split("_")[1]); y = (ch + ca > l) if k.startswith("over") else (ch + ca <= l)
                     kk = "corners_" + k; b = base.get(kk, [0, 0]); pb = b[0] / b[1] if b[1] >= 50 else 0.5
-                    acum.add(kk, pv, 1 if y else 0, pb)
+                    dest.add(kk, pv, 1 if y else 0, pb)
             # tarjetas
             if th_ is not None and sums["nt"] > 200:
                 lgt = (sums["t_h"] + sums["t_a"]) / (2 * sums["nt"])
@@ -177,7 +179,7 @@ def liga_run(liga, desde, cuotas):
                 for k, pv in FM.conteo(mu, LIN_TARJ).items():
                     l = float(k.split("_")[1]); y = (th_ + tt_ > l) if k.startswith("over") else (th_ + tt_ <= l)
                     kk = "tarjetas_" + k; b = base.get(kk, [0, 0]); pb = b[0] / b[1] if b[1] >= 50 else 0.5
-                    acum.add(kk, pv, 1 if y else 0, pb)
+                    dest.add(kk, pv, 1 if y else 0, pb)
         # ---- actualizar estado (despues de predecir)
         exp = F._sig((th.elo + F.HFA_ELO - ta.elo) / (F.ESCALA / math.log(10)))
         res = 1.0 if gh > ga_ else (0.5 if gh == ga_ else 0.0)
@@ -216,6 +218,21 @@ def liga_run(liga, desde, cuotas):
     return acum
 
 
+def recal(pre, filas):
+    """Recalibracion walk-forward (nucleo/recalibrar.py) calificada con el mismo criterio de futbol + dos mitades."""
+    R, coef = RC.walk_forward([(p, y, pb) for p, y, pb, _ in pre], [(p, y, pb) for p, y, pb, _ in filas], "prob")
+    if len(R) < 50 or coef is None:
+        return {"n": len(R), "estado": "sin_validar"}
+    o = resumen([(p, y, pb, None) for p, y, pb in R])
+    d = [brier(pb, y) - brier(p, y) for p, y, pb in R]; h = len(d) // 2
+    o["dos_mitades"] = sum(d[:h]) > 0 and sum(d[h:]) > 0
+    o["acierto"] = round(sum(1 for p, y, _ in R if (p >= .5) == (y == 1)) / len(R), 3)
+    if not o["dos_mitades"]:
+        o["estado"] = "sin_validar"
+    o.update({"coef": [round(x, 5) for x in coef], "peso_modelo": RC.peso_modelo(coef, "prob"), "n_pre": len(pre)})
+    return o
+
+
 def resumen_marcador(filas):
     n = len(filas)
     lm = sum(-math.log(max(p, 1e-9)) for p, _, _, _ in filas) / n
@@ -234,13 +251,14 @@ def main():
     juegos = F._juegos(None)
     ult = max(j[0] for j in juegos)
     desde = (dt.date.fromisoformat(ult) - dt.timedelta(days=30 * a.meses)).isoformat()
+    desde_pre = (dt.date.fromisoformat(desde) - dt.timedelta(days=30 * 24)).isoformat()   # 24 meses para la recalibracion
     cuotas = cargar_cuotas()
     ligas = sorted({r.get("league") for r in io.cargar_juegos("futbol", None) if r.get("league")})
     res = {}; lineas = []
     lineas.append("VALIDACION MERCADOS DE FUTBOL - walk-forward, ventana desde %s (datos hasta %s)" % (desde, ult))
     lineas.append("Estado: publicable = n>=%d, skill>0, logloss<base y z>=%.2f y calibrado (|p media - tasa|<=%.2f). Si no, sin_validar." % (MIN_N, Z_MIN, CAL_MAX))
     for liga in ligas:
-        ac = liga_run(liga, desde, cuotas)
+        ac = liga_run(liga, desde, cuotas, desde_pre)
         res[liga] = {}
         lineas.append(""); lineas.append("== %s ==" % liga)
         lineas.append("%-22s %6s %7s %7s %7s %6s  %-11s %s" % ("MERCADO", "n", "tasa", "p_med", "skill", "z", "ESTADO", "vs mercado (Brier mod/merc)"))
@@ -248,10 +266,21 @@ def main():
             filas = ac.d[k]
             if len(filas) < 50: continue
             r = resumen_marcador(filas) if k == "marcador_exacto_ll" else resumen(filas)
+            if k != "marcador_exacto_ll":
+                r["acierto"] = round(sum(1 for p, y, _, _ in filas if (p >= .5) == (y == 1)) / len(filas), 3)
+                r["recal"] = recal(ac.pre.d.get(k, []), filas)
+                r["base_final"] = round(filas[-1][2], 4)     # tasa historica de la liga al final (base en produccion)
+                r["uso"] = "modelo" if r["estado"] == "publicable" else (
+                    "recalibrado" if (r["recal"] or {}).get("estado") == "publicable" else "mercado")
+            else:
+                r["uso"] = "modelo" if r["estado"] == "publicable" else "mercado"
             res[liga][k] = r
             mk = ""
             if "brier_mercado" in r: mk = "%.4f / %.4f (n=%d)" % (r["brier_modelo_en_mercado"], r["brier_mercado"], r["n_mercado"])
             lineas.append("%-22s %6d %7s %7s %+7.3f %6.1f  %-11s %s" % (k, r["n"], r.get("tasa_real", ""), r.get("p_media", ""), r["skill"], r["z"], r["estado"], mk))
+            rc = r.get("recal") or {}
+            if r["estado"] != "publicable" and rc.get("coef"):
+                lineas.append("%-22s %6d %7s %7s %+7.3f %6.1f  %-11s peso modelo %.2f" % ("  recalibrado", rc["n"], rc.get("tasa_real", ""), rc.get("p_media", ""), rc["skill"], rc["z"], rc["estado"], rc["peso_modelo"]))
     txt = "\n".join(lineas)
     print(txt)
     json.dump({"ventana_desde": desde, "datos_hasta": ult, "ligas": res}, open(io.ruta("salida", "validacion_futbol.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
