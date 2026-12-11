@@ -163,14 +163,6 @@ jobs:
           python utilidades/decision_mixta.py --dias 1
           python utilidades/lmp_sombra.py --fecha "$(TZ=America/Mexico_City date +%F)" || true
 
-      - name: Picks IA (lectura razonada; se salta si no hay ANTHROPIC_API_KEY)
-        id: picks_ia
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        continue-on-error: true
-        run: |
-          if [ -n "$ANTHROPIC_API_KEY" ]; then python utilidades/picks_ia.py --dias 2; else echo "Sin ANTHROPIC_API_KEY: se omite Picks IA"; fi
-
       - name: Totales del modelo contra la linea de cierre (acumula medicion)
         id: totales_del_modelo_contra_la
         continue-on-error: true

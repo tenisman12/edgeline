@@ -67,16 +67,6 @@ jobs:
         continue-on-error: true
         run: python colectores/recolectar_cuotas.py --solo-compacto --min-horas 3
 
-      # LMP (y LVBP/LIDOM si se agregan a EDGELINE_SGO_LIGAS): The Odds API no las cubre. SportsGameOdds, plan gratis
-      # (2,500 objetos al mes): una foto cada 3 h. Sin el secreto SGO_KEY el paso no hace nada.
-      - name: Cuotas de LMP (SportsGameOdds, si la foto tiene 3 h o mas)
-        id: cuotas_de_lmp
-        env:
-          EDGELINE_SGO_KEY: ${{ secrets.SGO_KEY }}
-          EDGELINE_SGO_LIGAS: LMP
-        continue-on-error: true
-        run: python colectores/recolectar_cuotas_sgo.py --min-horas 3
-
       # LMP y LMB desde Pinnacle (endpoint publico de invitado, 12-nov-2026): sin creditos, una foto en cada corrida.
       # Solo partidos que no han empezado: la primera foto es la apertura y la ultima antes del inicio, el cierre.
       # Sin el secreto PINNACLE_KEY el paso no hace nada. Si Pinnacle bloquea la IP de GitHub deja un aviso.

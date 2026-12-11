@@ -103,13 +103,6 @@ CONOCIDOS = [
      "La DEL no esta en The Odds API (lista de deportes verificada el 9-oct-2026). Hace falta otra fuente de precio. "
      "Renovado el 11-dic-2026: seguia igual (0 de 6 con cuota) y el rojo diario solo llenaba el correo; sin precio no hay pick.",
      "2027-01-31"),
-    ("cuotas", "LMP:",
-     "Diagnosticado el 18-oct-2026 y revisado el 11-dic-2026: en Actions no entra ningun precio de LMP. El secreto SGO_KEY "
-     "no existe (SportsGameOdds nunca ha corrido) y Pinnacle responde HTTP 403 a las IP de GitHub (pinnacle.yml lo avisa; "
-     "la foto solo sale desde la PC, ultima fila 9-dic). Betexplorer guarda cierres, no el precio del dia. Se arregla con "
-     "gh secret set SGO_KEY -R tenisman12/edgeline o corriendo colectores/recolectar_cuotas_pinnacle.py desde la PC. "
-     "Mientras, la LMP sale sin cuota en proximos.json y los momios se buscan a mano en cada analisis.",
-     "2027-01-31"),
     ("calibracion", "NCAAFB Total",
      "Ya esta bloqueado en vivo por descalibrados() en picks_del_dia.py, asi que no puede generar pick. "
      "Decidir antes de esa fecha: retirar el mercado o corregirle el sesgo. (Paso del 15 al 31-dic el 11-dic-2026 "
@@ -449,9 +442,8 @@ def revisar_cuotas():
             por[lg][0] -= n
             warn("cuotas", "%s %s: %d partidos sin cuota; The Odds API no lista este torneo (ninguno de sus jugadores esta "
                            "en la foto). Sin precio no hay pick." % (lg.upper(), tor, n))
-    # LMP (18-oct-2026, Alejandro: "busca cuotas para lmp"): The Odds API no la cubre y su precio sale solo de
-    # SportsGameOdds (colectores/recolectar_cuotas_sgo.py). Se revisa aunque el ganador no sea publicable: sin precio no
-    # hay pick ni de total. Sin salida/sgo_creditos.json el colector nunca ha corrido con llave (falta el secreto SGO_KEY).
+    # LMP (18-oct-2026, Alejandro: "busca cuotas para lmp"): The Odds API no la cubre. Se revisa aunque el ganador no sea
+    # publicable: sin precio no hay pick ni de total.
     lmp = [p for p in prx.get("partidos") or [] if p.get("liga") == "lmp"]
     lmp_24 = []
     for p in lmp:
@@ -463,13 +455,15 @@ def revisar_cuotas():
             lmp_24.append(p)
     if lmp_24:
         con_lmp = sum(1 for p in lmp_24 if p.get("mercados") or (p.get("cuotas") or {}).get("ml_home") is not None)
-        if not os.path.exists(os.path.join(BASE, "salida", "sgo_creditos.json")):
-            err("cuotas", "LMP: %d partidos en las proximas %d h y SportsGameOdds nunca ha bajado nada (no existe "
-                          "salida/sgo_creditos.json): falta el secreto SGO_KEY en GitHub." % (len(lmp_24), VENTANA_CUOTAS))
-        elif con_lmp < len(lmp_24):
-            warn("cuotas", "LMP: %d de %d partidos con cuota (SportsGameOdds)" % (con_lmp, len(lmp_24)))
+        # 11-dic-2026 (Alejandro: "quita esos secretos, ya no quiero ver nada"): SportsGameOdds salio de Actions y Pinnacle
+        # responde 403 a las IP de GitHub, asi que en Actions la LMP casi nunca trae precio. Solo aviso: no pone la corrida
+        # en rojo. Los momios de LMP se buscan a mano o con la foto de Pinnacle desde la PC.
+        if con_lmp < len(lmp_24):
+            warn("cuotas", "LMP: %d de %d partidos con cuota (en Actions no hay fuente; Pinnacle solo desde la PC)"
+                 % (con_lmp, len(lmp_24)))
         else:
-            ok("cuotas", "LMP: %d de %d con cuota (SportsGameOdds)" % (con_lmp, len(lmp_24)))
+            ok("cuotas", "LMP: %d de %d con cuota" % (con_lmp, len(lmp_24)))
+    por.pop("lmp", None)      # la LMP ya se reviso arriba; no repetirla como error generico
     for lg in [k for k, v in por.items() if v[0] <= 0]:
         del por[lg]
     if not por:
