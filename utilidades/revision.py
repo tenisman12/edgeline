@@ -100,18 +100,21 @@ CONOCIDOS = [
      "casas europeas sin Pinnacle. No es defecto del codigo; hace falta otra fuente de precio para la AHL.",
      "2026-11-15"),
     ("cuotas", "DEL",
-     "La DEL no esta en The Odds API (lista de deportes verificada el 9-oct-2026). Hace falta otra fuente de precio.",
-     "2026-11-15"),
+     "La DEL no esta en The Odds API (lista de deportes verificada el 9-oct-2026). Hace falta otra fuente de precio. "
+     "Renovado el 11-dic-2026: seguia igual (0 de 6 con cuota) y el rojo diario solo llenaba el correo; sin precio no hay pick.",
+     "2027-01-31"),
     ("cuotas", "LMP:",
-     "Diagnosticado el 18-oct-2026: la unica fuente de precio de la LMP es SportsGameOdds (The Odds API no la lista, "
-     "salida/sonda_lmp.json) y el secreto SGO_KEY no existe en GitHub (el paso de Actions avisa 'Sin EDGELINE_SGO_KEY'). "
-     "Se arregla cuando Alejandro cree la cuenta y guarde la llave: gh secret set SGO_KEY -R tenisman12/edgeline. Mientras, "
-     "la LMP sale sin cuota y sin pick; los momios se buscan a mano en cada analisis. Caduca pronto a proposito.",
-     "2026-11-03"),
+     "Diagnosticado el 18-oct-2026 y revisado el 11-dic-2026: en Actions no entra ningun precio de LMP. El secreto SGO_KEY "
+     "no existe (SportsGameOdds nunca ha corrido) y Pinnacle responde HTTP 403 a las IP de GitHub (pinnacle.yml lo avisa; "
+     "la foto solo sale desde la PC, ultima fila 9-dic). Betexplorer guarda cierres, no el precio del dia. Se arregla con "
+     "gh secret set SGO_KEY -R tenisman12/edgeline o corriendo colectores/recolectar_cuotas_pinnacle.py desde la PC. "
+     "Mientras, la LMP sale sin cuota en proximos.json y los momios se buscan a mano en cada analisis.",
+     "2027-01-31"),
     ("calibracion", "NCAAFB Total",
      "Ya esta bloqueado en vivo por descalibrados() en picks_del_dia.py, asi que no puede generar pick. "
-     "Decidir antes de esa fecha: retirar el mercado o corregirle el sesgo.",
-     "2026-12-15"),
+     "Decidir antes de esa fecha: retirar el mercado o corregirle el sesgo. (Paso del 15 al 31-dic el 11-dic-2026 "
+     "para no volver a llenar el correo a media semana; la decision sigue pendiente.)",
+     "2026-12-31"),
     ("calibracion", "NBA Total",
      "Salio el 23-nov-2026 (prometio 60.5 %, acerto 48.4 %, n 248, z -3.90). Causa probable: del 20-oct al 23-nov el modelo de "
      "NBA predijo con datos hasta el 13-jun-2026 (stats.nba no responde desde Actions; ningun juego 2026-27 en datos/nba.csv), "
@@ -128,6 +131,11 @@ CONOCIDOS = [
      "lado correcto 49.8 % (z -0.19) y promete 58.9 %. Quedo sin_validar en plataforma.CONTRA_CIERRE_NO: no genera pick "
      "(decidir_v2 le da peso 0 al modelo) y ademas lo bloquea descalibrados(). La lectura del modelo se sigue mostrando. "
      "Decidir antes de esa fecha: dejarlo solo como lectura o rehacer el modelo del total.",
+     "2026-12-31"),
+    ("calibracion", "SERIEA Total",
+     "Salio el 11-dic-2026: prometio 59.0 % y acerto 46.7 % (n 90, z -2.38). descalibrados() en picks_del_dia.py ya lo "
+     "bloquea con el mismo criterio, asi que no genera pick; la lectura del modelo se sigue mostrando. Revisar en esa fecha "
+     "con filas nuevas: si sigue, medirlo contra la linea de cierre o corregirle el sesgo.",
      "2026-12-31"),
     ("calibracion", "NFL Ganador",
      "Causa medida el 18-oct-2026 (utilidades/medir_capa_nfl_ganador.py, walk-forward 2019-2026, n 2,039): la capa L5 + EPA "
