@@ -80,7 +80,9 @@ def resumen(filas):
 
 def cargar_cuotas():
     with open(_r("semillas", "lmp_cuotas_2026.csv"), encoding="utf-8-sig") as fp:
-        return list(csv.DictReader(fp))
+        # Filas capturadas sin momio (11-dic-2026: 2 lineas de total del 7-nov sin precio) tumbaban el paso con
+        # ValueError en dec(). Sin precio no hay probabilidad implicita: se omiten.
+        return [f for f in csv.DictReader(fp) if _num(f.get("momio")) is not None]
 
 
 def resultado(f):
