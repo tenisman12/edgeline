@@ -366,6 +366,15 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
 - Abridores: `nucleo/abridores._buscar_latino` empareja nombres de prensa con el box (acentos, Pat/Patrick, Randall/Randy,
   apellido + inicial o equipo).
 
+## LMP: tres sistemas de ganador en sombra (17-dic-2026, Alejandro: "armalo, pero necesito un sistema de toma de decisiones que jalen")
+- `utilidades/lmp_sistemas_sombra.py` (cuotas.yml: registra antes del juego y califica) -> `salida/historial_lmp_sistemas.csv` y
+  `salida/lmp_sistemas_resumen.json` (n, ganadas, u, ROI por sistema; stake plano 1 u). No cambia la lista oficial.
+  vigente = lo que decide decidir_v2; modelo_angulos = modelo + capa de angulos (perro por la p del modelo), EV >= 4 %;
+  candidata = modelo solo, EV >= 4 %, cuota 1.80-2.50, brecha <= 10 pp contra Pinnacle.
+- Busqueda de reglas walk-forward 2018-2026 (2,016 reglas, cierre promedio BetExplorer): elegir la regla con temporadas previas
+  da ROI -0.7 % (n 296, z -0.11); con criterio robusto -0.4 % (n 209). La candidata es la regla fija mas estable (9 de 9
+  temporadas positivas, n 435, ROI +12.3 %, z 2.35) pero salio de mirar toda la muestra; en vivo con Pinnacle n 28, +4.9 %.
+
 ## Probabilidad = modelo, Pinnacle de referencia (10-oct-2026, Alejandro: "tengo mi modelo y angulos y todo mi poder estadistico y luego buscar en que casa paga bien")
 - `decidir_v2.P_DESDE` y `decidir.P_DESDE` = "modelo" (variable `EDGELINE_P_DESDE`; "mezcla" regresa al sistema anterior): en
   todos los deportes p_final = p del modelo con sus capas; el EV es contra la mejor casa. Pinnacle se muestra como referencia
