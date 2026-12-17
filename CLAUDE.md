@@ -360,6 +360,11 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
   6 de 7 temporadas en contra). w libre ajusta 0.79 en muestra pero da z -1.41 fuera. APLICADO 27-nov (Alejandro: "lo que
   quiero es ganar"): `PESO_FIJO_LIGA[("lmp","Ganador")] = 0.0` y filtro de direccion (`FILTRO_DIRECCION`): si el modelo da
   al lado del pick menos que el mercado (p_modelo < p_sharp), 0 u. Se regresa el peso cuando el modelo (con abridor/lineup) le gane al cierre.
+- 17-dic-2026 (Alejandro: "a ver la de 35, mas los angulos"): `PESO_FIJO_LIGA[("lmp","Ganador")]` se quita -> peso 0.35
+  (PESO_FIJO) + capa de angulos; el filtro de direccion sigue. Medicion nueva con la reproduccion de produccion
+  (`evaluar_lmp_cuotas.predicciones`, walk-forward por temporada, 2,571 juegos 2017-2026 contra el cierre promedio de BetExplorer):
+  mezcla 0.35 +1.85 milesimas de log loss (z 2.43, mitades +1.69/+2.01), modelo solo +1.4 (z 0.63), 2024+ mezcla z 1.49;
+  en vivo con Pinnacle (100 juegos 12-nov a 13-dic) mezcla +1.2 (z 0.31), modelo solo -1.0. Se mide en vivo contra Pinnacle.
 - Ganador con todos los angulos (B, Q, S + los 4 de mercado) sobre la mezcla: z +0.92 (no pasa); solo los 4: z +0.19.
 - Capa de totales (doble cartelera, frio, viento adentro, calor, linea 8-9.5, base): z +0.31 y walk-forward negativo en
   9 de 11 temporadas: no se aplica. Doble cartelera queda como senal de contexto en decidir_v2 (`_senal_doble`).
