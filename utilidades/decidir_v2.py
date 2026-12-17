@@ -135,15 +135,19 @@ P_DESDE = os.environ.get("EDGELINE_P_DESDE", "mezcla")
 # mejor que el modelo (z 2.46); en totales el mejor peso del modelo es 0; modelo solo -37.32 u en 314, w 0.35 -10.82 u en 161.
 # Los pesos dinamicos quedan solo como medicion (salida/pesos_dinamicos.json).
 PESO_FIJO = {"Ganador": 0.35, "Total": 0.0}
-PESO_FIJO_LIGA = {("nfl", "Ganador"): 0.0, ("lmp", "Ganador"): 0.0, ("lvbp", "Ganador"): 0.0, ("lidom", "Ganador"): 0.0,
+# 17-dic-2026 (Alejandro: "a ver la de 35, mas los angulos"): LMP vuelve a la mezcla 0.35 (PESO_FIJO["Ganador"]) + capa de
+# angulos. Walk-forward 2017-2026 contra el cierre promedio de BetExplorer (2,571 juegos, utilidades/evaluar_lmp_cuotas):
+# mezcla 0.35 +1.85 milesimas de log loss (z 2.43, las dos mitades a favor); modelo solo +1.4 (z 0.63); 2024+ z 1.49.
+# En vivo con Pinnacle (100 juegos 12-nov a 13-dic): mezcla 0.35 +1.2 (z 0.31), modelo solo -1.0. El filtro de direccion sigue.
+PESO_FIJO_LIGA = {("nfl", "Ganador"): 0.0, ("lvbp", "Ganador"): 0.0, ("lidom", "Ganador"): 0.0,
                   ("abl", "Ganador"): 0.0}
 # 27-nov-2026 (Alejandro: "ya no quiero que nada este sin validar"): en LVBP, LIDOM y ABL el modelo de ganador no le gana a la
 # tasa historica (walk-forward 72 meses: z -1.19, -1.24, +1.57 con n 183). Ahi el ganador sale del MERCADO (Pinnacle sin vig
 # + capa de angulos): el precio de Pinnacle es la probabilidad validada y el pick sale de comprar mejor cuota.
 MERCADO_BASE = {"lmp", "lvbp", "lidom", "abl"}
-# 27-nov-2026 (Alejandro: "lo que quiero es ganar"): en LMP la mezcla 0.35 empeora al cierre de BetExplorer (z -1.88, 6 de 7
-# temporadas; CLAUDE.md "LMP, mediciones del 27-nov-2026"): p = mercado + capa de angulos. El modelo queda como FILTRO:
-# si le da al lado del pick MENOS que el mercado (va en contra de la ventaja), 0 u.
+# 27-nov-2026 (Alejandro: "lo que quiero es ganar"): filtro de direccion en LMP: si el modelo le da al lado del pick MENOS que
+# el mercado (va en contra de la ventaja), 0 u. Desde el 17-dic el peso del modelo es 0.35 otra vez (ver PESO_FIJO_LIGA);
+# el filtro sigue para los picks que salen de una cuota mejor que la justa aunque el modelo vaya en contra.
 FILTRO_DIRECCION = {"lmp"}
 EV_MAX_LINEA = 0.12          # una linea con mas de 12% de EV contra el modelo mezclado suele ser vieja o de otro mercado: se ignora
 _EVENTOS = None
