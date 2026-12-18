@@ -1,19 +1,19 @@
 {
- "generado": "2026-12-18T14:22:50Z",
+ "generado": "2026-12-18T19:21:27Z",
  "n0": 300,
  "como_leer": "w_vivo = peso del modelo que mejor predice en vivo (0 = solo Pinnacle, 1 = solo modelo); el peso que se usa = (n * w_vivo + n0 * previo) / (n + n0). z = mejora de log loss de w_vivo contra Pinnacle solo.",
  "pesos": {
   "nhl|Ganador": {
    "w_vivo": 0.0,
-   "n": 540,
+   "n": 539,
    "mejora_milesimas": -0.0,
-   "z": -0.76,
+   "z": -0.63,
    "mitades": [
     0.0,
     -0.0
    ],
-   "brier_pinnacle": 0.2323,
-   "brier_modelo": 0.2357,
+   "brier_pinnacle": 0.2321,
+   "brier_modelo": 0.2355,
    "previo": 0.5,
    "w_usado": 0.179
   },
@@ -47,17 +47,17 @@
   },
   "nhl|Total": {
    "w_vivo": 0.0,
-   "n": 400,
+   "n": 399,
    "mejora_milesimas": -0.0,
-   "z": -1.49,
+   "z": -1.4,
    "mitades": [
     -0.0,
     -0.0
    ],
    "brier_pinnacle": 0.2514,
-   "brier_modelo": 0.2557,
+   "brier_modelo": 0.2558,
    "previo": 0.5,
-   "w_usado": 0.214
+   "w_usado": 0.215
   },
   "nba|Ganador": {
    "w_vivo": 0.0,
@@ -201,17 +201,17 @@
   },
   "liiga|Ganador": {
    "w_vivo": 0.05,
-   "n": 153,
-   "mejora_milesimas": 0.019,
-   "z": 0.04,
+   "n": 160,
+   "mejora_milesimas": 0.004,
+   "z": 0.01,
    "mitades": [
-    -0.803,
-    0.83
+    -0.741,
+    0.749
    ],
-   "brier_pinnacle": 0.2402,
-   "brier_modelo": 0.2434,
+   "brier_pinnacle": 0.2378,
+   "brier_modelo": 0.2409,
    "previo": 0.5,
-   "w_usado": 0.348
+   "w_usado": 0.343
   },
   "nfl|Total": {
    "w_vivo": 0.0,
@@ -283,6 +283,20 @@
    "previo": 0.25,
    "w_usado": 0.182
   },
+  "liiga|Total": {
+   "w_vivo": 0.8,
+   "n": 110,
+   "mejora_milesimas": 3.489,
+   "z": 0.43,
+   "mitades": [
+    -3.04,
+    10.019
+   ],
+   "brier_pinnacle": 0.2494,
+   "brier_modelo": 0.2477,
+   "previo": 0.5,
+   "w_usado": 0.58
+  },
   "nba|Spread": {
    "w_vivo": 0.0,
    "n": 106,
@@ -296,20 +310,6 @@
    "brier_modelo": 0.2879,
    "previo": 0.35,
    "w_usado": 0.259
-  },
-  "liiga|Total": {
-   "w_vivo": 1.0,
-   "n": 102,
-   "mejora_milesimas": 6.881,
-   "z": 0.65,
-   "mitades": [
-    -6.056,
-    19.817
-   ],
-   "brier_pinnacle": 0.2504,
-   "brier_modelo": 0.247,
-   "previo": 0.5,
-   "w_usado": 0.627
   },
   "lmp|Total": {
    "w_vivo": 0.35,
