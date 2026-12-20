@@ -15,13 +15,17 @@ Dos partes:
             Guarda modelos/detector_cuotas_altas.json (ajuste con todas las temporadas, para --hoy) y
             trabajo/minar/2026-12-20_detector_cuotas_altas_resultados.json.
   --hoy     (solo stdlib) lee salida/proximos.json y lista los perros de 2.10+ de hoy con p del detector, EV, P(EV>0),
-            movimiento de la línea y las reglas que se encienden -> salida/detector_cuotas_altas.json.
+            movimiento de la línea y las reglas que se encienden -> salida/detector_cuotas_altas.json. Registra cada perro
+            antes de empezar en salida/historial_detector_cuotas_altas.csv (la última foto antes del juego queda).
+  --calificar (solo stdlib) cruza el historial con los resultados de datos/<deporte>.csv ->
+            salida/detector_cuotas_altas_vivo.json (n, acierto, ROI y z en vivo, todos y "prometedores", por liga).
 
 Uso (PowerShell):
     cd C:\\Edgeline_repo
     $env:EDGELINE_BASE = "C:\\Edgeline_repo"
     python utilidades/detector_cuotas_altas.py --medir
     python utilidades/detector_cuotas_altas.py --hoy
+    python utilidades/detector_cuotas_altas.py --calificar
 """
 import sys as _sys
 try:
@@ -42,6 +46,10 @@ RE.FUENTE.setdefault("NFL", ("americano.csv", "points", "points_opp", 3, 17))
 MODELO = os.path.join(REPO, "modelos", "detector_cuotas_altas.json")
 RESULT = os.path.join(REPO, "trabajo", "minar", "2026-12-20_detector_cuotas_altas_resultados.json")
 SALIDA = os.path.join(REPO, "salida", "detector_cuotas_altas.json")
+HIST = os.path.join(REPO, "salida", "historial_detector_cuotas_altas.csv")
+VIVO = os.path.join(REPO, "salida", "detector_cuotas_altas_vivo.json")
+CAMPOS = ["id", "liga", "fecha", "hora", "local", "visita", "perro", "lado", "cuota", "casa", "p_mercado", "p_detector", "ev",
+          "p_ev_pos", "prometedor", "mov_linea_pp", "reglas", "a_favor", "en_contra", "registrado"]
 DATOS = os.path.join(REPO, "datos")
 MERC = os.path.join(DATOS, "mercado")
 
@@ -70,7 +78,7 @@ NOMBRE = {
     "p_ult_paliza_ganada": "viene de ganar por paliza (perro - fav)", "racha_perro": "racha del perro (con signo)",
     "racha_fav": "racha del favorito (con signo)", "gira_perro": "visitas seguidas del perro",
     "temprano": "menos de 10 juegos en la temporada", "sp_kbb": "K-BB% del abridor (perro - fav, LMP)",
-    "sin_abridor": "sin abridor conocido (LMP)",
+    "sin_abridor": "sin abridor conocido (LMP)", "perro_visita": "el perro es visitante",
 }
 
 
@@ -489,14 +497,31 @@ def hoy():
         M = json.load(fh)
     with io.open(os.path.join(REPO, "salida", "proximos.json"), encoding="utf-8") as fh:
         P = json.load(fh)["partidos"]
-    hist, lista = {}, []
+    hist, lista, copiadas = {}, [], []
+    hoy_cdmx = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=6)).date().isoformat()
+    vistos = {}
+    for p in sorted(P, key=lambda q: (q.get("fecha") or "", q.get("hora") or "")):
+        c = p.get("cuotas") or {}
+        clave = (p.get("liga"), p["home"]["nombre"], p["away"]["nombre"], c.get("ml_home"), c.get("ml_away"))
+        empezado = (p.get("estado") or "").lower() in ("final", "in progress", "game over")
+        if c.get("ml_home") is not None:
+            if empezado:
+                continue           # ya no está en la foto de cuotas: el juego siguiente de la serie trae la suya
+            if clave in vistos and vistos[clave] != p.get("fecha"):
+                p["_cuota_copiada"] = True     # la serie repite el cruce y la foto no distingue el día
+            vistos.setdefault(clave, p.get("fecha"))
     for p in P:
         liga = (p.get("liga") or "").upper()
         if liga not in M["ligas"]:
             continue
         c = p.get("cuotas") or {}
         dl, dv = dec(c.get("ml_home")), dec(c.get("ml_away"))
-        if not dl or not dv or dl == dv or (p.get("estado") or "").lower() in ("final", "in progress"):
+        if (p.get("fecha") or "") < hoy_cdmx or (p.get("estado") or "").lower() in ("final", "in progress", "game over"):
+            continue
+        if p.get("_cuota_copiada"):
+            copiadas.append("%s %s %s @ %s" % (liga, p["fecha"], p["away"]["nombre"], p["home"]["nombre"]))
+            continue
+        if not dl or not dv or dl == dv:
             continue
         if liga not in hist:
             try:
@@ -510,7 +535,14 @@ def hoy():
         if liga in ("NHL", "NFL"):
             loc, vis = p["home"].get("abrev") or loc, p["away"].get("abrev") or vis
         x = H.rasgos_proximo(loc, vis, p["fecha"])
+        if x is None and liga in ("NHL", "NFL"):
+            from nucleo.equipos import ALIAS_ABREV
+            for l2 in [loc] + ALIAS_ABREV.get(loc, []):
+                for v2 in [vis] + ALIAS_ABREV.get(vis, []):
+                    if x is None and H.rasgos_proximo(l2, v2, p["fecha"]) is not None:
+                        loc, vis = l2, v2; x = H.rasgos_proximo(loc, vis, p["fecha"])
         if x is None:
+            print("sin rasgos (equipo sin historial o temporada nueva):", liga, p["fecha"], vis, "@", loc)
             continue
         sp = None
         if liga == "LMP":
@@ -537,8 +569,9 @@ def hoy():
         if o and o2:
             p_open = (1 / o) / (1 / o + 1 / o2)
             mov = round((pm - p_open) * 100, 1)
-        aport = sorted(((m["w"][1 + i] * z[1 + i], RASGOS[i]) for i in range(len(v))), reverse=True)
-        lista.append(dict(liga=liga, fecha=p["fecha"], hora=p.get("hora"), partido="%s @ %s" % (p["away"]["nombre"], p["home"]["nombre"]),
+        aport = sorted(((m["w"][1 + i] * z[1 + i], RASGOS[i] if not (RASGOS[i] == "perro_local" and v[i] == 0) else "perro_visita")
+                        for i in range(len(v))), reverse=True)
+        lista.append(dict(id=p.get("id"), local=loc, visita=vis, liga=liga, fecha=p["fecha"], hora=p.get("hora"), partido="%s @ %s" % (p["away"]["nombre"], p["home"]["nombre"]),
                           perro=p["home"]["nombre"] if lado == "local" else p["away"]["nombre"], lado=lado,
                           cuota=round(cuota, 2), casa=c.get("casa"), p_mercado=round(pm * 100, 1),
                           p_detector=round(pdet * 100, 1), ev=round(ev * 100, 1), p_ev_pos=round(pev, 2),
@@ -549,18 +582,110 @@ def hoy():
     lista.sort(key=lambda q: (-q["p_ev_pos"], -q["ev"]))
     out = dict(generado=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                nota="Consideración aparte (perros de %.2f+). No es pick ni cambia p, EV ni la lista oficial." % M["cuota_min"],
-               perros=lista)
+               perros=lista, sin_cuota_propia=copiadas)
     with io.open(SALIDA, "w", encoding="utf-8") as fh:
         json.dump(out, fh, ensure_ascii=False, indent=1)
+    registrar(lista)
     for q in lista:
         print("%s %s %-40s perro %-26s %.2f  mercado %4.1f%%  detector %4.1f%%  EV %+5.1f%%  P(EV>0) %.2f  mov %s  %s%s" % (
             q["liga"], q["fecha"], q["partido"][:40], q["perro"][:26], q["cuota"], q["p_mercado"], q["p_detector"], q["ev"],
             q["p_ev_pos"], q["mov_linea_pp"], "PROMETEDOR " if q["prometedor"] else "", "; ".join(q["reglas"])))
+    for t in copiadas:
+        print("sin cuota propia (copia del juego anterior de la serie):", t)
     print("\n%d perros de %.2f+ -> %s" % (len(lista), M["cuota_min"], SALIDA))
+
+
+def _leer_hist():
+    if not os.path.exists(HIST):
+        return []
+    with io.open(HIST, encoding="utf-8-sig", newline="") as fh:
+        return list(csv.DictReader(fh))
+
+
+def _escribir_hist(filas, campos):
+    with io.open(HIST, "w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=campos, extrasaction="ignore")
+        w.writeheader(); w.writerows(filas)
+
+
+def registrar(lista):
+    """una fila por juego; mientras no empiece se reemplaza con la foto más reciente."""
+    filas = _leer_hist(); pos = {(r["id"], r["fecha"]): i for i, r in enumerate(filas)}
+    ahora = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
+    for q in lista:
+        r = {k: q.get(k) for k in CAMPOS}
+        r["reglas"] = " | ".join(q["reglas"]); r["a_favor"] = " | ".join(q["a_favor"]); r["en_contra"] = " | ".join(q["en_contra"])
+        r["registrado"] = ahora
+        k = (str(q["id"]), q["fecha"])
+        if k in pos:
+            filas[pos[k]] = r
+        else:
+            pos[k] = len(filas); filas.append(r)
+    _escribir_hist(filas, CAMPOS + ["resultado", "unidades"])
+
+
+def calificar():
+    filas = _leer_hist()
+    if not filas:
+        print("sin historial todavía:", HIST); return
+    idx = {}
+    for liga in sorted({r["liga"] for r in filas}):
+        try:
+            H = RE.Historial(liga)
+        except Exception as e:
+            print("sin datos", liga, e); continue
+        for g in H.juegos():
+            idx.setdefault((liga, g["local"], g["visita"]), []).append(g)
+    porpk = {}
+    for gs in idx.values():
+        for g in gs:
+            porpk[str(g["gamePk"])] = g
+    for r in filas:
+        if r.get("resultado") in ("gana", "pierde"):
+            continue
+        rid = str(r.get("id") or "")
+        if rid.startswith("mlbapi-"):          # béisbol: el id es el gamePk de datos/beisbol.csv
+            g = porpk.get(rid.split("-", 1)[1])
+            cand = [g] if g else []
+        else:                                   # la serie repite el cruce: primero el mismo día; ±1 solo si es único en ±3
+            f0 = dt.date.fromisoformat(r["fecha"])
+            todos = [g for g in idx.get((r["liga"], r["local"], r["visita"]), [])
+                     if abs((dt.date.fromisoformat(g["fecha"]) - f0).days) <= 3]
+            cand = [g for g in todos if g["fecha"] == r["fecha"]]
+            if not cand and len(todos) == 1 and abs((dt.date.fromisoformat(todos[0]["fecha"]) - f0).days) <= 1:
+                cand = todos
+        if len(cand) != 1:
+            continue
+        gana = cand[0]["y"] == (1.0 if r["lado"] == "local" else 0.0)
+        r["resultado"] = "gana" if gana else "pierde"
+        r["unidades"] = round(float(r["cuota"]) - 1, 3) if gana else -1.0
+    _escribir_hist(filas, CAMPOS + ["resultado", "unidades"])
+
+    def res(fs):
+        g = [float(x["unidades"]) for x in fs if x.get("resultado") in ("gana", "pierde")]
+        n = len(g)
+        if not n:
+            return dict(n=0)
+        m = sum(g) / n
+        sdv = math.sqrt(sum((v - m) ** 2 for v in g) / (n - 1)) if n > 1 else 0.0
+        return dict(n=n, ganados=sum(1 for v in g if v > 0), roi=round(m * 100, 1), unidades=round(sum(g), 2),
+                    z=round(m / (sdv / math.sqrt(n)), 2) if sdv > 0 else 0.0)
+    out = dict(generado=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+               nota="Consideración aparte; 1 u por perro a la cuota registrada antes del juego.",
+               todos=res(filas), prometedores=res([r for r in filas if r.get("prometedor") in ("True", "true", "1")]),
+               por_liga={lg_: dict(todos=res([r for r in filas if r["liga"] == lg_]),
+                                   prometedores=res([r for r in filas if r["liga"] == lg_ and r.get("prometedor") in ("True", "true", "1")]))
+                         for lg_ in sorted({r["liga"] for r in filas})},
+               pendientes=sum(1 for r in filas if r.get("resultado") not in ("gana", "pierde")))
+    with io.open(VIVO, "w", encoding="utf-8") as fh:
+        json.dump(out, fh, ensure_ascii=False, indent=1)
+    print(json.dumps({k: out[k] for k in ("todos", "prometedores", "pendientes")}, ensure_ascii=False))
 
 
 if __name__ == "__main__":
     if "--hoy" in sys.argv:
         hoy()
+    elif "--calificar" in sys.argv:
+        calificar()
     else:
         medir()
