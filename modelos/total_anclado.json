@@ -1,0 +1,62 @@
+{
+ "creado": "2026-12-20",
+ "fuente": "utilidades/minar_totales_anclado.py",
+ "nfl": {
+  "rasgos": [
+   "line",
+   "spr_le3",
+   "wind",
+   "cold",
+   "dome",
+   "prime",
+   "late"
+  ],
+  "media": [
+   0.07301,
+   0.3684,
+   0.25335,
+   0.06125,
+   0.29916,
+   0.24589,
+   0.35109
+  ],
+  "desv": [
+   0.9013,
+   0.48237,
+   0.57968,
+   0.23979,
+   0.45789,
+   0.43062,
+   0.47731
+  ],
+  "beta": [
+   -0.01266,
+   -0.07063,
+   -0.07017,
+   0.02168,
+   0.03499,
+   -0.05312,
+   0.03769
+  ],
+  "lambda": 300,
+  "n": 2253,
+  "desde": "2018-09-06",
+  "hasta": "2026-09-28",
+  "medicion": {
+   "anidado_2021_2025": {
+    "n": 1459,
+    "logloss_vs_mercado_mil": 1.96,
+    "z": 1.45,
+    "promete_lado": 0.521,
+    "acierta_lado": 0.533
+   },
+   "vivo_2026": {
+    "n": 160,
+    "logloss_vs_mercado_mil": 6.28,
+    "z": 1.24,
+    "promete_lado": 0.526,
+    "acierta_lado": 0.569
+   }
+  }
+ }
+}

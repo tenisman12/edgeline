@@ -180,6 +180,11 @@ def osciladores_txt(p, mercado, lado):
     return txt, ((me or {}).get("forma") or 0) >= ((op or {}).get("forma") or 0)
 
 
+# (liga, tipo) cuyo p cambio de metodo: el historial en vivo se cuenta desde esa fecha (lo anterior es del metodo viejo).
+#   NFL Total (20-dic-2026): p_over anclado al mercado (nucleo/total_anclado.py); el viejo prometio 59 % y acerto 47 % en 160.
+RECALIBRADO_DESDE = {("nfl", "Total"): "2026-12-20"}
+
+
 def descalibrados():
     """(liga, 'Ganador'|'Total') donde el historial en vivo promete mucho mas de lo que acierta: n >= 30,
     p media - acierto >= 10 pp y z >= 2 (binomial). Ahi el modelo no se apuesta hasta que se corrija.
@@ -204,6 +209,9 @@ def descalibrados():
             try:
                 p, y = float(r["p_modelo"]), int(float(r["acierto"]))
             except (TypeError, ValueError):
+                continue
+            desde = RECALIBRADO_DESDE.get((r.get("liga"), tipo))
+            if desde and (r.get("registrado") or "")[:10] < desde:
                 continue
             a = acc.setdefault((r.get("liga"), tipo), [0, 0.0, 0.0, 0.0])
             a[0] += 1; a[1] += p; a[2] += y; a[3] += p * (1 - p)
