@@ -1043,6 +1043,19 @@ def _pred_base(g, c, fecha, eventos=None):
                     100 * capa_espn["p_espn"], capa_espn["ajuste_pp"])
         if capa_pts is not None:
             m["capa_ausencias_puntos"] = capa_pts
+        if g.get("liga") == "nfl" and tot_m is not None:
+            # total anclado al mercado (20-dic-2026, utilidades/minar_totales_anclado.py): el p_over propio prometia 59 % y
+            # acertaba 47 % en vivo; ahora p_over = linea sin vig + rasgos de partido (viento, techado, estelar, spread <= 3...).
+            # El total esperado del modelo se sigue mostrando (m["total"]); p_over_modelo guarda el p anterior.
+            try:
+                from nucleo import total_anclado as _TA
+                ta = _TA.aplicar_nfl(g, g.get("cuotas") or {}, tot_m)
+                if ta:
+                    m["p_over_modelo"] = m.get("p_over")
+                    m["p_over"] = ta["p_over"]
+                    m["total_anclado"] = ta
+            except Exception as _e:
+                m["total_anclado"] = {"aplicado": False, "motivo": "error: %s" % str(_e)[:120]}
         if capas:
             m["capas_medidas"] = capas
             if capas.get("aplicado") and g.get("liga") == "nfl":
