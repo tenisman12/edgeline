@@ -1,12 +1,18 @@
 {
- "generado": "2026-12-22T04:08:14",
- "escrito": "2026-12-22T04:09:39Z",
+ "generado": "2026-12-22T11:57:23",
+ "escrito": "2026-12-22T11:59:37Z",
  "fechas": [
-  "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "tz": "America/Mexico_City",
  "ligas": {
+  "del": {
+   "partidos": 7,
+   "con_modelo": 7,
+   "kb": 156,
+   "archivo": "del.json"
+  },
   "lidom": {
    "partidos": 3,
    "con_modelo": 3,
@@ -14,9 +20,9 @@
    "archivo": "lidom.json"
   },
   "lmp": {
-   "partidos": 5,
-   "con_modelo": 5,
-   "kb": 209,
+   "partidos": 10,
+   "con_modelo": 10,
+   "kb": 403,
    "archivo": "lmp.json"
   },
   "lvbp": {
@@ -26,27 +32,39 @@
    "archivo": "lvbp.json"
   },
   "nba": {
-   "partidos": 3,
-   "con_modelo": 3,
-   "kb": 109,
-   "archivo": "nba.json"
+   "partidos": 18,
+   "con_modelo": 18,
+   "kb": 678,
+   "archivo": "nba.json",
+   "por_dia": {
+    "2026-12-22": {
+     "archivo": "nba_2026-12-22.json",
+     "partidos": 3,
+     "kb": 122
+    },
+    "2026-12-23": {
+     "archivo": "nba_2026-12-23.json",
+     "partidos": 15,
+     "kb": 556
+    }
+   }
   },
   "ncaafb": {
-   "partidos": 3,
-   "con_modelo": 3,
-   "kb": 89,
+   "partidos": 7,
+   "con_modelo": 7,
+   "kb": 205,
    "archivo": "ncaafb.json"
   },
   "ncaamb": {
-   "partidos": 8,
-   "con_modelo": 8,
-   "kb": 299,
+   "partidos": 10,
+   "con_modelo": 10,
+   "kb": 372,
    "archivo": "ncaamb.json"
   },
   "nhl": {
    "partidos": 11,
    "con_modelo": 11,
-   "kb": 417,
+   "kb": 418,
    "archivo": "nhl.json"
   },
   "abl": {
@@ -78,12 +96,6 @@
    "con_modelo": 0,
    "kb": 0,
    "archivo": "champions.json"
-  },
-  "del": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "del.json"
   },
   "kbo": {
    "partidos": 0,
