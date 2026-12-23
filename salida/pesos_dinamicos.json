@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T19:41:14Z",
+ "generado": "2026-12-23T00:47:09Z",
  "n0": 300,
  "como_leer": "w_vivo = peso del modelo que mejor predice en vivo (0 = solo Pinnacle, 1 = solo modelo); el peso que se usa = (n * w_vivo + n0 * previo) / (n + n0). z = mejora de log loss de w_vivo contra Pinnacle solo.",
  "pesos": {
@@ -243,17 +243,17 @@
   },
   "lmp|Ganador": {
    "w_vivo": 1.0,
-   "n": 133,
-   "mejora_milesimas": 6.383,
-   "z": 0.66,
+   "n": 123,
+   "mejora_milesimas": 9.105,
+   "z": 0.92,
    "mitades": [
-    10.562,
-    2.266
+    12.471,
+    5.793
    ],
-   "brier_pinnacle": 0.2396,
-   "brier_modelo": 0.2366,
+   "brier_pinnacle": 0.2368,
+   "brier_modelo": 0.2325,
    "previo": 0.25,
-   "w_usado": 0.48
+   "w_usado": 0.468
   },
   "mls|Ganador": {
    "w_vivo": 0.6,
@@ -465,20 +465,6 @@
    "previo": 0.25,
    "w_usado": 0.208
   },
-  "lmp|Spread": {
-   "w_vivo": 1.0,
-   "n": 59,
-   "mejora_milesimas": 98.225,
-   "z": 2.16,
-   "mitades": [
-    138.827,
-    58.976
-   ],
-   "brier_pinnacle": 0.2758,
-   "brier_modelo": 0.2278,
-   "previo": 0.25,
-   "w_usado": 0.373
-  },
   "ligamx|Total": {
    "w_vivo": 0.0,
    "n": 57,
@@ -492,6 +478,20 @@
    "brier_modelo": 0.2585,
    "previo": 0.25,
    "w_usado": 0.21
+  },
+  "lmp|Spread": {
+   "w_vivo": 1.0,
+   "n": 55,
+   "mejora_milesimas": 91.311,
+   "z": 1.93,
+   "mitades": [
+    135.21,
+    48.98
+   ],
+   "brier_pinnacle": 0.2743,
+   "brier_modelo": 0.2297,
+   "previo": 0.25,
+   "w_usado": 0.366
   },
   "nfl|Spread": {
    "w_vivo": 0.0,
