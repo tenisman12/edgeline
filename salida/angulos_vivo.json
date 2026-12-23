@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-23T00:45:21",
- "partidos_base": 4379,
+ "generado": "2026-12-23T07:32:38",
+ "partidos_base": 4402,
  "protocolo": "n >= 300, z >= 2.0 en la direccion registrada, las dos mitades del mismo lado",
  "angulos": {
   "FUTBOL|L3": {
@@ -41,12 +41,12 @@
    "grupo": "BEISBOL",
    "codigo": "L4",
    "angulo": "conversion neta (PDO, BABIP, triples, perdidas)",
-   "n": 662,
-   "efecto_pp": 1.75,
-   "z": 0.92,
+   "n": 666,
+   "efecto_pp": 1.12,
+   "z": 0.59,
    "mitades_pp": [
-    0.32,
-    3.18
+    0.54,
+    1.69
    ],
    "signo_esperado": -1,
    "veredicto": "no pasa",
@@ -58,12 +58,12 @@
    "grupo": "BEISBOL",
    "codigo": "R1",
    "angulo": "ventaja de ponches (pitcheo - bateo)",
-   "n": 638,
-   "efecto_pp": -0.38,
-   "z": -0.19,
+   "n": 642,
+   "efecto_pp": -0.11,
+   "z": -0.06,
    "mitades_pp": [
-    -6.19,
-    5.44
+    -5.9,
+    5.67
    ],
    "signo_esperado": 1,
    "veredicto": "no pasa",
@@ -75,12 +75,12 @@
    "grupo": "BEISBOL",
    "codigo": "Q1",
    "angulo": "revancha (perdio el ultimo cruce)",
-   "n": 634,
-   "efecto_pp": -3.93,
-   "z": -2.01,
+   "n": 638,
+   "efecto_pp": -2.9,
+   "z": -1.49,
    "mitades_pp": [
-    -5.02,
-    -2.83
+    -5.17,
+    -0.64
    ],
    "signo_esperado": 1,
    "veredicto": "no pasa",
@@ -92,12 +92,12 @@
    "grupo": "BEISBOL",
    "codigo": "S12",
    "angulo": "racha en dosis (el mas caliente)",
-   "n": 629,
-   "efecto_pp": 3.85,
-   "z": 1.96,
+   "n": 633,
+   "efecto_pp": 3.25,
+   "z": 1.66,
    "mitades_pp": [
-    1.77,
-    5.91
+    1.36,
+    5.12
    ],
    "signo_esperado": -1,
    "veredicto": "no pasa",
@@ -109,12 +109,12 @@
    "grupo": "BEISBOL",
    "codigo": "S16",
    "angulo": "supera al modelo en sus ultimos 10",
-   "n": 592,
-   "efecto_pp": 2.73,
-   "z": 1.35,
+   "n": 596,
+   "efecto_pp": 2.57,
+   "z": 1.28,
    "mitades_pp": [
-    4.74,
-    0.73
+    4.93,
+    0.21
    ],
    "signo_esperado": 1,
    "veredicto": "no pasa",
@@ -143,12 +143,12 @@
    "grupo": "BEISBOL",
    "codigo": "L1",
    "angulo": "Pitagoras (record arriba de su diferencial)",
-   "n": 546,
-   "efecto_pp": -6.42,
-   "z": -3.07,
+   "n": 550,
+   "efecto_pp": -5.81,
+   "z": -2.79,
    "mitades_pp": [
-    -7.09,
-    -5.74
+    -6.63,
+    -4.99
    ],
    "signo_esperado": -1,
    "veredicto": "pasa",
@@ -160,17 +160,51 @@
    "grupo": "BEISBOL",
    "codigo": "S11",
    "angulo": "perdio su ultimo juego",
-   "n": 529,
-   "efecto_pp": -2.56,
-   "z": -1.19,
+   "n": 532,
+   "efecto_pp": -1.76,
+   "z": -0.82,
    "mitades_pp": [
-    0.31,
-    -5.41
+    0.05,
+    -3.56
    ],
    "signo_esperado": 1,
    "veredicto": "no pasa",
    "medido_historico_pp": 0.5,
    "desde": "2026-10-14",
+   "hasta": "2026-12-22"
+  },
+  "NHL|L3": {
+   "grupo": "NHL",
+   "codigo": "L3",
+   "angulo": "dominio de tiros o yardas",
+   "n": 513,
+   "efecto_pp": 6.51,
+   "z": 3.06,
+   "mitades_pp": [
+    6.13,
+    6.89
+   ],
+   "signo_esperado": 1,
+   "veredicto": "pasa",
+   "medido_historico_pp": -0.49,
+   "desde": "2026-10-11",
+   "hasta": "2026-12-22"
+  },
+  "NHL|L4": {
+   "grupo": "NHL",
+   "codigo": "L4",
+   "angulo": "conversion neta (PDO, BABIP, triples, perdidas)",
+   "n": 513,
+   "efecto_pp": -1.45,
+   "z": -0.68,
+   "mitades_pp": [
+    -3.51,
+    0.59
+   ],
+   "signo_esperado": -1,
+   "veredicto": "no pasa",
+   "medido_historico_pp": -0.54,
+   "desde": "2026-10-11",
    "hasta": "2026-12-22"
   },
   "FUTBOL|S12": {
@@ -194,12 +228,12 @@
    "grupo": "BEISBOL",
    "codigo": "L2",
    "angulo": "record en juegos cerrados",
-   "n": 503,
-   "efecto_pp": -1.52,
-   "z": -0.69,
+   "n": 507,
+   "efecto_pp": -0.74,
+   "z": -0.34,
    "mitades_pp": [
-    -2.05,
-    -0.99
+    -2.02,
+    0.54
    ],
    "signo_esperado": -1,
    "veredicto": "no pasa",
@@ -224,107 +258,73 @@
    "desde": "2026-10-10",
    "hasta": "2026-12-21"
   },
-  "NHL|L3": {
-   "grupo": "NHL",
-   "codigo": "L3",
-   "angulo": "dominio de tiros o yardas",
-   "n": 502,
-   "efecto_pp": 6.64,
-   "z": 3.09,
-   "mitades_pp": [
-    6.89,
-    6.4
-   ],
-   "signo_esperado": 1,
-   "veredicto": "pasa",
-   "medido_historico_pp": -0.49,
-   "desde": "2026-10-11",
-   "hasta": "2026-12-21"
-  },
-  "NHL|L4": {
-   "grupo": "NHL",
-   "codigo": "L4",
-   "angulo": "conversion neta (PDO, BABIP, triples, perdidas)",
-   "n": 502,
-   "efecto_pp": -1.79,
-   "z": -0.82,
-   "mitades_pp": [
-    -3.7,
-    0.13
-   ],
-   "signo_esperado": -1,
-   "veredicto": "no pasa",
-   "medido_historico_pp": -0.54,
-   "desde": "2026-10-11",
-   "hasta": "2026-12-21"
-  },
   "NHL|S16": {
    "grupo": "NHL",
    "codigo": "S16",
    "angulo": "supera al modelo en sus ultimos 10",
-   "n": 468,
-   "efecto_pp": -0.72,
-   "z": -0.32,
+   "n": 479,
+   "efecto_pp": -0.24,
+   "z": -0.11,
    "mitades_pp": [
-    -1.99,
-    0.55
+    -2.11,
+    1.62
    ],
    "signo_esperado": 1,
    "veredicto": "no pasa",
    "medido_historico_pp": -1.27,
    "desde": "2026-10-15",
-   "hasta": "2026-12-21"
-  },
-  "NCAAFB|L1": {
-   "grupo": "NCAAFB",
-   "codigo": "L1",
-   "angulo": "Pitagoras (record arriba de su diferencial)",
-   "n": 465,
-   "efecto_pp": 0.87,
-   "z": 0.42,
-   "mitades_pp": [
-    0.18,
-    1.55
-   ],
-   "signo_esperado": -1,
-   "veredicto": "no pasa",
-   "medido_historico_pp": -2.69,
-   "desde": "2026-10-10",
-   "hasta": "2026-12-19"
-  },
-  "NCAAFB|L3": {
-   "grupo": "NCAAFB",
-   "codigo": "L3",
-   "angulo": "dominio de tiros o yardas",
-   "n": 465,
-   "efecto_pp": 0.28,
-   "z": 0.13,
-   "mitades_pp": [
-    -0.82,
-    1.36
-   ],
-   "signo_esperado": 1,
-   "veredicto": "no pasa",
-   "medido_historico_pp": 3.13,
-   "desde": "2026-10-10",
-   "hasta": "2026-12-19"
+   "hasta": "2026-12-22"
   },
   "NHL|H18": {
    "grupo": "NHL",
    "codigo": "H18",
    "angulo": "partido anterior fisico (castigos)",
-   "n": 456,
-   "efecto_pp": 2.83,
-   "z": 1.24,
+   "n": 466,
+   "efecto_pp": 2.31,
+   "z": 1.02,
    "mitades_pp": [
-    3.96,
-    1.7
+    3.55,
+    1.07
    ],
    "signo_esperado": 1,
    "veredicto": "no pasa",
    "medido_historico_pp": 0.13,
    "desde": "2026-10-09",
-   "hasta": "2026-12-21"
+   "hasta": "2026-12-22"
+  },
+  "NCAAFB|L1": {
+   "grupo": "NCAAFB",
+   "codigo": "L1",
+   "angulo": "Pitagoras (record arriba de su diferencial)",
+   "n": 466,
+   "efecto_pp": 0.8,
+   "z": 0.39,
+   "mitades_pp": [
+    -0.08,
+    1.68
+   ],
+   "signo_esperado": -1,
+   "veredicto": "no pasa",
+   "medido_historico_pp": -2.69,
+   "desde": "2026-10-10",
+   "hasta": "2026-12-22"
+  },
+  "NCAAFB|L3": {
+   "grupo": "NCAAFB",
+   "codigo": "L3",
+   "angulo": "dominio de tiros o yardas",
+   "n": 466,
+   "efecto_pp": 0.35,
+   "z": 0.17,
+   "mitades_pp": [
+    -0.54,
+    1.24
+   ],
+   "signo_esperado": 1,
+   "veredicto": "no pasa",
+   "medido_historico_pp": 3.13,
+   "desde": "2026-10-10",
+   "hasta": "2026-12-22"
   },
   "7 ligas|F1": {
    "grupo": "7 ligas",
@@ -347,29 +347,63 @@
    "grupo": "NCAAFB",
    "codigo": "L4",
    "angulo": "conversion neta (PDO, BABIP, triples, perdidas)",
-   "n": 440,
-   "efecto_pp": -3.09,
-   "z": -1.46,
+   "n": 441,
+   "efecto_pp": -3.01,
+   "z": -1.43,
    "mitades_pp": [
     -7.82,
-    1.65
+    1.78
    ],
    "signo_esperado": -1,
    "veredicto": "no pasa",
    "medido_historico_pp": -0.51,
    "desde": "2026-10-10",
-   "hasta": "2026-12-19"
+   "hasta": "2026-12-22"
+  },
+  "NHL|L1": {
+   "grupo": "NHL",
+   "codigo": "L1",
+   "angulo": "Pitagoras (record arriba de su diferencial)",
+   "n": 430,
+   "efecto_pp": -2.38,
+   "z": -1.02,
+   "mitades_pp": [
+    -3.68,
+    -1.07
+   ],
+   "signo_esperado": -1,
+   "veredicto": "no pasa",
+   "medido_historico_pp": 1.46,
+   "desde": "2026-10-20",
+   "hasta": "2026-12-22"
+  },
+  "NHL|S12": {
+   "grupo": "NHL",
+   "codigo": "S12",
+   "angulo": "racha en dosis (el mas caliente)",
+   "n": 427,
+   "efecto_pp": 1.56,
+   "z": 0.66,
+   "mitades_pp": [
+    -1.9,
+    5.0
+   ],
+   "signo_esperado": -1,
+   "veredicto": "no pasa",
+   "medido_historico_pp": -0.51,
+   "desde": "2026-10-14",
+   "hasta": "2026-12-22"
   },
   "TODAS|B10": {
    "grupo": "TODAS",
    "codigo": "B10",
    "angulo": "primer juego de serie",
-   "n": 419,
-   "efecto_pp": 1.4,
-   "z": 0.58,
+   "n": 423,
+   "efecto_pp": 1.09,
+   "z": 0.46,
    "mitades_pp": [
-    -0.23,
-    3.03
+    -0.98,
+    3.16
    ],
    "signo_esperado": 1,
    "veredicto": "no pasa",
@@ -377,33 +411,16 @@
    "desde": "2026-10-09",
    "hasta": "2026-12-22"
   },
-  "NHL|L1": {
-   "grupo": "NHL",
-   "codigo": "L1",
-   "angulo": "Pitagoras (record arriba de su diferencial)",
-   "n": 419,
-   "efecto_pp": -2.28,
-   "z": -0.96,
-   "mitades_pp": [
-    -2.91,
-    -1.65
-   ],
-   "signo_esperado": -1,
-   "veredicto": "no pasa",
-   "medido_historico_pp": 1.46,
-   "desde": "2026-10-20",
-   "hasta": "2026-12-21"
-  },
   "TODAS|B13": {
    "grupo": "TODAS",
    "codigo": "B13",
    "angulo": "gira del visitante (2+ seguidos de visita)",
-   "n": 417,
-   "efecto_pp": 0.19,
-   "z": 0.08,
+   "n": 420,
+   "efecto_pp": 0.52,
+   "z": 0.21,
    "mitades_pp": [
-    -0.91,
-    1.27
+    -1.16,
+    2.2
    ],
    "signo_esperado": 1,
    "veredicto": "no pasa",
@@ -411,72 +428,72 @@
    "desde": "2026-10-09",
    "hasta": "2026-12-22"
   },
-  "NHL|S12": {
-   "grupo": "NHL",
-   "codigo": "S12",
-   "angulo": "racha en dosis (el mas caliente)",
-   "n": 416,
-   "efecto_pp": 1.3,
-   "z": 0.55,
-   "mitades_pp": [
-    -1.14,
-    3.74
-   ],
-   "signo_esperado": -1,
-   "veredicto": "no pasa",
-   "medido_historico_pp": -0.51,
-   "desde": "2026-10-14",
-   "hasta": "2026-12-21"
-  },
   "NHL|L2": {
    "grupo": "NHL",
    "codigo": "L2",
    "angulo": "record en juegos cerrados",
-   "n": 405,
-   "efecto_pp": 0.54,
-   "z": 0.22,
+   "n": 416,
+   "efecto_pp": 0.82,
+   "z": 0.34,
    "mitades_pp": [
-    -1.17,
-    2.24
+    -1.62,
+    3.25
    ],
    "signo_esperado": -1,
    "veredicto": "no pasa",
    "medido_historico_pp": 1.67,
    "desde": "2026-10-20",
-   "hasta": "2026-12-21"
+   "hasta": "2026-12-22"
   },
   "NCAAFB|L2": {
    "grupo": "NCAAFB",
    "codigo": "L2",
    "angulo": "record en juegos cerrados",
-   "n": 394,
-   "efecto_pp": 1.49,
-   "z": 0.67,
+   "n": 395,
+   "efecto_pp": 1.4,
+   "z": 0.63,
    "mitades_pp": [
-    0.59,
-    2.38
+    0.58,
+    2.22
    ],
    "signo_esperado": -1,
    "veredicto": "no pasa",
    "medido_historico_pp": -0.8,
    "desde": "2026-10-10",
-   "hasta": "2026-12-19"
+   "hasta": "2026-12-22"
   },
   "NCAAFB|S12": {
    "grupo": "NCAAFB",
    "codigo": "S12",
    "angulo": "racha en dosis (el mas caliente)",
-   "n": 392,
-   "efecto_pp": -2.87,
-   "z": -1.27,
+   "n": 393,
+   "efecto_pp": -2.76,
+   "z": -1.23,
    "mitades_pp": [
-    -6.23,
-    0.49
+    -6.21,
+    0.67
    ],
    "signo_esperado": -1,
    "veredicto": "no pasa",
    "medido_historico_pp": 2.01,
    "desde": "2026-10-14",
+   "hasta": "2026-12-22"
+  },
+  "NHL|H13": {
+   "grupo": "NHL",
+   "codigo": "H13",
+   "angulo": "gira del visitante (2+ seguidos de visita)",
+   "n": 311,
+   "efecto_pp": 1.09,
+   "z": 0.4,
+   "mitades_pp": [
+    2.05,
+    0.14
+   ],
+   "signo_esperado": 1,
+   "veredicto": "no pasa",
+   "medido_historico_pp": 1.19,
+   "desde": "2026-10-09",
    "hasta": "2026-12-22"
   },
   "AHL|Q1": {
@@ -496,38 +513,38 @@
    "desde": "2026-10-10",
    "hasta": "2026-12-21"
   },
-  "NHL|H13": {
-   "grupo": "NHL",
-   "codigo": "H13",
-   "angulo": "gira del visitante (2+ seguidos de visita)",
-   "n": 306,
-   "efecto_pp": 1.39,
-   "z": 0.5,
-   "mitades_pp": [
-    2.11,
-    0.66
-   ],
-   "signo_esperado": 1,
-   "veredicto": "no pasa",
-   "medido_historico_pp": 1.19,
-   "desde": "2026-10-09",
-   "hasta": "2026-12-21"
-  },
   "NCAAMB|S12": {
    "grupo": "NCAAMB",
    "codigo": "S12",
    "angulo": "racha en dosis (el mas caliente)",
-   "n": 297,
-   "efecto_pp": 2.43,
-   "z": 1.3,
+   "n": 303,
+   "efecto_pp": 2.41,
+   "z": 1.32,
    "mitades_pp": [
-    2.92,
-    1.95
+    2.76,
+    2.07
    ],
    "signo_esperado": -1,
-   "veredicto": "muestra insuficiente",
+   "veredicto": "no pasa",
    "medido_historico_pp": 0.65,
    "desde": "2026-11-04",
+   "hasta": "2026-12-22"
+  },
+  "NHL|H7": {
+   "grupo": "NHL",
+   "codigo": "H7",
+   "angulo": "carga de 7 dias",
+   "n": 289,
+   "efecto_pp": 0.26,
+   "z": 0.09,
+   "mitades_pp": [
+    -7.35,
+    7.81
+   ],
+   "signo_esperado": 1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 3.34,
+   "desde": "2026-10-09",
    "hasta": "2026-12-22"
   },
   "FUTBOL|S11": {
@@ -547,23 +564,6 @@
    "desde": "2026-10-14",
    "hasta": "2026-12-20"
   },
-  "NHL|H7": {
-   "grupo": "NHL",
-   "codigo": "H7",
-   "angulo": "carga de 7 dias",
-   "n": 285,
-   "efecto_pp": 0.61,
-   "z": 0.21,
-   "mitades_pp": [
-    -7.41,
-    8.57
-   ],
-   "signo_esperado": 1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 3.34,
-   "desde": "2026-10-09",
-   "hasta": "2026-12-21"
-  },
   "AHL|H13": {
    "grupo": "AHL",
    "codigo": "H13",
@@ -580,6 +580,23 @@
    "medido_historico_pp": 0.31,
    "desde": "2026-10-10",
    "hasta": "2026-12-21"
+  },
+  "NHL|S11": {
+   "grupo": "NHL",
+   "codigo": "S11",
+   "angulo": "perdio su ultimo juego",
+   "n": 269,
+   "efecto_pp": -3.1,
+   "z": -1.05,
+   "mitades_pp": [
+    -1.83,
+    -4.36
+   ],
+   "signo_esperado": 1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 0.33,
+   "desde": "2026-10-14",
+   "hasta": "2026-12-22"
   },
   "AHL|H7": {
    "grupo": "AHL",
@@ -598,33 +615,16 @@
    "desde": "2026-10-10",
    "hasta": "2026-12-21"
   },
-  "NHL|S11": {
-   "grupo": "NHL",
-   "codigo": "S11",
-   "angulo": "perdio su ultimo juego",
-   "n": 262,
-   "efecto_pp": -2.67,
-   "z": -0.9,
-   "mitades_pp": [
-    -2.17,
-    -3.17
-   ],
-   "signo_esperado": 1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 0.33,
-   "desde": "2026-10-14",
-   "hasta": "2026-12-21"
-  },
   "NCAAMB|K3": {
    "grupo": "NCAAMB",
    "codigo": "K3",
    "angulo": "diferencia de descanso",
-   "n": 250,
+   "n": 255,
    "efecto_pp": -1.14,
-   "z": -0.59,
+   "z": -0.6,
    "mitades_pp": [
-    -5.65,
-    3.36
+    -5.36,
+    3.04
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -654,11 +654,11 @@
    "codigo": "R2",
    "angulo": "bullpen cargado (entradas de relevo en 3 dias)",
    "n": 238,
-   "efecto_pp": -1.27,
-   "z": -0.4,
+   "efecto_pp": -2.07,
+   "z": -0.65,
    "mitades_pp": [
-    -1.6,
-    -0.93
+    -1.5,
+    -2.64
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
@@ -670,12 +670,12 @@
    "grupo": "NCAAFB",
    "codigo": "S11",
    "angulo": "perdio su ultimo juego",
-   "n": 222,
-   "efecto_pp": 1.99,
-   "z": 0.68,
+   "n": 223,
+   "efecto_pp": 1.81,
+   "z": 0.62,
    "mitades_pp": [
-    8.42,
-    -4.44
+    8.4,
+    -4.73
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -704,18 +704,18 @@
    "grupo": "NHL",
    "codigo": "Q1",
    "angulo": "revancha (perdio el ultimo cruce)",
-   "n": 197,
-   "efecto_pp": 3.33,
-   "z": 0.97,
+   "n": 204,
+   "efecto_pp": 3.49,
+   "z": 1.03,
    "mitades_pp": [
-    4.5,
-    2.17
+    4.27,
+    2.7
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
    "medido_historico_pp": 0.34,
    "desde": "2026-10-11",
-   "hasta": "2026-12-21"
+   "hasta": "2026-12-22"
   },
   "NBA|L1": {
    "grupo": "NBA",
@@ -768,6 +768,23 @@
    "desde": "2026-11-23",
    "hasta": "2026-12-21"
   },
+  "NHL|H17": {
+   "grupo": "NHL",
+   "codigo": "H17",
+   "angulo": "tras prorroga o shootout",
+   "n": 175,
+   "efecto_pp": -1.47,
+   "z": -0.4,
+   "mitades_pp": [
+    -0.89,
+    -2.04
+   ],
+   "signo_esperado": 1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 1.22,
+   "desde": "2026-10-10",
+   "hasta": "2026-12-22"
+  },
   "FUTBOL|S13": {
    "grupo": "FUTBOL",
    "codigo": "S13",
@@ -790,11 +807,11 @@
    "codigo": "S15",
    "angulo": "persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir",
    "n": 171,
-   "efecto_pp": -1.33,
-   "z": -0.35,
+   "efecto_pp": 0.5,
+   "z": 0.13,
    "mitades_pp": [
-    -9.69,
-    6.94
+    -10.3,
+    11.17
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
@@ -819,33 +836,16 @@
    "desde": "2026-11-23",
    "hasta": "2026-12-21"
   },
-  "NHL|H17": {
-   "grupo": "NHL",
-   "codigo": "H17",
-   "angulo": "tras prorroga o shootout",
-   "n": 170,
-   "efecto_pp": -1.8,
-   "z": -0.48,
-   "mitades_pp": [
-    0.17,
-    -3.78
-   ],
-   "signo_esperado": 1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 1.22,
-   "desde": "2026-10-10",
-   "hasta": "2026-12-21"
-  },
   "TODAS|B11": {
    "grupo": "TODAS",
    "codigo": "B11",
    "angulo": "ultimo juego de serie (getaway)",
    "n": 169,
-   "efecto_pp": -1.08,
-   "z": -0.28,
+   "efecto_pp": -1.18,
+   "z": -0.31,
    "mitades_pp": [
-    -3.13,
-    0.95
+    -3.85,
+    1.45
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -857,46 +857,29 @@
    "grupo": "NHL",
    "codigo": "S13",
    "angulo": "perdio cerrado su ultimo juego",
-   "n": 164,
-   "efecto_pp": -0.69,
-   "z": -0.18,
+   "n": 167,
+   "efecto_pp": -1.01,
+   "z": -0.27,
    "mitades_pp": [
-    0.89,
-    -2.28
+    1.48,
+    -3.47
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
    "medido_historico_pp": 0.8,
    "desde": "2026-10-14",
-   "hasta": "2026-12-21"
-  },
-  "BEISBOL|S13": {
-   "grupo": "BEISBOL",
-   "codigo": "S13",
-   "angulo": "perdio cerrado su ultimo juego",
-   "n": 163,
-   "efecto_pp": -7.05,
-   "z": -1.86,
-   "mitades_pp": [
-    1.23,
-    -15.23
-   ],
-   "signo_esperado": 1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": -0.15,
-   "desde": "2026-10-16",
    "hasta": "2026-12-22"
   },
   "NCAAMB|S11": {
    "grupo": "NCAAMB",
    "codigo": "S11",
    "angulo": "perdio su ultimo juego",
-   "n": 162,
-   "efecto_pp": -4.2,
-   "z": -1.78,
+   "n": 166,
+   "efecto_pp": -4.1,
+   "z": -1.79,
    "mitades_pp": [
-    -4.34,
-    -4.06
+    -5.22,
+    -2.97
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -904,16 +887,50 @@
    "desde": "2026-11-04",
    "hasta": "2026-12-22"
   },
+  "NHL|H4": {
+   "grupo": "NHL",
+   "codigo": "H4",
+   "angulo": "un dia de diferencia de descanso",
+   "n": 164,
+   "efecto_pp": 5.37,
+   "z": 1.41,
+   "mitades_pp": [
+    -0.09,
+    10.84
+   ],
+   "signo_esperado": 1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 2.85,
+   "desde": "2026-10-09",
+   "hasta": "2026-12-22"
+  },
+  "BEISBOL|S13": {
+   "grupo": "BEISBOL",
+   "codigo": "S13",
+   "angulo": "perdio cerrado su ultimo juego",
+   "n": 164,
+   "efecto_pp": -6.54,
+   "z": -1.74,
+   "mitades_pp": [
+    0.79,
+    -13.87
+   ],
+   "signo_esperado": 1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": -0.15,
+   "desde": "2026-10-16",
+   "hasta": "2026-12-22"
+  },
   "NCAAMB|S1": {
    "grupo": "NCAAMB",
    "codigo": "S1",
    "angulo": "tras ganar por mucho",
-   "n": 160,
-   "efecto_pp": 3.02,
+   "n": 163,
+   "efecto_pp": 2.98,
    "z": 1.17,
    "mitades_pp": [
-    2.75,
-    3.29
+    2.63,
+    3.32
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
@@ -937,6 +954,23 @@
    "medido_historico_pp": -0.83,
    "desde": "2026-11-23",
    "hasta": "2026-12-21"
+  },
+  "TODAS|B5": {
+   "grupo": "TODAS",
+   "codigo": "B5",
+   "angulo": "dias seguidos jugando",
+   "n": 159,
+   "efecto_pp": -2.04,
+   "z": -0.52,
+   "mitades_pp": [
+    -3.45,
+    -0.66
+   ],
+   "signo_esperado": 1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 0.09,
+   "desde": "2026-10-10",
+   "hasta": "2026-12-22"
   },
   "NFL|L1": {
    "grupo": "NFL",
@@ -972,38 +1006,38 @@
    "desde": "2026-10-11",
    "hasta": "2026-12-21"
   },
-  "NHL|H4": {
-   "grupo": "NHL",
-   "codigo": "H4",
-   "angulo": "un dia de diferencia de descanso",
-   "n": 158,
-   "efecto_pp": 5.67,
-   "z": 1.46,
+  "NCAAMB|K8a": {
+   "grupo": "NCAAMB",
+   "codigo": "K8a",
+   "angulo": "gira del visitante (2+ seguidos de visita)",
+   "n": 157,
+   "efecto_pp": -0.11,
+   "z": -0.05,
    "mitades_pp": [
-    0.78,
-    10.55
+    -1.34,
+    1.1
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 2.85,
-   "desde": "2026-10-09",
-   "hasta": "2026-12-21"
+   "medido_historico_pp": -1.53,
+   "desde": "2026-11-04",
+   "hasta": "2026-12-22"
   },
-  "TODAS|B5": {
-   "grupo": "TODAS",
-   "codigo": "B5",
-   "angulo": "dias seguidos jugando",
-   "n": 158,
-   "efecto_pp": -1.6,
-   "z": -0.41,
+  "BEISBOL|R4": {
+   "grupo": "BEISBOL",
+   "codigo": "R4",
+   "angulo": "contra el abridor suertudo (su FIP 1.5+ peor que su ERA)",
+   "n": 156,
+   "efecto_pp": 1.24,
+   "z": 0.31,
    "mitades_pp": [
-    -3.36,
-    0.16
+    5.27,
+    -2.78
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 0.09,
-   "desde": "2026-10-10",
+   "medido_historico_pp": 1.01,
+   "desde": "2026-10-29",
    "hasta": "2026-12-22"
   },
   "NFL|L4": {
@@ -1023,50 +1057,16 @@
    "desde": "2026-10-11",
    "hasta": "2026-12-21"
   },
-  "BEISBOL|R4": {
-   "grupo": "BEISBOL",
-   "codigo": "R4",
-   "angulo": "contra el abridor suertudo (su FIP 1.5+ peor que su ERA)",
-   "n": 155,
-   "efecto_pp": 0.99,
-   "z": 0.25,
-   "mitades_pp": [
-    4.79,
-    -2.75
-   ],
-   "signo_esperado": 1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 1.01,
-   "desde": "2026-10-29",
-   "hasta": "2026-12-22"
-  },
-  "NCAAMB|K8a": {
-   "grupo": "NCAAMB",
-   "codigo": "K8a",
-   "angulo": "gira del visitante (2+ seguidos de visita)",
-   "n": 155,
-   "efecto_pp": -0.1,
-   "z": -0.04,
-   "mitades_pp": [
-    -0.83,
-    0.63
-   ],
-   "signo_esperado": 1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": -1.53,
-   "desde": "2026-11-04",
-   "hasta": "2026-12-22"
-  },
   "NCAAFB|S16": {
    "grupo": "NCAAFB",
    "codigo": "S16",
    "angulo": "supera al modelo en sus ultimos 10",
-   "n": 152,
-   "efecto_pp": 2.33,
-   "z": 0.67,
+   "n": 154,
+   "efecto_pp": 2.73,
+   "z": 0.8,
    "mitades_pp": [
-    0.62,
-    4.04
+    1.75,
+    3.71
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -1078,18 +1078,18 @@
    "grupo": "NCAAFB",
    "codigo": "S1",
    "angulo": "tras ganar por mucho",
-   "n": 142,
-   "efecto_pp": -2.65,
-   "z": -0.73,
+   "n": 143,
+   "efecto_pp": -2.41,
+   "z": -0.67,
    "mitades_pp": [
-    -4.92,
-    -0.39
+    -4.89,
+    0.04
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
    "medido_historico_pp": 3.41,
    "desde": "2026-10-10",
-   "hasta": "2026-12-18"
+   "hasta": "2026-12-22"
   },
   "NFL|L2": {
    "grupo": "NFL",
@@ -1129,12 +1129,12 @@
    "grupo": "LMP",
    "codigo": "M7",
    "angulo": "FAV CORTO: favorito de -143 o mas corto",
-   "n": 138,
-   "efecto_pp": -2.33,
-   "z": -0.56,
+   "n": 139,
+   "efecto_pp": -1.2,
+   "z": -0.29,
    "mitades_pp": [
-    -6.11,
-    1.46
+    -6.84,
+    4.36
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
@@ -1142,16 +1142,33 @@
    "desde": "2026-10-28",
    "hasta": "2026-12-22"
   },
+  "NHL|H23": {
+   "grupo": "NHL",
+   "codigo": "H23",
+   "angulo": "cuarto juego en 6 noches",
+   "n": 135,
+   "efecto_pp": 8.37,
+   "z": 2.05,
+   "mitades_pp": [
+    4.91,
+    11.78
+   ],
+   "signo_esperado": 1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 2.95,
+   "desde": "2026-10-09",
+   "hasta": "2026-12-22"
+  },
   "NCAAMB|K4": {
    "grupo": "NCAAMB",
    "codigo": "K4",
    "angulo": "descanso de 4+ dias",
-   "n": 130,
-   "efecto_pp": -1.04,
-   "z": -0.45,
+   "n": 135,
+   "efecto_pp": -1.05,
+   "z": -0.47,
    "mitades_pp": [
-    -0.54,
-    -1.55
+    -1.3,
+    -0.8
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -1159,39 +1176,39 @@
    "desde": "2026-11-06",
    "hasta": "2026-12-22"
   },
-  "NHL|H23": {
-   "grupo": "NHL",
-   "codigo": "H23",
-   "angulo": "cuarto juego en 6 noches",
-   "n": 129,
-   "efecto_pp": 8.7,
-   "z": 2.09,
-   "mitades_pp": [
-    2.51,
-    14.78
-   ],
-   "signo_esperado": 1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 2.95,
-   "desde": "2026-10-09",
-   "hasta": "2026-12-21"
-  },
   "NCAAFB|N12": {
    "grupo": "NCAAFB",
    "codigo": "N12",
    "angulo": "tras perder por 20 o mas",
-   "n": 128,
-   "efecto_pp": -5.12,
-   "z": -1.33,
+   "n": 129,
+   "efecto_pp": -5.37,
+   "z": -1.4,
    "mitades_pp": [
-    -2.17,
-    -8.07
+    -2.19,
+    -8.5
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
    "medido_historico_pp": -1.07,
    "desde": "2026-10-09",
-   "hasta": "2026-12-18"
+   "hasta": "2026-12-22"
+  },
+  "NHL|H6": {
+   "grupo": "NHL",
+   "codigo": "H6",
+   "angulo": "tercer juego en 4 noches",
+   "n": 127,
+   "efecto_pp": 4.68,
+   "z": 1.1,
+   "mitades_pp": [
+    -1.77,
+    11.03
+   ],
+   "signo_esperado": 1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 2.64,
+   "desde": "2026-10-10",
+   "hasta": "2026-12-22"
   },
   "NFL|S12": {
    "grupo": "NFL",
@@ -1227,16 +1244,33 @@
    "desde": "2026-10-09",
    "hasta": "2026-11-24"
   },
+  "NCAAFB|N8": {
+   "grupo": "NCAAFB",
+   "codigo": "N8",
+   "angulo": "segundo juego seguido de visita",
+   "n": 125,
+   "efecto_pp": 1.65,
+   "z": 0.41,
+   "mitades_pp": [
+    -0.59,
+    3.87
+   ],
+   "signo_esperado": 1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 3.67,
+   "desde": "2026-10-09",
+   "hasta": "2026-12-22"
+  },
   "BEISBOL|R7": {
    "grupo": "BEISBOL",
    "codigo": "R7",
    "angulo": "underdog con mejor abridor por FIP",
    "n": 125,
-   "efecto_pp": 0.35,
-   "z": 0.08,
+   "efecto_pp": -0.57,
+   "z": -0.13,
    "mitades_pp": [
-    -10.4,
-    10.94
+    -9.71,
+    8.43
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -1249,11 +1283,11 @@
    "codigo": "R8",
    "angulo": "favorito con peor abridor por FIP",
    "n": 125,
-   "efecto_pp": -0.35,
-   "z": -0.08,
+   "efecto_pp": 0.57,
+   "z": 0.13,
    "mitades_pp": [
-    10.4,
-    -10.94
+    9.71,
+    -8.43
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
@@ -1261,33 +1295,33 @@
    "desde": "2026-11-03",
    "hasta": "2026-12-22"
   },
-  "NCAAFB|N8": {
-   "grupo": "NCAAFB",
-   "codigo": "N8",
-   "angulo": "segundo juego seguido de visita",
-   "n": 123,
-   "efecto_pp": 1.27,
-   "z": 0.31,
+  "NHL|S15": {
+   "grupo": "NHL",
+   "codigo": "S15",
+   "angulo": "persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir",
+   "n": 124,
+   "efecto_pp": 3.42,
+   "z": 0.78,
    "mitades_pp": [
-    -0.12,
-    2.63
+    7.55,
+    -0.71
    ],
-   "signo_esperado": 1,
+   "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 3.67,
-   "desde": "2026-10-09",
-   "hasta": "2026-12-21"
+   "medido_historico_pp": 2.22,
+   "desde": "2026-10-15",
+   "hasta": "2026-12-22"
   },
   "BEISBOL|R11": {
    "grupo": "BEISBOL",
    "codigo": "R11",
    "angulo": "a favor del abridor caliente (su equipo +3 o mas en sus aperturas)",
-   "n": 123,
-   "efecto_pp": 2.54,
-   "z": 0.57,
+   "n": 124,
+   "efecto_pp": 1.37,
+   "z": 0.31,
    "mitades_pp": [
-    -11.42,
-    16.27
+    -11.89,
+    14.63
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
@@ -1299,12 +1333,12 @@
    "grupo": "BEISBOL",
    "codigo": "R6",
    "angulo": "contra el abridor caliente (su equipo +3 o mas en sus aperturas)",
-   "n": 123,
-   "efecto_pp": -2.54,
-   "z": -0.57,
+   "n": 124,
+   "efecto_pp": -1.37,
+   "z": -0.31,
    "mitades_pp": [
-    11.42,
-    -16.27
+    11.89,
+    -14.63
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -1312,50 +1346,16 @@
    "desde": "2026-10-29",
    "hasta": "2026-12-22"
   },
-  "NHL|S15": {
-   "grupo": "NHL",
-   "codigo": "S15",
-   "angulo": "persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir",
-   "n": 122,
-   "efecto_pp": 4.41,
-   "z": 1.01,
-   "mitades_pp": [
-    8.66,
-    0.17
-   ],
-   "signo_esperado": -1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 2.22,
-   "desde": "2026-10-15",
-   "hasta": "2026-12-21"
-  },
-  "NHL|H6": {
-   "grupo": "NHL",
-   "codigo": "H6",
-   "angulo": "tercer juego en 4 noches",
-   "n": 120,
-   "efecto_pp": 5.4,
-   "z": 1.24,
-   "mitades_pp": [
-    -0.7,
-    11.5
-   ],
-   "signo_esperado": 1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 2.64,
-   "desde": "2026-10-10",
-   "hasta": "2026-12-21"
-  },
   "LMP|M1": {
    "grupo": "LMP",
    "codigo": "M1",
    "angulo": "REBOTE: underdog que viene de 3+ derrotas",
-   "n": 119,
-   "efecto_pp": -5.42,
-   "z": -1.22,
+   "n": 121,
+   "efecto_pp": -5.73,
+   "z": -1.31,
    "mitades_pp": [
-    6.15,
-    -16.8
+    5.62,
+    -16.89
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -1367,12 +1367,12 @@
    "grupo": "BEISBOL",
    "codigo": "S1",
    "angulo": "tras ganar por mucho",
-   "n": 117,
-   "efecto_pp": 9.96,
-   "z": 2.26,
+   "n": 119,
+   "efecto_pp": 9.53,
+   "z": 2.19,
    "mitades_pp": [
-    11.7,
-    8.25
+    10.41,
+    8.67
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
@@ -1384,12 +1384,12 @@
    "grupo": "TODAS",
    "codigo": "B21",
    "angulo": "tras perder por 7 o mas",
-   "n": 116,
-   "efecto_pp": -4.88,
-   "z": -1.1,
+   "n": 117,
+   "efecto_pp": -4.28,
+   "z": -0.97,
    "mitades_pp": [
-    -5.2,
-    -4.55
+    -5.1,
+    -3.48
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -1414,6 +1414,23 @@
    "desde": "2026-10-10",
    "hasta": "2026-12-20"
   },
+  "BEISBOL|R5": {
+   "grupo": "BEISBOL",
+   "codigo": "R5",
+   "angulo": "abridor con peor ERA pero mejor FIP que el rival",
+   "n": 110,
+   "efecto_pp": -0.41,
+   "z": -0.09,
+   "mitades_pp": [
+    -1.19,
+    0.37
+   ],
+   "signo_esperado": 1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 2.01,
+   "desde": "2026-10-28",
+   "hasta": "2026-12-22"
+  },
   "AHL|H16": {
    "grupo": "AHL",
    "codigo": "H16",
@@ -1431,21 +1448,21 @@
    "desde": "2026-10-10",
    "hasta": "2026-12-20"
   },
-  "BEISBOL|R5": {
-   "grupo": "BEISBOL",
-   "codigo": "R5",
-   "angulo": "abridor con peor ERA pero mejor FIP que el rival",
+  "NHL|H22": {
+   "grupo": "NHL",
+   "codigo": "H22",
+   "angulo": "tras perder en prorroga/SO",
    "n": 109,
-   "efecto_pp": 1.07,
-   "z": 0.22,
+   "efecto_pp": 0.64,
+   "z": 0.14,
    "mitades_pp": [
-    -0.39,
-    2.5
+    4.6,
+    -3.25
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 2.01,
-   "desde": "2026-10-28",
+   "medido_historico_pp": -3.42,
+   "desde": "2026-10-10",
    "hasta": "2026-12-22"
   },
   "DEL|Q1": {
@@ -1479,23 +1496,6 @@
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
    "medido_historico_pp": 0.98,
-   "desde": "2026-10-10",
-   "hasta": "2026-12-21"
-  },
-  "NHL|H22": {
-   "grupo": "NHL",
-   "codigo": "H22",
-   "angulo": "tras perder en prorroga/SO",
-   "n": 106,
-   "efecto_pp": 1.12,
-   "z": 0.23,
-   "mitades_pp": [
-    5.97,
-    -3.74
-   ],
-   "signo_esperado": 1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": -3.42,
    "desde": "2026-10-10",
    "hasta": "2026-12-21"
   },
@@ -1537,12 +1537,12 @@
    "grupo": "LMP",
    "codigo": "M4",
    "angulo": "RESACA: contra el equipo que viene de ganar por 7+",
-   "n": 103,
-   "efecto_pp": -10.51,
-   "z": -2.25,
+   "n": 105,
+   "efecto_pp": -10.02,
+   "z": -2.18,
    "mitades_pp": [
-    -10.5,
-    -10.52
+    -11.08,
+    -8.99
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -1623,11 +1623,11 @@
    "codigo": "M6",
    "angulo": "PAREJO: visitante con momios parejos (1.80-2.05)",
    "n": 93,
-   "efecto_pp": 0.96,
-   "z": 0.19,
+   "efecto_pp": 0.56,
+   "z": 0.11,
    "mitades_pp": [
-    -6.87,
-    8.63
+    -6.24,
+    7.21
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
@@ -1707,34 +1707,51 @@
    "grupo": "NHL",
    "codigo": "H14",
    "angulo": "regreso a casa tras gira de 3+",
-   "n": 86,
-   "efecto_pp": 4.66,
-   "z": 0.89,
+   "n": 88,
+   "efecto_pp": 4.39,
+   "z": 0.85,
    "mitades_pp": [
-    5.28,
-    4.04
+    6.21,
+    2.57
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
    "medido_historico_pp": 5.16,
    "desde": "2026-10-10",
-   "hasta": "2026-12-20"
+   "hasta": "2026-12-22"
   },
   "NCAAMB|K10": {
    "grupo": "NCAAMB",
    "codigo": "K10",
    "angulo": "tras perder por 20 o mas",
-   "n": 85,
-   "efecto_pp": -1.39,
-   "z": -0.47,
+   "n": 87,
+   "efecto_pp": -1.38,
+   "z": -0.48,
    "mitades_pp": [
-    0.17,
-    -2.91
+    -0.82,
+    -1.94
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
    "medido_historico_pp": -3.48,
    "desde": "2026-11-04",
+   "hasta": "2026-12-22"
+  },
+  "NCAAMB|L1": {
+   "grupo": "NCAAMB",
+   "codigo": "L1",
+   "angulo": "Pitagoras (record arriba de su diferencial)",
+   "n": 85,
+   "efecto_pp": 4.46,
+   "z": 1.44,
+   "mitades_pp": [
+    -0.4,
+    9.2
+   ],
+   "signo_esperado": -1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": -1.87,
+   "desde": "2026-12-08",
    "hasta": "2026-12-22"
   },
   "NHL|S1": {
@@ -1776,17 +1793,34 @@
    "codigo": "S13",
    "angulo": "perdio cerrado su ultimo juego",
    "n": 82,
-   "efecto_pp": 4.26,
+   "efecto_pp": 4.25,
    "z": 0.87,
    "mitades_pp": [
-    3.35,
-    5.17
+    3.33,
+    5.18
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
    "medido_historico_pp": 1.08,
    "desde": "2026-10-14",
    "hasta": "2026-11-28"
+  },
+  "NCAAMB|L4": {
+   "grupo": "NCAAMB",
+   "codigo": "L4",
+   "angulo": "conversion neta (PDO, BABIP, triples, perdidas)",
+   "n": 82,
+   "efecto_pp": -1.65,
+   "z": -0.51,
+   "mitades_pp": [
+    -5.89,
+    2.59
+   ],
+   "signo_esperado": -1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": -0.2,
+   "desde": "2026-12-08",
+   "hasta": "2026-12-22"
   },
   "LIIGA|H13": {
    "grupo": "LIIGA",
@@ -1810,11 +1844,11 @@
    "codigo": "S15",
    "angulo": "persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir",
    "n": 80,
-   "efecto_pp": 3.75,
-   "z": 0.78,
+   "efecto_pp": 3.71,
+   "z": 0.77,
    "mitades_pp": [
-    4.95,
-    2.55
+    4.92,
+    2.51
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
@@ -1844,34 +1878,17 @@
    "codigo": "M5",
    "angulo": "FAV INFLADO: favorito que viene de 3+ victorias",
    "n": 79,
-   "efecto_pp": 17.19,
-   "z": 3.59,
+   "efecto_pp": 16.57,
+   "z": 3.46,
    "mitades_pp": [
-    22.98,
-    11.55
+    22.25,
+    11.03
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
    "medido_historico_pp": -1.06,
    "desde": "2026-10-28",
    "hasta": "2026-12-21"
-  },
-  "NCAAMB|L1": {
-   "grupo": "NCAAMB",
-   "codigo": "L1",
-   "angulo": "Pitagoras (record arriba de su diferencial)",
-   "n": 79,
-   "efecto_pp": 4.72,
-   "z": 1.42,
-   "mitades_pp": [
-    -0.28,
-    9.59
-   ],
-   "signo_esperado": -1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": -1.87,
-   "desde": "2026-12-08",
-   "hasta": "2026-12-22"
   },
   "AHL|H22": {
    "grupo": "AHL",
@@ -1895,11 +1912,11 @@
    "codigo": "S4",
    "angulo": "frio contra caliente (hacia el frio)",
    "n": 76,
-   "efecto_pp": -12.68,
-   "z": -2.35,
+   "efecto_pp": -12.54,
+   "z": -2.32,
    "mitades_pp": [
-    -14.24,
-    -11.12
+    -14.23,
+    -10.85
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
@@ -1912,33 +1929,16 @@
    "codigo": "Q6b",
    "angulo": "racha de 5+ victorias",
    "n": 76,
-   "efecto_pp": 13.28,
-   "z": 2.54,
+   "efecto_pp": 13.17,
+   "z": 2.52,
    "mitades_pp": [
-    20.77,
-    5.79
+    20.73,
+    5.61
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
    "medido_historico_pp": 1.09,
    "desde": "2026-10-15",
-   "hasta": "2026-12-22"
-  },
-  "NCAAMB|L4": {
-   "grupo": "NCAAMB",
-   "codigo": "L4",
-   "angulo": "conversion neta (PDO, BABIP, triples, perdidas)",
-   "n": 76,
-   "efecto_pp": -1.75,
-   "z": -0.5,
-   "mitades_pp": [
-    -6.6,
-    3.1
-   ],
-   "signo_esperado": -1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": -0.2,
-   "desde": "2026-12-08",
    "hasta": "2026-12-22"
   },
   "NHL|H21": {
@@ -1949,8 +1949,8 @@
    "efecto_pp": -1.15,
    "z": -0.2,
    "mitades_pp": [
-    -4.19,
-    1.82
+    -4.2,
+    1.83
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -2001,13 +2001,30 @@
    "z": 0.77,
    "mitades_pp": [
     7.85,
-    0.05
+    0.06
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
    "medido_historico_pp": -1.01,
    "desde": "2026-10-10",
    "hasta": "2026-11-28"
+  },
+  "NHL|H1": {
+   "grupo": "NHL",
+   "codigo": "H1",
+   "angulo": "visita en segunda noche, local descansado",
+   "n": 73,
+   "efecto_pp": 11.6,
+   "z": 2.13,
+   "mitades_pp": [
+    12.44,
+    10.79
+   ],
+   "signo_esperado": 1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 5.07,
+   "desde": "2026-10-10",
+   "hasta": "2026-12-22"
   },
   "NFL|S16": {
    "grupo": "NFL",
@@ -2043,33 +2060,16 @@
    "desde": "2026-10-10",
    "hasta": "2026-12-21"
   },
-  "NHL|H1": {
-   "grupo": "NHL",
-   "codigo": "H1",
-   "angulo": "visita en segunda noche, local descansado",
-   "n": 70,
-   "efecto_pp": 11.69,
-   "z": 2.11,
-   "mitades_pp": [
-    11.6,
-    11.79
-   ],
-   "signo_esperado": 1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 5.07,
-   "desde": "2026-10-10",
-   "hasta": "2026-12-20"
-  },
   "NCAAFB|S2": {
    "grupo": "NCAAFB",
    "codigo": "S2",
    "angulo": "racha de victorias cortada",
    "n": 66,
-   "efecto_pp": -14.04,
-   "z": -2.45,
+   "efecto_pp": -14.08,
+   "z": -2.46,
    "mitades_pp": [
-    -15.86,
-    -12.21
+    -15.88,
+    -12.29
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
@@ -2081,29 +2081,46 @@
    "grupo": "NHL",
    "codigo": "H15",
    "angulo": "ultimo juego de gira del visitante",
-   "n": 63,
-   "efecto_pp": -1.63,
-   "z": -0.26,
+   "n": 65,
+   "efecto_pp": -1.72,
+   "z": -0.28,
    "mitades_pp": [
-    -7.94,
-    4.49
+    -9.57,
+    5.89
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
    "medido_historico_pp": 1.79,
    "desde": "2026-10-10",
-   "hasta": "2026-12-20"
+   "hasta": "2026-12-22"
+  },
+  "NCAAMB|L2": {
+   "grupo": "NCAAMB",
+   "codigo": "L2",
+   "angulo": "record en juegos cerrados",
+   "n": 63,
+   "efecto_pp": 2.94,
+   "z": 0.78,
+   "mitades_pp": [
+    6.0,
+    -0.03
+   ],
+   "signo_esperado": -1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": -0.81,
+   "desde": "2026-12-10",
+   "hasta": "2026-12-22"
   },
   "TODAS|B15": {
    "grupo": "TODAS",
    "codigo": "B15",
    "angulo": "tras extra innings",
    "n": 60,
-   "efecto_pp": 5.08,
+   "efecto_pp": 5.09,
    "z": 0.79,
    "mitades_pp": [
-    8.12,
-    2.05
+    8.19,
+    1.99
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -2162,39 +2179,22 @@
    "desde": "2026-10-10",
    "hasta": "2026-12-19"
   },
-  "NCAAMB|L2": {
-   "grupo": "NCAAMB",
-   "codigo": "L2",
-   "angulo": "record en juegos cerrados",
-   "n": 57,
-   "efecto_pp": 3.08,
-   "z": 0.73,
-   "mitades_pp": [
-    6.73,
-    -0.45
-   ],
-   "signo_esperado": -1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": -0.81,
-   "desde": "2026-12-10",
-   "hasta": "2026-12-22"
-  },
   "BEISBOL|Q6a": {
    "grupo": "BEISBOL",
    "codigo": "Q6a",
    "angulo": "racha de 5+ derrotas",
-   "n": 55,
-   "efecto_pp": -5.88,
-   "z": -0.87,
+   "n": 56,
+   "efecto_pp": -6.51,
+   "z": -0.98,
    "mitades_pp": [
-    17.19,
-    -28.13
+    18.99,
+    -32.01
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
    "medido_historico_pp": -0.47,
    "desde": "2026-10-10",
-   "hasta": "2026-12-21"
+   "hasta": "2026-12-22"
   },
   "NBA|S15": {
    "grupo": "NBA",
@@ -2213,6 +2213,23 @@
    "desde": "2026-11-23",
    "hasta": "2026-12-21"
   },
+  "NHL|Q6a": {
+   "grupo": "NHL",
+   "codigo": "Q6a",
+   "angulo": "racha de 5+ derrotas",
+   "n": 54,
+   "efecto_pp": -1.49,
+   "z": -0.22,
+   "mitades_pp": [
+    -8.68,
+    5.7
+   ],
+   "signo_esperado": 1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 2.09,
+   "desde": "2026-10-10",
+   "hasta": "2026-12-22"
+  },
   "DEL|H17": {
    "grupo": "DEL",
    "codigo": "H17",
@@ -2229,23 +2246,6 @@
    "medido_historico_pp": 0.98,
    "desde": "2026-10-15",
    "hasta": "2026-12-20"
-  },
-  "NHL|Q6a": {
-   "grupo": "NHL",
-   "codigo": "Q6a",
-   "angulo": "racha de 5+ derrotas",
-   "n": 53,
-   "efecto_pp": -0.78,
-   "z": -0.11,
-   "mitades_pp": [
-    -11.26,
-    9.32
-   ],
-   "signo_esperado": 1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 2.09,
-   "desde": "2026-10-10",
-   "hasta": "2026-12-18"
   },
   "NFL|N17": {
    "grupo": "NFL",
@@ -2286,11 +2286,11 @@
    "codigo": "B12",
    "angulo": "evitar la barrida",
    "n": 52,
-   "efecto_pp": 0.77,
-   "z": 0.12,
+   "efecto_pp": 0.93,
+   "z": 0.14,
    "mitades_pp": [
-    0.71,
-    0.82
+    0.95,
+    0.91
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -2303,11 +2303,11 @@
    "codigo": "B2",
    "angulo": "primer juego tras dia libre",
    "n": 51,
-   "efecto_pp": -4.85,
+   "efecto_pp": -4.91,
    "z": -0.68,
    "mitades_pp": [
-    -8.11,
-    -1.71
+    -8.3,
+    -1.66
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -2341,7 +2341,7 @@
    "z": 0.49,
    "mitades_pp": [
     2.92,
-    3.15
+    3.13
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
@@ -2425,7 +2425,7 @@
    "efecto_pp": 9.41,
    "z": 1.35,
    "mitades_pp": [
-    7.45,
+    7.47,
     11.28
    ],
    "signo_esperado": -1,
@@ -2439,11 +2439,11 @@
    "codigo": "M2",
    "angulo": "ANTI-BARRIDA: el que va 0-2 en la serie, en el juego 3",
    "n": 45,
-   "efecto_pp": 3.61,
-   "z": 0.51,
+   "efecto_pp": 3.78,
+   "z": 0.53,
    "mitades_pp": [
-    3.54,
-    3.68
+    3.8,
+    3.77
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -2456,11 +2456,11 @@
    "codigo": "M3",
    "angulo": "BARRIDA: el que va 2-0 en la serie, en el juego 3",
    "n": 45,
-   "efecto_pp": -3.61,
-   "z": -0.51,
+   "efecto_pp": -3.78,
+   "z": -0.53,
    "mitades_pp": [
-    -3.54,
-    -3.68
+    -3.8,
+    -3.77
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
@@ -2621,6 +2621,23 @@
    "desde": "2026-11-23",
    "hasta": "2026-12-21"
   },
+  "NHL|Q6b": {
+   "grupo": "NHL",
+   "codigo": "Q6b",
+   "angulo": "racha de 5+ victorias",
+   "n": 37,
+   "efecto_pp": -7.87,
+   "z": -0.93,
+   "mitades_pp": [
+    -14.29,
+    -1.8
+   ],
+   "signo_esperado": -1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 5.39,
+   "desde": "2026-10-13",
+   "hasta": "2026-12-22"
+  },
   "NBA|K1": {
    "grupo": "NBA",
    "codigo": "K1",
@@ -2636,23 +2653,6 @@
    "veredicto": "muestra insuficiente",
    "medido_historico_pp": 2.84,
    "desde": "2026-11-23",
-   "hasta": "2026-12-21"
-  },
-  "NHL|Q6b": {
-   "grupo": "NHL",
-   "codigo": "Q6b",
-   "angulo": "racha de 5+ victorias",
-   "n": 36,
-   "efecto_pp": -9.46,
-   "z": -1.11,
-   "mitades_pp": [
-    -14.3,
-    -4.62
-   ],
-   "signo_esperado": -1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 5.39,
-   "desde": "2026-10-13",
    "hasta": "2026-12-21"
   },
   "NBA|K12": {
@@ -2677,11 +2677,11 @@
    "codigo": "S7",
    "angulo": "sequia de anotacion",
    "n": 35,
-   "efecto_pp": -1.17,
+   "efecto_pp": -1.16,
    "z": -0.15,
    "mitades_pp": [
-    1.6,
-    -3.78
+    1.58,
+    -3.74
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
@@ -2728,11 +2728,11 @@
    "codigo": "Q3",
    "angulo": "mirando adelante",
    "n": 34,
-   "efecto_pp": -7.26,
-   "z": -0.84,
+   "efecto_pp": -7.38,
+   "z": -0.85,
    "mitades_pp": [
-    -24.32,
-    9.79
+    -24.47,
+    9.71
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
@@ -2757,6 +2757,23 @@
    "desde": "2026-10-15",
    "hasta": "2026-12-21"
   },
+  "NCAAMB|S13": {
+   "grupo": "NCAAMB",
+   "codigo": "S13",
+   "angulo": "perdio cerrado su ultimo juego",
+   "n": 32,
+   "efecto_pp": -5.74,
+   "z": -0.89,
+   "mitades_pp": [
+    -7.09,
+    -4.38
+   ],
+   "signo_esperado": 1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 0.87,
+   "desde": "2026-11-05",
+   "hasta": "2026-12-22"
+  },
   "NFL|S1": {
    "grupo": "NFL",
    "codigo": "S1",
@@ -2774,33 +2791,16 @@
    "desde": "2026-10-11",
    "hasta": "2026-12-20"
   },
-  "NCAAMB|S13": {
-   "grupo": "NCAAMB",
-   "codigo": "S13",
-   "angulo": "perdio cerrado su ultimo juego",
-   "n": 30,
-   "efecto_pp": -6.16,
-   "z": -0.9,
-   "mitades_pp": [
-    -3.5,
-    -8.82
-   ],
-   "signo_esperado": 1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 0.87,
-   "desde": "2026-11-05",
-   "hasta": "2026-12-19"
-  },
   "NHL|H24": {
    "grupo": "NHL",
    "codigo": "H24",
    "angulo": "altitud (Colorado, Utah)",
    "n": 29,
-   "efecto_pp": 5.11,
-   "z": 0.56,
+   "efecto_pp": 5.07,
+   "z": 0.55,
    "mitades_pp": [
-    -0.94,
-    10.76
+    -0.98,
+    10.71
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -2915,11 +2915,11 @@
    "codigo": "S7",
    "angulo": "sequia de anotacion",
    "n": 25,
-   "efecto_pp": -12.05,
+   "efecto_pp": -12.03,
    "z": -1.35,
    "mitades_pp": [
-    -29.11,
-    3.69
+    -29.22,
+    3.85
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
@@ -2949,11 +2949,11 @@
    "codigo": "Q2",
    "angulo": "bajon tras ganarle a un fuerte",
    "n": 25,
-   "efecto_pp": -14.21,
-   "z": -1.53,
+   "efecto_pp": -14.25,
+   "z": -1.55,
    "mitades_pp": [
-    -41.96,
-    11.4
+    -41.62,
+    11.01
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
@@ -3068,11 +3068,11 @@
    "codigo": "S2",
    "angulo": "racha de victorias cortada",
    "n": 24,
-   "efecto_pp": -12.4,
-   "z": -1.24,
+   "efecto_pp": -7.98,
+   "z": -0.81,
    "mitades_pp": [
-    15.91,
-    -40.71
+    16.02,
+    -31.99
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
@@ -3122,8 +3122,8 @@
    "efecto_pp": 0.14,
    "z": 0.02,
    "mitades_pp": [
-    6.95,
-    -6.68
+    6.98,
+    -6.7
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
@@ -3208,7 +3208,7 @@
    "z": 0.41,
    "mitades_pp": [
     -10.05,
-    17.44
+    17.43
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
@@ -3221,11 +3221,11 @@
    "codigo": "B14",
    "angulo": "regreso a casa tras gira de 6+",
    "n": 23,
-   "efecto_pp": 10.13,
-   "z": 1.04,
+   "efecto_pp": 9.38,
+   "z": 0.96,
    "mitades_pp": [
-    8.8,
-    11.35
+    8.02,
+    10.63
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
@@ -3238,7 +3238,7 @@
    "codigo": "S16",
    "angulo": "supera al modelo en sus ultimos 10",
    "n": 23,
-   "efecto_pp": 8.37,
+   "efecto_pp": 8.36,
    "z": 0.81,
    "mitades_pp": [
     -6.31,
@@ -3357,10 +3357,10 @@
    "codigo": "Q2",
    "angulo": "bajon tras ganarle a un fuerte",
    "n": 22,
-   "efecto_pp": 4.93,
+   "efecto_pp": 4.94,
    "z": 0.47,
    "mitades_pp": [
-    17.79,
+    17.81,
     -7.93
    ],
    "signo_esperado": -1,
@@ -3419,6 +3419,23 @@
    "medido_historico_pp": 2.6,
    "desde": "2026-11-01",
    "hasta": "2026-12-20"
+  },
+  "NHL|H2": {
+   "grupo": "NHL",
+   "codigo": "H2",
+   "angulo": "local en segunda noche, visita descansada",
+   "n": 20,
+   "efecto_pp": -3.74,
+   "z": -0.33,
+   "mitades_pp": [
+    3.1,
+    -10.58
+   ],
+   "signo_esperado": -1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": -0.4,
+   "desde": "2026-10-10",
+   "hasta": "2026-12-22"
   },
   "NFL|S2": {
    "grupo": "NFL",
@@ -3539,33 +3556,16 @@
    "desde": "2026-10-10",
    "hasta": "2026-12-13"
   },
-  "NHL|H2": {
-   "grupo": "NHL",
-   "codigo": "H2",
-   "angulo": "local en segunda noche, visita descansada",
-   "n": 19,
-   "efecto_pp": -6.57,
-   "z": -0.56,
-   "mitades_pp": [
-    7.36,
-    -19.11
-   ],
-   "signo_esperado": -1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": -0.4,
-   "desde": "2026-10-10",
-   "hasta": "2026-12-21"
-  },
   "BEISBOL|S3": {
    "grupo": "BEISBOL",
    "codigo": "S3",
    "angulo": "racha de derrotas cortada",
    "n": 19,
-   "efecto_pp": 3.42,
-   "z": 0.27,
+   "efecto_pp": 3.17,
+   "z": 0.25,
    "mitades_pp": [
     6.56,
-    0.59
+    0.12
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
@@ -3675,6 +3675,23 @@
    "desde": "2026-10-10",
    "hasta": "2026-12-18"
   },
+  "NHL|S4": {
+   "grupo": "NHL",
+   "codigo": "S4",
+   "angulo": "frio contra caliente (hacia el frio)",
+   "n": 17,
+   "efecto_pp": -11.06,
+   "z": -0.98,
+   "mitades_pp": [
+    -19.45,
+    -3.61
+   ],
+   "signo_esperado": null,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 0.51,
+   "desde": "2026-10-10",
+   "hasta": "2026-12-22"
+  },
   "NFL|S7": {
    "grupo": "NFL",
    "codigo": "S7",
@@ -3726,22 +3743,39 @@
    "desde": "2026-11-23",
    "hasta": "2026-12-21"
   },
-  "NHL|S4": {
-   "grupo": "NHL",
+  "NCAAMB|S4": {
+   "grupo": "NCAAMB",
    "codigo": "S4",
    "angulo": "frio contra caliente (hacia el frio)",
    "n": 16,
-   "efecto_pp": -8.64,
-   "z": -0.74,
+   "efecto_pp": 3.85,
+   "z": 0.63,
    "mitades_pp": [
-    -19.46,
-    2.19
+    13.07,
+    -5.37
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 0.51,
-   "desde": "2026-10-10",
-   "hasta": "2026-12-15"
+   "medido_historico_pp": -5.63,
+   "desde": "2026-11-15",
+   "hasta": "2026-12-22"
+  },
+  "NCAAMB|K8b": {
+   "grupo": "NCAAMB",
+   "codigo": "K8b",
+   "angulo": "regreso a casa tras gira 3+",
+   "n": 16,
+   "efecto_pp": -7.71,
+   "z": -0.78,
+   "mitades_pp": [
+    -19.2,
+    3.77
+   ],
+   "signo_esperado": -1,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": -3.19,
+   "desde": "2026-11-28",
+   "hasta": "2026-12-22"
   },
   "LIIGA|Q3": {
    "grupo": "LIIGA",
@@ -3794,23 +3828,6 @@
    "desde": "2026-10-22",
    "hasta": "2026-12-03"
   },
-  "NCAAMB|S4": {
-   "grupo": "NCAAMB",
-   "codigo": "S4",
-   "angulo": "frio contra caliente (hacia el frio)",
-   "n": 15,
-   "efecto_pp": 4.22,
-   "z": 0.64,
-   "mitades_pp": [
-    5.83,
-    2.81
-   ],
-   "signo_esperado": null,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": -5.63,
-   "desde": "2026-11-15",
-   "hasta": "2026-12-22"
-  },
   "NCAAMB|S15": {
    "grupo": "NCAAMB",
    "codigo": "S15",
@@ -3819,8 +3836,8 @@
    "efecto_pp": 5.43,
    "z": 0.6,
    "mitades_pp": [
-    11.93,
-    -0.26
+    11.95,
+    -0.28
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
@@ -3845,23 +3862,6 @@
    "desde": "2026-11-23",
    "hasta": "2026-12-20"
   },
-  "NCAAMB|K8b": {
-   "grupo": "NCAAMB",
-   "codigo": "K8b",
-   "angulo": "regreso a casa tras gira 3+",
-   "n": 15,
-   "efecto_pp": -8.34,
-   "z": -0.79,
-   "mitades_pp": [
-    -22.06,
-    3.66
-   ],
-   "signo_esperado": -1,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": -3.19,
-   "desde": "2026-11-28",
-   "hasta": "2026-12-19"
-  },
   "NHL|H16": {
    "grupo": "NHL",
    "codigo": "H16",
@@ -3870,8 +3870,8 @@
    "efecto_pp": 16.47,
    "z": 1.26,
    "mitades_pp": [
-    -1.42,
-    34.35
+    -1.41,
+    34.36
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -3901,11 +3901,11 @@
    "codigo": "N14",
    "angulo": "jueves por la noche",
    "n": 14,
-   "efecto_pp": 1.88,
-   "z": 0.13,
+   "efecto_pp": 1.75,
+   "z": 0.12,
    "mitades_pp": [
-    22.42,
-    -18.65
+    22.29,
+    -18.78
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -3986,11 +3986,11 @@
    "codigo": "Q4",
    "angulo": "sandwich",
    "n": 13,
-   "efecto_pp": 14.97,
+   "efecto_pp": 14.98,
    "z": 1.09,
    "mitades_pp": [
-    26.1,
-    5.43
+    26.15,
+    5.41
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
@@ -4338,6 +4338,23 @@
    "desde": "2026-10-10",
    "hasta": "2026-12-03"
   },
+  "NHL|S7": {
+   "grupo": "NHL",
+   "codigo": "S7",
+   "angulo": "sequia de anotacion",
+   "n": 7,
+   "efecto_pp": -17.43,
+   "z": -0.99,
+   "mitades_pp": [
+    -48.73,
+    6.04
+   ],
+   "signo_esperado": null,
+   "veredicto": "muestra insuficiente",
+   "medido_historico_pp": 6.15,
+   "desde": "2026-10-11",
+   "hasta": "2026-12-22"
+  },
   "LIIGA|S2": {
    "grupo": "LIIGA",
    "codigo": "S2",
@@ -4397,8 +4414,8 @@
    "efecto_pp": -29.18,
    "z": -2.3,
    "mitades_pp": [
-    -40.59,
-    -20.63
+    -40.54,
+    -20.65
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -4411,10 +4428,10 @@
    "codigo": "S7",
    "angulo": "sequia de anotacion",
    "n": 7,
-   "efecto_pp": 3.94,
+   "efecto_pp": 3.93,
    "z": 0.31,
    "mitades_pp": [
-    31.9,
+    31.88,
     -17.03
    ],
    "signo_esperado": null,
@@ -4456,23 +4473,6 @@
    "medido_historico_pp": -10.41,
    "desde": "2026-10-11",
    "hasta": "2026-12-06"
-  },
-  "NHL|S7": {
-   "grupo": "NHL",
-   "codigo": "S7",
-   "angulo": "sequia de anotacion",
-   "n": 6,
-   "efecto_pp": -13.83,
-   "z": -0.67,
-   "mitades_pp": [
-    -48.69,
-    21.02
-   ],
-   "signo_esperado": null,
-   "veredicto": "muestra insuficiente",
-   "medido_historico_pp": 6.15,
-   "desde": "2026-10-11",
-   "hasta": "2026-12-03"
   },
   "FUTBOL|Q7": {
    "grupo": "FUTBOL",
@@ -4683,11 +4683,11 @@
    "codigo": "Q4",
    "angulo": "sandwich",
    "n": 4,
-   "efecto_pp": 23.9,
-   "z": 1.03,
+   "efecto_pp": 23.77,
+   "z": 1.04,
    "mitades_pp": [
-    -1.48,
-    49.27
+    -1.61,
+    49.14
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
@@ -4717,11 +4717,11 @@
    "codigo": "Q7",
    "angulo": "fin de temporada: debil vs en contienda",
    "n": 4,
-   "efecto_pp": 33.52,
-   "z": 1.27,
+   "efecto_pp": 8.52,
+   "z": 0.29,
    "mitades_pp": [
-    4.85,
-    62.19
+    4.16,
+    12.88
    ],
    "signo_esperado": -1,
    "veredicto": "muestra insuficiente",
@@ -4819,11 +4819,11 @@
    "codigo": "Q5",
    "angulo": "primer juego en casa",
    "n": 1,
-   "efecto_pp": -46.6,
+   "efecto_pp": -46.64,
    "z": 0.0,
    "mitades_pp": [
     null,
-    -46.6
+    -46.64
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -4853,11 +4853,11 @@
    "codigo": "Q5",
    "angulo": "primer juego en casa",
    "n": 1,
-   "efecto_pp": -57.49,
+   "efecto_pp": -58.44,
    "z": 0.0,
    "mitades_pp": [
     null,
-    -57.49
+    -58.44
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
@@ -4955,11 +4955,11 @@
    "codigo": "K2",
    "angulo": "tercer juego en 4 noches",
    "n": 1,
-   "efecto_pp": 4.12,
+   "efecto_pp": 4.07,
    "z": 0.0,
    "mitades_pp": [
     null,
-    4.12
+    4.07
    ],
    "signo_esperado": 1,
    "veredicto": "muestra insuficiente",
@@ -4972,11 +4972,11 @@
    "codigo": "S3",
    "angulo": "racha de derrotas cortada",
    "n": 1,
-   "efecto_pp": -2.32,
+   "efecto_pp": -2.27,
    "z": 0.0,
    "mitades_pp": [
     null,
-    -2.32
+    -2.27
    ],
    "signo_esperado": null,
    "veredicto": "muestra insuficiente",
@@ -5075,12 +5075,12 @@
    "grupo": "BEISBOL",
    "codigo": "TL3",
    "angulo": "BABIP en sus juegos",
-   "n": 662,
-   "por_unidad": -21.1074,
-   "z": -3.44,
+   "n": 666,
+   "por_unidad": -20.393,
+   "z": -3.32,
    "mitades": [
-    -22.107,
-    -20.2183
+    -22.5622,
+    -18.4878
    ],
    "signo_esperado": -1,
    "historico_por_unidad": -0.647,
@@ -5092,12 +5092,12 @@
    "grupo": "BEISBOL",
    "codigo": "TR1",
    "angulo": "ponches esperados del juego",
-   "n": 637,
-   "por_unidad": 2.4107,
+   "n": 641,
+   "por_unidad": 2.4088,
    "z": 0.34,
    "mitades": [
-    -10.0068,
-    18.1988
+    -9.5677,
+    17.5271
    ],
    "signo_esperado": -1,
    "historico_por_unidad": 0.212,
@@ -5109,12 +5109,12 @@
    "grupo": "BEISBOL",
    "codigo": "TB3",
    "angulo": "dias seguidos jugando (suma/10)",
-   "n": 526,
-   "por_unidad": -0.0516,
-   "z": -0.13,
+   "n": 530,
+   "por_unidad": -0.0213,
+   "z": -0.05,
    "mitades": [
-    -0.2942,
-    0.2003
+    -0.2649,
+    0.2253
    ],
    "signo_esperado": 1,
    "historico_por_unidad": 0.039,
@@ -5126,69 +5126,69 @@
    "grupo": "NHL",
    "codigo": "TH2",
    "angulo": "carga de 7 dias (suma)",
-   "n": 509,
-   "por_unidad": 0.0021,
-   "z": 0.12,
+   "n": 520,
+   "por_unidad": 0.0023,
+   "z": 0.13,
    "mitades": [
-    0.0012,
-    0.003
+    0.0104,
+    -0.0054
    ],
    "signo_esperado": 1,
    "historico_por_unidad": -0.024,
    "veredicto": "no pasa",
    "desde": "2026-10-10",
-   "hasta": "2026-12-21"
+   "hasta": "2026-12-22"
   },
   "NHL|TH4": {
    "grupo": "NHL",
    "codigo": "TH4",
    "angulo": "castigos del anterior (suma/10)",
-   "n": 508,
-   "por_unidad": 0.0027,
-   "z": 0.05,
+   "n": 519,
+   "por_unidad": -0.0033,
+   "z": -0.06,
    "mitades": [
-    -0.0077,
-    0.0148
+    -0.0006,
+    -0.0065
    ],
    "signo_esperado": 1,
    "historico_por_unidad": -0.014,
    "veredicto": "no pasa",
    "desde": "2026-10-10",
-   "hasta": "2026-12-21"
+   "hasta": "2026-12-22"
   },
   "NHL|TL1": {
    "grupo": "NHL",
    "codigo": "TL1",
    "angulo": "conversion de tiros en sus juegos",
-   "n": 502,
-   "por_unidad": 1.3336,
-   "z": 0.25,
+   "n": 513,
+   "por_unidad": 0.746,
+   "z": 0.14,
    "mitades": [
-    -1.2925,
-    3.8638
+    -0.4506,
+    1.8956
    ],
    "signo_esperado": -1,
    "historico_por_unidad": -6.999,
    "veredicto": "no pasa",
    "desde": "2026-10-11",
-   "hasta": "2026-12-21"
+   "hasta": "2026-12-22"
   },
   "NHL|TL5": {
    "grupo": "NHL",
    "codigo": "TL5",
    "angulo": "volumen de tiros en sus juegos",
-   "n": 502,
-   "por_unidad": 0.1112,
-   "z": 0.11,
+   "n": 513,
+   "por_unidad": 0.1898,
+   "z": 0.19,
    "mitades": [
-    -0.8852,
-    1.0408
+    -1.007,
+    1.3126
    ],
    "signo_esperado": 1,
    "historico_por_unidad": 1.133,
    "veredicto": "no pasa",
    "desde": "2026-10-11",
-   "hasta": "2026-12-21"
+   "hasta": "2026-12-22"
   },
   "AHL|TH2": {
    "grupo": "AHL",
@@ -5211,12 +5211,12 @@
    "grupo": "NCAAMB",
    "codigo": "TK5",
    "angulo": "descanso largo de los dos (3+ dias)",
-   "n": 315,
-   "por_unidad": -0.8072,
-   "z": -0.8,
+   "n": 320,
+   "por_unidad": -0.8407,
+   "z": -0.84,
    "mitades": [
-    0.8775,
-    -2.4812
+    0.5067,
+    -2.1882
    ],
    "signo_esperado": 1,
    "historico_por_unidad": 0.596,
@@ -5228,12 +5228,12 @@
    "grupo": "NCAAMB",
    "codigo": "TR4",
    "angulo": "choque de ritmos",
-   "n": 288,
-   "por_unidad": -3.4418,
-   "z": -0.19,
+   "n": 294,
+   "por_unidad": -4.6988,
+   "z": -0.26,
    "mitades": [
-    30.2756,
-    -32.0165
+    28.6204,
+    -33.511
    ],
    "signo_esperado": -1,
    "historico_por_unidad": 0.632,
@@ -5262,12 +5262,12 @@
    "grupo": "NCAAMB",
    "codigo": "TS1",
    "angulo": "tras paliza (cuenta)",
-   "n": 262,
-   "por_unidad": -0.7625,
-   "z": -0.9,
+   "n": 267,
+   "por_unidad": -0.7627,
+   "z": -0.92,
    "mitades": [
-    -0.17,
-    -1.3627
+    -0.2104,
+    -1.3197
    ],
    "signo_esperado": 1,
    "historico_por_unidad": 1.101,
@@ -5279,12 +5279,12 @@
    "grupo": "NCAAMB",
    "codigo": "TR3",
    "angulo": "tasa de triples de los dos",
-   "n": 261,
-   "por_unidad": 1.6891,
-   "z": 0.08,
+   "n": 267,
+   "por_unidad": -0.6478,
+   "z": -0.03,
    "mitades": [
-    24.7984,
-    -21.8558
+    26.4836,
+    -27.8278
    ],
    "signo_esperado": 1,
    "historico_por_unidad": 7.279,
@@ -5292,39 +5292,39 @@
    "desde": "2026-11-17",
    "hasta": "2026-12-22"
   },
+  "NCAAFB|TS1": {
+   "grupo": "NCAAFB",
+   "codigo": "TS1",
+   "angulo": "tras paliza (cuenta)",
+   "n": 250,
+   "por_unidad": 1.0248,
+   "z": 1.26,
+   "mitades": [
+    1.6115,
+    0.4727
+   ],
+   "signo_esperado": 1,
+   "historico_por_unidad": 0.727,
+   "veredicto": "muestra insuficiente",
+   "desde": "2026-10-10",
+   "hasta": "2026-12-22"
+  },
   "LMP+NPB|TR2": {
    "grupo": "LMP+NPB",
    "codigo": "TR2",
    "angulo": "bullpen de los dos (entradas de relevo en 3 dias)",
    "n": 250,
-   "por_unidad": 0.0058,
-   "z": 0.4,
+   "por_unidad": 0.0064,
+   "z": 0.44,
    "mitades": [
-    0.0186,
-    -0.0103
+    0.0163,
+    -0.0062
    ],
    "signo_esperado": 1,
    "historico_por_unidad": 0.084,
    "veredicto": "muestra insuficiente",
    "desde": "2026-10-29",
    "hasta": "2026-12-22"
-  },
-  "NCAAFB|TS1": {
-   "grupo": "NCAAFB",
-   "codigo": "TS1",
-   "angulo": "tras paliza (cuenta)",
-   "n": 249,
-   "por_unidad": 1.0623,
-   "z": 1.31,
-   "mitades": [
-    1.7503,
-    0.4378
-   ],
-   "signo_esperado": 1,
-   "historico_por_unidad": 0.727,
-   "veredicto": "muestra insuficiente",
-   "desde": "2026-10-10",
-   "hasta": "2026-12-18"
   },
   "FUTBOL|TS1": {
    "grupo": "FUTBOL",
@@ -5347,18 +5347,18 @@
    "grupo": "NHL",
    "codigo": "TH3",
    "angulo": "prorroga en el anterior (cuenta)",
-   "n": 199,
-   "por_unidad": 0.1086,
-   "z": 0.82,
+   "n": 205,
+   "por_unidad": 0.1252,
+   "z": 0.96,
    "mitades": [
-    -0.1378,
-    0.2922
+    -0.1768,
+    0.3478
    ],
    "signo_esperado": 1,
    "historico_por_unidad": 0.011,
    "veredicto": "muestra insuficiente",
    "desde": "2026-10-10",
-   "hasta": "2026-12-21"
+   "hasta": "2026-12-22"
   },
   "NBA|TL2": {
    "grupo": "NBA",
@@ -5466,12 +5466,12 @@
    "grupo": "BEISBOL",
    "codigo": "TS1",
    "angulo": "tras paliza (cuenta)",
-   "n": 177,
-   "por_unidad": -0.447,
-   "z": -1.94,
+   "n": 180,
+   "por_unidad": -0.4319,
+   "z": -1.85,
    "mitades": [
-    -0.1506,
-    -0.7906
+    -0.1449,
+    -0.766
    ],
    "signo_esperado": 1,
    "historico_por_unidad": 0.081,
@@ -5484,11 +5484,11 @@
    "codigo": "TB4",
    "angulo": "los dos vienen de dia libre",
    "n": 172,
-   "por_unidad": -0.1648,
-   "z": -0.47,
+   "por_unidad": -0.1782,
+   "z": -0.5,
    "mitades": [
-    -0.1096,
-    -0.2199
+    -0.1199,
+    -0.2364
    ],
    "signo_esperado": -1,
    "historico_por_unidad": -0.03,
@@ -5500,29 +5500,29 @@
    "grupo": "NHL",
    "codigo": "TH6",
    "angulo": "gira del visitante 3+",
-   "n": 159,
-   "por_unidad": 0.0202,
-   "z": 0.1,
+   "n": 164,
+   "por_unidad": 0.0415,
+   "z": 0.22,
    "mitades": [
-    0.0874,
-    -0.0461
+    0.1374,
+    -0.0544
    ],
    "signo_esperado": 1,
    "historico_por_unidad": -0.033,
    "veredicto": "muestra insuficiente",
    "desde": "2026-10-11",
-   "hasta": "2026-12-21"
+   "hasta": "2026-12-22"
   },
   "NHL|TS1": {
    "grupo": "NHL",
    "codigo": "TS1",
    "angulo": "tras paliza (cuenta)",
    "n": 153,
-   "por_unidad": -0.1271,
-   "z": -0.74,
+   "por_unidad": -0.1319,
+   "z": -0.76,
    "mitades": [
-    -0.0423,
-    -0.2218
+    -0.0469,
+    -0.2268
    ],
    "signo_esperado": 1,
    "historico_por_unidad": -0.052,
@@ -5619,29 +5619,29 @@
    "grupo": "NHL",
    "codigo": "TH1",
    "angulo": "segunda noche (cuenta)",
-   "n": 113,
-   "por_unidad": -0.0951,
-   "z": -0.63,
+   "n": 117,
+   "por_unidad": -0.1093,
+   "z": -0.73,
    "mitades": [
-    -0.1471,
-    -0.0609
+    -0.1725,
+    -0.0674
    ],
    "signo_esperado": 1,
    "historico_por_unidad": 0.017,
    "veredicto": "muestra insuficiente",
    "desde": "2026-10-10",
-   "hasta": "2026-12-21"
+   "hasta": "2026-12-22"
   },
   "NCAAMB|TK6": {
    "grupo": "NCAAMB",
    "codigo": "TK6",
    "angulo": "gira del visitante 3+",
-   "n": 106,
-   "por_unidad": -2.49,
-   "z": -1.45,
+   "n": 108,
+   "por_unidad": -2.3068,
+   "z": -1.37,
    "mitades": [
-    -1.4107,
-    -3.5692
+    -0.9038,
+    -3.7097
    ],
    "signo_esperado": -1,
    "historico_por_unidad": 0.151,
@@ -5704,29 +5704,63 @@
    "grupo": "NCAAFB",
    "codigo": "TN2",
    "angulo": "viene de semana libre (cuenta)",
-   "n": 87,
-   "por_unidad": -2.4796,
-   "z": -1.77,
+   "n": 88,
+   "por_unidad": -2.6134,
+   "z": -1.9,
    "mitades": [
-    -3.7231,
-    -1.5542
+    -3.7125,
+    -1.8106
    ],
    "signo_esperado": 1,
    "historico_por_unidad": -0.212,
    "veredicto": "muestra insuficiente",
    "desde": "2026-10-10",
-   "hasta": "2026-12-19"
+   "hasta": "2026-12-22"
+  },
+  "NCAAMB|TL2": {
+   "grupo": "NCAAMB",
+   "codigo": "TL2",
+   "angulo": "triples en sus juegos contra su temporada",
+   "n": 82,
+   "por_unidad": -23.6369,
+   "z": -0.4,
+   "mitades": [
+    -73.6306,
+    24.6648
+   ],
+   "signo_esperado": -1,
+   "historico_por_unidad": 2.028,
+   "veredicto": "muestra insuficiente",
+   "desde": "2026-12-08",
+   "hasta": "2026-12-22"
+  },
+  "NCAAMB|TL7": {
+   "grupo": "NCAAMB",
+   "codigo": "TL7",
+   "angulo": "posesiones en sus juegos",
+   "n": 82,
+   "por_unidad": 37.3247,
+   "z": 1.4,
+   "mitades": [
+    61.8601,
+    -0.8698
+   ],
+   "signo_esperado": 1,
+   "historico_por_unidad": 27.45,
+   "veredicto": "muestra insuficiente",
+   "desde": "2026-12-08",
+   "hasta": "2026-12-22"
   },
   "BEISBOL|TB2": {
    "grupo": "BEISBOL",
    "codigo": "TB2",
    "angulo": "extra innings en el anterior (cuenta)",
    "n": 79,
-   "por_unidad": -0.1922,
-   "z": -0.41,
+   "por_unidad": -0.206,
+   "z": -0.44,
    "mitades": [
-    -0.272,
-    -0.126
+    -0.2894,
+    -0.1369
    ],
    "signo_esperado": 1,
    "historico_por_unidad": -0.006,
@@ -5768,40 +5802,6 @@
    "desde": "2026-10-14",
    "hasta": "2026-12-21"
   },
-  "NCAAMB|TL2": {
-   "grupo": "NCAAMB",
-   "codigo": "TL2",
-   "angulo": "triples en sus juegos contra su temporada",
-   "n": 76,
-   "por_unidad": -42.4167,
-   "z": -0.68,
-   "mitades": [
-    -89.9069,
-    -10.5914
-   ],
-   "signo_esperado": -1,
-   "historico_por_unidad": 2.028,
-   "veredicto": "muestra insuficiente",
-   "desde": "2026-12-08",
-   "hasta": "2026-12-22"
-  },
-  "NCAAMB|TL7": {
-   "grupo": "NCAAMB",
-   "codigo": "TL7",
-   "angulo": "posesiones en sus juegos",
-   "n": 76,
-   "por_unidad": 45.1258,
-   "z": 1.66,
-   "mitades": [
-    51.3628,
-    38.1374
-   ],
-   "signo_esperado": 1,
-   "historico_por_unidad": 27.45,
-   "veredicto": "muestra insuficiente",
-   "desde": "2026-12-08",
-   "hasta": "2026-12-22"
-  },
   "LIIGA|TH8": {
    "grupo": "LIIGA",
    "codigo": "TH8",
@@ -5841,11 +5841,11 @@
    "codigo": "TH8",
    "angulo": "descanso largo de los dos (3+ dias)",
    "n": 60,
-   "por_unidad": -0.3811,
-   "z": -1.33,
+   "por_unidad": -0.3868,
+   "z": -1.35,
    "mitades": [
-    -0.2913,
-    -0.471
+    -0.297,
+    -0.4766
    ],
    "signo_esperado": -1,
    "historico_por_unidad": 0.078,
@@ -5977,11 +5977,11 @@
    "codigo": "TS6",
    "angulo": "los dos calientes",
    "n": 52,
-   "por_unidad": 2.1506,
-   "z": 0.81,
+   "por_unidad": 2.2126,
+   "z": 0.83,
    "mitades": [
-    6.4792,
-    -2.1781
+    6.5413,
+    -2.116
    ],
    "signo_esperado": 1,
    "historico_por_unidad": -1.586,
@@ -6057,6 +6057,23 @@
    "desde": "2026-11-23",
    "hasta": "2026-12-21"
   },
+  "BEISBOL|TB5": {
+   "grupo": "BEISBOL",
+   "codigo": "TB5",
+   "angulo": "gira del visitante 6+",
+   "n": 44,
+   "por_unidad": 0.2292,
+   "z": 0.27,
+   "mitades": [
+    0.5556,
+    -0.0971
+   ],
+   "signo_esperado": 1,
+   "historico_por_unidad": -0.048,
+   "veredicto": "muestra insuficiente",
+   "desde": "2026-10-11",
+   "hasta": "2026-12-22"
+  },
   "SHL|TH3": {
    "grupo": "SHL",
    "codigo": "TH3",
@@ -6073,23 +6090,6 @@
    "veredicto": "muestra insuficiente",
    "desde": "2026-10-15",
    "hasta": "2026-12-17"
-  },
-  "BEISBOL|TB5": {
-   "grupo": "BEISBOL",
-   "codigo": "TB5",
-   "angulo": "gira del visitante 6+",
-   "n": 43,
-   "por_unidad": 0.3348,
-   "z": 0.39,
-   "mitades": [
-    0.5628,
-    0.1172
-   ],
-   "signo_esperado": 1,
-   "historico_por_unidad": -0.048,
-   "veredicto": "muestra insuficiente",
-   "desde": "2026-10-11",
-   "hasta": "2026-12-20"
   },
   "LIIGA|TS1": {
    "grupo": "LIIGA",
@@ -6113,11 +6113,11 @@
    "codigo": "TK1",
    "angulo": "segunda noche (cuenta)",
    "n": 36,
-   "por_unidad": 1.3939,
-   "z": 0.94,
+   "por_unidad": 1.4267,
+   "z": 0.96,
    "mitades": [
-    2.4616,
-    0.0298
+    2.493,
+    0.0643
    ],
    "signo_esperado": -1,
    "historico_por_unidad": -1.251,
@@ -6129,29 +6129,29 @@
    "grupo": "NCAAFB",
    "codigo": "TS6",
    "angulo": "los dos calientes",
-   "n": 34,
-   "por_unidad": 0.9083,
-   "z": 0.38,
+   "n": 35,
+   "por_unidad": 0.4427,
+   "z": 0.19,
    "mitades": [
-    4.7413,
-    -2.9246
+    4.7476,
+    -3.623
    ],
    "signo_esperado": 1,
    "historico_por_unidad": 0.535,
    "veredicto": "muestra insuficiente",
    "desde": "2026-10-10",
-   "hasta": "2026-12-18"
+   "hasta": "2026-12-22"
   },
   "NCAAFB|TS5": {
    "grupo": "NCAAFB",
    "codigo": "TS5",
    "angulo": "los dos frios",
    "n": 33,
-   "por_unidad": -2.5448,
+   "por_unidad": -2.5385,
    "z": -0.93,
    "mitades": [
-    -2.665,
-    -2.4317
+    -2.6586,
+    -2.4254
    ],
    "signo_esperado": -1,
    "historico_por_unidad": -1.739,
@@ -6181,11 +6181,11 @@
    "codigo": "TS7",
    "angulo": "sequia de anotacion (cuenta)",
    "n": 31,
-   "por_unidad": -3.2738,
-   "z": -1.07,
+   "por_unidad": -3.2675,
+   "z": -1.06,
    "mitades": [
-    0.7087,
-    -7.0075
+    0.715,
+    -7.0011
    ],
    "signo_esperado": -1,
    "historico_por_unidad": 0.911,
@@ -6215,11 +6215,11 @@
    "codigo": "TH5",
    "angulo": "altitud (Colorado, Utah)",
    "n": 28,
-   "por_unidad": -0.2971,
-   "z": -0.54,
+   "por_unidad": -0.3028,
+   "z": -0.55,
    "mitades": [
-    0.3518,
-    -0.946
+    0.3462,
+    -0.9517
    ],
    "signo_esperado": 1,
    "historico_por_unidad": 0.169,
@@ -6249,11 +6249,11 @@
    "codigo": "TS7",
    "angulo": "sequia de anotacion (cuenta)",
    "n": 24,
-   "por_unidad": 0.3664,
-   "z": 0.41,
+   "por_unidad": 0.3483,
+   "z": 0.39,
    "mitades": [
-    -0.1237,
-    0.8565
+    -0.1388,
+    0.8353
    ],
    "signo_esperado": -1,
    "historico_por_unidad": -0.368,
@@ -6368,11 +6368,11 @@
    "codigo": "TN1",
    "angulo": "jueves por la noche",
    "n": 14,
-   "por_unidad": 12.06,
+   "por_unidad": 12.0663,
    "z": 2.76,
    "mitades": [
-    7.815,
-    16.305
+    7.8213,
+    16.3113
    ],
    "signo_esperado": -1,
    "historico_por_unidad": 0.507,
@@ -6385,11 +6385,11 @@
    "codigo": "TK2",
    "angulo": "tercer juego en 4 noches (cuenta)",
    "n": 13,
-   "por_unidad": 4.7124,
-   "z": 2.93,
+   "por_unidad": 4.7441,
+   "z": 2.95,
    "mitades": [
-    4.9858,
-    4.5074
+    5.0183,
+    4.5384
    ],
    "signo_esperado": -1,
    "historico_por_unidad": -1.503,
@@ -6470,11 +6470,11 @@
    "codigo": "TS6",
    "angulo": "los dos calientes",
    "n": 11,
-   "por_unidad": -0.9635,
-   "z": -1.51,
+   "por_unidad": -0.9692,
+   "z": -1.52,
    "mitades": [
-    0.3387,
-    -2.0486
+    0.333,
+    -2.0543
    ],
    "signo_esperado": 1,
    "historico_por_unidad": 0.059,
@@ -6487,11 +6487,11 @@
    "codigo": "TN3",
    "angulo": "semana corta (cuenta)",
    "n": 10,
-   "por_unidad": 3.0193,
+   "por_unidad": 3.0229,
    "z": 1.09,
    "mitades": [
-    0.2582,
-    5.7804
+    0.2619,
+    5.784
    ],
    "signo_esperado": -1,
    "historico_por_unidad": -1.609,
@@ -6504,17 +6504,34 @@
    "codigo": "TS5",
    "angulo": "los dos frios",
    "n": 9,
-   "por_unidad": 0.0136,
-   "z": 0.02,
+   "por_unidad": 0.0079,
+   "z": 0.01,
    "mitades": [
-    -1.9978,
-    1.6227
+    -2.0035,
+    1.617
    ],
    "signo_esperado": -1,
    "historico_por_unidad": 0.019,
    "veredicto": "muestra insuficiente",
    "desde": "2026-10-15",
    "hasta": "2026-12-11"
+  },
+  "NHL|TS7": {
+   "grupo": "NHL",
+   "codigo": "TS7",
+   "angulo": "sequia de anotacion (cuenta)",
+   "n": 7,
+   "por_unidad": 0.7233,
+   "z": 0.63,
+   "mitades": [
+    -1.1876,
+    2.1565
+   ],
+   "signo_esperado": -1,
+   "historico_por_unidad": 0.305,
+   "veredicto": "muestra insuficiente",
+   "desde": "2026-10-11",
+   "hasta": "2026-12-22"
   },
   "SHL|TH6": {
    "grupo": "SHL",
@@ -6555,34 +6572,17 @@
    "codigo": "TS7",
    "angulo": "sequia de anotacion (cuenta)",
    "n": 7,
-   "por_unidad": 3.8219,
-   "z": 1.3,
+   "por_unidad": 3.884,
+   "z": 1.32,
    "mitades": [
-    6.9786,
-    1.4544
+    7.0407,
+    1.5165
    ],
    "signo_esperado": -1,
    "historico_por_unidad": 0.128,
    "veredicto": "muestra insuficiente",
    "desde": "2026-12-05",
    "hasta": "2026-12-21"
-  },
-  "NHL|TS7": {
-   "grupo": "NHL",
-   "codigo": "TS7",
-   "angulo": "sequia de anotacion (cuenta)",
-   "n": 6,
-   "por_unidad": 0.4097,
-   "z": 0.32,
-   "mitades": [
-    -1.182,
-    2.0014
-   ],
-   "signo_esperado": -1,
-   "historico_por_unidad": 0.305,
-   "veredicto": "muestra insuficiente",
-   "desde": "2026-10-11",
-   "hasta": "2026-12-03"
   },
   "NBA|TS7": {
    "grupo": "NBA",
@@ -6623,11 +6623,11 @@
    "codigo": "TS6",
    "angulo": "los dos calientes",
    "n": 4,
-   "por_unidad": -0.683,
+   "por_unidad": -0.6894,
    "z": -0.33,
    "mitades": [
     0.1579,
-    -1.5239
+    -1.5366
    ],
    "signo_esperado": 1,
    "historico_por_unidad": -1.023,
@@ -6640,11 +6640,11 @@
    "codigo": "TS5",
    "angulo": "los dos frios",
    "n": 4,
-   "por_unidad": -0.0225,
+   "por_unidad": -0.0217,
    "z": -0.01,
    "mitades": [
-    -4.775,
-    4.73
+    -4.7742,
+    4.7308
    ],
    "signo_esperado": -1,
    "historico_por_unidad": -0.364,
@@ -6691,11 +6691,11 @@
    "codigo": "TS5",
    "angulo": "los dos frios",
    "n": 1,
-   "por_unidad": -23.9681,
+   "por_unidad": -23.906,
    "z": 0.0,
    "mitades": [
     null,
-    -23.9681
+    -23.906
    ],
    "signo_esperado": -1,
    "historico_por_unidad": -0.376,
