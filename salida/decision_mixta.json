@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T12:58Z",
+ "generado": "2026-12-24T19:50Z",
  "modo": "sombra",
  "config": {
   "sd_mercado": {
@@ -28,112 +28,10 @@
   "p_ev_pos_min": 0.7
  },
  "explicacion": "nucleo/decision_mixta.py - decisión mixta bayesiana + priorización Hanlon (EN SOMBRA). Solo stdlib.",
- "n_evaluados": 6,
+ "n_evaluados": 4,
  "picks_mixtos": [],
  "oficiales": [],
  "evaluados": [
-  {
-   "liga": "ncaafb",
-   "id": "401874415",
-   "fecha": "2026-12-24",
-   "hora": "13:30",
-   "home": "Tulane Green Wave",
-   "away": "Wyoming Cowboys",
-   "mercado": "Ganador",
-   "lado": "home",
-   "cuota": 1.98,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.4826,
-   "p_modelo": 0.529,
-   "p_post": 0.4988,
-   "sd_logit": 0.2084,
-   "ev_post": -0.0123,
-   "p_ev_pos": 0.453,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 7.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 2.2) +3",
-    "track record -2.8% en 54 +0"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.0123 <= 0.00"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -0.0696,
-     "sd": 0.18
-    },
-    {
-     "capa": "modelo",
-     "delta": 0.065,
-     "peso": 0.35
-    },
-    {
-     "capa": "osciladores (forma -0.09 vs +0.13)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ]
-  },
-  {
-   "liga": "ncaafb",
-   "id": "401874415",
-   "fecha": "2026-12-24",
-   "hora": "13:30",
-   "home": "Tulane Green Wave",
-   "away": "Wyoming Cowboys",
-   "mercado": "Total 45.5",
-   "lado": "under",
-   "cuota": 1.926,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.4957,
-   "p_modelo": 0.5093,
-   "p_post": 0.4957,
-   "sd_logit": 0.18,
-   "ev_post": -0.0453,
-   "p_ev_pos": 0.301,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 2.2) +3",
-    "track record -2.8% en 54 +0",
-    "descalibrado en vivo: 0"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "P: mercado no pertinente o descalibrado",
-     "E: EV posterior -0.0453 <= 0.00",
-     "A: regla del repo: mercado total de NCAAFB descalibrado en vivo: prometio 59% y acerto 49% en 587 casos"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -0.0172,
-     "sd": 0.18
-    }
-   ]
-  },
   {
    "liga": "ncaafb",
    "id": "401874416",
@@ -142,21 +40,21 @@
    "home": "UNLV Rebels",
    "away": "San Diego State Aztecs",
    "mercado": "Ganador",
-   "lado": "home",
-   "cuota": 1.645,
+   "lado": "away",
+   "cuota": 2.8,
    "casa": "DraftKings",
    "fuente": "una_casa",
-   "p_mercado": 0.583,
-   "p_modelo": 0.6023,
-   "p_post": 0.5898,
+   "p_mercado": 0.3425,
+   "p_modelo": 0.3977,
+   "p_post": 0.3614,
    "sd_logit": 0.2084,
-   "ev_post": -0.0298,
-   "p_ev_pos": 0.359,
+   "ev_post": 0.012,
+   "p_ev_pos": 0.536,
    "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
+    "A": 1.2,
+    "B": 0.79,
     "C": 7.0,
-    "puntaje": 0.0
+    "puntaje": 19.46
    },
    "eficacia_por": [
     "validado (publicable) +4",
@@ -164,21 +62,19 @@
     "track record -2.8% en 54 +0"
    ],
    "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.0298 <= 0.00"
-    ]
+    "pasa": true,
+    "fallas": []
    },
    "momento": null,
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": 0.3351,
+     "logit": -0.6522,
      "sd": 0.18
     },
     {
      "capa": "modelo",
-     "delta": 0.028,
+     "delta": 0.083,
      "peso": 0.35
     },
     {
@@ -245,15 +141,15 @@
    "away": "Houston Texans",
    "mercado": "Ganador",
    "lado": "home",
-   "cuota": 3.72,
+   "cuota": 3.44,
    "casa": "DraftKings",
    "fuente": "una_casa",
-   "p_mercado": 0.2584,
+   "p_mercado": 0.2795,
    "p_modelo": 0.4314,
-   "p_post": 0.2584,
+   "p_post": 0.2795,
    "sd_logit": 0.18,
-   "ev_post": -0.0388,
-   "p_ev_pos": 0.383,
+   "ev_post": -0.0385,
+   "p_ev_pos": 0.38,
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
@@ -266,14 +162,14 @@
    "pearl": {
     "pasa": false,
     "fallas": [
-     "E: EV posterior -0.0388 <= 0.00"
+     "E: EV posterior -0.0385 <= 0.00"
     ]
    },
    "momento": null,
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": -1.0543,
+     "logit": -0.9469,
      "sd": 0.18
     },
     {
@@ -292,16 +188,16 @@
    "home": "Philadelphia Eagles",
    "away": "Houston Texans",
    "mercado": "Total 35.5",
-   "lado": "over",
-   "cuota": 1.893,
+   "lado": "under",
+   "cuota": 1.962,
    "casa": "DraftKings",
    "fuente": "una_casa",
-   "p_mercado": 0.5055,
-   "p_modelo": 0.7033,
-   "p_post": 0.5055,
+   "p_mercado": 0.488,
+   "p_modelo": 0.2967,
+   "p_post": 0.488,
    "sd_logit": 0.18,
-   "ev_post": -0.0431,
-   "p_ev_pos": 0.306,
+   "ev_post": -0.0425,
+   "p_ev_pos": 0.315,
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
@@ -317,7 +213,7 @@
     "pasa": false,
     "fallas": [
      "P: mercado no pertinente o descalibrado",
-     "E: EV posterior -0.0431 <= 0.00",
+     "E: EV posterior -0.0425 <= 0.00",
      "A: regla del repo: mercado total de NFL descalibrado en vivo: prometio 59% y acerto 48% en 175 casos"
     ]
    },
@@ -325,7 +221,7 @@
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": 0.022,
+     "logit": -0.048,
      "sd": 0.18
     }
    ]
