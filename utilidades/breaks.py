@@ -4,16 +4,18 @@ utilidades/breaks.py - mercado de BREAKS totales en tenis: del modelo a la decis
 
 Que hace:
   1. Lista los partidos de tenis proximos (salida/proximos.json) con los breaks esperados del modelo, el ajuste por
-     sesgo medido (el modelo sobreestima ~0.3 breaks en tu historial calificado) y la desviacion tipica del error,
-     para que sepas que linea seria "justa" antes de abrir la casa.
+     sesgo medido de su circuito (ATP y WTA por separado) y la desviacion tipica del error, para que sepas que linea seria "justa" antes de abrir la casa.
   2. Recibe la linea y cuotas de la casa (The Odds API no trae breaks, asi que se capturan a mano), calcula la
-     probabilidad de over/under con una normal centrada en el modelo ajustado, el EV de cada lado y decide:
+     probabilidad de Over/Under con la distribucion del modelo (nucleo/breaks_tenis.py; si el partido no la trae, una
+     Poisson de media = modelo ajustado), el EV de cada lado y decide:
         pick solo si |modelo_ajustado - linea| >= UMBRAL (1.0 break), EV > 0 y cuota >= 1.70; siempre 1 unidad.
      Registra la linea en salida/historial_breaks.csv aunque no haya pick (asi se mide tambien la linea de la casa).
   3. calificar_picks.py califica ese archivo contra los breaks reales (bp enfrentados - bp salvados, de tenis.csv):
      acierto, unidades, ROI, y si el modelo le gana a la linea (MAE modelo vs MAE linea).
 
-Sesgo y desviacion se recalculan solos del historial calificado (Breaks, n >= 30); si no hay, usa 0.3 y 2.1.
+El sesgo se recalcula solo del historial calificado de cada circuito (Breaks, n >= 30); si no hay, usa 0.3.
+Hasta el 24-dic-2026 usaba una normal con una sola desviacion para ATP y WTA: inflaba el Over en la linea central
+(los breaks son conteos con cola a la derecha) y daba el mismo margen a los dos circuitos.
 
 Uso (en C:\\Edgeline_repo; salida/ se toma del repo, datos/ de EDGELINE_BASE):
     python utilidades\\breaks.py                                   partidos de hoy y manana con breaks del modelo
@@ -25,12 +27,12 @@ Uso (en C:\\Edgeline_repo; salida/ se toma del repo, datos/ de EDGELINE_BASE):
 """
 import os, sys, csv, json, math, argparse, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from nucleo import io
+from nucleo import breaks_tenis as BT, io
 
 UMBRAL = 1.0          # breaks de diferencia minima entre modelo ajustado y linea
 CUOTA_MIN = 1.70
 UNIDADES = 1.0
-SESGO_DEF, SD_DEF = 0.3, 2.1
+SESGO_DEF = 0.3
 COLS = ["registrado", "liga", "id", "fecha", "home", "away", "torneo", "breaks_modelo", "sesgo", "sd", "breaks_ajustado",
         "linea", "cuota_over", "cuota_under", "p_over", "p_under", "ev_over", "ev_under", "pick", "cuota", "unidades", "motivo"]
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -54,40 +56,32 @@ def _dec(x):
     return v
 
 
-def _phi(z):
-    return 0.5 * (1 + math.erf(z / math.sqrt(2)))
-
-
 def calibracion():
-    """(sesgo = real - modelo, sd del error) del historial calificado de Breaks; defaults si n < 30."""
+    """{circuito: (sesgo = real - modelo, sd del error, n)} del historial calificado de Breaks, ATP y WTA por separado.
+    Con n < 30 el sesgo es el default; sd es solo informativa (None si n < 2)."""
+    err = {"atp": [], "wta": []}
     ruta = _salida("historial_predicciones_calificado.csv")
-    if not os.path.exists(ruta):
-        return -SESGO_DEF, SD_DEF, 0
-    err = []
-    with open(ruta, encoding="utf-8-sig", newline="") as f:
-        for r in csv.DictReader(f):
-            if (r.get("mercado") or "").split()[:1] == ["Breaks"] and r.get("estado") == "calificado":
-                try:
-                    err.append(float(r["real"]) - float(r["valor_modelo"]))
-                except (TypeError, ValueError):
-                    pass
-    n = len(err)
-    if n < 30:
-        return -SESGO_DEF, SD_DEF, n
-    m = sum(err) / n
-    sd = math.sqrt(sum((e - m) ** 2 for e in err) / (n - 1))
-    return round(m, 3), round(sd, 3), n
+    if os.path.exists(ruta):
+        with open(ruta, encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                if (r.get("mercado") or "").split()[:1] == ["Breaks"] and r.get("estado") == "calificado":
+                    try:
+                        err.setdefault(r["liga"], []).append(float(r["real"]) - float(r["valor_modelo"]))
+                    except (TypeError, ValueError):
+                        pass
+    out = {}
+    for liga, e in err.items():
+        n = len(e); m = sum(e) / n if n else 0.0
+        sd = round(math.sqrt(sum((x - m) ** 2 for x in e) / (n - 1)), 3) if n > 1 else None
+        out[liga] = (round(m, 3) if n >= 30 else -SESGO_DEF, sd, n)
+    return out
 
 
-def probabilidades(ajustado, linea, sd):
-    """p_over, p_under, p_push con normal(ajustado, sd); linea entera -> push posible (breaks son enteros)."""
-    if abs(linea - round(linea)) < 1e-9:
-        p_over = 1 - _phi((linea + 0.5 - ajustado) / sd)
-        p_under = _phi((linea - 0.5 - ajustado) / sd)
-    else:
-        p_over = 1 - _phi((linea - ajustado) / sd)
-        p_under = 1 - p_over
-    return p_over, p_under, max(0.0, 1 - p_over - p_under)
+def probabilidades(ajustado, linea, dist=None):
+    """p_over, p_under, p_push y desviacion tipica con la distribucion del modelo o, si no hay, Poisson(ajustado)."""
+    pmf = dist or BT.conteo(ajustado, 1.0)
+    m = BT.media(pmf)
+    return BT.p_linea(pmf, linea) + (math.sqrt(sum((k - m) ** 2 * p for k, p in enumerate(pmf))),)
 
 
 def partidos(dias=2):
@@ -112,6 +106,7 @@ def partidos(dias=2):
             continue
         out.append({"liga": p["liga"], "id": str(p["id"]), "fecha": p["fecha"], "hora": p.get("hora", ""), "torneo": p.get("torneo", ""),
                     "home": p["home"]["nombre"], "away": p["away"]["nombre"], "breaks": b, "ajustado": ajustado,
+                    "dist": (p["modelo"].get("breaks") or {}).get("dist"),
                     "games": p["modelo"].get("total"), "nota": p["modelo"].get("nota", "")})
     return sorted(out, key=lambda x: (x["fecha"], x["hora"]))
 
@@ -124,12 +119,13 @@ def buscar(ps, clave):
     return [p for p in ps if k in io.norm(p["home"]) or k in io.norm(p["away"])]
 
 
-def decidir(p, linea, c_over, c_under, sesgo, sd):
+def decidir(p, linea, c_over, c_under, sesgo):
     if p.get("ajustado"):
         sesgo = 0.0                         # no se corrige dos veces
     aj = p["breaks"] + sesgo
-    po, pu, _ = probabilidades(aj, linea, sd)
-    ev_o, ev_u = po * c_over - 1, pu * c_under - 1
+    po, pu, push, sd = probabilidades(aj, linea, p.get("dist"))
+    sd = round(sd, 3)
+    ev_o, ev_u = po * c_over + push - 1, pu * c_under + push - 1      # en linea entera el push devuelve la apuesta
     dif = aj - linea
     pick, cuota, motivo = "", "", ""
     if abs(dif) < UMBRAL:
@@ -167,16 +163,18 @@ def main():
     ap.add_argument("args", nargs="*")
     ap.add_argument("--dias", type=int, default=2)
     a = ap.parse_args()
-    sesgo, sd, n = calibracion()
+    cal = calibracion()
     ps = partidos(a.dias)
-    print("Calibracion: sesgo %+.2f breaks (real - modelo), sd del error %.2f, n=%d%s" % (sesgo, sd, n, "" if n >= 30 else " (defaults)"))
+    for liga, (sesgo, sd, n) in sorted(cal.items()):
+        print("Calibracion %s: sesgo %+.2f breaks (real - modelo), sd del error %s, n=%d%s" % (
+            liga.upper(), sesgo, "%.2f" % sd if sd is not None else "-", n, "" if n >= 30 else " (sesgo por default)"))
     if a.accion == "ver":
         if not ps:
             print("Sin partidos de tenis con modelo en salida/proximos.json para %d dia(s)." % a.dias); return
         print("%-5s %-7s %-6s %-30s %-30s %6s %6s  %s" % ("liga", "id", "hora", "jugador 1", "jugador 2", "model", "ajust", "torneo"))
         for p in ps:
             print("%-5s %-7s %-6s %-30s %-30s %6.1f %6.1f  %s" % (p["liga"], p["id"], p["hora"], p["home"][:30], p["away"][:30],
-                                                                 p["breaks"], p["breaks"] + (0.0 if p.get("ajustado") else sesgo), p["torneo"]))
+                                                                 p["breaks"], p["breaks"] + (0.0 if p.get("ajustado") else cal[p["liga"]][0]), p["torneo"]))
         print("\nLinea justa ~ 'ajust'. Pick solo si la casa esta a >= %.1f break de distancia y cuota >= %.2f." % (UMBRAL, CUOTA_MIN))
         print("Cargar linea: python utilidades\\breaks.py linea <apellido|id> <linea> <cuota over> <cuota under>")
         return
@@ -192,7 +190,7 @@ def main():
         for p in m: print("  %s  %s vs %s  (%s %s)" % (p["id"], p["home"], p["away"], p["fecha"], p["hora"]))
         return 1
     p = m[0]
-    fila = decidir(p, linea, co, cu, sesgo, sd)
+    fila = decidir(p, linea, co, cu, cal[p["liga"]][0])
     registrar(fila)
     print("%s vs %s  (%s, %s %s)" % (p["home"], p["away"], p["torneo"], p["fecha"], p["hora"]))
     print("  modelo %.1f breaks (%.1f games) -> ajustado %.1f;  linea %g  over %.2f / under %.2f" % (p["breaks"], p["games"] or 0, fila["breaks_ajustado"], linea, co, cu))

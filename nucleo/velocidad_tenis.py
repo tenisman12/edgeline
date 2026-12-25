@@ -93,7 +93,7 @@ def produccion(base):
     return S
 
 
-ALIAS = {"china open": "beijing", "rolex shanghai masters": "shanghai masters", "shanghai": "shanghai masters",
+ALIAS = {"french open": "roland garros", "china open": "beijing", "rolex shanghai masters": "shanghai masters", "shanghai": "shanghai masters",
          "wuhan open": "wuhan", "japan open": "tokyo", "toray pan pacific open": "tokyo", "kinoshita group japan open": "tokyo",
          "erste bank open": "vienna", "swiss indoors basel": "basel", "rolex paris masters": "paris masters",
          "national bank open": "montreal", "cincinnati open": "cincinnati masters", "western southern open": "cincinnati masters",

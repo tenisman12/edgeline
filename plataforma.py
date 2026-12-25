@@ -809,6 +809,24 @@ def _pred_base(g, c, fecha, eventos=None):
         except Exception:
             aj_v, v1_, v2_, _tor = 0.0, 0.0, 0.0, ""
         aj_b = AJUSTE_BREAKS.get((g["liga"], bo), 0.0)
+        # breaks: distribucion por numero de sets (nucleo/breaks_tenis.py, medida el 24-dic-2026); si a un jugador le falta
+        # historia queda la formula anterior con su ajuste de sesgo y de torneo
+        br = None
+        try:
+            from nucleo import breaks_tenis as BT
+            br = BT.predecir(BT.produccion(BASE), g["liga"], bo, g.get("superficie", "Hard"), _tor or g.get("torneo") or "", j1, j2, fecha)
+        except Exception as _e:
+            print("  breaks_tenis: %s vs %s con la formula anterior (%s)" % (j1, j2, _e))
+        if br:
+            ex_breaks = [("Breaks esperados", round(br["media"], 1)),
+                         ("Ajuste breaks", round(br["media"] - r["breaks_esperados"], 2)),
+                         ("Breaks: linea justa", br["linea_justa"]),
+                         ("Breaks: Over " + " / ".join(br["over"]), " / ".join("%.0f%%" % (100 * v) for v in br["over"].values()))]
+            p_un_break = round(1 - br["dist"][0], 3)
+        else:
+            ex_breaks = [("Breaks esperados", round(max(0.1, r["breaks_esperados"] + aj_b + aj_v), 1)),
+                         ("Ajuste breaks", round(aj_b + aj_v, 2))]
+            p_un_break = r["p_al_menos_un_break"]
         p1_, capa_min = r["p1"], None
         if g["liga"] == "atp":
             # T1 minutos del partido anterior en el torneo (tanda 3, z 3.87; aprobada 9-oct-2026). WTA no paso.
@@ -823,11 +841,11 @@ def _pred_base(g, c, fecha, eventos=None):
         return {"p_home": round(p1_, 4), "p_away": round(1 - p1_, 4), "unidad": "games", "capa_minutos": capa_min,
                 "total": r["games_esperados"], "linea_total": linea, "linea_es_mercado": linea_mkt not in (None, "no"),
                 "p_over": r["p_over_games"], "confianza": _conf(max(p1_, 1 - p1_)),
-                "extra": [("Breaks esperados", round(max(0.1, r["breaks_esperados"] + aj_b + aj_v), 1)),
-                          ("Ajuste breaks", round(aj_b + aj_v, 2)),
+                "breaks": br,
+                "extra": ex_breaks + [
                           ("Velocidad del torneo (breaks)", round(aj_v, 2)),
                           ("Torneo (historial)", _tor),
-                          ("Prob. de al menos un break", r["p_al_menos_un_break"]),
+                          ("Prob. de al menos un break", p_un_break),
                           ("Hold saque local / visita", "%s / %s" % (r["hold_j1"], r["hold_j2"]))],
                 "nota": nota_t}, None
 
