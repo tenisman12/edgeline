@@ -476,6 +476,29 @@ def _games_sets(score):
     return g, ns, True
 
 
+def _validar_breaks(ruta, corte, reps):
+    """Breaks de tenis con el modelo de produccion (nucleo/breaks_tenis.py): ronda por ronda y con los coeficientes
+    entrenados antes del ano de cada partido. Base: la historia de breaks de su circuito y formato."""
+    from nucleo import breaks_tenis as BT
+    H = {}; pend = []; ronda = None
+    filas = BT.leer(ruta)
+    con_pred = {id(r): x for r, x in BT.recorrer(filas, corte)}
+    for r in filas:
+        if (r["fecha"], r["ronda"]) != ronda:            # la base aprende de una ronda cuando ya termino
+            for k, b in pend: H.setdefault(k, []).append(b)
+            pend, ronda = [], (r["fecha"], r["ronda"])
+        if r["breaks"] is None: continue
+        clave = (r["tour"], r["bo"]); pend.append((clave, r["breaks"]))
+        x, B = con_pred.get(id(r)), H.get(clave) or []
+        m = BT.coeficientes(r["tour"], r["bo"], r["fecha"][:4]) if x else None
+        if not m or len(B) <= 200: continue
+        pmf, brk, mb = BT.distribucion(m, x), r["breaks"], sum(B) / len(B)
+        rp_ = reps.setdefault(r["tour"], Rep()); tag = "%d sets" % r["bo"]
+        rp_.add_val("Breaks totales [%s]" % tag, BT.media(pmf), brk, mb)
+        for L in (medio(mb) - 1, medio(mb), medio(mb) + 1):
+            rp_.add_prob("Breaks over/under [%s]" % tag, BT.p_linea(pmf, L)[0], 1 if brk > L else 0, sum(1 for b in B if b > L) / len(B))
+
+
 def validar_tenis(meses, min_j=10):
     ruta = os.path.join(io.BASE, "datos", "tenis.csv")
     if not os.path.exists(ruta):
@@ -492,8 +515,6 @@ def validar_tenis(meses, min_j=10):
     J = {}
     def g(n): return J.setdefault(n, {"sp": 0., "spw": 0., "rp": 0., "rpw": 0., "elo": {}})
     tsp = {}                      # circuito -> [puntos al saque, ganados]
-    from nucleo import velocidad_tenis as VT
-    SV = VT.Senales()             # velocidad del torneo y saque por superficie (capa de breaks, medida 6-oct-2026)
     HH = {}   # lineas base (solo pasado) POR CIRCUITO: ATP y WTA tienen niveles de breaks muy distintos
     for r in rows:
         w, l = r.get("winner_name"), r.get("loser_name")
@@ -553,24 +574,17 @@ def validar_tenis(meses, min_j=10):
                 B = hist["br%d" % bo]
                 RB = RESB.setdefault((tour, bo), [])
                 ajb = (sum(RB[-400:]) / len(RB[-400:])) if len(RB) >= 150 else 0.0     # sesgo de breaks, solo con el pasado
-                AJUSTES_BR.setdefault(tour, {})[str(bo)] = round(ajb, 2)
-                aj_v = VT.ajuste(SV, tour, bo, r.get("tourney_name") or "", p1n, p2n, sup)[0]
-                mu_b = max(0.1, pr["breaks_esperados"] + ajb + aj_v)
-                rp_.add_val("Breaks totales [%s]" % tag, mu_b, brk, sum(B) / len(B))
-                for L in (medio(sum(B) / len(B)) - 1, medio(sum(B) / len(B)), medio(sum(B) / len(B)) + 1):
-                    po = 1 - sum(math.exp(-mu_b) * mu_b ** k / math.factorial(k) for k in range(int(L) + 1))
-                    rp_.add_prob("Breaks over/under [%s]" % tag, po, 1 if brk > L else 0,
-                                 sum(1 for x in B if x > L) / len(B))
+                AJUSTES_BR.setdefault(tour, {})[str(bo)] = round(ajb, 2)     # solo lo usa la formula de respaldo de plataforma
         # historia para lineas base (siempre despues de predecir)
         if ok and games: hist["g%d" % bo].append(games); hist["ss%d" % bo].append(1 if nsets == (2 if bo == 3 else 3) else 0)
         if brk is not None:
             hist["br%d" % bo].append(brk)
             if pr: RESB.setdefault((tour, bo), []).append(brk - pr["breaks_esperados"])
-        SV.actualizar(tour, r.get("tourney_name") or "", sup, r.get("tourney_date", ""), w, l, wsv, wsw, lsv, lsw, tour_spw)
         jw["sp"] += wsv; jw["spw"] += wsw; jw["rp"] += lsv; jw["rpw"] += (lsv - lsw)
         jl["sp"] += lsv; jl["spw"] += lsw; jl["rp"] += wsv; jl["rpw"] += (wsv - wsw)
         exp = 1 / (1 + 10 ** (-(ew - el) / 400)); jw["elo"][sup] = ew + 24 * (1 - exp); jl["elo"][sup] = el - 24 * (1 - exp)
         tt[0] += wsv + lsv; tt[1] += wsw + lsw
+    _validar_breaks(ruta, corte, reps)
     if not reps:
         print("\nTENIS: sin partidos en la ventana."); return
     for tour, rp_ in sorted(reps.items()):

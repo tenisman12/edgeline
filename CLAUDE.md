@@ -417,6 +417,13 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
   `trabajo/minar/2026-10-06_velocidad_tenis.md`): O/U de breaks ATP bo3 skill 11.2% -> 12.6% (z 17.3), ATP bo5 5.3% -> 8.1%
   (z 5.2), WTA bo3 4.1% -> 4.6% (z 8.4). Aplicado en plataforma y en la validacion. Torneo rapido -> menos breaks.
   El torneo de ESPN se casa con el de TML por el ultimo partido de los dos jugadores (o alias).
+  Desde el 24-dic-2026 esa formula es solo el respaldo cuando a un jugador le falta historia (ver abajo).
+- Modelo de BREAKS (24-dic-2026, Alejandro: "busca el mejor modelo... si mejora, implementalo"; `nucleo/breaks_tenis.py`,
+  `modelos/breaks_tenis.json`, `trabajo/minar/2026-12-24_modelo_breaks.md`): distribucion completa = mezcla por numero de sets x
+  COM-Poisson, con fuerzas de saque/resto ajustadas por rival, olvido de 365 dias, superficie, torneo, ELO, ranking y estatura.
+  Prueba 2022-2026 contra el anterior (RPS): ATP bo3 z 10.81, ATP bo5 z 6.87, WTA z 10.67. Se ve en modelo.breaks (media,
+  linea_justa, over, dist) y `utilidades/breaks.py` saca de ahi p Over/Under. Reentrenar una vez al ano, al cerrar la temporada:
+  `python utilidades/entrenar_breaks_tenis.py` (numpy, fuera de Actions). Contra lineas de casa se mide en vivo (historial_breaks.csv).
 - Futbol forma rapida (9-oct-2026, aprobado por Alejandro): `modelos/futbol.py` ELO K 20 -> 40 y OLVIDO 0.98 en las tasas de goles
   (antes todo el historial pesaba igual). Fuera de muestra 1X2 z 1.82 (umbral 1.64), over 2.5 z 1.19; validacion oficial 80 -> 89
   publicables (MLS ganador/empate/totales, Premier y Serie A por 2 goles). La mejora viene de MLS, Liga MX y Premier; Serie A,
