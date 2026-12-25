@@ -46,8 +46,8 @@ Lo genera el bot tres veces al dia. Enlaces (texto plano, se abren sin cuenta):
 - Capas medidas: ELO y diferencial de temporada predicen; en beisbol los osciladores basicos, L10, L5, H2H,
   local/visita y descanso pesan cero. En hockey el back-to-back pesa (44% vs 51% descansado). Rachas de 3+
   derrotas: +2-3 puntos; 3+ victorias: -1-2 puntos. El movimiento de linea es informacion, no ventaja.
-- Tenis breaks: al valor del modelo restar 0.3 (sesgo medido); pick solo si la linea de la casa esta a >= 1 break,
-  cuota >= 1.70, 1 unidad. Error tipico 1.65 breaks.
+- Tenis breaks: usar la probabilidad de Over/Under de la distribucion del modelo (nucleo/breaks_tenis.py), sin restar nada;
+  pick solo si la linea de la casa esta a >= 1 break, cuota >= 1.70, 1 unidad. Error tipico 1.6 breaks en ATP y 2.2 en WTA.
 - Formato del analisis por partido: contexto; modelo (siempre marcador esperado por equipo, ganador, probabilidad,
   total); abridores o porteros con avanzadas; todos los osciladores; mercado y publico; dudas medidas; decision con
   p_final, EV, cuota minima, confianza, unidades, conteo a favor/en contra, por que si / por que no, y siempre un
