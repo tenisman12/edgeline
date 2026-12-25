@@ -65,6 +65,7 @@ def buscar(L, nombre, eq, temp):
     n = _sin_acentos(nombre)
     if not n: return None
     c = L[L.n == n]
+    if c.player_id.nunique() > 1: c = c[(c.e == eq) & (c.season == temp)]        # homonimos: el de este equipo
     if c.empty: c = L[(L.e == eq) & (L.season == temp) & (L.n.str.split().str[-1] == n.split()[-1])]
     ids = c.player_id.unique()
     return int(ids[0]) if len(ids) == 1 else None
@@ -114,7 +115,7 @@ def predecir(datos, dias, ahora):
         for lado, es, e in (("home", 1, j["h"]), ("away", 0, j["a"])):
             nom = x[lado].get("probable") or an.get((x["fecha"], e)); nom = nom.get("nombre") if isinstance(nom, dict) else nom
             pid = buscar(N, nom, e, temp) if nom else None
-            j["ab_" + lado] = (nom + ("" if pid else " (sin historial LMP)")) if nom else ""
+            j["ab_" + lado] = (nom + ("" if pid else " (sin cruce en LMP)")) if nom else ""
             if pid: ids[j["gp"]][es] = pid
         filas.append(dict(gp=j["gp"], fecha=F, temp_=temp, h=j["h"], a=j["a"], rh=np.nan, ra=np.nan, clima="%d degrees" % j["t"], wind="", park=j["park"], hr=hr))
     g = pd.concat([g[~g.gp.isin(ids)], pd.DataFrame(filas)], ignore_index=True)
