@@ -38,6 +38,7 @@ GRUPOS = {"abridor": ["ab_kbb"], "bullpen": ["bp_kbb", "bp_uso"], "bateo": ["ba_
           "osciladores": ["macd_f", "macd_c", "rsi", "racha"], "serie": ["ser_1", "ser_02"], "descanso": ["desc", "gira"]}
 RASGOS = [f for g in GRUPOS.values() for f in g]
 TODOS = ["parque"] + list(GRUPOS)
+EQUIPOS = {"aguilas", "algodoneros", "caneros", "charros", "jaguares", "mayos", "naranjeros", "sultanes", "tomateros", "venados", "yaquis"}
 
 
 def ap(x):
@@ -57,10 +58,10 @@ def parque(s):
     for k, v in (("tomateros", "cul"), ("angel flores", "cul_viejo"), ("sonora", "hmo"), ("valenzuela", "hmo"), ("yaquis", "obr"),
                  ("oroz", "obr_viejo"), ("mariscal", "maz"), ("carranza", "gsv"), ("kuroda", "gsv"), ("almada", "moc"),
                  ("echeverria", "nav"), ("nido", "mxc"), ("b-air", "mxc"), ("farmacias", "mxc"), ("panamericano", "jal"),
-                 ("charros", "jal"), ("monterrey", "mty"), ("bbva", "mty"), ("mobil", "mty"), ("chevron", "tuc"), ("coloso", "nay")):
+                 ("charros", "jal"), ("monterrey", "mty"), ("bbva", "mty"), ("mobil", "mty"), ("chevron", "moc"), ("ley fong", "cul"), ("coloso", "nay")):
         if k in s:
             return v
-    return "otro"
+    return "otro"      # Chevron Park (Mochis) y Juan Ley Fong (Culiacan): nombres 2026-27 de los estadios de siempre
 
 
 def cargar(datos):
@@ -90,8 +91,9 @@ def cargar(datos):
     return g, {k: d for k, d in L.groupby("game_id")}
 
 
-def rasgos(g, L):
-    """Rasgos as-of. X[j, lado] con lado 0 = batea el local, 1 = batea la visita."""
+def rasgos(g, L, anunciados=None):
+    """anunciados: {gp: {1: player_id del abridor local, 0: visita}} para juegos por jugar.
+    Rasgos as-of. X[j, lado] con lado 0 = batea el local, 1 = batea la visita."""
     n = len(g); X = np.zeros((n, 2, len(RASGOS))); ix = {f: i for i, f in enumerate(RASGOS)}
     pit = {}                                  # lanzador -> [bf, k-bb, temporada]  (temporadas pasadas pesan 0.5)
     lig = [2000.0, 0.09 * 2000]               # K-BB% de liga con olvido
@@ -103,6 +105,7 @@ def rasgos(g, L):
 
     def cerrar():
         for r in pend:
+            if r.rh != r.rh: continue            # juego por jugar: no actualiza nada
             d = L.get(r.gp)
             if d is not None:
                 for p in d.itertuples():
@@ -147,6 +150,10 @@ def rasgos(g, L):
             ult.clear(); gira.clear(); serie.clear()
         L0 = lig[1] / lig[0]; d = L.get(r.gp); B0 = lb[1:] / lb[0]
         ab = {}
+        for es_local, pid in ((anunciados or {}).get(r.gp) or {}).items():
+            q = pit.get(pid)
+            if q:
+                w = 0.5 ** (r.temp_ - q[2]); ab[es_local] = (q[1] * w + 120 * L0) / (q[0] * w + 120) - L0
         if d is not None:
             for p in d[d.abridor == 1].itertuples():
                 q = pit.get(p.player_id)
@@ -158,8 +165,7 @@ def rasgos(g, L):
         s = serie.get((r.h, r.a)); s = s if s and (r.fecha - s[0]).days <= 2 else None
         At = (np.mean(asis[r.h]) / np.mean(asl) - 1) if len(asis[r.h]) >= 5 else 0.0
         for lado, (e, o, sg) in enumerate(((r.h, r.a, 1), (r.a, r.h, -1))):
-            f = {"ab_kbb": ab.get(1 - lado if lado else 0, 0.0) * 10}
-            f["ab_kbb"] = ab.get(0 if lado == 0 else 1, 0.0) * 10        # abridor rival del que batea
+            f = {"ab_kbb": ab.get(lado, 0.0) * 10}        # abridor rival del que batea (0 visita, 1 local)
             f["bp_kbb"] = ((bp[o][1] + 300 * L0) / (bp[o][0] + 300) - L0) * 20
             f["bp_uso"] = sum(x for q, x in uso[o] if 0 < (r.fecha - q).days <= 3) / 100 - 1 if uso[o] else 0.0
             v = (bat[e][1:] + 400 * B0) / (bat[e][0] + 400) - B0
@@ -228,7 +234,9 @@ def filtro(hi, ai, pk, day, sea, off, yh, ya, X, act, usa_parque, th, nT, nP):
                 diseno(x, j, hi, ai, pk, X, act, nT, nP)
                 out[j, 0] = x[0] @ m + off[j]; out[j, 1] = x[1] @ m + off[j]
                 Px0 = P @ x[0]; out[j, 2] = x[0] @ Px0; out[j, 3] = x[1] @ (P @ x[1]); out[j, 4] = x[1] @ Px0
-                for s in range(2): ll[j] += lpred(yh[j] if s == 0 else ya[j], out[j, s], out[j, 2 + s], r)
+                for s in range(2):
+                    if yh[j] == yh[j]: ll[j] += lpred(yh[j] if s == 0 else ya[j], out[j, s], out[j, 2 + s], r)
+        if yh[g] != yh[g]: continue
         diseno(x, g, hi, ai, pk, X, act, nT, nP)
         for s in range(2):
             y = yh[g] if s == 0 else ya[g]
@@ -377,6 +385,7 @@ def contra_mercado(g, p, c1, c2, y, S0=2016):
 
 def main():
     a = argparse.ArgumentParser(); a.add_argument("--datos", default=os.path.join(REPO, "trabajo", "datos", "datos")); a.add_argument("--salida", default="")
+    a.add_argument("--guardar", action="store_true", help="escribe modelos/bayes_lmp.json para utilidades/bayes_lmp_sombra.py")
     a = a.parse_args(); g, L = cargar(a.datos); X = rasgos(g, L); D = Datos(g, X); T = g.temp_.values
     print(len(g), "juegos", g.fecha.min().date(), g.fecha.max().date(), "dobles", int(g.dh.sum()), "parques", D.pk)
     i15 = int(np.argmax(T == 2015)); temporadas = [s for s in range(2016, T.max() + 1)]
@@ -448,6 +457,11 @@ def main():
     res["betas"] = {f: [round(float(m[b0 + i]), 4), round(float(V[b0 + i] ** .5), 4)] for i, f in enumerate(RASGOS)}
     res["parques"] = {k: [round(float(m[2 + 2 * nT + i]), 3), round(float(V[2 + 2 * nT + i] ** .5), 3)] for i, k in enumerate(D.pk)}
     print("\nbetas (log carreras, media y sd)", res["betas"]); print("parques", res["parques"]); print("local", m[1], V[1] ** .5)
+    if a.guardar:
+        k = np.isfinite(yo) & np.isfinite(po) & np.isfinite(pmo); w = logit_fit(np.c_[np.ones(k.sum()), lg(pmo[k]), lg(po[k])], yo[k], [0, 1, 0], [25, 10, 10])
+        json.dump({"hasta": str(g.fecha.max().date()), "grupos": TODOS, "th": [float(x) for x in TH[T.max()]], "peso_ganador": 0.35,
+                   "mezcla_total": [round(float(x), 4) for x in w], "medicion": {m: {q_: res["todo"][m][q_] for q_ in ("mezcla_vs_mercado", "roi_mezcla_ev4")} for m in ("ganador", "totales")}},
+                  open(os.path.join(REPO, "modelos", "bayes_lmp.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if a.salida:
         json.dump(res, open(a.salida, "w"), ensure_ascii=False, indent=1); guardar.to_csv(a.salida.replace(".json", ".csv"), index=False)
 
