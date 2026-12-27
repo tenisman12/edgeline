@@ -69,6 +69,16 @@ A nadie que use este repo se le contesta "no hay picks", ni hoy ni mañana ni en
 - `/minar <hipótesis>` — probar una señal o feature nueva con el protocolo de validación, sin tocar los modelos.
 - `/auditar` — estado del track record, calibración, Picks IA contra el modelo, mercados que se caen.
 
+## Lista selecta: 60 % o mas con momio desde 1.75 (27-dic-2026, Alejandro)
+- `utilidades/picks_selectos.py` -> `salida/picks_selectos.json`. Al pedir "los picks", esta lista va PRIMERO; los demas partidos conservan su
+  `pick_partido` como lectura y nunca se presentan como de 60 %. Si la selecta sale vacia, se dan los picks de siempre y desde que linea entraria cada juego.
+- Filtros, todos obligatorios: total de LMP a 9 entradas, linea y momio de ESE juego, los dos abridores con datos, p >= 0.60 (modelo bayesiano +
+  mercado, `utilidades/bayes_lmp_sombra.py`) y momio >= 1.75. Momios de la casa del usuario: `--linea "Mayos,10.5,1.85,1.87"`.
+- Prueba (`trabajo/minar/2026-12-27_picks_selectos.md`): 2017-2026 307 de 474 (64.8 %, momio 1.85); 2023-2026 143 de 229 (62.4 %, +-6).
+  Con p de 50 a 60 % acierta cerca del 50 %: bajar el corte quita la ventaja.
+- NFL no llega a 60 % en ningun mercado con momio 1.75+ (tope 54 %): no entra. Osciladores, angulos y confianza no votan aqui.
+- Alto automatico: con 30+ picks en vivo y acierto por debajo del equilibrio de sus momios, deja de dar selectos.
+
 ## Archivos clave al leer predicciones
 - `salida/proximos.json`: ficha completa por partido (`ficha: 2`). Volcar con `python utilidades/volcar_partidos.py`.
 - `salida/odds_snapshots_2026.csv` y `salida/cuotas_sharp_2026.csv`: cuotas más recientes por `game_id`.
