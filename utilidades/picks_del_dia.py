@@ -10,6 +10,9 @@ Despues elige los picks apostables con una sola regla de entrada:
   - cuota desde 1.70 (sin tope), sin pretemporada, hasta un ganador y un total por partido, ordenados por EV, maximo MAX_PICKS al dia y tope de bank.
 Todo lo demas (leans, minima, revisar, lecturas sin precio) se sigue midiendo en sus historiales, pero NO es pick.
 
+Cada partido lleva ademas `pick_partido`: lo que arrojan los modelos (nucleo/pick_partido.py), aunque la lista oficial salga
+vacia. `picks_modelo` trae los mejores de cada fecha. A quien pregunte por picks siempre se le contesta con esos.
+
 Salida: salida/picks_del_dia.json (decisiones + picks) y salida/historial_picks_dia.csv (los picks oficiales, para calificarlos).
 
 Uso (en C:\\Edgeline_repo, con $env:EDGELINE_BASE = "C:\\Edgeline_repo"):
@@ -26,6 +29,8 @@ try:
     from nucleo import angulos as ANG     # capa cualitativa: angulos activos con su medicion, sin peso en p
 except Exception as _e:                   # sin la capa la lista sigue saliendo igual
     ANG = None; print("  capa de angulos no disponible: %s" % _e)
+
+from nucleo import pick_partido as PP
 
 BASE = os.path.abspath(os.environ.get("EDGELINE_BASE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 MAX_PICKS = int(os.environ.get("EDGELINE_MAX_PICKS", "4"))   # maximo 4 al dia, cada uno con confianza y por que si / por que no (Alejandro, 6-oct-2026)
@@ -222,8 +227,8 @@ def _marca(ap):
     ok = [k for k, v in ap.items() if v.get("apostable")]
     no = ["%s: %s" % (k, v.get("motivo")) for k, v in ap.items() if not v.get("apostable") and v.get("motivo")]
     if ok:
-        return "  >> APOSTABLE: " + ", ".join(ok) + (("  (" + "; ".join(no) + ")") if no else "")
-    return "  (solo lectura: " + "; ".join(no) + ")"
+        return "  >> LISTA OFICIAL: " + ", ".join(ok) + (("  (" + "; ".join(no) + ")") if no else "")
+    return "  (fuera de la lista oficial: " + "; ".join(no) + ")"
 
 
 def apostabilidad(rec, v2, dec_bb):
@@ -468,6 +473,11 @@ def main():
         pass
     hoy = _hoy(); lim = (hoy + dt.timedelta(days=a.dias - 1)).isoformat()
     sel = [p for p in D["partidos"] if hoy.isoformat() <= p["fecha"] <= lim]
+    ahora_cdmx = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) + dt.timedelta(hours=TZ)
+    if not any(not _empezado(p, ahora_cdmx) for p in sel):
+        # nada por jugar en la ventana: se agrega la siguiente fecha con partidos, para que siempre haya picks que dar
+        prox = min((p["fecha"] for p in D["partidos"] if p["fecha"] > lim), default=None)
+        sel += [p for p in D["partidos"] if p["fecha"] == prox]
     publico = {}
     try:
         with io.open(os.path.join(BASE, "salida", "publico.json"), encoding="utf-8") as f:
@@ -535,7 +545,6 @@ def main():
                 t, m = (None if t is None else 100 - t), (None if m is None else 100 - m)
         return t, m
     partidos, cand, regs_ang, regs_t = [], [], [], []
-    ahora_cdmx = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) + dt.timedelta(hours=TZ)
     reg_ts = dt.datetime.now().isoformat(timespec="seconds")
     for p in sel:
         v2 = None
@@ -686,9 +695,21 @@ def main():
             continue
         usados.add(k); bank += c["stake"]; picks.append(c)
     descartados = [c for c in cand if c["fecha"] == hoy.isoformat() and c not in picks]
+    # el pick de cada partido segun los modelos: siempre, con o sin pick oficial
+    recs = {(p["liga"], str(p["id"]), p["fecha"]): p for p in sel}
+    for f in partidos:
+        k = (f["liga"], f["id"], f["fecha"])
+        f["empezado"] = _empezado(recs[k], ahora_cdmx)
+        f["pick_partido"] = PP.elegir(recs[k], f, [c for c in picks if (c["liga"], c["id"], c["fecha"]) == k], descalibrados())
+    picks_modelo = PP.mejores(partidos)
     ahora = dt.datetime.now().isoformat(timespec="seconds")
     # consola
-    print("NIVEL 2 - PICKS SELECCIONADOS %s | %d partidos leidos | %d candidatos que pasaron todas las capas | %d picks (tope %d, bank %.0f%%)" % (
+    for fecha, ks in picks_modelo.items():
+        print("PICKS DE LOS MODELOS %s" % fecha)
+        for i, k in enumerate(ks, 1):
+            print("  %d. %-6s %s %s @ %s | %s" % (i, k["liga"], (k["hora"] or "")[:5], k["away"], k["home"], PP.texto(k)))
+    print("")
+    print("LISTA OFICIAL (con EV, la que mide el track record) %s | %d partidos leidos | %d candidatos que pasaron todas las capas | %d picks (tope %d, bank %.0f%%)" % (
         hoy, len(partidos), len(cand), len(picks), a.max, 100 * bank))
     for i, c in enumerate(picks, 1):
         pub = ("" if c.get("publico_boletos") is None else " | publico %s%% boletos / %s%% dinero" % (c["publico_boletos"], c["publico_dinero"] if c.get("publico_dinero") is not None else "-"))
@@ -703,7 +724,7 @@ def main():
             print("       angulos: %d a favor / %d en contra (sin peso; activos: %s)" % (c["angulos_favor"], c["angulos_contra"], c.get("angulos") or "-"))
     if descartados:
         print("  candidatos fuera del tope: " + "; ".join("%s %s EV %+.1f%%" % (c["liga"], c["pick"], 100 * c["ev"]) for c in descartados[:6]))
-    print("\nNIVEL 1 - LECTURA DE TODOS LOS PARTIDOS (se califica para acumular muestra; NO son picks):")
+    print("\nPICK DE CADA PARTIDO (lo que arrojan los modelos):")
     for f in sorted(partidos, key=lambda x: (x["fecha"], x["liga"], x["hora"] or "")):
         g, t = f["ganador"], f["total"]
         print("  %-6s %s %s %-34s | GANA %-24s %s | %s" % (
@@ -712,18 +733,22 @@ def main():
             ("%s %s %.0f%%" % (t["lado"].upper(), t["linea"], 100 * t["p"]) if t else "total: sin linea"))
             + ("" if f.get("mov_ganador") is None else " | linea %+.1f pp" % f["mov_ganador"])
             + ("  [pretemporada]" if f["pretemporada"] else "")
+            + ("\n         PICK: " + PP.texto(f["pick_partido"]) if f["pick_partido"] else "\n         PICK: pendiente, todavia no hay modelo ni cuota")
             + _marca(f.get("apostable"))
             + (("  | angulos " + ", ".join("%s(%s)" % (x["codigo"], x["equipo"]) for x in f["angulos"])) if f.get("angulos") else ""))
     with io.open(os.path.join(BASE, "salida", "picks_del_dia.json"), "w", encoding="utf-8") as f:
         json.dump({"generado": ahora, "fecha": hoy.isoformat(), "max_picks": a.max, "tope_bank": TOPE_BANK,
                    "como_leer": {
-                       "nivel_2_picks": "'picks': la seleccion. Ya pasaron mercado validado y calibrado, capas medidas, "
+                       "picks_modelo": "'picks_modelo': los mejores picks de cada fecha segun los modelos, y 'pick_partido' en cada "
+                                       "partido. SIEMPRE hay picks: si 'picks' esta vacio se entregan estos, con su probabilidad, "
+                                       "EV, cuota desde la que pagan ('cuota_min') y stake. Nunca se contesta que no hay picks.",
+                       "nivel_2_picks": "'picks': la lista oficial. Ya pasaron mercado validado y calibrado, capas medidas, "
                                         "EV >= +1%%, cuota entre %.2f y %.2f, conteo de senales y el tope de %d al dia. "
-                                        "Esto es lo unico que se apuesta." % (CUOTA_MIN, CUOTA_MAX, a.max),
+                                        "Es la que mide el track record." % (CUOTA_MIN, CUOTA_MAX, a.max),
                        "nivel_2_fuera": "'candidatos_fuera': pasaron todas las capas y quedaron fuera solo por el tope del dia.",
                        "nivel_1_lectura": "'partidos': la prediccion de TODOS los partidos y mercados, con es_lectura=true. "
-                                          "Se registra y se califica para acumular muestra. NO son picks. El campo 'apostable' "
-                                          "de cada mercado dice si puede generar pick y, si no, por que.",
+                                          "Se registra y se califica para acumular muestra. El campo 'apostable' de cada mercado dice "
+                                          "si entra a la lista oficial y, si no, por que.",
                        # Las claves de descalibrados() son tuplas (liga, mercado) y json.dump no las acepta:
                        # reventaba AQUI, despues de imprimir el reporte completo en consola, asi que la corrida
                        # se veia bien y salida/picks_del_dia.json se quedaba con la version anterior.
@@ -738,7 +763,7 @@ def main():
                                   "apunta el angulo contra el modelo. Ninguno paso la validacion: no cambian p ni EV. "
                                   "'angulos_conteo' = cuantos favorecen a cada lado (los de menos de 1 pp no cuentan). "
                                   "Se miden en vivo en salida/angulos_vivo.json."},
-                   "picks": picks, "candidatos_fuera": descartados,
+                   "picks_modelo": picks_modelo, "picks": picks, "candidatos_fuera": descartados,
                    "partidos": partidos}, f, ensure_ascii=False, indent=1)
     rh = os.path.join(BASE, "salida", "historial_picks_dia.csv")
     cols = ["registrado", "liga", "id", "fecha", "home", "away", "origen", "mercado", "lado", "pick", "cuota", "p", "ev", "confianza", "stake", "senales",

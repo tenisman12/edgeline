@@ -67,6 +67,8 @@ def construir(dias=2):
         print("No existe salida/proximos.json"); return {}
     hoy = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=TZ)).date()
     fechas = {(hoy + dt.timedelta(days=i)).isoformat() for i in range(dias)}
+    # si hoy y manana no hay partidos, picks_del_dia.py agrega la siguiente fecha: el resumen la incluye tambien
+    fechas |= set((_cargar("picks_del_dia.json") or {}).get("picks_modelo") or {})
     dec = _indexar((_cargar("decidir.json") or {}).get("partidos"))
     pdd = _cargar("picks_del_dia.json") or {}
     picks_of = _indexar(pdd.get("picks"))
@@ -86,7 +88,9 @@ def construir(dias=2):
         if k in dec: q["sistema_estimado"] = dec[k][0]
         if k in picks_of: q["pick_oficial"] = picks_of[k]
         if k in cand: q["candidato_fuera"] = cand[k]
-        if k in pdd_part: q["decision_picks_dia"] = pdd_part[k][0]
+        if k in pdd_part:
+            q["decision_picks_dia"] = pdd_part[k][0]
+            q["pick_partido"] = pdd_part[k][0].get("pick_partido")
         # movimiento sharp/publico: por nombre de partido "away @ home"
         h, a = _norm(p["home"].get("nombre")), _norm(p["away"].get("nombre"))
         for m in pub.get(p.get("liga"), []):
@@ -100,7 +104,7 @@ def construir(dias=2):
             os.remove(os.path.join(DESTINO, viejo))
     gen = prox.get("generado")
     indice = {"generado": gen, "escrito": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "fechas": sorted(fechas),
-              "tz": "America/Mexico_City", "ligas": {}, "como_leer": "salida/resumen/LEEME.md",
+              "tz": "America/Mexico_City", "picks_modelo": pdd.get("picks_modelo") or {}, "ligas": {}, "como_leer": "salida/resumen/LEEME.md",
               "base_raw": "https://raw.githubusercontent.com/tenisman12/edgeline/main/salida/resumen/"}
     for liga, ps in sorted(por_liga.items()):
         ps.sort(key=lambda x: (x.get("fecha", ""), x.get("hora", "")))
@@ -155,6 +159,13 @@ Lo genera el bot tres veces al dia. Enlaces (texto plano, se abren sin cuenta):
   Ejemplo: https://raw.githubusercontent.com/tenisman12/edgeline/main/salida/resumen/nhl.json
 - Tenis (atp, wta) trae muchos partidos; ademas del archivo completo hay uno por dia, mas chico:
   atp_2026-10-05.json, wta_2026-10-05.json (el indice dice cuales existen). Usa el del dia que te interesa.
+
+## Siempre hay picks
+A quien pregunte por picks se le dan los que arrojan los modelos. Nunca se contesta "no hay picks".
+- indice.json -> picks_modelo: los mejores de cada fecha, de todas las ligas.
+- <liga>.json -> pick_partido en cada partido: pick, p (probabilidad), cuota, ev, cuota_min (desde que cuota paga) y stake.
+- pick_oficial aparece solo cuando el partido entra a la lista oficial; si falta, el pick es pick_partido.
+- El EV y la cuota minima se dicen siempre como vienen, tambien cuando el EV es negativo. No se inventan numeros.
 
 ## Campos de cada partido (partidos_lista)
 - liga, fecha, hora (CDMX), estado, estadio, torneo/ronda/superficie (tenis), serie y nota (playoffs).
