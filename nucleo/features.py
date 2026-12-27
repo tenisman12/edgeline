@@ -189,12 +189,22 @@ def construir(deporte="beisbol", liga=None, min_juegos=5, elo=None):
         set_elo(ELO_HFA, ELO_K, ELO_REGR)
     filas = io.cargar_juegos(deporte, liga)
     juegos = _emparejar(filas)
-    # media de liga-temporada para encoger (Marcel), calculada en una pasada previa
-    lg_stats = _medias_liga_temporada(juegos)
+    # media de liga-temporada para encoger (Marcel) AS-OF: solo con los dias anteriores (27-dic-2026). Antes era la media de
+    # la temporada COMPLETA, o sea que cada juego historico conocia el nivel de carreras de lo que faltaba por jugarse.
+    lg_ac, lg_med, dia, pend = {}, {}, None, []
     acum = {}          # (liga, season, team) -> _Acum
     out, saltados = [], 0
 
     for f, gp, h, a in juegos:
+        if f != dia:                       # equipos y liga aprenden de un dia cuando ese dia ya termino (dobles carteleras)
+            for k_, th_, ta_, h_, a_, sh_, ph_, sa_, pa_ in pend:
+                _actualiza_elo(th_, ta_, sh_, sa_)
+                th_.ult_fecha = ta_.ult_fecha = dia
+                th_.sumar(h_, sh_, ph_); ta_.sumar(a_, sa_, pa_)
+                ac = lg_ac.setdefault(k_, _Acum()); ac.sumar(h_, sh_, ph_); ac.sumar(a_, sa_, pa_)
+            for k_ in {p_[0] for p_ in pend}:
+                lg_med[k_] = lg_ac[k_].tasas() or {}
+            dia, pend = f, []
         lg = io.norm(h.get("league") or h.get("liga"))
         season = str(h.get("season") or f.year)
         th = _clave(acum, lg, season, h.get("team"))
@@ -207,7 +217,7 @@ def construir(deporte="beisbol", liga=None, min_juegos=5, elo=None):
         pre_h, pre_a = th.tasas(), ta.tasas()
         listo = th.j >= min_juegos and ta.j >= min_juegos and pre_h and pre_a
         if listo:
-            med = lg_stats.get((lg, season)) or {}
+            med = lg_med.get((lg, season)) or {}
             fila = {"gamePk": gp, "league": lg, "season": season,
                     "game_date": f.isoformat(),
                     "home": h.get("team"), "away": a.get("team"),
@@ -232,11 +242,8 @@ def construir(deporte="beisbol", liga=None, min_juegos=5, elo=None):
             fila["lg_rs"] = round(med.get("cs") or 4.5, 3)
             out.append(fila)
 
-        # actualizar ELO (MOV simple) y acumular DESPUES de emitir
-        _actualiza_elo(th, ta, csh, csa)
-        th.ult_fecha = f; ta.ult_fecha = f
-        th.sumar(h, csh, cah if cah is not None else csa)
-        ta.sumar(a, csa, caa if caa is not None else csh)
+        # ELO y acumulados: DESPUES de emitir todos los juegos del dia
+        pend.append(((lg, season), th, ta, h, a, csh, cah if cah is not None else csa, csa, caa if caa is not None else csh))
 
     return out, saltados
 
@@ -280,8 +287,8 @@ def _encoge(val, media, n, k=6.0):
     return (n * val + k * media) / (n + k)
 
 def _medias_liga_temporada(juegos):
-    """Media simple de cada stat por (liga, season) para encoger. Una pasada aparte,
-    usando el total de temporada (para el encogimiento no importa la fuga)."""
+    """Media simple de cada stat por (liga, season) con todos los juegos que recibe. La usa nucleo/estado.py para los partidos
+    por jugar (ahi todo es pasado); construir() lleva la suya dia por dia para no ver el resto de la temporada."""
     tmp, out = {}, {}
     for f, gp, h, a in juegos:
         lg = io.norm(h.get("league") or h.get("liga"))
