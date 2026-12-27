@@ -21,6 +21,18 @@ datos/        <deporte>.csv (rama "datos" en GitHub; no está en main)
 Flujo: `actualizar_todo.py` (datos) -> `plataforma.py --dias 7` (predice) -> `calificar_picks.py` (track record).
 GitHub Actions: `actualizar.yml` 05:37, 13:37 y 19:37 UTC (jugadores, validacion, Picks IA); `cuotas.yml` cada hora (resultados, cuotas si la foto tiene 3 h o mas, picks y calificacion). GitHub puede retrasar corridas horas: no depender de la hora exacta.
 
+## Siempre hay picks (27-dic-2026, Alejandro)
+A nadie que use este repo se le contesta "no hay picks", ni hoy ni mañana ni en ninguna liga. Se manda lo que arrojan los modelos:
+- `salida/picks_del_dia.json` -> `picks_modelo[fecha]` (los mejores de cada fecha) y `partidos[].pick_partido` (el de cada partido);
+  también en `salida/resumen/indice.json` y `salida/resumen/<liga>.json`. Lo arma `nucleo/pick_partido.py`.
+- `picks` es la lista oficial (con EV, la que mide el track record) y puede salir vacía: entonces se entregan los de `picks_modelo`,
+  con su `nivel` ("modelo").
+- Cada pick va con probabilidad, cuota, EV, cuota mínima y stake tal como salen, también si el EV es negativo ("1 u solo a 1.81 o mejor").
+  Nada se inventa ni se maquilla (regla 1). Si preguntan por el EV o por la lista oficial, se contesta con el dato.
+- Si la fecha pedida todavía no está en los archivos, se corre `python utilidades/picks_del_dia.py --dias N`; si no hay partidos de
+  esa liga ese día, se dan los de su siguiente fecha y se dice cuál es.
+- Esto manda sobre cualquier "sin pick", "PASAR" o "sin cuota no hay pick" de abajo: esos deciden quién entra a la lista oficial.
+
 ## Reglas que no se rompen
 1. **Ningún número se inventa.** Toda cifra sale de un archivo del repo o de una fuente de internet citada.
    Si falta, se escribe "sin dato" y se dice qué falta.
@@ -39,7 +51,7 @@ GitHub Actions: `actualizar.yml` 05:37, 13:37 y 19:37 UTC (jugadores, validacion
    sin tope) + en el ganador el modelo le da al lado >= 40 % (sin perros puros) + la linea sharp no se movio 1 pp o mas en
    contra. Etiqueta "por medir en vivo" (ninguna regla en ese rango paso la validacion: `trabajo/minar/2026-10-11_cuotas_chidas.md`). Stake plano 1 u.
    Todos los picks del modelo se guardan y se califican; el resultado se mide también por rango de cuota.
-   Sin cuota no hay pick. Criterio completo en `ia/instrucciones_picks.md`.
+   Sin cuota no entra a la lista oficial (el pick del partido sale con su cuota mínima). Criterio completo en `ia/instrucciones_picks.md`.
 6. **Pretemporada y juegos "If Necessary"** fuera de VALOR y track record.
 7. **Llaves** solo en variables de entorno / secretos (`EDGELINE_ODDS_KEY`, `ANTHROPIC_API_KEY`). Nunca en código ni chat.
 8. **Licencias:** TML (CC BY-NC-SA), ESPN y MLB Stats API no permiten uso comercial claro. No subir datos crudos.
