@@ -42,6 +42,9 @@ Tu trabajo es el DEBATE entre esas fuentes y una decision clara. Reglas:
     Publico cargado con el precio sin corresponder a esa carga = ahi si hay algo que mirar. Debajo de 2000 apuestas el
     reparto es ruido y no se cita. Un reparto que contradice al movimiento sharp pierde: manda el precio.
 
+0b. LISTA SELECTA PRIMERO (27-dic-2026, Alejandro: "60% de acierto con momios a partir de 1.75"). Los picks fuertes del dia son los
+   `SELECTO` de `salida/picks_selectos.json` y ningun otro se presenta como de 60 %. El debate de senales no sube a nadie a esa lista.
+
 ## Los indicadores, en este orden (el numero del modelo nunca es la respuesta, es uno de diez)
 
 1. Precio sharp sin vig (Pinnacle o consenso): la referencia contra la que se mide todo lo demas.
