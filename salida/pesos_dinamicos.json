@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T01:08:16Z",
+ "generado": "2026-12-27T07:39:12Z",
  "n0": 300,
  "como_leer": "w_vivo = peso del modelo que mejor predice en vivo (0 = solo Pinnacle, 1 = solo modelo); el peso que se usa = (n * w_vivo + n0 * previo) / (n + n0). z = mejora de log loss de w_vivo contra Pinnacle solo.",
  "pesos": {
@@ -229,17 +229,17 @@
   },
   "lmp|Ganador": {
    "w_vivo": 1.0,
-   "n": 148,
-   "mejora_milesimas": 10.041,
-   "z": 1.11,
+   "n": 151,
+   "mejora_milesimas": 10.83,
+   "z": 1.21,
    "mitades": [
-    10.25,
-    9.833
+    12.007,
+    9.669
    ],
-   "brier_pinnacle": 0.2416,
-   "brier_modelo": 0.2368,
+   "brier_pinnacle": 0.2425,
+   "brier_modelo": 0.2372,
    "previo": 0.25,
-   "w_usado": 0.498
+   "w_usado": 0.501
   },
   "ahl|Total": {
    "w_vivo": 1.0,
@@ -312,18 +312,18 @@
    "w_usado": 0.257
   },
   "lmp|Total": {
-   "w_vivo": 0.15,
-   "n": 105,
-   "mejora_milesimas": 0.295,
-   "z": 0.11,
+   "w_vivo": 0.0,
+   "n": 108,
+   "mejora_milesimas": -0.0,
+   "z": -0.94,
    "mitades": [
-    -0.065,
-    0.649
+    -0.0,
+    0.0
    ],
    "brier_pinnacle": 0.252,
-   "brier_modelo": 0.2573,
+   "brier_modelo": 0.2591,
    "previo": 0.25,
-   "w_usado": 0.224
+   "w_usado": 0.184
   },
   "premier|Ganador": {
    "w_vivo": 0.0,
@@ -437,6 +437,20 @@
    "previo": 0.25,
    "w_usado": 0.204
   },
+  "lmp|Spread": {
+   "w_vivo": 1.0,
+   "n": 67,
+   "mejora_milesimas": 99.737,
+   "z": 2.33,
+   "mitades": [
+    93.25,
+    106.033
+   ],
+   "brier_pinnacle": 0.2763,
+   "brier_modelo": 0.2274,
+   "previo": 0.25,
+   "w_usado": 0.387
+  },
   "laliga|Total": {
    "w_vivo": 1.0,
    "n": 66,
@@ -450,20 +464,6 @@
    "brier_modelo": 0.2323,
    "previo": 0.25,
    "w_usado": 0.385
-  },
-  "lmp|Spread": {
-   "w_vivo": 1.0,
-   "n": 64,
-   "mejora_milesimas": 90.183,
-   "z": 2.04,
-   "mitades": [
-    109.432,
-    70.935
-   ],
-   "brier_pinnacle": 0.2745,
-   "brier_modelo": 0.2303,
-   "previo": 0.25,
-   "w_usado": 0.382
   },
   "ligamx|Ganador": {
    "w_vivo": 0.0,

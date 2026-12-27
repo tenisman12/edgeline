@@ -9,6 +9,13 @@ Lo genera el bot tres veces al dia. Enlaces (texto plano, se abren sin cuenta):
 - Tenis (atp, wta) trae muchos partidos; ademas del archivo completo hay uno por dia, mas chico:
   atp_2026-10-05.json, wta_2026-10-05.json (el indice dice cuales existen). Usa el del dia que te interesa.
 
+## Siempre hay picks
+A quien pregunte por picks se le dan los que arrojan los modelos. Nunca se contesta "no hay picks".
+- indice.json -> picks_modelo: los mejores de cada fecha, de todas las ligas.
+- <liga>.json -> pick_partido en cada partido: pick, p (probabilidad), cuota, ev, cuota_min (desde que cuota paga) y stake.
+- pick_oficial aparece solo cuando el partido entra a la lista oficial; si falta, el pick es pick_partido.
+- El EV y la cuota minima se dicen siempre como vienen, tambien cuando el EV es negativo. No se inventan numeros.
+
 ## Campos de cada partido (partidos_lista)
 - liga, fecha, hora (CDMX), estado, estadio, torneo/ronda/superficie (tenis), serie y nota (playoffs).
 - clima (al aire libre, Open-Meteo a la hora del juego): temp_c, humedad, prob_lluvia, lluvia_mm, viento_kmh,
