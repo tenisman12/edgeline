@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T12:17:03Z",
+ "generado": "2026-12-27T18:47:33Z",
  "tope_logit": 0.35,
  "metodo": "logistica con offset logit(p mercado sin vig), prior N(0, sd) por angulo, MAP + Laplace; prueba 30 % mas reciente",
  "grupos": {
@@ -288,14 +288,14 @@
    "liga": "nfl",
    "mercado": "Total",
    "favorece": "under",
-   "n": 2253,
+   "n": 2435,
    "desde": "2018-09-06",
-   "hasta": "2026-09-28",
+   "hasta": "2026-12-26",
    "prueba": {
-    "n": 676,
-    "mejora_logloss_media": -0.002543,
-    "z": -0.61,
-    "corte": "2023-12-17"
+    "n": 731,
+    "mejora_logloss_media": -0.002764,
+    "z": -0.77,
+    "corte": "2024-10-06"
    },
    "activo": true,
    "forzado": true,
@@ -305,54 +305,54 @@
      "descripcion": "viento 10-20 mph, aire libre",
      "prior_sd": 0.2,
      "beta": 0.3087,
-     "sd_post": 0.0911,
+     "sd_post": 0.0906,
      "pp_aprox_50": 7.66,
-     "n_activo": 456
+     "n_activo": 458
     },
     {
      "codigo": "NOCHE",
      "descripcion": "kickoff >= 20:00 ET",
      "prior_sd": 0.15,
-     "beta": 0.1448,
-     "sd_post": 0.0855,
-     "pp_aprox_50": 3.61,
-     "n_activo": 457
+     "beta": 0.1474,
+     "sd_post": 0.0832,
+     "pp_aprox_50": 3.68,
+     "n_activo": 498
     },
     {
      "codigo": "LUNES",
      "descripcion": "lunes",
      "prior_sd": 0.08,
-     "beta": 0.0352,
-     "sd_post": 0.073,
-     "pp_aprox_50": 0.88,
-     "n_activo": 159
+     "beta": 0.0301,
+     "sd_post": 0.0726,
+     "pp_aprox_50": 0.75,
+     "n_activo": 171
     },
     {
      "codigo": "SPREAD_LE3",
      "descripcion": "spread <= 3",
      "prior_sd": 0.15,
-     "beta": 0.1384,
-     "sd_post": 0.0712,
-     "pp_aprox_50": 3.45,
-     "n_activo": 830
+     "beta": 0.1484,
+     "sd_post": 0.0693,
+     "pp_aprox_50": 3.7,
+     "n_activo": 895
     },
     {
      "codigo": "DESCANSO10",
      "descripcion": "ambos con 10+ dias de descanso",
      "prior_sd": 0.06,
-     "beta": 0.0229,
+     "beta": 0.0232,
      "sd_post": 0.0587,
-     "pp_aprox_50": 0.57,
-     "n_activo": 50
+     "pp_aprox_50": 0.58,
+     "n_activo": 52
     },
     {
      "codigo": "BASE",
      "descripcion": "termino base (todos los totales NFL)",
      "prior_sd": 0.06,
-     "beta": -0.0606,
-     "sd_post": 0.0414,
-     "pp_aprox_50": -1.51,
-     "n_activo": 2253
+     "beta": -0.075,
+     "sd_post": 0.0405,
+     "pp_aprox_50": -1.87,
+     "n_activo": 2435
     }
    ]
   },
