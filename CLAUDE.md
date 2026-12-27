@@ -424,6 +424,15 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
   Prueba 2022-2026 contra el anterior (RPS): ATP bo3 z 10.81, ATP bo5 z 6.87, WTA z 10.67. Se ve en modelo.breaks (media,
   linea_justa, over, dist) y `utilidades/breaks.py` saca de ahi p Over/Under. Reentrenar una vez al ano, al cerrar la temporada:
   `python utilidades/entrenar_breaks_tenis.py` (numpy, fuera de Actions). Contra lineas de casa se mide en vivo (historial_breaks.csv).
+- HANDICAP de tenis (27-dic-2026, Alejandro: "valida el handicap de tenis... todo alto accuracy"; `nucleo/handicap_tenis.py`,
+  `modelos/handicap_tenis.json`, `trabajo/minar/2026-12-27_handicap_tenis.md`): antes tenis no traia spread. Da la distribucion de la
+  diferencia de games y de sets (-1.5 / -2.5) con 9 diferencias as-of (ELO, ranking, saque/resto, games ganados, superficie, ultimos
+  10, edad, descanso, carga). Prueba 2022-2026 (RPS contra lo que se deduce de modelos/tenis.py): ATP bo3 z 11.7, ATP bo5 z 8.4,
+  WTA z 15.5. Contra 214 lineas de casa de oct-nov 2026 empata (Brier 0.2448 contra 0.2448; su lado cubre 50.9 %): sin ventaja
+  demostrada. Se ve en modelo.spread (linea del mercado o la justa) y modelo.handicap; se registra como "Spread" y se califica
+  por games. Medir: `python utilidades/medir_handicap_tenis.py`. Reentrenar una vez al ano: `python utilidades/entrenar_handicap_tenis.py`
+  (los dos con numpy, fuera de Actions). Tambien da P(gana) (modelo.handicap.p_gana_home), que no reemplaza a p_home.
+- tenis.csv trae partidos repetidos en 2026 (nombre de torneo de ESPN y de TML); `handicap_tenis.leer` los quita.
 - Futbol forma rapida (9-oct-2026, aprobado por Alejandro): `modelos/futbol.py` ELO K 20 -> 40 y OLVIDO 0.98 en las tasas de goles
   (antes todo el historial pesaba igual). Fuera de muestra 1X2 z 1.82 (umbral 1.64), over 2.5 z 1.19; validacion oficial 80 -> 89
   publicables (MLS ganador/empate/totales, Premier y Serie A por 2 goles). La mejora viene de MLS, Liga MX y Premier; Serie A,
