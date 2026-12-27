@@ -626,6 +626,17 @@ def revisar_integridad():
     pr = _cargar("proximos.json") or {}
     hoy = _hoy().isoformat()
     partidos = [p for p in pr.get("partidos") or [] if (p.get("fecha") or "") >= hoy and p.get("tipo") != "tenis"]
+    # NFL: nfl_lineas.csv (lineas y QB) contra los resultados. 27-dic-2026: llevaba tres meses congelado sin avisar.
+    try:
+        def _ultima(ruta, ok):
+            with io.open(os.path.join(BASE, "datos", *ruta), encoding="utf-8-sig", newline="") as f:
+                return max((r["game_date"][:10] for r in csv.DictReader(f) if ok(r)), default=None)
+        jug = _ultima(("americano.csv",), lambda r: r.get("league") == "NFL" and r.get("points") not in (None, ""))
+        lin = _ultima(("mercado", "nfl_lineas.csv"), lambda r: r.get("home_score") not in (None, ""))
+        if jug and lin and (dt.date.fromisoformat(jug) - dt.date.fromisoformat(lin)).days > 4:
+            err("integridad", "nfl_lineas.csv llega al %s y los resultados al %s: el modelo NFL predice sin quarterback" % (lin, jug))
+    except Exception as e:
+        warn("integridad", "no se pudo comparar nfl_lineas.csv (%s)" % e)
     # inicio de la temporada por liga: el de la tabla verificada o el primer juego de la temporada en curso segun ESPN
     desde = dict(INICIO_VERIFICADO)
     for lg in set(p["liga"] for p in partidos):

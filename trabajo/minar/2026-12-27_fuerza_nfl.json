@@ -1,0 +1,132 @@
+{
+ "n": 2179,
+ "temporadas": "2019-2026",
+ "modelos": {
+  "casa": {
+   "acierto": 0.6654,
+   "log_loss": 0.60813,
+   "fuerza_mejora_todo": {
+    "milesimas": -12.35,
+    "z": -3.85
+   },
+   "fuerza_mejora_mitad1": {
+    "milesimas": -11.09,
+    "z": -2.32
+   },
+   "fuerza_mejora_mitad2": {
+    "milesimas": -13.6,
+    "z": -3.18
+   }
+  },
+  "fuerza": {
+   "acierto": 0.6599,
+   "log_loss": 0.62048
+  },
+  "motor": {
+   "acierto": 0.6443,
+   "log_loss": 0.63378,
+   "fuerza_mejora_todo": {
+    "milesimas": 13.31,
+    "z": 4.83
+   },
+   "fuerza_mejora_mitad1": {
+    "milesimas": 17.93,
+    "z": 4.57
+   },
+   "fuerza_mejora_mitad2": {
+    "milesimas": 8.69,
+    "z": 2.24
+   }
+  },
+  "americano": {
+   "acierto": 0.6402,
+   "log_loss": 0.63901,
+   "fuerza_mejora_todo": {
+    "milesimas": 18.54,
+    "z": 4.83
+   },
+   "fuerza_mejora_mitad1": {
+    "milesimas": 22.76,
+    "z": 3.94
+   },
+   "fuerza_mejora_mitad2": {
+    "milesimas": 14.32,
+    "z": 2.83
+   }
+  }
+ },
+ "por_temporada": {
+  "2019": {
+   "n": 266,
+   "casa": 0.643,
+   "fuerza": 0.647,
+   "motor": 0.628,
+   "americano": 0.639
+  },
+  "2020": {
+   "n": 266,
+   "casa": 0.677,
+   "fuerza": 0.677,
+   "motor": 0.65,
+   "americano": 0.658
+  },
+  "2021": {
+   "n": 284,
+   "casa": 0.623,
+   "fuerza": 0.637,
+   "motor": 0.648,
+   "americano": 0.613
+  },
+  "2022": {
+   "n": 282,
+   "casa": 0.66,
+   "fuerza": 0.645,
+   "motor": 0.635,
+   "americano": 0.624
+  },
+  "2023": {
+   "n": 285,
+   "casa": 0.677,
+   "fuerza": 0.66,
+   "motor": 0.632,
+   "americano": 0.628
+  },
+  "2024": {
+   "n": 285,
+   "casa": 0.705,
+   "fuerza": 0.695,
+   "motor": 0.67,
+   "americano": 0.684
+  },
+  "2025": {
+   "n": 284,
+   "casa": 0.662,
+   "fuerza": 0.651,
+   "motor": 0.641,
+   "americano": 0.623
+  },
+  "2026": {
+   "n": 227,
+   "casa": 0.678,
+   "fuerza": 0.67,
+   "motor": 0.652,
+   "americano": 0.656
+  }
+ },
+ "spread_en_la_linea": {
+  "n": 2129,
+  "acierto": 0.4965,
+  "dif_2+": {
+   "n": 754,
+   "acierto": 0.5305
+  },
+  "dif_3+": {
+   "n": 401,
+   "acierto": 0.5287
+  },
+  "dif_4+": {
+   "n": 191,
+   "acierto": 0.5236
+  }
+ }
+}
