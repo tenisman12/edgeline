@@ -36,3 +36,18 @@ jobs:
         run: python colectores/recolectar_cuotas_pinnacle.py --ver
       - name: Subir a main
         run: bash utilidades/subir_a_main.sh "pinnacle" "salida/pinnacle_beisbol_*.csv" salida/cuotas_sharp_2026.csv salida/cuotas_casas.json
+      # Lista selecta de LMP con la linea recien bajada (27-dic-2026): cuotas.yml se salta horas y la linea sale 13:00-15:30 CDMX.
+      # Va despues de subir la foto: si falla, la linea de cierre ya quedo guardada.
+      - name: Datos historicos (rama datos)
+        continue-on-error: true
+        run: |
+          git fetch -q --depth 1 origin datos:refs/remotes/origin/datos
+          git archive origin/datos datos | tar -x
+      - name: Lista selecta de LMP (modelo bayesiano de totales)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          pip install -q numpy pandas scipy numba
+          python utilidades/bayes_lmp_sombra.py --dias 1
+          python utilidades/picks_selectos.py
+          bash utilidades/subir_a_main.sh "lista selecta" salida/bayes_lmp.json salida/bayes_lmp_resumen.json salida/historial_bayes_lmp.csv salida/picks_selectos.json
