@@ -647,7 +647,9 @@ def _validar_handicap(ruta, corte, reps):
         tasa = lambda c, L: sum(n for v, n in c.items() if v + L > 0) / B[0]
         x = ([fav * v for v in x[0]], x[1])              # rasgos vistos desde el mejor ranking
         rp_ = reps.setdefault(r["tour"], Rep()); tag = "%d sets" % r["bo"]
+        rp_.partido(id(r))
         dg, ds = HT.distribucion(m, x), HT.distribucion(m, x, "sets")
+        rp_.add_prob("Ganador (modelo de handicap)", HT.p_linea(ds, 0)[0], 1 if sets > 0 else 0, 0.5)
         rp_.add_val("Diferencia de games [%s]" % tag, HT.media(dg), games, sum(v * n for v, n in B[1].items()) / B[0])
         for L in ((-1.5, -3.5, -5.5) if r["bo"] == 3 else (-3.5, -6.5, -9.5)):
             rp_.add_prob("Handicap games [%s]" % tag, HT.p_linea(dg, L)[0], 1 if games + L > 0 else 0, tasa(B[1], L))

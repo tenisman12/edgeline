@@ -115,7 +115,7 @@ def _aplicar_validacion():
     for liga, clave in (("atp", "tenis_ATP"), ("wta", "tenis_WTA")):
         d = dep.get(clave)
         if not d: continue
-        poner(liga, "Ganador", pub(d, "Ganador"))
+        poner(liga, "Ganador", pub(d, "Ganador (modelo de handicap)") or pub(d, "Ganador"))
         ou = [k for k in d if k.startswith("Over/Under games")]
         poner(liga, "Total", bool(ou) and all(pub(d, k) for k in ou))
         hg = [k for k in d if k.startswith("Handicap games")]
@@ -959,7 +959,11 @@ def _pred_base(g, c, fecha, eventos=None):
             ("Diferencia de games esperada (local)", hd["margen"]), ("Handicap de games: linea justa (local)", hd["linea_justa"]),
             ("Handicap de sets", " | ".join("%s %.0f%%" % (k, 100 * v) for k, v in hd["sets"].items()))]
         p1_, capa_min = r["p1"], None
-        if g["liga"] == "atp":
+        if hd:
+            # ganador (27-dic-2026): el modelo del handicap le gana al de modelos/tenis.py (24 meses: ATP 66.2 contra 63.7 %, WTA
+            # 66.6 contra 64.0 %). Ya trae carga y descanso: encima de el T1 no suma (z 1.01) y queda solo con el modelo anterior.
+            p1_ = hd["p_gana_home"]
+        elif g["liga"] == "atp":
             # T1 minutos del partido anterior en el torneo (tanda 3, z 3.87; aprobada 9-oct-2026). WTA no paso.
             try:
                 from nucleo import angulos as _ANG

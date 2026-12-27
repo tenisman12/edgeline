@@ -375,6 +375,19 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
   un nivel, 15+ minima. Lineas compradas con EV > 12 % se ignoran. Textos: modelo y cuota justa primero, EV al final.
 - Lo medido antes del cambio: en NFL la mezcla con 0.5 predijo peor que el cierre (z -2.59); el modelo de NFL no ve QB ni bajas.
 
+## Probabilidad publicada y linea de la casa (27-dic-2026, Alejandro: "que se validen todas las predicciones, todo alto accuracy")
+- `validar_mercados.py` mide tambien en la linea REAL de la casa (`nucleo/lineas_hist.py`, 2018-2026) -> `salida/validacion_linea_casa.json`.
+  En NBA, NCAAMB, NFL, NCAAF, NHL, MLB y 7 ligas de futbol la casa sin comision predice mejor que el modelo en ganador, total y spread, y sumar el
+  modelo no la mejora. Mineria con 41 rasgos: nada le gana. `trabajo/minar/2026-12-27_linea_casa.md`.
+- Cada partido de `proximos.json` trae `publicada`: [{mercado, lado, p, fuente, p_modelo, p_casa}]. ESA es la probabilidad que se le da a
+  Alejandro; la del modelo se muestra al lado como lectura. fuente: casa / modelo / recalibrado / tasa (tasa de la liga).
+- Donde manda la casa, el modelo pesa 0 en decidir_v2, decidir y picks por capas (antes 0.35 y 0.15), y su diferencia con la casa no marca VALOR: el
+  pick sale de una cuota mejor que la justa. `EDGELINE_PESO_CASA=0` regresa a lo anterior.
+- Sin linea historica: `nucleo/recalibrar.py` (uso modelo / recalibrado / mercado en validacion_*.json; `EDGELINE_RECAL=0` lo apaga).
+- La z del validador agrupa el error por partido. Spread y total en la linea de la casa son ~50 %: nunca prometer 57-70 % ahi.
+- Tenis: el ganador sale del modelo del handicap (ATP 66.2 %, WTA 66.6 %); T1 solo cuando falta historia.
+- `utilidades/lineas_alternas.py`: puntos que hay que mover la linea para acertar 70 / 80 %.
+
 ## Integridad de lo que lee el modelo (11-oct-2026, Alejandro: "no quiero esos errores para los demas modelos")
 - Tres errores dieron picks malos sin poner nada en rojo: a la DEL le faltaban las jornadas 1-4 (penny-del.org /spiele solo
   muestra el mes en curso; ahora `recolectar_hockey_ligas.del_links_temporada` recorre todas las vistas por mes), ESPN
