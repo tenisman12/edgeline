@@ -140,6 +140,14 @@ PESO_FIJO_LIGA = {("nfl", "Ganador"): 0.0, ("lmp", "Ganador"): 0.0, ("lvbp", "Ga
 # 27-nov-2026 (Alejandro: "ya no quiero que nada este sin validar"): en LVBP, LIDOM y ABL el modelo de ganador no le gana a la
 # tasa historica (walk-forward 72 meses: z -1.19, -1.24, +1.57 con n 183). Ahi el ganador sale del MERCADO (Pinnacle sin vig
 # + capa de angulos): el precio de Pinnacle es la probabilidad validada y el pick sale de comprar mejor cuota.
+# 27-dic-2026 (trabajo/minar/2026-12-27_linea_casa.md): donde la historia con cuotas dice que la casa predice mejor que el modelo
+# (salida/validacion_linea_casa.json: NBA, NCAA, NFL, NHL, MLB y 7 ligas de futbol), el modelo pesa 0 en vez de 0.35.
+# EDGELINE_PESO_CASA=0 regresa al 0.35.
+def peso_fijo(liga, tipo):
+    from nucleo import anclaje
+    return 0.0 if anclaje.manda_casa(liga, tipo) else PESO_FIJO_LIGA.get((liga, tipo), PESO_FIJO.get(tipo, 0.0))
+
+
 MERCADO_BASE = {"lmp", "lvbp", "lidom", "abl"}
 # 27-nov-2026 (Alejandro: "lo que quiero es ganar"): en LMP la mezcla 0.35 empeora al cierre de BetExplorer (z -1.88, 6 de 7
 # temporadas; CLAUDE.md "LMP, mediciones del 27-nov-2026"): p = mercado + capa de angulos. El modelo queda como FILTRO:
@@ -177,7 +185,7 @@ def _lados(rec, tipo):
 
 
 def _w_txt(rec, tipo):
-    return PESO_FIJO_LIGA.get((rec.get("liga"), tipo), PESO_FIJO.get(tipo, 0.0))
+    return peso_fijo(rec.get("liga"), tipo)
 
 
 def _senales(rec, tipo, lado, p_mod, p_sharp, mov):
@@ -407,7 +415,7 @@ def decidir_mercado(rec, tipo, movs=None):
     m = rec.get("modelo") or {}
     liga = rec["liga"]
     if P_DESDE == "mezcla":
-        w0 = PESO_FIJO_LIGA.get((liga, tipo), PESO_FIJO.get(tipo, 0.0))
+        w0 = peso_fijo(liga, tipo)
     else:
         w0 = PESO_MODELO.get(liga, PESO_DEFAULT)
         try:
