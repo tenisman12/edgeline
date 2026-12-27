@@ -437,6 +437,10 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
 - Con menos de 5 juegos en la temporada los osciladores salen en 0: "sin señal".
 - Osciladores: SIEMPRE se muestran en cada análisis y en por_que_si / por_que_no (`picks_del_dia.osciladores_txt`), sin peso en p.
   Minado 6-oct-2026: NBA z 3.2 sobre el modelo base, z 1.1 sobre las capas de producción (no pasa); NHL, MLB, KBO cero.
+  Fórmula corregida el 27-dic-2026 (Alejandro: "Sí, solo como lectura"; `nucleo/forma.py`): la base son los juegos ANTERIORES a la ventana
+  (antes la incluía y encogía la lectura: NFL 59 %, NHL/NBA 25 %, béisbol 17 %) y `osciladores.z` da cada uno en errores estándar;
+  tendencia = z de forma ±1. Solos leen un poco mejor; sobre el modelo o la casa, 120 pruebas y ninguna pasa (combinaciones incluidas):
+  `trabajo/minar/2026-12-27_osciladores_afinados.md`. Los osc por estadística (osc_L10) y los de tenis siguen con la fórmula anterior.
 - Pick Premium con temporada recién iniciada (`plataforma.temporada_corta`: menos de 5 juegos en la temporada actual, NFL/NCAAFB menos de 3,
   o último juego hace más de 60 días): forma, osciladores y racha no puntúan, fuerza usa solo el ELO, nunca premium; la razón lo dice.
 - NHL: ganador `publicable` desde oct-2026 (z 4.5, n 2,818) pero sin ventaja contra el cierre todavia (CLV z 0.2); no usar el total del modelo como argumento.
