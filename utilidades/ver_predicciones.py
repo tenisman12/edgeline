@@ -286,7 +286,7 @@ def main():
                     print("      TOTAL sin linea publicada todavia (modelo %.2f)" % m["total"])
                 sp = m.get("spread")
                 if sp and sp.get("linea_home") is not None:
-                    nom = {"beisbol": "RUN LINE", "hockey": "PUCK LINE", "futbol": "HANDICAP"}.get(p.get("deporte"), "SPREAD")
+                    nom = {"beisbol": "RUN LINE", "hockey": "PUCK LINE", "futbol": "HANDICAP", "tenis": "HANDICAP DE GAMES"}.get(p.get("deporte"), "SPREAD")
                     print("      %s %+g %s (%s%s)   %s %s   %s %s" % (
                         nom, sp["linea_home"], ab(h), "linea de mercado" if sp.get("linea_es_mercado") else "linea de referencia",
                         ", modelo debajo de la base" if (p.get("validacion") or {}).get("Spread") == "sin_validar" else "",
