@@ -51,5 +51,8 @@ Puntaje de osciladores del Pick Premium contra lo que falla el mercado: n 300, c
 
 ## Veredicto
 Predicción: NO PASA, sigue con peso 0. Lectura: la fórmula corregida (base sin la ventana, en errores estándar, ventana 10) describe
-mejor; propuesta para `nucleo/forma.py`, pendiente de aprobación de Alejandro. Producción no se tocó.
+mejor; propuesta para `nucleo/forma.py`, APLICADA el 27-dic-2026 (aprobada por Alejandro, solo lectura).
+Comprobación con los 183 partidos por equipos de proximos.json: p_final y confianza de decidir.py iguales en los 36 de béisbol; decidir_v2 no
+usa osciladores; el puntaje de Pick Premium se mueve 1.3 puntos en promedio y 21 de 549 lecturas cruzan un corte de puntaje.
+En producción NFL usa ventana 10, y las cifras visibles siguen en sus unidades; la versión en errores estándar va en `osciladores.z`.
 LMP necesita `utilidades/minar_bayes_lmp.py`, que está en la rama bayes-jerarquico-lmp.

@@ -23,7 +23,7 @@ Fuera de temporada (ultimo juego a mas de 60 dias) se marca fuera_de_temporada y
 es la ultima que jugo.
 
 OSCILADORES (comparan la forma reciente con la BASE del mismo equipo):
-  La base son los ultimos BASE_N juegos del equipo (por deporte: beisbol 60, hockey 40, nba 40,
+  La base son los BASE_N juegos del equipo ANTERIORES a la ventana reciente (por deporte: beisbol 60, hockey 40, nba 40,
   americano 17, futbol 20) cruzando temporadas si la actual no alcanza. Asi hay senal desde el
   primer juego de la temporada; antes se comparaba contra la temporada en curso y al inicio todo
   salia en 0. Las ventanas L10/L5/L3 tambien cruzan temporadas mientras la actual tenga menos de
@@ -32,7 +32,11 @@ OSCILADORES (comparan la forma reciente con la BASE del mismo equipo):
   ataque  = anotado por juego L10 / base - 1
   defensa = permitido por juego L10 / base - 1   (negativo = esta permitiendo menos)
   dif5    = diferencial por juego L5 - diferencial por juego base
-  tendencia: Subiendo si forma >= +0.15, Bajando si forma <= -0.15, si no Estable.
+  z       = las mismas cuatro en errores estandar (tope 3): cuanto se sale L10 / L5 del ruido normal del equipo.
+  tendencia: Subiendo si z de forma >= +1, Bajando si <= -1, si no Estable.
+  Hasta el 27-dic-2026 la base incluia la propia ventana y encogia la lectura (beisbol 17 %, hockey y nba 25 %,
+  americano 59 %). Corregida leen un poco mejor solos; siguen sin sumar al modelo ni a la casa (peso 0):
+  trabajo/minar/2026-12-27_osciladores_afinados.md. Con menos de 5 juegos antes de la ventana, la base es toda la historia.
 
 OSCILADORES DETALLADOS (osciladores_detalle), mismas unidades:
   forma3, forma5          %puntos L3 / L5 - base
@@ -468,14 +472,37 @@ def _pstd(xs):
     return math.sqrt(sum((x - m) ** 2 for x in xs) / n)
 
 
+def _puntos(j):
+    return 1.0 if j["gf"] > j["ga"] else (0.5 if j["gf"] == j["ga"] else 0.0)
+
+
+def _base_previa(js, rec, nb):
+    """los nb juegos anteriores a la ventana rec (que es la cola de js); con menos de 5, toda la historia disponible."""
+    prev = js[:len(js) - len(rec)][-nb:]
+    return prev if len(prev) >= 5 else js[-nb:]
+
+
+def _z(rec, base, val):
+    """diferencia rec - base en errores estandar, tope 3; None con menos de 3 juegos recientes o 10 de base."""
+    if len(rec) < 3 or len(base) < 10:
+        return None
+    x, y = [val(j) for j in rec], [val(j) for j in base]
+    sd = _pstd(y)
+    if not sd:
+        return None
+    z = (sum(x) / len(x) - sum(y) / len(y)) / (sd * math.sqrt(1.0 / len(x) + 1.0 / len(y)))
+    return round(max(-3.0, min(3.0, z)), 2)
+
+
 def _osciladores(self, nombre, js, ts):
-    """Osciladores basicos y detallados contra la BASE (ultimos BASE_N juegos, cruzando temporadas)."""
+    """Osciladores basicos y detallados contra la BASE (BASE_N juegos anteriores a cada ventana, cruzando temporadas)."""
     nb = BASE_N.get(self.deporte, 40)
-    base_js = js[-nb:]
     cruza = len(ts) < MIN_TEMP_VENTANAS
     rec_js = js if cruza else ts          # de donde salen L10/L5/L3
-    l10, l5, l3 = _ventana(rec_js[-10:]), _ventana(rec_js[-5:]), _ventana(rec_js[-3:])
-    b = _ventana(base_js)
+    j10, j5, j3 = rec_js[-10:], rec_js[-5:], rec_js[-3:]
+    l10, l5, l3 = _ventana(j10), _ventana(j5), _ventana(j3)
+    base_js, base5 = _base_previa(js, j10, nb), _base_previa(js, j5, nb)
+    b, b5, b3 = _ventana(base_js), _ventana(base5), _ventana(_base_previa(js, j3, nb))
     osc, det = {}, {}
     if not b["n"] or not l10["n"]:
         return osc, det
@@ -484,15 +511,18 @@ def _osciladores(self, nombre, js, ts):
     osc["forma"] = round(l10["pts"] - b["pts"], 3)
     osc["ataque"] = rel(l10["gf"], b["gf"])
     osc["defensa"] = rel(l10["ga"], b["ga"])
-    osc["dif5"] = round(l5["dif"] - b["dif"], 3) if l5["n"] else None
-    osc["tendencia"] = "Subiendo" if osc["forma"] >= 0.15 else ("Bajando" if osc["forma"] <= -0.15 else "Estable")
+    osc["dif5"] = round(l5["dif"] - b5["dif"], 3) if l5["n"] else None
+    osc["z"] = {"forma": _z(j10, base_js, _puntos), "ataque": _z(j10, base_js, lambda j: j["gf"]),
+                "defensa": _z(j10, base_js, lambda j: j["ga"]), "dif5": _z(j5, base5, lambda j: j["gf"] - j["ga"])}
+    zf = osc["z"]["forma"] or 0.0
+    osc["tendencia"] = "Subiendo" if zf >= 1 else ("Bajando" if zf <= -1 else "Estable")
     # detallados
-    det["forma5"] = round(l5["pts"] - b["pts"], 3) if l5["n"] else None
-    det["forma3"] = round(l3["pts"] - b["pts"], 3) if l3["n"] else None
-    det["ataque3"] = rel(l3["gf"], b["gf"]) if l3["n"] else None
-    det["defensa3"] = rel(l3["ga"], b["ga"]) if l3["n"] else None
+    det["forma5"] = round(l5["pts"] - b5["pts"], 3) if l5["n"] else None
+    det["forma3"] = round(l3["pts"] - b3["pts"], 3) if l3["n"] else None
+    det["ataque3"] = rel(l3["gf"], b3["gf"]) if l3["n"] else None
+    det["defensa3"] = rel(l3["ga"], b3["ga"]) if l3["n"] else None
     det["dif10"] = round(l10["dif"] - b["dif"], 3)
-    det["dif3"] = round(l3["dif"] - b["dif"], 3) if l3["n"] else None
+    det["dif3"] = round(l3["dif"] - b3["dif"], 3) if l3["n"] else None
     det["volatilidad10"] = (lambda v: round(v, 3) if v is not None else None)(_pstd([j["gf"] - j["ga"] for j in rec_js[-10:]]))
     loc = [j for j in js if j["home"]][-10:]
     vis = [j for j in js if not j["home"]][-10:]
