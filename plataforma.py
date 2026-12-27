@@ -1137,6 +1137,23 @@ def _pred_base(g, c, fecha, eventos=None):
         r = MODS[dep].predecir(c["st"], h, a, linea_total=tot_m, linea_spread=(-sp if sp is not None else None))
         if not r:
             return None, "equipo sin historial"
+        fuerza = None
+        if g.get("liga") == "nfl" and os.environ.get("EDGELINE_FUERZA_NFL", "1") != "0":
+            # fuerza por equipo CON quarterback (nucleo/fuerza_nfl.py, 27-dic-2026): ganador, margen y spread. El total no cambia.
+            # Si falta historia o el archivo de lineas esta atrasado, queda el ELO de siempre.
+            try:
+                from nucleo import fuerza_nfl as _FN
+                fuerza = _FN.predecir(h, a, fecha, spread=(-sp if sp is not None else None))
+            except Exception as _e:
+                fuerza = {"aplicado": False, "motivo": "error: %s" % str(_e)[:120]}
+            if fuerza and fuerza.get("p_home") is not None:
+                fuerza.update({"aplicado": True, "p_home_elo": r["p_home"], "margen_elo": r["margen_esperado"]})
+                T_, M_ = r["total_esperado"], fuerza["margen"]
+                r = dict(r, p_home=fuerza["p_home"], p_away=round(1 - fuerza["p_home"], 4), margen_esperado=M_,
+                         pts_home=round((T_ + M_) / 2, 1), pts_away=round((T_ - M_) / 2, 1),
+                         confianza="alta" if abs(fuerza["p_home"] - .5) > .15 else "media" if abs(fuerza["p_home"] - .5) > .07 else "baja")
+                if fuerza.get("p_cubre_home") is not None:
+                    r["p_cubre_home"] = fuerza["p_cubre_home"]
         p_h = r["p_home"]; capas = None
         if g.get("liga") == "nfl":
             p_cap, capas = _ajuste_capas_nfl(r["p_home"], h, a)
@@ -1211,12 +1228,19 @@ def _pred_base(g, c, fecha, eventos=None):
                 m["confianza"] = _conf(max(p_h, 1 - p_h))
         if r.get("p_cubre_home") is not None:
             m["spread"] = {"linea_home": sp, "p_home": r["p_cubre_home"], "p_away": 1 - r["p_cubre_home"]}
+        if fuerza is not None:
+            m["fuerza_nfl"] = fuerza
+            if fuerza.get("aplicado"):
+                m["extra"] += [("Fuerza con QB: margen local", "%+.1f (ELO sin QB %+.1f)" % (fuerza["margen"], fuerza["margen_elo"])),
+                               ("QB que abre", "%s / %s" % (fuerza.get("qb_home") or "sin dato", fuerza.get("qb_away") or "sin dato"))]
         if g.get("liga") == "nfl":
             # motor de puntos (nucleo/motor_puntos.py, 10-oct-2026): ataque, defensa y QB titular con Kalman. Solo CONTEXTO:
             # le gana a este modelo sin llegar a z 2 (ganador z 1.65, total 1.41) y no le gana al cierre del mercado.
             try:
                 from nucleo import motor_puntos as _MP
-                rp = _MP.predecir(h, a, fecha, spread=(-sp if sp is not None else None), total=tot_m)
+                fz = fuerza if fuerza and fuerza.get("aplicado") else {}
+                rp = _MP.predecir(h, a, fecha, spread=(-sp if sp is not None else None), total=tot_m,
+                                  qb_home=fz.get("qb_home"), qb_away=fz.get("qb_away"))
                 if rp:
                     m["motor_puntos"] = rp
                     m["extra"] += [("Motor: puntos local / visita", "%.1f / %.1f" % (rp["pts_home"], rp["pts_away"])),

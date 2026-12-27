@@ -265,6 +265,15 @@ A nadie que use este repo se le contesta "no hay picks", ni hoy ni mañana ni en
 - `decidir_v2.PESO_MODELO["nfl"]` 0.5 -> 0.0 (aprobado): con 0.5 la mezcla empeora al cierre (moneyline z -2.59, spread
   -2.57, total -2.13, 2023-2026). Desde el 10-oct (noche) ese peso solo vale para la sombra: p final = modelo (ver abajo).
 
+## NFL: fuerza con quarterback (27-dic-2026, Alejandro: "afina tu analisis y predicciones de NFL")
+- `nucleo/fuerza_nfl.py` + `modelos/fuerza_nfl.json`: ganador, margen y spread del modelo NFL salen de la fuerza de equipo + QB titular (lineas de
+  partidos pasados, margenes y EPA). 2019-2026, n 2,179: acierta 66.0 % contra 64.0 % del ELO y 64.4 % del motor (z 4.83 contra los dos, las dos
+  mitades). La casa acierta 66.5 % y sigue mandando en `publicada`. `trabajo/minar/2026-12-27_fuerza_nfl.md`.
+- `modelo.fuerza_nfl` trae margen, QB usados, `p_home_elo` y `margen_elo`. `EDGELINE_FUERZA_NFL=0` regresa al ELO. El total no cambia.
+- nfl_lineas.csv y el QB titular de ESPN (`salida/nfl_qb.json`) se bajan en cada `actualizar_todo.py`. De octubre a diciembre de 2026 no se bajaban y
+  el motor de puntos corrio sin QB: sus lecturas NFL de esas fechas no sirven para juzgar al QB.
+- Spread: 3+ puntos de diferencia con la linea cubre 52.9 % (n 401): sin ventaja demostrada, no es argumento para dinero.
+
 ## Totales por equipo: validacion y lista oficial (10-oct-2026, Alejandro: "quiero que los totales entren en validacion y prediccion")
 - `validar_mercados.py` califica "Carreras local/visita O/U" (beisbol, con el motor de carreras as-of) y "Goles local/visita O/U"
   (hockey, goles esperados del modelo + prorroga) a la linea ~promedio de cada lado contra la tasa historica. Al 10-oct publicables:
