@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T23:11Z",
+ "generado": "2026-12-27T12:17Z",
  "modo": "sombra",
  "config": {
   "sd_mercado": {
@@ -28,270 +28,31 @@
   "p_ev_pos_min": 0.7
  },
  "explicacion": "nucleo/decision_mixta.py - decisión mixta bayesiana + priorización Hanlon (EN SOMBRA). Solo stdlib.",
- "n_evaluados": 48,
+ "n_evaluados": 64,
  "picks_mixtos": [
   {
-   "liga": "lmp",
-   "id": "mlbapi-850251",
-   "fecha": "2026-12-26",
-   "hora": "19:00",
-   "home": "Jaguares de Nayarit",
-   "away": "Charros de Jalisco",
+   "liga": "nhl",
+   "id": "401893005",
+   "fecha": "2026-12-27",
+   "hora": "14:00",
+   "home": "Chicago Blackhawks",
+   "away": "Philadelphia Flyers",
    "mercado": "Ganador",
    "lado": "home",
-   "cuota": 1.926,
-   "casa": "pinnacle",
-   "fuente": "pinnacle",
-   "p_mercado": 0.4849,
-   "p_modelo": 0.5312,
-   "p_post": 0.5967,
-   "sd_logit": 0.3357,
-   "ev_post": 0.1493,
-   "p_ev_pos": 0.826,
+   "cuota": 2.3,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.417,
+   "p_modelo": 0.4442,
+   "p_post": 0.5037,
+   "sd_logit": 0.1897,
+   "ev_post": 0.1585,
+   "p_ev_pos": 0.928,
    "hanlon": {
     "A": 10.0,
-    "B": 7.25,
-    "C": 8.0,
-    "puntaje": 195.92
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 5.0) +3",
-    "capa medida activa +1"
-   ],
-   "pearl": {
-    "pasa": true,
-    "fallas": []
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (pinnacle)",
-     "logit": -0.0604,
-     "sd": 0.12
-    },
-    {
-     "capa": "filtro local perro LMP",
-     "delta": 0.4523,
-     "peso": 1.0,
-     "sd": 0.31347650285792295,
-     "nota": "walk-forward: {'n': 329, 'roi': 0.10238601823708206, 'z': 1.7326970465616651, 'mitades': [0.06744848484848484, 0.13753658536585367]}"
-    },
-    {
-     "capa": "osciladores (forma -0.17 vs +0.12)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ],
-   "stake_mxn": 1000,
-   "oficial": true
-  },
-  {
-   "liga": "nhl",
-   "id": "401892996",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Buffalo Sabres",
-   "away": "New Jersey Devils",
-   "mercado": "Ganador",
-   "lado": "home",
-   "cuota": 2.24,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.4279,
-   "p_modelo": 0.5114,
-   "p_post": 0.4793,
-   "sd_logit": 0.2169,
-   "ev_post": 0.0736,
-   "p_ev_pos": 0.729,
-   "hanlon": {
-    "A": 7.36,
-    "B": 5.09,
+    "B": 9.51,
     "C": 6.0,
-    "puntaje": 105.27
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "track record +11.0% en 124 +2"
-   ],
-   "pearl": {
-    "pasa": true,
-    "fallas": []
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -0.2904,
-     "sd": 0.18
-    },
-    {
-     "capa": "modelo",
-     "delta": 0.1176,
-     "peso": 0.35
-    },
-    {
-     "capa": "capa de ángulos (sombra)",
-     "delta": 0.09,
-     "peso": 1.0,
-     "sd": 0.06,
-     "nota": "capa bayesiana medida contra el mercado"
-    },
-    {
-     "capa": "osciladores (forma +0.30 vs +0.00)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ],
-   "stake_mxn": 1000,
-   "oficial": false
-  }
- ],
- "oficiales": [
-  "mlbapi-850251|Ganador",
-  "mlbapi-850252|Ganador",
-  "mlbapi-850254|Ganador"
- ],
- "evaluados": [
-  {
-   "liga": "lmp",
-   "id": "mlbapi-850251",
-   "fecha": "2026-12-26",
-   "hora": "19:00",
-   "home": "Jaguares de Nayarit",
-   "away": "Charros de Jalisco",
-   "mercado": "Ganador",
-   "lado": "home",
-   "cuota": 1.926,
-   "casa": "pinnacle",
-   "fuente": "pinnacle",
-   "p_mercado": 0.4849,
-   "p_modelo": 0.5312,
-   "p_post": 0.5967,
-   "sd_logit": 0.3357,
-   "ev_post": 0.1493,
-   "p_ev_pos": 0.826,
-   "hanlon": {
-    "A": 10.0,
-    "B": 7.25,
-    "C": 8.0,
-    "puntaje": 195.92
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 5.0) +3",
-    "capa medida activa +1"
-   ],
-   "pearl": {
-    "pasa": true,
-    "fallas": []
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (pinnacle)",
-     "logit": -0.0604,
-     "sd": 0.12
-    },
-    {
-     "capa": "filtro local perro LMP",
-     "delta": 0.4523,
-     "peso": 1.0,
-     "sd": 0.31347650285792295,
-     "nota": "walk-forward: {'n': 329, 'roi': 0.10238601823708206, 'z': 1.7326970465616651, 'mitades': [0.06744848484848484, 0.13753658536585367]}"
-    },
-    {
-     "capa": "osciladores (forma -0.17 vs +0.12)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ]
-  },
-  {
-   "liga": "nhl",
-   "id": "401892996",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Buffalo Sabres",
-   "away": "New Jersey Devils",
-   "mercado": "Ganador",
-   "lado": "home",
-   "cuota": 2.24,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.4279,
-   "p_modelo": 0.5114,
-   "p_post": 0.4793,
-   "sd_logit": 0.2169,
-   "ev_post": 0.0736,
-   "p_ev_pos": 0.729,
-   "hanlon": {
-    "A": 7.36,
-    "B": 5.09,
-    "C": 6.0,
-    "puntaje": 105.27
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "track record +11.0% en 124 +2"
-   ],
-   "pearl": {
-    "pasa": true,
-    "fallas": []
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -0.2904,
-     "sd": 0.18
-    },
-    {
-     "capa": "modelo",
-     "delta": 0.1176,
-     "peso": 0.35
-    },
-    {
-     "capa": "capa de ángulos (sombra)",
-     "delta": 0.09,
-     "peso": 1.0,
-     "sd": 0.06,
-     "nota": "capa bayesiana medida contra el mercado"
-    },
-    {
-     "capa": "osciladores (forma +0.30 vs +0.00)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ]
-  },
-  {
-   "liga": "nhl",
-   "id": "401893001",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Minnesota Wild",
-   "away": "Winnipeg Jets",
-   "mercado": "Ganador",
-   "lado": "away",
-   "cuota": 2.8,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.3425,
-   "p_modelo": 0.4292,
-   "p_post": 0.3829,
-   "sd_logit": 0.2169,
-   "ev_post": 0.0721,
-   "p_ev_pos": 0.695,
-   "hanlon": {
-    "A": 7.21,
-    "B": 4.33,
-    "C": 6.0,
-    "puntaje": 95.19
+    "puntaje": 174.12
    },
    "eficacia_por": [
     "validado (publicable) +4",
@@ -302,58 +63,55 @@
     "fallas": []
    },
    "momento": {
-    "accion": "sin señal",
-    "delta_lado": 0.0272
+    "accion": "esperar al cierre (su precio va a mejorar)",
+    "delta_lado": -0.0721
    },
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": -0.6522,
+     "logit": -0.3351,
      "sd": 0.18
     },
     {
-     "capa": "modelo",
-     "delta": 0.1285,
-     "peso": 0.35
-    },
-    {
      "capa": "capa de ángulos (sombra)",
-     "delta": 0.0464,
+     "delta": 0.3499,
      "peso": 1.0,
      "sd": 0.06,
      "nota": "capa bayesiana medida contra el mercado"
     },
     {
-     "capa": "osciladores (forma +0.00 vs +0.03)",
+     "capa": "osciladores (forma -0.05 vs +0.12)",
      "delta": 0.0,
      "peso": 0.0,
      "nota": "peso medido 0 (no aportan sobre las capas de producción)"
     }
-   ]
+   ],
+   "stake_mxn": 1000,
+   "oficial": false
   },
   {
    "liga": "nhl",
-   "id": "401893002",
-   "fecha": "2026-12-26",
-   "hora": "21:00",
-   "home": "Calgary Flames",
-   "away": "Vancouver Canucks",
+   "id": "401893006",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "Columbus Blue Jackets",
+   "away": "Edmonton Oilers",
    "mercado": "Ganador",
    "lado": "away",
-   "cuota": 2.5,
-   "casa": "DraftKings",
+   "cuota": 1.571,
+   "casa": "Draft Kings",
    "fuente": "una_casa",
-   "p_mercado": 0.3836,
-   "p_modelo": 0.4507,
-   "p_post": 0.421,
-   "sd_logit": 0.2169,
-   "ev_post": 0.0526,
-   "p_ev_pos": 0.656,
+   "p_mercado": 0.6092,
+   "p_modelo": 0.5459,
+   "p_post": 0.6887,
+   "sd_logit": 0.1897,
+   "ev_post": 0.0819,
+   "p_ev_pos": 0.891,
    "hanlon": {
-    "A": 5.26,
-    "B": 3.46,
+    "A": 8.19,
+    "B": 8.69,
     "C": 6.0,
-    "puntaje": 73.04
+    "puntaje": 153.42
    },
    "eficacia_por": [
     "validado (publicable) +4",
@@ -365,118 +123,54 @@
    },
    "momento": {
     "accion": "apostar ya (su precio va a empeorar)",
-    "delta_lado": 0.0602
+    "delta_lado": 0.1276
    },
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": -0.4743,
+     "logit": 0.444,
      "sd": 0.18
     },
     {
-     "capa": "modelo",
-     "delta": 0.0968,
-     "peso": 0.35
-    },
-    {
      "capa": "capa de ángulos (sombra)",
-     "delta": 0.059,
+     "delta": 0.3501,
      "peso": 1.0,
      "sd": 0.06,
      "nota": "capa bayesiana medida contra el mercado"
     },
     {
-     "capa": "osciladores (forma -0.07 vs +0.00)",
+     "capa": "osciladores (forma +0.12 vs +0.23)",
      "delta": 0.0,
      "peso": 0.0,
      "nota": "peso medido 0 (no aportan sobre las capas de producción)"
     }
-   ]
-  },
-  {
-   "liga": "nhl",
-   "id": "401892994",
-   "fecha": "2026-12-26",
-   "hora": "17:00",
-   "home": "Florida Panthers",
-   "away": "Tampa Bay Lightning",
-   "mercado": "Ganador",
-   "lado": "home",
-   "cuota": 2.0,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.4783,
-   "p_modelo": 0.5025,
-   "p_post": 0.5218,
-   "sd_logit": 0.2169,
-   "ev_post": 0.0435,
-   "p_ev_pos": 0.656,
-   "hanlon": {
-    "A": 4.35,
-    "B": 3.47,
-    "C": 6.0,
-    "puntaje": 67.73
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "track record +11.0% en 124 +2"
    ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "L: el juego ya empezó"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -0.0869,
-     "sd": 0.18
-    },
-    {
-     "capa": "modelo",
-     "delta": 0.0339,
-     "peso": 0.35
-    },
-    {
-     "capa": "capa de ángulos (sombra)",
-     "delta": 0.1401,
-     "peso": 1.0,
-     "sd": 0.06,
-     "nota": "capa bayesiana medida contra el mercado"
-    },
-    {
-     "capa": "osciladores (forma +0.00 vs -0.23)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ]
+   "stake_mxn": 1000,
+   "oficial": false
   },
   {
    "liga": "nhl",
-   "id": "401893004",
-   "fecha": "2026-12-26",
-   "hora": "21:00",
-   "home": "San Jose Sharks",
-   "away": "Vegas Golden Knights",
+   "id": "401893010",
+   "fecha": "2026-12-27",
+   "hora": "18:00",
+   "home": "New York Islanders",
+   "away": "Ottawa Senators",
    "mercado": "Ganador",
-   "lado": "home",
-   "cuota": 2.4,
-   "casa": "DraftKings",
+   "lado": "away",
+   "cuota": 1.505,
+   "casa": "Draft Kings",
    "fuente": "una_casa",
-   "p_mercado": 0.4004,
-   "p_modelo": 0.4515,
-   "p_post": 0.4335,
-   "sd_logit": 0.2169,
-   "ev_post": 0.0404,
-   "p_ev_pos": 0.625,
+   "p_mercado": 0.6369,
+   "p_modelo": 0.5767,
+   "p_post": 0.7134,
+   "sd_logit": 0.1897,
+   "ev_post": 0.0737,
+   "p_ev_pos": 0.886,
    "hanlon": {
-    "A": 4.04,
-    "B": 2.77,
+    "A": 7.37,
+    "B": 8.58,
     "C": 6.0,
-    "puntaje": 57.47
+    "puntaje": 147.14
    },
    "eficacia_por": [
     "validado (publicable) +4",
@@ -486,56 +180,56 @@
     "pasa": true,
     "fallas": []
    },
-   "momento": null,
+   "momento": {
+    "accion": "apostar ya (su precio va a empeorar)",
+    "delta_lado": 0.1136
+   },
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": -0.4038,
+     "logit": 0.5619,
      "sd": 0.18
     },
     {
-     "capa": "modelo",
-     "delta": 0.0732,
-     "peso": 0.35
-    },
-    {
      "capa": "capa de ángulos (sombra)",
-     "delta": 0.063,
+     "delta": 0.35,
      "peso": 1.0,
      "sd": 0.06,
      "nota": "capa bayesiana medida contra el mercado"
     },
     {
-     "capa": "osciladores (forma +0.23 vs -0.10)",
+     "capa": "osciladores (forma -0.05 vs +0.03)",
      "delta": 0.0,
      "peso": 0.0,
      "nota": "peso medido 0 (no aportan sobre las capas de producción)"
     }
-   ]
+   ],
+   "stake_mxn": 1000,
+   "oficial": false
   },
   {
    "liga": "nhl",
-   "id": "401892998",
-   "fecha": "2026-12-26",
+   "id": "401893011",
+   "fecha": "2026-12-27",
    "hora": "19:00",
-   "home": "Washington Capitals",
-   "away": "Columbus Blue Jackets",
+   "home": "Anaheim Ducks",
+   "away": "Colorado Avalanche",
    "mercado": "Ganador",
    "lado": "away",
-   "cuota": 2.54,
-   "casa": "DraftKings",
+   "cuota": 1.571,
+   "casa": "Draft Kings",
    "fuente": "una_casa",
-   "p_mercado": 0.3775,
-   "p_modelo": 0.453,
-   "p_post": 0.4075,
-   "sd_logit": 0.2169,
-   "ev_post": 0.0349,
-   "p_ev_pos": 0.604,
+   "p_mercado": 0.6092,
+   "p_modelo": 0.5502,
+   "p_post": 0.681,
+   "sd_logit": 0.1897,
+   "ev_post": 0.0699,
+   "p_ev_pos": 0.852,
    "hanlon": {
-    "A": 3.49,
-    "B": 2.31,
+    "A": 6.99,
+    "B": 7.81,
     "C": 6.0,
-    "puntaje": 48.73
+    "puntaje": 135.69
    },
    "eficacia_por": [
     "validado (publicable) +4",
@@ -547,57 +241,57 @@
    },
    "momento": {
     "accion": "sin señal",
-    "delta_lado": -0.0295
+    "delta_lado": 0.0211
    },
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": -0.5002,
+     "logit": 0.444,
      "sd": 0.18
     },
     {
-     "capa": "modelo",
-     "delta": 0.1091,
-     "peso": 0.35
-    },
-    {
      "capa": "capa de ángulos (sombra)",
-     "delta": 0.0166,
+     "delta": 0.3144,
      "peso": 1.0,
      "sd": 0.06,
      "nota": "capa bayesiana medida contra el mercado"
     },
     {
-     "capa": "osciladores (forma +0.10 vs +0.23)",
+     "capa": "osciladores (forma +0.15 vs +0.05)",
      "delta": 0.0,
      "peso": 0.0,
      "nota": "peso medido 0 (no aportan sobre las capas de producción)"
     }
-   ]
-  },
+   ],
+   "stake_mxn": 1000,
+   "oficial": false
+  }
+ ],
+ "oficiales": [],
+ "evaluados": [
   {
    "liga": "nhl",
-   "id": "401892999",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Carolina Hurricanes",
-   "away": "Pittsburgh Penguins",
+   "id": "401893005",
+   "fecha": "2026-12-27",
+   "hora": "14:00",
+   "home": "Chicago Blackhawks",
+   "away": "Philadelphia Flyers",
    "mercado": "Ganador",
-   "lado": "away",
-   "cuota": 3.95,
-   "casa": "DraftKings",
+   "lado": "home",
+   "cuota": 2.3,
+   "casa": "Draft Kings",
    "fuente": "una_casa",
-   "p_mercado": 0.2428,
-   "p_modelo": 0.3491,
-   "p_post": 0.2628,
-   "sd_logit": 0.2169,
-   "ev_post": 0.0381,
-   "p_ev_pos": 0.592,
+   "p_mercado": 0.417,
+   "p_modelo": 0.4442,
+   "p_post": 0.5037,
+   "sd_logit": 0.1897,
+   "ev_post": 0.1585,
+   "p_ev_pos": 0.928,
    "hanlon": {
-    "A": 3.81,
-    "B": 2.04,
+    "A": 10.0,
+    "B": 9.51,
     "C": 6.0,
-    "puntaje": 47.35
+    "puntaje": 174.12
    },
    "eficacia_por": [
     "validado (publicable) +4",
@@ -606,808 +300,238 @@
    "pearl": {
     "pasa": true,
     "fallas": []
-   },
-   "momento": {
-    "accion": "sin señal",
-    "delta_lado": -0.0024
-   },
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -1.1374,
-     "sd": 0.18
-    },
-    {
-     "capa": "modelo",
-     "delta": 0.18,
-     "peso": 0.35
-    },
-    {
-     "capa": "capa de ángulos (sombra)",
-     "delta": -0.0741,
-     "peso": 1.0,
-     "sd": 0.06,
-     "nota": "capa bayesiana medida contra el mercado"
-    },
-    {
-     "capa": "osciladores (forma -0.05 vs +0.17)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ]
-  },
-  {
-   "liga": "nhl",
-   "id": "401892997",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Montreal Canadiens",
-   "away": "Toronto Maple Leafs",
-   "mercado": "Ganador",
-   "lado": "home",
-   "cuota": 1.676,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.5721,
-   "p_modelo": 0.607,
-   "p_post": 0.611,
-   "sd_logit": 0.2169,
-   "ev_post": 0.0241,
-   "p_ev_pos": 0.609,
-   "hanlon": {
-    "A": 2.41,
-    "B": 2.42,
-    "C": 6.0,
-    "puntaje": 43.51
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "track record +11.0% en 124 +2"
-   ],
-   "pearl": {
-    "pasa": true,
-    "fallas": []
-   },
-   "momento": {
-    "accion": "sin señal",
-    "delta_lado": -0.005
-   },
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": 0.2904,
-     "sd": 0.18
-    },
-    {
-     "capa": "modelo",
-     "delta": 0.0505,
-     "peso": 0.35
-    },
-    {
-     "capa": "capa de ángulos (sombra)",
-     "delta": 0.1107,
-     "peso": 1.0,
-     "sd": 0.06,
-     "nota": "capa bayesiana medida contra el mercado"
-    },
-    {
-     "capa": "osciladores (forma -0.05 vs -0.20)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ]
-  },
-  {
-   "liga": "lmp",
-   "id": "mlbapi-850252",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Venados de Mazatlan",
-   "away": "Algodoneros de Guasave",
-   "mercado": "Ganador",
-   "lado": "home",
-   "cuota": 2.25,
-   "casa": "pinnacle",
-   "fuente": "pinnacle",
-   "p_mercado": 0.4143,
-   "p_modelo": 0.4967,
-   "p_post": 0.4546,
-   "sd_logit": 0.3474,
-   "ev_post": 0.0228,
-   "p_ev_pos": 0.547,
-   "hanlon": {
-    "A": 2.28,
-    "B": 1.04,
-    "C": 8.0,
-    "puntaje": 34.93
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 5.0) +3",
-    "capa medida activa +1"
-   ],
-   "pearl": {
-    "pasa": true,
-    "fallas": []
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (pinnacle)",
-     "logit": -0.3462,
-     "sd": 0.12
-    },
-    {
-     "capa": "filtro local perro LMP",
-     "delta": 0.164,
-     "peso": 1.0,
-     "sd": 0.32605541244141006,
-     "nota": "walk-forward: {'n': 329, 'roi': 0.10238601823708206, 'z': 1.7326970465616651, 'mitades': [0.06744848484848484, 0.13753658536585367]}"
-    },
-    {
-     "capa": "osciladores (forma -0.08 vs -0.08)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ]
-  },
-  {
-   "liga": "nba",
-   "id": "401910194",
-   "fecha": "2026-12-26",
-   "hora": "21:30",
-   "home": "LA Clippers",
-   "away": "Memphis Grizzlies",
-   "mercado": "Ganador",
-   "lado": "home",
-   "cuota": 3.95,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.2431,
-   "p_modelo": 0.2911,
-   "p_post": 0.2593,
-   "sd_logit": 0.2084,
-   "ev_post": 0.0241,
-   "p_ev_pos": 0.561,
-   "hanlon": {
-    "A": 2.41,
-    "B": 1.36,
-    "C": 5.5,
-    "puntaje": 28.2
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV positivo sin demostrar +1.5",
-    "track record -1.5% en 179 +0"
-   ],
-   "pearl": {
-    "pasa": true,
-    "fallas": []
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -1.1358,
-     "sd": 0.18
-    },
-    {
-     "capa": "modelo",
-     "delta": 0.086,
-     "peso": 0.35
-    },
-    {
-     "capa": "osciladores (forma -0.10 vs +0.07)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ]
-  },
-  {
-   "liga": "nhl",
-   "id": "401893000",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Nashville Predators",
-   "away": "Detroit Red Wings",
-   "mercado": "Ganador",
-   "lado": "away",
-   "cuota": 2.14,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.4486,
-   "p_modelo": 0.464,
-   "p_post": 0.4747,
-   "sd_logit": 0.2169,
-   "ev_post": 0.0158,
-   "p_ev_pos": 0.554,
-   "hanlon": {
-    "A": 1.58,
-    "B": 1.21,
-    "C": 6.0,
-    "puntaje": 24.0
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "track record +11.0% en 124 +2"
-   ],
-   "pearl": {
-    "pasa": true,
-    "fallas": []
-   },
-   "momento": {
-    "accion": "sin señal",
-    "delta_lado": 0.0213
-   },
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -0.2063,
-     "sd": 0.18
-    },
-    {
-     "capa": "modelo",
-     "delta": 0.0217,
-     "peso": 0.35
-    },
-    {
-     "capa": "capa de ángulos (sombra)",
-     "delta": 0.0832,
-     "peso": 1.0,
-     "sd": 0.06,
-     "nota": "capa bayesiana medida contra el mercado"
-    },
-    {
-     "capa": "osciladores (forma +0.00 vs +0.05)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ]
-  },
-  {
-   "liga": "lmp",
-   "id": "mlbapi-850254",
-   "fecha": "2026-12-26",
-   "hora": "19:00",
-   "home": "Mayos de Navojoa",
-   "away": "Naranjeros de Hermosillo",
-   "mercado": "Ganador",
-   "lado": "home",
-   "cuota": 2.12,
-   "casa": "pinnacle",
-   "fuente": "pinnacle",
-   "p_mercado": 0.4401,
-   "p_modelo": 0.4687,
-   "p_post": 0.4762,
-   "sd_logit": 0.3346,
-   "ev_post": 0.0095,
-   "p_ev_pos": 0.521,
-   "hanlon": {
-    "A": 0.95,
-    "B": 0.48,
-    "C": 8.0,
-    "puntaje": 15.26
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 5.0) +3",
-    "capa medida activa +1"
-   ],
-   "pearl": {
-    "pasa": true,
-    "fallas": []
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (pinnacle)",
-     "logit": -0.2408,
-     "sd": 0.12
-    },
-    {
-     "capa": "filtro local perro LMP",
-     "delta": 0.1455,
-     "peso": 1.0,
-     "sd": 0.31231142789346195,
-     "nota": "walk-forward: {'n': 329, 'roi': 0.10238601823708206, 'z': 1.7326970465616651, 'mitades': [0.06744848484848484, 0.13753658536585367]}"
-    },
-    {
-     "capa": "osciladores (forma +0.12 vs +0.05)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ]
-  },
-  {
-   "liga": "ncaafb",
-   "id": "401874422",
-   "fecha": "2026-12-26",
-   "hora": "18:30",
-   "home": "UCF Knights",
-   "away": "Minnesota Golden Gophers",
-   "mercado": "Ganador",
-   "lado": "away",
-   "cuota": 2.4,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.4004,
-   "p_modelo": 0.4544,
-   "p_post": 0.4191,
-   "sd_logit": 0.2084,
-   "ev_post": 0.0058,
-   "p_ev_pos": 0.519,
-   "hanlon": {
-    "A": 0.58,
-    "B": 0.42,
-    "C": 7.0,
-    "puntaje": 10.03
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 2.2) +3",
-    "track record -2.8% en 54 +0"
-   ],
-   "pearl": {
-    "pasa": true,
-    "fallas": []
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -0.4038,
-     "sd": 0.18
-    },
-    {
-     "capa": "modelo",
-     "delta": 0.0773,
-     "peso": 0.35
-    },
-    {
-     "capa": "osciladores (forma +0.09 vs -0.03)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ]
-  },
-  {
-   "liga": "nba",
-   "id": "401910190",
-   "fecha": "2026-12-26",
-   "hora": "17:00",
-   "home": "Brooklyn Nets",
-   "away": "New Orleans Pelicans",
-   "mercado": "Ganador",
-   "lado": "home",
-   "cuota": 1.709,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.5617,
-   "p_modelo": 0.6119,
-   "p_post": 0.5795,
-   "sd_logit": 0.2084,
-   "ev_post": -0.0097,
-   "p_ev_pos": 0.455,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 5.5,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV positivo sin demostrar +1.5",
-    "track record -1.5% en 179 +0"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.0097 <= 0.00",
-     "L: el juego ya empezó"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": 0.2481,
-     "sd": 0.18
-    },
-    {
-     "capa": "modelo",
-     "delta": 0.0725,
-     "peso": 0.35
-    },
-    {
-     "capa": "osciladores (forma +0.25 vs -0.12)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ]
-  },
-  {
-   "liga": "nba",
-   "id": "401910190",
-   "fecha": "2026-12-26",
-   "hora": "17:00",
-   "home": "Brooklyn Nets",
-   "away": "New Orleans Pelicans",
-   "mercado": "Total 221.5",
-   "lado": "over",
-   "cuota": 1.87,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.5108,
-   "p_modelo": 0.5893,
-   "p_post": 0.5108,
-   "sd_logit": 0.18,
-   "ev_post": -0.0448,
-   "p_ev_pos": 0.297,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV positivo sin demostrar +1.5",
-    "track record -1.5% en 179 +0",
-    "descalibrado en vivo: 0"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "P: mercado no pertinente o descalibrado",
-     "E: EV posterior -0.0448 <= 0.00",
-     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 458 casos",
-     "L: el juego ya empezó"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": 0.0432,
-     "sd": 0.18
-    }
-   ]
-  },
-  {
-   "liga": "nhl",
-   "id": "401892994",
-   "fecha": "2026-12-26",
-   "hora": "17:00",
-   "home": "Florida Panthers",
-   "away": "Tampa Bay Lightning",
-   "mercado": "Total 6.5",
-   "lado": "over",
-   "cuota": 2.14,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.4486,
-   "p_modelo": 0.4296,
-   "p_post": 0.4486,
-   "sd_logit": 0.18,
-   "ev_post": -0.04,
-   "p_ev_pos": 0.338,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 3.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "sin validar +1",
-    "track record +11.0% en 124 +2"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.04 <= 0.00",
-     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado",
-     "L: el juego ya empezó"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -0.2063,
-     "sd": 0.18
-    }
-   ]
-  },
-  {
-   "liga": "lmp",
-   "id": "mlbapi-850257",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Aguilas de Mexicali",
-   "away": "Yaquis de Obregon",
-   "mercado": "Ganador",
-   "lado": "away",
-   "cuota": 2.05,
-   "casa": "pinnacle",
-   "fuente": "pinnacle",
-   "p_mercado": 0.4562,
-   "p_modelo": 0.4407,
-   "p_post": 0.4631,
-   "sd_logit": 0.3548,
-   "ev_post": -0.0507,
-   "p_ev_pos": 0.39,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 8.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 5.0) +3",
-    "capa medida activa +1"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.0507 <= 0.00"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (pinnacle)",
-     "logit": -0.1757,
-     "sd": 0.12
-    },
-    {
-     "capa": "filtro local perro LMP",
-     "delta": 0.0276,
-     "peso": 1.0,
-     "sd": 0.3338864490063683,
-     "nota": "walk-forward: {'n': 329, 'roi': 0.10238601823708206, 'z': 1.7326970465616651, 'mitades': [0.06744848484848484, 0.13753658536585367]}"
-    },
-    {
-     "capa": "osciladores (forma -0.20 vs +0.18)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ]
-  },
-  {
-   "liga": "lmp",
-   "id": "mlbapi-850257",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Aguilas de Mexicali",
-   "away": "Yaquis de Obregon",
-   "mercado": "Total 7.0",
-   "lado": "over",
-   "cuota": 1.73,
-   "casa": "pinnacle",
-   "fuente": "pinnacle",
-   "p_mercado": 0.5399,
-   "p_modelo": 0.7083,
-   "p_post": 0.5399,
-   "sd_logit": 0.12,
-   "ev_post": -0.066,
-   "p_ev_pos": 0.099,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 7.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 5.0) +3"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.066 <= 0.00"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (pinnacle)",
-     "logit": 0.1599,
-     "sd": 0.12
-    }
-   ]
-  },
-  {
-   "liga": "lmp",
-   "id": "mlbapi-850252",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Venados de Mazatlan",
-   "away": "Algodoneros de Guasave",
-   "mercado": "Total 9.5",
-   "lado": "under",
-   "cuota": 1.877,
-   "casa": "pinnacle",
-   "fuente": "pinnacle",
-   "p_mercado": 0.498,
-   "p_modelo": 0.5043,
-   "p_post": 0.498,
-   "sd_logit": 0.12,
-   "ev_post": -0.0653,
-   "p_ev_pos": 0.123,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 7.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 5.0) +3"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.0653 <= 0.00"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (pinnacle)",
-     "logit": -0.008,
-     "sd": 0.12
-    }
-   ]
-  },
-  {
-   "liga": "nba",
-   "id": "401910191",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Orlando Magic",
-   "away": "Toronto Raptors",
-   "mercado": "Ganador",
-   "lado": "away",
-   "cuota": 2.5,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.3845,
-   "p_modelo": 0.3862,
-   "p_post": 0.3851,
-   "sd_logit": 0.2084,
-   "ev_post": -0.0373,
-   "p_ev_pos": 0.382,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 5.5,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV positivo sin demostrar +1.5",
-    "track record -1.5% en 179 +0"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.0373 <= 0.00"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -0.4705,
-     "sd": 0.18
-    },
-    {
-     "capa": "modelo",
-     "delta": 0.0025,
-     "peso": 0.35
-    },
-    {
-     "capa": "osciladores (forma +0.10 vs -0.03)",
-     "delta": 0.0,
-     "peso": 0.0,
-     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
-    }
-   ]
-  },
-  {
-   "liga": "nba",
-   "id": "401910191",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Orlando Magic",
-   "away": "Toronto Raptors",
-   "mercado": "Total 216.5",
-   "lado": "under",
-   "cuota": 1.901,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.5022,
-   "p_modelo": 0.4527,
-   "p_post": 0.5022,
-   "sd_logit": 0.18,
-   "ev_post": -0.0453,
-   "p_ev_pos": 0.298,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV positivo sin demostrar +1.5",
-    "track record -1.5% en 179 +0",
-    "descalibrado en vivo: 0"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "P: mercado no pertinente o descalibrado",
-     "E: EV posterior -0.0453 <= 0.00",
-     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 458 casos"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": 0.0088,
-     "sd": 0.18
-    }
-   ]
-  },
-  {
-   "liga": "nhl",
-   "id": "401892995",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Boston Bruins",
-   "away": "New York Islanders",
-   "mercado": "Ganador",
-   "lado": "home",
-   "cuota": 1.769,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.5427,
-   "p_modelo": 0.511,
-   "p_post": 0.5574,
-   "sd_logit": 0.2169,
-   "ev_post": -0.0139,
-   "p_ev_pos": 0.441,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 6.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "track record +11.0% en 124 +2"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.0139 <= 0.00"
-    ]
    },
    "momento": {
     "accion": "esperar al cierre (su precio va a mejorar)",
-    "delta_lado": -0.0608
+    "delta_lado": -0.0721
+   },
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.3351,
+     "sd": 0.18
+    },
+    {
+     "capa": "capa de ángulos (sombra)",
+     "delta": 0.3499,
+     "peso": 1.0,
+     "sd": 0.06,
+     "nota": "capa bayesiana medida contra el mercado"
+    },
+    {
+     "capa": "osciladores (forma -0.05 vs +0.12)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nhl",
+   "id": "401893006",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "Columbus Blue Jackets",
+   "away": "Edmonton Oilers",
+   "mercado": "Ganador",
+   "lado": "away",
+   "cuota": 1.571,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.6092,
+   "p_modelo": 0.5459,
+   "p_post": 0.6887,
+   "sd_logit": 0.1897,
+   "ev_post": 0.0819,
+   "p_ev_pos": 0.891,
+   "hanlon": {
+    "A": 8.19,
+    "B": 8.69,
+    "C": 6.0,
+    "puntaje": 153.42
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "track record +11.0% en 124 +2"
+   ],
+   "pearl": {
+    "pasa": true,
+    "fallas": []
+   },
+   "momento": {
+    "accion": "apostar ya (su precio va a empeorar)",
+    "delta_lado": 0.1276
+   },
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.444,
+     "sd": 0.18
+    },
+    {
+     "capa": "capa de ángulos (sombra)",
+     "delta": 0.3501,
+     "peso": 1.0,
+     "sd": 0.06,
+     "nota": "capa bayesiana medida contra el mercado"
+    },
+    {
+     "capa": "osciladores (forma +0.12 vs +0.23)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nhl",
+   "id": "401893010",
+   "fecha": "2026-12-27",
+   "hora": "18:00",
+   "home": "New York Islanders",
+   "away": "Ottawa Senators",
+   "mercado": "Ganador",
+   "lado": "away",
+   "cuota": 1.505,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.6369,
+   "p_modelo": 0.5767,
+   "p_post": 0.7134,
+   "sd_logit": 0.1897,
+   "ev_post": 0.0737,
+   "p_ev_pos": 0.886,
+   "hanlon": {
+    "A": 7.37,
+    "B": 8.58,
+    "C": 6.0,
+    "puntaje": 147.14
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "track record +11.0% en 124 +2"
+   ],
+   "pearl": {
+    "pasa": true,
+    "fallas": []
+   },
+   "momento": {
+    "accion": "apostar ya (su precio va a empeorar)",
+    "delta_lado": 0.1136
+   },
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.5619,
+     "sd": 0.18
+    },
+    {
+     "capa": "capa de ángulos (sombra)",
+     "delta": 0.35,
+     "peso": 1.0,
+     "sd": 0.06,
+     "nota": "capa bayesiana medida contra el mercado"
+    },
+    {
+     "capa": "osciladores (forma -0.05 vs +0.03)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nhl",
+   "id": "401893011",
+   "fecha": "2026-12-27",
+   "hora": "19:00",
+   "home": "Anaheim Ducks",
+   "away": "Colorado Avalanche",
+   "mercado": "Ganador",
+   "lado": "away",
+   "cuota": 1.571,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.6092,
+   "p_modelo": 0.5502,
+   "p_post": 0.681,
+   "sd_logit": 0.1897,
+   "ev_post": 0.0699,
+   "p_ev_pos": 0.852,
+   "hanlon": {
+    "A": 6.99,
+    "B": 7.81,
+    "C": 6.0,
+    "puntaje": 135.69
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "track record +11.0% en 124 +2"
+   ],
+   "pearl": {
+    "pasa": true,
+    "fallas": []
+   },
+   "momento": {
+    "accion": "sin señal",
+    "delta_lado": 0.0211
+   },
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.444,
+     "sd": 0.18
+    },
+    {
+     "capa": "capa de ángulos (sombra)",
+     "delta": 0.3144,
+     "peso": 1.0,
+     "sd": 0.06,
+     "nota": "capa bayesiana medida contra el mercado"
+    },
+    {
+     "capa": "osciladores (forma +0.15 vs +0.05)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nhl",
+   "id": "401893007",
+   "fecha": "2026-12-27",
+   "hora": "16:00",
+   "home": "St. Louis Blues",
+   "away": "New York Rangers",
+   "mercado": "Ganador",
+   "lado": "home",
+   "cuota": 1.769,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5427,
+   "p_modelo": 0.5735,
+   "p_post": 0.5804,
+   "sd_logit": 0.1897,
+   "ev_post": 0.0267,
+   "p_ev_pos": 0.628,
+   "hanlon": {
+    "A": 2.67,
+    "B": 2.84,
+    "C": 6.0,
+    "puntaje": 50.06
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "track record +11.0% en 124 +2"
+   ],
+   "pearl": {
+    "pasa": true,
+    "fallas": []
+   },
+   "momento": {
+    "accion": "sin señal",
+    "delta_lado": 0.0012
    },
    "pasos": [
     {
@@ -1416,16 +540,210 @@
      "sd": 0.18
     },
     {
-     "capa": "modelo",
-     "delta": -0.0445,
-     "peso": 0.35
-    },
-    {
      "capa": "capa de ángulos (sombra)",
-     "delta": 0.104,
+     "delta": 0.1532,
      "peso": 1.0,
      "sd": 0.06,
      "nota": "capa bayesiana medida contra el mercado"
+    },
+    {
+     "capa": "osciladores (forma +0.05 vs -0.10)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nhl",
+   "id": "401893008",
+   "fecha": "2026-12-27",
+   "hora": "18:00",
+   "home": "Montreal Canadiens",
+   "away": "Dallas Stars",
+   "mercado": "Ganador",
+   "lado": "away",
+   "cuota": 1.87,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5108,
+   "p_modelo": 0.5387,
+   "p_post": 0.5452,
+   "sd_logit": 0.1897,
+   "ev_post": 0.0195,
+   "p_ev_pos": 0.588,
+   "hanlon": {
+    "A": 1.95,
+    "B": 1.95,
+    "C": 6.0,
+    "puntaje": 35.09
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "track record +11.0% en 124 +2"
+   ],
+   "pearl": {
+    "pasa": true,
+    "fallas": []
+   },
+   "momento": {
+    "accion": "apostar ya (su precio va a empeorar)",
+    "delta_lado": 0.089
+   },
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.0432,
+     "sd": 0.18
+    },
+    {
+     "capa": "capa de ángulos (sombra)",
+     "delta": 0.1381,
+     "peso": 1.0,
+     "sd": 0.06,
+     "nota": "capa bayesiana medida contra el mercado"
+    },
+    {
+     "capa": "osciladores (forma +0.03 vs +0.03)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "premier",
+   "id": "401878736",
+   "fecha": "2026-12-27",
+   "hora": "08:00",
+   "home": "Coventry City",
+   "away": "Chelsea",
+   "mercado": "Ganador",
+   "lado": "home",
+   "cuota": 5.0,
+   "casa": "DraftKings",
+   "fuente": "una_casa",
+   "p_mercado": 0.1912,
+   "p_modelo": 0.2955,
+   "p_post": 0.1912,
+   "sd_logit": 0.18,
+   "ev_post": -0.044,
+   "p_ev_pos": 0.378,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 4.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "sin validar +1",
+    "CLV hacia el modelo (z 2.1) +3"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.044 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -1.4422,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma +0.01 vs -0.03)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "premier",
+   "id": "401878736",
+   "fecha": "2026-12-27",
+   "hora": "08:00",
+   "home": "Coventry City",
+   "away": "Chelsea",
+   "mercado": "Total 2.5",
+   "lado": "under",
+   "cuota": 2.3,
+   "casa": "DraftKings",
+   "fuente": "una_casa",
+   "p_mercado": 0.4112,
+   "p_modelo": 0.3635,
+   "p_post": 0.4112,
+   "sd_logit": 0.18,
+   "ev_post": -0.0542,
+   "p_ev_pos": 0.296,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 4.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "sin validar +1",
+    "CLV hacia el modelo (z 2.1) +3"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0542 <= 0.00",
+     "A: regla del repo: mercado total de PREMIER: el modelo todavia no le gana a la tasa historica, p final = mercado"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.359,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "premier",
+   "id": "401879195",
+   "fecha": "2026-12-27",
+   "hora": "10:30",
+   "home": "Manchester United",
+   "away": "Nottingham Forest",
+   "mercado": "Ganador",
+   "lado": "home",
+   "cuota": 2.05,
+   "casa": "DraftKings",
+   "fuente": "una_casa",
+   "p_mercado": 0.4639,
+   "p_modelo": 0.4138,
+   "p_post": 0.4639,
+   "sd_logit": 0.18,
+   "ev_post": -0.049,
+   "p_ev_pos": 0.297,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 4.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "sin validar +1",
+    "CLV hacia el modelo (z 2.1) +3"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.049 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.1447,
+     "sd": 0.18
     },
     {
      "capa": "osciladores (forma -0.20 vs +0.05)",
@@ -1436,320 +754,90 @@
    ]
   },
   {
-   "liga": "nhl",
-   "id": "401892995",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Boston Bruins",
-   "away": "New York Islanders",
-   "mercado": "Total 6.5",
-   "lado": "under",
-   "cuota": 1.847,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.5174,
-   "p_modelo": 0.5644,
-   "p_post": 0.5174,
-   "sd_logit": 0.18,
-   "ev_post": -0.0444,
-   "p_ev_pos": 0.296,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 3.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "sin validar +1",
-    "track record +11.0% en 124 +2"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.0444 <= 0.00",
-     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": 0.0696,
-     "sd": 0.18
-    }
-   ]
-  },
-  {
-   "liga": "nhl",
-   "id": "401892996",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Buffalo Sabres",
-   "away": "New Jersey Devils",
-   "mercado": "Total 6.5",
+   "liga": "premier",
+   "id": "401879195",
+   "fecha": "2026-12-27",
+   "hora": "10:30",
+   "home": "Manchester United",
+   "away": "Nottingham Forest",
+   "mercado": "Total 2.5",
    "lado": "over",
-   "cuota": 1.847,
+   "cuota": 1.667,
    "casa": "DraftKings",
    "fuente": "una_casa",
-   "p_mercado": 0.5174,
-   "p_modelo": 0.4492,
-   "p_post": 0.5174,
+   "p_mercado": 0.5745,
+   "p_modelo": 0.5386,
+   "p_post": 0.5745,
    "sd_logit": 0.18,
-   "ev_post": -0.0444,
-   "p_ev_pos": 0.296,
+   "ev_post": -0.0423,
+   "p_ev_pos": 0.28,
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
-    "C": 3.0,
+    "C": 4.0,
     "puntaje": 0.0
    },
    "eficacia_por": [
     "sin validar +1",
-    "track record +11.0% en 124 +2"
+    "CLV hacia el modelo (z 2.1) +3"
    ],
    "pearl": {
     "pasa": false,
     "fallas": [
-     "E: EV posterior -0.0444 <= 0.00",
-     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
+     "E: EV posterior -0.0423 <= 0.00"
     ]
    },
    "momento": null,
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": 0.0696,
+     "logit": 0.3002,
      "sd": 0.18
     }
    ]
   },
   {
-   "liga": "nhl",
-   "id": "401892997",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Montreal Canadiens",
-   "away": "Toronto Maple Leafs",
-   "mercado": "Total 6.5",
-   "lado": "over",
-   "cuota": 2.1,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.4573,
-   "p_modelo": 0.4381,
-   "p_post": 0.4573,
-   "sd_logit": 0.18,
-   "ev_post": -0.0397,
-   "p_ev_pos": 0.337,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 3.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "sin validar +1",
-    "track record +11.0% en 124 +2"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.0397 <= 0.00",
-     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -0.1712,
-     "sd": 0.18
-    }
-   ]
-  },
-  {
-   "liga": "nhl",
-   "id": "401892999",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Carolina Hurricanes",
-   "away": "Pittsburgh Penguins",
-   "mercado": "Total 6.5",
-   "lado": "under",
-   "cuota": 1.847,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.5174,
-   "p_modelo": 0.5506,
-   "p_post": 0.5174,
-   "sd_logit": 0.18,
-   "ev_post": -0.0444,
-   "p_ev_pos": 0.296,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 3.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "sin validar +1",
-    "track record +11.0% en 124 +2"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.0444 <= 0.00",
-     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": 0.0696,
-     "sd": 0.18
-    }
-   ]
-  },
-  {
-   "liga": "nhl",
-   "id": "401893000",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Nashville Predators",
-   "away": "Detroit Red Wings",
-   "mercado": "Total 6.5",
-   "lado": "over",
-   "cuota": 2.14,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.4486,
-   "p_modelo": 0.4232,
-   "p_post": 0.4486,
-   "sd_logit": 0.18,
-   "ev_post": -0.04,
-   "p_ev_pos": 0.338,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 3.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "sin validar +1",
-    "track record +11.0% en 124 +2"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.04 <= 0.00",
-     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -0.2063,
-     "sd": 0.18
-    }
-   ]
-  },
-  {
-   "liga": "nhl",
-   "id": "401893001",
-   "fecha": "2026-12-26",
-   "hora": "18:00",
-   "home": "Minnesota Wild",
-   "away": "Winnipeg Jets",
-   "mercado": "Total 6.5",
-   "lado": "over",
-   "cuota": 2.1,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.4573,
-   "p_modelo": 0.4279,
-   "p_post": 0.4573,
-   "sd_logit": 0.18,
-   "ev_post": -0.0397,
-   "p_ev_pos": 0.337,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 3.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "sin validar +1",
-    "track record +11.0% en 124 +2"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.0397 <= 0.00",
-     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -0.1712,
-     "sd": 0.18
-    }
-   ]
-  },
-  {
-   "liga": "lmp",
-   "id": "mlbapi-850258",
-   "fecha": "2026-12-26",
-   "hora": "18:05",
-   "home": "Aguilas de Mexicali",
-   "away": "Yaquis de Obregon",
+   "liga": "nfl",
+   "id": "401873146",
+   "fecha": "2026-12-27",
+   "hora": "12:00",
+   "home": "Atlanta Falcons",
+   "away": "Tampa Bay Buccaneers",
    "mercado": "Ganador",
-   "lado": "away",
-   "cuota": 2.05,
-   "casa": "pinnacle",
-   "fuente": "pinnacle",
-   "p_mercado": 0.4562,
-   "p_modelo": 0.4407,
-   "p_post": 0.4631,
-   "sd_logit": 0.3548,
-   "ev_post": -0.0507,
-   "p_ev_pos": 0.39,
+   "lado": "home",
+   "cuota": 2.53,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.3798,
+   "p_modelo": 0.5385,
+   "p_post": 0.3798,
+   "sd_logit": 0.18,
+   "ev_post": -0.0391,
+   "p_ev_pos": 0.359,
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
-    "C": 8.0,
+    "C": 4.0,
     "puntaje": 0.0
    },
    "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 5.0) +3",
-    "capa medida activa +1"
+    "validado (publicable) +4"
    ],
    "pearl": {
     "pasa": false,
     "fallas": [
-     "E: EV posterior -0.0507 <= 0.00"
+     "E: EV posterior -0.0391 <= 0.00"
     ]
    },
    "momento": null,
    "pasos": [
     {
-     "capa": "mercado (pinnacle)",
-     "logit": -0.1757,
-     "sd": 0.12
+     "capa": "mercado (una_casa)",
+     "logit": -0.4904,
+     "sd": 0.18
     },
     {
-     "capa": "filtro local perro LMP",
-     "delta": 0.0276,
-     "peso": 1.0,
-     "sd": 0.3338864490063683,
-     "nota": "walk-forward: {'n': 329, 'roi': 0.10238601823708206, 'z': 1.7326970465616651, 'mitades': [0.06744848484848484, 0.13753658536585367]}"
-    },
-    {
-     "capa": "osciladores (forma -0.20 vs +0.18)",
+     "capa": "osciladores (forma -0.21 vs +0.15)",
      "delta": 0.0,
      "peso": 0.0,
      "nota": "peso medido 0 (no aportan sobre las capas de producción)"
@@ -1757,66 +845,23 @@
    ]
   },
   {
-   "liga": "lmp",
-   "id": "mlbapi-850258",
-   "fecha": "2026-12-26",
-   "hora": "18:05",
-   "home": "Aguilas de Mexicali",
-   "away": "Yaquis de Obregon",
-   "mercado": "Total 7.0",
+   "liga": "nfl",
+   "id": "401873146",
+   "fecha": "2026-12-27",
+   "hora": "12:00",
+   "home": "Atlanta Falcons",
+   "away": "Tampa Bay Buccaneers",
+   "mercado": "Total 40.5",
    "lado": "over",
-   "cuota": 1.73,
-   "casa": "pinnacle",
-   "fuente": "pinnacle",
-   "p_mercado": 0.5399,
-   "p_modelo": 0.7083,
-   "p_post": 0.5399,
-   "sd_logit": 0.12,
-   "ev_post": -0.066,
-   "p_ev_pos": 0.099,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 7.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 5.0) +3"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.066 <= 0.00"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (pinnacle)",
-     "logit": 0.1599,
-     "sd": 0.12
-    }
-   ]
-  },
-  {
-   "liga": "ncaafb",
-   "id": "401874422",
-   "fecha": "2026-12-26",
-   "hora": "18:30",
-   "home": "UCF Knights",
-   "away": "Minnesota Golden Gophers",
-   "mercado": "Total 41.5",
-   "lado": "under",
-   "cuota": 1.926,
-   "casa": "DraftKings",
+   "cuota": 1.855,
+   "casa": "Draft Kings",
    "fuente": "una_casa",
-   "p_mercado": 0.4957,
-   "p_modelo": 0.311,
-   "p_post": 0.4957,
+   "p_mercado": 0.5164,
+   "p_modelo": 0.6133,
+   "p_post": 0.5164,
    "sd_logit": 0.18,
-   "ev_post": -0.0453,
-   "p_ev_pos": 0.301,
+   "ev_post": -0.0421,
+   "p_ev_pos": 0.307,
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
@@ -1825,121 +870,68 @@
    },
    "eficacia_por": [
     "validado (publicable) +4",
-    "CLV hacia el modelo (z 2.2) +3",
-    "track record -2.8% en 54 +0",
+    "capa medida activa +1",
     "descalibrado en vivo: 0"
    ],
    "pearl": {
     "pasa": false,
     "fallas": [
      "P: mercado no pertinente o descalibrado",
-     "E: EV posterior -0.0453 <= 0.00",
-     "A: regla del repo: mercado total de NCAAFB descalibrado en vivo: prometio 59% y acerto 49% en 590 casos"
+     "E: EV posterior -0.0421 <= 0.00",
+     "A: regla del repo: mercado total de NFL descalibrado en vivo: prometio 59% y acerto 48% en 181 casos"
     ]
    },
    "momento": null,
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": -0.0172,
+     "logit": 0.0656,
      "sd": 0.18
     }
    ]
   },
   {
-   "liga": "lmp",
-   "id": "mlbapi-850254",
-   "fecha": "2026-12-26",
-   "hora": "19:00",
-   "home": "Mayos de Navojoa",
-   "away": "Naranjeros de Hermosillo",
-   "mercado": "Total 10.0",
-   "lado": "under",
-   "cuota": 1.877,
-   "casa": "pinnacle",
-   "fuente": "pinnacle",
-   "p_mercado": 0.498,
-   "p_modelo": 0.5046,
-   "p_post": 0.498,
-   "sd_logit": 0.12,
-   "ev_post": -0.0653,
-   "p_ev_pos": 0.123,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 7.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 5.0) +3"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.0653 <= 0.00"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (pinnacle)",
-     "logit": -0.008,
-     "sd": 0.12
-    }
-   ]
-  },
-  {
-   "liga": "lmp",
-   "id": "mlbapi-850253",
-   "fecha": "2026-12-26",
-   "hora": "19:00",
-   "home": "Caneros de los Mochis",
-   "away": "Tomateros de Culiacan",
+   "liga": "nfl",
+   "id": "401873150",
+   "fecha": "2026-12-27",
+   "hora": "12:00",
+   "home": "Miami Dolphins",
+   "away": "Los Angeles Chargers",
    "mercado": "Ganador",
    "lado": "home",
-   "cuota": 1.87,
-   "casa": "pinnacle",
-   "fuente": "pinnacle",
-   "p_mercado": 0.5,
-   "p_modelo": 0.5419,
-   "p_post": 0.5167,
-   "sd_logit": 0.3461,
-   "ev_post": -0.0338,
-   "p_ev_pos": 0.417,
+   "cuota": 2.75,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.3493,
+   "p_modelo": 0.4496,
+   "p_post": 0.3493,
+   "sd_logit": 0.18,
+   "ev_post": -0.0394,
+   "p_ev_pos": 0.364,
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
-    "C": 8.0,
+    "C": 4.0,
     "puntaje": 0.0
    },
    "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 5.0) +3",
-    "capa medida activa +1"
+    "validado (publicable) +4"
    ],
    "pearl": {
     "pasa": false,
     "fallas": [
-     "E: EV posterior -0.0338 <= 0.00"
+     "E: EV posterior -0.0394 <= 0.00"
     ]
    },
    "momento": null,
    "pasos": [
     {
-     "capa": "mercado (pinnacle)",
-     "logit": 0.0,
-     "sd": 0.12
+     "capa": "mercado (una_casa)",
+     "logit": -0.6221,
+     "sd": 0.18
     },
     {
-     "capa": "filtro local perro LMP",
-     "delta": 0.0667,
-     "peso": 1.0,
-     "sd": 0.32459248214161124,
-     "nota": "walk-forward: {'n': 329, 'roi': 0.10238601823708206, 'z': 1.7326970465616651, 'mitades': [0.06744848484848484, 0.13753658536585367]}"
-    },
-    {
-     "capa": "osciladores (forma -0.10 vs +0.12)",
+     "capa": "osciladores (forma -0.02 vs +0.08)",
      "delta": 0.0,
      "peso": 0.0,
      "nota": "peso medido 0 (no aportan sobre las capas de producción)"
@@ -1947,109 +939,582 @@
    ]
   },
   {
-   "liga": "lmp",
-   "id": "mlbapi-850253",
-   "fecha": "2026-12-26",
-   "hora": "19:00",
-   "home": "Caneros de los Mochis",
-   "away": "Tomateros de Culiacan",
-   "mercado": "Total 10.5",
+   "liga": "nfl",
+   "id": "401873150",
+   "fecha": "2026-12-27",
+   "hora": "12:00",
+   "home": "Miami Dolphins",
+   "away": "Los Angeles Chargers",
+   "mercado": "Total 42.5",
    "lado": "under",
-   "cuota": 1.826,
-   "casa": "pinnacle",
-   "fuente": "pinnacle",
-   "p_mercado": 0.5122,
-   "p_modelo": 0.4582,
-   "p_post": 0.5122,
-   "sd_logit": 0.12,
-   "ev_post": -0.0647,
-   "p_ev_pos": 0.118,
+   "cuota": 1.877,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5098,
+   "p_modelo": 0.52,
+   "p_post": 0.5098,
+   "sd_logit": 0.18,
+   "ev_post": -0.0431,
+   "p_ev_pos": 0.305,
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
-    "C": 7.0,
+    "C": 0,
     "puntaje": 0.0
    },
    "eficacia_por": [
     "validado (publicable) +4",
-    "CLV hacia el modelo (z 5.0) +3"
+    "capa medida activa +1",
+    "descalibrado en vivo: 0"
    ],
    "pearl": {
     "pasa": false,
     "fallas": [
-     "E: EV posterior -0.0647 <= 0.00"
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0431 <= 0.00",
+     "A: regla del repo: mercado total de NFL descalibrado en vivo: prometio 59% y acerto 48% en 181 casos"
     ]
    },
    "momento": null,
    "pasos": [
     {
-     "capa": "mercado (pinnacle)",
-     "logit": 0.0488,
-     "sd": 0.12
+     "capa": "mercado (una_casa)",
+     "logit": 0.0392,
+     "sd": 0.18
     }
    ]
   },
   {
-   "liga": "lmp",
-   "id": "mlbapi-850251",
-   "fecha": "2026-12-26",
-   "hora": "19:00",
-   "home": "Jaguares de Nayarit",
-   "away": "Charros de Jalisco",
-   "mercado": "Total 11.0",
-   "lado": "under",
-   "cuota": 1.877,
-   "casa": "pinnacle",
-   "fuente": "pinnacle",
-   "p_mercado": 0.498,
-   "p_modelo": 0.3596,
-   "p_post": 0.498,
-   "sd_logit": 0.12,
-   "ev_post": -0.0653,
-   "p_ev_pos": 0.123,
+   "liga": "nfl",
+   "id": "401873148",
+   "fecha": "2026-12-27",
+   "hora": "12:00",
+   "home": "New Orleans Saints",
+   "away": "Arizona Cardinals",
+   "mercado": "Ganador",
+   "lado": "away",
+   "cuota": 3.79,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.2537,
+   "p_modelo": 0.3776,
+   "p_post": 0.2537,
+   "sd_logit": 0.18,
+   "ev_post": -0.0385,
+   "p_ev_pos": 0.384,
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
-    "C": 7.0,
+    "C": 4.0,
     "puntaje": 0.0
    },
    "eficacia_por": [
-    "validado (publicable) +4",
-    "CLV hacia el modelo (z 5.0) +3"
+    "validado (publicable) +4"
    ],
    "pearl": {
     "pasa": false,
     "fallas": [
-     "E: EV posterior -0.0653 <= 0.00"
+     "E: EV posterior -0.0385 <= 0.00"
     ]
    },
    "momento": null,
    "pasos": [
     {
-     "capa": "mercado (pinnacle)",
-     "logit": -0.008,
-     "sd": 0.12
+     "capa": "mercado (una_casa)",
+     "logit": -1.079,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma -0.05 vs +0.07)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nfl",
+   "id": "401873148",
+   "fecha": "2026-12-27",
+   "hora": "12:00",
+   "home": "New Orleans Saints",
+   "away": "Arizona Cardinals",
+   "mercado": "Total 44.5",
+   "lado": "over",
+   "cuota": 1.885,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5076,
+   "p_modelo": 0.5533,
+   "p_post": 0.5076,
+   "sd_logit": 0.18,
+   "ev_post": -0.0432,
+   "p_ev_pos": 0.305,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "capa medida activa +1",
+    "descalibrado en vivo: 0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0432 <= 0.00",
+     "A: regla del repo: mercado total de NFL descalibrado en vivo: prometio 59% y acerto 48% en 181 casos"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.0304,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nfl",
+   "id": "401873151",
+   "fecha": "2026-12-27",
+   "hora": "12:00",
+   "home": "New York Jets",
+   "away": "New England Patriots",
+   "mercado": "Ganador",
+   "lado": "away",
+   "cuota": 2.17,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.4421,
+   "p_modelo": 0.7018,
+   "p_post": 0.4421,
+   "sd_logit": 0.18,
+   "ev_post": -0.0406,
+   "p_ev_pos": 0.337,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 4.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0406 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.2326,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma +0.11 vs +0.01)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nfl",
+   "id": "401873151",
+   "fecha": "2026-12-27",
+   "hora": "12:00",
+   "home": "New York Jets",
+   "away": "New England Patriots",
+   "mercado": "Total 40.5",
+   "lado": "over",
+   "cuota": 1.877,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5098,
+   "p_modelo": 0.55,
+   "p_post": 0.5098,
+   "sd_logit": 0.18,
+   "ev_post": -0.0431,
+   "p_ev_pos": 0.305,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "capa medida activa +1",
+    "descalibrado en vivo: 0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0431 <= 0.00",
+     "A: regla del repo: mercado total de NFL descalibrado en vivo: prometio 59% y acerto 48% en 181 casos"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.0392,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nfl",
+   "id": "401873144",
+   "fecha": "2026-12-27",
+   "hora": "12:00",
+   "home": "Pittsburgh Steelers",
+   "away": "Carolina Panthers",
+   "mercado": "Ganador",
+   "lado": "away",
+   "cuota": 1.667,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5766,
+   "p_modelo": 0.3907,
+   "p_post": 0.5766,
+   "sd_logit": 0.18,
+   "ev_post": -0.0388,
+   "p_ev_pos": 0.297,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 4.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0388 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.3088,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma +0.09 vs +0.13)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nfl",
+   "id": "401873144",
+   "fecha": "2026-12-27",
+   "hora": "12:00",
+   "home": "Pittsburgh Steelers",
+   "away": "Carolina Panthers",
+   "mercado": "Total 42.5",
+   "lado": "under",
+   "cuota": 1.99,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.4805,
+   "p_modelo": 0.4567,
+   "p_post": 0.4805,
+   "sd_logit": 0.18,
+   "ev_post": -0.0438,
+   "p_ev_pos": 0.312,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "capa medida activa +1",
+    "descalibrado en vivo: 0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0438 <= 0.00",
+     "A: regla del repo: mercado total de NFL descalibrado en vivo: prometio 59% y acerto 48% en 181 casos"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.078,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nfl",
+   "id": "401873149",
+   "fecha": "2026-12-27",
+   "hora": "12:00",
+   "home": "Baltimore Ravens",
+   "away": "Cleveland Browns",
+   "mercado": "Ganador",
+   "lado": "away",
+   "cuota": 2.31,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.416,
+   "p_modelo": 0.4838,
+   "p_post": 0.416,
+   "sd_logit": 0.18,
+   "ev_post": -0.039,
+   "p_ev_pos": 0.35,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 4.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.039 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.3392,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma -0.17 vs -0.09)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nfl",
+   "id": "401873149",
+   "fecha": "2026-12-27",
+   "hora": "12:00",
+   "home": "Baltimore Ravens",
+   "away": "Cleveland Browns",
+   "mercado": "Total 41.5",
+   "lado": "over",
+   "cuota": 1.901,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5033,
+   "p_modelo": 0.5167,
+   "p_post": 0.5033,
+   "sd_logit": 0.18,
+   "ev_post": -0.0432,
+   "p_ev_pos": 0.306,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "capa medida activa +1",
+    "descalibrado en vivo: 0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0432 <= 0.00",
+     "A: regla del repo: mercado total de NFL descalibrado en vivo: prometio 59% y acerto 48% en 181 casos"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.0132,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "premier",
+   "id": "401878735",
+   "fecha": "2026-12-27",
+   "hora": "13:00",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "mercado": "Ganador",
+   "lado": "away",
+   "cuota": 1.392,
+   "casa": "DraftKings",
+   "fuente": "una_casa",
+   "p_mercado": 0.6858,
+   "p_modelo": 0.6176,
+   "p_post": 0.6858,
+   "sd_logit": 0.18,
+   "ev_post": -0.0454,
+   "p_ev_pos": 0.193,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 4.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "sin validar +1",
+    "CLV hacia el modelo (z 2.1) +3"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0454 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.7806,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma -0.07 vs -0.05)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "premier",
+   "id": "401878735",
+   "fecha": "2026-12-27",
+   "hora": "13:00",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "mercado": "Total 2.5",
+   "lado": "under",
+   "cuota": 2.35,
+   "casa": "DraftKings",
+   "fuente": "una_casa",
+   "p_mercado": 0.406,
+   "p_modelo": 0.4802,
+   "p_post": 0.406,
+   "sd_logit": 0.18,
+   "ev_post": -0.0459,
+   "p_ev_pos": 0.328,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 4.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "sin validar +1",
+    "CLV hacia el modelo (z 2.1) +3"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0459 <= 0.00",
+     "A: regla del repo: mercado total de PREMIER: el modelo todavia no le gana a la tasa historica, p final = mercado"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.3805,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nhl",
+   "id": "401893005",
+   "fecha": "2026-12-27",
+   "hora": "14:00",
+   "home": "Chicago Blackhawks",
+   "away": "Philadelphia Flyers",
+   "mercado": "Total 5.5",
+   "lado": "under",
+   "cuota": 2.1,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.4573,
+   "p_modelo": 0.4341,
+   "p_post": 0.4573,
+   "sd_logit": 0.18,
+   "ev_post": -0.0397,
+   "p_ev_pos": 0.337,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 3.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "sin validar +1",
+    "track record +11.0% en 124 +2"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0397 <= 0.00",
+     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.1712,
+     "sd": 0.18
     }
    ]
   },
   {
    "liga": "nba",
-   "id": "401910192",
-   "fecha": "2026-12-26",
-   "hora": "19:00",
-   "home": "Chicago Bulls",
-   "away": "Detroit Pistons",
+   "id": "401910195",
+   "fecha": "2026-12-27",
+   "hora": "14:30",
+   "home": "Houston Rockets",
+   "away": "Oklahoma City Thunder",
    "mercado": "Ganador",
    "lado": "home",
-   "cuota": 2.55,
-   "casa": "DraftKings",
+   "cuota": 1.096,
+   "casa": "Draft Kings",
    "fuente": "una_casa",
-   "p_mercado": 0.3766,
-   "p_modelo": 0.4021,
-   "p_post": 0.3855,
-   "sd_logit": 0.2084,
-   "ev_post": -0.0171,
-   "p_ev_pos": 0.446,
+   "p_mercado": 0.8754,
+   "p_modelo": 0.8855,
+   "p_post": 0.8754,
+   "sd_logit": 0.18,
+   "ev_post": -0.0406,
+   "p_ev_pos": 0.014,
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
@@ -2064,23 +1529,18 @@
    "pearl": {
     "pasa": false,
     "fallas": [
-     "E: EV posterior -0.0171 <= 0.00"
+     "E: EV posterior -0.0406 <= 0.00"
     ]
    },
    "momento": null,
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": -0.504,
+     "logit": 1.9496,
      "sd": 0.18
     },
     {
-     "capa": "modelo",
-     "delta": 0.0375,
-     "peso": 0.35
-    },
-    {
-     "capa": "osciladores (forma +0.12 vs -0.17)",
+     "capa": "osciladores (forma +0.03 vs +0.05)",
      "delta": 0.0,
      "peso": 0.0,
      "nota": "peso medido 0 (no aportan sobre las capas de producción)"
@@ -2089,18 +1549,18 @@
   },
   {
    "liga": "nba",
-   "id": "401910192",
-   "fecha": "2026-12-26",
-   "hora": "19:00",
-   "home": "Chicago Bulls",
-   "away": "Detroit Pistons",
-   "mercado": "Total 225.5",
+   "id": "401910195",
+   "fecha": "2026-12-27",
+   "hora": "14:30",
+   "home": "Houston Rockets",
+   "away": "Oklahoma City Thunder",
+   "mercado": "Total 219.5",
    "lado": "over",
    "cuota": 1.909,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "fuente": "una_casa",
    "p_mercado": 0.5,
-   "p_modelo": 0.573,
+   "p_modelo": 0.5404,
    "p_post": 0.5,
    "sd_logit": 0.18,
    "ev_post": -0.0455,
@@ -2122,7 +1582,7 @@
     "fallas": [
      "P: mercado no pertinente o descalibrado",
      "E: EV posterior -0.0455 <= 0.00",
-     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 458 casos"
+     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 460 casos"
     ]
    },
    "momento": null,
@@ -2135,23 +1595,355 @@
    ]
   },
   {
-   "liga": "nba",
-   "id": "401910193",
-   "fecha": "2026-12-26",
-   "hora": "19:00",
-   "home": "Dallas Mavericks",
-   "away": "Phoenix Suns",
+   "liga": "nfl",
+   "id": "401873152",
+   "fecha": "2026-12-27",
+   "hora": "15:05",
+   "home": "Las Vegas Raiders",
+   "away": "Tennessee Titans",
    "mercado": "Ganador",
    "lado": "home",
-   "cuota": 1.685,
-   "casa": "DraftKings",
+   "cuota": 1.637,
+   "casa": "Draft Kings",
    "fuente": "una_casa",
-   "p_mercado": 0.5696,
-   "p_modelo": 0.5803,
-   "p_post": 0.5734,
-   "sd_logit": 0.2084,
-   "ev_post": -0.0339,
-   "p_ev_pos": 0.346,
+   "p_mercado": 0.5874,
+   "p_modelo": 0.6084,
+   "p_post": 0.5874,
+   "sd_logit": 0.18,
+   "ev_post": -0.0384,
+   "p_ev_pos": 0.294,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 4.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0384 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.3532,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma -0.15 vs +0.07)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nfl",
+   "id": "401873152",
+   "fecha": "2026-12-27",
+   "hora": "15:05",
+   "home": "Las Vegas Raiders",
+   "away": "Tennessee Titans",
+   "mercado": "Total 51.5",
+   "lado": "over",
+   "cuota": 1.847,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5174,
+   "p_modelo": 0.33,
+   "p_post": 0.5174,
+   "sd_logit": 0.18,
+   "ev_post": -0.0444,
+   "p_ev_pos": 0.296,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "capa medida activa +1",
+    "descalibrado en vivo: 0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0444 <= 0.00",
+     "A: regla del repo: mercado total de NFL descalibrado en vivo: prometio 59% y acerto 48% en 181 casos"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.0696,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nfl",
+   "id": "401873153",
+   "fecha": "2026-12-27",
+   "hora": "15:25",
+   "home": "Kansas City Chiefs",
+   "away": "San Francisco 49ers",
+   "mercado": "Ganador",
+   "lado": "home",
+   "cuota": 2.32,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.4143,
+   "p_modelo": 0.3885,
+   "p_post": 0.4143,
+   "sd_logit": 0.18,
+   "ev_post": -0.0388,
+   "p_ev_pos": 0.352,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 4.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0388 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.3462,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma -0.03 vs +0.08)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nfl",
+   "id": "401873153",
+   "fecha": "2026-12-27",
+   "hora": "15:25",
+   "home": "Kansas City Chiefs",
+   "away": "San Francisco 49ers",
+   "mercado": "Total 46.5",
+   "lado": "under",
+   "cuota": 1.99,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.4805,
+   "p_modelo": 0.5633,
+   "p_post": 0.4805,
+   "sd_logit": 0.18,
+   "ev_post": -0.0438,
+   "p_ev_pos": 0.312,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "capa medida activa +1",
+    "descalibrado en vivo: 0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0438 <= 0.00",
+     "A: regla del repo: mercado total de NFL descalibrado en vivo: prometio 59% y acerto 48% en 181 casos"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.078,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nhl",
+   "id": "401893007",
+   "fecha": "2026-12-27",
+   "hora": "16:00",
+   "home": "St. Louis Blues",
+   "away": "New York Rangers",
+   "mercado": "Total 6.5",
+   "lado": "under",
+   "cuota": 1.82,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5261,
+   "p_modelo": 0.5885,
+   "p_post": 0.5261,
+   "sd_logit": 0.18,
+   "ev_post": -0.0425,
+   "p_ev_pos": 0.301,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 3.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "sin validar +1",
+    "track record +11.0% en 124 +2"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0425 <= 0.00",
+     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.1045,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "lmp",
+   "id": "mlbapi-850255",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "Aguilas de Mexicali",
+   "away": "Yaquis de Obregon",
+   "mercado": "Ganador",
+   "lado": "home",
+   "cuota": 1.69,
+   "casa": "pinnacle",
+   "fuente": "pinnacle",
+   "p_mercado": 0.553,
+   "p_modelo": 0.5669,
+   "p_post": 0.5633,
+   "sd_logit": 0.3569,
+   "ev_post": -0.0481,
+   "p_ev_pos": 0.372,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 8.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV hacia el modelo (z 6.2) +3",
+    "capa medida activa +1"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0481 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (pinnacle)",
+     "logit": 0.2128,
+     "sd": 0.12
+    },
+    {
+     "capa": "filtro local perro LMP",
+     "delta": 0.0416,
+     "peso": 1.0,
+     "sd": 0.3361470305074925,
+     "nota": "walk-forward: {'n': 329, 'roi': 0.10238601823708206, 'z': 1.7326970465616651, 'mitades': [0.06744848484848484, 0.13753658536585367]}"
+    },
+    {
+     "capa": "osciladores (forma -0.08 vs +0.10)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "lmp",
+   "id": "mlbapi-850255",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "Aguilas de Mexicali",
+   "away": "Yaquis de Obregon",
+   "mercado": "Total 8.5",
+   "lado": "over",
+   "cuota": 1.893,
+   "casa": "pinnacle",
+   "fuente": "pinnacle",
+   "p_mercado": 0.4939,
+   "p_modelo": 0.5418,
+   "p_post": 0.4939,
+   "sd_logit": 0.12,
+   "ev_post": -0.065,
+   "p_ev_pos": 0.126,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 7.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV hacia el modelo (z 6.2) +3"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.065 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (pinnacle)",
+     "logit": -0.0244,
+     "sd": 0.12
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910196",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "Cleveland Cavaliers",
+   "away": "Washington Wizards",
+   "mercado": "Ganador",
+   "lado": "home",
+   "cuota": 1.196,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.8035,
+   "p_modelo": 0.8094,
+   "p_post": 0.8035,
+   "sd_logit": 0.18,
+   "ev_post": -0.039,
+   "p_ev_pos": 0.109,
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
@@ -2166,23 +1958,18 @@
    "pearl": {
     "pasa": false,
     "fallas": [
-     "E: EV posterior -0.0339 <= 0.00"
+     "E: EV posterior -0.039 <= 0.00"
     ]
    },
    "momento": null,
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": 0.2802,
+     "logit": 1.4083,
      "sd": 0.18
     },
     {
-     "capa": "modelo",
-     "delta": 0.0153,
-     "peso": 0.35
-    },
-    {
-     "capa": "osciladores (forma +0.07 vs +0.15)",
+     "capa": "osciladores (forma +0.05 vs +0.20)",
      "delta": 0.0,
      "peso": 0.0,
      "nota": "peso medido 0 (no aportan sobre las capas de producción)"
@@ -2191,18 +1978,115 @@
   },
   {
    "liga": "nba",
-   "id": "401910193",
-   "fecha": "2026-12-26",
-   "hora": "19:00",
-   "home": "Dallas Mavericks",
-   "away": "Phoenix Suns",
-   "mercado": "Total 220.5",
+   "id": "401910196",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "Cleveland Cavaliers",
+   "away": "Washington Wizards",
+   "mercado": "Total 228.5",
+   "lado": "over",
+   "cuota": 1.909,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5,
+   "p_modelo": 0.5174,
+   "p_post": 0.5,
+   "sd_logit": 0.18,
+   "ev_post": -0.0455,
+   "p_ev_pos": 0.298,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0",
+    "descalibrado en vivo: 0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0455 <= 0.00",
+     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 460 casos"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.0,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910197",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "Miami Heat",
+   "away": "Charlotte Hornets",
+   "mercado": "Ganador",
+   "lado": "home",
+   "cuota": 1.263,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.7605,
+   "p_modelo": 0.7074,
+   "p_post": 0.7605,
+   "sd_logit": 0.18,
+   "ev_post": -0.0395,
+   "p_ev_pos": 0.158,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 5.5,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0395 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 1.1554,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma +0.00 vs +0.25)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910197",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "Miami Heat",
+   "away": "Charlotte Hornets",
+   "mercado": "Total 219.5",
    "lado": "over",
    "cuota": 1.935,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "fuente": "una_casa",
    "p_mercado": 0.4935,
-   "p_modelo": 0.6194,
+   "p_modelo": 0.6695,
    "p_post": 0.4935,
    "sd_logit": 0.18,
    "ev_post": -0.0451,
@@ -2224,7 +2108,7 @@
     "fallas": [
      "P: mercado no pertinente o descalibrado",
      "E: EV posterior -0.0451 <= 0.00",
-     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 458 casos"
+     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 460 casos"
     ]
    },
    "momento": null,
@@ -2237,47 +2121,49 @@
    ]
   },
   {
-   "liga": "nfl",
-   "id": "401873147",
-   "fecha": "2026-12-26",
-   "hora": "19:00",
-   "home": "Minnesota Vikings",
-   "away": "Washington Commanders",
+   "liga": "nba",
+   "id": "401910198",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "New York Knicks",
+   "away": "Brooklyn Nets",
    "mercado": "Ganador",
    "lado": "home",
-   "cuota": 1.307,
-   "casa": "DraftKings",
+   "cuota": 1.192,
+   "casa": "Draft Kings",
    "fuente": "una_casa",
-   "p_mercado": 0.7353,
-   "p_modelo": 0.7226,
-   "p_post": 0.7353,
+   "p_mercado": 0.8063,
+   "p_modelo": 0.7996,
+   "p_post": 0.8063,
    "sd_logit": 0.18,
-   "ev_post": -0.039,
-   "p_ev_pos": 0.188,
+   "ev_post": -0.0389,
+   "p_ev_pos": 0.107,
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
-    "C": 4.0,
+    "C": 5.5,
     "puntaje": 0.0
    },
    "eficacia_por": [
-    "validado (publicable) +4"
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0"
    ],
    "pearl": {
     "pasa": false,
     "fallas": [
-     "E: EV posterior -0.039 <= 0.00"
+     "E: EV posterior -0.0389 <= 0.00"
     ]
    },
    "momento": null,
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": 1.0217,
+     "logit": 1.4261,
      "sd": 0.18
     },
     {
-     "capa": "osciladores (forma -0.17 vs +0.11)",
+     "capa": "osciladores (forma -0.28 vs +0.23)",
      "delta": 0.0,
      "peso": 0.0,
      "nota": "peso medido 0 (no aportan sobre las capas de producción)"
@@ -2285,23 +2171,23 @@
    ]
   },
   {
-   "liga": "nfl",
-   "id": "401873147",
-   "fecha": "2026-12-26",
-   "hora": "19:00",
-   "home": "Minnesota Vikings",
-   "away": "Washington Commanders",
-   "mercado": "Total 41.5",
-   "lado": "over",
-   "cuota": 1.901,
-   "casa": "DraftKings",
+   "liga": "nba",
+   "id": "401910198",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "New York Knicks",
+   "away": "Brooklyn Nets",
+   "mercado": "Total 213.5",
+   "lado": "under",
+   "cuota": 1.862,
+   "casa": "Draft Kings",
    "fuente": "una_casa",
-   "p_mercado": 0.5033,
-   "p_modelo": 0.53,
-   "p_post": 0.5033,
+   "p_mercado": 0.5118,
+   "p_modelo": 0.5123,
+   "p_post": 0.5118,
    "sd_logit": 0.18,
-   "ev_post": -0.0432,
-   "p_ev_pos": 0.306,
+   "ev_post": -0.047,
+   "p_ev_pos": 0.287,
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
@@ -2310,169 +2196,71 @@
    },
    "eficacia_por": [
     "validado (publicable) +4",
-    "capa medida activa +1",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0",
     "descalibrado en vivo: 0"
    ],
    "pearl": {
     "pasa": false,
     "fallas": [
      "P: mercado no pertinente o descalibrado",
-     "E: EV posterior -0.0432 <= 0.00",
-     "A: regla del repo: mercado total de NFL descalibrado en vivo: prometio 59% y acerto 48% en 179 casos"
+     "E: EV posterior -0.047 <= 0.00",
+     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 460 casos"
     ]
    },
    "momento": null,
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": 0.0132,
+     "logit": 0.0472,
      "sd": 0.18
     }
    ]
   },
   {
-   "liga": "nhl",
-   "id": "401892998",
-   "fecha": "2026-12-26",
-   "hora": "19:00",
-   "home": "Washington Capitals",
-   "away": "Columbus Blue Jackets",
-   "mercado": "Total 6.5",
-   "lado": "over",
-   "cuota": 2.1,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.4573,
-   "p_modelo": 0.4251,
-   "p_post": 0.4573,
-   "sd_logit": 0.18,
-   "ev_post": -0.0397,
-   "p_ev_pos": 0.337,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 3.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "sin validar +1",
-    "track record +11.0% en 124 +2"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.0397 <= 0.00",
-     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": -0.1712,
-     "sd": 0.18
-    }
-   ]
-  },
-  {
-   "liga": "nhl",
-   "id": "401893002",
-   "fecha": "2026-12-26",
-   "hora": "21:00",
-   "home": "Calgary Flames",
-   "away": "Vancouver Canucks",
-   "mercado": "Total 6.5",
-   "lado": "under",
-   "cuota": 1.87,
-   "casa": "DraftKings",
-   "fuente": "una_casa",
-   "p_mercado": 0.5108,
-   "p_modelo": 0.5769,
-   "p_post": 0.5108,
-   "sd_logit": 0.18,
-   "ev_post": -0.0448,
-   "p_ev_pos": 0.297,
-   "hanlon": {
-    "A": 0.0,
-    "B": 0.0,
-    "C": 3.0,
-    "puntaje": 0.0
-   },
-   "eficacia_por": [
-    "sin validar +1",
-    "track record +11.0% en 124 +2"
-   ],
-   "pearl": {
-    "pasa": false,
-    "fallas": [
-     "E: EV posterior -0.0448 <= 0.00",
-     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
-    ]
-   },
-   "momento": null,
-   "pasos": [
-    {
-     "capa": "mercado (una_casa)",
-     "logit": 0.0432,
-     "sd": 0.18
-    }
-   ]
-  },
-  {
-   "liga": "nhl",
-   "id": "401893003",
-   "fecha": "2026-12-26",
-   "hora": "21:00",
-   "home": "Los Angeles Kings",
-   "away": "Utah Mammoth",
+   "liga": "nba",
+   "id": "401910199",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "Orlando Magic",
+   "away": "Milwaukee Bucks",
    "mercado": "Ganador",
-   "lado": "away",
-   "cuota": 1.769,
-   "casa": "DraftKings",
+   "lado": "home",
+   "cuota": 1.336,
+   "casa": "Draft Kings",
    "fuente": "una_casa",
-   "p_mercado": 0.5427,
-   "p_modelo": 0.4654,
-   "p_post": 0.5449,
-   "sd_logit": 0.2169,
-   "ev_post": -0.0361,
-   "p_ev_pos": 0.352,
+   "p_mercado": 0.7192,
+   "p_modelo": 0.7552,
+   "p_post": 0.7192,
+   "sd_logit": 0.18,
+   "ev_post": -0.0391,
+   "p_ev_pos": 0.202,
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
-    "C": 6.0,
+    "C": 5.5,
     "puntaje": 0.0
    },
    "eficacia_por": [
     "validado (publicable) +4",
-    "track record +11.0% en 124 +2"
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0"
    ],
    "pearl": {
     "pasa": false,
     "fallas": [
-     "E: EV posterior -0.0361 <= 0.00"
+     "E: EV posterior -0.0391 <= 0.00"
     ]
    },
    "momento": null,
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": 0.1712,
+     "logit": 0.9405,
      "sd": 0.18
     },
     {
-     "capa": "modelo",
-     "delta": -0.1084,
-     "peso": 0.35
-    },
-    {
-     "capa": "capa de ángulos (sombra)",
-     "delta": 0.1173,
-     "peso": 1.0,
-     "sd": 0.06,
-     "nota": "capa bayesiana medida contra el mercado"
-    },
-    {
-     "capa": "osciladores (forma +0.03 vs +0.00)",
+     "capa": "osciladores (forma +0.10 vs -0.10)",
      "delta": 0.0,
      "peso": 0.0,
      "nota": "peso medido 0 (no aportan sobre las capas de producción)"
@@ -2480,63 +2268,116 @@
    ]
   },
   {
-   "liga": "nhl",
-   "id": "401893003",
-   "fecha": "2026-12-26",
-   "hora": "21:00",
-   "home": "Los Angeles Kings",
-   "away": "Utah Mammoth",
-   "mercado": "Total 6.5",
+   "liga": "nba",
+   "id": "401910199",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "Orlando Magic",
+   "away": "Milwaukee Bucks",
+   "mercado": "Total 220.5",
    "lado": "over",
-   "cuota": 2.1,
-   "casa": "DraftKings",
+   "cuota": 1.926,
+   "casa": "Draft Kings",
    "fuente": "una_casa",
-   "p_mercado": 0.4573,
-   "p_modelo": 0.4231,
-   "p_post": 0.4573,
+   "p_mercado": 0.4957,
+   "p_modelo": 0.5013,
+   "p_post": 0.4957,
    "sd_logit": 0.18,
-   "ev_post": -0.0397,
-   "p_ev_pos": 0.337,
+   "ev_post": -0.0453,
+   "p_ev_pos": 0.301,
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
-    "C": 3.0,
+    "C": 0,
     "puntaje": 0.0
    },
    "eficacia_por": [
-    "sin validar +1",
-    "track record +11.0% en 124 +2"
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0",
+    "descalibrado en vivo: 0"
    ],
    "pearl": {
     "pasa": false,
     "fallas": [
-     "E: EV posterior -0.0397 <= 0.00",
-     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0453 <= 0.00",
+     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 460 casos"
     ]
    },
    "momento": null,
    "pasos": [
     {
      "capa": "mercado (una_casa)",
-     "logit": -0.1712,
+     "logit": -0.0172,
      "sd": 0.18
     }
    ]
   },
   {
-   "liga": "nhl",
-   "id": "401893004",
-   "fecha": "2026-12-26",
-   "hora": "21:00",
-   "home": "San Jose Sharks",
-   "away": "Vegas Golden Knights",
-   "mercado": "Total 6.5",
+   "liga": "nba",
+   "id": "401910200",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "Sacramento Kings",
+   "away": "Utah Jazz",
+   "mercado": "Ganador",
+   "lado": "away",
+   "cuota": 1.746,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5507,
+   "p_modelo": 0.5724,
+   "p_post": 0.5507,
+   "sd_logit": 0.18,
+   "ev_post": -0.0385,
+   "p_ev_pos": 0.309,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 5.5,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0385 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.2035,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma +0.00 vs +0.07)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910200",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "Sacramento Kings",
+   "away": "Utah Jazz",
+   "mercado": "Total 234.5",
    "lado": "under",
    "cuota": 1.87,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "fuente": "una_casa",
    "p_mercado": 0.5108,
-   "p_modelo": 0.5711,
+   "p_modelo": 0.5259,
    "p_post": 0.5108,
    "sd_logit": 0.18,
    "ev_post": -0.0448,
@@ -2544,18 +2385,21 @@
    "hanlon": {
     "A": 0.0,
     "B": 0.0,
-    "C": 3.0,
+    "C": 0,
     "puntaje": 0.0
    },
    "eficacia_por": [
-    "sin validar +1",
-    "track record +11.0% en 124 +2"
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0",
+    "descalibrado en vivo: 0"
    ],
    "pearl": {
     "pasa": false,
     "fallas": [
+     "P: mercado no pertinente o descalibrado",
      "E: EV posterior -0.0448 <= 0.00",
-     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
+     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 460 casos"
     ]
    },
    "momento": null,
@@ -2568,19 +2412,113 @@
    ]
   },
   {
+   "liga": "nhl",
+   "id": "401893006",
+   "fecha": "2026-12-27",
+   "hora": "17:00",
+   "home": "Columbus Blue Jackets",
+   "away": "Edmonton Oilers",
+   "mercado": "Total 6.5",
+   "lado": "over",
+   "cuota": 2.14,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.4486,
+   "p_modelo": 0.4166,
+   "p_post": 0.4486,
+   "sd_logit": 0.18,
+   "ev_post": -0.04,
+   "p_ev_pos": 0.338,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 3.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "sin validar +1",
+    "track record +11.0% en 124 +2"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.04 <= 0.00",
+     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.2063,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
    "liga": "nba",
-   "id": "401910194",
-   "fecha": "2026-12-26",
-   "hora": "21:30",
-   "home": "LA Clippers",
-   "away": "Memphis Grizzlies",
-   "mercado": "Total 222.5",
+   "id": "401910201",
+   "fecha": "2026-12-27",
+   "hora": "18:00",
+   "home": "Detroit Pistons",
+   "away": "Portland Trail Blazers",
+   "mercado": "Ganador",
+   "lado": "away",
+   "cuota": 2.27,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.4227,
+   "p_modelo": 0.3743,
+   "p_post": 0.4227,
+   "sd_logit": 0.18,
+   "ev_post": -0.0405,
+   "p_ev_pos": 0.343,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 5.5,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0405 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.3117,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma -0.17 vs -0.23)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910201",
+   "fecha": "2026-12-27",
+   "hora": "18:00",
+   "home": "Detroit Pistons",
+   "away": "Portland Trail Blazers",
+   "mercado": "Total 217.5",
    "lado": "over",
    "cuota": 1.909,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "fuente": "una_casa",
    "p_mercado": 0.5,
-   "p_modelo": 0.5893,
+   "p_modelo": 0.5149,
    "p_post": 0.5,
    "sd_logit": 0.18,
    "ev_post": -0.0455,
@@ -2602,7 +2540,818 @@
     "fallas": [
      "P: mercado no pertinente o descalibrado",
      "E: EV posterior -0.0455 <= 0.00",
-     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 458 casos"
+     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 460 casos"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.0,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910202",
+   "fecha": "2026-12-27",
+   "hora": "18:00",
+   "home": "San Antonio Spurs",
+   "away": "Atlanta Hawks",
+   "mercado": "Ganador",
+   "lado": "home",
+   "cuota": 1.441,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.6666,
+   "p_modelo": 0.7321,
+   "p_post": 0.6666,
+   "sd_logit": 0.18,
+   "ev_post": -0.0394,
+   "p_ev_pos": 0.242,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 5.5,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0394 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.6928,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma +0.07 vs -0.03)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910202",
+   "fecha": "2026-12-27",
+   "hora": "18:00",
+   "home": "San Antonio Spurs",
+   "away": "Atlanta Hawks",
+   "mercado": "Total 220.5",
+   "lado": "over",
+   "cuota": 1.87,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5108,
+   "p_modelo": 0.3832,
+   "p_post": 0.5108,
+   "sd_logit": 0.18,
+   "ev_post": -0.0448,
+   "p_ev_pos": 0.297,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0",
+    "descalibrado en vivo: 0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0448 <= 0.00",
+     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 460 casos"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.0432,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nhl",
+   "id": "401893008",
+   "fecha": "2026-12-27",
+   "hora": "18:00",
+   "home": "Montreal Canadiens",
+   "away": "Dallas Stars",
+   "mercado": "Total 5.5",
+   "lado": "under",
+   "cuota": 1.82,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5261,
+   "p_modelo": 0.427,
+   "p_post": 0.5261,
+   "sd_logit": 0.18,
+   "ev_post": -0.0425,
+   "p_ev_pos": 0.301,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 3.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "sin validar +1",
+    "track record +11.0% en 124 +2"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0425 <= 0.00",
+     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.1045,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nhl",
+   "id": "401893009",
+   "fecha": "2026-12-27",
+   "hora": "18:00",
+   "home": "New Jersey Devils",
+   "away": "Boston Bruins",
+   "mercado": "Ganador",
+   "lado": "home",
+   "cuota": 1.488,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.6447,
+   "p_modelo": 0.6027,
+   "p_post": 0.6451,
+   "sd_logit": 0.1897,
+   "ev_post": -0.0401,
+   "p_ev_pos": 0.264,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 6.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "track record +11.0% en 124 +2"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0401 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.5958,
+     "sd": 0.18
+    },
+    {
+     "capa": "capa de ángulos (sombra)",
+     "delta": 0.0017,
+     "peso": 1.0,
+     "sd": 0.06,
+     "nota": "capa bayesiana medida contra el mercado"
+    },
+    {
+     "capa": "osciladores (forma -0.07 vs -0.23)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nhl",
+   "id": "401893009",
+   "fecha": "2026-12-27",
+   "hora": "18:00",
+   "home": "New Jersey Devils",
+   "away": "Boston Bruins",
+   "mercado": "Total 6.5",
+   "lado": "over",
+   "cuota": 1.82,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5261,
+   "p_modelo": 0.4328,
+   "p_post": 0.5261,
+   "sd_logit": 0.18,
+   "ev_post": -0.0425,
+   "p_ev_pos": 0.301,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 3.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "sin validar +1",
+    "track record +11.0% en 124 +2"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0425 <= 0.00",
+     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.1045,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nhl",
+   "id": "401893010",
+   "fecha": "2026-12-27",
+   "hora": "18:00",
+   "home": "New York Islanders",
+   "away": "Ottawa Senators",
+   "mercado": "Total 5.5",
+   "lado": "over",
+   "cuota": 1.8,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5325,
+   "p_modelo": 0.5817,
+   "p_post": 0.5325,
+   "sd_logit": 0.18,
+   "ev_post": -0.0415,
+   "p_ev_pos": 0.303,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 3.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "sin validar +1",
+    "track record +11.0% en 124 +2"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0415 <= 0.00",
+     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.1302,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910203",
+   "fecha": "2026-12-27",
+   "hora": "19:00",
+   "home": "Denver Nuggets",
+   "away": "Indiana Pacers",
+   "mercado": "Ganador",
+   "lado": "home",
+   "cuota": 1.247,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.7707,
+   "p_modelo": 0.6939,
+   "p_post": 0.7707,
+   "sd_logit": 0.18,
+   "ev_post": -0.0389,
+   "p_ev_pos": 0.151,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 5.5,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0389 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 1.2123,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma +0.00 vs +0.28)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910203",
+   "fecha": "2026-12-27",
+   "hora": "19:00",
+   "home": "Denver Nuggets",
+   "away": "Indiana Pacers",
+   "mercado": "Total 232.5",
+   "lado": "under",
+   "cuota": 1.926,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.4957,
+   "p_modelo": 0.5038,
+   "p_post": 0.4957,
+   "sd_logit": 0.18,
+   "ev_post": -0.0453,
+   "p_ev_pos": 0.301,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0",
+    "descalibrado en vivo: 0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0453 <= 0.00",
+     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 460 casos"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.0172,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nhl",
+   "id": "401893011",
+   "fecha": "2026-12-27",
+   "hora": "19:00",
+   "home": "Anaheim Ducks",
+   "away": "Colorado Avalanche",
+   "mercado": "Total 6.5",
+   "lado": "under",
+   "cuota": 2.1,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.4573,
+   "p_modelo": 0.5401,
+   "p_post": 0.4573,
+   "sd_logit": 0.18,
+   "ev_post": -0.0397,
+   "p_ev_pos": 0.337,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 3.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "sin validar +1",
+    "track record +11.0% en 124 +2"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0397 <= 0.00",
+     "A: regla del repo: mercado total de NHL: el modelo todavia no le gana a la tasa historica, p final = mercado"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.1712,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nfl",
+   "id": "401873154",
+   "fecha": "2026-12-27",
+   "hora": "19:20",
+   "home": "Dallas Cowboys",
+   "away": "Jacksonville Jaguars",
+   "mercado": "Ganador",
+   "lado": "home",
+   "cuota": 2.53,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.3798,
+   "p_modelo": 0.2959,
+   "p_post": 0.3798,
+   "sd_logit": 0.18,
+   "ev_post": -0.0391,
+   "p_ev_pos": 0.359,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 4.0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0391 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.4904,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma -0.05 vs -0.01)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nfl",
+   "id": "401873154",
+   "fecha": "2026-12-27",
+   "hora": "19:20",
+   "home": "Dallas Cowboys",
+   "away": "Jacksonville Jaguars",
+   "mercado": "Total 54.5",
+   "lado": "over",
+   "cuota": 1.901,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5033,
+   "p_modelo": 0.4233,
+   "p_post": 0.5033,
+   "sd_logit": 0.18,
+   "ev_post": -0.0432,
+   "p_ev_pos": 0.306,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "capa medida activa +1",
+    "descalibrado en vivo: 0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0432 <= 0.00",
+     "A: regla del repo: mercado total de NFL descalibrado en vivo: prometio 59% y acerto 48% en 181 casos"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.0132,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910204",
+   "fecha": "2026-12-27",
+   "hora": "19:30",
+   "home": "Golden State Warriors",
+   "away": "Minnesota Timberwolves",
+   "mercado": "Ganador",
+   "lado": "away",
+   "cuota": 1.813,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5295,
+   "p_modelo": 0.6638,
+   "p_post": 0.5295,
+   "sd_logit": 0.18,
+   "ev_post": -0.04,
+   "p_ev_pos": 0.311,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 5.5,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.04 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.1181,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma -0.03 vs -0.10)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910204",
+   "fecha": "2026-12-27",
+   "hora": "19:30",
+   "home": "Golden State Warriors",
+   "away": "Minnesota Timberwolves",
+   "mercado": "Total 225.5",
+   "lado": "under",
+   "cuota": 1.926,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.4957,
+   "p_modelo": 0.5013,
+   "p_post": 0.4957,
+   "sd_logit": 0.18,
+   "ev_post": -0.0453,
+   "p_ev_pos": 0.301,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0",
+    "descalibrado en vivo: 0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0453 <= 0.00",
+     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 460 casos"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.0172,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910205",
+   "fecha": "2026-12-27",
+   "hora": "20:00",
+   "home": "LA Clippers",
+   "away": "Philadelphia 76ers",
+   "mercado": "Ganador",
+   "lado": "home",
+   "cuota": 3.79,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.2535,
+   "p_modelo": 0.2761,
+   "p_post": 0.2535,
+   "sd_logit": 0.18,
+   "ev_post": -0.0392,
+   "p_ev_pos": 0.382,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 5.5,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0392 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -1.08,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma -0.17 vs -0.17)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910205",
+   "fecha": "2026-12-27",
+   "hora": "20:00",
+   "home": "LA Clippers",
+   "away": "Philadelphia 76ers",
+   "mercado": "Total 220.5",
+   "lado": "under",
+   "cuota": 1.87,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5108,
+   "p_modelo": 0.469,
+   "p_post": 0.5108,
+   "sd_logit": 0.18,
+   "ev_post": -0.0448,
+   "p_ev_pos": 0.297,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0",
+    "descalibrado en vivo: 0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0448 <= 0.00",
+     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 460 casos"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": 0.0432,
+     "sd": 0.18
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910206",
+   "fecha": "2026-12-27",
+   "hora": "20:00",
+   "home": "Los Angeles Lakers",
+   "away": "Memphis Grizzlies",
+   "mercado": "Ganador",
+   "lado": "away",
+   "cuota": 2.11,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.4553,
+   "p_modelo": 0.4004,
+   "p_post": 0.4553,
+   "sd_logit": 0.18,
+   "ev_post": -0.0393,
+   "p_ev_pos": 0.339,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 5.5,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "E: EV posterior -0.0393 <= 0.00"
+    ]
+   },
+   "momento": null,
+   "pasos": [
+    {
+     "capa": "mercado (una_casa)",
+     "logit": -0.1793,
+     "sd": 0.18
+    },
+    {
+     "capa": "osciladores (forma +0.05 vs +0.15)",
+     "delta": 0.0,
+     "peso": 0.0,
+     "nota": "peso medido 0 (no aportan sobre las capas de producción)"
+    }
+   ]
+  },
+  {
+   "liga": "nba",
+   "id": "401910206",
+   "fecha": "2026-12-27",
+   "hora": "20:00",
+   "home": "Los Angeles Lakers",
+   "away": "Memphis Grizzlies",
+   "mercado": "Total 221.5",
+   "lado": "over",
+   "cuota": 1.909,
+   "casa": "Draft Kings",
+   "fuente": "una_casa",
+   "p_mercado": 0.5,
+   "p_modelo": 0.5888,
+   "p_post": 0.5,
+   "sd_logit": 0.18,
+   "ev_post": -0.0455,
+   "p_ev_pos": 0.298,
+   "hanlon": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0,
+    "puntaje": 0.0
+   },
+   "eficacia_por": [
+    "validado (publicable) +4",
+    "CLV positivo sin demostrar +1.5",
+    "track record -1.5% en 179 +0",
+    "descalibrado en vivo: 0"
+   ],
+   "pearl": {
+    "pasa": false,
+    "fallas": [
+     "P: mercado no pertinente o descalibrado",
+     "E: EV posterior -0.0455 <= 0.00",
+     "A: regla del repo: mercado total de NBA descalibrado en vivo: prometio 59% y acerto 47% en 460 casos"
     ]
    },
    "momento": null,
