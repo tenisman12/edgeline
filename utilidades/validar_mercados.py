@@ -34,6 +34,7 @@ from nucleo import io
 from modelos import hockey, americano, nba, futbol, tenis as T
 from nucleo import capa_totales as CT
 from nucleo import anclaje as AN, lineas_hist as LH
+from nucleo import recalibrar as RC
 
 
 # ------------------------------------------------------------------ metricas
@@ -46,12 +47,27 @@ def _f(x):
 
 RESULT = {}
 LINEA = {}       # liga -> [apuesta en la linea real de la casa] (ver en_la_linea)
+BASES = {}        # clave -> distribuciones historicas (total, local, visita, margen, local gana) para la base en produccion
 AJUSTES = {}      # circuito -> {formato: sesgo de games vigente al final de la validacion}
 AJUSTES_BR = {}   # circuito -> {formato: sesgo de breaks vigente al final de la validacion}
 RESB = {}         # (circuito, formato) -> residuos de breaks (real - modelo), en orden
 Z_MIN = 2.0; CAL_MAX = 0.04
 PRECAL = 24       # meses de precalentamiento ANTES de la ventana calificada: solo sirven para que la capa de totales
                   # (nucleo/capa_totales.py) tenga predicciones previas con que ajustarse; no entran a ningun mercado
+
+
+def guardar_bases(clave, pares):
+    """pares [(anota_local, anota_visita)] de TODA la historia de la liga -> conteos por valor. plataforma.py saca de aqui la
+    linea base (tasa historica) que usa la recalibracion en cualquier linea del mercado (nucleo/recalibrar.base_*)."""
+    def cnt(v):
+        c = {}
+        for x in v:
+            k = str(int(round(x))) if abs(x - round(x)) < 1e-9 else str(x)
+            c[k] = c.get(k, 0) + 1
+        return c
+    BASES[clave] = {"n": len(pares), "total": cnt([h + a for h, a in pares]), "local": cnt([h for h, _ in pares]),
+                    "visita": cnt([a for _, a in pares]), "margen": cnt([h - a for h, a in pares]),
+                    "local_gana": round(sum(1 for h, a in pares if h > a) / max(len(pares), 1), 4)}
 
 
 def brier(P):  return sum((p - y) ** 2 for p, y, *_ in P) / len(P)
@@ -78,6 +94,7 @@ class Rep:
         self.multi = {}    # mercado -> [((p...), idx_real, (base...))]
         self.orden = []
         self.gp = None
+        self.pre = None    # Rep del precalentamiento (no se califica; entrena la recalibracion as-of, nucleo/recalibrar.py)
 
     def _reg(self, m):
         if m not in self.orden: self.orden.append(m)
@@ -120,6 +137,7 @@ class Rep:
                 out[m] = {"tipo": "prob", "n": n, "partidos": G, "promete": round(sum(x for x, _ in fav) / n, 3),
                           "acierto": round(sum(x for _, x in fav) / n, 3), "skill": round(1 - bm / bb, 4) if bb else 0, "z": z,
                           "p_media": round(pm, 3), "tasa_real": round(fr, 3), "dos_mitades": dos, "estado": e}
+                out[m]["recal"] = self._recal(m, "prob", est)
             elif m in self.val:
                 V = self.val[m]; n = len(V)
                 d = [abs(b - r) - abs(a - r) for a, r, b, _ in V]
@@ -129,7 +147,39 @@ class Rep:
                 z, e, dos, G = est(d, [x[3] for x in V], abs(sesgo) <= 0.10 * sd)
                 out[m] = {"tipo": "conteo", "n": n, "partidos": G, "error": round(mm, 3), "error_base": round(mb, 3), "skill": round(1 - mm / mb, 4) if mb else 0, "z": z,
                           "sesgo": round(sesgo, 3), "dos_mitades": dos, "estado": e}
+                out[m]["recal"] = self._recal(m, "conteo", est)
+        for m, r in out.items():
+            # uso en produccion (11-dic-2026): modelo tal cual si pasa; si no, recalibrado si pasa asi; si no, decide el mercado (p del modelo solo lectura)
+            r["uso"] = "modelo" if r["estado"] == "publicable" else (
+                "recalibrado" if (r.get("recal") or {}).get("estado") == "publicable" else "mercado")
         return out
+
+    def _recal(self, m, tipo, est):
+        """Recalibracion walk-forward del mercado m (nucleo/recalibrar.py) calificada con el mismo criterio."""
+        pre_src = (self.pre.prob if tipo == "prob" else self.pre.val).get(m, []) if self.pre else []
+        cal_src = self.prob[m] if tipo == "prob" else self.val[m]
+        R, coef = RC.walk_forward([x[:3] for x in pre_src], [x[:3] for x in cal_src], tipo)
+        n = len(R); gs = [x[3] for x in cal_src][len(cal_src) - n:]     # las primeras filas pueden quedar sin ajuste
+        if n < 30 or coef is None:
+            return {"n": n, "estado": "sin_validar"}
+        if tipo == "prob":
+            d = [(b - y) ** 2 - (p - y) ** 2 for p, y, b in R]
+            bm = sum((p - y) ** 2 for p, y, _ in R) / n; bb = sum((b - y) ** 2 for _, y, b in R) / n
+            pm = sum(p for p, _, _ in R) / n; fr = sum(y for _, y, _ in R) / n
+            z, e, dos, _ = est(d, gs, abs(pm - fr) <= CAL_MAX)
+            o = {"n": n, "skill": round(1 - bm / bb, 4) if bb else 0, "z": z, "p_media": round(pm, 3),
+                 "tasa_real": round(fr, 3), "promete": round(sum(max(p, 1 - p) for p, _, _ in R) / n, 3),
+                 "acierto": round(sum(1 for p, y, _ in R if (p >= .5) == (y == 1)) / n, 3)}
+        else:
+            d = [abs(b - r) - abs(a - r) for a, r, b in R]
+            mm = sum(abs(a - r) for a, r, _ in R) / n; mb = sum(abs(b - r) for _, r, b in R) / n
+            sesgo = sum(a - r for a, r, _ in R) / n
+            sd = math.sqrt(sum((a - r - sesgo) ** 2 for a, r, _ in R) / max(n - 1, 1))
+            z, e, dos, _ = est(d, gs, abs(sesgo) <= 0.10 * sd)
+            o = {"n": n, "skill": round(1 - mm / mb, 4) if mb else 0, "z": z, "sesgo": round(sesgo, 3)}
+        o.update({"dos_mitades": dos, "estado": e, "coef": [round(x, 5) for x in coef],
+                  "peso_modelo": RC.peso_modelo(coef, tipo), "n_pre": len(pre_src)})
+        return o
 
     def imprimir(self, titulo, clave=None):
         ST = {}
@@ -147,6 +197,11 @@ class Rep:
                 pm = sum(p for p, *_ in P) / n; fr = sum(y for _, y, *_ in P) / n
                 print("%-34s %6d %9.4f %9.4f %8.1f%%   acierto %.1f%% | p prom %.3f vs real %.3f | %s" % (
                     m + " (Brier)", n, bm, bb, 100 * (bb - bm) / bb if bb else 0, 100 * acc, pm, fr, ST.get(m, "")))
+                rc = (RESULT.get(clave) or {}).get(m, {}).get("recal") if clave else None
+                if rc and rc.get("coef") and ST.get(m) != "publicable":
+                    print("%-34s %6d %29s skill %+.1f%% z %.2f | acierto %.1f%% | p prom %.3f vs real %.3f | peso modelo %.2f | %s" % (
+                        "   recalibrado", rc["n"], "", 100 * rc["skill"], rc["z"], 100 * rc["acierto"], rc["p_media"],
+                        rc["tasa_real"], rc["peso_modelo"], rc["estado"]))
             elif m in self.val:
                 V = self.val[m]; n = len(V)
                 mm = sum(abs(a - r) for a, r, *_ in V) / n; mb = sum(abs(b - r) for _, r, b, _ in V) / n
@@ -154,6 +209,10 @@ class Rep:
                 sd = math.sqrt(sum((a - r - sesgo) ** 2 for a, r, *_ in V) / max(n - 1, 1))
                 print("%-34s %6d %9.3f %9.3f %8.1f%%   sesgo %+.3f | desv. residual %.2f | %s" % (
                     m + " (MAE)", n, mm, mb, 100 * (mb - mm) / mb if mb else 0, sesgo, sd, ST.get(m, "")))
+                rc = (RESULT.get(clave) or {}).get(m, {}).get("recal") if clave else None
+                if rc and rc.get("coef") and ST.get(m) != "publicable":
+                    print("%-34s %6d %29s skill %+.1f%% z %.2f | sesgo %+.3f | peso modelo %.2f | %s" % (
+                        "   recalibrado", rc["n"], "", 100 * rc["skill"], rc["z"], rc["sesgo"], rc["peso_modelo"], rc["estado"]))
             elif m in self.multi:
                 M = self.multi[m]; n = len(M)
                 def br(ps, i): return sum((p - (1 if k == i else 0)) ** 2 for k, p in enumerate(ps))
@@ -197,6 +256,9 @@ def evaluar_capa(rep, filas, clave, unidad_cal=True):
         prev = [x for x in filas if x["b"] < b]
         if len(prev) < CT.MIN_PREV:
             continue
+        dest = rep if cur[0]["cal"] else rep.pre      # bloques de precalentamiento: entrenan la recalibracion
+        if dest is None:
+            continue
         coef, res = CT.entrenar([(x["pred"], x["real"], x["M"], x["E"], x["f"]) for x in prev])
         # basquet (10-oct-2026): capa con posesiones donde hay P; sin P (inicio de temporada) la capa de siempre
         pv = [x for x in prev if x.get("P") is not None]
@@ -210,11 +272,10 @@ def evaluar_capa(rep, filas, clave, unidad_cal=True):
                 t, rr = CT.total(coef, x["pred"], x["M"], x["E"]), res
             if x.get("casa"):
                 en_la_linea(x["casa"][0], x["f"], x["gp"], b, cal, "Total (capa)", lambda L: CT.p_over(rr, t, L), x["casa"][1], x["real"], x["casa"][2])
-            if not cal: continue
-            rep.partido(x["gp"])
-            rep.add_val("Total esperado (capa)", t, x["real"], x["base"])
+            dest.partido(x["gp"])
+            dest.add_val("Total esperado (capa)", t, x["real"], x["base"])
             for L, y, fr in x["ou"]:
-                rep.add_prob("Over/Under (capa)", CT.p_over(rr, t, L), y, fr)
+                dest.add_prob("Over/Under (capa)", CT.p_over(rr, t, L), y, fr)
 
 
 def guardar_capa(filas, clave):
@@ -275,13 +336,13 @@ def validar_equipos(clave, meses, bloque, liga=None):
     capa, ritmo = [], (CT.Ritmo([(g[0], g[2].get("team"), g[3].get("team"), g[4] + g[5]) for g in G]) if con_capa else None)
     posesiones = CT.Posesiones([(g[0], g[2].get("team"), g[3].get("team"), CT.posesiones_juego(g[2])) for g in G]) \
         if (con_capa and clave in ("nba", "ncaamb")) else None
-    rep_cal = rep
+    rep_cal = rep; rep_cal.pre = Rep()
     while d0 <= ultimo:
         d1 = d0 + dt.timedelta(days=bloque)
         blk = [g for g in G if d0.isoformat() <= g[0] < d1.isoformat()]
         prev = [g for g in G if g[0] < d0.isoformat()]
         cal = d0 >= d_cal
-        rep = rep_cal if cal else Rep()          # precalentamiento: a un reporte que se tira
+        rep = rep_cal if cal else rep_cal.pre     # precalentamiento: no se califica; entrena la recalibracion
         if blk and len(prev) >= 300:
             corte = d0.isoformat()
             io.cargar_juegos = lambda x, liga=None, _o=orig, _c=corte: [
@@ -385,6 +446,7 @@ def validar_equipos(clave, meses, bloque, liga=None):
                     rep.add_prob("Local cubre margen > %+g" % s, rr["p_cubre_home"], 1 if mar > s else 0, fb)
         d0 = d1
     rep = rep_cal
+    guardar_bases(clave_json, [(g[4], g[5]) for g in G])
     if con_capa:
         evaluar_capa(rep, capa, clave_json)
     rep.imprimir("%s | ultimos %d meses, %d bloques de %d dias, entrenando solo con lo anterior%s" % (
@@ -433,13 +495,13 @@ def validar_beisbol(liga, meses, bloque):
             PMC = MC.correr(_GM, CMC["parametros"], _ABR, MC.parques_delta(lg, _GM), CMC["r_nb"])
     except Exception as e:
         print("  motor de carreras no disponible para %s: %s" % (lg, e))
-    rep_cal = rep; lgc = lg.lower(); casa = LH.cargar(lgc)
+    rep_cal = rep; rep_cal.pre = Rep(); lgc = lg.lower(); casa = LH.cargar(lgc)
     while d0 <= ultimo:
         d1 = d0 + dt.timedelta(days=bloque)
         blk = [r for r in G if d0.isoformat() <= r["game_date"][:10] < d1.isoformat()]
         prev = [r for r in G if r["game_date"][:10] < d0.isoformat()]
         cal = d0 >= d_cal
-        rep = rep_cal if cal else Rep()
+        rep = rep_cal if cal else rep_cal.pre
         if blk and len(prev) >= 300:
             modelo = B.entrenar_logistica(prev)
             if modelo:
@@ -493,7 +555,11 @@ def validar_beisbol(liga, meses, bloque):
                         rh_ = (tot + mar) / 2.0; ra_ = tot - rh_
                         hp = [(x["total"] + x["marg_home"]) / 2.0 for x in prev]; ap_ = [x["total"] - y for x, y in zip(prev, hp)]
                         lq = (medio(sum(hp) / len(hp)), medio(sum(ap_) / len(ap_)))
-                        mq = MC.mercados(mc_[0], mc_[1], CMC["r_nb"], [], lq)
+                        mq = MC.mercados(mc_[0], mc_[1], CMC["r_nb"], [L for L in lineas if tot != L], lq)
+                        # motor de carreras en el TOTAL (11-dic-2026): total esperado y O/U del motor, calificados igual
+                        rep.add_val("Total esperado (motor)", mc_[0] + mc_[1], tot, base_tot)
+                        for L, po_m in mq["over"].items():
+                            rep.add_prob("Over/Under (motor)", po_m, 1 if tot > L else 0, fr_over[L])
                         rep.add_prob("Carreras local O/U", mq["eq_h"], 1 if rh_ > lq[0] else 0, sum(1 for v in hp if v > lq[0]) / len(hp))
                         rep.add_prob("Carreras visita O/U", mq["eq_a"], 1 if ra_ > lq[1] else 0, sum(1 for v in ap_ if v > lq[1]) / len(ap_))
                     rlh, rla = B.prob_run_line(r, 1.5, xh=xh, xa=xa)
@@ -509,6 +575,7 @@ def validar_beisbol(liga, meses, bloque):
                             rep.add_prob("Run line favorito -1.5", pf, 1 if mar <= -2 else 0, fa)
         d0 = d1
     rep = rep_cal
+    guardar_bases("beisbol_" + lg.lower(), [((r["total"] + r["marg_home"]) / 2.0, (r["total"] - r["marg_home"]) / 2.0) for r in G])
     if ritmo is not None:
         evaluar_capa(rep, capa, "beisbol_" + lg.lower())
     rep.imprimir("BEISBOL %s | ultimos %d meses, %d bloques de %d dias, entrenando solo con lo anterior%s" % (
@@ -568,6 +635,19 @@ def validar_tenis(meses, min_j=10):
     from nucleo.breaks_tenis import RONDA
     ronda_de = lambda r: (r.get("tourney_date", ""), RONDA.get(r.get("round"), 3))
     rows.sort(key=ronda_de)
+    # el mismo partido llega dos veces cuando ESPN y TML nombran distinto al torneo: misma pareja y mismos sets en 30 dias o
+    # menos. Se queda la fila que trae el saque (27-dic-2026: 58 repetidos de 2026).
+    def _dia(r):
+        t = r.get("tourney_date", ""); return dt.date(int(t[:4]), int(t[4:6]), int(t[6:8])).toordinal() if len(t) >= 8 else 0
+    vistos, quitar = {}, set()
+    for i, r in enumerate(rows):
+        k = (r.get("winner_name"), r.get("loser_name"), " ".join(x.split("(")[0] for x in (r.get("score") or "").split()))
+        j = vistos.get(k)
+        if k[2] and j is not None and _dia(r) - _dia(rows[j]) <= 30:
+            if _f(r.get("w_svpt")) and not _f(rows[j].get("w_svpt")): quitar.add(j); vistos[k] = i
+            else: quitar.add(i)
+        else: vistos[k] = i
+    rows = [r for i, r in enumerate(rows) if i not in quitar]
     ult = max((r.get("tourney_date", "") for r in rows), default="")
     if len(ult) < 8:
         print("\nTENIS: fechas no legibles"); return
@@ -662,6 +742,51 @@ def validar_tenis(meses, min_j=10):
         rp_.imprimir("TENIS %s | ultimos %d meses (as-of partido a partido)" % (tour, meses), clave="tenis_" + tour)
 
 
+def medir_linea():
+    """Modelo contra la casa en la linea REAL (LINEA), con todas las predicciones as-of que tienen linea historica. Por
+    (liga, mercado): lo que promete y acierta el modelo, la casa sin comision y el modelo anclado a la casa
+    (nucleo/anclaje.py, ajustado bloque a bloque con lo anterior). uso = "modelo" solo si el modelo o su version anclada le gana
+    a la casa con el criterio de siempre; si no, "casa": la probabilidad que se publica es la de la casa."""
+    ll = lambda p, y: -math.log(min(max(p if y else 1 - p, 1e-6), 1))
+    def lado(P):
+        P = [(max(p, 1 - p), 1 if (p >= .5) == (y == 1) else 0, w) for p, y, w in P if abs(p - .5) > 1e-9]; W = sum(x[2] for x in P)
+        return {"promete": round(sum(x[0] * x[2] for x in P) / W, 3), "acierto": round(sum(x[1] * x[2] for x in P) / W, 3)} if W else None
+    def contra(R, i, j):
+        d = [r[8] * (ll(r[j], r[7]) - ll(r[i], r[7])) for r in R]; m, z, G = z_partido(d, [r[1] for r in R]); h = len(d) // 2
+        ok = G >= 300 and m > 0 and z >= Z_MIN and sum(d[:h]) > 0 and sum(d[h:]) > 0
+        return {"milesimas": round(1000 * m, 2), "z": round(z, 2), "pasa": ok}
+    out = {}
+    for lg_, F in LINEA.items():
+        for m in dict.fromkeys(r[4] for r in F):
+            R = sorted((r for r in F if r[4] == m), key=lambda r: r[0]); A = []
+            for b in sorted({r[2] for r in R}):
+                pr = [(r[5], r[6], r[7], r[8]) for r in R if r[2] < b]
+                co = AN.ajustar(pr) if len(pr) >= AN.MIN_AJUSTE else (0.0, 0.0)
+                A += [tuple(r) + (AN.aplicar(r[5], r[6], co),) for r in R if r[2] == b]
+            if len(A) < 100: continue
+            mod, anc = contra(A, 5, 6), contra(A, 9, 6); a, b = AN.ajustar([(r[5], r[6], r[7], r[8]) for r in R])
+            out.setdefault(lg_, {})[m] = {"n": len(A), "desde": R[0][0], "hasta": R[-1][0],
+                "modelo": lado([(r[5], r[7], r[8]) for r in A]), "casa": lado([(r[6], r[7], r[8]) for r in A]),
+                "anclado": lado([(r[9], r[7], r[8]) for r in A]), "modelo_vs_casa": mod, "anclado_vs_casa": anc,
+                "a": round(a, 4), "b": round(b, 4), "uso": "modelo" if mod["pasa"] else ("anclado" if anc["pasa"] else "casa")}
+            x = out[lg_][m]; v = lambda d: "%4.1f / %4.1f" % (100 * d["promete"], 100 * d["acierto"]) if d else "   moneda  "
+            print("%-10s %-13s n %5d | promete / acierta: modelo %s, casa %s | modelo contra casa z %+.2f, anclado z %+.2f | manda: %s" % (
+                lg_, m, len(A), v(x["modelo"]), v(x["casa"]), mod["z"], anc["z"], x["uso"]))
+    return out
+
+
+def guardar_linea():
+    """salida/validacion_linea_casa.json (la lee nucleo/anclaje.py). Una corrida parcial solo actualiza sus ligas."""
+    import json
+    if not LINEA: return
+    ruta = io.ruta("salida", "validacion_linea_casa.json"); d = {"ligas": {}}
+    try: d = json.load(open(ruta, encoding="utf-8"))
+    except Exception: pass
+    print("\nEN LA LINEA DE LA CASA (toda la historia con linea; lo que se devuelve no cuenta)")
+    d["ligas"].update(medir_linea()); d["generado"] = dt.datetime.now().strftime("%Y-%m-%d %H:%M")
+    json.dump(d, open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def guardar():
     """Escribe salida/validacion_mercados.json (la lee plataforma.py). Mezcla con lo que ya habia: una corrida
     parcial (--deporte nba) solo actualiza ese deporte."""
@@ -676,6 +801,7 @@ def guardar():
     d["generado"] = dt.datetime.now().strftime("%Y-%m-%d %H:%M")
     d["criterio"] = "n>=300, mejora a la base, z>=%.1f, mejora en las dos mitades, calibrado (prob |p media - tasa|<=%.2f) o sesgo<=0.10 desv. (conteos)" % (Z_MIN, CAL_MAX)
     d.setdefault("deportes", {}).update({k: v for k, v in RESULT.items() if not k.startswith("futbol_")})
+    d.setdefault("bases", {}).update({k: v for k, v in BASES.items() if not k.startswith("futbol_")})
     os.makedirs(os.path.dirname(ruta), exist_ok=True)
     json.dump(d, open(ruta, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("\nEscrito:", ruta)
@@ -709,7 +835,7 @@ def main():
             for x in ("ncaafb", "ncaamb"): validar_equipos(x, a.meses, a.bloque)
         elif d in CFG: validar_equipos(d, a.meses, a.bloque)
         else: print("deporte desconocido:", d)
-    guardar()
+    guardar(); guardar_linea()
     if os.environ.get("VOLCAR_LINEA"):
         import json; json.dump(LINEA, open(os.environ["VOLCAR_LINEA"], "w"))
     if a.beisbol:

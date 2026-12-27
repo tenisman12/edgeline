@@ -44,9 +44,12 @@ def contexto():
     v = (_leer(os.path.join(BASE, "salida", "validacion_mercados.json"), {}) or {}).get("deportes", {})
     for liga, k in VAL_LIGA.items():
         m = v.get(k) or {}
+        # 11-dic-2026: un mercado que pasa recalibrado (uso "recalibrado", nucleo/recalibrar.py) cuenta como publicable
+        def _e(x):
+            return "publicable" if x.get("uso") in ("modelo", "recalibrado") else x.get("estado")
         if "Ganador" in m:
-            ctx["validacion"][(liga, "Ganador")] = m["Ganador"].get("estado")
-        tot = [x.get("estado") for n, x in m.items() if "Over/Under" in n]
+            ctx["validacion"][(liga, "Ganador")] = _e(m["Ganador"])
+        tot = [_e(x) for n, x in m.items() if "Over/Under" in n]
         if tot:
             ctx["validacion"][(liga, "Total")] = "publicable" if "publicable" in tot else tot[0]
     c = _leer(os.path.join(BASE, "salida", "clv.json"), {}) or {}

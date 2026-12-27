@@ -28,6 +28,7 @@ import argparse, csv, datetime as dt, io, json, math, os, sys
 
 BASE = os.path.abspath(os.environ.get("EDGELINE_BASE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, BASE)
+from nucleo import anclaje
 PESO_MODELO = float(os.environ.get("EDGELINE_PESO_MODELO", "0.35"))   # 18-oct-2026: 0.35 fijo (opcion 2, como decidir_v2)
 P_DESDE = os.environ.get("EDGELINE_P_DESDE", "mezcla")   # 18-oct-2026: "mezcla" (Pinnacle 65 % + modelo 35 %); "modelo" = p del modelo
 HFA = 24.0                     # igual que nucleo/forma.py (beisbol)
@@ -191,6 +192,8 @@ def decidir(rec, C, PESOS):
         pf, fuente = ps, "solo mercado (sin ficha)"
     else:
         w_ = PESO_MODELO                                 # 18-oct-2026: peso fijo; los pesos dinamicos quedan como medicion
+        if anclaje.manda_casa(rec["liga"], "Ganador"):
+            w_ = 0.0                                     # 27-dic-2026: con la linea a la vista el modelo no agrega (MLB n 6,189)
         p_mez = _sig((1 - w_) * _logit(ps) + w_ * _logit(pm))
         if P_DESDE == "modelo":
             # 10-oct-2026 (Alejandro): p = modelo; Pinnacle de referencia; la mezcla queda como sombra (p_mezcla)

@@ -10,7 +10,7 @@ linea de la casa, que ya trae casi todo lo que el modelo sabe: ahi el modelo pro
 q = probabilidad de la casa sin comision. b = cuanto pesa el modelo cuando ya se conoce la linea; a = sesgo del lado (local u over).
 Prior: b ~ N(0, 0.25), a ~ N(0, 0.05): si los datos no dicen otra cosa, p* = q. Solo stdlib.
 """
-import json, math
+import json, math, os
 
 from nucleo import io
 
@@ -74,14 +74,35 @@ def resultado(valor, linea):
     return (v[0], len(v) / float(len(partes))) if v else (None, 0.0)
 
 
-def coeficientes(liga, mercado):
-    """(a, b) guardados por utilidades/validar_mercados.py en modelos/anclaje.json, o None."""
+TIPO = {"Ganador": ("Ganador", "Gana local"), "Total": ("Total (capa)", "Total"), "Spread": ("Spread",)}
+
+
+# sin historia de cuotas en la rama datos con la que repetir la medicion, pero ya medidos: LMP contra el cierre de BetExplorer
+# (27-nov y 21-dic-2026: ni el ganador ni el total le ganan); LVBP, LIDOM y ABL: el ganador no le gana ni a la tasa de la liga.
+CASA_MEDIDA_ANTES = {("lmp", "Ganador"), ("lmp", "Total"), ("lvbp", "Ganador"), ("lidom", "Ganador"), ("abl", "Ganador")}
+
+
+def manda_casa(liga, tipo):
+    """True si en esa liga y mercado la probabilidad sale de la casa. EDGELINE_PESO_CASA=0 regresa a las mezclas de antes."""
+    return os.environ.get("EDGELINE_PESO_CASA", "1") != "0" and publicar(liga, tipo, 0.6, 0.5)[1] == "casa"
+
+
+def publicar(liga, tipo, p_modelo, p_casa):
+    """-> (p que se publica, fuente). fuente "casa": en esa liga y mercado la linea de la casa predijo mejor que el modelo en toda
+    la historia medida (salida/validacion_linea_casa.json), y la probabilidad publicada es la de la casa sin comision."""
     global _CFG
     if _CFG is None:
         try:
-            with open(io.ruta("modelos", "anclaje.json"), encoding="utf-8") as fh:
+            with open(io.ruta("salida", "validacion_linea_casa.json"), encoding="utf-8") as fh:
                 _CFG = json.load(fh).get("ligas") or {}
         except Exception:
             _CFG = {}
-    d = (_CFG.get((liga or "").lower()) or {}).get(mercado)
-    return (d["a"], d["b"]) if d else None
+    if (liga, tipo) in CASA_MEDIDA_ANTES and p_casa is not None:
+        return p_casa, "casa"
+    d = _CFG.get((liga or "").lower()) or {}
+    r = next((d[k] for k in TIPO.get(tipo, ()) if k in d), None)
+    if r is None or p_casa is None or p_modelo is None or r["uso"] == "modelo":
+        return p_modelo, "modelo"
+    if r["uso"] == "anclado":
+        return aplicar(p_modelo, p_casa, (r["a"], r["b"])), "anclado"
+    return p_casa, "casa"
