@@ -624,6 +624,37 @@ def _validar_breaks(ruta, corte, reps):
             rp_.add_prob("Breaks over/under [%s]" % tag, BT.p_linea(pmf, L)[0], 1 if brk > L else 0, sum(1 for b in B if b > L) / len(B))
 
 
+def _validar_handicap(ruta, corte, reps):
+    """Handicap de tenis (nucleo/handicap_tenis.py), ronda por ronda y con los coeficientes entrenados antes del ano de cada
+    partido. Games: tres lineas del mejor ranking; sets: -1.5 (y -2.5 a cinco). Base: con que frecuencia cubria el mejor ranking."""
+    from nucleo import handicap_tenis as HT
+    H = {}; pend = []; ronda = None
+    filas = HT.leer(ruta)
+    con_pred = {id(r): x for r, x in HT.recorrer(filas, corte)}
+    for r in filas:
+        if (r["fecha"], r["ronda"]) != ronda:            # la base aprende de una ronda cuando ya termino
+            for k, b in pend:                            # H[clave] = [partidos, {dif. de games: veces}, {dif. de sets: veces}]
+                h = H.setdefault(k, [0, {}, {}]); h[0] += 1
+                for c, v in zip(h[1:], b): c[v] = c.get(v, 0) + 1
+            pend, ronda = [], (r["fecha"], r["ronda"])
+        if not r["sets"] or None in r["rank"]: continue
+        clave = (r["tour"], r["bo"]); fav = 1 if r["rank"][0] <= r["rank"][1] else -1
+        games = fav * sum(a - b for a, b in r["sets"]); sets = fav * sum(1 if a > b else -1 for a, b in r["sets"])
+        pend.append((clave, (games, sets)))
+        x, B = con_pred.get(id(r)), H.get(clave) or [0, {}, {}]
+        m = HT.coeficientes(r["tour"], r["bo"], r["fecha"][:4]) if x else None
+        if not m or B[0] <= 200: continue
+        tasa = lambda c, L: sum(n for v, n in c.items() if v + L > 0) / B[0]
+        x = ([fav * v for v in x[0]], x[1])              # rasgos vistos desde el mejor ranking
+        rp_ = reps.setdefault(r["tour"], Rep()); tag = "%d sets" % r["bo"]
+        dg, ds = HT.distribucion(m, x), HT.distribucion(m, x, "sets")
+        rp_.add_val("Diferencia de games [%s]" % tag, HT.media(dg), games, sum(v * n for v, n in B[1].items()) / B[0])
+        for L in ((-1.5, -3.5, -5.5) if r["bo"] == 3 else (-3.5, -6.5, -9.5)):
+            rp_.add_prob("Handicap games [%s]" % tag, HT.p_linea(dg, L)[0], 1 if games + L > 0 else 0, tasa(B[1], L))
+        for L in ((-1.5,) if r["bo"] == 3 else (-1.5, -2.5)):
+            rp_.add_prob("Handicap sets %+.1f [%s]" % (L, tag), HT.p_linea(ds, L)[0], 1 if sets + L > 0 else 0, tasa(B[2], L))
+
+
 def validar_tenis(meses, min_j=10):
     ruta = os.path.join(io.BASE, "datos", "tenis.csv")
     if not os.path.exists(ruta):
@@ -736,6 +767,7 @@ def validar_tenis(meses, min_j=10):
         pend.append((w, l, sup, wsv, wsw, lsv, lsw, tt, hist, bo, ok, games, nsets, brk, pr))     # aprende al cerrar la ronda
     aprender()
     _validar_breaks(ruta, corte, reps)
+    _validar_handicap(ruta, corte, reps)
     if not reps:
         print("\nTENIS: sin partidos en la ventana."); return
     for tour, rp_ in sorted(reps.items()):

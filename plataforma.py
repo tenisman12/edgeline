@@ -55,6 +55,8 @@ for _l in _HOCKEY_LIGAS:                            # hasta que validar_mercados
 # tenis: games totales sin ventaja (sesgo de games por set).
 for _l in ("ligamx", "mls", "seriea", "atp", "wta"):
     NO_PUBLICABLE.add((_l, "Total"))
+for _l in ("atp", "wta"):                # handicap de games: hasta que validar_mercados.py lo certifique
+    NO_PUBLICABLE.add((_l, "Spread"))
 # Totales por equipo (10-oct-2026): "Carreras local/visita X.5" (beisbol, motor de carreras) y "Goles local/visita X.5"
 # (hockey, modelo). Publicables solo donde validar_mercados.py los certifica ("Carreras local O/U", "Goles visita O/U"...).
 for _l in _BEIS:
@@ -116,6 +118,8 @@ def _aplicar_validacion():
         poner(liga, "Ganador", pub(d, "Ganador"))
         ou = [k for k in d if k.startswith("Over/Under games")]
         poner(liga, "Total", bool(ou) and all(pub(d, k) for k in ou))
+        hg = [k for k in d if k.startswith("Handicap games")]
+        poner(liga, "Spread", bool(hg) and all(pub(d, k) for k in hg))
         for bo in (3, 5):
             ks = [k for k in d if k.startswith("Breaks") and "[%d sets]" % bo in k]
             if ks: BREAKS_OK[(liga, bo)] = all(pub(d, k) for k in ks)
@@ -903,12 +907,13 @@ def _pred_base(g, c, fecha, eventos=None):
         # linea de games: la del mercado si alguna casa la publica (varia por partido: 18.5, 20.5, 22.5...); si no,
         # la de referencia por formato. Antes siempre era 22.5, que no es linea de mercado y hacia que la prediccion
         # de total no se pudiera comparar con el cierre (quedaba "no comparable" en totales_vs_linea.py).
-        linea_mkt = None
+        linea_mkt = linea_hd = None
         if eventos:
             try:
                 _ev = sharp._ev_de_partido(eventos, g["liga"], g.get("fecha_utc") or g.get("fecha"), g["home"]["nombre"], g["away"]["nombre"])
                 if _ev:
                     linea_mkt = sharp.linea_comun(_ev, "totals")
+                    linea_hd = sharp.linea_comun(_ev, "spreads")
             except Exception:
                 linea_mkt = None
         linea = float(linea_mkt) if linea_mkt not in (None, "no") else (22.5 if bo == 3 else 38.5)
@@ -943,6 +948,16 @@ def _pred_base(g, c, fecha, eventos=None):
             ex_breaks = [("Breaks esperados", round(max(0.1, r["breaks_esperados"] + aj_b + aj_v), 1)),
                          ("Ajuste breaks", round(aj_b + aj_v, 2))]
             p_un_break = r["p_al_menos_un_break"]
+        # handicap de games y de sets (nucleo/handicap_tenis.py, medido el 27-dic-2026); sin historia suficiente queda sin bloque
+        hd = None
+        try:
+            from nucleo import handicap_tenis as HT
+            hd = HT.predecir(HT.produccion(BASE), g["liga"], bo, g.get("superficie", "Hard"), j1, j2, fecha, linea_hd)
+        except Exception as _e:
+            print("  handicap_tenis: %s vs %s sin handicap (%s)" % (j1, j2, _e))
+        ex_hd = [] if not hd else [
+            ("Diferencia de games esperada (local)", hd["margen"]), ("Handicap de games: linea justa (local)", hd["linea_justa"]),
+            ("Handicap de sets", " | ".join("%s %.0f%%" % (k, 100 * v) for k, v in hd["sets"].items()))]
         p1_, capa_min = r["p1"], None
         if g["liga"] == "atp":
             # T1 minutos del partido anterior en el torneo (tanda 3, z 3.87; aprobada 9-oct-2026). WTA no paso.
@@ -957,8 +972,9 @@ def _pred_base(g, c, fecha, eventos=None):
         return {"p_home": round(p1_, 4), "p_away": round(1 - p1_, 4), "unidad": "games", "capa_minutos": capa_min,
                 "total": r["games_esperados"], "linea_total": linea, "linea_es_mercado": linea_mkt not in (None, "no"),
                 "p_over": r["p_over_games"], "confianza": _conf(max(p1_, 1 - p1_)),
-                "breaks": br,
-                "extra": ex_breaks + [
+                "breaks": br, "handicap": hd,
+                "spread": {k: hd[k] for k in ("linea_home", "p_home", "p_away", "linea_es_mercado")} if hd else None,
+                "extra": ex_breaks + ex_hd + [
                           ("Velocidad del torneo (breaks)", round(aj_v, 2)),
                           ("Torneo (historial)", _tor),
                           ("Prob. de al menos un break", p_un_break),

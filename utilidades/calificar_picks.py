@@ -156,15 +156,16 @@ class Tenis:
             return {"anulado": True, "marcador": sc + " (retiro: anulado)"}, None
         out = {"marcador": sc, "ganador": "home" if w == j1 else "away"}
         # games totales (solo marcadores completos) y breaks (bp enfrentados - bp salvados, de ambos)
-        g = 0; ok = bool(sc) and not any(ch.isalpha() for ch in sc)
+        g = gw = 0; ok = bool(sc) and not any(ch.isalpha() for ch in sc)
         for tok in sc.split():
             tok = tok.split("(")[0]
             try:
-                a, b = tok.split("-", 1); g += int(a) + int(b)
+                a, b = tok.split("-", 1); g += int(a) + int(b); gw += int(a)
             except ValueError:
                 ok = False
         if ok and g:
             out["games"] = g
+            out["gh"], out["ga"] = (gw, g - gw) if w == j1 else (g - gw, gw)      # games por jugador: handicap de games
         try:
             bw = float(r.get("w_bpFaced")) - float(r.get("w_bpSaved")); bl = float(r.get("l_bpFaced")) - float(r.get("l_bpSaved"))
             out["breaks"] = bw + bl
