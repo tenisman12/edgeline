@@ -23,7 +23,8 @@ CUOTA_META = 1.75        # piso de los mejores del dia (27-dic-2026)
 P_SIN_MOMIO = 0.75       # sin momio todavia: por arriba de esto la casa va a pagar muy poco
 P_CLARO = 0.55           # ganador directo: solo cuando es claro
 P_SEGUNDO = 0.52
-MAX_DIA = 4
+MONTO_MXN = 1000         # fijo por pick (28-dic-2026, Alejandro eligio "1,000 MXN fijos")
+MAX_DIA = 3              # tope de 3,000 MXN al dia
 PUNTOS = ("nfl", "ncaafb", "nba", "ncaamb")
 
 
@@ -123,7 +124,7 @@ def _pick(o, nivel, n):
     return {"n": n, "nivel": nivel, "mercado": o["mercado"], "lado": o["lado"], "pick": o["texto"] + (" gana" if o["mercado"] == "Ganador" else ""),
             "p": o["p"], "fuente": o["fuente"], "decimal": d, "cuota": am_de(d) if d else None, "casa": o["casa"], "ev": ev, "cuota_min": minima,
             "cuota_min_americana": am_de(minima),
-            "stake": "1 u" if ev is not None and ev >= 0 else "1 u solo a %.2f (%+d) o mejor" % (minima, am_de(minima))}
+            "monto_mxn": MONTO_MXN, "stake": "{:,} MXN".format(MONTO_MXN) + ("" if ev is not None and ev >= 0 else " solo a %.2f (%+d) o mejor" % (minima, am_de(minima)))}
 
 
 def elegir(rec, preds, selecto=None, oficiales=()):
@@ -361,7 +362,8 @@ def _razones(rec, dec, k, marc):
 def texto_pick(k):
     precio = "sin momio todavía" if k["decimal"] is None else "momio %.2f (%+d)%s, EV %+.1f %%" % (
         k["decimal"], k["cuota"], " en %s" % k["casa"] if k.get("casa") else "", 100 * k["ev"])
-    return "**%s**: %s de probabilidad, %s. Conviene desde %.2f (%+d)." % (k["pick"], pct(k["p"]), precio, k["cuota_min"], k["cuota_min_americana"])
+    return "**%s**: %s de probabilidad, %s. Conviene desde %.2f (%+d). Monto: %s." % (
+        k["pick"], pct(k["p"]), precio, k["cuota_min"], k["cuota_min_americana"], k["stake"])
 
 
 def texto(rec, dec, preds, picks, marc, considera, selecto=None):
