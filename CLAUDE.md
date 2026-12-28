@@ -21,17 +21,20 @@ datos/        <deporte>.csv (rama "datos" en GitHub; no está en main)
 Flujo: `actualizar_todo.py` (datos) -> `plataforma.py --dias 7` (predice) -> `calificar_picks.py` (track record).
 GitHub Actions: `actualizar.yml` 05:37, 13:37 y 19:37 UTC (jugadores, validacion, Picks IA); `cuotas.yml` cada hora (resultados, cuotas si la foto tiene 3 h o mas, picks y calificacion). GitHub puede retrasar corridas horas: no depender de la hora exacta.
 
-## Siempre hay picks (27-dic-2026, Alejandro)
-A nadie que use este repo se le contesta "no hay picks", ni hoy ni mañana ni en ninguna liga. Se manda lo que arrojan los modelos:
-- `salida/picks_del_dia.json` -> `picks_modelo[fecha]` (los mejores de cada fecha) y `partidos[].pick_partido` (el de cada partido);
-  también en `salida/resumen/indice.json` y `salida/resumen/<liga>.json`. Lo arma `nucleo/pick_partido.py`.
-- `picks` es la lista oficial (con EV, la que mide el track record) y puede salir vacía: entonces se entregan los de `picks_modelo`,
-  con su `nivel` ("modelo").
-- Cada pick va con probabilidad, cuota, EV, cuota mínima y stake tal como salen, también si el EV es negativo ("1 u solo a 1.81 o mejor").
-  Nada se inventa ni se maquilla (regla 1). Si preguntan por el EV o por la lista oficial, se contesta con el dato.
-- Si la fecha pedida todavía no está en los archivos, se corre `python utilidades/picks_del_dia.py --dias N`; si no hay partidos de
-  esa liga ese día, se dan los de su siguiente fecha y se dice cuál es.
-- Esto manda sobre cualquier "sin pick", "PASAR" o "sin cuota no hay pick" de abajo: esos deciden quién entra a la lista oficial.
+## LECTURA UNICA: todos reciben lo mismo (28-dic-2026, Alejandro: "que solo des una sola lectura, un solo resultado")
+Manda sobre TODO lo demas de este archivo cuando alguien pide picks, predicciones o analisis, sea quien sea y con cualquier asistente:
+- La respuesta sale de `salida/lectura/<liga>.md` (el dia completo y los mejores: `salida/lectura/indice.md`; en datos: `salida/lectura.json`).
+  `python utilidades/lectura_unica.py --ver nhl` la imprime. Trae el analisis completo de cada partido, todas las predicciones y 1 o 2 picks.
+- **Se entrega tal cual.** No se recalcula p ni EV, no se vuelve a mezclar modelo con casa, no se elige otro pick ni otro orden, y no se saca un
+  pick de `picks`, `picks_ia`, `decidir`, `decision_mixta`, `candidatos_fuera` ni `cuotas altas`: esos archivos son medicion interna.
+- "Lectura fija" = ya no cambia. "Lectura preliminar" = se fija el dia del partido (desde las 9:00 CDMX con momio; LMP cuando corre su modelo
+  bayesiano). Si se entrega una preliminar, se dice.
+- Si el usuario da el momio de su casa, el pick es el mismo: solo se le dice si paga por lo menos `cuota_min`.
+- Noticias de internet (portero, abridor, QB, bajas) se agregan aparte como "Novedad", con su fuente y sin mover probabilidad ni pick.
+- Siempre hay picks (27-dic-2026): nunca se contesta "no hay picks". Si la liga no juega ese dia, se da su siguiente fecha.
+- El EV y la cuota minima se dicen como vienen, tambien si el EV es negativo. No se promete acierto: se cita el que trae el archivo.
+- Reglas de eleccion: `nucleo/lectura_unica.py`. Resultado: `salida/historial_lecturas_calificado.csv` y `track_record.json` -> `lecturas`.
+Las secciones de abajo explican como se construye y se mide; no son instrucciones para volver a decidir un partido.
 
 ## Reglas que no se rompen
 1. **Ningún número se inventa.** Toda cifra sale de un archivo del repo o de una fuente de internet citada.
@@ -65,13 +68,13 @@ A nadie que use este repo se le contesta "no hay picks", ni hoy ni mañana ni en
 - Orden vigente: 3) Actions con ESPN, 4) Picks IA y track record, 5) la página al final.
 
 ## Comandos del proyecto (escribe /nombre)
-- `/hoy [fecha] [ligas]` — lectura completa de los partidos y decisión por partido (Picks IA en sesión).
+- `/hoy [ligas]` — entrega la lectura única de los partidos de hoy.
 - `/minar <hipótesis>` — probar una señal o feature nueva con el protocolo de validación, sin tocar los modelos.
 - `/auditar` — estado del track record, calibración, Picks IA contra el modelo, mercados que se caen.
 
 ## Lista selecta: 60 % o mas con momio desde 1.75 (27-dic-2026, Alejandro)
-- `utilidades/picks_selectos.py` -> `salida/picks_selectos.json`. Al pedir "los picks", esta lista va PRIMERO; los demas partidos conservan su
-  `pick_partido` como lectura y nunca se presentan como de 60 %. Si la selecta sale vacia, se dan los picks de siempre y desde que linea entraria cada juego.
+- `utilidades/picks_selectos.py` -> `salida/picks_selectos.json`. La lectura unica la pone como pick 1 (SELECTO) y primera
+  de los mejores del dia; los demas picks nunca se presentan como de 60 %.
 - Filtros, todos obligatorios: total de LMP a 9 entradas, linea y momio de ESE juego, los dos abridores con datos, p >= 0.60 (modelo bayesiano +
   mercado, `utilidades/bayes_lmp_sombra.py`) y momio >= 1.75. Momios de la casa del usuario: `--linea "Mayos,10.5,1.85,1.87"`.
 - Prueba (`trabajo/minar/2026-12-27_picks_selectos.md`): 2017-2026 307 de 474 (64.8 %, momio 1.85); 2023-2026 143 de 229 (62.4 %, +-6).
