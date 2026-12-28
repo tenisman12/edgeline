@@ -610,6 +610,22 @@ def calificar_picks_dia(hoy=None):
     return _calificar_lista("historial_picks_dia.csv", "historial_picks_dia_calificado.csv", hoy)
 
 
+def calificar_lecturas(hoy=None):
+    """Lectura unica (salida/historial_lecturas.csv, de lectura_unica.py) -> historial_lecturas_calificado.csv. Las unidades solo
+    cuentan los picks que tenian momio al fijarse."""
+    r = _calificar_lista("historial_lecturas.csv", "historial_lecturas_calificado.csv", hoy)
+    if not r:
+        return None
+    with open(io.ruta("salida", "historial_lecturas_calificado.csv"), encoding="utf-8-sig", newline="") as f:
+        cm = [x for x in csv.DictReader(f) if x["estado"] == "calificado" and num(x["cuota"])]
+    quita = lambda g: {k: g[k] for k in ("n", "gano", "acierto_pct")} if g else None
+    u = sum(num(x["unidades"]) or 0 for x in cm)
+    return {"calificados": r["calificados"], "pendientes": r["pendientes"], "total": quita(r["total"]),
+            "por_liga": {k: quita(v) for k, v in r["por_liga"].items()}, "por_nivel": {k: quita(v) for k, v in r["por_confianza"].items()},
+            "con_momio": {"n": len(cm), "gano": sum(x["resultado"] == "gano" for x in cm), "unidades": round(u, 2),
+                          "roi_pct": round(100 * u / len(cm), 1) if cm else None}}
+
+
 def _calificar_lista(entrada, salida, hoy=None):
     """Califica una lista de picks (liga, id, fecha, home, away, mercado, lado, pick, cuota, ev, confianza, stake, senales_*):
     resultado por confianza, por banda de EV, sistema+lectura (senales a favor > en contra), liga y mercado.
@@ -838,6 +854,12 @@ def main():
         rp_ = None; print("  picks del dia: no se pudo calificar (%s)" % e)
     if rp_:
         rs["picks_dia"] = rp_
+    try:
+        rl = calificar_lecturas()
+    except Exception as e:
+        rl = None; print("  lectura unica: no se pudo calificar (%s)" % e)
+    if rl:
+        rs["lecturas"] = rl
     try:
         rb = calificar_breaks()
     except Exception as e:

@@ -50,4 +50,7 @@ jobs:
           pip install -q numpy pandas scipy numba
           python utilidades/bayes_lmp_sombra.py --dias 1
           python utilidades/picks_selectos.py
-          bash utilidades/subir_a_main.sh "lista selecta" salida/bayes_lmp.json salida/bayes_lmp_resumen.json salida/historial_bayes_lmp.csv salida/picks_selectos.json
+          git fetch -q origin main
+          for f in salida/lectura.json salida/historial_lecturas.csv; do git show "origin/main:$f" > /tmp/lu 2>/dev/null && cp /tmp/lu "$f"; done   # lo ya fijado por otra corrida manda
+          python utilidades/lectura_unica.py
+          bash utilidades/subir_a_main.sh "lista selecta" salida/bayes_lmp.json salida/bayes_lmp_resumen.json salida/historial_bayes_lmp.csv salida/picks_selectos.json salida/lectura.json "salida/lectura/*.md" salida/historial_lecturas.csv salida/picks_del_dia.json "salida/resumen/*.json"
