@@ -5,12 +5,12 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 ### Vegas Golden Knights @ Minnesota Wild
 2026-12-28, 13:00 h CDMX · Grand Casino Arena
 
-- Pick 1: **Minnesota Wild gana**: 56.4 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
-- Pick 2: **Under 6.5**: 52.6 % de probabilidad, momio 1.82 (-122) en Draft Kings, EV -4.2 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
+- Pick 1: **Minnesota Wild gana**: 57.2 % de probabilidad, momio 1.68 (-148) en DraftKings, EV -4.1 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
+- Pick 2: **Under 6.5**: 52.6 % de probabilidad, momio 1.82 (-122) en DraftKings, EV -4.2 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 
 **Predicciones**
 - Marcador esperado: Vegas Golden Knights 3.1, Minnesota Wild 3.4 (total 6.5)
-- Ganador: Minnesota Wild, 56.4 % (línea de la casa sin comisión)
+- Ganador: Minnesota Wild, 57.2 % (línea de la casa sin comisión)
 - Total: Under 6.5, 52.6 % (línea de la casa sin comisión)
 - Hándicap: Vegas Golden Knights +1.5, 64.5 % (línea de la casa sin comisión)
 - Goles por equipo: Minnesota Wild: Under 3.5, 53.4 % (nuestro modelo)
@@ -23,14 +23,14 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 - Minnesota Wild: récord 24-16, racha L3, últimos 10: 5-5 (anota 2.9, recibe 3.7). Osciladores: forma -0.07, ataque -0.19, defensa +0.33, diferencia últimos 5 -1.9, estable, RSI10 32.
 - Entre ellos: Minnesota Wild ganó 19 de 42.
 - Bajas. Vegas Golden Knights: Rasmus Andersson (Day-To-Day), Victor Olofsson (Day-To-Day), Brett Howden (Injured Reserve). Minnesota Wild: Marcus Foligno (Day-To-Day), Zach Bogosian (Out), Yakov Trenin (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 76 % de los boletos al ganador van con Minnesota Wild; 57 % de los boletos del total van al Over.
+- Mercado: Minnesota Wild pasó de 56.4 % a 57.2 % desde la apertura; total quieto en 6.5; 77 % de los boletos al ganador van con Minnesota Wild; 60 % de los boletos del total van al Over.
 - Ángulos. A favor de Minnesota Wild: dominio de tiros o yardas (3.4 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.4 pp); carga de 7 dias (1.3 pp); tras perder en prorroga/SO (1.1 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); partido anterior fisico (castigos) (0.3 pp); Pitagoras (record arriba de su diferencial) (0.3 pp); racha en dosis (el mas caliente) (0.2 pp).
 - Ángulos. A favor de Vegas Golden Knights: supera al modelo en sus ultimos 10 (0.6 pp); gira del visitante (2+ seguidos de visita) (0.6 pp); tras prorroga o shootout (0.3 pp); record en juegos cerrados (0.1 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.14 goles); castigos del anterior (suma/10) (-0.04 goles); conversion de tiros en sus juegos (-0.08 goles); volumen de tiros en sus juegos (-0.10 goles).
 
 **Por qué Minnesota Wild gana**
-- A favor: nuestro modelo por su cuenta le da 55.4 %; últimos 10: 5 ganados contra 4 del rival; la suma de ángulos va a favor (+6.9 pp).
-- En contra: al momio de hoy (1.70) el valor esperado es -4.0 %.
+- A favor: nuestro modelo por su cuenta le da 55.4 %; últimos 10: 5 ganados contra 4 del rival; la suma de ángulos va a favor (+6.9 pp); la línea se movió 0.9 puntos hacia este lado.
+- En contra: al momio de hoy (1.68) el valor esperado es -4.1 %.
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 56.2 %; sus últimos 10 juegos promedian 6.4 en total; los ángulos del total suman -0.36.
@@ -43,7 +43,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Detroit Red Wings @ Buffalo Sabres
 2026-12-28, 18:00 h CDMX · KeyBank Center
 
-- Pick 1: **Buffalo Sabres gana**: 56.4 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
+- Pick 1: **Buffalo Sabres gana**: 56.4 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
 
 **Predicciones**
 - Marcador esperado: Detroit Red Wings 3.1, Buffalo Sabres 3.5 (total 6.6)
@@ -60,7 +60,7 @@ _Lectura preliminar: se fija el día del partido._
 - Buffalo Sabres: récord 20-18, racha W7, últimos 10: 8-2 (anota 3.9, recibe 2.9). Osciladores: forma +0.35, ataque +0.24, defensa -0.10, diferencia últimos 5 +2.2, subiendo, RSI10 78.
 - Entre ellos: Buffalo Sabres ganó 14 de 27.
 - Bajas. Detroit Red Wings: Viktor Arvidsson (Day-To-Day), Sam Montembeault (Injured Reserve), Mason Appleton (Injured Reserve). Buffalo Sabres: Josh Norris (Out), Ukko-Pekka Luukkonen (Day-To-Day), Jiri Kulich (Day-To-Day), Jason Zucker (Injured Reserve), Mattias Samuelsson (Injured Reserve).
-- Mercado: Buffalo Sabres pasó de 57.2 % a 56.4 % desde la apertura; total quieto en 6.5; 88 % de los boletos al ganador van con Buffalo Sabres.
+- Mercado: Buffalo Sabres pasó de 57.2 % a 56.4 % desde la apertura; total quieto en 6.5; 87 % de los boletos al ganador van con Buffalo Sabres.
 - Ángulos. A favor de Buffalo Sabres: bajon tras ganarle a un fuerte (1.8 pp); record en juegos cerrados (1.4 pp); Pitagoras (record arriba de su diferencial) (0.6 pp); racha de 5+ victorias (0.2 pp).
 - Ángulos. A favor de Detroit Red Wings: supera al modelo en sus ultimos 10 (2.0 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.4 pp); dominio de tiros o yardas (1.4 pp); tras ganar por mucho (1.3 pp); racha en dosis (el mas caliente) (1.2 pp); perdio su ultimo juego (0.8 pp); partido anterior fisico (castigos) (0.3 pp); gira del visitante (2+ seguidos de visita) (0.3 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.15 goles).
@@ -76,7 +76,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Nashville Predators @ Florida Panthers
 2026-12-28, 18:00 h CDMX · Amerant Bank Arena
 
-- Pick 1: **Florida Panthers gana**: 60.9 % de probabilidad, momio 1.57 (-175) en Draft Kings, EV -4.3 %. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
+- Pick 1: **Florida Panthers gana**: 60.9 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -4.3 %. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
 
 **Predicciones**
 - Marcador esperado: Nashville Predators 3.0, Florida Panthers 3.6 (total 6.6)
@@ -92,7 +92,7 @@ _Lectura preliminar: se fija el día del partido._
 - Nashville Predators: récord 20-18, racha W1, últimos 10: 5-5 (anota 3.3, recibe 3.1). Osciladores: forma +0.00, ataque +0.03, defensa +0.05, diferencia últimos 5 -0.3, estable, RSI10 54.
 - Florida Panthers: récord 22-16, racha W1, últimos 10: 6-4 (anota 3.7, recibe 2.9). Osciladores: forma +0.07, ataque +0.13, defensa -0.07, diferencia últimos 5 +0.0, estable, RSI10 70.
 - Entre ellos: Florida Panthers ganó 13 de 22.
-- Bajas. Nashville Predators: Mavrik Bourque (Day-To-Day).
+- Bajas. Nashville Predators: Mavrik Bourque (Day-To-Day). Florida Panthers: Jonah Gadjovich (Injured Reserve).
 - Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 88 % de los boletos al ganador van con Florida Panthers.
 - Ángulos. A favor de Florida Panthers: record en juegos cerrados (1.0 pp); partido anterior fisico (castigos) (0.3 pp); Pitagoras (record arriba de su diferencial) (0.2 pp).
 - Ángulos. A favor de Nashville Predators: supera al modelo en sus ultimos 10 (0.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.5 pp); dominio de tiros o yardas (0.3 pp).
@@ -109,8 +109,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Edmonton Oilers @ Washington Capitals
 2026-12-28, 18:00 h CDMX · Capital One Arena
 
-- Pick 1: **Washington Capitals gana**: 58.3 % de probabilidad, momio 1.65 (-155) en Draft Kings, EV -4.1 %. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor.
-- Pick 2: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+- Pick 1: **Washington Capitals gana**: 58.3 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -4.1 %. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor.
+- Pick 2: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 
 **Predicciones**
 - Marcador esperado: Edmonton Oilers 3.0, Washington Capitals 3.4 (total 6.4)
@@ -127,7 +127,7 @@ _Lectura preliminar: se fija el día del partido._
 - Washington Capitals: récord 20-15, racha W2, últimos 10: 7-3 (anota 3.9, recibe 2.6). Osciladores: forma +0.12, ataque +0.11, defensa -0.22, diferencia últimos 5 -0.3, estable, RSI10 72.
 - Entre ellos: Washington Capitals ganó 6 de 14.
 - Bajas. Edmonton Oilers: Shakir Mukhamadullin (Out), Trent Frederic (Injured Reserve), Frederik Andersen (Injured Reserve), Zach Hyman (Injured Reserve), Filip Hallander (Injured Reserve). Washington Capitals: Jordan Kyrou (Day-To-Day), Boone Jenner (Injured Reserve), Jakob Chychrun (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 68 % de los boletos al ganador van con Washington Capitals.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 64 % de los boletos al ganador van con Washington Capitals.
 - Ángulos. A favor de Edmonton Oilers: carga de 7 dias (1.3 pp); tras prorroga o shootout (0.3 pp); gira del visitante (2+ seguidos de visita) (0.3 pp); Pitagoras (record arriba de su diferencial) (0.3 pp); record en juegos cerrados (0.2 pp).
 - Ángulos. A favor de Washington Capitals: dominio de tiros o yardas (2.2 pp); visita en segunda noche, local descansado (1.9 pp); un dia de diferencia de descanso (1.7 pp); supera al modelo en sus ultimos 10 (1.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.6 pp); racha en dosis (el mas caliente) (0.4 pp); revancha (perdio el ultimo cruce) (0.1 pp); partido anterior fisico (castigos) (0.1 pp).
 - Ángulos. Del total: segunda noche (cuenta) (-0.02 goles); carga de 7 dias (suma) (-0.09 goles); castigos del anterior (suma/10) (-0.02 goles); conversion de tiros en sus juegos (-0.01 goles); volumen de tiros en sus juegos (-0.18 goles).
@@ -147,7 +147,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Tampa Bay Lightning @ Carolina Hurricanes
 2026-12-28, 18:00 h CDMX · Lenovo Center
 
-- Pick 1: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+- Pick 1: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 
 **Predicciones**
 - Marcador esperado: Tampa Bay Lightning 2.8, Carolina Hurricanes 3.6 (total 6.4)
@@ -164,7 +164,7 @@ _Lectura preliminar: se fija el día del partido._
 - Carolina Hurricanes: récord 28-9, racha W1, últimos 10: 7-3 (anota 4.0, recibe 2.1). Osciladores: forma -0.07, ataque +0.00, defensa -0.07, diferencia últimos 5 -0.1, estable, RSI10 83.
 - Entre ellos: Carolina Hurricanes ganó 16 de 35.
 - Bajas. Tampa Bay Lightning: Yanni Gourde (Out), Emil Lilleberg (Injured Reserve), Pontus Holmberg (Injured Reserve), Conor Geekie (Injured Reserve).
-- Mercado: Carolina Hurricanes pasó de 60.4 % a 65.8 % desde la apertura; total quieto en 6.5; 92 % de los boletos al ganador van con Carolina Hurricanes.
+- Mercado: Carolina Hurricanes pasó de 60.4 % a 65.8 % desde la apertura; total quieto en 6.5; 94 % de los boletos al ganador van con Carolina Hurricanes.
 - Ángulos. A favor de Carolina Hurricanes: dominio de tiros o yardas (5.0 pp); record en juegos cerrados (0.3 pp); sequia de anotacion (0.2 pp).
 - Ángulos. A favor de Tampa Bay Lightning: supera al modelo en sus ultimos 10 (2.0 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.4 pp); tras ganar por mucho (1.3 pp); racha en dosis (el mas caliente) (0.8 pp); perdio su ultimo juego (0.8 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); partido anterior fisico (castigos) (0.3 pp); gira del visitante (2+ seguidos de visita) (0.3 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.05 goles); sequia de anotacion (cuenta) (+0.37 goles); conversion de tiros en sus juegos (+0.06 goles); volumen de tiros en sus juegos (+0.03 goles).
@@ -180,11 +180,11 @@ _Lectura preliminar: se fija el día del partido._
 ### San Jose Sharks @ Winnipeg Jets
 2026-12-28, 19:00 h CDMX · Canada Life Centre
 
-- Pick 1: **Winnipeg Jets gana**: 57.2 % de probabilidad, momio 1.68 (-148) en Draft Kings, EV -4.1 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
+- Pick 1: **Winnipeg Jets gana**: 56.4 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
 
 **Predicciones**
-- Marcador esperado: San Jose Sharks 3.1, Winnipeg Jets 3.6 (total 6.7)
-- Ganador: Winnipeg Jets, 57.2 % (línea de la casa sin comisión)
+- Marcador esperado: San Jose Sharks 3.2, Winnipeg Jets 3.5 (total 6.7)
+- Ganador: Winnipeg Jets, 56.4 % (línea de la casa sin comisión)
 - Total: Over 6.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: San Jose Sharks +1.5, 64.5 % (línea de la casa sin comisión)
 - Goles por equipo: Winnipeg Jets: Under 3.5, 51.0 % (nuestro modelo)
@@ -196,15 +196,15 @@ _Lectura preliminar: se fija el día del partido._
 - San Jose Sharks: récord 20-21, racha W6, últimos 10: 8-2 (anota 3.8, recibe 2.8). Osciladores: forma +0.40, ataque +0.38, defensa -0.28, diferencia últimos 5 +2.7, subiendo, RSI10 78.
 - Winnipeg Jets: récord 20-20, racha W2, últimos 10: 6-4 (anota 3.0, recibe 2.7). Osciladores: forma +0.12, ataque +0.00, defensa -0.20, diferencia últimos 5 +1.1, estable, RSI10 60.
 - Entre ellos: Winnipeg Jets ganó 10 de 21.
-- Bajas. San Jose Sharks: Michael Misa (Day-To-Day), Yaroslav Askarov (Injured Reserve), Igor Chernyshov (Injured Reserve), Quentin Musty (Injured Reserve). Winnipeg Jets: Nico Daws (Injured Reserve), Gabriel Vilardi (Injured Reserve), Dylan DeMelo (Injured Reserve).
-- Mercado: Winnipeg Jets pasó de 56.4 % a 57.2 % desde la apertura; total quieto en 6.5; 80 % de los boletos al ganador van con Winnipeg Jets.
+- Bajas. San Jose Sharks: Michael Misa (Day-To-Day), Yaroslav Askarov (Injured Reserve), Igor Chernyshov (Injured Reserve), Quentin Musty (Injured Reserve). Winnipeg Jets: Nico Daws (Injured Reserve), Gabriel Vilardi (Injured Reserve), Dylan DeMelo (Injured Reserve), Nick Bjugstad (Injured Reserve).
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 78 % de los boletos al ganador van con Winnipeg Jets.
 - Ángulos. A favor de San Jose Sharks: dominio de tiros o yardas (2.5 pp); record en juegos cerrados (1.4 pp); Pitagoras (record arriba de su diferencial) (0.7 pp); tras prorroga o shootout (0.3 pp); racha de 5+ victorias (0.2 pp).
 - Ángulos. A favor de Winnipeg Jets: supera al modelo en sus ultimos 10 (1.4 pp); racha en dosis (el mas caliente) (0.6 pp); partido anterior fisico (castigos) (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (+0.03 goles); volumen de tiros en sus juegos (+0.06 goles).
 
 **Por qué Winnipeg Jets gana**
-- A favor: nuestro modelo por su cuenta le da 57.0 %; la línea se movió 0.9 puntos hacia este lado.
-- En contra: últimos 10: 6 ganados contra 8 del rival; la suma de ángulos va en contra (-2.5 pp); al momio de hoy (1.68) el valor esperado es -4.1 %.
+- A favor: nuestro modelo por su cuenta le da 57.0 %.
+- En contra: últimos 10: 6 ganados contra 8 del rival; la suma de ángulos va en contra (-2.5 pp); al momio de hoy (1.70) el valor esperado es -4.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -213,12 +213,12 @@ _Lectura preliminar: se fija el día del partido._
 ### Los Angeles Kings @ Vancouver Canucks
 2026-12-28, 20:30 h CDMX · Rogers Arena
 
-- Pick 1: **Under 6.5**: 52.6 % de probabilidad, momio 1.82 (-122) en Draft Kings, EV -4.2 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
+- Pick 1: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 
 **Predicciones**
-- Marcador esperado: Los Angeles Kings 3.7, Vancouver Canucks 2.8 (total 6.5)
+- Marcador esperado: Los Angeles Kings 3.7, Vancouver Canucks 2.7 (total 6.5)
 - Ganador: Los Angeles Kings, 67.5 % (línea de la casa sin comisión)
-- Total: Under 6.5, 52.6 % (línea de la casa sin comisión)
+- Total: Under 6.5, 53.2 % (línea de la casa sin comisión)
 - Hándicap: Vancouver Canucks +1.5, 54.3 % (línea de la casa sin comisión)
 - Goles por equipo: Vancouver Canucks: Under 3.5, 66.8 % (nuestro modelo)
 - Goles por equipo: Los Angeles Kings: Under 3.5, 52.8 % (nuestro modelo)
@@ -230,13 +230,365 @@ _Lectura preliminar: se fija el día del partido._
 - Vancouver Canucks: récord 8-32, racha L1, últimos 10: 2-8 (anota 2.3, recibe 3.6). Osciladores: forma -0.05, ataque -0.17, defensa -0.17, diferencia últimos 5 +1.1, estable, RSI10 22.
 - Entre ellos: Vancouver Canucks ganó 15 de 26.
 - Bajas. Los Angeles Kings: Mikey Anderson (Injured Reserve), Darcy Kuemper (Injured Reserve). Vancouver Canucks: Cole Reinhardt (Injured Reserve), Elias Pettersson (Injured Reserve), Arshdeep Bains (Day-To-Day), Jake DeBrusk (Injured Reserve), Zeev Buium (Injured Reserve).
-- Mercado: Vancouver Canucks pasó de 33.1 % a 32.5 % desde la apertura; total quieto en 6.5; 94 % de los boletos al ganador van con Los Angeles Kings.
+- Mercado: Vancouver Canucks pasó de 33.1 % a 32.5 % desde la apertura; total quieto en 6.5; 93 % de los boletos al ganador van con Los Angeles Kings.
 - Ángulos. A favor de Los Angeles Kings: dominio de tiros o yardas (2.2 pp); record en juegos cerrados (0.3 pp); Pitagoras (record arriba de su diferencial) (0.3 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. A favor de Vancouver Canucks: supera al modelo en sus ultimos 10 (1.4 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.3 pp); tras ganar por mucho (1.3 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); perdio cerrado su ultimo juego (0.2 pp); partido anterior fisico (castigos) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.04 goles); conversion de tiros en sus juegos (-0.07 goles); volumen de tiros en sus juegos (-0.10 goles).
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 57.6 %; sus últimos 10 juegos promedian 6.4 en total; los ángulos del total suman -0.32.
-- En contra: al momio de hoy (1.82) el valor esperado es -4.2 %; es casi un volado: 52.6 %.
+- En contra: al momio de hoy (1.80) el valor esperado es -4.2 %; es casi un volado: 53.2 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Columbus Blue Jackets @ Montreal Canadiens
+2026-12-29, 18:00 h CDMX · Bell Centre
+
+- Pick 1: **Montreal Canadiens gana**: 55.7 % de probabilidad, sin momio todavía. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
+
+**Predicciones**
+- Marcador esperado: Columbus Blue Jackets 3.0, Montreal Canadiens 3.3 (total 6.2)
+- Ganador: Montreal Canadiens, 55.7 % (nuestro modelo)
+- Total: Under 6.5, 55.3 % (promedio histórico de la liga)
+- Hándicap: Columbus Blue Jackets +1.5, 67.8 % (nuestro modelo)
+- Goles por equipo: Montreal Canadiens: Under 3.5, 54.7 % (nuestro modelo)
+- Goles por equipo: Columbus Blue Jackets: Under 3.5, 63.6 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Montreal Canadiens 55.7 %, marcador 3.0 a 3.3 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Porteros: Jet Greaves (Columbus Blue Jackets, sin confirmar, -0.11 goles evitados por juego) y Jacob Fowler (Montreal Canadiens, sin confirmar, +0.23 goles evitados por juego).
+- Columbus Blue Jackets: récord 18-20, racha L2, últimos 10: 5-5 (anota 3.7, recibe 4.3). Osciladores: forma +0.10, ataque +0.54, defensa +0.41, diferencia últimos 5 +0.7, estable, RSI10 35.
+- Montreal Canadiens: récord 20-20, racha W2, últimos 10: 5-5 (anota 3.2, recibe 2.9). Osciladores: forma +0.03, ataque +0.10, defensa -0.08, diferencia últimos 5 +0.5, estable, RSI10 60.
+- Entre ellos: Montreal Canadiens ganó 12 de 23.
+- Bajas. Columbus Blue Jackets: Adam Fantilli (Out), Dmitri Voronkov (Out). Montreal Canadiens: Dylan Larkin (Injured Reserve), Juraj Slafkovsky (Out), Ivan Demidov (Out), Kaiden Guhle (Injured Reserve).
+- Ángulos. A favor de Columbus Blue Jackets: record en juegos cerrados (1.2 pp); racha en dosis (el mas caliente) (0.8 pp); perdio su ultimo juego (0.8 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); supera al modelo en sus ultimos 10 (0.2 pp); perdio cerrado su ultimo juego (0.2 pp); partido anterior fisico (castigos) (0.0 pp); dominio de tiros o yardas (0.0 pp).
+- Ángulos. A favor de Montreal Canadiens: tras perder en prorroga/SO (1.1 pp); revancha (perdio el ultimo cruce) (0.1 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (-0.17 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.12 goles).
+
+**Por qué Montreal Canadiens gana**
+- A favor: nuestro modelo por su cuenta le da 55.7 %.
+- En contra: la suma de ángulos va en contra (-3.1 pp).
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Dallas Stars @ Ottawa Senators
+2026-12-29, 18:00 h CDMX · Canadian Tire Centre
+
+- Pick 1: **Ottawa Senators gana**: 55.2 % de probabilidad, sin momio todavía. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+
+**Predicciones**
+- Marcador esperado: Dallas Stars 2.9, Ottawa Senators 3.1 (total 6.0)
+- Ganador: Ottawa Senators, 55.2 % (nuestro modelo)
+- Total: Under 6.5, 55.3 % (promedio histórico de la liga)
+- Hándicap: Dallas Stars +1.5, 69.0 % (nuestro modelo)
+- Goles por equipo: Ottawa Senators: Under 3.5, 59.5 % (nuestro modelo)
+- Goles por equipo: Dallas Stars: Under 3.5, 67.6 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Ottawa Senators 55.2 %, marcador 2.8 a 3.1 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Porteros: Jake Oettinger (Dallas Stars, sin confirmar, +0.14 goles evitados por juego) y Linus Ullmark (Ottawa Senators, sin confirmar, +0.36 goles evitados por juego).
+- Dallas Stars: récord 22-15, racha L1, últimos 10: 5-5 (anota 3.5, recibe 3.0). Osciladores: forma -0.12, ataque +0.18, defensa +0.09, diferencia últimos 5 -0.7, estable, RSI10 60.
+- Ottawa Senators: récord 23-16, racha L1, últimos 10: 5-5 (anota 2.8, recibe 2.3). Osciladores: forma -0.07, ataque -0.12, defensa -0.16, diferencia últimos 5 -1.2, estable, RSI10 59.
+- Entre ellos: Ottawa Senators ganó 7 de 14.
+- Bajas. Dallas Stars: Casey DeSmith (Out), Jason Robertson (Injured Reserve), Tyler Seguin (Injured Reserve), Mikko Rantanen (Injured Reserve), Radek Faksa (Injured Reserve). Ottawa Senators: William Eklund (Injured Reserve), Warren Foegele (Injured Reserve).
+- Ángulos. A favor de Dallas Stars: dominio de tiros o yardas (3.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.7 pp); tras prorroga o shootout (0.3 pp); gira del visitante (2+ seguidos de visita) (0.3 pp); partido anterior fisico (castigos) (0.2 pp); Pitagoras (record arriba de su diferencial) (0.1 pp); record en juegos cerrados (0.0 pp).
+- Ángulos. A favor de Ottawa Senators: carga de 7 dias (1.3 pp); tras perder en prorroga/SO (1.1 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); supera al modelo en sus ultimos 10 (0.2 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (-0.09 goles); castigos del anterior (suma/10) (-0.04 goles); conversion de tiros en sus juegos (-0.06 goles); volumen de tiros en sus juegos (-0.18 goles).
+
+**Por qué Ottawa Senators gana**
+- A favor: nuestro modelo por su cuenta le da 55.2 %.
+- En contra: la suma de ángulos va en contra (-2.2 pp).
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Nashville Predators @ Tampa Bay Lightning
+2026-12-29, 18:00 h CDMX · Benchmark International Arena
+
+- Pick 1: **Tampa Bay Lightning gana**: 52.7 % de probabilidad, sin momio todavía. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
+
+**Predicciones**
+- Marcador esperado: Nashville Predators 3.0, Tampa Bay Lightning 3.1 (total 6.1)
+- Ganador: Tampa Bay Lightning, 52.7 % (nuestro modelo)
+- Total: Under 6.5, 55.3 % (promedio histórico de la liga)
+- Hándicap: Nashville Predators +1.5, 70.6 % (nuestro modelo)
+- Goles por equipo: Tampa Bay Lightning: Under 3.5, 59.1 % (nuestro modelo)
+- Goles por equipo: Nashville Predators: Under 3.5, 64.3 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Tampa Bay Lightning 52.7 %, marcador 2.9 a 3.1 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Porteros: Juuse Saros (Nashville Predators, sin confirmar, +0.18 goles evitados por juego) y Andrei Vasilevskiy (Tampa Bay Lightning, sin confirmar, +0.14 goles evitados por juego).
+- Nashville Predators: récord 20-18, racha W1, últimos 10: 5-5 (anota 3.3, recibe 3.1). Osciladores: forma +0.00, ataque +0.03, defensa +0.05, diferencia últimos 5 -0.3, estable, RSI10 54.
+- Tampa Bay Lightning: récord 20-18, racha L3, últimos 10: 3-7 (anota 2.5, recibe 3.2). Osciladores: forma -0.25, ataque -0.14, defensa +0.11, diferencia últimos 5 -0.5, bajando, RSI10 37.
+- Entre ellos: Tampa Bay Lightning ganó 16 de 23.
+- Bajas. Nashville Predators: Mavrik Bourque (Day-To-Day). Tampa Bay Lightning: Yanni Gourde (Out), Emil Lilleberg (Injured Reserve), Pontus Holmberg (Injured Reserve), Conor Geekie (Injured Reserve).
+- Ángulos. A favor de Nashville Predators: dominio de tiros o yardas (1.2 pp); sequia de anotacion (0.2 pp).
+- Ángulos. A favor de Tampa Bay Lightning: supera al modelo en sus ultimos 10 (1.6 pp); racha en dosis (el mas caliente) (0.8 pp); perdio su ultimo juego (0.8 pp); record en juegos cerrados (0.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.5 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); partido anterior fisico (castigos) (0.3 pp); revancha (perdio el ultimo cruce) (0.1 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.05 goles); descanso largo de los dos (3+ dias) (+0.03 goles); sequia de anotacion (cuenta) (+0.37 goles); conversion de tiros en sus juegos (+0.02 goles).
+
+**Por qué Tampa Bay Lightning gana**
+- A favor: nuestro modelo por su cuenta le da 52.7 %; la suma de ángulos va a favor (+3.8 pp).
+- En contra: últimos 10: 3 ganados contra 5 del rival; es casi un volado: 52.7 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Detroit Red Wings @ New York Rangers
+2026-12-29, 18:00 h CDMX · Madison Square Garden
+
+- Pick 1: **New York Rangers gana**: 56.4 % de probabilidad, sin momio todavía. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
+
+**Predicciones**
+- Marcador esperado: Detroit Red Wings 2.9, New York Rangers 3.2 (total 6.1)
+- Ganador: New York Rangers, 56.4 % (nuestro modelo)
+- Total: Under 6.5, 55.3 % (promedio histórico de la liga)
+- Hándicap: Detroit Red Wings +1.5, 67.5 % (nuestro modelo)
+- Goles por equipo: New York Rangers: Under 3.5, 56.4 % (nuestro modelo)
+- Goles por equipo: Detroit Red Wings: Under 3.5, 66.3 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: New York Rangers 56.4 %, marcador 2.8 a 3.2 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Porteros: Michal Postava (Detroit Red Wings, sin confirmar, +0.17 goles evitados por juego) y Dylan Garand (New York Rangers, sin confirmar, +0.12 goles evitados por juego).
+- Detroit Red Wings: récord 14-24, racha L1, últimos 10: 4-6 (anota 3.2, recibe 3.6). Osciladores: forma +0.07, ataque +0.21, defensa +0.09, diferencia últimos 5 +1.6, estable, RSI10 43.
+- New York Rangers: récord 20-19, racha W2, últimos 10: 5-5 (anota 2.5, recibe 3.9). Osciladores: forma -0.03, ataque -0.19, defensa +0.47, diferencia últimos 5 -0.8, estable, RSI10 23.
+- Entre ellos: New York Rangers ganó 16 de 23.
+- Bajas. Detroit Red Wings: Viktor Arvidsson (Day-To-Day), Sam Montembeault (Injured Reserve), Mason Appleton (Injured Reserve). New York Rangers: Eeli Tolvanen (Injured Reserve), Oliver Bjorkstrand (Injured Reserve), Alberts Smits (Injured Reserve), Joe Veleno (Injured Reserve), Igor Shesterkin (Injured Reserve).
+- Ángulos. A favor de Detroit Red Wings: dominio de tiros o yardas (5.0 pp); un dia de diferencia de descanso (1.7 pp); supera al modelo en sus ultimos 10 (0.9 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); partido anterior fisico (castigos) (0.3 pp); gira del visitante (2+ seguidos de visita) (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
+- Ángulos. A favor de New York Rangers: record en juegos cerrados (1.4 pp); Pitagoras (record arriba de su diferencial) (0.7 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.17 goles).
+
+**Por qué New York Rangers gana**
+- A favor: nuestro modelo por su cuenta le da 56.4 %; últimos 10: 5 ganados contra 4 del rival.
+- En contra: la suma de ángulos va en contra (-7.8 pp).
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Carolina Hurricanes @ Pittsburgh Penguins
+2026-12-29, 18:00 h CDMX · PPG Paints Arena
+
+- Pick 1: **Carolina Hurricanes gana**: 61.8 % de probabilidad, sin momio todavía. Conviene desde 1.62 (-161). Monto: 1,000 MXN solo a 1.62 (-161) o mejor.
+
+**Predicciones**
+- Marcador esperado: Carolina Hurricanes 3.5, Pittsburgh Penguins 2.9 (total 6.4)
+- Ganador: Carolina Hurricanes, 61.8 % (nuestro modelo)
+- Total: Under 6.5, 55.3 % (promedio histórico de la liga)
+- Hándicap: Pittsburgh Penguins +1.5, 63.8 % (nuestro modelo)
+- Goles por equipo: Pittsburgh Penguins: Under 3.5, 62.8 % (nuestro modelo)
+- Goles por equipo: Carolina Hurricanes: Over 3.5, 50.6 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Carolina Hurricanes 61.8 %, marcador 3.6 a 3.0 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Porteros: Pyotr Kochetkov (Carolina Hurricanes, sin confirmar, -0.01 goles evitados por juego) y Arturs Silovs (Pittsburgh Penguins, sin confirmar, -0.13 goles evitados por juego).
+- Carolina Hurricanes: récord 28-9, racha W1, últimos 10: 7-3 (anota 4.0, recibe 2.1). Osciladores: forma -0.07, ataque +0.00, defensa -0.07, diferencia últimos 5 -0.1, estable, RSI10 83.
+- Pittsburgh Penguins: récord 15-23, racha L2, últimos 10: 5-5 (anota 3.2, recibe 3.6). Osciladores: forma +0.12, ataque +0.04, defensa +0.04, diferencia últimos 5 -0.1, estable, RSI10 41.
+- Entre ellos: Pittsburgh Penguins ganó 6 de 24.
+- Bajas. Pittsburgh Penguins: Connor Dewar (Day-To-Day), Evgeni Malkin (Day-To-Day), Samuel Girard (Injured Reserve), Rickard Rakell (Injured Reserve), Blake Lizotte (Injured Reserve).
+- Ángulos. A favor de Carolina Hurricanes: dominio de tiros o yardas (5.0 pp); carga de 7 dias (1.3 pp); record en juegos cerrados (0.5 pp); Pitagoras (record arriba de su diferencial) (0.1 pp).
+- Ángulos. A favor de Pittsburgh Penguins: tras ganar por mucho (1.3 pp); ida y vuelta: revancha inmediata (1.1 pp); tras perder por 4 o mas (1.0 pp); perdio su ultimo juego (0.8 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.7 pp); racha en dosis (el mas caliente) (0.6 pp); supera al modelo en sus ultimos 10 (0.5 pp); partido anterior fisico (castigos) (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (-0.09 goles); castigos del anterior (suma/10) (-0.02 goles); descanso largo de los dos (3+ dias) (+0.03 goles); conversion de tiros en sus juegos (-0.05 goles); volumen de tiros en sus juegos (-0.02 goles).
+
+**Por qué Carolina Hurricanes gana**
+- A favor: nuestro modelo por su cuenta le da 61.8 %; últimos 10: 7 ganados contra 5 del rival.
+- En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Vegas Golden Knights @ Chicago Blackhawks
+2026-12-29, 19:00 h CDMX · United Center
+
+- Pick 1: **Vegas Golden Knights gana**: 58.6 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
+
+**Predicciones**
+- Marcador esperado: Vegas Golden Knights 3.3, Chicago Blackhawks 2.9 (total 6.2)
+- Ganador: Vegas Golden Knights, 58.6 % (nuestro modelo)
+- Total: Under 6.5, 55.3 % (promedio histórico de la liga)
+- Hándicap: Chicago Blackhawks +1.5, 67.0 % (nuestro modelo)
+- Goles por equipo: Chicago Blackhawks: Under 3.5, 63.8 % (nuestro modelo)
+- Goles por equipo: Vegas Golden Knights: Under 3.5, 54.5 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Vegas Golden Knights 58.6 %, marcador 3.4 a 2.9 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Porteros: Adin Hill (Vegas Golden Knights, sin confirmar, -0.02 goles evitados por juego) y Spencer Knight (Chicago Blackhawks, sin confirmar, -0.12 goles evitados por juego).
+- Vegas Golden Knights: récord 20-19, racha L2, últimos 10: 4-6 (anota 3.2, recibe 3.0). Osciladores: forma -0.17, ataque -0.07, defensa +0.00, diferencia últimos 5 -0.7, bajando, RSI10 55.
+- Chicago Blackhawks: récord 14-23, racha W1, últimos 10: 3-7 (anota 2.1, recibe 3.9). Osciladores: forma -0.05, ataque -0.19, defensa +0.02, diferencia últimos 5 +0.1, estable, RSI10 22.
+- Entre ellos: Chicago Blackhawks ganó 8 de 27.
+- Bajas. Vegas Golden Knights: Rasmus Andersson (Day-To-Day), Victor Olofsson (Day-To-Day), Brett Howden (Injured Reserve). Chicago Blackhawks: Bowen Byram (Injured Reserve), Connor Bedard (Injured Reserve).
+- Ángulos. A favor de Chicago Blackhawks: carga de 7 dias (1.3 pp); record en juegos cerrados (1.2 pp); tras perder en prorroga/SO (1.1 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.9 pp); Pitagoras (record arriba de su diferencial) (0.7 pp); revancha (perdio el ultimo cruce) (0.1 pp); partido anterior fisico (castigos) (0.1 pp).
+- Ángulos. A favor de Vegas Golden Knights: dominio de tiros o yardas (5.0 pp); un dia de diferencia de descanso (1.7 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); supera al modelo en sus ultimos 10 (0.6 pp); gira del visitante (2+ seguidos de visita) (0.6 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); tras prorroga o shootout (0.3 pp); perdio cerrado su ultimo juego (0.2 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (-0.09 goles); castigos del anterior (suma/10) (-0.02 goles); conversion de tiros en sus juegos (-0.06 goles); volumen de tiros en sus juegos (-0.17 goles).
+
+**Por qué Vegas Golden Knights gana**
+- A favor: nuestro modelo por su cuenta le da 58.6 %; últimos 10: 4 ganados contra 3 del rival; la suma de ángulos va a favor (+4.7 pp).
+- En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### San Jose Sharks @ Calgary Flames
+2026-12-29, 19:00 h CDMX · Scotiabank Saddledome
+
+- Pick 1: **Calgary Flames gana**: 52.1 % de probabilidad, sin momio todavía. Conviene desde 1.93 (-108). Monto: 1,000 MXN solo a 1.93 (-108) o mejor.
+
+**Predicciones**
+- Marcador esperado: San Jose Sharks 3.1, Calgary Flames 3.2 (total 6.2)
+- Ganador: Calgary Flames, 52.1 % (nuestro modelo)
+- Total: Under 6.5, 55.3 % (promedio histórico de la liga)
+- Hándicap: San Jose Sharks +1.5, 70.6 % (nuestro modelo)
+- Goles por equipo: Calgary Flames: Under 3.5, 56.6 % (nuestro modelo)
+- Goles por equipo: San Jose Sharks: Under 3.5, 61.1 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Calgary Flames 52.1 %, marcador 3.1 a 3.2 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Porteros: Alex Nedeljkovic (San Jose Sharks, sin confirmar, -0.01 goles evitados por juego) y Devin Cooley (Calgary Flames, sin confirmar, +0.11 goles evitados por juego).
+- San Jose Sharks: récord 20-21, racha W6, últimos 10: 8-2 (anota 3.8, recibe 2.8). Osciladores: forma +0.40, ataque +0.38, defensa -0.28, diferencia últimos 5 +2.7, subiendo, RSI10 78.
+- Calgary Flames: récord 15-24, racha W1, últimos 10: 3-7 (anota 2.3, recibe 4.3). Osciladores: forma -0.10, ataque -0.12, defensa +0.27, diferencia últimos 5 -0.4, estable, RSI10 12.
+- Entre ellos: Calgary Flames ganó 19 de 28.
+- Bajas. San Jose Sharks: Michael Misa (Day-To-Day), Yaroslav Askarov (Injured Reserve), Igor Chernyshov (Injured Reserve), Quentin Musty (Injured Reserve). Calgary Flames: Zayne Parekh (Day-To-Day), Brennan Othmann (Injured Reserve), Kevin Bahl (Injured Reserve).
+- Ángulos. A favor de Calgary Flames: supera al modelo en sus ultimos 10 (2.0 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.4 pp); racha en dosis (el mas caliente) (0.8 pp); partido anterior fisico (castigos) (0.3 pp).
+- Ángulos. A favor de San Jose Sharks: record en juegos cerrados (1.1 pp); dominio de tiros o yardas (0.9 pp); racha de derrotas cortada (0.4 pp); tras prorroga o shootout (0.3 pp); Pitagoras (record arriba de su diferencial) (0.3 pp); racha de 5+ victorias (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.02 goles); descanso largo de los dos (3+ dias) (+0.03 goles); conversion de tiros en sus juegos (-0.04 goles); volumen de tiros en sus juegos (+0.07 goles).
+
+**Por qué Calgary Flames gana**
+- A favor: nuestro modelo por su cuenta le da 52.1 %; la suma de ángulos va a favor (+1.3 pp).
+- En contra: últimos 10: 3 ganados contra 8 del rival; es casi un volado: 52.1 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### St. Louis Blues @ Colorado Avalanche
+2026-12-29, 20:00 h CDMX · Ball Arena
+
+- Pick 1: **Colorado Avalanche gana**: 63.5 % de probabilidad, sin momio todavía. Conviene desde 1.58 (-172). Monto: 1,000 MXN solo a 1.58 (-172) o mejor.
+
+**Predicciones**
+- Marcador esperado: St. Louis Blues 2.8, Colorado Avalanche 3.5 (total 6.3)
+- Ganador: Colorado Avalanche, 63.5 % (nuestro modelo)
+- Total: Under 6.5, 55.3 % (promedio histórico de la liga)
+- Hándicap: St. Louis Blues +1.5, 60.5 % (nuestro modelo)
+- Goles por equipo: Colorado Avalanche: Over 3.5, 52.5 % (nuestro modelo)
+- Goles por equipo: St. Louis Blues: Under 3.5, 66.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Colorado Avalanche 63.5 %, marcador 2.8 a 3.7 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Porteros: Joel Hofer (St. Louis Blues, sin confirmar, +0.35 goles evitados por juego) y Scott Wedgewood (Colorado Avalanche, sin confirmar, +0.12 goles evitados por juego).
+- St. Louis Blues: récord 21-19, racha L1, últimos 10: 5-5 (anota 3.4, recibe 3.7). Osciladores: forma -0.05, ataque -0.03, defensa +0.18, diferencia últimos 5 +1.1, estable, RSI10 44.
+- Colorado Avalanche: récord 22-15, racha L1, últimos 10: 5-5 (anota 3.0, recibe 2.9). Osciladores: forma -0.12, ataque -0.23, defensa +0.02, diferencia últimos 5 -0.8, estable, RSI10 53.
+- Entre ellos: Colorado Avalanche ganó 28 de 47.
+- Bajas. St. Louis Blues: Dillon Dube (Injured Reserve), Torey Krug (Injured Reserve). Colorado Avalanche: Logan O'Connor (Out), Josh Manson (Injured Reserve), Mackenzie Blackwood (Out), Trent Miner (Out).
+- Ángulos. A favor de Colorado Avalanche: dominio de tiros o yardas (5.0 pp); carga de 7 dias (1.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.9 pp); supera al modelo en sus ultimos 10 (0.6 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); altitud (Colorado, Utah) (0.4 pp); perdio cerrado su ultimo juego (0.2 pp); partido anterior fisico (castigos) (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
+- Ángulos. A favor de St. Louis Blues: record en juegos cerrados (0.8 pp); Pitagoras (record arriba de su diferencial) (0.5 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (-0.09 goles); castigos del anterior (suma/10) (-0.01 goles); altitud (Colorado, Utah) (+0.19 goles); conversion de tiros en sus juegos (-0.03 goles); volumen de tiros en sus juegos (+0.07 goles).
+
+**Por qué Colorado Avalanche gana**
+- A favor: nuestro modelo por su cuenta le da 63.5 %; la suma de ángulos va a favor (+7.6 pp).
+- En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### New Jersey Devils @ Utah Mammoth
+2026-12-29, 20:00 h CDMX · Delta Center
+
+- Pick 1: **New Jersey Devils gana**: 52.8 % de probabilidad, sin momio todavía. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
+
+**Predicciones**
+- Marcador esperado: New Jersey Devils 3.2, Utah Mammoth 3.1 (total 6.3)
+- Ganador: New Jersey Devils, 52.8 % (nuestro modelo)
+- Total: Under 6.5, 55.3 % (promedio histórico de la liga)
+- Hándicap: Utah Mammoth +1.5, 71.5 % (nuestro modelo)
+- Goles por equipo: Utah Mammoth: Under 3.5, 58.4 % (nuestro modelo)
+- Goles por equipo: New Jersey Devils: Under 3.5, 56.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: New Jersey Devils 52.8 %, marcador 3.3 a 3.2 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Porteros: Jake Allen (New Jersey Devils, sin confirmar, +0.05 goles evitados por juego) y Karel Vejmelka (Utah Mammoth, sin confirmar, -0.11 goles evitados por juego).
+- New Jersey Devils: récord 27-13, racha L4, últimos 10: 5-5 (anota 3.6, recibe 2.7). Osciladores: forma -0.17, ataque -0.03, defensa -0.12, diferencia últimos 5 -2.1, bajando, RSI10 66.
+- Utah Mammoth: récord 20-20, racha L3, últimos 10: 4-6 (anota 2.1, recibe 2.9). Osciladores: forma -0.07, ataque -0.36, defensa -0.19, diferencia últimos 5 -1.7, estable, RSI10 36.
+- Entre ellos: Utah Mammoth ganó 1 de 5.
+- Bajas. New Jersey Devils: Brett Pesce (Injured Reserve), Cody Glass (Out), Johnathan Kovacevic (Injured Reserve). Utah Mammoth: Michael Carcone (Injured Reserve), Maveric Lamoureux (Injured Reserve).
+- Ángulos. A favor de New Jersey Devils: dominio de tiros o yardas (2.7 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); partido anterior fisico (castigos) (0.3 pp); racha en dosis (el mas caliente) (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
+- Ángulos. A favor de Utah Mammoth: carga de 7 dias (2.6 pp); tercer juego en 4 noches (1.9 pp); un dia de diferencia de descanso (1.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.1 pp); tras perder por 4 o mas (1.0 pp); regreso a casa tras gira de 3+ (0.5 pp); altitud (Colorado, Utah) (0.4 pp); Pitagoras (record arriba de su diferencial) (0.1 pp); supera al modelo en sus ultimos 10 (0.0 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.05 goles); altitud (Colorado, Utah) (+0.19 goles); los dos frios (+0.21 goles); conversion de tiros en sus juegos (+0.01 goles); volumen de tiros en sus juegos (-0.18 goles).
+
+**Por qué New Jersey Devils gana**
+- A favor: nuestro modelo por su cuenta le da 52.8 %; últimos 10: 5 ganados contra 4 del rival.
+- En contra: la suma de ángulos va en contra (-5.5 pp); es casi un volado: 52.8 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Philadelphia Flyers @ Seattle Kraken
+2026-12-29, 20:40 h CDMX · Climate Pledge Arena
+
+- Pick 1: **Philadelphia Flyers gana**: 56.1 % de probabilidad, sin momio todavía. Conviene desde 1.79 (-127). Monto: 1,000 MXN solo a 1.79 (-127) o mejor.
+
+**Predicciones**
+- Marcador esperado: Philadelphia Flyers 3.2, Seattle Kraken 2.9 (total 6.1)
+- Ganador: Philadelphia Flyers, 56.1 % (nuestro modelo)
+- Total: Under 6.5, 55.3 % (promedio histórico de la liga)
+- Hándicap: Seattle Kraken +1.5, 69.5 % (nuestro modelo)
+- Goles por equipo: Seattle Kraken: Under 3.5, 64.9 % (nuestro modelo)
+- Goles por equipo: Philadelphia Flyers: Under 3.5, 58.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Philadelphia Flyers 56.1 %, marcador 3.2 a 2.9 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Porteros: Joseph Woll (Philadelphia Flyers, sin confirmar, -0.06 goles evitados por juego) y Philipp Grubauer (Seattle Kraken, sin confirmar, -0.02 goles evitados por juego).
+- Philadelphia Flyers: récord 15-25, racha L2, últimos 10: 5-5 (anota 3.1, recibe 2.4). Osciladores: forma +0.15, ataque +0.25, defensa -0.24, diferencia últimos 5 +1.7, estable, RSI10 68.
+- Seattle Kraken: récord 15-21, racha L4, últimos 10: 2-8 (anota 3.9, recibe 4.5). Osciladores: forma -0.20, ataque +0.36, defensa +0.26, diferencia últimos 5 +0.7, bajando, RSI10 36.
+- Entre ellos: Seattle Kraken ganó 7 de 11.
+- Bajas. Philadelphia Flyers: Owen Tippett (Injured Reserve), Nikita Grebenkin (Injured Reserve). Seattle Kraken: Ryker Evans (Injured Reserve), Mackie Samoskevich (Injured Reserve), Berkly Catton (Injured Reserve).
+- Ángulos. A favor de Philadelphia Flyers: dominio de tiros o yardas (5.0 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); gira del visitante (2+ seguidos de visita) (0.3 pp); revancha (perdio el ultimo cruce) (0.1 pp); regreso de pausa de 7+ dias (0.0 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.0 pp).
+- Ángulos. A favor de Seattle Kraken: supera al modelo en sus ultimos 10 (1.4 pp); record en juegos cerrados (1.1 pp); racha en dosis (el mas caliente) (0.4 pp); Pitagoras (record arriba de su diferencial) (0.1 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (-0.06 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.06 goles).
+
+**Por qué Philadelphia Flyers gana**
+- A favor: nuestro modelo por su cuenta le da 56.1 %; últimos 10: 5 ganados contra 2 del rival; la suma de ángulos va a favor (+2.8 pp).
+- En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Toronto Maple Leafs @ Anaheim Ducks
+2026-12-29, 21:00 h CDMX · Honda Center
+
+- Pick 1: **Anaheim Ducks gana**: 62.5 % de probabilidad, sin momio todavía. Conviene desde 1.60 (-167). Monto: 1,000 MXN solo a 1.60 (-167) o mejor.
+
+**Predicciones**
+- Marcador esperado: Toronto Maple Leafs 2.8, Anaheim Ducks 3.5 (total 6.4)
+- Ganador: Anaheim Ducks, 62.5 % (nuestro modelo)
+- Total: Under 6.5, 55.3 % (promedio histórico de la liga)
+- Hándicap: Toronto Maple Leafs +1.5, 61.2 % (nuestro modelo)
+- Goles por equipo: Anaheim Ducks: Over 3.5, 53.6 % (nuestro modelo)
+- Goles por equipo: Toronto Maple Leafs: Under 3.5, 64.6 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Anaheim Ducks 62.5 %, marcador 2.9 a 3.7 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Porteros: Anthony Stolarz (Toronto Maple Leafs, sin confirmar, -0.02 goles evitados por juego) y Ville Husso (Anaheim Ducks, sin confirmar, -0.07 goles evitados por juego).
+- Toronto Maple Leafs: récord 12-28, racha L7, últimos 10: 1-9 (anota 1.9, recibe 3.6). Osciladores: forma -0.23, ataque -0.36, defensa -0.02, diferencia últimos 5 -1.7, bajando, RSI10 5.
+- Anaheim Ducks: récord 19-21, racha W2, últimos 10: 6-4 (anota 3.0, recibe 3.0). Osciladores: forma +0.15, ataque -0.17, defensa -0.19, diferencia últimos 5 +0.8, estable, RSI10 50.
+- Entre ellos: Anaheim Ducks ganó 3 de 15.
+- Bajas. Toronto Maple Leafs: Miles Wood (Injured Reserve), Marshall Rifai (Injured Reserve), Max Domi (Injured Reserve), Elvis Merzlikins (Injured Reserve), William Villeneuve (Injured Reserve). Anaheim Ducks: Ville Husso (Out), Troy Terry (Out), Jeff Malott (Injured Reserve), Tim Washe (Injured Reserve).
+- Ángulos. A favor de Anaheim Ducks: dominio de tiros o yardas (4.3 pp); bajon tras ganarle a un fuerte (1.8 pp); racha de 5+ derrotas (1.6 pp); record en juegos cerrados (1.4 pp); tras perder en prorroga/SO (1.1 pp); Pitagoras (record arriba de su diferencial) (0.6 pp); partido anterior fisico (castigos) (0.2 pp).
+- Ángulos. A favor de Toronto Maple Leafs: supera al modelo en sus ultimos 10 (2.0 pp); un dia de diferencia de descanso (1.7 pp); racha en dosis (el mas caliente) (1.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); perdio su ultimo juego (0.8 pp); gira del visitante (2+ seguidos de visita) (0.6 pp); tras prorroga o shootout (0.3 pp); perdio cerrado su ultimo juego (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.01 goles); conversion de tiros en sus juegos (+0.04 goles); volumen de tiros en sus juegos (-0.09 goles).
+
+**Por qué Anaheim Ducks gana**
+- A favor: nuestro modelo por su cuenta le da 62.5 %; últimos 10: 6 ganados contra 1 del rival; la suma de ángulos va a favor (+3.3 pp).
+- En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._

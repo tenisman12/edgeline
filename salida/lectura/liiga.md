@@ -50,13 +50,13 @@ _Lectura preliminar: se fija el día del partido._
 - HIFK: récord 18-16, racha W3, últimos 10: 6-4 (anota 3.3, recibe 2.5). Osciladores: forma +0.05, ataque +0.16, defensa -0.07, diferencia últimos 5 +0.2, estable, RSI10 70.
 - JYP: récord 21-12, racha W2, últimos 10: 4-6 (anota 2.3, recibe 2.2). Osciladores: forma -0.23, ataque -0.29, defensa -0.23, diferencia últimos 5 +0.3, bajando, RSI10 53.
 - Entre ellos: JYP ganó 6 de 10.
-- Ángulos. A favor de HIFK: revancha (perdio el ultimo cruce) (3.0 pp); ultimo juego de gira del visitante (0.6 pp).
+- Ángulos. A favor de HIFK: revancha (perdio el ultimo cruce) (3.0 pp).
 - Ángulos. A favor de JYP: gira del visitante (2+ seguidos de visita) (0.9 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (+0.01 goles); gira del visitante 3+ (+0.01 goles); tras paliza (cuenta) (-0.02 goles).
 
 **Por qué JYP gana**
 - A favor: nuestro modelo por su cuenta le da 61.1 %.
-- En contra: últimos 10: 4 ganados contra 6 del rival; la suma de ángulos va en contra (-2.7 pp).
+- En contra: últimos 10: 4 ganados contra 6 del rival; la suma de ángulos va en contra (-2.1 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -146,5 +146,122 @@ _Lectura preliminar: se fija el día del partido._
 **Por qué SaiPa gana**
 - A favor: nuestro modelo por su cuenta le da 62.5 %; últimos 10: 6 ganados contra 5 del rival.
 - En contra: la suma de ángulos va en contra (-2.7 pp).
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Jukurit @ Ässät
+2026-12-29, 09:30 h CDMX · Porin jäähalli I
+
+- Pick 1: **Ässät gana**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
+
+**Predicciones**
+- Marcador esperado: Jukurit 2.4, Ässät 2.8 (total 5.2)
+- Ganador: Ässät, 56.9 % (nuestro modelo)
+- Total: Under 6.5, 73.5 % (nuestro modelo)
+- Hándicap: Jukurit +1.5, 69.3 % (nuestro modelo recalibrado)
+- Goles por equipo: Ässät: Under 2.5, 51.1 % (nuestro modelo)
+- Goles por equipo: Jukurit: Under 2.5, 57.8 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Ässät 56.9 %, marcador 2.2 a 2.5 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Jukurit: récord 21-15, racha W1, últimos 10: 5-5 (anota 2.9, recibe 3.2). Osciladores: forma +0.00, ataque +0.23, defensa +0.26, diferencia últimos 5 +0.6, estable, RSI10 43.
+- Ässät: récord 16-20, racha L4, últimos 10: 3-7 (anota 2.2, recibe 2.9). Osciladores: forma -0.17, ataque -0.13, defensa +0.03, diferencia últimos 5 -0.9, estable, RSI10 32.
+- Entre ellos: Ässät ganó 6 de 10.
+- Ángulos. A favor de Jukurit: revancha (perdio el ultimo cruce) (3.0 pp); tras perder en prorroga/SO (1.6 pp); tras prorroga o shootout (0.1 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.01 goles); prorroga en el anterior (cuenta) (-0.12 goles); descanso largo de los dos (3+ dias) (+0.04 goles).
+
+**Por qué Ässät gana**
+- A favor: nuestro modelo por su cuenta le da 56.9 %.
+- En contra: últimos 10: 3 ganados contra 5 del rival; la suma de ángulos va en contra (-4.7 pp).
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### TPS @ HPK
+2026-12-29, 10:30 h CDMX · Hämeenlinnan jäähalli I
+
+- Pick 1: **HPK gana**: 50.1 % de probabilidad, sin momio todavía. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+
+**Predicciones**
+- Marcador esperado: TPS 2.7, HPK 2.7 (total 5.3)
+- Ganador: HPK, 50.1 % (nuestro modelo)
+- Total: Under 6.5, 71.4 % (nuestro modelo)
+- Hándicap: TPS +1.5, 74.9 % (nuestro modelo recalibrado)
+- Goles por equipo: HPK: Under 2.5, 51.5 % (nuestro modelo)
+- Goles por equipo: TPS: Under 2.5, 50.2 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: HPK 50.1 %, marcador 2.5 a 2.5 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- TPS: récord 19-16, racha W1, últimos 10: 6-4 (anota 2.8, recibe 3.0). Osciladores: forma +0.17, ataque +0.09, defensa -0.03, diferencia últimos 5 -1.9, subiendo, RSI10 45.
+- HPK: récord 17-18, racha L3, últimos 10: 5-5 (anota 2.4, recibe 2.4). Osciladores: forma +0.00, ataque +0.00, defensa -0.11, diferencia últimos 5 -0.9, estable, RSI10 50.
+- Entre ellos: HPK ganó 3 de 9.
+- Ángulos. A favor de HPK: revancha (perdio el ultimo cruce) (3.0 pp); tras prorroga o shootout (0.1 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.01 goles); prorroga en el anterior (cuenta) (-0.12 goles); descanso largo de los dos (3+ dias) (+0.04 goles).
+
+**Por qué HPK gana**
+- A favor: nuestro modelo por su cuenta le da 50.1 %; la suma de ángulos va a favor (+3.0 pp).
+- En contra: últimos 10: 5 ganados contra 6 del rival; es casi un volado: 50.1 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### KalPa @ Pelicans
+2026-12-29, 10:30 h CDMX · Lahden jäähalli
+
+- Pick 1: **Pelicans gana**: 60.6 % de probabilidad, sin momio todavía. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
+
+**Predicciones**
+- Marcador esperado: KalPa 2.4, Pelicans 2.9 (total 5.3)
+- Ganador: Pelicans, 60.6 % (nuestro modelo)
+- Total: Under 6.5, 71.9 % (nuestro modelo)
+- Hándicap: KalPa +1.5, 64.2 % (nuestro modelo recalibrado)
+- Goles por equipo: Pelicans: Over 2.5, 54.0 % (nuestro modelo)
+- Goles por equipo: KalPa: Under 2.5, 57.5 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Pelicans 60.6 %, marcador 2.3 a 2.7 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- KalPa: récord 14-21, racha L2, últimos 10: 5-5 (anota 2.6, recibe 2.9). Osciladores: forma +0.05, ataque -0.03, defensa +0.04, diferencia últimos 5 -0.8, estable, RSI10 42.
+- Pelicans: récord 15-19, racha W1, últimos 10: 5-5 (anota 2.8, recibe 2.3). Osciladores: forma +0.03, ataque +0.04, defensa -0.13, diferencia últimos 5 -0.1, estable, RSI10 62.
+- Entre ellos: Pelicans ganó 2 de 10.
+- Ángulos. A favor de KalPa: revancha (perdio el ultimo cruce) (3.0 pp).
+- Ángulos. A favor de Pelicans: tras perder por 4 o mas (1.5 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.01 goles); descanso largo de los dos (3+ dias) (+0.04 goles); tras paliza (cuenta) (-0.01 goles).
+
+**Por qué Pelicans gana**
+- A favor: nuestro modelo por su cuenta le da 60.6 %.
+- En contra: la suma de ángulos va en contra (-1.5 pp).
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### K-Espoo @ Jokerit
+2026-12-29, 10:30 h CDMX · Helsinki Areena
+
+- Pick 1: **Jokerit gana**: 53.1 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
+
+**Predicciones**
+- Marcador esperado: K-Espoo 2.6, Jokerit 2.8 (total 5.4)
+- Ganador: Jokerit, 53.1 % (nuestro modelo)
+- Total: Under 6.5, 69.5 % (nuestro modelo)
+- Hándicap: K-Espoo +1.5, 71.2 % (nuestro modelo recalibrado)
+- Goles por equipo: Jokerit: Over 2.5, 53.1 % (nuestro modelo)
+- Goles por equipo: K-Espoo: Over 2.5, 50.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Jokerit 53.1 %, marcador 2.6 a 2.7 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- K-Espoo: récord 17-19, racha L1, últimos 10: 5-5 (anota 2.7, recibe 2.6). Osciladores: forma -0.03, ataque -0.10, defensa +0.21, diferencia últimos 5 -0.1, estable, RSI10 53.
+- Jokerit: récord 12-23, racha W1, últimos 10: 5-5 (anota 2.9, recibe 3.0). Osciladores: forma +0.22, ataque +0.19, defensa -0.09, diferencia últimos 5 +0.3, subiendo, RSI10 47.
+- Entre ellos: Jokerit ganó 0 de 1.
+- Ángulos. A favor de K-Espoo: revancha (perdio el ultimo cruce) (3.0 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.01 goles); descanso largo de los dos (3+ dias) (+0.04 goles).
+
+**Por qué Jokerit gana**
+- A favor: nuestro modelo por su cuenta le da 53.1 %.
+- En contra: la suma de ángulos va en contra (-3.0 pp); es casi un volado: 53.1 %.
 
 _Lectura preliminar: se fija el día del partido._

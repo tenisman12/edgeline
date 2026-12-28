@@ -89,3 +89,212 @@ _Lectura preliminar: se fija el día del partido._
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
+
+---
+
+### Charlotte Checkers @ Cleveland Monsters
+2026-12-29, 17:30 h CDMX · Rocket Arena
+
+- Pick 1: **Charlotte Checkers gana**: 55.2 % de probabilidad, sin momio todavía. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+
+**Predicciones**
+- Marcador esperado: Charlotte Checkers 3.1, Cleveland Monsters 2.9 (total 6.0)
+- Ganador: Charlotte Checkers, 55.2 % (nuestro modelo)
+- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
+- Hándicap: Cleveland Monsters +1.5, 70.3 % (nuestro modelo)
+- Goles por equipo: Cleveland Monsters: Under 3.5, 65.6 % (nuestro modelo recalibrado)
+- Goles por equipo: Charlotte Checkers: Under 3.5, 60.2 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Charlotte Checkers 55.2 %, marcador 3.1 a 2.9 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Charlotte Checkers: récord 16-16, racha L1, últimos 10: 4-6 (anota 2.2, recibe 3.0). Osciladores: forma -0.23, ataque -0.28, defensa +0.22, diferencia últimos 5 -2.1, bajando, RSI10 35.
+- Cleveland Monsters: récord 12-16, racha W1, últimos 10: 3-7 (anota 2.5, recibe 4.2). Osciladores: forma -0.17, ataque -0.21, defensa +0.21, diferencia últimos 5 -1.3, estable, RSI10 16.
+- Entre ellos: Cleveland Monsters ganó 5 de 8.
+- Ángulos. A favor de Charlotte Checkers: tras perder por 4 o mas (2.9 pp); un dia de diferencia de descanso (0.2 pp).
+- Ángulos. A favor de Cleveland Monsters: tras prorroga o shootout (0.2 pp).
+- Ángulos. Del total: prorroga en el anterior (cuenta) (-0.06 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
+
+**Por qué Charlotte Checkers gana**
+- A favor: nuestro modelo por su cuenta le da 55.2 %; últimos 10: 4 ganados contra 3 del rival; la suma de ángulos va a favor (+2.8 pp).
+- En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Utica Comets @ Hamilton Hammers
+2026-12-29, 18:00 h CDMX · TD Coliseum
+
+- Pick 1: **Utica Comets gana**: 56.3 % de probabilidad, sin momio todavía. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
+
+**Predicciones**
+- Marcador esperado: Utica Comets 3.0, Hamilton Hammers 2.7 (total 5.8)
+- Ganador: Utica Comets, 56.3 % (nuestro modelo)
+- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
+- Hándicap: Hamilton Hammers +1.5, 70.2 % (nuestro modelo)
+- Goles por equipo: Hamilton Hammers: Under 3.5, 68.5 % (nuestro modelo recalibrado)
+- Goles por equipo: Utica Comets: Under 3.5, 65.2 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Utica Comets 56.3 %, marcador 2.9 a 2.6 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Utica Comets: récord 17-11, racha L3, últimos 10: 5-5 (anota 3.0, recibe 2.6). Osciladores: forma -0.15, ataque -0.05, defensa +0.02, diferencia últimos 5 -0.5, estable, RSI10 59.
+- Hamilton Hammers: récord 13-19, racha W1, últimos 10: 6-4 (anota 2.5, recibe 2.6). Osciladores: forma +0.28, ataque -0.04, defensa -0.28, diferencia últimos 5 -0.8, subiendo, RSI10 48.
+- Entre ellos: Hamilton Hammers ganó 1 de 3.
+- Ángulos. A favor de Hamilton Hammers: carga de 7 dias (0.3 pp); regreso de pausa de 7+ dias (0.2 pp).
+- Ángulos. A favor de Utica Comets: revancha (perdio el ultimo cruce) (0.3 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.01 goles).
+
+**Por qué Utica Comets gana**
+- A favor: nuestro modelo por su cuenta le da 56.3 %.
+- En contra: últimos 10: 5 ganados contra 6 del rival.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Texas Stars @ Iowa Wild
+2026-12-29, 18:00 h CDMX · Casey’s Center
+
+- Pick 1: **Iowa Wild gana**: 52.3 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
+
+**Predicciones**
+- Marcador esperado: Texas Stars 2.9, Iowa Wild 3.0 (total 5.9)
+- Ganador: Iowa Wild, 52.3 % (nuestro modelo)
+- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
+- Hándicap: Texas Stars +1.5, 69.7 % (promedio histórico de la liga)
+- Goles por equipo: Iowa Wild: Under 3.5, 63.8 % (nuestro modelo recalibrado)
+- Goles por equipo: Texas Stars: Under 3.5, 68.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Iowa Wild 52.3 %, marcador 2.7 a 3.1 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Texas Stars: récord 8-22, racha L8, últimos 10: 1-9 (anota 1.6, recibe 3.1). Osciladores: forma -0.38, ataque -0.49, defensa -0.10, diferencia últimos 5 -1.6, bajando, RSI10 14.
+- Iowa Wild: récord 11-20, racha L1, últimos 10: 3-7 (anota 2.9, recibe 3.6). Osciladores: forma -0.12, ataque +0.07, defensa +0.21, diferencia últimos 5 +0.3, estable, RSI10 32.
+- Entre ellos: Iowa Wild ganó 10 de 18.
+- Ángulos. A favor de Iowa Wild: tras perder en prorroga/SO (0.2 pp); tras prorroga o shootout (0.2 pp).
+- Ángulos. A favor de Texas Stars: racha de 5+ derrotas (0.4 pp); carga de 7 dias (0.3 pp); revancha (perdio el ultimo cruce) (0.3 pp); regreso de pausa de 7+ dias (0.2 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.01 goles); prorroga en el anterior (cuenta) (-0.06 goles).
+
+**Por qué Iowa Wild gana**
+- A favor: nuestro modelo por su cuenta le da 52.3 %; últimos 10: 3 ganados contra 1 del rival.
+- En contra: es casi un volado: 52.3 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Abbotsford Canucks @ Manitoba Moose
+2026-12-29, 18:00 h CDMX · Canada Life Centre
+
+- Pick 1: **Manitoba Moose gana**: 51.6 % de probabilidad, sin momio todavía. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
+
+**Predicciones**
+- Marcador esperado: Abbotsford Canucks 2.9, Manitoba Moose 3.0 (total 6.0)
+- Ganador: Manitoba Moose, 51.6 % (nuestro modelo)
+- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
+- Hándicap: Abbotsford Canucks +1.5, 70.0 % (promedio histórico de la liga)
+- Goles por equipo: Manitoba Moose: Under 3.5, 63.7 % (nuestro modelo recalibrado)
+- Goles por equipo: Abbotsford Canucks: Under 3.5, 67.2 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Manitoba Moose 51.6 %, marcador 2.8 a 3.1 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Abbotsford Canucks: récord 15-15, racha W1, últimos 10: 6-4 (anota 3.2, recibe 2.7). Osciladores: forma +0.12, ataque +0.12, defensa -0.10, diferencia últimos 5 +0.3, estable, RSI10 62.
+- Manitoba Moose: récord 20-14, racha L2, últimos 10: 4-6 (anota 3.2, recibe 3.7). Osciladores: forma -0.17, ataque +0.06, defensa +0.29, diferencia últimos 5 -2.1, bajando, RSI10 40.
+- Entre ellos: Manitoba Moose ganó 2 de 8.
+- Ángulos. A favor de Abbotsford Canucks: gira del visitante (2+ seguidos de visita) (5.3 pp); tras prorroga o shootout (0.2 pp).
+- Ángulos. Del total: prorroga en el anterior (cuenta) (-0.06 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
+
+**Por qué Manitoba Moose gana**
+- A favor: nuestro modelo por su cuenta le da 51.6 %.
+- En contra: últimos 10: 4 ganados contra 6 del rival; la suma de ángulos va en contra (-5.5 pp); es casi un volado: 51.6 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Syracuse Crunch @ Toronto Marlies
+2026-12-29, 18:00 h CDMX · Coca-Cola Coliseum
+
+- Pick 1: **Toronto Marlies gana**: 50.9 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+
+**Predicciones**
+- Marcador esperado: Syracuse Crunch 3.1, Toronto Marlies 3.1 (total 6.2)
+- Ganador: Toronto Marlies, 50.9 % (nuestro modelo)
+- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
+- Hándicap: Syracuse Crunch +1.5, 69.9 % (promedio histórico de la liga)
+- Goles por equipo: Toronto Marlies: Under 3.5, 61.7 % (nuestro modelo recalibrado)
+- Goles por equipo: Syracuse Crunch: Under 3.5, 61.4 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Toronto Marlies 50.9 %, marcador 3.0 a 3.3 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Syracuse Crunch: récord 12-17, racha L2, últimos 10: 4-6 (anota 3.2, recibe 2.9). Osciladores: forma -0.07, ataque +0.06, defensa -0.03, diferencia últimos 5 +1.2, estable, RSI10 57.
+- Toronto Marlies: récord 15-15, racha L5, últimos 10: 4-6 (anota 3.4, recibe 4.0). Osciladores: forma -0.15, ataque -0.03, defensa +0.42, diferencia últimos 5 -3.5, estable, RSI10 38.
+- Entre ellos: Toronto Marlies ganó 7 de 13.
+- Ángulos. A favor de Syracuse Crunch: gira del visitante (2+ seguidos de visita) (5.3 pp).
+- Ángulos. A favor de Toronto Marlies: racha de 5+ derrotas (0.4 pp); revancha (perdio el ultimo cruce) (0.3 pp); tras perder en prorroga/SO (0.2 pp); tras prorroga o shootout (0.2 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.06 goles); gira del visitante 3+ (-0.04 goles).
+
+**Por qué Toronto Marlies gana**
+- A favor: nuestro modelo por su cuenta le da 50.9 %.
+- En contra: la suma de ángulos va en contra (-4.2 pp); es casi un volado: 50.9 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Rochester Americans @ Lehigh Valley Phantoms
+2026-12-29, 18:05 h CDMX · PPL Center
+
+- Pick 1: **Rochester Americans gana**: 61.3 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 1,000 MXN solo a 1.64 (-156) o mejor.
+
+**Predicciones**
+- Marcador esperado: Rochester Americans 3.4, Lehigh Valley Phantoms 2.8 (total 6.2)
+- Ganador: Rochester Americans, 61.3 % (nuestro modelo)
+- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
+- Hándicap: Lehigh Valley Phantoms +1.5, 62.6 % (nuestro modelo)
+- Goles por equipo: Lehigh Valley Phantoms: Under 3.5, 66.0 % (nuestro modelo recalibrado)
+- Goles por equipo: Rochester Americans: Under 3.5, 50.2 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Rochester Americans 61.3 %, marcador 3.6 a 2.8 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Rochester Americans: récord 21-10, racha W5, últimos 10: 8-2 (anota 4.1, recibe 2.6). Osciladores: forma +0.30, ataque +0.34, defensa -0.17, diferencia últimos 5 +2.0, subiendo, RSI10 90.
+- Lehigh Valley Phantoms: récord 10-20, racha W1, últimos 10: 4-6 (anota 2.8, recibe 3.2). Osciladores: forma +0.07, ataque +0.07, defensa -0.18, diferencia últimos 5 +1.7, estable, RSI10 38.
+- Entre ellos: Lehigh Valley Phantoms ganó 3 de 5.
+- Ángulos. A favor de Lehigh Valley Phantoms: racha de 5+ victorias (0.6 pp); revancha (perdio el ultimo cruce) (0.3 pp); tras prorroga o shootout (0.2 pp).
+- Ángulos. A favor de Rochester Americans: mirando adelante (0.3 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.06 goles).
+
+**Por qué Rochester Americans gana**
+- A favor: nuestro modelo por su cuenta le da 61.3 %; últimos 10: 8 ganados contra 4 del rival.
+- En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Colorado Eagles @ Tucson Roadrunners
+2026-12-29, 19:30 h CDMX · Tucson Convention Center Arena
+
+- Pick 1: **Tucson Roadrunners gana**: 56.1 % de probabilidad, sin momio todavía. Conviene desde 1.79 (-127). Monto: 1,000 MXN solo a 1.79 (-127) o mejor.
+
+**Predicciones**
+- Marcador esperado: Colorado Eagles 2.9, Tucson Roadrunners 3.3 (total 6.2)
+- Ganador: Tucson Roadrunners, 56.1 % (nuestro modelo)
+- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
+- Hándicap: Colorado Eagles +1.5, 67.9 % (promedio histórico de la liga)
+- Goles por equipo: Tucson Roadrunners: Under 3.5, 59.8 % (nuestro modelo recalibrado)
+- Goles por equipo: Colorado Eagles: Under 3.5, 65.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Tucson Roadrunners 56.1 %, marcador 2.9 a 3.5 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Colorado Eagles: récord 12-19, racha L1, últimos 10: 3-7 (anota 3.4, recibe 4.0). Osciladores: forma -0.15, ataque +0.07, defensa +0.26, diferencia últimos 5 +0.2, estable, RSI10 35.
+- Tucson Roadrunners: récord 20-11, racha W2, últimos 10: 5-5 (anota 2.8, recibe 2.8). Osciladores: forma -0.12, ataque -0.16, defensa +0.06, diferencia últimos 5 -0.4, estable, RSI10 50.
+- Entre ellos: Tucson Roadrunners ganó 6 de 20.
+- Ángulos. A favor de Colorado Eagles: regreso a casa tras gira de 3+ (2.4 pp); carga de 7 dias (0.3 pp); revancha (perdio el ultimo cruce) (0.3 pp); regreso de pausa de 7+ dias (0.2 pp).
+- Ángulos. A favor de Tucson Roadrunners: tras prorroga o shootout (0.2 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.01 goles); prorroga en el anterior (cuenta) (-0.06 goles).
+
+**Por qué Tucson Roadrunners gana**
+- A favor: nuestro modelo por su cuenta le da 56.1 %; últimos 10: 5 ganados contra 3 del rival.
+- En contra: la suma de ángulos va en contra (-3.0 pp).
+
+_Lectura preliminar: se fija el día del partido._
