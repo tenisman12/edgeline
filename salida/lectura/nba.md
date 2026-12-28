@@ -5,7 +5,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 ### New Orleans Pelicans @ Toronto Raptors
 2026-12-28, 18:30 h CDMX · Scotiabank Arena
 
-- Pick 1: **Toronto Raptors gana**: 62.3 % de probabilidad, momio 1.54 (-184) en DraftKings, EV -3.9 %. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor.
+- Pick 1: **Toronto Raptors gana**: 62.3 % de probabilidad, momio 1.54 (-184) en Draft Kings, EV -3.9 %. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor.
 
 **Predicciones**
 - Marcador esperado: New Orleans Pelicans 109.5, Toronto Raptors 114.0 (total 223.5)
@@ -19,7 +19,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 - Toronto Raptors: récord 12-19, racha L3, últimos 10: 4-6 (anota 106.2, recibe 112.4). Osciladores: forma -0.05, ataque -0.07, defensa +0.01, diferencia últimos 5 -11.3, estable, RSI10 21.
 - Entre ellos: Toronto Raptors ganó 4 de 8.
 - Bajas. Toronto Raptors: Jamison Battle (Day-To-Day), Trayce Jackson-Davis (Out), Scottie Barnes (Out), Kawhi Leonard (Out).
-- Mercado: Toronto Raptors pasó de 67.5 % a 62.3 % desde la apertura; total quieto en 223.5; 84 % de los boletos al ganador van con Toronto Raptors; 54 % de los boletos del total van al Over.
+- Mercado: Toronto Raptors pasó de 67.5 % a 62.3 % desde la apertura; total quieto en 223.5; 82 % de los boletos al ganador van con Toronto Raptors; 53 % de los boletos del total van al Over.
 - Ángulos. A favor de New Orleans Pelicans: regreso a casa tras gira 3+ (5.3 pp); record en juegos cerrados (2.4 pp); gira del visitante (2+ seguidos de visita) (1.8 pp); supera al modelo en sus ultimos 10 (1.4 pp); racha en dosis (el mas caliente) (0.4 pp); Pitagoras (record arriba de su diferencial) (0.2 pp); racha de 5+ derrotas (0.2 pp); perdio cerrado su ultimo juego (0.1 pp).
 - Ángulos. A favor de Toronto Raptors: conversion neta (PDO, BABIP, triples, perdidas) (1.0 pp).
 - Ángulos. Del total: los dos frios (+2.35 puntos); triples en sus juegos contra su temporada (-0.28 puntos); posesiones en sus juegos (-2.67 puntos); tasa de triples de los dos (-0.13 puntos); choque de ritmos (+0.03 puntos).
@@ -28,20 +28,20 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 - A favor: nuestro modelo por su cuenta le da 65.2 %; últimos 10: 4 ganados contra 1 del rival.
 - En contra: la suma de ángulos va en contra (-10.9 pp); la línea se movió 5.2 puntos hacia el rival; al momio de hoy (1.54) el valor esperado es -3.9 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 09:03: ya no cambia._
 
 ---
 
 ### Cleveland Cavaliers @ Boston Celtics
 2026-12-28, 19:00 h CDMX · TD Garden
 
-- Pick 1: **Over 222.5**: 50.2 % de probabilidad, momio 1.90 (-111) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Over 221.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
-- Marcador esperado: Cleveland Cavaliers 106.0, Boston Celtics 116.5 (total 222.5)
-- Ganador: Boston Celtics, 76.6 % (línea de la casa sin comisión)
-- Total: Over 222.5, 50.2 % (línea de la casa sin comisión)
-- Hándicap: Cleveland Cavaliers +10.5, 51.1 % (línea de la casa sin comisión)
+- Marcador esperado: Cleveland Cavaliers 105.5, Boston Celtics 116.0 (total 221.5)
+- Ganador: Boston Celtics, 77.1 % (línea de la casa sin comisión)
+- Total: Over 221.5, 50.0 % (línea de la casa sin comisión)
+- Hándicap: Cleveland Cavaliers +10.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Boston Celtics 82.4 %, marcador 105.6 a 116.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -49,29 +49,29 @@ _Lectura preliminar: se fija el día del partido._
 - Boston Celtics: récord 24-8, racha W12, últimos 10: 10-0 (anota 119.0, recibe 103.9). Osciladores: forma +0.35, ataque +0.06, defensa -0.01, diferencia últimos 5 +5.4, subiendo, RSI10 100.
 - Entre ellos: Boston Celtics ganó 12 de 19.
 - Bajas. Cleveland Cavaliers: Jaylon Tyson (Out), Nae'Qwan Tomlin (Out).
-- Mercado: Boston Celtics pasó de 77.5 % a 76.6 % desde la apertura; total quieto en 222.5; 87 % de los boletos al ganador van con Boston Celtics; 62 % de los boletos del total van al Over.
+- Mercado: Boston Celtics pasó de 77.5 % a 77.1 % desde la apertura; total de 222.5 a 221.5; 86 % de los boletos al ganador van con Boston Celtics; 62 % de los boletos del total van al Over.
 - Ángulos. A favor de Boston Celtics: diferencia de descanso (6.4 pp); segunda noche (5.0 pp); tras ganar por mucho (1.4 pp); Pitagoras (record arriba de su diferencial) (0.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.5 pp).
 - Ángulos. A favor de Cleveland Cavaliers: supera al modelo en sus ultimos 10 (1.9 pp); racha de 5+ victorias (0.7 pp); record en juegos cerrados (0.6 pp); racha en dosis (el mas caliente) (0.2 pp).
 - Ángulos. Del total: segunda noche (cuenta) (+0.32 puntos); tras paliza (cuenta) (-0.46 puntos); los dos calientes (+2.10 puntos); triples en sus juegos contra su temporada (+0.38 puntos); posesiones en sus juegos (+0.70 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos (+0.62 puntos).
 
-**Por qué Over 222.5**
-- A favor: nuestro modelo por su cuenta le da 51.7 %; sus últimos 10 juegos promedian 225.3 en total; los ángulos del total suman +4.09.
-- En contra: al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
+**Por qué Over 221.5**
+- A favor: nuestro modelo por su cuenta le da 53.6 %; sus últimos 10 juegos promedian 225.3 en total; los ángulos del total suman +4.09.
+- En contra: la línea del total pasó de 222.5 a 221.5; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 09:03: ya no cambia._
 
 ---
 
 ### Golden State Warriors @ Phoenix Suns
 2026-12-28, 20:00 h CDMX · Mortgage Matchup Center
 
-- Pick 1: **Over 218.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 1: **Under 219.5**: 50.1 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.3 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
-- Marcador esperado: Golden State Warriors 104.5, Phoenix Suns 114.0 (total 218.5)
-- Ganador: Phoenix Suns, 76.8 % (línea de la casa sin comisión)
-- Total: Over 218.5, 50.9 % (línea de la casa sin comisión)
-- Hándicap: Phoenix Suns -9.5, 51.3 % (línea de la casa sin comisión)
+- Marcador esperado: Golden State Warriors 105.0, Phoenix Suns 114.5 (total 219.5)
+- Ganador: Phoenix Suns, 75.7 % (línea de la casa sin comisión)
+- Total: Under 219.5, 50.1 % (línea de la casa sin comisión)
+- Hándicap: Golden State Warriors +9.5, 50.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Phoenix Suns 71.0 %, marcador 107.1 a 114.9 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -79,29 +79,29 @@ _Lectura preliminar: se fija el día del partido._
 - Phoenix Suns: récord 15-16, racha L2, últimos 10: 5-5 (anota 111.1, recibe 113.9). Osciladores: forma +0.07, ataque -0.01, defensa +0.01, diferencia últimos 5 -0.9, estable, RSI10 39.
 - Entre ellos: Phoenix Suns ganó 11 de 19.
 - Bajas. Golden State Warriors: Draymond Green (Out), De'Anthony Melton (Out), Al Horford (Out), Stephen Curry (Out), Moses Moody (Out). Phoenix Suns: Dillon Brooks (Out), Koa Peat (Out), Mark Williams (Out).
-- Mercado: Phoenix Suns pasó de 75.4 % a 76.8 % desde la apertura; total quieto en 218.5; 70 % de los boletos al ganador van con Phoenix Suns; 61 % de los boletos del total van al Over.
+- Mercado: Phoenix Suns pasó de 75.4 % a 75.7 % desde la apertura; total de 218.5 a 219.5; 71 % de los boletos al ganador van con Phoenix Suns; 60 % de los boletos del total van al Over.
 - Ángulos. A favor de Golden State Warriors: supera al modelo en sus ultimos 10 (1.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.2 pp); Pitagoras (record arriba de su diferencial) (0.5 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. A favor de Phoenix Suns: ausencias (minutos de los que faltan) (9.1 pp); segunda noche (5.0 pp); diferencia de descanso (3.2 pp); tercer juego en 4 noches (3.1 pp); cuarto juego en 6 noches (2.6 pp); record en juegos cerrados (1.9 pp); perdio su ultimo juego (1.1 pp); racha en dosis (el mas caliente) (0.7 pp).
 - Ángulos. Del total: segunda noche (cuenta) (+0.32 puntos); tercer juego en 4 noches (cuenta) (+0.45 puntos); triples en sus juegos contra su temporada (-0.17 puntos); posesiones en sus juegos (-2.66 puntos); tasa de triples de los dos (+0.05 puntos); choque de ritmos (+0.32 puntos).
 
-**Por qué Over 218.5**
-- A favor: nuestro modelo por su cuenta le da 59.5 %; sus últimos 10 juegos promedian 228.8 en total.
-- En contra: los ángulos del total suman -1.70; al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
+**Por qué Under 219.5**
+- A favor: los ángulos del total suman -1.70.
+- En contra: nuestro modelo por su cuenta le da 42.1 %; sus últimos 10 juegos promedian 228.8 en total; la línea del total pasó de 218.5 a 219.5; al momio de hoy (1.91) el valor esperado es -4.3 %; es casi un volado: 50.1 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 09:03: ya no cambia._
 
 ---
 
 ### Minnesota Timberwolves @ Denver Nuggets
 2026-12-28, 21:30 h CDMX · Ball Arena
 
-- Pick 1: **Over 229.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Over 231.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
-- Marcador esperado: Minnesota Timberwolves 112.0, Denver Nuggets 117.5 (total 229.5)
-- Ganador: Denver Nuggets, 65.6 % (línea de la casa sin comisión)
-- Total: Over 229.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Minnesota Timberwolves +5.5, 51.4 % (línea de la casa sin comisión)
+- Marcador esperado: Minnesota Timberwolves 113.0, Denver Nuggets 118.5 (total 231.5)
+- Ganador: Denver Nuggets, 65.7 % (línea de la casa sin comisión)
+- Total: Over 231.5, 50.0 % (línea de la casa sin comisión)
+- Hándicap: Minnesota Timberwolves +5.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Denver Nuggets 52.7 %, marcador 114.1 a 115.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -109,16 +109,16 @@ _Lectura preliminar: se fija el día del partido._
 - Denver Nuggets: récord 18-12, racha W4, últimos 10: 7-3 (anota 120.9, recibe 112.2). Osciladores: forma +0.05, ataque +0.02, defensa -0.03, diferencia últimos 5 +15.1, estable, RSI10 76.
 - Entre ellos: Denver Nuggets ganó 16 de 34.
 - Bajas. Minnesota Timberwolves: Jonathan Kuminga (Day-To-Day), Terrence Shannon Jr. (Out), Bones Hyland (Out), Donte DiVincenzo (Out), Jaylen Clark (Out). Denver Nuggets: Rui Hachimura (Out), Spencer Jones (Out), Trevon Brazile (Out), DeMar DeRozan (Out).
-- Mercado: Denver Nuggets pasó de 64.3 % a 65.6 % desde la apertura; total de 230.5 a 229.5; 81 % de los boletos al ganador van con Denver Nuggets; 51 % de los boletos del total van al Over.
+- Mercado: Denver Nuggets pasó de 64.3 % a 65.7 % desde la apertura; total de 230.5 a 231.5; 79 % de los boletos al ganador van con Denver Nuggets; 51 % de los boletos del total van al Over.
 - Ángulos. A favor de Denver Nuggets: tras ganar por mucho (1.4 pp).
 - Ángulos. A favor de Minnesota Timberwolves: ausencias (minutos de los que faltan) (4.6 pp); Pitagoras (record arriba de su diferencial) (2.4 pp); supera al modelo en sus ultimos 10 (1.9 pp); gira del visitante (2+ seguidos de visita) (1.8 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.6 pp); racha en dosis (el mas caliente) (1.3 pp); record en juegos cerrados (1.2 pp); perdio su ultimo juego (1.1 pp); altitud (Denver, Utah) (0.7 pp); perdio cerrado su ultimo juego (0.1 pp).
 - Ángulos. Del total: segunda noche (cuenta) (+0.64 puntos); tercer juego en 4 noches (cuenta) (+0.91 puntos); altitud (Denver, Utah) (+2.53 puntos); tras paliza (cuenta) (-0.46 puntos); triples en sus juegos contra su temporada (-0.14 puntos); posesiones en sus juegos (-0.51 puntos); tasa de triples de los dos (+0.03 puntos); choque de ritmos (+0.13 puntos).
 
-**Por qué Over 229.5**
-- A favor: nuestro modelo por su cuenta le da 51.7 %; los ángulos del total suman +3.14.
-- En contra: sus últimos 10 juegos promedian 229.4 en total; la línea del total pasó de 230.5 a 229.5; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
+**Por qué Over 231.5**
+- A favor: la línea del total pasó de 230.5 a 231.5; los ángulos del total suman +3.14.
+- En contra: nuestro modelo por su cuenta le da 47.8 %; sus últimos 10 juegos promedian 229.4 en total; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 09:03: ya no cambia._
 
 ---
 
@@ -273,12 +273,12 @@ _Lectura preliminar: se fija el día del partido._
 - Entre ellos: Oklahoma City Thunder ganó 4 de 10.
 - Bajas. Milwaukee Bucks: Kyle Kuzma (Out), Ousmane Dieng (Out), Jaime Jaquez Jr. (Out), Myles Turner (Out). Oklahoma City Thunder: Isaiah Hartenstein (Day-To-Day), Shai Gilgeous-Alexander (Day-To-Day), Alex Caruso (Day-To-Day), Jaylin Williams (Out), Ajay Mitchell (Out).
 - Ángulos. A favor de Milwaukee Bucks: regreso a casa tras gira 3+ (5.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (2.2 pp); supera al modelo en sus ultimos 10 (1.9 pp); gira del visitante (2+ seguidos de visita) (1.8 pp); racha en dosis (el mas caliente) (1.3 pp); perdio su ultimo juego (1.1 pp); tras perder por 20 o mas (0.7 pp); frio contra caliente (hacia el frio) (0.7 pp); Pitagoras (record arriba de su diferencial) (0.6 pp); racha de 5+ derrotas (0.2 pp); revancha (perdio el ultimo cruce) (0.2 pp).
-- Ángulos. A favor de Oklahoma City Thunder: ausencias (minutos de los que faltan) (8.6 pp); bajon tras ganarle a un fuerte (1.5 pp); record en juegos cerrados (0.0 pp).
+- Ángulos. A favor de Oklahoma City Thunder: ausencias (minutos de los que faltan) (8.6 pp); mirando adelante (1.6 pp); bajon tras ganarle a un fuerte (1.5 pp); sandwich (0.6 pp); record en juegos cerrados (0.0 pp).
 - Ángulos. Del total: tras paliza (cuenta) (-0.46 puntos); triples en sus juegos contra su temporada (-0.14 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.07 puntos); choque de ritmos (+0.33 puntos).
 
 **Por qué Oklahoma City Thunder gana**
 - A favor: nuestro modelo por su cuenta le da 83.7 %; últimos 10: 7 ganados contra 0 del rival.
-- En contra: la suma de ángulos va en contra (-5.9 pp).
+- En contra: la suma de ángulos va en contra (-3.7 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -300,11 +300,11 @@ _Lectura preliminar: se fija el día del partido._
 - Entre ellos: Portland Trail Blazers ganó 5 de 9.
 - Bajas. Brooklyn Nets: Nolan Traore (Out). Portland Trail Blazers: Donovan Clingan (Day-To-Day), Robert Williams III (Out), Damian Lillard (Out), Vit Krejci (Out), Shaedon Sharpe (Out).
 - Ángulos. A favor de Brooklyn Nets: regreso a casa tras gira 3+ (5.3 pp); gira del visitante (2+ seguidos de visita) (1.8 pp); revancha (perdio el ultimo cruce) (0.2 pp).
-- Ángulos. A favor de Portland Trail Blazers: conversion neta (PDO, BABIP, triples, perdidas) (2.2 pp); record en juegos cerrados (1.9 pp); supera al modelo en sus ultimos 10 (1.9 pp); Pitagoras (record arriba de su diferencial) (0.8 pp); racha en dosis (el mas caliente) (0.7 pp).
+- Ángulos. A favor de Portland Trail Blazers: conversion neta (PDO, BABIP, triples, perdidas) (2.2 pp); record en juegos cerrados (1.9 pp); supera al modelo en sus ultimos 10 (1.9 pp); mirando adelante (1.6 pp); Pitagoras (record arriba de su diferencial) (0.8 pp); racha en dosis (el mas caliente) (0.7 pp).
 - Ángulos. Del total: tercer juego en 4 noches (cuenta) (+0.91 puntos); triples en sus juegos contra su temporada (-0.27 puntos); posesiones en sus juegos (+0.16 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos (+0.62 puntos).
 
 **Por qué Portland Trail Blazers gana**
-- A favor: nuestro modelo por su cuenta le da 70.7 %.
+- A favor: nuestro modelo por su cuenta le da 70.7 %; la suma de ángulos va a favor (+1.8 pp).
 - En contra: últimos 10: 2 ganados contra 5 del rival.
 
 _Lectura preliminar: se fija el día del partido._
