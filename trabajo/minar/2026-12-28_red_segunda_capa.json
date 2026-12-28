@@ -1,0 +1,3365 @@
+{
+"lmp:Total": {
+"n": 2374,
+"temporadas": [
+2019,
+2026
+],
+"capa1": {
+"logloss": 0.68559,
+"acierto_lado": 53.7,
+"lista": {
+"n": 229,
+"aciertos": 143,
+"acierto": 62.4,
+"roi": 15.6
+}
+},
+"sencillo": {
+"milesimas": -1.01,
+"z": -1.65,
+"mitades": [
+-0.83,
+-1.18
+],
+"acierto_lado": 53.6,
+"lista": {
+"n": 275,
+"aciertos": 164,
+"acierto": 59.6,
+"roi": 10.5
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 145,
+"acierto": 63.3,
+"roi": 17.3
+},
+"filtro_deja": {
+"n": 229,
+"aciertos": 143,
+"acierto": 62.4,
+"roi": 15.6
+},
+"filtro_quita": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 81,
+"acierto": 65.9,
+"roi": 21.4
+}
+},
+"logistica": {
+"milesimas": -0.03,
+"z": -0.06,
+"mitades": [
+-0.07,
+0.01
+],
+"acierto_lado": 53.8,
+"lista": {
+"n": 248,
+"aciertos": 152,
+"acierto": 61.3,
+"roi": 13.6
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 140,
+"acierto": 61.1,
+"roi": 13.3
+},
+"filtro_deja": {
+"n": 222,
+"aciertos": 137,
+"acierto": 61.7,
+"roi": 14.3
+},
+"filtro_quita": {
+"n": 7,
+"aciertos": 6,
+"acierto": 85.7,
+"roi": 56.9
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 75,
+"acierto": 61.0,
+"roi": 12.7
+}
+},
+"arboles": {
+"milesimas": -1.27,
+"z": -1.96,
+"mitades": [
+-1.48,
+-1.05
+],
+"acierto_lado": 53.7,
+"lista": {
+"n": 300,
+"aciertos": 176,
+"acierto": 58.7,
+"roi": 8.7
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 139,
+"acierto": 60.7,
+"roi": 12.4
+},
+"filtro_deja": {
+"n": 226,
+"aciertos": 140,
+"acierto": 61.9,
+"roi": 14.7
+},
+"filtro_quita": {
+"n": 3,
+"aciertos": 3,
+"acierto": 100.0,
+"roi": 85.1
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 80,
+"acierto": 65.0,
+"roi": 19.9
+}
+},
+"densa": {
+"milesimas": -1.31,
+"z": -2.31,
+"mitades": [
+-0.86,
+-1.76
+],
+"acierto_lado": 54.0,
+"lista": {
+"n": 272,
+"aciertos": 161,
+"acierto": 59.2,
+"roi": 9.7
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 141,
+"acierto": 61.6,
+"roi": 14.1
+},
+"filtro_deja": {
+"n": 221,
+"aciertos": 136,
+"acierto": 61.5,
+"roi": 13.9
+},
+"filtro_quita": {
+"n": 8,
+"aciertos": 7,
+"acierto": 87.5,
+"roi": 61.7
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 75,
+"acierto": 61.0,
+"roi": 12.8
+}
+},
+"convolucional": {
+"milesimas": -0.84,
+"z": -1.73,
+"mitades": [
+-0.87,
+-0.8
+],
+"acierto_lado": 53.9,
+"lista": {
+"n": 261,
+"aciertos": 157,
+"acierto": 60.2,
+"roi": 11.4
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 142,
+"acierto": 62.0,
+"roi": 14.8
+},
+"filtro_deja": {
+"n": 225,
+"aciertos": 139,
+"acierto": 61.8,
+"roi": 14.4
+},
+"filtro_quita": {
+"n": 4,
+"aciertos": 4,
+"acierto": 100.0,
+"roi": 84.8
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 77,
+"acierto": 62.6,
+"roi": 15.2
+}
+},
+"recurrente": {
+"milesimas": -0.64,
+"z": -1.68,
+"mitades": [
+-0.76,
+-0.52
+],
+"acierto_lado": 53.8,
+"lista": {
+"n": 255,
+"aciertos": 155,
+"acierto": 60.8,
+"roi": 12.5
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 141,
+"acierto": 61.6,
+"roi": 13.9
+},
+"filtro_deja": {
+"n": 226,
+"aciertos": 141,
+"acierto": 62.4,
+"roi": 15.5
+},
+"filtro_quita": {
+"n": 3,
+"aciertos": 2,
+"acierto": 66.7,
+"roi": 21.8
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 76,
+"acierto": 61.8,
+"roi": 13.9
+}
+},
+"atencion": {
+"milesimas": -0.56,
+"z": -1.33,
+"mitades": [
+-0.68,
+-0.44
+],
+"acierto_lado": 53.7,
+"lista": {
+"n": 259,
+"aciertos": 157,
+"acierto": 60.6,
+"roi": 12.2
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 142,
+"acierto": 62.0,
+"roi": 14.7
+},
+"filtro_deja": {
+"n": 224,
+"aciertos": 140,
+"acierto": 62.5,
+"roi": 15.7
+},
+"filtro_quita": {
+"n": 5,
+"aciertos": 3,
+"acierto": 60.0,
+"roi": 10.1
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 76,
+"acierto": 61.8,
+"roi": 13.8
+}
+},
+"capas": {
+"milesimas": -0.2,
+"z": -1.17,
+"mitades": [
+-0.38,
+-0.02
+],
+"acierto_lado": 53.7,
+"lista": {
+"n": 233,
+"aciertos": 146,
+"acierto": 62.7,
+"roi": 16.0
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 142,
+"acierto": 62.0,
+"roi": 14.8
+},
+"filtro_deja": {
+"n": 229,
+"aciertos": 143,
+"acierto": 62.4,
+"roi": 15.6
+},
+"filtro_quita": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 76,
+"acierto": 61.8,
+"roi": 13.8
+}
+}
+},
+"nfl:Total": {
+"n": 1913,
+"temporadas": [
+2020,
+2026
+],
+"capa1": {
+"logloss": 0.69296,
+"acierto_lado": 51.1,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": -0.56,
+"z": -0.75,
+"mitades": [
+1.41,
+-2.53
+],
+"acierto_lado": 50.5,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 191,
+"aciertos": 97,
+"acierto": 50.8,
+"roi": -3.4
+}
+},
+"logistica": {
+"milesimas": -6.12,
+"z": -2.39,
+"mitades": [
+-3.0,
+-9.25
+],
+"acierto_lado": 50.4,
+"lista": {
+"n": 171,
+"aciertos": 89,
+"acierto": 52.0,
+"roi": -0.0
+},
+"10%_mas_seguro": {
+"n": 191,
+"aciertos": 100,
+"acierto": 52.4,
+"roi": 0.6
+}
+},
+"arboles": {
+"milesimas": -1.23,
+"z": -1.27,
+"mitades": [
+-0.95,
+-1.52
+],
+"acierto_lado": 50.9,
+"lista": {
+"n": 6,
+"aciertos": 2,
+"acierto": 33.3,
+"roi": -36.8
+},
+"10%_mas_seguro": {
+"n": 191,
+"aciertos": 93,
+"acierto": 48.7,
+"roi": -7.0
+}
+},
+"densa": {
+"milesimas": -0.46,
+"z": -0.35,
+"mitades": [
+1.79,
+-2.71
+],
+"acierto_lado": 51.5,
+"lista": {
+"n": 17,
+"aciertos": 7,
+"acierto": 41.2,
+"roi": -21.9
+},
+"10%_mas_seguro": {
+"n": 191,
+"aciertos": 102,
+"acierto": 53.4,
+"roi": 2.1
+}
+},
+"convolucional": {
+"milesimas": -1.01,
+"z": -0.72,
+"mitades": [
+0.66,
+-2.68
+],
+"acierto_lado": 52.3,
+"lista": {
+"n": 25,
+"aciertos": 17,
+"acierto": 68.0,
+"roi": 31.3
+},
+"10%_mas_seguro": {
+"n": 191,
+"aciertos": 92,
+"acierto": 48.2,
+"roi": -7.4
+}
+},
+"recurrente": {
+"milesimas": -1.37,
+"z": -0.93,
+"mitades": [
+1.05,
+-3.79
+],
+"acierto_lado": 51.2,
+"lista": {
+"n": 37,
+"aciertos": 18,
+"acierto": 48.6,
+"roi": -7.3
+},
+"10%_mas_seguro": {
+"n": 191,
+"aciertos": 93,
+"acierto": 48.7,
+"roi": -6.8
+}
+},
+"atencion": {
+"milesimas": -1.35,
+"z": -1.02,
+"mitades": [
+-0.64,
+-2.05
+],
+"acierto_lado": 52.1,
+"lista": {
+"n": 31,
+"aciertos": 20,
+"acierto": 64.5,
+"roi": 24.7
+},
+"10%_mas_seguro": {
+"n": 191,
+"aciertos": 89,
+"acierto": 46.6,
+"roi": -10.4
+}
+},
+"capas": {
+"milesimas": -0.99,
+"z": -0.99,
+"mitades": [
+0.79,
+-2.77
+],
+"acierto_lado": 51.7,
+"lista": {
+"n": 9,
+"aciertos": 5,
+"acierto": 55.6,
+"roi": 5.9
+},
+"10%_mas_seguro": {
+"n": 191,
+"aciertos": 90,
+"acierto": 47.1,
+"roi": -10.2
+}
+}
+},
+"nfl:Spread": {
+"n": 1890,
+"temporadas": [
+2020,
+2026
+],
+"capa1": {
+"logloss": 0.69221,
+"acierto_lado": 51.1,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": -0.38,
+"z": -0.4,
+"mitades": [
+-1.07,
+0.31
+],
+"acierto_lado": 52.1,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 189,
+"aciertos": 103,
+"acierto": 54.5,
+"roi": 3.7
+}
+},
+"logistica": {
+"milesimas": 0.18,
+"z": 0.22,
+"mitades": [
+-0.01,
+0.36
+],
+"acierto_lado": 52.5,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 189,
+"aciertos": 105,
+"acierto": 55.6,
+"roi": 4.1
+}
+},
+"arboles": {
+"milesimas": -0.64,
+"z": -0.79,
+"mitades": [
+1.46,
+-2.73
+],
+"acierto_lado": 51.5,
+"lista": {
+"n": 2,
+"aciertos": 0,
+"acierto": 0.0,
+"roi": -100.0
+},
+"10%_mas_seguro": {
+"n": 189,
+"aciertos": 98,
+"acierto": 51.9,
+"roi": -2.6
+}
+},
+"densa": {
+"milesimas": -0.32,
+"z": -0.59,
+"mitades": [
+-0.3,
+-0.33
+],
+"acierto_lado": 51.2,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 189,
+"aciertos": 107,
+"acierto": 56.6,
+"roi": 5.9
+}
+},
+"convolucional": {
+"milesimas": -0.43,
+"z": -0.62,
+"mitades": [
+-0.28,
+-0.58
+],
+"acierto_lado": 51.1,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 189,
+"aciertos": 100,
+"acierto": 52.9,
+"roi": -0.5
+}
+},
+"recurrente": {
+"milesimas": -0.27,
+"z": -0.5,
+"mitades": [
+-0.3,
+-0.24
+],
+"acierto_lado": 51.4,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 189,
+"aciertos": 107,
+"acierto": 56.6,
+"roi": 6.0
+}
+},
+"atencion": {
+"milesimas": -0.55,
+"z": -0.67,
+"mitades": [
+-0.18,
+-0.93
+],
+"acierto_lado": 51.1,
+"lista": {
+"n": 3,
+"aciertos": 2,
+"acierto": 66.7,
+"roi": 21.6
+},
+"10%_mas_seguro": {
+"n": 189,
+"aciertos": 103,
+"acierto": 54.5,
+"roi": 3.0
+}
+},
+"capas": {
+"milesimas": -0.19,
+"z": -0.55,
+"mitades": [
+0.27,
+-0.66
+],
+"acierto_lado": 51.4,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 189,
+"aciertos": 109,
+"acierto": 57.7,
+"roi": 6.6
+}
+}
+},
+"nfl:Ganador": {
+"n": 1924,
+"temporadas": [
+2020,
+2026
+],
+"capa1": {
+"logloss": 0.6072,
+"acierto_lado": 66.7,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": 0.39,
+"z": 0.47,
+"mitades": [
+0.3,
+0.48
+],
+"acierto_lado": 67.0,
+"lista": {
+"n": 1,
+"aciertos": 1,
+"acierto": 100.0,
+"roi": 76.9
+},
+"10%_mas_seguro": {
+"n": 27,
+"aciertos": 15,
+"acierto": 55.6,
+"roi": -0.1
+}
+},
+"logistica": {
+"milesimas": -2.61,
+"z": -1.55,
+"mitades": [
+-3.37,
+-1.85
+],
+"acierto_lado": 66.8,
+"lista": {
+"n": 15,
+"aciertos": 11,
+"acierto": 73.3,
+"roi": 37.1
+},
+"10%_mas_seguro": {
+"n": 28,
+"aciertos": 18,
+"acierto": 64.3,
+"roi": 23.9
+}
+},
+"arboles": {
+"milesimas": 0.5,
+"z": 0.3,
+"mitades": [
+3.83,
+-2.83
+],
+"acierto_lado": 66.3,
+"lista": {
+"n": 22,
+"aciertos": 12,
+"acierto": 54.5,
+"roi": 2.0
+},
+"10%_mas_seguro": {
+"n": 29,
+"aciertos": 16,
+"acierto": 55.2,
+"roi": 3.6
+}
+},
+"densa": {
+"milesimas": -0.82,
+"z": -0.51,
+"mitades": [
+-1.48,
+-0.16
+],
+"acierto_lado": 67.3,
+"lista": {
+"n": 19,
+"aciertos": 10,
+"acierto": 52.6,
+"roi": -2.1
+},
+"10%_mas_seguro": {
+"n": 28,
+"aciertos": 15,
+"acierto": 53.6,
+"roi": -0.1
+}
+},
+"convolucional": {
+"milesimas": -1.22,
+"z": -0.74,
+"mitades": [
+-2.42,
+-0.03
+],
+"acierto_lado": 67.2,
+"lista": {
+"n": 18,
+"aciertos": 11,
+"acierto": 61.1,
+"roi": 12.3
+},
+"10%_mas_seguro": {
+"n": 27,
+"aciertos": 16,
+"acierto": 59.3,
+"roi": 12.0
+}
+},
+"recurrente": {
+"milesimas": -0.44,
+"z": -0.39,
+"mitades": [
+-0.8,
+-0.07
+],
+"acierto_lado": 67.4,
+"lista": {
+"n": 6,
+"aciertos": 3,
+"acierto": 50.0,
+"roi": -11.0
+},
+"10%_mas_seguro": {
+"n": 27,
+"aciertos": 15,
+"acierto": 55.6,
+"roi": 0.8
+}
+},
+"atencion": {
+"milesimas": -2.52,
+"z": -1.56,
+"mitades": [
+-3.84,
+-1.2
+],
+"acierto_lado": 66.7,
+"lista": {
+"n": 14,
+"aciertos": 9,
+"acierto": 64.3,
+"roi": 20.1
+},
+"10%_mas_seguro": {
+"n": 27,
+"aciertos": 17,
+"acierto": 63.0,
+"roi": 17.4
+}
+},
+"capas": {
+"milesimas": 0.04,
+"z": 0.04,
+"mitades": [
+1.42,
+-1.33
+],
+"acierto_lado": 66.8,
+"lista": {
+"n": 6,
+"aciertos": 4,
+"acierto": 66.7,
+"roi": 18.4
+},
+"10%_mas_seguro": {
+"n": 27,
+"aciertos": 16,
+"acierto": 59.3,
+"roi": 8.7
+}
+}
+},
+"nba:Total": {
+"n": 3952,
+"temporadas": [
+2023,
+2025
+],
+"capa1": {
+"logloss": 0.69255,
+"acierto_lado": 50.8,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": -0.33,
+"z": -0.68,
+"mitades": [
+-0.47,
+-0.19
+],
+"acierto_lado": 51.1,
+"lista": {
+"n": 6,
+"aciertos": 4,
+"acierto": 66.7,
+"roi": 20.9
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 200,
+"acierto": 50.8,
+"roi": -5.0
+}
+},
+"logistica": {
+"milesimas": 0.43,
+"z": 0.51,
+"mitades": [
+-1.44,
+2.3
+],
+"acierto_lado": 51.4,
+"lista": {
+"n": 18,
+"aciertos": 12,
+"acierto": 66.7,
+"roi": 25.3
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 212,
+"acierto": 53.8,
+"roi": 1.6
+}
+},
+"arboles": {
+"milesimas": 0.54,
+"z": 0.72,
+"mitades": [
+-0.33,
+1.41
+],
+"acierto_lado": 51.4,
+"lista": {
+"n": 2,
+"aciertos": 2,
+"acierto": 100.0,
+"roi": 90.2
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 226,
+"acierto": 57.4,
+"roi": 8.8
+}
+},
+"densa": {
+"milesimas": 0.34,
+"z": 1.74,
+"mitades": [
+0.0,
+0.67
+],
+"acierto_lado": 50.9,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 229,
+"acierto": 58.1,
+"roi": 9.1
+}
+},
+"convolucional": {
+"milesimas": 0.7,
+"z": 1.95,
+"mitades": [
+-0.09,
+1.49
+],
+"acierto_lado": 51.2,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 221,
+"acierto": 56.1,
+"roi": 5.7
+}
+},
+"recurrente": {
+"milesimas": 0.45,
+"z": 1.36,
+"mitades": [
+-0.09,
+0.99
+],
+"acierto_lado": 51.7,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 224,
+"acierto": 56.9,
+"roi": 7.3
+}
+},
+"atencion": {
+"milesimas": 0.41,
+"z": 0.97,
+"mitades": [
+-0.1,
+0.92
+],
+"acierto_lado": 51.1,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 217,
+"acierto": 55.1,
+"roi": 3.8
+}
+},
+"capas": {
+"milesimas": 0.51,
+"z": 1.92,
+"mitades": [
+-0.07,
+1.09
+],
+"acierto_lado": 51.8,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 218,
+"acierto": 55.3,
+"roi": 3.8
+}
+}
+},
+"nba:Spread": {
+"n": 3947,
+"temporadas": [
+2023,
+2025
+],
+"capa1": {
+"logloss": 0.69315,
+"acierto_lado": 50.2,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": -0.0,
+"z": -0.52,
+"mitades": [
+-0.0,
+0.0
+],
+"acierto_lado": 49.9,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 191,
+"acierto": 48.5,
+"roi": -7.2
+}
+},
+"logistica": {
+"milesimas": -0.31,
+"z": -1.51,
+"mitades": [
+-0.73,
+0.11
+],
+"acierto_lado": 49.6,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 186,
+"acierto": 47.2,
+"roi": -9.6
+}
+},
+"arboles": {
+"milesimas": 0.01,
+"z": 0.26,
+"mitades": [
+0.0,
+0.03
+],
+"acierto_lado": 49.7,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 207,
+"acierto": 52.5,
+"roi": 0.6
+}
+},
+"densa": {
+"milesimas": 0.01,
+"z": 0.06,
+"mitades": [
+-0.06,
+0.07
+],
+"acierto_lado": 49.8,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 200,
+"acierto": 50.8,
+"roi": -2.8
+}
+},
+"convolucional": {
+"milesimas": -0.03,
+"z": -1.16,
+"mitades": [
+0.0,
+-0.07
+],
+"acierto_lado": 49.9,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 183,
+"acierto": 46.4,
+"roi": -11.1
+}
+},
+"recurrente": {
+"milesimas": -0.34,
+"z": -1.84,
+"mitades": [
+-0.61,
+-0.07
+],
+"acierto_lado": 49.3,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 187,
+"acierto": 47.5,
+"roi": -9.2
+}
+},
+"atencion": {
+"milesimas": 0.05,
+"z": 0.48,
+"mitades": [
+0.0,
+0.1
+],
+"acierto_lado": 50.2,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 205,
+"acierto": 52.0,
+"roi": -0.4
+}
+},
+"capas": {
+"milesimas": -0.03,
+"z": -1.13,
+"mitades": [
+-0.08,
+0.01
+],
+"acierto_lado": 50.2,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 182,
+"acierto": 46.2,
+"roi": -11.6
+}
+}
+},
+"nba:Ganador": {
+"n": 3962,
+"temporadas": [
+2023,
+2025
+],
+"capa1": {
+"logloss": 0.5819,
+"acierto_lado": 68.8,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": -0.0,
+"z": -0.33,
+"mitades": [
+-0.0,
+0.0
+],
+"acierto_lado": 68.9,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 50,
+"aciertos": 24,
+"acierto": 48.0,
+"roi": -15.4
+}
+},
+"logistica": {
+"milesimas": -0.82,
+"z": -1.33,
+"mitades": [
+-0.52,
+-1.11
+],
+"acierto_lado": 68.8,
+"lista": {
+"n": 2,
+"aciertos": 0,
+"acierto": 0.0,
+"roi": -100.0
+},
+"10%_mas_seguro": {
+"n": 51,
+"aciertos": 29,
+"acierto": 56.9,
+"roi": 3.4
+}
+},
+"arboles": {
+"milesimas": -2.24,
+"z": -3.27,
+"mitades": [
+-2.35,
+-2.12
+],
+"acierto_lado": 68.4,
+"lista": {
+"n": 3,
+"aciertos": 2,
+"acierto": 66.7,
+"roi": 18.7
+},
+"10%_mas_seguro": {
+"n": 51,
+"aciertos": 21,
+"acierto": 41.2,
+"roi": -25.1
+}
+},
+"densa": {
+"milesimas": -0.02,
+"z": -0.22,
+"mitades": [
+-0.0,
+-0.05
+],
+"acierto_lado": 68.8,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 50,
+"aciertos": 26,
+"acierto": 52.0,
+"roi": -8.2
+}
+},
+"convolucional": {
+"milesimas": -0.21,
+"z": -0.9,
+"mitades": [
+0.0,
+-0.42
+],
+"acierto_lado": 68.8,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 50,
+"aciertos": 27,
+"acierto": 54.0,
+"roi": -4.8
+}
+},
+"recurrente": {
+"milesimas": 0.01,
+"z": 0.18,
+"mitades": [
+-0.0,
+0.01
+],
+"acierto_lado": 68.8,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 50,
+"aciertos": 23,
+"acierto": 46.0,
+"roi": -19.0
+}
+},
+"atencion": {
+"milesimas": 0.04,
+"z": 0.29,
+"mitades": [
+-0.0,
+0.08
+],
+"acierto_lado": 68.8,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 50,
+"aciertos": 22,
+"acierto": 44.0,
+"roi": -22.4
+}
+},
+"capas": {
+"milesimas": -0.02,
+"z": -0.42,
+"mitades": [
+-0.01,
+-0.04
+],
+"acierto_lado": 68.9,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 50,
+"aciertos": 23,
+"acierto": 46.0,
+"roi": -19.0
+}
+}
+},
+"ncaafb:Total": {
+"n": 2966,
+"temporadas": [
+2023,
+2026
+],
+"capa1": {
+"logloss": 0.6929,
+"acierto_lado": 51.3,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": -15.66,
+"z": -4.68,
+"mitades": [
+-31.15,
+-0.17
+],
+"acierto_lado": 50.9,
+"lista": {
+"n": 554,
+"aciertos": 273,
+"acierto": 49.3,
+"roi": -5.8
+},
+"10%_mas_seguro": {
+"n": 296,
+"aciertos": 153,
+"acierto": 51.7,
+"roi": -1.1
+}
+},
+"logistica": {
+"milesimas": -0.98,
+"z": -0.75,
+"mitades": [
+-0.71,
+-1.24
+],
+"acierto_lado": 51.5,
+"lista": {
+"n": 77,
+"aciertos": 44,
+"acierto": 57.1,
+"roi": 7.2
+},
+"10%_mas_seguro": {
+"n": 296,
+"aciertos": 163,
+"acierto": 55.1,
+"roi": 3.5
+}
+},
+"arboles": {
+"milesimas": -0.86,
+"z": -0.81,
+"mitades": [
+-0.76,
+-0.96
+],
+"acierto_lado": 51.3,
+"lista": {
+"n": 6,
+"aciertos": 3,
+"acierto": 50.0,
+"roi": -7.4
+},
+"10%_mas_seguro": {
+"n": 296,
+"aciertos": 155,
+"acierto": 52.4,
+"roi": -1.3
+}
+},
+"densa": {
+"milesimas": -0.76,
+"z": -0.58,
+"mitades": [
+-1.97,
+0.45
+],
+"acierto_lado": 51.3,
+"lista": {
+"n": 102,
+"aciertos": 55,
+"acierto": 53.9,
+"roi": 0.4
+},
+"10%_mas_seguro": {
+"n": 296,
+"aciertos": 162,
+"acierto": 54.7,
+"roi": 2.3
+}
+},
+"convolucional": {
+"milesimas": -0.53,
+"z": -0.39,
+"mitades": [
+-0.62,
+-0.43
+],
+"acierto_lado": 51.0,
+"lista": {
+"n": 102,
+"aciertos": 58,
+"acierto": 56.9,
+"roi": 6.0
+},
+"10%_mas_seguro": {
+"n": 296,
+"aciertos": 162,
+"acierto": 54.7,
+"roi": 2.4
+}
+},
+"recurrente": {
+"milesimas": -0.46,
+"z": -0.35,
+"mitades": [
+-1.06,
+0.13
+],
+"acierto_lado": 51.9,
+"lista": {
+"n": 85,
+"aciertos": 43,
+"acierto": 50.6,
+"roi": -5.4
+},
+"10%_mas_seguro": {
+"n": 296,
+"aciertos": 160,
+"acierto": 54.1,
+"roi": 1.5
+}
+},
+"atencion": {
+"milesimas": -1.79,
+"z": -1.19,
+"mitades": [
+-2.5,
+-1.09
+],
+"acierto_lado": 51.0,
+"lista": {
+"n": 138,
+"aciertos": 72,
+"acierto": 52.2,
+"roi": -2.3
+},
+"10%_mas_seguro": {
+"n": 296,
+"aciertos": 162,
+"acierto": 54.7,
+"roi": 2.7
+}
+},
+"capas": {
+"milesimas": 0.17,
+"z": 0.32,
+"mitades": [
+-0.15,
+0.49
+],
+"acierto_lado": 51.6,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 296,
+"aciertos": 166,
+"acierto": 56.1,
+"roi": 4.4
+}
+}
+},
+"ncaafb:Spread": {
+"n": 2942,
+"temporadas": [
+2023,
+2026
+],
+"capa1": {
+"logloss": 0.69315,
+"acierto_lado": 51.1,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": -0.08,
+"z": -0.44,
+"mitades": [
+0.02,
+-0.19
+],
+"acierto_lado": 51.2,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 294,
+"aciertos": 142,
+"acierto": 48.3,
+"roi": -7.6
+}
+},
+"logistica": {
+"milesimas": -1.32,
+"z": -2.92,
+"mitades": [
+-1.2,
+-1.43
+],
+"acierto_lado": 48.2,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 294,
+"aciertos": 133,
+"acierto": 45.2,
+"roi": -13.4
+}
+},
+"arboles": {
+"milesimas": -2.27,
+"z": -2.77,
+"mitades": [
+-1.71,
+-2.82
+],
+"acierto_lado": 49.4,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 294,
+"aciertos": 139,
+"acierto": 47.3,
+"roi": -9.5
+}
+},
+"densa": {
+"milesimas": -1.09,
+"z": -2.51,
+"mitades": [
+-0.45,
+-1.72
+],
+"acierto_lado": 50.2,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 294,
+"aciertos": 136,
+"acierto": 46.3,
+"roi": -11.5
+}
+},
+"convolucional": {
+"milesimas": -1.39,
+"z": -2.39,
+"mitades": [
+-0.72,
+-2.05
+],
+"acierto_lado": 48.6,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 294,
+"aciertos": 138,
+"acierto": 46.9,
+"roi": -10.2
+}
+},
+"recurrente": {
+"milesimas": -0.31,
+"z": -1.18,
+"mitades": [
+0.04,
+-0.66
+],
+"acierto_lado": 50.5,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 294,
+"aciertos": 139,
+"acierto": 47.3,
+"roi": -9.5
+}
+},
+"atencion": {
+"milesimas": -1.54,
+"z": -2.32,
+"mitades": [
+-0.99,
+-2.08
+],
+"acierto_lado": 50.1,
+"lista": {
+"n": 3,
+"aciertos": 0,
+"acierto": 0.0,
+"roi": -100.0
+},
+"10%_mas_seguro": {
+"n": 294,
+"aciertos": 137,
+"acierto": 46.6,
+"roi": -10.8
+}
+},
+"capas": {
+"milesimas": -0.44,
+"z": -2.05,
+"mitades": [
+-0.22,
+-0.67
+],
+"acierto_lado": 50.6,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 294,
+"aciertos": 133,
+"acierto": 45.2,
+"roi": -13.4
+}
+}
+},
+"nhl:Total": {
+"n": 5506,
+"temporadas": [
+2022,
+2026
+],
+"capa1": {
+"logloss": 0.6914,
+"acierto_lado": 52.7,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": -1.49,
+"z": -1.97,
+"mitades": [
+-2.97,
+-0.0
+],
+"acierto_lado": 51.8,
+"lista": {
+"n": 7,
+"aciertos": 5,
+"acierto": 71.4,
+"roi": 25.9
+},
+"10%_mas_seguro": {
+"n": 484,
+"aciertos": 272,
+"acierto": 56.2,
+"roi": 1.1
+}
+},
+"logistica": {
+"milesimas": -0.58,
+"z": -1.73,
+"mitades": [
+-0.83,
+-0.34
+],
+"acierto_lado": 52.8,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 484,
+"aciertos": 250,
+"acierto": 51.7,
+"roi": -7.2
+}
+},
+"arboles": {
+"milesimas": -0.7,
+"z": -1.95,
+"mitades": [
+-1.57,
+0.16
+],
+"acierto_lado": 52.4,
+"lista": {
+"n": 1,
+"aciertos": 1,
+"acierto": 100.0,
+"roi": 76.3
+},
+"10%_mas_seguro": {
+"n": 484,
+"aciertos": 243,
+"acierto": 50.2,
+"roi": -9.7
+}
+},
+"densa": {
+"milesimas": -0.83,
+"z": -1.46,
+"mitades": [
+-1.69,
+0.03
+],
+"acierto_lado": 52.2,
+"lista": {
+"n": 3,
+"aciertos": 2,
+"acierto": 66.7,
+"roi": 17.1
+},
+"10%_mas_seguro": {
+"n": 484,
+"aciertos": 264,
+"acierto": 54.5,
+"roi": -2.1
+}
+},
+"convolucional": {
+"milesimas": -0.79,
+"z": -1.57,
+"mitades": [
+-1.31,
+-0.26
+],
+"acierto_lado": 52.2,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 484,
+"aciertos": 267,
+"acierto": 55.2,
+"roi": -1.5
+}
+},
+"recurrente": {
+"milesimas": -1.14,
+"z": -1.8,
+"mitades": [
+-2.2,
+-0.07
+],
+"acierto_lado": 52.1,
+"lista": {
+"n": 20,
+"aciertos": 14,
+"acierto": 70.0,
+"roi": 25.3
+},
+"10%_mas_seguro": {
+"n": 484,
+"aciertos": 257,
+"acierto": 53.1,
+"roi": -4.2
+}
+},
+"atencion": {
+"milesimas": -1.56,
+"z": -2.19,
+"mitades": [
+-3.09,
+-0.04
+],
+"acierto_lado": 52.1,
+"lista": {
+"n": 51,
+"aciertos": 30,
+"acierto": 58.8,
+"roi": 7.8
+},
+"10%_mas_seguro": {
+"n": 484,
+"aciertos": 252,
+"acierto": 52.1,
+"roi": -5.6
+}
+},
+"capas": {
+"milesimas": -0.2,
+"z": -0.85,
+"mitades": [
+-0.4,
+0.0
+],
+"acierto_lado": 52.1,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 484,
+"aciertos": 262,
+"acierto": 54.1,
+"roi": -3.9
+}
+}
+},
+"nhl:Ganador": {
+"n": 5605,
+"temporadas": [
+2022,
+2026
+],
+"capa1": {
+"logloss": 0.66246,
+"acierto_lado": 59.7,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": -0.74,
+"z": -1.2,
+"mitades": [
+-1.12,
+-0.37
+],
+"acierto_lado": 59.4,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 155,
+"aciertos": 89,
+"acierto": 57.4,
+"roi": 2.6
+}
+},
+"logistica": {
+"milesimas": -4.04,
+"z": -3.16,
+"mitades": [
+-5.77,
+-2.31
+],
+"acierto_lado": 59.2,
+"lista": {
+"n": 101,
+"aciertos": 58,
+"acierto": 57.4,
+"roi": 7.7
+},
+"10%_mas_seguro": {
+"n": 162,
+"aciertos": 87,
+"acierto": 53.7,
+"roi": -0.3
+}
+},
+"arboles": {
+"milesimas": -0.81,
+"z": -2.01,
+"mitades": [
+-1.48,
+-0.14
+],
+"acierto_lado": 59.5,
+"lista": {
+"n": 1,
+"aciertos": 1,
+"acierto": 100.0,
+"roi": 76.7
+},
+"10%_mas_seguro": {
+"n": 155,
+"aciertos": 89,
+"acierto": 57.4,
+"roi": 2.5
+}
+},
+"densa": {
+"milesimas": -0.88,
+"z": -2.41,
+"mitades": [
+-0.74,
+-1.03
+],
+"acierto_lado": 59.7,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 155,
+"aciertos": 84,
+"acierto": 54.2,
+"roi": -3.4
+}
+},
+"convolucional": {
+"milesimas": -1.58,
+"z": -2.88,
+"mitades": [
+-2.56,
+-0.61
+],
+"acierto_lado": 59.8,
+"lista": {
+"n": 6,
+"aciertos": 1,
+"acierto": 16.7,
+"roi": -70.0
+},
+"10%_mas_seguro": {
+"n": 155,
+"aciertos": 85,
+"acierto": 54.8,
+"roi": -1.3
+}
+},
+"recurrente": {
+"milesimas": -1.43,
+"z": -2.46,
+"mitades": [
+-1.55,
+-1.32
+],
+"acierto_lado": 59.5,
+"lista": {
+"n": 7,
+"aciertos": 1,
+"acierto": 14.3,
+"roi": -74.3
+},
+"10%_mas_seguro": {
+"n": 155,
+"aciertos": 84,
+"acierto": 54.2,
+"roi": -2.9
+}
+},
+"atencion": {
+"milesimas": -1.05,
+"z": -2.63,
+"mitades": [
+-1.77,
+-0.33
+],
+"acierto_lado": 59.9,
+"lista": {
+"n": 1,
+"aciertos": 0,
+"acierto": 0.0,
+"roi": -100.0
+},
+"10%_mas_seguro": {
+"n": 155,
+"aciertos": 85,
+"acierto": 54.8,
+"roi": -2.0
+}
+},
+"capas": {
+"milesimas": -0.23,
+"z": -0.99,
+"mitades": [
+-0.32,
+-0.14
+],
+"acierto_lado": 59.8,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 155,
+"aciertos": 78,
+"acierto": 50.3,
+"roi": -11.0
+}
+}
+},
+"mlb:Total": {
+"n": 6283,
+"temporadas": [
+2023,
+2026
+],
+"capa1": {
+"logloss": 0.69214,
+"acierto_lado": 51.8,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": -1.63,
+"z": -2.39,
+"mitades": [
+-3.26,
+0.01
+],
+"acierto_lado": 51.6,
+"lista": {
+"n": 226,
+"aciertos": 119,
+"acierto": 52.7,
+"roi": -6.6
+},
+"10%_mas_seguro": {
+"n": 602,
+"aciertos": 322,
+"acierto": 53.5,
+"roi": -4.1
+}
+},
+"logistica": {
+"milesimas": -0.28,
+"z": -1.4,
+"mitades": [
+-0.34,
+-0.22
+],
+"acierto_lado": 51.4,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 602,
+"aciertos": 317,
+"acierto": 52.7,
+"roi": -6.5
+}
+},
+"arboles": {
+"milesimas": -0.44,
+"z": -1.26,
+"mitades": [
+-0.87,
+-0.0
+],
+"acierto_lado": 51.2,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 602,
+"aciertos": 321,
+"acierto": 53.3,
+"roi": -4.5
+}
+},
+"densa": {
+"milesimas": -0.16,
+"z": -0.89,
+"mitades": [
+0.06,
+-0.38
+],
+"acierto_lado": 51.1,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 602,
+"aciertos": 324,
+"acierto": 53.8,
+"roi": -4.5
+}
+},
+"convolucional": {
+"milesimas": -0.82,
+"z": -2.38,
+"mitades": [
+-0.31,
+-1.33
+],
+"acierto_lado": 51.5,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 602,
+"aciertos": 304,
+"acierto": 50.5,
+"roi": -9.2
+}
+},
+"recurrente": {
+"milesimas": -0.95,
+"z": -2.54,
+"mitades": [
+-1.28,
+-0.63
+],
+"acierto_lado": 51.3,
+"lista": {
+"n": 2,
+"aciertos": 1,
+"acierto": 50.0,
+"roi": -11.8
+},
+"10%_mas_seguro": {
+"n": 602,
+"aciertos": 314,
+"acierto": 52.2,
+"roi": -5.8
+}
+},
+"atencion": {
+"milesimas": -0.44,
+"z": -1.47,
+"mitades": [
+-0.08,
+-0.8
+],
+"acierto_lado": 51.5,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 602,
+"aciertos": 315,
+"acierto": 52.3,
+"roi": -6.5
+}
+},
+"capas": {
+"milesimas": -0.16,
+"z": -1.37,
+"mitades": [
+-0.15,
+-0.18
+],
+"acierto_lado": 51.4,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 602,
+"aciertos": 325,
+"acierto": 54.0,
+"roi": -4.3
+}
+}
+},
+"mlb:Ganador": {
+"n": 6396,
+"temporadas": [
+2023,
+2026
+],
+"capa1": {
+"logloss": 0.6772,
+"acierto_lado": 57.1,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": -0.0,
+"z": -0.43,
+"mitades": [
+-0.0,
+0.0
+],
+"acierto_lado": 56.9,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 248,
+"aciertos": 123,
+"acierto": 49.6,
+"roi": -12.6
+}
+},
+"logistica": {
+"milesimas": -1.98,
+"z": -3.84,
+"mitades": [
+-3.96,
+-0.0
+],
+"acierto_lado": 56.5,
+"lista": {
+"n": 17,
+"aciertos": 5,
+"acierto": 29.4,
+"roi": -46.6
+},
+"10%_mas_seguro": {
+"n": 250,
+"aciertos": 112,
+"acierto": 44.8,
+"roi": -17.9
+}
+},
+"arboles": {
+"milesimas": -0.0,
+"z": -0.05,
+"mitades": [
+-0.0,
+-0.0
+],
+"acierto_lado": 57.1,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 248,
+"aciertos": 115,
+"acierto": 46.4,
+"roi": -18.3
+}
+},
+"densa": {
+"milesimas": -0.93,
+"z": -3.23,
+"mitades": [
+-1.87,
+0.01
+],
+"acierto_lado": 56.9,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 249,
+"aciertos": 114,
+"acierto": 45.8,
+"roi": -18.4
+}
+},
+"convolucional": {
+"milesimas": -1.52,
+"z": -3.79,
+"mitades": [
+-3.05,
+-0.0
+],
+"acierto_lado": 56.7,
+"lista": {
+"n": 8,
+"aciertos": 2,
+"acierto": 25.0,
+"roi": -55.0
+},
+"10%_mas_seguro": {
+"n": 249,
+"aciertos": 116,
+"acierto": 46.6,
+"roi": -15.8
+}
+},
+"recurrente": {
+"milesimas": -1.23,
+"z": -3.46,
+"mitades": [
+-2.45,
+-0.0
+],
+"acierto_lado": 56.9,
+"lista": {
+"n": 1,
+"aciertos": 1,
+"acierto": 100.0,
+"roi": 76.3
+},
+"10%_mas_seguro": {
+"n": 249,
+"aciertos": 114,
+"acierto": 45.8,
+"roi": -17.5
+}
+},
+"atencion": {
+"milesimas": -0.4,
+"z": -2.83,
+"mitades": [
+-0.73,
+-0.06
+],
+"acierto_lado": 56.9,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 248,
+"aciertos": 105,
+"acierto": 42.3,
+"roi": -25.2
+}
+},
+"capas": {
+"milesimas": -0.6,
+"z": -3.11,
+"mitades": [
+-1.2,
+0.0
+],
+"acierto_lado": 56.6,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 248,
+"aciertos": 113,
+"acierto": 45.6,
+"roi": -19.4
+}
+}
+},
+"ncaamb:Total": {
+"n": 11283,
+"temporadas": [
+2024,
+2025
+],
+"capa1": {
+"logloss": 0.69297,
+"acierto_lado": 50.8,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": -0.56,
+"z": -1.49,
+"mitades": [
+-0.68,
+-0.44
+],
+"acierto_lado": 51.2,
+"lista": {
+"n": 18,
+"aciertos": 7,
+"acierto": 38.9,
+"roi": -30.2
+},
+"10%_mas_seguro": {
+"n": 1126,
+"aciertos": 581,
+"acierto": 51.6,
+"roi": -3.5
+}
+},
+"logistica": {
+"milesimas": -1.01,
+"z": -1.67,
+"mitades": [
+-0.56,
+-1.46
+],
+"acierto_lado": 50.6,
+"lista": {
+"n": 82,
+"aciertos": 46,
+"acierto": 56.1,
+"roi": 5.1
+},
+"10%_mas_seguro": {
+"n": 1126,
+"aciertos": 598,
+"acierto": 53.1,
+"roi": -0.1
+}
+},
+"arboles": {
+"milesimas": -0.31,
+"z": -1.7,
+"mitades": [
+0.08,
+-0.7
+],
+"acierto_lado": 50.5,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 1126,
+"aciertos": 559,
+"acierto": 49.6,
+"roi": -6.4
+}
+},
+"densa": {
+"milesimas": -0.85,
+"z": -1.82,
+"mitades": [
+-0.35,
+-1.36
+],
+"acierto_lado": 50.2,
+"lista": {
+"n": 44,
+"aciertos": 28,
+"acierto": 63.6,
+"roi": 19.6
+},
+"10%_mas_seguro": {
+"n": 1126,
+"aciertos": 587,
+"acierto": 52.1,
+"roi": -1.8
+}
+},
+"convolucional": {
+"milesimas": -0.97,
+"z": -1.87,
+"mitades": [
+-0.7,
+-1.24
+],
+"acierto_lado": 50.2,
+"lista": {
+"n": 64,
+"aciertos": 33,
+"acierto": 51.6,
+"roi": -3.8
+},
+"10%_mas_seguro": {
+"n": 1126,
+"aciertos": 585,
+"acierto": 52.0,
+"roi": -2.3
+}
+},
+"recurrente": {
+"milesimas": -0.38,
+"z": -1.14,
+"mitades": [
+-0.15,
+-0.6
+],
+"acierto_lado": 50.5,
+"lista": {
+"n": 5,
+"aciertos": 4,
+"acierto": 80.0,
+"roi": 48.8
+},
+"10%_mas_seguro": {
+"n": 1126,
+"aciertos": 569,
+"acierto": 50.5,
+"roi": -4.9
+}
+},
+"atencion": {
+"milesimas": -0.42,
+"z": -1.43,
+"mitades": [
+0.02,
+-0.87
+],
+"acierto_lado": 50.7,
+"lista": {
+"n": 4,
+"aciertos": 3,
+"acierto": 75.0,
+"roi": 40.5
+},
+"10%_mas_seguro": {
+"n": 1126,
+"aciertos": 565,
+"acierto": 50.2,
+"roi": -5.6
+}
+},
+"capas": {
+"milesimas": 0.04,
+"z": 0.19,
+"mitades": [
+0.2,
+-0.12
+],
+"acierto_lado": 50.9,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 1126,
+"aciertos": 587,
+"acierto": 52.1,
+"roi": -2.4
+}
+}
+},
+"ncaamb:Spread": {
+"n": 11279,
+"temporadas": [
+2024,
+2025
+],
+"capa1": {
+"logloss": 0.69315,
+"acierto_lado": 49.6,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": -0.15,
+"z": -1.31,
+"mitades": [
+-0.03,
+-0.27
+],
+"acierto_lado": 49.7,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 1127,
+"aciertos": 543,
+"acierto": 48.2,
+"roi": -7.8
+}
+},
+"logistica": {
+"milesimas": -0.14,
+"z": -0.62,
+"mitades": [
+-0.28,
+-0.01
+],
+"acierto_lado": 50.7,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 1127,
+"aciertos": 581,
+"acierto": 51.6,
+"roi": -1.3
+}
+},
+"arboles": {
+"milesimas": -0.13,
+"z": -0.28,
+"mitades": [
+0.11,
+-0.37
+],
+"acierto_lado": 51.3,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 1127,
+"aciertos": 580,
+"acierto": 51.5,
+"roi": -1.5
+}
+},
+"densa": {
+"milesimas": -0.25,
+"z": -0.93,
+"mitades": [
+-0.43,
+-0.08
+],
+"acierto_lado": 50.0,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 1127,
+"aciertos": 580,
+"acierto": 51.5,
+"roi": -1.5
+}
+},
+"convolucional": {
+"milesimas": -0.35,
+"z": -1.0,
+"mitades": [
+-0.69,
+-0.0
+],
+"acierto_lado": 50.4,
+"lista": {
+"n": 1,
+"aciertos": 1,
+"acierto": 100.0,
+"roi": 91.4
+},
+"10%_mas_seguro": {
+"n": 1127,
+"aciertos": 575,
+"acierto": 51.0,
+"roi": -2.4
+}
+},
+"recurrente": {
+"milesimas": -0.15,
+"z": -0.43,
+"mitades": [
+-0.38,
+0.09
+],
+"acierto_lado": 50.8,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 1127,
+"aciertos": 592,
+"acierto": 52.5,
+"roi": 0.5
+}
+},
+"atencion": {
+"milesimas": -0.4,
+"z": -0.92,
+"mitades": [
+-0.66,
+-0.14
+],
+"acierto_lado": 50.6,
+"lista": {
+"n": 9,
+"aciertos": 8,
+"acierto": 88.9,
+"roi": 70.1
+},
+"10%_mas_seguro": {
+"n": 1127,
+"aciertos": 581,
+"acierto": 51.6,
+"roi": -1.3
+}
+},
+"capas": {
+"milesimas": 0.14,
+"z": 0.89,
+"mitades": [
+0.16,
+0.12
+],
+"acierto_lado": 51.0,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 1127,
+"aciertos": 599,
+"acierto": 53.1,
+"roi": 1.7
+}
+}
+},
+"ncaamb:Ganador": {
+"n": 11210,
+"temporadas": [
+2024,
+2025
+],
+"capa1": {
+"logloss": 0.52644,
+"acierto_lado": 72.5,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": 0.44,
+"z": 1.12,
+"mitades": [
+0.67,
+0.21
+],
+"acierto_lado": 72.4,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 145,
+"aciertos": 74,
+"acierto": 51.0,
+"roi": -9.1
+}
+},
+"logistica": {
+"milesimas": 0.55,
+"z": 0.95,
+"mitades": [
+1.67,
+-0.57
+],
+"acierto_lado": 72.4,
+"lista": {
+"n": 14,
+"aciertos": 7,
+"acierto": 50.0,
+"roi": -10.2
+},
+"10%_mas_seguro": {
+"n": 146,
+"aciertos": 82,
+"acierto": 56.2,
+"roi": 1.1
+}
+},
+"arboles": {
+"milesimas": 0.34,
+"z": 0.84,
+"mitades": [
+0.76,
+-0.08
+],
+"acierto_lado": 72.5,
+"lista": {
+"n": 1,
+"aciertos": 1,
+"acierto": 100.0,
+"roi": 79.7
+},
+"10%_mas_seguro": {
+"n": 146,
+"aciertos": 70,
+"acierto": 47.9,
+"roi": -13.8
+}
+},
+"densa": {
+"milesimas": -0.07,
+"z": -0.16,
+"mitades": [
+-0.0,
+-0.14
+],
+"acierto_lado": 72.3,
+"lista": {
+"n": 1,
+"aciertos": 0,
+"acierto": 0.0,
+"roi": -100.0
+},
+"10%_mas_seguro": {
+"n": 145,
+"aciertos": 74,
+"acierto": 51.0,
+"roi": -8.2
+}
+},
+"convolucional": {
+"milesimas": -0.17,
+"z": -0.38,
+"mitades": [
+-0.0,
+-0.33
+],
+"acierto_lado": 72.4,
+"lista": {
+"n": 2,
+"aciertos": 2,
+"acierto": 100.0,
+"roi": 76.3
+},
+"10%_mas_seguro": {
+"n": 145,
+"aciertos": 72,
+"acierto": 49.7,
+"roi": -10.6
+}
+},
+"recurrente": {
+"milesimas": 0.71,
+"z": 1.67,
+"mitades": [
+1.42,
+0.01
+],
+"acierto_lado": 72.4,
+"lista": {
+"n": 1,
+"aciertos": 1,
+"acierto": 100.0,
+"roi": 76.3
+},
+"10%_mas_seguro": {
+"n": 145,
+"aciertos": 71,
+"acierto": 49.0,
+"roi": -12.2
+}
+},
+"atencion": {
+"milesimas": -0.25,
+"z": -0.56,
+"mitades": [
+-0.0,
+-0.5
+],
+"acierto_lado": 72.4,
+"lista": {
+"n": 3,
+"aciertos": 3,
+"acierto": 100.0,
+"roi": 76.3
+},
+"10%_mas_seguro": {
+"n": 145,
+"aciertos": 64,
+"acierto": 44.1,
+"roi": -20.8
+}
+},
+"capas": {
+"milesimas": -2.52,
+"z": -2.64,
+"mitades": [
+0.42,
+-5.45
+],
+"acierto_lado": 72.4,
+"lista": {
+"n": 78,
+"aciertos": 41,
+"acierto": 52.6,
+"roi": -4.9
+},
+"10%_mas_seguro": {
+"n": 149,
+"aciertos": 78,
+"acierto": 52.3,
+"roi": -4.5
+}
+}
+},
+"lmp:Total (otras 10 semillas)": {
+"n": 2374,
+"temporadas": [
+2019,
+2026
+],
+"capa1": {
+"logloss": 0.68559,
+"acierto_lado": 53.7,
+"lista": {
+"n": 229,
+"aciertos": 143,
+"acierto": 62.4,
+"roi": 15.6
+}
+},
+"sencillo": {
+"milesimas": -1.01,
+"z": -1.65,
+"mitades": [
+-0.83,
+-1.18
+],
+"acierto_lado": 53.6,
+"lista": {
+"n": 275,
+"aciertos": 164,
+"acierto": 59.6,
+"roi": 10.5
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 145,
+"acierto": 63.3,
+"roi": 17.3
+},
+"filtro_deja": {
+"n": 229,
+"aciertos": 143,
+"acierto": 62.4,
+"roi": 15.6
+},
+"filtro_quita": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 81,
+"acierto": 65.9,
+"roi": 21.4
+}
+},
+"logistica": {
+"milesimas": -0.03,
+"z": -0.06,
+"mitades": [
+-0.07,
+0.01
+],
+"acierto_lado": 53.8,
+"lista": {
+"n": 248,
+"aciertos": 152,
+"acierto": 61.3,
+"roi": 13.6
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 140,
+"acierto": 61.1,
+"roi": 13.3
+},
+"filtro_deja": {
+"n": 222,
+"aciertos": 137,
+"acierto": 61.7,
+"roi": 14.3
+},
+"filtro_quita": {
+"n": 7,
+"aciertos": 6,
+"acierto": 85.7,
+"roi": 56.9
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 75,
+"acierto": 61.0,
+"roi": 12.7
+}
+},
+"arboles": {
+"milesimas": -1.27,
+"z": -1.96,
+"mitades": [
+-1.48,
+-1.05
+],
+"acierto_lado": 53.7,
+"lista": {
+"n": 300,
+"aciertos": 176,
+"acierto": 58.7,
+"roi": 8.7
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 139,
+"acierto": 60.7,
+"roi": 12.4
+},
+"filtro_deja": {
+"n": 226,
+"aciertos": 140,
+"acierto": 61.9,
+"roi": 14.7
+},
+"filtro_quita": {
+"n": 3,
+"aciertos": 3,
+"acierto": 100.0,
+"roi": 85.1
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 80,
+"acierto": 65.0,
+"roi": 19.9
+}
+},
+"densa": {
+"milesimas": -0.66,
+"z": -2.12,
+"mitades": [
+-0.54,
+-0.79
+],
+"acierto_lado": 53.5,
+"lista": {
+"n": 250,
+"aciertos": 152,
+"acierto": 60.8,
+"roi": 12.6
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 140,
+"acierto": 61.1,
+"roi": 13.2
+},
+"filtro_deja": {
+"n": 226,
+"aciertos": 140,
+"acierto": 61.9,
+"roi": 14.7
+},
+"filtro_quita": {
+"n": 3,
+"aciertos": 3,
+"acierto": 100.0,
+"roi": 86.0
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 76,
+"acierto": 61.8,
+"roi": 13.8
+}
+},
+"convolucional": {
+"milesimas": -0.76,
+"z": -1.87,
+"mitades": [
+-0.66,
+-0.87
+],
+"acierto_lado": 53.9,
+"lista": {
+"n": 265,
+"aciertos": 160,
+"acierto": 60.4,
+"roi": 11.7
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 142,
+"acierto": 62.0,
+"roi": 14.7
+},
+"filtro_deja": {
+"n": 228,
+"aciertos": 142,
+"acierto": 62.3,
+"roi": 15.3
+},
+"filtro_quita": {
+"n": 1,
+"aciertos": 1,
+"acierto": 100.0,
+"roi": 84.7
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 77,
+"acierto": 62.6,
+"roi": 15.3
+}
+},
+"recurrente": {
+"milesimas": -0.76,
+"z": -1.76,
+"mitades": [
+-0.85,
+-0.67
+],
+"acierto_lado": 53.7,
+"lista": {
+"n": 262,
+"aciertos": 155,
+"acierto": 59.2,
+"roi": 9.5
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 139,
+"acierto": 60.7,
+"roi": 12.3
+},
+"filtro_deja": {
+"n": 226,
+"aciertos": 140,
+"acierto": 61.9,
+"roi": 14.7
+},
+"filtro_quita": {
+"n": 3,
+"aciertos": 3,
+"acierto": 100.0,
+"roi": 82.6
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 78,
+"acierto": 63.4,
+"roi": 16.9
+}
+},
+"atencion": {
+"milesimas": -0.46,
+"z": -1.17,
+"mitades": [
+-0.65,
+-0.28
+],
+"acierto_lado": 53.7,
+"lista": {
+"n": 243,
+"aciertos": 150,
+"acierto": 61.7,
+"roi": 14.2
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 145,
+"acierto": 63.3,
+"roi": 17.2
+},
+"filtro_deja": {
+"n": 220,
+"aciertos": 137,
+"acierto": 62.3,
+"roi": 15.3
+},
+"filtro_quita": {
+"n": 9,
+"aciertos": 6,
+"acierto": 66.7,
+"roi": 23.2
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 78,
+"acierto": 63.4,
+"roi": 16.9
+}
+},
+"capas": {
+"milesimas": -0.19,
+"z": -1.14,
+"mitades": [
+-0.35,
+-0.02
+],
+"acierto_lado": 53.6,
+"lista": {
+"n": 233,
+"aciertos": 146,
+"acierto": 62.7,
+"roi": 16.0
+},
+"mismo_volumen": {
+"n": 229,
+"aciertos": 142,
+"acierto": 62.0,
+"roi": 14.8
+},
+"filtro_deja": {
+"n": 229,
+"aciertos": 143,
+"acierto": 62.4,
+"roi": 15.6
+},
+"filtro_quita": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 123,
+"aciertos": 76,
+"acierto": 61.8,
+"roi": 13.8
+}
+}
+},
+"nba:Total (otras 10 semillas)": {
+"n": 3952,
+"temporadas": [
+2023,
+2025
+],
+"capa1": {
+"logloss": 0.69255,
+"acierto_lado": 50.8,
+"lista": {
+"n": 0
+}
+},
+"sencillo": {
+"milesimas": -0.33,
+"z": -0.68,
+"mitades": [
+-0.47,
+-0.19
+],
+"acierto_lado": 51.1,
+"lista": {
+"n": 6,
+"aciertos": 4,
+"acierto": 66.7,
+"roi": 20.9
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 200,
+"acierto": 50.8,
+"roi": -5.0
+}
+},
+"logistica": {
+"milesimas": 0.43,
+"z": 0.51,
+"mitades": [
+-1.44,
+2.3
+],
+"acierto_lado": 51.4,
+"lista": {
+"n": 18,
+"aciertos": 12,
+"acierto": 66.7,
+"roi": 25.3
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 212,
+"acierto": 53.8,
+"roi": 1.6
+}
+},
+"arboles": {
+"milesimas": 0.49,
+"z": 0.62,
+"mitades": [
+-0.36,
+1.34
+],
+"acierto_lado": 51.8,
+"lista": {
+"n": 2,
+"aciertos": 2,
+"acierto": 100.0,
+"roi": 90.2
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 226,
+"acierto": 57.4,
+"roi": 8.9
+}
+},
+"densa": {
+"milesimas": 0.63,
+"z": 1.75,
+"mitades": [
+-0.27,
+1.53
+],
+"acierto_lado": 50.8,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 226,
+"acierto": 57.4,
+"roi": 7.6
+}
+},
+"convolucional": {
+"milesimas": 0.5,
+"z": 1.17,
+"mitades": [
+-0.46,
+1.45
+],
+"acierto_lado": 51.3,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 220,
+"acierto": 55.8,
+"roi": 5.0
+}
+},
+"recurrente": {
+"milesimas": 0.36,
+"z": 1.33,
+"mitades": [
+-0.07,
+0.78
+],
+"acierto_lado": 51.1,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 216,
+"acierto": 54.8,
+"roi": 3.0
+}
+},
+"atencion": {
+"milesimas": 0.3,
+"z": 1.12,
+"mitades": [
+-0.05,
+0.65
+],
+"acierto_lado": 50.7,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 224,
+"acierto": 56.9,
+"roi": 6.7
+}
+},
+"capas": {
+"milesimas": 0.45,
+"z": 1.74,
+"mitades": [
+-0.1,
+0.99
+],
+"acierto_lado": 51.5,
+"lista": {
+"n": 0
+},
+"10%_mas_seguro": {
+"n": 394,
+"aciertos": 226,
+"acierto": 57.4,
+"roi": 7.4
+}
+}
+}
+}
