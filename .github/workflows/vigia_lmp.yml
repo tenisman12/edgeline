@@ -1,0 +1,33 @@
+name: vigia LMP (alineaciones y cuota de apertura a cierre)
+
+# 28-dic-2026 (Alejandro: "si, arma todo"). GitHub se salta casi todas las corridas de cada 30 min de pinnacle.yml, asi que esta se queda
+# viva: revisa cada 10 min hasta que empieza el ultimo juego del dia. Los intentos de cada hora solo sirven para que alguno arranque; si ya hay
+# una corriendo, esperan, y si no faltan juegos terminan en un minuto. Solo guarda datos: no cambia probabilidades ni picks.
+on:
+  schedule:
+    - cron: "11,41 0-4,15-23 * * *"   # 09:11 a 22:41 CDMX
+  workflow_dispatch:
+
+concurrency:
+  group: edgeline-vigia-lmp
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      EDGELINE_BASE: ${{ github.workspace }}
+      EDGELINE_PINNACLE_KEY: ${{ secrets.PINNACLE_KEY }}
+      PYTHONIOENCODING: utf-8
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Vigilar los juegos de hoy
+        run: python colectores/vigia_lmp.py --minutos 330 --cada 10 --subir
