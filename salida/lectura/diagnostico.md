@@ -1,20 +1,21 @@
 # Diagnóstico de la corrida
 
-2026-12-28 09:03 CDMX. Se hace antes de escribir la lectura.
+2026-12-28 14:24 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - AHL: 10 partidos, último resultado 2026-12-27. Al día.
 - DEL: 5 partidos, último resultado 2026-12-27. Al día.
 - LIDOM: 4 partidos, último resultado 2026-12-27. Al día.
-- LIIGA: 9 partidos, último resultado 2026-12-26. Al día.
+- LIIGA: 4 partidos, último resultado 2026-12-28. Al día.
 - LMP: 12 partidos, último resultado 2026-12-27. Al día, con 4 partidos por revisar.
+- LVBP: 1 partidos, último resultado 2026-12-27. Al día.
 - NBA: 13 partidos, último resultado 2026-12-27. Al día.
-- NCAAFB: 5 partidos, último resultado 2026-12-26. Al día.
-- NCAAMB: 18 partidos, último resultado 2026-12-27. Al día.
+- NCAAFB: 4 partidos, último resultado 2026-12-26. Al día.
+- NCAAMB: 18 partidos, último resultado 2026-12-28. Al día.
 - NFL: 1 partidos, último resultado 2026-12-27. Al día.
-- NHL: 18 partidos, último resultado 2026-12-27. Al día.
+- NHL: 17 partidos, último resultado 2026-12-27. Al día.
 - PREMIER: 3 partidos, último resultado 2026-12-27. Al día.
-- SHL: 6 partidos, último resultado 2026-12-26. Al día.
+- SHL: 4 partidos, último resultado 2026-12-28. Al día.
 
 **Partidos con algo por revisar**
 - LMP, Naranjeros de Hermosillo @ Jaguares de Nayarit: doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9
@@ -46,8 +47,8 @@
 - LIGAMX Total: promete 57 %, acierta 50 % (10 casos)
 - LIGUE1 Ganador: promete 52 %, acierta 54 % (26 casos)
 - LIGUE1 Total: promete 58 %, acierta 73 % (26 casos)
-- LIIGA Ganador: promete 58 %, acierta 62 % (82 casos)
-- LIIGA Total: promete 62 %, acierta 65 % (82 casos)
+- LIIGA Ganador: promete 58 %, acierta 62 % (87 casos)
+- LIIGA Total: promete 62 %, acierta 64 % (87 casos)
 - LMP Ganador: promete 58 %, acierta 55 % (125 casos)
 - LMP Total: promete 57 %, acierta 44 % (98 casos)
 - LVBP Ganador: promete 57 %, acierta 65 % (82 casos)
@@ -67,7 +68,7 @@
 - PREMIER Total: promete 58 %, acierta 56 % (59 casos)
 - SERIEA Ganador: promete 50 %, acierta 46 % (39 casos)
 - SERIEA Total: promete 58 %, acierta 41 % (39 casos)
-- SHL Ganador: promete 60 %, acierta 58 % (41 casos)
-- SHL Total: promete 59 %, acierta 56 % (41 casos)
+- SHL Ganador: promete 60 %, acierta 60 % (42 casos)
+- SHL Total: promete 59 %, acierta 57 % (42 casos)
 - WTA Ganador: promete 62 %, acierta 52 % (21 casos)
 - WTA Total: promete 60 %, acierta 57 % (21 casos)

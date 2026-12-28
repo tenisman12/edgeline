@@ -47,7 +47,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Leeds United: récord 7-6-4, racha L1, últimos 10: 5-3, 2 empates (anota 1.3, recibe 0.8). Osciladores: forma +0.05, ataque +0.08, defensa -0.16, diferencia últimos 5 -0.6, estable, RSI10 65.
 - Hull City: récord 6-7-4, racha D1, últimos 10: 4-2, 4 empates (anota 1.5, recibe 1.0). Osciladores: forma +0.10, ataque +0.31, defensa +0.00, diferencia últimos 5 +0.3, estable, RSI10 78.
-- Clima: 8 °C, viento 17 km/h, lluvia 47 %.
+- Clima: 8 °C, viento 12 km/h, lluvia 47 %.
 - Mercado: Hull City pasó de 27.0 % a 30.3 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Hull City: perdio su ultimo juego (0.9 pp); racha en dosis (el mas caliente) (0.5 pp); supera al modelo en sus ultimos 10 (0.0 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Leeds United: dominio de tiros o yardas (0.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); record en juegos cerrados (0.3 pp).
@@ -64,32 +64,32 @@ _Lectura preliminar: se fija el día del partido._
 ### Manchester City @ Everton
 2026-12-29, 14:15 h CDMX · Hill Dickinson Stadium
 
-- Pick 1: **Manchester City gana**: 59.2 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -2.6 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
-- Pick 2: **Over 2.5**: 57.8 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -5.0 %. Conviene desde 1.74 (-135). Monto: 1,000 MXN solo a 1.74 (-135) o mejor.
+- Pick 1: **Over 2.5**: 59.7 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -5.2 %. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
+- Pick 2: **Manchester City gana**: 59.6 % de probabilidad, momio 1.62 (-160) en DraftKings, EV -3.1 %. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
 
 **Predicciones**
-- Marcador esperado: Manchester City 2.0, Everton 1.0 (total 3.0)
-- Ganador: Manchester City, 59.2 % (línea de la casa sin comisión)
-- Total: Over 2.5, 57.8 % (línea de la casa sin comisión)
-- Hándicap: Manchester City -0.5, 58.6 % (línea de la casa sin comisión)
+- Marcador esperado: Manchester City 2.0, Everton 1.0 (total 3.1)
+- Ganador: Manchester City, 59.6 % (línea de la casa sin comisión)
+- Total: Over 2.5, 59.7 % (línea de la casa sin comisión)
+- Hándicap: Manchester City -0.5, 59.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Manchester City 54.6 %, marcador 1.7 a 1.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Manchester City: récord 10-4-3, racha W2, últimos 10: 3-3, 4 empates (anota 1.5, recibe 1.5). Osciladores: forma -0.35, ataque -0.33, defensa +0.67, diferencia últimos 5 -0.1, bajando, RSI10 50.
 - Everton: récord 4-6-7, racha L3, últimos 10: 2-6, 2 empates (anota 1.0, recibe 1.8). Osciladores: forma -0.12, ataque -0.26, defensa +0.24, diferencia últimos 5 -0.8, estable, RSI10 21.
 - Entre ellos: Everton ganó 0 de 10.
-- Clima: 9 °C, viento 13 km/h, lluvia 97 %.
-- Mercado: Everton pasó de 27.0 % a 24.8 % desde la apertura; total quieto en 2.5.
+- Clima: 9 °C, viento 16 km/h, lluvia 97 %.
+- Mercado: Everton pasó de 27.0 % a 24.5 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Everton: conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp).
 - Ángulos. A favor de Manchester City: dominio de tiros o yardas (5.6 pp); frio contra caliente (hacia el frio) (3.2 pp); racha en dosis (el mas caliente) (2.0 pp); perdio su ultimo juego (0.9 pp); record en juegos cerrados (0.3 pp); supera al modelo en sus ultimos 10 (0.3 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.04 goles); goles por tiro a puerta en sus juegos (-0.03 goles); volumen de tiros a puerta en sus juegos (-0.02 goles).
 
-**Por qué Manchester City gana**
-- A favor: nuestro modelo por su cuenta le da 54.6 %; últimos 10: 3 ganados contra 2 del rival; la suma de ángulos va a favor (+12.0 pp); la línea se movió 2.3 puntos hacia este lado.
-- En contra: al momio de hoy (1.65) el valor esperado es -2.6 %.
-
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 50.2 %; sus últimos 10 juegos promedian 2.9 en total.
-- En contra: al momio de hoy (1.65) el valor esperado es -5.0 %.
+- En contra: al momio de hoy (1.59) el valor esperado es -5.2 %.
+
+**Por qué Manchester City gana**
+- A favor: nuestro modelo por su cuenta le da 54.6 %; últimos 10: 3 ganados contra 2 del rival; la suma de ángulos va a favor (+12.0 pp); la línea se movió 2.5 puntos hacia este lado.
+- En contra: al momio de hoy (1.62) el valor esperado es -3.1 %.
 
 _Lectura preliminar: se fija el día del partido._

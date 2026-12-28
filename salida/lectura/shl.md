@@ -30,7 +30,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 62.4 %.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 09:03: ya no cambia._
 
 ---
 
@@ -62,7 +62,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 50.0 %.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 09:03: ya no cambia._
 
 ---
 
@@ -94,7 +94,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: solo la probabilidad de la lectura.
 - En contra: nuestro modelo por su cuenta le da 48.8 %; últimos 10: 2 ganados contra 4 del rival.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 09:03: ya no cambia._
 
 ---
 
@@ -125,7 +125,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: la suma de ángulos va a favor (+2.3 pp).
 - En contra: nuestro modelo por su cuenta le da 47.1 %; últimos 10: 4 ganados contra 7 del rival.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 09:03: ya no cambia._
 
 ---
 
@@ -156,7 +156,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: la suma de ángulos va a favor (+1.6 pp).
 - En contra: nuestro modelo por su cuenta le da 45.2 %; últimos 10: 4 ganados contra 6 del rival.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 09:03: ya no cambia._
 
 ---
 
@@ -188,4 +188,4 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: solo la probabilidad de la lectura.
 - En contra: nuestro modelo por su cuenta le da 49.7 %; últimos 10: 6 ganados contra 8 del rival.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 09:03: ya no cambia._

@@ -144,27 +144,27 @@ _Lectura fija desde 2026-12-28 09:03: ya no cambia._
 ### Virginia Cavaliers @ Clemson Tigers
 2026-12-29, 11:00 h CDMX · Littlejohn Coliseum
 
-- Pick 1: **Virginia Cavaliers -10.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Virginia Cavaliers -9.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 
 **Predicciones**
-- Marcador esperado: Virginia Cavaliers 75.0, Clemson Tigers 64.5 (total 139.5)
-- Ganador: Virginia Cavaliers, 84.8 % (línea de la casa sin comisión)
-- Total: Over 139.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Virginia Cavaliers -10.5, 50.2 % (línea de la casa sin comisión)
+- Marcador esperado: Virginia Cavaliers 74.0, Clemson Tigers 64.5 (total 138.5)
+- Ganador: Virginia Cavaliers, 83.8 % (línea de la casa sin comisión)
+- Total: Over 138.5, 50.0 % (línea de la casa sin comisión)
+- Hándicap: Virginia Cavaliers -9.5, 50.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Virginia Cavaliers 76.7 %, marcador 69.5 a 67.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Virginia Cavaliers: récord 12-1, racha W3, últimos 10: 9-1 (anota 81.8, recibe 62.6). Osciladores: forma +0.07, ataque +0.01, defensa -0.09, diferencia últimos 5 +5.2, estable, RSI10 98.
 - Clemson Tigers: récord 7-7, racha W1, últimos 10: 4-6 (anota 64.3, recibe 64.0). Osciladores: forma -0.28, ataque -0.14, defensa -0.06, diferencia últimos 5 -0.8, bajando, RSI10 51.
 - Entre ellos: Clemson Tigers ganó 1 de 2.
-- Mercado: la línea del ganador no se ha movido; total de 140.5 a 139.5; 95 % de los boletos al ganador van con Virginia Cavaliers; 95 % de los boletos del total van al Over.
+- Mercado: Clemson Tigers pasó de 16.5 % a 17.4 % desde la apertura; total de 140.5 a 138.5; 96 % de los boletos al ganador van con Virginia Cavaliers; 94 % de los boletos del total van al Over.
 - Ángulos. A favor de Clemson Tigers: Pitagoras (record arriba de su diferencial) (1.6 pp); diferencia de descanso (0.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); record en juegos cerrados (0.1 pp).
 - Ángulos. A favor de Virginia Cavaliers: racha en dosis (el mas caliente) (1.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); triples en sus juegos contra su temporada (-0.09 puntos); posesiones en sus juegos (-1.98 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos (+0.20 puntos).
 
-**Por qué Virginia Cavaliers -10.5**
+**Por qué Virginia Cavaliers -9.5**
 - A favor: últimos 10: 9 ganados contra 4 del rival.
-- En contra: nuestro modelo por su cuenta le da 27.0 %; la suma de ángulos va en contra (-1.1 pp); al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
+- En contra: nuestro modelo por su cuenta le da 29.4 %; la suma de ángulos va en contra (-1.1 pp); la línea se movió 0.9 puntos hacia el rival; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -202,9 +202,9 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Florida Gators gana**: 99.6 % de probabilidad, sin momio todavía. Conviene desde 1.01 (-10000). Monto: 1,000 MXN solo a 1.01 (-10000) o mejor.
 
 **Predicciones**
-- Marcador esperado: Long Island University Sharks 63.6, Florida Gators 85.2 (total 148.8)
+- Marcador esperado: Long Island University Sharks 63.5, Florida Gators 85.3 (total 148.8)
 - Ganador: Florida Gators, 99.6 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Florida Gators 99.6 %, marcador 63.5 a 85.2 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Florida Gators 99.6 %, marcador 63.5 a 85.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Long Island University Sharks: récord 2-12, racha L2, últimos 10: 2-8 (anota 68.8, recibe 84.9). Osciladores: forma -0.40, ataque -0.05, defensa +0.18, diferencia últimos 5 -22.9, bajando, RSI10 1.
@@ -250,22 +250,25 @@ _Lectura preliminar: se fija el día del partido._
 ### Seattle U Redhawks @ Illinois Fighting Illini
 2026-12-29, 18:00 h CDMX · State Farm Center
 
-- Pick 1: **Illinois Fighting Illini gana**: 98.1 % de probabilidad, sin momio todavía. Conviene desde 1.02 (-5000). Monto: 1,000 MXN solo a 1.02 (-5000) o mejor.
+- Pick 1: **Over 170.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 
 **Predicciones**
-- Marcador esperado: Seattle U Redhawks 69.0, Illinois Fighting Illini 84.0 (total 153.0)
-- Ganador: Illinois Fighting Illini, 98.1 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Illinois Fighting Illini 98.1 %, marcador 69.1 a 84.0 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Seattle U Redhawks 71.5, Illinois Fighting Illini 99.0 (total 170.5)
+- Ganador: Illinois Fighting Illini, 98.2 % (línea de la casa sin comisión)
+- Total: Over 170.5, 50.6 % (línea de la casa sin comisión)
+- Hándicap: Illinois Fighting Illini -27.5, 50.0 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: Illinois Fighting Illini 98.1 %, marcador 69.1 a 84.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Seattle U Redhawks: récord 11-3, racha W6, últimos 10: 9-1 (anota 82.0, recibe 59.2). Osciladores: forma +0.33, ataque +0.14, defensa -0.13, diferencia últimos 5 +16.4, subiendo, RSI10 99.
 - Illinois Fighting Illini: récord 11-1, racha W9, últimos 10: 9-1 (anota 104.7, recibe 75.8). Osciladores: forma +0.15, ataque +0.24, defensa +0.10, diferencia últimos 5 +11.1, estable, RSI10 98.
+- Mercado: la línea del ganador no se ha movido; total de 169.5 a 170.5.
 - Ángulos. A favor de Seattle U Redhawks: Pitagoras (record arriba de su diferencial) (1.9 pp); diferencia de descanso (0.5 pp); record en juegos cerrados (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.04 puntos); posesiones en sus juegos (+2.40 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos (+0.32 puntos).
 
-**Por qué Illinois Fighting Illini gana**
-- A favor: nuestro modelo por su cuenta le da 98.1 %.
-- En contra: la suma de ángulos va en contra (-3.1 pp).
+**Por qué Over 170.5**
+- A favor: la línea del total pasó de 169.5 a 170.5; los ángulos del total suman +3.02.
+- En contra: nuestro modelo por su cuenta le da 18.6 %; sus últimos 10 juegos promedian 160.8 en total; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -324,27 +327,27 @@ _Lectura preliminar: se fija el día del partido._
 ### NC State Wolfpack @ Miami Hurricanes
 2026-12-29, 19:00 h CDMX · Watsco Center
 
-- Pick 1: **Over 155.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Over 153.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
-- Marcador esperado: NC State Wolfpack 72.5, Miami Hurricanes 83.0 (total 155.5)
+- Marcador esperado: NC State Wolfpack 71.5, Miami Hurricanes 82.0 (total 153.5)
 - Ganador: Miami Hurricanes, 83.0 % (línea de la casa sin comisión)
-- Total: Over 155.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Miami Hurricanes -10.5, 50.0 % (línea de la casa sin comisión)
+- Total: Over 153.5, 50.0 % (línea de la casa sin comisión)
+- Hándicap: NC State Wolfpack +10.5, 50.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Miami Hurricanes 83.8 %, marcador 72.4 a 82.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - NC State Wolfpack: récord 10-4, racha W1, últimos 10: 6-4 (anota 81.5, recibe 70.2). Osciladores: forma -0.03, ataque -0.01, defensa -0.06, diferencia últimos 5 +5.2, estable, RSI10 83.
 - Miami Hurricanes: récord 11-3, racha W2, últimos 10: 8-2 (anota 95.5, recibe 67.6). Osciladores: forma +0.05, ataque +0.17, defensa -0.04, diferencia últimos 5 +19.8, estable, RSI10 94.
 - Entre ellos: Miami Hurricanes ganó 2 de 3.
-- Mercado: Miami Hurricanes pasó de 80.1 % a 81.8 % desde la apertura; total de 156.5 a 155.5; 97 % de los boletos al ganador van con Miami Hurricanes; 72 % de los boletos del total van al Over.
+- Mercado: Miami Hurricanes pasó de 80.1 % a 81.8 % desde la apertura; total de 156.5 a 153.5; 97 % de los boletos al ganador van con Miami Hurricanes; 71 % de los boletos del total van al Over.
 - Ángulos. A favor de Miami Hurricanes: racha en dosis (el mas caliente) (0.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); Pitagoras (record arriba de su diferencial) (0.3 pp).
 - Ángulos. A favor de NC State Wolfpack: diferencia de descanso (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (-0.67 puntos); tasa de triples de los dos (-0.47 puntos); choque de ritmos (+0.50 puntos).
 
-**Por qué Over 155.5**
-- A favor: nuestro modelo por su cuenta le da 51.7 %; sus últimos 10 juegos promedian 157.4 en total; los ángulos del total suman +2.16.
-- En contra: la línea del total pasó de 156.5 a 155.5; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
+**Por qué Over 153.5**
+- A favor: nuestro modelo por su cuenta le da 56.6 %; sus últimos 10 juegos promedian 157.4 en total; los ángulos del total suman +2.16.
+- En contra: la línea del total pasó de 156.5 a 153.5; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -379,23 +382,26 @@ _Lectura preliminar: se fija el día del partido._
 ### Pennsylvania Quakers @ Michigan State Spartans
 2026-12-29, 19:00 h CDMX · Breslin Center
 
-- Pick 1: **Michigan State Spartans gana**: 96.4 % de probabilidad, sin momio todavía. Conviene desde 1.04 (-2500). Monto: 1,000 MXN solo a 1.04 (-2500) o mejor.
+- Pick 1: **Michigan State Spartans -22.5**: 51.3 % de probabilidad, momio 1.86 (-116) en Draft Kings, EV -4.5 %. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
 
 **Predicciones**
-- Marcador esperado: Pennsylvania Quakers 67.2, Michigan State Spartans 81.4 (total 148.6)
-- Ganador: Michigan State Spartans, 96.4 % (nuestro modelo)
+- Marcador esperado: Pennsylvania Quakers 63.5, Michigan State Spartans 86.0 (total 149.5)
+- Ganador: Michigan State Spartans, 96.7 % (línea de la casa sin comisión)
+- Total: Under 149.5, 50.2 % (línea de la casa sin comisión)
+- Hándicap: Michigan State Spartans -22.5, 51.3 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Michigan State Spartans 96.4 %, marcador 67.2 a 81.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Pennsylvania Quakers: récord 10-4, racha W6, últimos 10: 9-1 (anota 82.0, recibe 68.6). Osciladores: forma +0.38, ataque +0.08, defensa -0.11, diferencia últimos 5 +15.8, subiendo, RSI10 93.
 - Michigan State Spartans: récord 12-1, racha W8, últimos 10: 9-1 (anota 80.6, recibe 65.6). Osciladores: forma +0.12, ataque +0.02, defensa -0.04, diferencia últimos 5 +7.0, estable, RSI10 92.
+- Mercado: la línea del ganador no se ha movido; total quieto en 149.5.
 - Ángulos. A favor de Michigan State Spartans: tras ganar por mucho (3.8 pp).
 - Ángulos. A favor de Pennsylvania Quakers: conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); record en juegos cerrados (0.3 pp); Pitagoras (record arriba de su diferencial) (0.1 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+1.03 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.02 puntos); posesiones en sus juegos (-0.03 puntos); tasa de triples de los dos (+0.07 puntos); choque de ritmos (+0.39 puntos).
 
-**Por qué Michigan State Spartans gana**
-- A favor: nuestro modelo por su cuenta le da 96.4 %; la suma de ángulos va a favor (+3.0 pp).
-- En contra: nada medido.
+**Por qué Michigan State Spartans -22.5**
+- A favor: la suma de ángulos va a favor (+3.0 pp).
+- En contra: nuestro modelo por su cuenta le da 27.9 %; al momio de hoy (1.86) el valor esperado es -4.5 %; es casi un volado: 51.3 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -409,7 +415,7 @@ _Lectura preliminar: se fija el día del partido._
 **Predicciones**
 - Marcador esperado: Alcorn State Braves 63.7, Vanderbilt Commodores 93.4 (total 157.1)
 - Ganador: Vanderbilt Commodores, 99.9 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Vanderbilt Commodores 99.9 %, marcador 63.7 a 93.3 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Vanderbilt Commodores 99.9 %, marcador 63.7 a 93.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Alcorn State Braves: récord 0-13, racha L13, últimos 10: 0-10 (anota 59.6, recibe 98.4). Osciladores: forma -0.30, ataque -0.11, defensa +0.24, diferencia últimos 5 -21.1, bajando, RSI10 0.
@@ -454,25 +460,25 @@ _Lectura preliminar: se fija el día del partido._
 ### San Diego State Aztecs @ UCLA Bruins
 2026-12-29, 21:00 h CDMX · Pauley Pavilion
 
-- Pick 1: **Over 148.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **UCLA Bruins -9.5**: 51.9 % de probabilidad, momio 1.84 (-119) en Draft Kings, EV -4.4 %. Conviene desde 1.93 (-108). Monto: 1,000 MXN solo a 1.93 (-108) o mejor.
 
 **Predicciones**
-- Marcador esperado: San Diego State Aztecs 69.5, UCLA Bruins 79.0 (total 148.5)
+- Marcador esperado: San Diego State Aztecs 69.0, UCLA Bruins 78.5 (total 147.5)
 - Ganador: UCLA Bruins, 79.7 % (línea de la casa sin comisión)
-- Total: Over 148.5, 50.2 % (línea de la casa sin comisión)
-- Hándicap: San Diego State Aztecs +9.5, 50.4 % (línea de la casa sin comisión)
+- Total: Over 147.5, 50.6 % (línea de la casa sin comisión)
+- Hándicap: UCLA Bruins -9.5, 51.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: UCLA Bruins 84.5 %, marcador 70.6 a 77.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - San Diego State Aztecs: récord 10-2, racha W4, últimos 10: 8-2 (anota 80.0, recibe 65.7). Osciladores: forma +0.15, ataque +0.03, defensa -0.08, diferencia últimos 5 +7.8, estable, RSI10 91.
 - UCLA Bruins: récord 12-1, racha W6, últimos 10: 9-1 (anota 87.4, recibe 66.1). Osciladores: forma +0.23, ataque +0.11, defensa -0.06, diferencia últimos 5 +17.5, subiendo, RSI10 94.
-- Mercado: UCLA Bruins pasó de 78.0 % a 78.6 % desde la apertura; total quieto en 148.5; 95 % de los boletos al ganador van con UCLA Bruins; 95 % de los boletos del total van al Over.
+- Mercado: UCLA Bruins pasó de 78.0 % a 78.6 % desde la apertura; total de 148.5 a 147.5; 95 % de los boletos al ganador van con UCLA Bruins; 94 % de los boletos del total van al Over.
 - Ángulos. A favor de San Diego State Aztecs: Pitagoras (record arriba de su diferencial) (0.5 pp).
 - Ángulos. A favor de UCLA Bruins: racha en dosis (el mas caliente) (0.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (-0.02 puntos); posesiones en sus juegos (+0.69 puntos); tasa de triples de los dos (-0.02 puntos); choque de ritmos (+0.23 puntos).
 
-**Por qué Over 148.5**
-- A favor: nuestro modelo por su cuenta le da 53.3 %; sus últimos 10 juegos promedian 149.6 en total; los ángulos del total suman +2.70.
-- En contra: al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
+**Por qué UCLA Bruins -9.5**
+- A favor: últimos 10: 9 ganados contra 8 del rival; la línea se movió 0.6 puntos hacia este lado.
+- En contra: nuestro modelo por su cuenta le da 42.2 %; al momio de hoy (1.84) el valor esperado es -4.4 %; es casi un volado: 51.9 %.
 
 _Lectura preliminar: se fija el día del partido._

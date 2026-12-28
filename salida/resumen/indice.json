@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-28T15:00:17",
- "escrito": "2026-12-28T15:02:58Z",
+ "generado": "2026-12-28T20:20:48",
+ "escrito": "2026-12-28T20:23:34Z",
  "fechas": [
   "2026-12-28",
   "2026-12-29"
@@ -107,27 +107,51 @@
     "fija": false
    },
    {
-    "liga": "premier",
-    "id": "401879186",
+    "liga": "nhl",
+    "id": "401893019",
     "fecha": "2026-12-29",
-    "hora": "13:30",
-    "home": "Tottenham Hotspur",
-    "away": "Brighton & Hove Albion",
-    "n": 1,
+    "hora": "18:00",
+    "home": "Montreal Canadiens",
+    "away": "Columbus Blue Jackets",
+    "n": 2,
     "nivel": "modelo",
-    "mercado": "Total 2.5",
+    "mercado": "Total 5.5",
     "lado": "over",
-    "pick": "Over 2.5",
-    "p": 0.5217,
+    "pick": "Over 5.5",
+    "p": 0.5325,
     "fuente": "casa",
-    "decimal": 1.833,
-    "cuota": -120,
-    "casa": "DraftKings",
-    "ev": -0.0437,
-    "cuota_min": 1.92,
-    "cuota_min_americana": -109,
+    "decimal": 1.8,
+    "cuota": -125,
+    "casa": "Draft Kings",
+    "ev": -0.0415,
+    "cuota_min": 1.88,
+    "cuota_min_americana": -114,
     "monto_mxn": 1000,
-    "stake": "1,000 MXN solo a 1.92 (-109) o mejor",
+    "stake": "1,000 MXN solo a 1.88 (-114) o mejor",
+    "fija": false
+   },
+   {
+    "liga": "nhl",
+    "id": "401893022",
+    "fecha": "2026-12-29",
+    "hora": "18:00",
+    "home": "New York Rangers",
+    "away": "Detroit Red Wings",
+    "n": 2,
+    "nivel": "modelo",
+    "mercado": "Total 5.5",
+    "lado": "over",
+    "pick": "Over 5.5",
+    "p": 0.5325,
+    "fuente": "casa",
+    "decimal": 1.8,
+    "cuota": -125,
+    "casa": "Draft Kings",
+    "ev": -0.0415,
+    "cuota_min": 1.88,
+    "cuota_min_americana": -114,
+    "monto_mxn": 1000,
+    "stake": "1,000 MXN solo a 1.88 (-114) o mejor",
     "fija": false
    }
   ]
@@ -142,7 +166,7 @@
   "del": {
    "partidos": 5,
    "con_modelo": 5,
-   "kb": 115,
+   "kb": 114,
    "archivo": "del.json"
   },
   "lidom": {
@@ -152,33 +176,39 @@
    "archivo": "lidom.json"
   },
   "liiga": {
-   "partidos": 9,
-   "con_modelo": 9,
-   "kb": 200,
+   "partidos": 4,
+   "con_modelo": 4,
+   "kb": 93,
    "archivo": "liiga.json"
   },
   "lmp": {
    "partidos": 12,
    "con_modelo": 12,
-   "kb": 478,
+   "kb": 490,
    "archivo": "lmp.json"
+  },
+  "lvbp": {
+   "partidos": 1,
+   "con_modelo": 1,
+   "kb": 40,
+   "archivo": "lvbp.json"
   },
   "nba": {
    "partidos": 13,
    "con_modelo": 13,
-   "kb": 515,
+   "kb": 511,
    "archivo": "nba.json"
   },
   "ncaafb": {
-   "partidos": 5,
-   "con_modelo": 5,
-   "kb": 150,
+   "partidos": 4,
+   "con_modelo": 4,
+   "kb": 118,
    "archivo": "ncaafb.json"
   },
   "ncaamb": {
    "partidos": 18,
    "con_modelo": 18,
-   "kb": 658,
+   "kb": 667,
    "archivo": "ncaamb.json",
    "por_dia": {
     "2026-12-28": {
@@ -189,7 +219,7 @@
     "2026-12-29": {
      "archivo": "ncaamb_2026-12-29.json",
      "partidos": 13,
-     "kb": 459
+     "kb": 469
     }
    }
   },
@@ -200,20 +230,20 @@
    "archivo": "nfl.json"
   },
   "nhl": {
-   "partidos": 18,
-   "con_modelo": 18,
-   "kb": 684,
+   "partidos": 17,
+   "con_modelo": 17,
+   "kb": 669,
    "archivo": "nhl.json",
    "por_dia": {
     "2026-12-28": {
      "archivo": "nhl_2026-12-28.json",
-     "partidos": 7,
-     "kb": 272
+     "partidos": 6,
+     "kb": 235
     },
     "2026-12-29": {
      "archivo": "nhl_2026-12-29.json",
      "partidos": 11,
-     "kb": 413
+     "kb": 435
     }
    }
   },
@@ -224,9 +254,9 @@
    "archivo": "premier.json"
   },
   "shl": {
-   "partidos": 6,
-   "con_modelo": 6,
-   "kb": 144,
+   "partidos": 4,
+   "con_modelo": 4,
+   "kb": 95,
    "archivo": "shl.json"
   },
   "abl": {
@@ -276,12 +306,6 @@
    "con_modelo": 0,
    "kb": 0,
    "archivo": "ligue1.json"
-  },
-  "lvbp": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "lvbp.json"
   },
   "mlb": {
    "partidos": 0,
