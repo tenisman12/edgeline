@@ -9,9 +9,10 @@ para otras IA pedia 0.5 en NHL, la skill 0.35 y el repo 0). Dos personas que pre
 
 Reglas:
   1. Una sola probabilidad por mercado: la `publicada` de proximos.json; si hay precio de la casa en hockey +-1.5, la de la casa.
-     En LMP el total sale del modelo bayesiano de picks_selectos.json. Aqui no se recalcula ninguna probabilidad.
+     En LMP el total sale del modelo bayesiano de picks_selectos.json. Si la capa de angulos activa mueve el mercado (total de
+     NFL: noche, lunes, viento), vale la p de decidir_v2 con esa capa. Aqui no se recalcula ninguna probabilidad.
   2. Los picks nunca se contradicen: el handicap solo entra del lado del ganador previsto, y el segundo pick es del otro grupo.
-  3. Pick 1 = la opcion mas probable (p >= 50 %) que pague 1.50 o mas. Pick 2 = el otro grupo (margen o total) si llega a 52 %.
+  3. Pick 1 = la opcion mas probable (p >= 50 %) que pague 1.50 o mas. Pick 2 = el otro grupo (margen o total) si llega a 52 % (NFL: 50 %).
      Un SELECTO va primero; luego un pick oficial con p >= 50 %. Un perro con EV va como consideracion, nunca como pick.
   4. La lectura se FIJA una vez el dia del partido y ya no cambia (utilidades/lectura_unica.py). Antes dice "preliminar".
 Solo stdlib.
@@ -23,6 +24,7 @@ CUOTA_META = 1.75        # piso de los mejores del dia (27-dic-2026)
 P_SIN_MOMIO = 0.75       # sin momio todavia: por arriba de esto la casa va a pagar muy poco
 P_CLARO = 0.55           # ganador directo: solo cuando es claro
 P_SEGUNDO = 0.52
+P_SEGUNDO_LIGA = {"nfl": 0.50}   # NFL lleva siempre dos (28-dic-2026, Alejandro: "al menos unas 2 apuestas")
 MONTO_MXN = 1000         # fijo por pick (28-dic-2026, Alejandro eligio "1,000 MXN fijos")
 MAX_DIA = 3              # tope de 3,000 MXN al dia
 PUNTOS = ("nfl", "ncaafb", "nba", "ncaamb")
@@ -66,7 +68,13 @@ def nombre_lado(rec, mercado, lado):
 
 
 # ------------------------------------------------------------------ predicciones: una probabilidad por mercado
-def predicciones(rec, selecto=None):
+def con_capa(dec, mercado):
+    """El lado que queda arriba de 50 % con la capa de angulos activa (nucleo/capa_angulos.py), o None si no mueve ese mercado."""
+    v = ((dec or {}).get("decision_v2") or {}).get("total" if mercado.startswith("Total") else "ganador") or {}
+    return next((l for l in v.get("lados") or [] if l.get("mercado") == mercado and l.get("angulos_pp") and (l.get("p_final") or 0) >= 0.5), None)
+
+
+def predicciones(rec, selecto=None, dec=None):
     out = []
     pub = rec.get("publicada")
     for x in pub if isinstance(pub, list) else []:
@@ -79,6 +87,9 @@ def predicciones(rec, selecto=None):
                 mk = "Spread %+g" % -float(mk.split()[-1])
         if mk.startswith("Total") and selecto and selecto.get("pick"):
             continue
+        cap = con_capa(dec, mk)
+        if cap:
+            p, f, lado = cap["p_final"], "casa y angulos", cap["lado"]
         pm = x.get("p_modelo")
         if pm is not None and lado != x["lado"]:
             pm = 1 - pm
@@ -153,7 +164,7 @@ def elegir(rec, preds, selecto=None, oficiales=()):
                 -round(o["p"], 2), 0 if (o["p_modelo"] or 0) >= 0.5 else 1, -o["p"])       # a igual p, donde el modelo tambien esta de ese lado
     uno = min(ops, key=orden)
     picks = [_pick(uno, nivel.get(id(uno), "modelo"), 1)]
-    otros = [o for o in ops if _grupo(o) != _grupo(uno) and _vale(o) < 2 and o["p"] >= P_SEGUNDO]
+    otros = [o for o in ops if _grupo(o) != _grupo(uno) and _vale(o) < 2 and o["p"] >= P_SEGUNDO_LIGA.get(rec["liga"], P_SEGUNDO)]
     if otros:
         dos = min(otros, key=orden)
         picks.append(_pick(dos, nivel.get(id(dos), "modelo"), 2))
@@ -224,8 +235,12 @@ def marcador(rec, preds, selecto=None):
 
 
 # ------------------------------------------------------------------ texto
-FUENTE = {"casa": "línea de la casa sin comisión", "modelo": "nuestro modelo", "recalibrado": "nuestro modelo recalibrado",
+FUENTE = {"casa": "línea de la casa sin comisión", "casa y angulos": "línea de la casa sin comisión más los ángulos medidos", "modelo": "nuestro modelo", "recalibrado": "nuestro modelo recalibrado",
           "tasa": "promedio histórico de la liga", "modelo LMP": "modelo bayesiano de LMP"}
+
+
+NOMBRE_CAPA = {"NOCHE": "juego de noche", "LUNES": "lunes", "VIENTO_10_20": "viento de 10 a 20 mph", "SPREAD_LE3": "línea de 3 o menos",
+               "DESCANSO10": "descanso de 10 días o más"}
 
 
 def _forma(rec, lado):
@@ -293,6 +308,12 @@ def _angulos(rec, dec):
     for eq, xs in sorted(por.items(), key=lambda kv: str(kv[0])):
         if eq:
             out.append("A favor de %s: %s." % (eq, "; ".join("%s (%.1f pp)" % (n, v) for v, n in sorted(xs, reverse=True))))
+    v = ((dec.get("decision_v2") or {}).get("total") or {})
+    cap = con_capa(dec, v.get("mercado") or "")
+    if cap:
+        out.append("Del total, ya sumados a su probabilidad: %s; juntos dan %+.1f puntos al %s." % (
+            ", ".join(NOMBRE_CAPA.get(a["codigo"], a["descripcion"]) for a in cap["angulos_capa"] if a["codigo"] != "BASE") or "nivel de la liga",
+            cap["angulos_pp"], cap["lado"].capitalize()))
     ts = [x for x in dec.get("angulos_total") or [] if abs(x.get("moveria") or 0) >= 0.005]
     if ts:
         out.append("Del total: %s." % "; ".join("%s (%+.2f %s)" % (x["nombre"], x["moveria"], x.get("unidad") or "") for x in ts))
@@ -350,6 +371,12 @@ def _razones(rec, dec, k, marc):
             if abs(pr - linea) >= 0.05:
                 pone((pr > linea) == (k["lado"] == "over"), "sus últimos 10 juegos promedian %.1f en total" % pr)
         mv = sum(x.get("moveria") or 0 for x in dec.get("angulos_total") or [])
+        cap = con_capa(dec, k["mercado"])
+        if cap:
+            pone(cap["angulos_pp"] > 0, "los ángulos medidos le dan %+.1f puntos" % cap["angulos_pp"])
+        t = (rec.get("movimiento") or {}).get("total") or {}
+        if t.get("cambio"):
+            pone((t["cambio"] > 0) == (k["lado"] == "over"), "la línea del total pasó de %g a %g" % (t["abre"], t["actual"]))
         if abs(mv) >= 0.1:
             pone((mv > 0) == (k["lado"] == "over"), "los ángulos del total suman %+.2f" % mv)
     if k["ev"] is not None and k["ev"] < 0:
@@ -410,7 +437,7 @@ def texto(rec, dec, preds, picks, marc, considera, selecto=None):
 
 
 def leer(rec, dec, selecto=None, oficiales=()):
-    preds = predicciones(rec, selecto)
+    preds = predicciones(rec, selecto, dec)
     picks, considera = elegir(rec, preds, selecto, oficiales)
     marc = marcador(rec, preds, selecto)
     return {"liga": rec["liga"], "id": str(rec["id"]), "fecha": rec["fecha"], "hora": (rec.get("hora") or "")[:5], "home": _nom(rec, "home"),
