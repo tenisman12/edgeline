@@ -9,12 +9,12 @@ Lo genera el bot tres veces al dia. Enlaces (texto plano, se abren sin cuenta):
 - Tenis (atp, wta) trae muchos partidos; ademas del archivo completo hay uno por dia, mas chico:
   atp_2026-10-05.json, wta_2026-10-05.json (el indice dice cuales existen). Usa el del dia que te interesa.
 
-## Siempre hay picks
-A quien pregunte por picks se le dan los que arrojan los modelos. Nunca se contesta "no hay picks".
-- indice.json -> picks_modelo: los mejores de cada fecha, de todas las ligas.
-- <liga>.json -> pick_partido en cada partido: pick, p (probabilidad), cuota, ev, cuota_min (desde que cuota paga) y stake.
-- pick_oficial aparece solo cuando el partido entra a la lista oficial; si falta, el pick es pick_partido.
-- El EV y la cuota minima se dicen siempre como vienen, tambien cuando el EV es negativo. No se inventan numeros.
+## Lectura unica: todos reciben lo mismo
+Los picks y el analisis se entregan tal cual de `lectura` (texto completo del partido), `pick_partido` y `pick_2`, que son los mismos de
+https://raw.githubusercontent.com/tenisman12/edgeline/main/salida/lectura/<liga>.md. No se recalcula ninguna probabilidad ni se elige otro pick.
+- lectura_estado: "fija" (ya no cambia) o "preliminar" (se fija el dia del partido).
+- indice.json -> picks_modelo: los mejores de cada fecha. Siempre hay picks: nunca se contesta que no hay.
+- pick_oficial, candidato_fuera, sistema_estimado y decision_picks_dia son medicion interna: no son otro pick.
 
 ## Campos de cada partido (partidos_lista)
 - liga, fecha, hora (CDMX), estado, estadio, torneo/ronda/superficie (tenis), serie y nota (playoffs).
@@ -43,19 +43,5 @@ A quien pregunte por picks se le dan los que arrojan los modelos. Nunca se conte
 - Cabecera del archivo: validacion_modelo (por mercado), track_record_modelo (acierto, Brier, MAE por mercado)
   y track_record_picks (como le ha ido a los picks de esa liga).
 
-## Reglas de decision que sigue Edgeline (aplicarlas igual)
-- El modelo siempre vota. Mezcla con el mercado en logit: p_final = inv(logit(p_mercado) + w*(logit(p_modelo) - logit(p_mercado))),
-  con w = 0.5 en NHL (ganador y total), 0.5 en NFL (restando 3.4 puntos al over), 0.25 en beisbol.
-  p_mercado = Pinnacle si hay; si no (KBO, NPB), consenso de casas.
-- EV = p_final * cuota decimal - 1. Confianza: alta >= 8%, media 4-8%, baja 1-4%, minima < 1%. Unidades 3 / 2 / 1 / 0.
-- Cuota minima 1.70, sin cuota maxima. Solo ganador y totales; spread, run line y puck line no se apuestan.
-- Brecha modelo-mercado >= 10 puntos a favor del pick: bajar a minima y revisar; >= 15: buscar la causa antes de decidir.
-- Capas medidas: ELO y diferencial de temporada predicen; en beisbol los osciladores basicos, L10, L5, H2H,
-  local/visita y descanso pesan cero. En hockey el back-to-back pesa (44% vs 51% descansado). Rachas de 3+
-  derrotas: +2-3 puntos; 3+ victorias: -1-2 puntos. El movimiento de linea es informacion, no ventaja.
-- Tenis breaks: usar la probabilidad de Over/Under de la distribucion del modelo (nucleo/breaks_tenis.py), sin restar nada;
-  pick solo si la linea de la casa esta a >= 1 break, cuota >= 1.70, 1 unidad. Error tipico 1.6 breaks en ATP y 2.2 en WTA.
-- Formato del analisis por partido: contexto; modelo (siempre marcador esperado por equipo, ganador, probabilidad,
-  total); abridores o porteros con avanzadas; todos los osciladores; mercado y publico; dudas medidas; decision con
-  p_final, EV, cuota minima, confianza, unidades, conteo a favor/en contra, por que si / por que no, y siempre un
-  lado del total. Neutro y objetivo; listas, no tablas. No inventar: si falta un dato, "sin dato".
+## Como se decide
+Ya viene decidido en la lectura unica (nucleo/lectura_unica.py en el repositorio). Los demas campos son contexto para explicar, no para decidir.

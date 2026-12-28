@@ -1,45 +1,73 @@
 {
  "fuente": "semillas/lmp_cuotas_2026.csv",
- "filas": 227,
- "calificadas": 215,
- "juegos": 83,
+ "filas": 257,
+ "filas_sin_momio": [
+  {
+   "linea_csv": 235,
+   "momio": "",
+   "fecha_cdmx": "2026-11-07",
+   "local": "Charros de Jalisco",
+   "visita": "Yaquis de Obregon",
+   "fuente": "usuario",
+   "captura": "2026-11-07 17:24",
+   "mercado_tipo": "Total",
+   "equipo_total": "",
+   "lado": "O",
+   "linea": "9.5"
+  },
+  {
+   "linea_csv": 236,
+   "momio": "",
+   "fecha_cdmx": "2026-11-07",
+   "local": "Charros de Jalisco",
+   "visita": "Yaquis de Obregon",
+   "fuente": "usuario",
+   "captura": "2026-11-07 17:27",
+   "mercado_tipo": "Total",
+   "equipo_total": "",
+   "lado": "O",
+   "linea": "8.5"
+  }
+ ],
+ "calificadas": 232,
+ "juegos": 89,
  "supuesto": "un solo lado publicado: p = implicita / 1.0225 (vig total 4.5 %)",
  "ml_lado_publicado": {
-  "n": 75,
-  "gano": 41,
-  "acierto_pct": 54.7,
-  "implicita_pct": 56.4,
-  "z": -0.31,
-  "unidades": -3.85,
-  "roi_pct": -5.1
+  "n": 83,
+  "gano": 45,
+  "acierto_pct": 54.2,
+  "implicita_pct": 55.8,
+  "z": -0.3,
+  "unidades": -4.63,
+  "roi_pct": -5.6
  },
  "ml_favoritos": {
-  "n": 57,
-  "gano": 32,
-  "acierto_pct": 56.1,
-  "implicita_pct": 59.8,
-  "z": -0.56,
-  "unidades": -4.54,
-  "roi_pct": -8.0
+  "n": 61,
+  "gano": 34,
+  "acierto_pct": 55.7,
+  "implicita_pct": 59.7,
+  "z": -0.63,
+  "unidades": -5.49,
+  "roi_pct": -9.0
  },
  "ml_perros": {
-  "n": 16,
-  "gano": 8,
+  "n": 20,
+  "gano": 10,
   "acierto_pct": 50.0,
-  "implicita_pct": 45.4,
-  "z": 0.37,
-  "unidades": 0.86,
-  "roi_pct": 5.4
+  "implicita_pct": 44.7,
+  "z": 0.48,
+  "unidades": 1.03,
+  "roi_pct": 5.2
  },
  "ml_por_banda": {
   "-200 o menos": {
-   "n": 12,
-   "gano": 4,
-   "acierto_pct": 33.3,
-   "implicita_pct": 66.2,
-   "z": -2.41,
-   "unidades": -6.17,
-   "roi_pct": -51.4
+   "n": 13,
+   "gano": 5,
+   "acierto_pct": 38.5,
+   "implicita_pct": 66.1,
+   "z": -2.11,
+   "unidades": -5.77,
+   "roi_pct": -44.4
   },
   "-160 a -199": {
    "n": 17,
@@ -51,13 +79,13 @@
    "roi_pct": 11.7
   },
   "-130 a -159": {
-   "n": 22,
-   "gano": 12,
-   "acierto_pct": 54.5,
-   "implicita_pct": 57.3,
-   "z": -0.26,
-   "unidades": -1.68,
-   "roi_pct": -7.6
+   "n": 25,
+   "gano": 13,
+   "acierto_pct": 52.0,
+   "implicita_pct": 57.1,
+   "z": -0.52,
+   "unidades": -3.03,
+   "roi_pct": -12.1
   },
   "-101 a -129": {
    "n": 14,
@@ -69,50 +97,50 @@
    "roi_pct": 6.4
   },
   "+100 o mas": {
-   "n": 10,
-   "gano": 5,
+   "n": 14,
+   "gano": 7,
    "acierto_pct": 50.0,
-   "implicita_pct": 43.4,
-   "z": 0.42,
-   "unidades": 1.12,
-   "roi_pct": 11.2
+   "implicita_pct": 42.9,
+   "z": 0.54,
+   "unidades": 1.29,
+   "roi_pct": 9.2
   }
  },
  "ml_favorito_local": {
-  "n": 31,
-  "gano": 18,
-  "acierto_pct": 58.1,
-  "implicita_pct": 59.5,
-  "z": -0.16,
-  "unidades": -1.76,
-  "roi_pct": -5.7
+  "n": 33,
+  "gano": 19,
+  "acierto_pct": 57.6,
+  "implicita_pct": 59.2,
+  "z": -0.2,
+  "unidades": -2.11,
+  "roi_pct": -6.4
  },
  "ml_favorito_visita": {
-  "n": 26,
-  "gano": 14,
-  "acierto_pct": 53.8,
-  "implicita_pct": 60.1,
-  "z": -0.66,
-  "unidades": -2.78,
-  "roi_pct": -10.7
+  "n": 28,
+  "gano": 15,
+  "acierto_pct": 53.6,
+  "implicita_pct": 60.2,
+  "z": -0.72,
+  "unidades": -3.38,
+  "roi_pct": -12.1
  },
  "total_over": {
-  "n": 36,
-  "gano": 13,
-  "acierto_pct": 36.1,
-  "implicita_pct": 55.3,
-  "z": -2.34,
-  "unidades": -13.28,
-  "roi_pct": -36.9
+  "n": 40,
+  "gano": 15,
+  "acierto_pct": 37.5,
+  "implicita_pct": 54.9,
+  "z": -2.23,
+  "unidades": -13.65,
+  "roi_pct": -34.1
  },
  "total_under": {
-  "n": 40,
-  "gano": 17,
-  "acierto_pct": 42.5,
-  "implicita_pct": 55.2,
-  "z": -1.63,
-  "unidades": -9.94,
-  "roi_pct": -24.9
+  "n": 45,
+  "gano": 19,
+  "acierto_pct": 42.2,
+  "implicita_pct": 54.7,
+  "z": -1.69,
+  "unidades": -11.25,
+  "roi_pct": -25.0
  },
  "total_por_linea": {
   "5.5": {
@@ -198,47 +226,63 @@
    }
   },
   "9.5": {
-   "n": 25,
-   "over_real_pct": 52.0,
+   "n": 27,
+   "over_real_pct": 55.6,
    "over": {
-    "n": 10,
-    "gano": 3,
-    "acierto_pct": 30.0,
+    "n": 11,
+    "gano": 4,
+    "acierto_pct": 36.4,
     "implicita_pct": 52.9,
-    "z": -1.45,
-    "unidades": -4.56,
-    "roi_pct": -45.6
+    "z": -1.1,
+    "unidades": -3.81,
+    "roi_pct": -34.6
    },
    "under": {
-    "n": 15,
+    "n": 16,
     "gano": 5,
-    "acierto_pct": 33.3,
-    "implicita_pct": 56.0,
-    "z": -1.78,
-    "unidades": -6.18,
-    "roi_pct": -41.2
+    "acierto_pct": 31.2,
+    "implicita_pct": 55.4,
+    "z": -1.96,
+    "unidades": -7.18,
+    "roi_pct": -44.9
+   }
+  },
+  "10": {
+   "n": 1,
+   "over_real_pct": 100.0,
+   "over": {
+    "n": 0
+   },
+   "under": {
+    "n": 1,
+    "gano": 0,
+    "acierto_pct": 0.0,
+    "implicita_pct": 52.7,
+    "z": -1.06,
+    "unidades": -1,
+    "roi_pct": -100.0
    }
   },
   "10.5": {
-   "n": 10,
-   "over_real_pct": 60.0,
+   "n": 16,
+   "over_real_pct": 50.0,
    "over": {
-    "n": 3,
-    "gano": 3,
-    "acierto_pct": 100.0,
-    "implicita_pct": 58.0,
-    "z": 1.49,
-    "unidades": 2.13,
-    "roi_pct": 70.9
+    "n": 6,
+    "gano": 4,
+    "acierto_pct": 66.7,
+    "implicita_pct": 53.9,
+    "z": 0.63,
+    "unidades": 1.0,
+    "roi_pct": 16.6
    },
    "under": {
-    "n": 7,
-    "gano": 4,
-    "acierto_pct": 57.1,
-    "implicita_pct": 57.5,
-    "z": -0.02,
-    "unidades": -0.11,
-    "roi_pct": -1.5
+    "n": 10,
+    "gano": 6,
+    "acierto_pct": 60.0,
+    "implicita_pct": 55.4,
+    "z": 0.3,
+    "unidades": 0.58,
+    "roi_pct": 5.8
    }
   },
   "11.5": {
@@ -358,42 +402,42 @@
    "carreras_por_juego": 6.0
   },
   "2026-27": {
-   "juegos": 62,
+   "juegos": 66,
    "ml_favoritos": {
-    "n": 44,
-    "gano": 23,
-    "acierto_pct": 52.3,
-    "implicita_pct": 60.0,
-    "z": -1.06,
-    "unidades": -6.64,
-    "roi_pct": -15.1
+    "n": 48,
+    "gano": 25,
+    "acierto_pct": 52.1,
+    "implicita_pct": 59.9,
+    "z": -1.11,
+    "unidades": -7.59,
+    "roi_pct": -15.8
    },
    "ml_perros": {
-    "n": 13,
-    "gano": 8,
-    "acierto_pct": 61.5,
-    "implicita_pct": 45.0,
-    "z": 1.2,
-    "unidades": 3.86,
-    "roi_pct": 29.7
+    "n": 17,
+    "gano": 10,
+    "acierto_pct": 58.8,
+    "implicita_pct": 44.3,
+    "z": 1.21,
+    "unidades": 4.03,
+    "roi_pct": 23.7
    },
    "total_over": {
-    "n": 23,
-    "gano": 10,
-    "acierto_pct": 43.5,
-    "implicita_pct": 55.0,
-    "z": -1.13,
-    "unidades": -5.71,
-    "roi_pct": -24.8
+    "n": 27,
+    "gano": 12,
+    "acierto_pct": 44.4,
+    "implicita_pct": 54.4,
+    "z": -1.05,
+    "unidades": -6.09,
+    "roi_pct": -22.6
    },
    "total_under": {
-    "n": 29,
-    "gano": 12,
-    "acierto_pct": 41.4,
-    "implicita_pct": 54.7,
-    "z": -1.45,
-    "unidades": -7.91,
-    "roi_pct": -27.3
+    "n": 34,
+    "gano": 14,
+    "acierto_pct": 41.2,
+    "implicita_pct": 54.0,
+    "z": -1.51,
+    "unidades": -9.22,
+    "roi_pct": -27.1
    },
    "tt_over": {
     "n": 15,
@@ -413,37 +457,37 @@
     "unidades": -8.07,
     "roi_pct": -26.0
    },
-   "carreras_por_juego": 9.56
+   "carreras_por_juego": 9.48
   }
  },
  "modelo_vs_mercado_ml": {
-  "n": 29,
-  "brier_modelo": 0.2625,
-  "brier_mercado": 0.2692,
-  "acierto_modelo_pct": 48.3,
-  "acierto_mercado_pct": 51.7,
+  "n": 33,
+  "brier_modelo": 0.2622,
+  "brier_mercado": 0.2651,
+  "acierto_modelo_pct": 48.5,
+  "acierto_mercado_pct": 51.5,
   "desacuerdos": 3,
   "desacuerdos_gana_modelo": 1,
-  "brecha_media_pp": 5.7
+  "brecha_media_pp": 5.8
  },
  "sombra_modelo_ev4": {
-  "n": 4,
+  "n": 5,
   "gano": 1,
-  "acierto_pct": 25.0,
-  "implicita_pct": 58.5,
-  "z": -1.37,
-  "unidades": -1.65,
-  "roi_pct": -41.2
+  "acierto_pct": 20.0,
+  "implicita_pct": 56.1,
+  "z": -1.64,
+  "unidades": -2.65,
+  "roi_pct": -53.0
  },
  "total_modelo_vs_linea": {
-  "n": 27,
+  "n": 31,
   "media_modelo": 8.57,
-  "media_linea": 9.02,
-  "media_real": 9.52,
-  "mae_modelo": 2.79,
-  "mae_linea": 2.83,
-  "lado_modelo_acierto_pct": 51.9,
-  "n_lado": 27
+  "media_linea": 9.19,
+  "media_real": 9.35,
+  "mae_modelo": 2.83,
+  "mae_linea": 2.84,
+  "lado_modelo_acierto_pct": 51.6,
+  "n_lado": 31
  },
  "novibet_movimiento": [
   {
