@@ -153,8 +153,8 @@ def _lados(ev, mk, punto=None):
     return out
 
 
-def _precio(cotiz, lados):
-    """cotiz: {casa: {lado: (cuota, pt)}} -> por lado: p_sharp, mejor cuota, casa, n_casas, fuente."""
+def _precio(cotiz, lados, justa=mercado.sin_vig):
+    """cotiz: {casa: {lado: (cuota, pt)}} -> por lado: p_sharp, mejor cuota, casa, n_casas, fuente. justa: como se quita la comision."""
     if not cotiz:
         return {}
     # mercado comparable: mismas salidas que el modelo. En NHL/MLB varias casas europeas cotizan h2h a 3 vias
@@ -166,11 +166,11 @@ def _precio(cotiz, lados):
         return {}
     ref = next((c for c in SHARP if c in casas_ok), None)
     if ref:
-        probs = mercado.sin_vig([mercado.prob_implicita(casas_ok[ref][l][0]) for l in lados]); fuente = "pinnacle"
+        probs = justa([mercado.prob_implicita(casas_ok[ref][l][0]) for l in lados]); fuente = "pinnacle"
     else:
         porlado = []
         for c, d in casas_ok.items():
-            porlado.append(mercado.sin_vig([mercado.prob_implicita(d[l][0]) for l in lados]))
+            porlado.append(justa([mercado.prob_implicita(d[l][0]) for l in lados]))
         probs = [statistics.median(x[i] for x in porlado) for i in range(len(lados))]
         s = sum(probs); probs = [p / s for p in probs]; fuente = "consenso"
     res = {}
@@ -207,7 +207,8 @@ def precios(eventos, liga, fecha_utc, home, away, tres_vias=False, total=None, s
     if spread_home == "no":
         spread_home = None
     out = {}
-    g = _precio(_lados(ev, "h2h"), ["home", "away"] + (["draw"] if tres_vias else []))
+    g = _precio(_lados(ev, "h2h"), ["home", "away"] + (["draw"] if tres_vias else []),
+                lambda ps: mercado.sin_vig_ganador(ps, liga))
     if g:
         out["Ganador"] = g
     if total is not None:

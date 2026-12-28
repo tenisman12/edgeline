@@ -1300,7 +1300,7 @@ def _mercados(g, m, umbral):
         lados = [("home", q["ml_home"], m["p_home"]), ("away", q["ml_away"], m["p_away"])]
         if m.get("p_draw") is not None and q.get("ml_draw") is not None:
             lados.append(("draw", q["ml_draw"], m["p_draw"]))
-        fair = mercado.sin_vig([mercado.prob_implicita(cu) for _, cu, _ in lados])
+        fair = mercado.sin_vig_ganador([mercado.prob_implicita(cu) for _, cu, _ in lados], liga)
         for (lado, cu, p), pf in zip(lados, fair):
             out.append(_fila("Ganador", lado, cu, p, pf, umbral, liga))
     if m.get("linea_es_mercado") and m.get("p_over") is not None and \

@@ -17,6 +17,7 @@ Uso:
   mercado.value_bets(predicciones, cuotas) # marca los value bets del dia
 """
 import math
+import os
 
 
 # ---------------- conversiones ----------------
@@ -41,6 +42,34 @@ def sin_vig(probs):
     if not s:
         return probs
     return [(p / s if p else None) for p in probs]
+
+# Ganador: en estas ligas la comision se quita con Shin (1993), que le resta mas al no favorito. Medido el 28-dic-2026 contra
+# la proporcional (utilidades/minar_literatura.py): NCAAMB z 5.53, NCAAF z 3.21, futbol 1X2 z 2.75, las dos mitades a favor.
+# NBA, NFL, NHL y MLB quedan igual (z de -0.28 a 1.06) y LMP empeora (z -2.22): ahi sigue la proporcional. Totales y spread, tambien.
+LIGAS_SHIN = {"ncaamb", "ncaafb", "premier", "laliga", "seriea", "bundesliga", "ligue1", "ligamx", "mls"}
+
+
+def sin_vig_shin(probs):
+    """Probabilidad justa por el metodo de Shin, para 2 o 3 vias. Con 2 vias equivale a restarle a cada lado la mitad del exceso.
+    Si falta un lado o las probabilidades no pasan de 1 (no hay comision que quitar), usa la proporcional."""
+    s = sum(p for p in probs if p)
+    if not all(probs) or s <= 1:
+        return sin_vig(probs)
+    justa = lambda z: [(math.sqrt(z * z + 4 * (1 - z) * p * p / s) - z) / (2 * (1 - z)) for p in probs]
+    a, b = 0.0, 0.5
+    for _ in range(50):                      # la suma baja al crecer z: biseccion hasta que sume 1
+        z = (a + b) / 2
+        a, b = (z, b) if sum(justa(z)) > 1 else (a, z)
+    r = justa(b); t = sum(r)
+    return [p / t for p in r]
+
+
+def sin_vig_ganador(probs, liga):
+    """Sin comision para el ganador, con el metodo que midio mejor en la liga. EDGELINE_SHIN=0 regresa a la proporcional."""
+    if liga in LIGAS_SHIN and os.environ.get("EDGELINE_SHIN", "1") != "0":
+        return sin_vig_shin(probs)
+    return sin_vig(probs)
+
 
 def prob_justa_2(cuota_a, cuota_b):
     """Prob justa del lado A en un mercado de 2 vias (A vs B)."""
