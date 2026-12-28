@@ -447,7 +447,8 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
 - `calificar_picks.py` busca primero por id del partido y luego por nombres y fecha: dobles carteleras, sede neutral y Champions (sus marcadores
   salen de datos/equipos/espn_champions_equipos.csv). Pospuesto jugado a mas de un dia de la fecha registrada = anulado.
 - `utilidades/lanzar_intradia.sh`: GitHub se salta corridas; pinnacle.yml lanza cuotas.yml si lleva mas de 75 min sin salir.
-- The Odds API respondio 401 del 19 al 28-dic-2026 sin que nada lo dijera: el colector imprime el motivo y `revision.py` lo marca a las 24 h.
+- The Odds API respondio 401 del 19 al 28-dic-2026 sin que nada lo dijera: el colector imprime el motivo.
+  Alejandro ya no la paga (28-dic-2026): no pedirle la llave. NFL, NBA y NHL traen momios de ESPN; AHL, SHL y Liiga quedan sin momio automatico.
 - Archivos con ano (`cuotas_sharp_<ano>`, `pinnacle_beisbol_<ano>`...): leer siempre todos los anos; la temporada cruza enero.
 
 ## Notas de lectura

@@ -101,10 +101,6 @@ CONOCIDOS = [
      "The Odds API cubre poco la AHL: la foto del 10-oct-2026 04:33Z trajo 3 eventos AHL (de 13 partidos del dia) y solo de "
      "casas europeas sin Pinnacle. No es defecto del codigo; hace falta otra fuente de precio para la AHL.",
      "2026-11-15"),
-    ("cuotas", "The Odds API lleva",
-     "Detectado el 28-dic-2026: responde 401 desde el 19-dic (llave rechazada o plan vencido). Solo Alejandro puede renovarla en "
-     "the-odds-api.com y guardarla en el secreto ODDS_KEY; ya se le aviso.",
-     "2027-01-05"),
     ("cuotas", "DEL",
      "La DEL no esta en The Odds API (lista de deportes verificada el 9-oct-2026). Hace falta otra fuente de precio. "
      "Renovado el 11-dic-2026: seguia igual (0 de 6 con cuota) y el rojo diario solo llenaba el correo; sin precio no hay pick.",
@@ -406,7 +402,8 @@ def _foto_vieja(horas=24):
         return False
     if edad <= horas:
         ok("cuotas", "The Odds API: foto de hace %.1f h" % edad); return False
-    err("cuotas", "The Odds API lleva %.0f h sin dar cuotas (ultima foto %s): revisar el secreto ODDS_KEY y el plan." % (edad, gen[:16]))
+    # 28-dic-2026 (Alejandro ya no la paga): nota, sin poner la corrida en rojo ni pedir la llave.
+    ok("cuotas", "The Odds API sin fotos desde %s (servicio dado de baja): AHL, SHL y Liiga sin momio automatico" % gen[:10])
     return True
 
 
