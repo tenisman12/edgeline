@@ -30,6 +30,8 @@ Manda sobre TODO lo demas de este archivo cuando alguien pide picks, prediccione
 - "Lectura fija" = ya no cambia. "Lectura preliminar" = se fija el dia del partido (desde las 9:00 CDMX con momio; LMP cuando corre su modelo
   bayesiano). Si se entrega una preliminar, se dice.
 - Si el usuario da el momio de su casa, el pick es el mismo: solo se le dice si paga por lo menos `cuota_min`.
+- Monto: 1,000 MXN fijos por pick y tope de 3,000 al dia (28-dic-2026, Alejandro lo eligio); viene escrito en cada pick. Con EV negativo, solo
+  desde `cuota_min`. No se da otra cifra por probabilidad ni confianza.
 - Noticias de internet (portero, abridor, QB, bajas) se agregan aparte como "Novedad", con su fuente y sin mover probabilidad ni pick.
 - Siempre hay picks (27-dic-2026): nunca se contesta "no hay picks". Si la liga no juega ese dia, se da su siguiente fecha.
 - El EV y la cuota minima se dicen como vienen, tambien si el EV es negativo. No se promete acierto: se cita el que trae el archivo.
