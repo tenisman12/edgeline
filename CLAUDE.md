@@ -457,7 +457,7 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
 - Archivos con ano (`cuotas_sharp_<ano>`, `pinnacle_beisbol_<ano>`...): leer siempre todos los anos; la temporada cruza enero.
 
 ## Diagnostico antes de cada lectura (28-dic-2026, Alejandro: "en cada corrida se tiene que hacer un diagnostico del modelo")
-- `utilidades/diagnostico.py` corre en cuotas.yml y actualizar.yml ANTES de `lectura_unica.py` -> `salida/diagnostico.json` y `salida/lectura/diagnostico.md`:
+- `utilidades/diagnostico_lectura.py` corre en cuotas.yml y actualizar.yml ANTES de `lectura_unica.py` -> `salida/diagnostico_lectura.json` y `salida/lectura/diagnostico.md`:
   resultado que falta de un equipo, juegos faltantes de su temporada, nombre mal casado, liga o archivo del modelo atrasado, momios que no
   cuadran, dobles carteleras y mercados donde el modelo promete 10 pp mas de lo que acierta. Trae el acierto de 30 dias por liga.
 - Un pick frenado sale EN REVISION: se ve igual, monto 0, no se fija ni entra a los mejores, y se libera solo cuando llega el dato. Las fallas del

@@ -13,7 +13,7 @@ ningun archivo diga otra cosa. Cada pick fijo se anota en salida/historial_lectu
 import os, sys, io, csv, json, glob, argparse, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from nucleo import lectura_unica as LU
-from utilidades import diagnostico as DG
+from utilidades import diagnostico_lectura as DG
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SALIDA = os.path.join(os.environ.get("EDGELINE_BASE") or REPO, "salida")
@@ -62,7 +62,7 @@ def toca_fijar(L, ahora):
     falta = (_inicio(L) - ahora).total_seconds() / 3600.0
     if falta <= 0:
         return True
-    if L.get("en_revision"):          # diagnostico.py encontro un dato que falta: se espera a que llegue
+    if L.get("en_revision"):          # diagnostico_lectura.py encontro un dato que falta: se espera a que llegue
         return False
     if not L["picks"] or L["fecha"] != ahora.date().isoformat() and falta > 3:
         return False
@@ -134,7 +134,7 @@ def construir(ahora=None):
         ofi.setdefault((c["liga"], str(c["id"])), []).append(c)
     diag = DG.cargar(ahora)
     if diag is None:
-        print("::warning::La lectura se escribe SIN el diagnostico de esta corrida (utilidades/diagnostico.py)")
+        print("::warning::La lectura se escribe SIN el diagnostico de esta corrida (utilidades/diagnostico_lectura.py)")
     previas, mej = guardadas()
     corte = (ahora.date() - dt.timedelta(days=1)).isoformat()
     lect = {(L["liga"], L["id"]): L for L in previas if L["fecha"] >= corte}

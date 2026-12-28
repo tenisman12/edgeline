@@ -213,7 +213,7 @@ def _cargar(nombre):
 
 
 # ----------------------------------------------------------------------------- 1. DATOS
-ACTUAL = {}            # liga -> {"juegos", "ultimo"}; lo llena revisar_datos y lo lee utilidades/diagnostico.py
+ACTUAL = {}            # liga -> {"juegos", "ultimo"}; lo llena revisar_datos y lo lee utilidades/diagnostico_lectura.py
 POR_PARTIDO = defaultdict(list)      # (liga, id) -> fallas de integridad de sus equipos; lo llena revisar_integridad
 
 
@@ -783,13 +783,13 @@ def revisar_marcadores(dias=2, desde=21):
 def revisar_diagnostico(horas=3):
     """El diagnostico previo a la lectura tiene que haber corrido en esta corrida: sin el, un pick malo no se frena."""
     print("\n10. DIAGNOSTICO: que la lectura se haya escrito con el diagnostico de hoy")
-    d = _cargar("diagnostico.json") or {}
+    d = _cargar("diagnostico_lectura.json") or {}
     try:
         edad = ((dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=6)).replace(tzinfo=None) - dt.datetime.fromisoformat(d["generado"])).total_seconds() / 3600.0
     except (KeyError, ValueError):
         edad = None
     if edad is None or edad > horas:
-        err("diagnostico", "utilidades/diagnostico.py no corrio en esta corrida: la lectura salio sin revisar"); return
+        err("diagnostico", "utilidades/diagnostico_lectura.py no corrio en esta corrida: la lectura salio sin revisar"); return
     ok("diagnostico", "%d ligas revisadas, %d partidos con algo por revisar" % (len(d["ligas"]), len(d["partidos"])))
 
 
