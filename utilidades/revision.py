@@ -213,7 +213,11 @@ def _cargar(nombre):
 
 
 # ----------------------------------------------------------------------------- 1. DATOS
-def revisar_datos():
+ACTUAL = {}            # liga -> {"juegos", "ultimo"}; lo llena revisar_datos y lo lee utilidades/diagnostico.py
+POR_PARTIDO = defaultdict(list)      # (liga, id) -> fallas de integridad de sus equipos; lo llena revisar_integridad
+
+
+def revisar_datos(guardar=True):
     print("\n1. DATOS: conteo por liga, atraso dentro de temporada y caidas respecto a la corrida anterior")
     hoy = _hoy()
     prev = {}
@@ -281,6 +285,7 @@ def revisar_datos():
                         if dias > ATRASO[lg]:
                             err("datos", "%s esta jugando y su ultimo juego es del %s (%d dias de atraso, tope %d)" % (
                                 lg.upper(), u, dias, ATRASO[lg]))
+    ACTUAL.update(actual)
     if not ERR:
         ok("datos", "%d ligas con conteo y frescura dentro de lo esperado" % len(actual))
     else:
@@ -292,6 +297,8 @@ def revisar_datos():
         print("           Linux:    git fetch origin datos && git archive FETCH_HEAD datos | tar -x && "
               "python utilidades/semillas.py mezclar")
         print("         (el tar.exe de Windows no lee bien la tuberia de git archive: usa el zip)")
+    if not guardar:        # el diagnostico corre antes: si guardara, la revision final ya no veria una caida
+        return
     try:
         os.makedirs(os.path.dirname(INVENTARIO), exist_ok=True)
         with io.open(INVENTARIO, "w", encoding="utf-8") as f:
@@ -683,6 +690,7 @@ def revisar_integridad():
                                      ("%s %s" % (e.get("loc"), e.get("corto"))) if e.get("loc") and e.get("corto") else None) if x]
             if not es_abrev and EQ.Emparejador([clave]).buscar(variantes, e.get("abrev"))[0] != clave:
                 malos.append("%s: ESPN '%s' -> datos '%s'" % (p["liga"].upper(), nombre, clave))
+                POR_PARTIDO[(p["liga"], str(p.get("id")))].append("%s quedo casado con otro equipo (%s)" % (nombre, clave))
             n_tot = total.get((p["liga"].replace(" ", ""), clave), 0)
             if 0 < n_tot < 15:
                 poca_hist.add("%s %s (%d partidos en tus datos%s)" % (
@@ -699,6 +707,7 @@ def revisar_integridad():
                 if jugados - hay >= 2:
                     faltan.append("%s %s: ESPN %d jugados (%s), en tus datos %d de la temporada en curso" % (
                         p["liga"].upper(), clave, jugados, rec, hay))
+                    POR_PARTIDO[(p["liga"], str(p.get("id")))].append("a %s le faltan %d juegos de la temporada en los datos" % (nombre, jugados - hay))
     for m in sorted(set(malos)):
         err("integridad", "nombre mal casado (el modelo leeria a OTRO equipo): " + m)
     for m in sorted(set(sin_casar)):
@@ -770,16 +779,31 @@ def revisar_marcadores(dias=2, desde=21):
         (err if len(falta) >= 3 and len(falta) > 0.1 * n else warn)("marcadores", msg)
 
 
+# ----------------------------------------------------------------------------- 10. DIAGNOSTICO
+def revisar_diagnostico(horas=3):
+    """El diagnostico previo a la lectura tiene que haber corrido en esta corrida: sin el, un pick malo no se frena."""
+    print("\n10. DIAGNOSTICO: que la lectura se haya escrito con el diagnostico de hoy")
+    d = _cargar("diagnostico.json") or {}
+    try:
+        edad = ((dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=6)).replace(tzinfo=None) - dt.datetime.fromisoformat(d["generado"])).total_seconds() / 3600.0
+    except (KeyError, ValueError):
+        edad = None
+    if edad is None or edad > horas:
+        err("diagnostico", "utilidades/diagnostico.py no corrio en esta corrida: la lectura salio sin revisar"); return
+    ok("diagnostico", "%d ligas revisadas, %d partidos con algo por revisar" % (len(d["ligas"]), len(d["partidos"])))
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--solo", default="", help="datos,capas,validacion,cuotas,salida,calibracion,git,integridad,marcadores")
+    ap.add_argument("--solo", default="", help="datos,capas,validacion,cuotas,salida,calibracion,git,integridad,marcadores,diagnostico")
     ap.add_argument("--avisos-como-error", action="store_true")
     a = ap.parse_args()
     pedidos = {x.strip() for x in a.solo.split(",") if x.strip()}
     print("REVISION DE INTEGRIDAD  %s  (base %s)" % (dt.datetime.now().strftime("%Y-%m-%d %H:%M"), BASE))
     bloques = [("datos", revisar_datos), ("capas", revisar_capas), ("validacion", revisar_validacion),
                ("cuotas", revisar_cuotas), ("salida", revisar_frescura), ("calibracion", revisar_calibracion),
-               ("git", revisar_git), ("integridad", revisar_integridad), ("marcadores", revisar_marcadores)]
+               ("git", revisar_git), ("integridad", revisar_integridad), ("marcadores", revisar_marcadores),
+               ("diagnostico", revisar_diagnostico)]
     for nombre, fn in bloques:
         if pedidos and nombre not in pedidos:
             continue

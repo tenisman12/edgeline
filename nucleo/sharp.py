@@ -18,7 +18,7 @@ Esta es la capa que decide; el modelo solo ajusta (ver plataforma.decidir_picks)
 Emparejamiento con ESPN: por fecha (misma fecha UTC +-1 dia) y nombres de equipo normalizados
 (coincidencia de palabras, tolerante a 'LA Dodgers' vs 'Los Angeles Dodgers').
 """
-import io, json, os, re, statistics, unicodedata
+import datetime as dt, io, json, os, re, statistics, unicodedata
 
 from . import mercado
 
@@ -103,7 +103,31 @@ def cargar(ruta):
         return [], None
 
 
+HORAS_MISMO_JUEGO = 8        # un evento que empieza a mas de 8 h del partido es OTRO juego de la serie (tenis no: su hora es estimada)
+
+
+def utc_de(rec):
+    """Inicio en UTC de una ficha de proximos.json (fecha y hora CDMX, UTC-6). Sin hora, solo la fecha."""
+    if rec.get("fecha_utc"):
+        return rec["fecha_utc"]
+    try:
+        return (dt.datetime.fromisoformat("%s %s" % (rec["fecha"], rec["hora"][:5])) + dt.timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:00Z")
+    except (KeyError, TypeError, ValueError):
+        return rec.get("fecha")
+
+
+def _horas(a, b):
+    """Horas entre dos inicios en UTC; None si alguno trae solo la fecha."""
+    if len(a or "") < 16 or len(b or "") < 16:
+        return None
+    try:
+        return abs((dt.datetime.fromisoformat(a[:16]) - dt.datetime.fromisoformat(b[:16])).total_seconds()) / 3600.0
+    except ValueError:
+        return None
+
+
 def _ev_de_partido(eventos, liga, fecha_utc, home, away):
+    """El evento de las casas que es ESTE juego. 28-dic-2026: la LMP tomaba la linea del juego de ayer de la misma serie."""
     f = (fecha_utc or "")[:10]
     mejor, puntaje = None, 0.0
     for ev in eventos:
@@ -114,8 +138,13 @@ def _ev_de_partido(eventos, liga, fecha_utc, home, away):
             continue
         if f and fe and fe != f and liga in DIARIAS:
             continue          # series diarias (MLB, NPB, KBO): el juego de manana NO puede tomar la cuota del de hoy
+        h = None if liga in ("atp", "wta") else _horas(ev.get("commence_time"), fecha_utc)
+        if h is not None and h > HORAS_MISMO_JUEGO:
+            continue
         s = _parecido(ev.get("home_team"), home) + _parecido(ev.get("away_team"), away)
-        if f and fe and fe == f:
+        if h is not None:
+            s += 0.5 - 0.001 * h        # doble cartelera: gana el que empieza mas cerca
+        elif f and fe and fe == f:
             s += 0.5          # misma fecha gana: dos juegos seguidos del mismo cruce (NPB, MLB) no deben compartir cuota
         if s > puntaje:
             mejor, puntaje = ev, s
@@ -123,7 +152,6 @@ def _ev_de_partido(eventos, liga, fecha_utc, home, away):
 
 
 def _dia(s):
-    import datetime as dt
     return dt.date(int(s[:4]), int(s[5:7]), int(s[8:10]))
 
 

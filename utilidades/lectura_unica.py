@@ -13,6 +13,7 @@ ningun archivo diga otra cosa. Cada pick fijo se anota en salida/historial_lectu
 import os, sys, io, csv, json, glob, argparse, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from nucleo import lectura_unica as LU
+from utilidades import diagnostico as DG
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SALIDA = os.path.join(os.environ.get("EDGELINE_BASE") or REPO, "salida")
@@ -61,6 +62,8 @@ def toca_fijar(L, ahora):
     falta = (_inicio(L) - ahora).total_seconds() / 3600.0
     if falta <= 0:
         return True
+    if L.get("en_revision"):          # diagnostico.py encontro un dato que falta: se espera a que llegue
+        return False
     if not L["picks"] or L["fecha"] != ahora.date().isoformat() and falta > 3:
         return False
     if L["liga"] == "lmp":
@@ -78,7 +81,7 @@ def mejores_del_dia(lecturas, previos, ahora):
         Ls = {(L["liga"], L["id"]): L for L in lecturas if L["fecha"] == fecha}
         fijos = [x for x in previos.get(fecha) or [] if x.get("fija") and (x["liga"], x["id"]) in Ls]
         ya = {(x["liga"], x["id"]) for x in fijos}
-        cand = [(L, k) for key, L in Ls.items() if key not in ya and _inicio(L) > ahora for k in L["picks"]]
+        cand = [(L, k) for key, L in Ls.items() if key not in ya and _inicio(L) > ahora for k in L["picks"] if not k.get("en_revision")]
         paga = lambda k: (k["decimal"] or 1 / k["p"]) >= LU.CUOTA_META
         orden = lambda c: (c[1]["nivel"] != "selecto", c[1]["nivel"] != "oficial", c[1]["decimal"] is None, not paga(c[1]), -c[1]["p"], c[0]["liga"], c[0]["id"])
         nuevos = []
@@ -94,6 +97,28 @@ def mejores_del_dia(lecturas, previos, ahora):
     return out
 
 
+def revisar(L, diag):
+    """Marca EN REVISION los picks que el diagnostico frena. No cambia pick ni probabilidad: dice que falta y pide no jugarlo todavia."""
+    fallas = (diag or {}).get((L["liga"], L["id"]), [])
+    notas = [f["motivo"] for f in fallas]
+    if L["picks"] and L["picks"][0]["fuente"] == "tasa":
+        notas.append("la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos")
+    for k in L["picks"]:
+        m = DG.frena(fallas + (diag or {}).get(L["liga"], []), k)
+        if m:
+            k["en_revision"] = m
+            viejo, k["stake"] = k["stake"], "0 MXN hasta que se corrija el dato"
+            L["texto"] = "\n".join(x.replace("Monto: " + viejo, "Monto: " + k["stake"]) if x.startswith("- Pick %d:" % k["n"]) else x
+                                   for x in L["texto"].split("\n"))
+            L["en_revision"] = True
+            notas += [x for x in m if x not in notas]
+    if notas:
+        frenados = [k["pick"] for k in L["picks"] if k.get("en_revision")]
+        aviso = ("**EN REVISIÓN: no jugar todavía %s.** " % " ni ".join(frenados) if frenados else "Aviso de datos (no frena el pick): ")
+        lineas = L["texto"].split("\n")
+        L["texto"] = "\n".join(lineas[:2] + ["", aviso + "; ".join(n[0].upper() + n[1:] if frenados and i == 0 else n for i, n in enumerate(notas)) + "."] + lineas[2:])
+
+
 def construir(ahora=None):
     ahora = ahora or (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=6)).replace(tzinfo=None)
     prox, pdd = _json("proximos.json"), _json("picks_del_dia.json")
@@ -107,6 +132,9 @@ def construir(ahora=None):
     ofi = {}
     for c in pdd.get("picks") or []:
         ofi.setdefault((c["liga"], str(c["id"])), []).append(c)
+    diag = DG.cargar(ahora)
+    if diag is None:
+        print("::warning::La lectura se escribe SIN el diagnostico de esta corrida (utilidades/diagnostico.py)")
     previas, mej = guardadas()
     corte = (ahora.date() - dt.timedelta(days=1)).isoformat()
     lect = {(L["liga"], L["id"]): L for L in previas if L["fecha"] >= corte}
@@ -125,13 +153,14 @@ def construir(ahora=None):
                 continue
             L = LU.leer(rec, d, s, ofi.get(k, ()))
             L.update(estado="preliminar", escrita=sello)
+            revisar(L, diag)
             lect[k] = L
     for L in lect.values():
         if L["estado"] != "fija" and toca_fijar(L, ahora):
             L["estado"] = "fija"; fijadas.append(L)
     out = sorted(lect.values(), key=lambda L: (L["fecha"], L["liga"], L["hora"], L["id"]))
     mej = mejores_del_dia(out, mej, ahora)
-    escribir(out, mej, sello)
+    escribir(out, mej, sello, diag)
     registrar(fijadas)
     copiar(out, mej, pdd)
     print("Lectura unica: %d partidos, %d fijas (%d nuevas)" % (len(out), sum(L["estado"] == "fija" for L in out), len(fijadas)))
@@ -146,7 +175,7 @@ def _acierto():
     return {k: v for k, v in g.items() if v and v.get("n")}
 
 
-def escribir(out, mej, sello):
+def escribir(out, mej, sello, diag=None):
     una = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
     with io.open(os.path.join(SALIDA, "lectura.json"), "w", encoding="utf-8") as f:
         f.write('{"generado":%s,\n"como_leer":"Una lectura por partido. Se entrega tal cual: no se recalcula ni se elige otro pick.",\n"mejores":%s,\n"partidos":[\n%s\n]}\n' % (
@@ -158,7 +187,7 @@ def escribir(out, mej, sello):
         ligas.setdefault(L["liga"], []).append(L)
     for v in glob.glob(os.path.join(dest, "*.md")):      # se reescribe en vez de borrar: la subida a main no lleva borrados
         lg = os.path.basename(v)[:-3]
-        if lg != "indice" and lg not in ligas:
+        if lg not in ("indice", "diagnostico") and lg not in ligas:
             with io.open(v, "w", encoding="utf-8") as f:
                 f.write("# Lectura única: %s\n\nSin partidos hoy ni mañana (%s).\n" % (lg.upper(), sello[:10]))
     est = lambda L: "Lectura fija desde %s: ya no cambia." % L["escrita"].replace("T", " ") if L["estado"] == "fija" else \
@@ -171,6 +200,10 @@ def escribir(out, mej, sello):
             f.write(cab + "\n" + "\n\n---\n\n".join(L["texto"] + "\n\n_" + est(L) + "_" for L in Ls) + "\n")
     with io.open(os.path.join(dest, "indice.md"), "w", encoding="utf-8") as f:
         f.write("# Lectura única de Edgeline\n\nActualizado %s CDMX. El análisis completo de cada partido está en `<liga>.md`.\n" % sello.replace("T", " "))
+        rev = [L for L in out if L.get("en_revision") and L["estado"] != "fija"]
+        f.write("\n**Diagnóstico de datos** (detalle en `diagnostico.md`): %s\n" % (
+            "no corrió en esta actualización; tomar los picks con reserva." if diag is None else
+            "%d partidos en revisión, no jugarlos todavía." % len(rev) if rev else "ningún pick frenado."))
         for fecha, ks in mej.items():
             f.write("\n## %s\n\n**Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)\n" % fecha)
             for i, k in enumerate(ks, 1):
@@ -179,7 +212,7 @@ def escribir(out, mej, sello):
             for L in out:
                 if L["fecha"] == fecha:
                     f.write("- %s %s, %s @ %s: %s (%s)\n" % (L["liga"].upper(), L["hora"], L["away"], L["home"],
-                            " + ".join("%s %s" % (k["pick"], LU.pct(k["p"])) for k in L["picks"]) or "pendiente", L["estado"]))
+                            " + ".join("%s %s" % (k["pick"], LU.pct(k["p"])) for k in L["picks"]) or "pendiente", "EN REVISIÓN" if L.get("en_revision") else L["estado"]))
 
 
 def registrar(fijadas):
@@ -195,7 +228,7 @@ def registrar(fijadas):
         for L in fijadas:
             for k in L["picks"]:
                 if (L["liga"], L["id"], str(k["n"])) not in vistos:
-                    w.writerow(dict(_resumen(L, k), registrado=L["escrita"], confianza=k["nivel"], stake=0.1))
+                    w.writerow(dict(_resumen(L, k), registrado=L["escrita"], confianza=k["nivel"], stake=0 if k.get("en_revision") else 0.1))
 
 
 def copiar(out, mej, pdd):
