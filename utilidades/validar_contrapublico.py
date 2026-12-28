@@ -185,6 +185,7 @@ def main():
     ap.add_argument("--umbral-fav", type=float, default=70.0, dest="fav")
     a = ap.parse_args()
     ult, ruta = ultimas_fotos(a.anio, a.liga)
+    ult = {**ultimas_fotos(a.anio - 1, a.liga)[0], **ult}      # la temporada cruza enero: sin esto la muestra empezaba de cero cada ano
     if not ult:
         print("No existe o esta vacio %s: corre colectores\\recolectar_publico.py" % ruta)
         return 1

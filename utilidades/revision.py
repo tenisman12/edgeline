@@ -89,6 +89,8 @@ INVENTARIO = os.path.join(REPO, "salida", "inventario_datos.json")
 # a aviso y NO pone la corrida en rojo, pero se sigue imprimiendo en su propia seccion para que no se olvide.
 # Cada entrada caduca: pasada la fecha vuelve a ser ERROR, asi nada queda silenciado para siempre.
 #   (bloque, fragmento que debe aparecer en el mensaje, motivo, revisar a partir de)
+# Las de totales pasaron del 31-dic-2026 al 31-ene-2027 (28-dic-2026): siguen bloqueadas por descalibrados() y desde el 27-dic la
+# probabilidad publicada de esos totales sale de la casa. Falta decidir si se retiran o se les corrige el sesgo.
 CONOCIDOS = [
     ("cuotas", "NPB",
      "The Odds API dejo de listar beisbol NPB al terminar la temporada regular (en salida/cuotas_sharp_2026.csv hay NPB "
@@ -99,36 +101,41 @@ CONOCIDOS = [
      "The Odds API cubre poco la AHL: la foto del 10-oct-2026 04:33Z trajo 3 eventos AHL (de 13 partidos del dia) y solo de "
      "casas europeas sin Pinnacle. No es defecto del codigo; hace falta otra fuente de precio para la AHL.",
      "2026-11-15"),
+    ("cuotas", "The Odds API lleva",
+     "Detectado el 28-dic-2026: responde 401 desde el 19-dic (llave rechazada o plan vencido). Solo Alejandro puede renovarla en "
+     "the-odds-api.com y guardarla en el secreto ODDS_KEY; ya se le aviso.",
+     "2027-01-05"),
     ("cuotas", "DEL",
-     "La DEL no esta en The Odds API (lista de deportes verificada el 9-oct-2026). Hace falta otra fuente de precio.",
-     "2026-11-15"),
-    ("cuotas", "LMP:",
-     "Diagnosticado el 18-oct-2026: la unica fuente de precio de la LMP es SportsGameOdds (The Odds API no la lista, "
-     "salida/sonda_lmp.json) y el secreto SGO_KEY no existe en GitHub (el paso de Actions avisa 'Sin EDGELINE_SGO_KEY'). "
-     "Se arregla cuando Alejandro cree la cuenta y guarde la llave: gh secret set SGO_KEY -R tenisman12/edgeline. Mientras, "
-     "la LMP sale sin cuota y sin pick; los momios se buscan a mano en cada analisis. Caduca pronto a proposito.",
-     "2026-11-03"),
+     "La DEL no esta en The Odds API (lista de deportes verificada el 9-oct-2026). Hace falta otra fuente de precio. "
+     "Renovado el 11-dic-2026: seguia igual (0 de 6 con cuota) y el rojo diario solo llenaba el correo; sin precio no hay pick.",
+     "2027-01-31"),
     ("calibracion", "NCAAFB Total",
      "Ya esta bloqueado en vivo por descalibrados() en picks_del_dia.py, asi que no puede generar pick. "
-     "Decidir antes de esa fecha: retirar el mercado o corregirle el sesgo.",
-     "2026-12-15"),
+     "Decidir antes de esa fecha: retirar el mercado o corregirle el sesgo. (Paso del 15 al 31-dic el 11-dic-2026 "
+     "para no volver a llenar el correo a media semana; la decision sigue pendiente.)",
+     "2027-01-31"),
     ("calibracion", "NBA Total",
      "Salio el 23-nov-2026 (prometio 60.5 %, acerto 48.4 %, n 248, z -3.90). Causa probable: del 20-oct al 23-nov el modelo de "
      "NBA predijo con datos hasta el 13-jun-2026 (stats.nba no responde desde Actions; ningun juego 2026-27 en datos/nba.csv), "
      "asi que sus totales usaban el ritmo y la ofensiva de la temporada pasada. Desde el 23-nov ESPN llena la temporada. "
      "descalibrados() lo bloquea mientras el historial no mejore. Revisar en esa fecha con filas nuevas.",
-     "2026-12-31"),
+     "2027-01-31"),
     ("calibracion", "NCAAMB Total",
      "Detectado el 23-nov-2026 en vivo: prometio 58.8 % y acerto 46.3 % (n 136, z -2.97). Ya esta bloqueado por "
      "descalibrados() en picks_del_dia.py (mismo criterio: n >= 30, brecha >= 10 % y z >= 2), asi que no genera pick; "
      "la lectura del modelo se sigue mostrando. Decidir antes de esa fecha: medirlo contra la linea de cierre o corregirle el sesgo.",
-     "2026-12-31"),
+     "2027-01-31"),
     ("calibracion", "NFL Total",
      "Medido contra la linea de cierre el 18-oct-2026 (utilidades/medir_total_nfl_cierre.py, 2018-2026, n 2,281): elige el "
      "lado correcto 49.8 % (z -0.19) y promete 58.9 %. Quedo sin_validar en plataforma.CONTRA_CIERRE_NO: no genera pick "
      "(decidir_v2 le da peso 0 al modelo) y ademas lo bloquea descalibrados(). La lectura del modelo se sigue mostrando. "
      "Decidir antes de esa fecha: dejarlo solo como lectura o rehacer el modelo del total.",
-     "2026-12-31"),
+     "2027-01-31"),
+    ("calibracion", "SERIEA Total",
+     "Salio el 11-dic-2026: prometio 59.0 % y acerto 46.7 % (n 90, z -2.38). descalibrados() en picks_del_dia.py ya lo "
+     "bloquea con el mismo criterio, asi que no genera pick; la lectura del modelo se sigue mostrando. Revisar en esa fecha "
+     "con filas nuevas: si sigue, medirlo contra la linea de cierre o corregirle el sesgo.",
+     "2027-01-31"),
     ("calibracion", "NFL Ganador",
      "Causa medida el 18-oct-2026 (utilidades/medir_capa_nfl_ganador.py, walk-forward 2019-2026, n 2,039): la capa L5 + EPA "
      "sobre la p ya calibrada la inflaba (promete 70.6 %, acierta 64.8 %, z -6.00); sin capa promete 64.3 % y acierta 63.6 % "
@@ -389,11 +396,26 @@ def _apellidos_api():
     return out
 
 
+def _foto_vieja(horas=24):
+    """True si The Odds API lleva mas de 'horas' sin dar una foto. Del 19 al 28-dic-2026 respondio 401 y nadie se entero: ESPN
+    tapaba el hueco en NFL, NBA y NHL, y AHL, SHL, Liiga y casi todo NCAAMB se quedaron sin precio."""
+    gen = (_cargar("cuotas_casas.json") or {}).get("generado") or ""
+    try:
+        edad = (dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - dt.datetime.fromisoformat(gen[:19])).total_seconds() / 3600.0
+    except ValueError:
+        return False
+    if edad <= horas:
+        ok("cuotas", "The Odds API: foto de hace %.1f h" % edad); return False
+    err("cuotas", "The Odds API lleva %.0f h sin dar cuotas (ultima foto %s): revisar el secreto ODDS_KEY y el plan." % (edad, gen[:16]))
+    return True
+
+
 def revisar_cuotas():
     print("\n4. CUOTAS: que los mercados publicables tengan precio en los partidos del dia")
     prx = _cargar("proximos.json")
     if not prx:
         warn("cuotas", "no existe salida/proximos.json"); return
+    foto_vieja = _foto_vieja()
     # Solo cuentan los partidos que empiezan en las proximas VENTANA_CUOTAS horas: las casas publican la linea de muchos
     # partidos (NHL, KBO) apenas la vispera, asi que exigir precio a todo lo de manana marcaba error a una hora en que
     # nadie tiene linea todavia (9-oct-2026: 14 de 18 de NHL eran del dia siguiente y ninguna casa los listaba).
@@ -441,9 +463,8 @@ def revisar_cuotas():
             por[lg][0] -= n
             warn("cuotas", "%s %s: %d partidos sin cuota; The Odds API no lista este torneo (ninguno de sus jugadores esta "
                            "en la foto). Sin precio no hay pick." % (lg.upper(), tor, n))
-    # LMP (18-oct-2026, Alejandro: "busca cuotas para lmp"): The Odds API no la cubre y su precio sale solo de
-    # SportsGameOdds (colectores/recolectar_cuotas_sgo.py). Se revisa aunque el ganador no sea publicable: sin precio no
-    # hay pick ni de total. Sin salida/sgo_creditos.json el colector nunca ha corrido con llave (falta el secreto SGO_KEY).
+    # LMP (18-oct-2026, Alejandro: "busca cuotas para lmp"): The Odds API no la cubre. Se revisa aunque el ganador no sea
+    # publicable: sin precio no hay pick ni de total.
     lmp = [p for p in prx.get("partidos") or [] if p.get("liga") == "lmp"]
     lmp_24 = []
     for p in lmp:
@@ -455,20 +476,24 @@ def revisar_cuotas():
             lmp_24.append(p)
     if lmp_24:
         con_lmp = sum(1 for p in lmp_24 if p.get("mercados") or (p.get("cuotas") or {}).get("ml_home") is not None)
-        if not os.path.exists(os.path.join(BASE, "salida", "sgo_creditos.json")):
-            err("cuotas", "LMP: %d partidos en las proximas %d h y SportsGameOdds nunca ha bajado nada (no existe "
-                          "salida/sgo_creditos.json): falta el secreto SGO_KEY en GitHub." % (len(lmp_24), VENTANA_CUOTAS))
-        elif con_lmp < len(lmp_24):
-            warn("cuotas", "LMP: %d de %d partidos con cuota (SportsGameOdds)" % (con_lmp, len(lmp_24)))
+        # 11-dic-2026 (Alejandro: "quita esos secretos, ya no quiero ver nada"): SportsGameOdds salio de Actions y Pinnacle
+        # responde 403 a las IP de GitHub, asi que en Actions la LMP casi nunca trae precio. Solo aviso: no pone la corrida
+        # en rojo. Los momios de LMP se buscan a mano o con la foto de Pinnacle desde la PC.
+        if con_lmp < len(lmp_24):
+            warn("cuotas", "LMP: %d de %d partidos con cuota (en Actions no hay fuente; Pinnacle solo desde la PC)"
+                 % (con_lmp, len(lmp_24)))
         else:
-            ok("cuotas", "LMP: %d de %d con cuota (SportsGameOdds)" % (con_lmp, len(lmp_24)))
+            ok("cuotas", "LMP: %d de %d con cuota" % (con_lmp, len(lmp_24)))
+    por.pop("lmp", None)      # la LMP ya se reviso arriba; no repetirla como error generico
     for lg in [k for k, v in por.items() if v[0] <= 0]:
         del por[lg]
     if not por:
         ok("cuotas", "ningun partido con ganador publicable empieza en las proximas %d h" % VENTANA_CUOTAS); return
     for lg, (n, con) in sorted(por.items()):
         pct = 100.0 * con / n
-        if n >= 4 and pct < 50.0:
+        if n >= 4 and pct < 50.0 and foto_vieja:
+            warn("cuotas", "%s: %d de %d partidos con cuota (%.0f%%); causa: la foto de The Odds API esta vieja" % (lg.upper(), con, n, pct))
+        elif n >= 4 and pct < 50.0:
             err("cuotas", "%s: el ganador es publicable y solo %d de %d partidos (%.0f%%) tienen cuota. "
                           "Sin precio no hay pick." % (lg.upper(), con, n, pct))
         elif pct < 80.0:
@@ -722,16 +747,42 @@ def revisar_integridad():
     if not malos and not faltan:
         ok("integridad", "%d partidos revisados: nombres casados y temporadas completas" % len(partidos))
 
+
+
+# ----------------------------------------------------------------------------- 9. MARCADORES
+def revisar_marcadores(dias=2, desde=21):
+    """Partidos predichos que ya se jugaron (hace 'dias' a 'desde' dias) y siguen sin marcador. Es la prueba directa de que cada
+    liga se actualiza: el atraso del bloque 1 tolera 25 dias en futbol y no vio que a la Premier le faltaba una jornada."""
+    print("\n9. MARCADORES: que los partidos ya jugados tengan resultado")
+    ruta = os.path.join(BASE, "salida", "historial_predicciones_calificado.csv")
+    if not os.path.exists(ruta):
+        warn("marcadores", "no existe historial_predicciones_calificado.csv"); return
+    hoy = _hoy(); a, b = (hoy - dt.timedelta(days=desde)).isoformat(), (hoy - dt.timedelta(days=dias)).isoformat()
+    tot, sin = defaultdict(set), defaultdict(dict)
+    with io.open(ruta, encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            if a <= (r.get("fecha") or "") <= b:
+                tot[r["liga"]].add(r["id"])
+                if r.get("estado") in ("pendiente", "sin_resultado"):
+                    sin[r["liga"]][r["id"]] = "%s %s @ %s" % (r["fecha"], r.get("away"), r.get("home"))
+    for lg in sorted(tot):
+        n, falta = len(tot[lg]), sin.get(lg) or {}
+        if not falta:
+            ok("marcadores", "%s: %d de %d con resultado" % (lg.upper(), n, n)); continue
+        msg = "%s: %d de %d partidos ya jugados sin resultado (%s)" % (lg.upper(), len(falta), n, "; ".join(sorted(falta.values())[-3:]))
+        (err if len(falta) >= 3 and len(falta) > 0.1 * n else warn)("marcadores", msg)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--solo", default="", help="datos,capas,validacion,cuotas,salida,calibracion,git,integridad")
+    ap.add_argument("--solo", default="", help="datos,capas,validacion,cuotas,salida,calibracion,git,integridad,marcadores")
     ap.add_argument("--avisos-como-error", action="store_true")
     a = ap.parse_args()
     pedidos = {x.strip() for x in a.solo.split(",") if x.strip()}
     print("REVISION DE INTEGRIDAD  %s  (base %s)" % (dt.datetime.now().strftime("%Y-%m-%d %H:%M"), BASE))
     bloques = [("datos", revisar_datos), ("capas", revisar_capas), ("validacion", revisar_validacion),
                ("cuotas", revisar_cuotas), ("salida", revisar_frescura), ("calibracion", revisar_calibracion),
-               ("git", revisar_git), ("integridad", revisar_integridad)]
+               ("git", revisar_git), ("integridad", revisar_integridad), ("marcadores", revisar_marcadores)]
     for nombre, fn in bloques:
         if pedidos and nombre not in pedidos:
             continue

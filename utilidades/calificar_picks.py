@@ -68,6 +68,8 @@ def ganancia(cuota, res):
 class Equipos:
     def __init__(self):
         self.cache = {}
+        self.por_id = {}          # (liga, id de la fuente) -> juego de datos/<deporte>.csv
+        self.espn = {}            # liga -> {id de ESPN: (fecha, local, visita, gl, gv)} de datos/equipos/espn_<liga>_equipos.csv
 
     def _liga(self, liga):
         if liga in self.cache: return self.cache[liga]
@@ -91,17 +93,56 @@ class Equipos:
             f = dia(h.get("game_date"))
             if gh is None or ga is None or not f: continue
             juegos.append((f, h.get("team"), a.get("team"), gh, ga)); nombres.update((h.get("team"), a.get("team")))
+            self.por_id[(liga, gp.split(".")[0].split("_")[-1])] = juegos[-1]
         self.cache[liga] = (juegos, equipos.Emparejador(sorted(n for n in nombres if n)))
         self.fechas = getattr(self, "fechas", {}); self.fechas[liga] = {j[0] for j in juegos}
         return self.cache[liga]
 
-    def resultado(self, liga, fecha, home, away):
+    def _juegos_espn(self, liga):
+        if liga not in self.espn:
+            g = {}
+            for r in io._leer_csv(io.DATOS(os.path.join("equipos", "espn_%s_equipos.csv" % liga))):
+                g.setdefault(str(r.get("game_id")), {})[str(r.get("is_home"))[:1]] = r
+            out = {}
+            for gid, d in g.items():
+                if "0" in d and "1" in d:
+                    f, gh, ga = dia(d["1"].get("game_date")), num(d["1"].get("marcador")), num(d["0"].get("marcador"))
+                    if f and gh is not None and ga is not None:
+                        out[gid] = (f, d["1"].get("team"), d["0"].get("team"), gh, ga)
+            self.espn[liga] = out
+        return self.espn[liga]
+
+    def _resultado_por_id(self, liga, fecha, home, away, gid):
+        """El mismo partido por su id (28-dic-2026). Resuelve lo que nombre + fecha no puede: dobles carteleras de beisbol, sede
+        neutral donde ESPN invierte local y visita despues de registrar, y la Champions, que no tiene filas en futbol.csv.
+        None si el id no esta en los datos o los equipos no son los del registro."""
+        gid = str(gid or "").split("-")[-1].split("_")[-1]
+        f0 = dia(fecha)
+        if not gid or not f0: return None
+        juego = self.por_id.get((liga, gid)) or self._juegos_espn(liga).get(gid)
+        if not juego: return None
+        f, h, a, gh, ga = juego
+        emp = equipos.Emparejador([h, a])
+        if (emp.buscar([home])[0], emp.buscar([away])[0]) == (a, h):
+            h, a, gh, ga = a, h, ga, gh                        # el registro tiene la sede al reves: marcador en SU orden
+        elif (emp.buscar([home])[0], emp.buscar([away])[0]) != (h, a):
+            return None
+        if abs((f - f0).days) > 1:
+            return {"anulado": True, "marcador": "pospuesto: se jugo el %s (%g-%g)" % (f, gh, ga)}
+        return {"gh": gh, "ga": ga, "marcador": "%g-%g" % (gh, ga), "juego": (liga, str(f), h, a), "desfase": 0,
+                "datos_del_dia": True, "ganador": "home" if gh > ga else "away" if ga > gh else "draw"}
+
+    def resultado(self, liga, fecha, home, away, gid=None):
         juegos, emp = self._liga(liga)
+        directo = self._resultado_por_id(liga, fecha, home, away, gid)
+        if directo: return directo, None
         if not juegos: return None, "sin datos de la liga"
         h, _ = emp.buscar([home]); a, _ = emp.buscar([away])
         if not h or not a: return None, "equipo sin empate en tus datos"
         f0 = dia(fecha)
         cand = [j for j in juegos if j[1] == h and j[2] == a and abs((j[0] - f0).days) <= 1]
+        if not cand:                         # sede al reves en la fuente (juego en casa ajena o neutral): solo el mismo dia
+            cand = [(j[0], h, a, j[4], j[3]) for j in juegos if j[1] == a and j[2] == h and j[0] == f0]
         if not cand: return None, None
         cand.sort(key=lambda j: abs((j[0] - f0).days))
         if len(cand) > 1 and abs((cand[0][0] - f0).days) == abs((cand[1][0] - f0).days):
@@ -128,7 +169,7 @@ class Tenis:
         for r in self.filas:
             self.idx.setdefault((equipos._norm(r.get("winner_name")), equipos._norm(r.get("loser_name"))), []).append(r)
 
-    def resultado(self, liga, fecha, home, away):
+    def resultado(self, liga, fecha, home, away, gid=None):
         self._cargar()
         if not self.filas: return None, "sin datos de tenis"
         j1, _ = self.emp.buscar(home); j2, _ = self.emp.buscar(away)
@@ -265,7 +306,7 @@ def procesar(filas, hoy=None):
     for r in filas:
         fuente = T if r["liga"] in TENIS else E
         try:
-            resultados.append(fuente.resultado(r["liga"], r["fecha"], r["home"], r["away"]))
+            resultados.append(fuente.resultado(r["liga"], r["fecha"], r["home"], r["away"], r.get("id")))
         except Exception as e:
             resultados.append((None, "error: %s" % e))
     exactos = _reclamos_exactos(filas, resultados)
@@ -410,7 +451,7 @@ def calificar_predicciones(hoy=None):
     for r in filas:
         fuente = T if r["liga"] in TENIS else E
         try:
-            resultados.append(fuente.resultado(r["liga"], r["fecha"], r["home"], r["away"]))
+            resultados.append(fuente.resultado(r["liga"], r["fecha"], r["home"], r["away"], r.get("id")))
         except Exception as e:
             resultados.append((None, "error: %s" % e))
     exactos = _reclamos_exactos(filas, resultados)
@@ -575,7 +616,7 @@ def calificar_ia(hoy=None):
             o["estado"] = "sin_apuesta"; out.append(o); continue
         fuente = T if o["liga"] in TENIS else E
         try:
-            res, _ = fuente.resultado(o["liga"], o["fecha"], home, away)
+            res, _ = fuente.resultado(o["liga"], o["fecha"], home, away, o["id"])
         except Exception as e:
             res = None
         if res is None:
@@ -643,7 +684,7 @@ def _calificar_lista(entrada, salida, hoy=None):
     for r in filas:
         try:
             fuente = T if r["liga"] in TENIS else E
-            resultados.append(fuente.resultado(r["liga"], r["fecha"], r["home"], r["away"]))
+            resultados.append(fuente.resultado(r["liga"], r["fecha"], r["home"], r["away"], r.get("id")))
         except Exception as e:
             resultados.append((None, "error: %s" % e))
     exactos = _reclamos_exactos(filas, resultados)

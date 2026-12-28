@@ -467,7 +467,9 @@ FUT_NUEVAS = con_opp([d for _, d in FUT_EXTRA])
 # con su ultimo juego el 8-nov-2026 (cierre de fase regular) mientras ESPN ya tenia 8 partidos de playoffs del 19 al
 # 22-nov. Los partidos que ESPN tiene despues del ultimo de football-data entran con gamePk espn_<id>; si despues
 # football-data publica el mismo juego, su fila manda y la de ESPN se quita.
-LIGAS_FUT_ESPN = ("LigaMX", "MLS")
+# 28-dic-2026: tambien las cinco europeas. football-data sube Europa dos veces por semana y los 10 partidos de Premier del 26 y
+# 27-dic seguian sin marcador en futbol.csv aunque ESPN ya los tenia: el modelo y la calificacion iban atrasados.
+LIGAS_FUT_ESPN = tuple(LIGAS_FUT)
 
 
 def _fut_desde_espn(liga, filas, g, mapa, cont):
