@@ -198,6 +198,12 @@ Las secciones de abajo explican como se construye y se mide; no son instruccione
   resultado por rango de momio, local/visita, over/under y linea; modelo contra mercado (Brier en el mismo juego, sombra EV 4 %);
   total del modelo contra la linea y el real; movimiento entre capturas de Novibet. Descriptivo: no cambia p ni picks.
 
+- Vigia de LMP (28-dic-2026, Alejandro: "si, arma todo"): `.github/workflows/vigia_lmp.yml` + `colectores/vigia_lmp.py`. Una corrida se queda viva y revisa cada
+  10 min hasta que empieza el ultimo juego: alineacion y abridor con la hora en que se vieron (`salida/lmp_alineaciones_<T>.csv`), recorrido de la cuota de
+  Pinnacle (`salida/lmp_lineas_<T>.csv`) y apertura contra cierre por juego (`salida/lmp_apertura_cierre.csv`). <T> = ano en que empieza la temporada.
+  `semillas/lmp_bateadores.csv`: orden al bat y bateo por juego desde 2014. Solo guarda: no cambia p ni picks. La alineacion en el modelo de totales no
+  pasa (z 0.72, `trabajo/minar/2026-12-28_alineaciones_lmp.md`).
+
 ## Hockey: SHL, Liiga, AHL y DEL (10-oct-2026, Alejandro: "igualito al de NHL")
 - Datos: `colectores/recolectar_hockey_ligas.py` (fuentes oficiales: stats.swehockey.se, liiga.fi/api/v2, HockeyTech de la
   AHL, penny-del.org). Mismas columnas que NHL en `datos/hockey.csv` (columna `league`: SHL, LIIGA, AHL, DEL) mas `goals_reg`
