@@ -1,0 +1,39 @@
+2026-12-28T04:55:15Z
+::warning::Pinnacle: HTTP Error 403: Forbidden
+  alineaciones: 90 renglones nuevos (Aguilas de Mexicali, Algodoneros de Guasave, Caneros de los Mochis, Charros de Jalisco, Jaguares de Nayarit, Mayos de Navojoa, Naranjeros de Hermosillo, Tomateros de Culiacan, Venados de Mazatlan, Yaquis de Obregon)
+lmp_apertura_cierre.csv: 167 juegos
+historia: 4453 juegos pedidos, 95815 renglones, 0 sin box
+<div class="containerResponseMaxHeader marginBottom">
+<h2 class="componentHeader">All Odds comparison
+<span class="betTypeSpan">(O/U)</span>
+</h2>
+</div>
+</div>
+</div>
+</div>
+<div class="oddsComparison__nav"> 
+<ul class="oddsComparison__ul" id="bettype_menu"> 
+<li class="oddsComparison__li list-tabs__item__bettingTypeSpan" title="Home/Away" data-bet-type="ha" onclick="match_change_bettype(0, 'h8nb2VBb', 'ha', 'baseball', false, this, 'en'); return false;">H/A<input type="hidden" value="OU" id="selectedBT"/></li><li class="oddsComparison__li list-tabs__item__bettingTypeSpan oddsComparison__activeLi" title="Over/Under" data-bet-type="ou" onclick="match_change_bettype(0, 'h8nb2VBb', 'ou', 'baseball', false, this, 'en'); return false;">O/U<input type="hidden" value="OU" id="selectedBT"/></li><li class="oddsComparison__li list-tabs__item__bettingTypeSpan" title="Asian Handicap" data-bet-type
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+  File "/home/runner/work/edgeline/edgeline/colectores/betexplorer_historico.py", line 70, in _get
+    with urllib.request.urlopen(req, timeout=40) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 429: Too Many Requests
