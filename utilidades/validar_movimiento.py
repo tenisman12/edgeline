@@ -144,6 +144,7 @@ def main():
     ap.add_argument("--liga")
     a = ap.parse_args()
     mov, ruta = movimientos(a.anio)
+    mov = {**movimientos(a.anio - 1)[0], **mov}      # la temporada cruza enero: sin esto la muestra empezaba de cero cada ano
     if not mov:
         print("No existe o esta vacio %s: la historia de cuotas sharp la escribe cuotas.yml cada hora." % ruta)
         return 1

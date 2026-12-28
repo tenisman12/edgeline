@@ -102,6 +102,18 @@ def resultado(f):
     return int(v > lin) if f["lado"] == "O" else int(v < lin)
 
 
+def separar_sin_momio(filas):
+    """(con momio, saltadas): una fila sin momio americano valido no se puede medir; se salta y se reporta."""
+    buenas, saltadas = [], []
+    for i, f in enumerate(filas, 2):      # la linea 1 del CSV es el encabezado
+        if _num(f["momio"]):
+            buenas.append(f)
+        else:
+            saltadas.append({"linea_csv": i, "momio": f["momio"] or "", **{k: f[k] for k in (
+                "fecha_cdmx", "local", "visita", "fuente", "captura", "mercado_tipo", "equipo_total", "lado", "linea")}})
+    return buenas, saltadas
+
+
 def prob_sin_vig(filas):
     """agrega 'p' a cada fila: exacta si estan los dos lados en la misma (juego, fuente, casa, captura, mercado, linea)."""
     grupos = defaultdict(list)
@@ -173,7 +185,12 @@ def completar_finales(C):
 
 
 def principal():
-    C = prob_sin_vig(completar_finales(cargar_cuotas()))
+    con_momio, saltadas = separar_sin_momio(cargar_cuotas())
+    for x in saltadas:                    # stderr: en Actions la salida normal va a /dev/null
+        print("AVISO: fila %d de semillas/lmp_cuotas_2026.csv sin momio, se salta: %s %s @ %s, %s %s %s (%s)" % (
+            x["linea_csv"], x["fecha_cdmx"], x["visita"], x["local"], x["mercado_tipo"], x["lado"], x["linea"], x["captura"]),
+            file=_sys.stderr)
+    C = prob_sin_vig(completar_finales(con_momio))
     for f in C:
         f["gano"] = resultado(f)
         f["dec"] = dec(f["momio"])
@@ -185,7 +202,7 @@ def principal():
     for f in sorted(cal, key=prioridad):
         unico[(f["fecha_cdmx"], f["local"], f["mercado_tipo"], f["equipo_total"], f["lado"], f["linea"])] = f
     U = list(unico.values())
-    out = {"fuente": "semillas/lmp_cuotas_2026.csv", "filas": len(C), "calificadas": len(U),
+    out = {"fuente": "semillas/lmp_cuotas_2026.csv", "filas": len(C), "filas_sin_momio": saltadas, "calificadas": len(U),
            "juegos": len({(f["fecha_cdmx"], f["local"]) for f in C}),
            "supuesto": "un solo lado publicado: p = implicita / 1.0225 (vig total 4.5 %)"}
 

@@ -442,6 +442,14 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
 - Picks: equipo con menos de 15 partidos en tus datos (`forma.partidos_historia`) = minima, sin pick (decidir_v2 MIN_HISTORIA y
   decidir.py).
 
+## Actualizacion de partidos (28-dic-2026, Alejandro: "corrobora que se actualicen todos los partidos")
+- `revision.py` bloque 9 MARCADORES: partidos predichos de hace 2 a 21 dias sin resultado, por liga (3 o mas y mas del 10 % = ERROR).
+- `calificar_picks.py` busca primero por id del partido y luego por nombres y fecha: dobles carteleras, sede neutral y Champions (sus marcadores
+  salen de datos/equipos/espn_champions_equipos.csv). Pospuesto jugado a mas de un dia de la fecha registrada = anulado.
+- `utilidades/lanzar_intradia.sh`: GitHub se salta corridas; pinnacle.yml lanza cuotas.yml si lleva mas de 75 min sin salir.
+- The Odds API respondio 401 del 19 al 28-dic-2026 sin que nada lo dijera: el colector imprime el motivo y `revision.py` lo marca a las 24 h.
+- Archivos con ano (`cuotas_sharp_<ano>`, `pinnacle_beisbol_<ano>`...): leer siempre todos los anos; la temporada cruza enero.
+
 ## Notas de lectura
 - `ultimos5` de ESPN van del más viejo al más nuevo y pueden incluir la temporada anterior.
 - `porteros_usados` en NHL siempre vale 2.0.

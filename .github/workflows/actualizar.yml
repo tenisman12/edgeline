@@ -108,6 +108,9 @@ jobs:
         run: |
           python colectores/recolectar_porteros.py || true
           python colectores/recolectar_xg_nhl.py || true
+          # xG por partido (28-dic-2026): lo leen modelos/hockey.py y el rating de porteros; nadie lo bajaba y seguia en el 4-oct
+          TEMP=$(( $(date -u +%m) >= 9 ? $(date -u +%Y) : $(date -u +%Y) - 1 ))
+          python colectores/recolectar_xg_partidos.py --desde "$TEMP" || true
 
       - name: Predictor de ESPN antes de cada juego (NFL, NCAAF, NBA, NCAAMB; capa de ganador aprobada 10-oct)
         id: predictor_de_espn_antes_de
@@ -164,14 +167,6 @@ jobs:
           python utilidades/decision_mixta.py --calificar || true
           python utilidades/decision_mixta.py --dias 1
           python utilidades/lmp_sombra.py --fecha "$(TZ=America/Mexico_City date +%F)" || true
-
-      - name: Picks IA (lectura razonada; se salta si no hay ANTHROPIC_API_KEY)
-        id: picks_ia
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        continue-on-error: true
-        run: |
-          if [ -n "$ANTHROPIC_API_KEY" ]; then python utilidades/picks_ia.py --dias 2; else echo "Sin ANTHROPIC_API_KEY: se omite Picks IA"; fi
 
       - name: Totales del modelo contra la linea de cierre (acumula medicion)
         id: totales_del_modelo_contra_la

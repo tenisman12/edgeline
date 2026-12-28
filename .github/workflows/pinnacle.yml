@@ -16,6 +16,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write      # el ultimo paso lanza la corrida intradia si GitHub se la salto
 
 jobs:
   pinnacle:
@@ -35,7 +36,7 @@ jobs:
         continue-on-error: true
         run: python colectores/recolectar_cuotas_pinnacle.py --ver
       - name: Subir a main
-        run: bash utilidades/subir_a_main.sh "pinnacle" "salida/pinnacle_beisbol_*.csv" salida/cuotas_sharp_2026.csv salida/cuotas_casas.json
+        run: bash utilidades/subir_a_main.sh "pinnacle" "salida/pinnacle_beisbol_*.csv" "salida/cuotas_sharp_*.csv" salida/cuotas_casas.json
       # Lista selecta de LMP con la linea recien bajada (27-dic-2026): cuotas.yml se salta horas y la linea sale 13:00-15:30 CDMX.
       # Va despues de subir la foto: si falla, la linea de cierre ya quedo guardada.
       - name: Datos historicos (rama datos)
@@ -54,3 +55,10 @@ jobs:
           for f in salida/lectura.json salida/historial_lecturas.csv; do git show "origin/main:$f" > /tmp/lu 2>/dev/null && cp /tmp/lu "$f"; done   # lo ya fijado por otra corrida manda
           python utilidades/lectura_unica.py
           bash utilidades/subir_a_main.sh "lista selecta" salida/bayes_lmp.json salida/bayes_lmp_resumen.json salida/historial_bayes_lmp.csv salida/picks_selectos.json salida/lectura.json "salida/lectura/*.md" salida/historial_lecturas.csv salida/picks_del_dia.json "salida/resumen/*.json"
+      # GitHub se salta la mayoria de las corridas programadas (20 al 27-dic-2026: la intradia salio cada 4 h, no cada hora).
+      - name: Lanzar la corrida intradia si lleva mas de 75 min sin salir
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash utilidades/lanzar_intradia.sh 75

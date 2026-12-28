@@ -24,7 +24,7 @@ Ideal: correrlo cada 2-3 horas (tarea programada / Action en cron) durante el d�
 Escribe/actualiza:  data_maestra/market_odds_history.csv
 """
 import argparse, csv, io, os, sys, json, datetime as dt
-import urllib.request, urllib.parse
+import urllib.error, urllib.request, urllib.parse
 
 BASE = os.environ.get("EDGELINE_BASE", r"C:\Edgeline")
 OUT = os.path.join(BASE, "data_maestra", "market_odds_history.csv")
@@ -60,8 +60,17 @@ COLS = ["fetched_at_utc", "sport", "commence_time_utc", "home_team", "away_team"
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Edgeline/1.0"})
-    with urllib.request.urlopen(req, timeout=40) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        # The Odds API explica el rechazo en el cuerpo (INVALID_KEY, DEACTIVATED_KEY, OUT_OF_USAGE_CREDITS...)
+        try:
+            d = json.loads(e.read().decode("utf-8", "replace"))
+            motivo = "%s %s" % (d.get("error_code") or "", d.get("message") or "")
+        except Exception:
+            motivo = ""
+        raise RuntimeError(("HTTP %d %s" % (e.code, motivo)).replace(KEY or "\0", "***").strip())
 
 
 def costo(sportkey):
@@ -77,7 +86,7 @@ def snapshot(sportkey, ahora, eventos=None):
     try:
         data = get(url)
     except Exception as e:
-        print("  %-26s error: %s" % (sportkey, str(e)[:70])); return []
+        print("  %-26s error: %s" % (sportkey, str(e)[:160])); return []
     lim = (dt.datetime.strptime(ahora, "%Y-%m-%dT%H:%M:%SZ") + dt.timedelta(hours=HORAS)).strftime("%Y-%m-%dT%H:%M:%SZ")
     data = [ev for ev in data if (ev.get("commence_time") or "") <= lim]
     filas = []
@@ -262,7 +271,7 @@ def main():
         deportes = extra + [d for d in deportes if d in activos]
         print("Deportes activos en The Odds API: %d; candidatos %d (tenis en curso: %s)" % (len(activos), len(deportes), ", ".join(extra) or "ninguno"))
     except Exception as e:
-        print("No se pudo leer la lista de deportes (%s); se usan los configurados." % str(e)[:60])
+        print("No se pudo leer la lista de deportes (%s); se usan los configurados." % str(e)[:160])
     deportes = priorizar(deportes)
     usados = _creditos_mes()
     disponibles = max(0, TOPE_MES - usados)
@@ -277,7 +286,6 @@ def main():
     if len(elegidos) < len(deportes):
         print("Presupuesto %d creditos: se piden %d de %d deportes (%d creditos): %s" % (presupuesto, len(elegidos), len(deportes), gasto, ", ".join(elegidos)))
     deportes = elegidos
-    _sumar_creditos(gasto)
     ahora = dt.datetime.now(dt.timezone.utc).replace(microsecond=0, tzinfo=None).isoformat() + "Z"
 
     print("Snapshot de cuotas %s" % ahora)
@@ -285,7 +293,8 @@ def main():
     for sk in deportes:
         filas += snapshot(sk, ahora, eventos)
     if not filas:
-        print("Sin cuotas (¿deportes fuera de temporada o llave sin crédito?)."); return
+        print("::warning::The Odds API no dio ninguna cuota: revisar la llave ODDS_KEY o el plan (el motivo esta arriba)."); return
+    _sumar_creditos(gasto)
     guardar_compacto(eventos, ahora)
     if args.solo_compacto:
         return

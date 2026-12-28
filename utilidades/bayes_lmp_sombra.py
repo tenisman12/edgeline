@@ -13,7 +13,7 @@ Salidas: salida/bayes_lmp.json, salida/historial_bayes_lmp.csv (ultima foto ante
     python utilidades/bayes_lmp_sombra.py --dias 2 --ver
 Necesita numpy, pandas, scipy y numba.
 """
-import argparse, csv, datetime as dt, json, math, os, sys
+import argparse, csv, datetime as dt, glob, json, math, os, sys
 import numpy as np, pandas as pd
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -84,9 +84,9 @@ def temperatura(park, ini, g, temp):
 
 
 def pinnacle(j):
-    f = S("salida", "pinnacle_beisbol_2026.csv"); r = {}
-    if not os.path.exists(f): return r
-    z = pd.read_csv(f, encoding="utf-8-sig"); z = z[z.liga == "lmp"]
+    r = {}; archivos = sorted(glob.glob(S("salida", "pinnacle_beisbol_*.csv")))       # uno por ano: la temporada cruza enero
+    if not archivos: return r
+    z = pd.concat([pd.read_csv(f, encoding="utf-8-sig") for f in archivos[-2:]]); z = z[z.liga == "lmp"]
     z = z[(z.local.map(M.ap) == j["h"]) & (z.visita.map(M.ap) == j["a"])]
     if z.empty: return r
     d = (pd.to_datetime(z.inicio_utc, utc=True).dt.tz_localize(None) - j["ini"]).abs(); z = z[(d == d.min()) & (d <= pd.Timedelta(hours=2))]
