@@ -5,12 +5,13 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 ### New York Giants @ Detroit Lions
 2026-12-28, 19:15 h CDMX · Ford Field
 
-- Pick 1: **Detroit Lions -6**: 50.3 % de probabilidad, momio 1.90 (-111) en DraftKings, EV -4.3 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1: **Under 50.5**: 52.2 % de probabilidad, momio 1.93 (-108) en DraftKings, EV +0.6 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN.
+- Pick 2: **Detroit Lions -6**: 50.3 % de probabilidad, momio 1.90 (-111) en DraftKings, EV -4.3 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
-- Marcador esperado: New York Giants 22.2, Detroit Lions 28.2 (total 50.5)
+- Marcador esperado: New York Giants 22.2, Detroit Lions 28.2 (total 50.4)
 - Ganador: Detroit Lions, 71.6 % (línea de la casa sin comisión)
-- Total: Over 50.5, 50.3 % (línea de la casa sin comisión)
+- Total: Under 50.5, 52.2 % (línea de la casa sin comisión más los ángulos medidos)
 - Hándicap: Detroit Lions -6, 50.3 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Detroit Lions 69.1 %, marcador 21.7 a 28.7 (visita, local). Es referencia, no otro pick.
 
@@ -23,6 +24,11 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 - Mercado: Detroit Lions pasó de 68.1 % a 71.6 % desde la apertura; total de 48.5 a 50.5; 97 % de los boletos al ganador van con Detroit Lions; 63 % de los boletos del total van al Over.
 - Ángulos. A favor de Detroit Lions: dominio de tiros o yardas (4.4 pp); racha en dosis (el mas caliente) (2.0 pp); supera al modelo en sus ultimos 10 (2.0 pp); record en juegos cerrados (0.1 pp).
 - Ángulos. A favor de New York Giants: conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
+- Ángulos. Del total, ya sumados a su probabilidad: juego de noche, lunes; juntos dan +2.5 puntos al Under.
+
+**Por qué Under 50.5**
+- A favor: nuestro modelo por su cuenta le da 53.0 %; sus últimos 10 juegos promedian 47.8 en total; los ángulos medidos le dan +2.5 puntos.
+- En contra: la línea del total pasó de 48.5 a 50.5; es casi un volado: 52.2 %.
 
 **Por qué Detroit Lions -6**
 - A favor: nuestro modelo por su cuenta le da 51.4 %; últimos 10: 9 ganados contra 5 del rival; la suma de ángulos va a favor (+8.1 pp); la línea se movió 3.5 puntos hacia este lado.

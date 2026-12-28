@@ -51,6 +51,6 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Over 50.5**
 - A favor: nuestro modelo por su cuenta le da 55.7 %; sus últimos 10 juegos promedian 53.5 en total.
-- En contra: al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
+- En contra: la línea del total pasó de 51.5 a 50.5; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
 _Lectura preliminar: se fija el día del partido._

@@ -24,7 +24,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 
 **Por qué Over 147.5**
 - A favor: nuestro modelo por su cuenta le da 59.8 %; sus últimos 10 juegos promedian 150.3 en total; los ángulos del total suman +1.05.
-- En contra: al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
+- En contra: la línea del total pasó de 148.5 a 147.5; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -134,7 +134,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+1.03 puntos); triples en sus juegos contra su temporada (-0.05 puntos); posesiones en sus juegos (+0.97 puntos); tasa de triples de los dos (-0.11 puntos); choque de ritmos (+0.50 puntos).
 
 **Por qué Over 150.5**
-- A favor: nuestro modelo por su cuenta le da 55.9 %; sus últimos 10 juegos promedian 152.6 en total; los ángulos del total suman +2.99.
+- A favor: nuestro modelo por su cuenta le da 55.9 %; sus últimos 10 juegos promedian 152.6 en total; la línea del total pasó de 148.5 a 150.5; los ángulos del total suman +2.99.
 - En contra: al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
 
 _Lectura preliminar: se fija el día del partido._

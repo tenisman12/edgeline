@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-27 21:43 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-27 22:39 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 ## 2026-12-28
 
@@ -36,7 +36,7 @@ Actualizado 2026-12-27 21:43 CDMX. El análisis completo de cada partido está e
 - NCAAMB 18:30, Mississippi Valley State Delta Devils @ Texas Tech Red Raiders: Under 135.5 50.6 % (preliminar)
 - NCAAMB 19:00, Washington State Cougars @ LSU Tigers: LSU Tigers -20.5 50.6 % (preliminar)
 - NCAAMB 20:00, Incarnate Word Cardinals @ Arizona Wildcats: Over 150.5 50.6 % (preliminar)
-- NFL 19:15, New York Giants @ Detroit Lions: Detroit Lions -6 50.3 % (preliminar)
+- NFL 19:15, New York Giants @ Detroit Lions: Under 50.5 52.2 % + Detroit Lions -6 50.3 % (preliminar)
 - NHL 13:00, Vegas Golden Knights @ Minnesota Wild: Minnesota Wild gana 56.4 % (preliminar)
 - NHL 18:00, Detroit Red Wings @ Buffalo Sabres: Buffalo Sabres gana 56.4 % (preliminar)
 - NHL 18:00, Nashville Predators @ Florida Panthers: Florida Panthers gana 60.9 % + Under 6.5 53.2 % (preliminar)
