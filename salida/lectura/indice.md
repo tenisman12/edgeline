@@ -1,13 +1,15 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-27 23:24 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-27 23:43 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+
+**Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
 ## 2026-12-28
 
 **Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)
-1. NHL, 18:00 h, Edmonton Oilers @ Washington Capitals. **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor. _(preliminar)_
-2. NHL, 18:00 h, Tampa Bay Lightning @ Carolina Hurricanes. **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor. _(preliminar)_
-3. NHL, 13:00 h, Vegas Golden Knights @ Minnesota Wild. **Under 6.5**: 52.6 % de probabilidad, momio 1.82 (-122) en DraftKings, EV -4.2 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor. _(preliminar)_
+1. NHL, 18:00 h, Edmonton Oilers @ Washington Capitals. **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor. _(preliminar)_
+2. NHL, 18:00 h, Tampa Bay Lightning @ Carolina Hurricanes. **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor. _(preliminar)_
+3. NHL, 13:00 h, Vegas Golden Knights @ Minnesota Wild. **Under 6.5**: 52.6 % de probabilidad, momio 1.82 (-122) en Draft Kings, EV -4.2 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor. _(preliminar)_
 
 **Todos los partidos**
 - AHL 17:30, Charlotte Checkers @ Cleveland Monsters: Charlotte Checkers gana 55.2 % (preliminar)
@@ -25,11 +27,11 @@ Actualizado 2026-12-27 23:24 CDMX. El análisis completo de cada partido está e
 - LMP 20:10, Venados de Mazatlan @ Yaquis de Obregon: Yaquis de Obregon gana 67.5 % (preliminar)
 - LMP 20:30, Caneros de los Mochis @ Algodoneros de Guasave: Algodoneros de Guasave gana 52.2 % (preliminar)
 - LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Naranjeros de Hermosillo gana 67.6 % (preliminar)
-- NBA 18:30, New Orleans Pelicans @ Toronto Raptors: Toronto Raptors -5.5 51.6 % (preliminar)
+- NBA 18:30, New Orleans Pelicans @ Toronto Raptors: Over 223.5 50.2 % (preliminar)
 - NBA 19:00, Cleveland Cavaliers @ Boston Celtics: Over 222.5 50.2 % (preliminar)
 - NBA 20:00, Golden State Warriors @ Phoenix Suns: Over 218.5 50.0 % (preliminar)
 - NBA 21:30, Minnesota Timberwolves @ Denver Nuggets: Over 229.5 50.0 % (preliminar)
-- NCAAFB 13:00, Army Black Knights @ Virginia Tech Hokies: Army Black Knights gana 61.6 % (preliminar)
+- NCAAFB 13:00, Army Black Knights @ Virginia Tech Hokies: Army Black Knights gana 62.1 % (preliminar)
 - NCAAFB 16:00, Duke Blue Devils @ Arizona Wildcats: Over 50.5 50.4 % (preliminar)
 - NCAAMB 18:00, Gardner-Webb Runnin' Bulldogs @ Kentucky Wildcats: Under 146.5 50.2 % (preliminar)
 - NCAAMB 18:00, Jackson State Tigers @ Ole Miss Rebels: Over 141.5 50.9 % (preliminar)

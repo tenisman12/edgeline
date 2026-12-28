@@ -5,6 +5,8 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 ### HV 71 @ Djurgårdens IF
 2026-12-28, 12:00 h CDMX · Avicii Arena
 
+Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
+
 - Pick 1: **Djurgårdens IF gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 
 **Predicciones**
@@ -34,6 +36,8 @@ _Lectura preliminar: se fija el día del partido._
 
 ### IF Malmö Redhawks @ IF Björklöven
 2026-12-28, 12:00 h CDMX · Visionite Arena
+
+Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
 
 - Pick 1: **IF Björklöven gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 
@@ -65,6 +69,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Luleå HF @ Linköping HC
 2026-12-28, 12:00 h CDMX · Saab Arena
 
+Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
+
 - Pick 1: **Linköping HC gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 
 **Predicciones**
@@ -95,6 +101,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Färjestad BK @ Rögle BK
 2026-12-28, 12:00 h CDMX · Catena Arena
 
+Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
+
 - Pick 1: **Rögle BK gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 
 **Predicciones**
@@ -124,6 +132,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Skellefteå AIK @ Timrå IK
 2026-12-28, 12:00 h CDMX · SCA Arena
 
+Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
+
 - Pick 1: **Timrå IK gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 
 **Predicciones**
@@ -152,6 +162,8 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Brynäs IF @ Växjö Lakers HC
 2026-12-28, 12:00 h CDMX · Vida Arena
+
+Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
 
 - Pick 1: **Växjö Lakers HC gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 

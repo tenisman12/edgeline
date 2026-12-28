@@ -50,13 +50,13 @@ _Lectura preliminar: se fija el día del partido._
 - HIFK: récord 18-16, racha W3, últimos 10: 6-4 (anota 3.3, recibe 2.5). Osciladores: forma +0.05, ataque +0.16, defensa -0.07, diferencia últimos 5 +0.2, estable, RSI10 70.
 - JYP: récord 21-12, racha W2, últimos 10: 4-6 (anota 2.3, recibe 2.2). Osciladores: forma -0.23, ataque -0.29, defensa -0.23, diferencia últimos 5 +0.3, bajando, RSI10 53.
 - Entre ellos: JYP ganó 6 de 10.
-- Ángulos. A favor de HIFK: revancha (perdio el ultimo cruce) (3.0 pp).
+- Ángulos. A favor de HIFK: revancha (perdio el ultimo cruce) (3.0 pp); ultimo juego de gira del visitante (0.6 pp).
 - Ángulos. A favor de JYP: gira del visitante (2+ seguidos de visita) (0.9 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (+0.01 goles); gira del visitante 3+ (+0.01 goles); tras paliza (cuenta) (-0.02 goles).
 
 **Por qué JYP gana**
 - A favor: nuestro modelo por su cuenta le da 61.1 %.
-- En contra: últimos 10: 4 ganados contra 6 del rival; la suma de ángulos va en contra (-2.1 pp).
+- En contra: últimos 10: 4 ganados contra 6 del rival; la suma de ángulos va en contra (-2.7 pp).
 
 _Lectura preliminar: se fija el día del partido._
 

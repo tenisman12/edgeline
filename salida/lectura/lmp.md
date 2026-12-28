@@ -8,7 +8,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 - Pick 1: **Charros de Jalisco gana**: 51.1 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
-- Marcador esperado: Aguilas de Mexicali 6.5, Charros de Jalisco 6.5 (total 13.0)
+- Marcador esperado: Aguilas de Mexicali 6.4, Charros de Jalisco 6.4 (total 12.8)
 - Ganador: Charros de Jalisco, 51.1 % (nuestro modelo)
 - Hándicap: Aguilas de Mexicali +1.5, 66.5 % (promedio histórico de la liga)
 - Carreras por equipo: Charros de Jalisco: Over 4.5, 65.5 % (nuestro modelo recalibrado)
@@ -20,13 +20,13 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 - Aguilas de Mexicali: récord 38-27, racha W2, últimos 10: 6-4 (anota 4.3, recibe 3.1). Osciladores: forma +0.05, ataque -0.21, defensa -0.30, diferencia últimos 5 -1.4, estable, RSI10 68.
 - Charros de Jalisco: récord 33-32, racha W5, últimos 10: 6-4 (anota 6.8, recibe 5.5). Osciladores: forma +0.07, ataque +0.23, defensa -0.09, diferencia últimos 5 +7.1, estable, RSI10 63.
 - Entre ellos: Charros de Jalisco ganó 68 de 135.
-- Ángulos. A favor de Aguilas de Mexicali: abridor con peor ERA pero mejor FIP que el rival (1.3 pp); RESACA: contra el equipo que viene de ganar por 7+ (1.0 pp); contra el abridor suertudo (su FIP 1.5+ peor que su ERA) (0.6 pp); racha de 5+ victorias (0.5 pp); racha en dosis (el mas caliente) (0.4 pp); tras ganar por mucho (0.3 pp); record en juegos cerrados (0.2 pp); ventaja de ponches (pitcheo - bateo) (0.1 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.0 pp).
+- Ángulos. A favor de Aguilas de Mexicali: RESACA: contra el equipo que viene de ganar por 7+ (1.0 pp); racha de 5+ victorias (0.5 pp); contra el abridor caliente (su equipo +3 o mas en sus aperturas) (0.5 pp); a favor del abridor caliente (su equipo +3 o mas en sus aperturas) (0.5 pp); racha en dosis (el mas caliente) (0.4 pp); tras ganar por mucho (0.3 pp); record en juegos cerrados (0.2 pp); ventaja de ponches (pitcheo - bateo) (0.1 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.0 pp).
 - Ángulos. A favor de Charros de Jalisco: revancha (perdio el ultimo cruce) (0.9 pp); primer juego de serie (0.5 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); bullpen cargado (entradas de relevo en 3 dias) (0.4 pp); dias seguidos jugando (0.1 pp); supera al modelo en sus ultimos 10 (0.0 pp).
 - Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); tras paliza (cuenta) (+0.06 carreras); BABIP en sus juegos (-0.04 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+0.62 carreras).
 
 **Por qué Charros de Jalisco gana**
 - A favor: nuestro modelo por su cuenta le da 51.1 %.
-- En contra: la suma de ángulos va en contra (-2.1 pp); es casi un volado: 51.1 %.
+- En contra: la suma de ángulos va en contra (-1.1 pp); es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -38,7 +38,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Tomateros de Culiacan gana**: 68.6 % de probabilidad, sin momio todavía. Conviene desde 1.46 (-217). Monto: 1,000 MXN solo a 1.46 (-217) o mejor.
 
 **Predicciones**
-- Marcador esperado: Mayos de Navojoa 4.1, Tomateros de Culiacan 5.5 (total 9.6)
+- Marcador esperado: Mayos de Navojoa 4.1, Tomateros de Culiacan 5.4 (total 9.5)
 - Ganador: Tomateros de Culiacan, 68.6 % (nuestro modelo)
 - Hándicap: Tomateros de Culiacan -1.5, 54.1 % (promedio histórico de la liga)
 - Carreras por equipo: Tomateros de Culiacan: Over 4.5, 60.6 % (nuestro modelo recalibrado)
@@ -111,11 +111,11 @@ _Lectura preliminar: se fija el día del partido._
 - Algodoneros de Guasave: récord 35-27, racha L3, últimos 10: 3-7 (anota 4.7, recibe 5.5). Osciladores: forma -0.28, ataque -0.06, defensa +0.11, diferencia últimos 5 -0.3, bajando, RSI10 33.
 - Entre ellos: Algodoneros de Guasave ganó 46 de 85.
 - Ángulos. A favor de Algodoneros de Guasave: REBOTE: underdog que viene de 3+ derrotas (1.4 pp); abridor con peor ERA pero mejor FIP que el rival (1.3 pp); revancha (perdio el ultimo cruce) (0.9 pp); primer juego de serie (0.5 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.3 pp); racha en dosis (el mas caliente) (0.2 pp); Pitagoras (record arriba de su diferencial) (0.2 pp); supera al modelo en sus ultimos 10 (0.1 pp).
-- Ángulos. A favor de Caneros de los Mochis: contra el abridor caliente (su equipo +3 o mas en sus aperturas) (0.5 pp); a favor del abridor caliente (su equipo +3 o mas en sus aperturas) (0.5 pp); bullpen cargado (entradas de relevo en 3 dias) (0.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); record en juegos cerrados (0.1 pp); ventaja de ponches (pitcheo - bateo) (0.1 pp).
+- Ángulos. A favor de Caneros de los Mochis: bullpen cargado (entradas de relevo en 3 dias) (0.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); record en juegos cerrados (0.1 pp); ventaja de ponches (pitcheo - bateo) (0.1 pp).
 - Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); BABIP en sus juegos (-0.01 carreras); ponches esperados del juego (-0.01 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+1.38 carreras).
 
 **Por qué Algodoneros de Guasave gana**
-- A favor: nuestro modelo por su cuenta le da 52.2 %; la suma de ángulos va a favor (+3.1 pp).
+- A favor: nuestro modelo por su cuenta le da 52.2 %; la suma de ángulos va a favor (+4.1 pp).
 - En contra: últimos 10: 3 ganados contra 4 del rival; es casi un volado: 52.2 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -128,7 +128,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Naranjeros de Hermosillo gana**: 67.6 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
 
 **Predicciones**
-- Marcador esperado: Jaguares de Nayarit 4.0, Naranjeros de Hermosillo 5.3 (total 9.3)
+- Marcador esperado: Jaguares de Nayarit 3.9, Naranjeros de Hermosillo 5.1 (total 9.1)
 - Ganador: Naranjeros de Hermosillo, 67.6 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 51.8 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 59.5 % (nuestro modelo recalibrado)
@@ -140,12 +140,12 @@ _Lectura preliminar: se fija el día del partido._
 - Jaguares de Nayarit: récord 22-41, racha L4, últimos 10: 2-8 (anota 2.6, recibe 6.3). Osciladores: forma -0.15, ataque -0.46, defensa -0.06, diferencia últimos 5 -4.1, estable, RSI10 11.
 - Naranjeros de Hermosillo: récord 36-28, racha W1, últimos 10: 7-3 (anota 5.1, recibe 2.7). Osciladores: forma +0.18, ataque -0.04, defensa -0.40, diferencia últimos 5 +2.8, subiendo, RSI10 80.
 - Entre ellos: Naranjeros de Hermosillo ganó 8 de 11.
-- Ángulos. A favor de Jaguares de Nayarit: REBOTE: underdog que viene de 3+ derrotas (1.4 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.2 pp); RESACA: contra el equipo que viene de ganar por 7+ (1.0 pp); fin de temporada: debil vs en contienda (0.7 pp); racha en dosis (el mas caliente) (0.6 pp); tras perder por 7 o mas (0.6 pp); supera al modelo en sus ultimos 10 (0.5 pp); perdio su ultimo juego (0.5 pp); tras ganar por mucho (0.3 pp); Pitagoras (record arriba de su diferencial) (0.3 pp); record en juegos cerrados (0.1 pp).
+- Ángulos. A favor de Jaguares de Nayarit: REBOTE: underdog que viene de 3+ derrotas (1.4 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.2 pp); RESACA: contra el equipo que viene de ganar por 7+ (1.0 pp); fin de temporada: debil vs en contienda (0.7 pp); racha en dosis (el mas caliente) (0.6 pp); tras perder por 7 o mas (0.6 pp); supera al modelo en sus ultimos 10 (0.5 pp); perdio su ultimo juego (0.5 pp); tras ganar por mucho (0.3 pp); Pitagoras (record arriba de su diferencial) (0.3 pp); underdog con mejor abridor por FIP (0.1 pp); favorito con peor abridor por FIP (0.1 pp); record en juegos cerrados (0.1 pp).
 - Ángulos. A favor de Naranjeros de Hermosillo: revancha (perdio el ultimo cruce) (0.9 pp); primer juego de serie (0.5 pp); FAV CORTO: favorito de -143 o mas corto (0.3 pp); bullpen cargado (entradas de relevo en 3 dias) (0.1 pp); ventaja de ponches (pitcheo - bateo) (0.1 pp).
 - Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); tras paliza (cuenta) (+0.12 carreras); BABIP en sus juegos (+0.01 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+0.70 carreras).
 
 **Por qué Naranjeros de Hermosillo gana**
 - A favor: nuestro modelo por su cuenta le da 67.6 %; últimos 10: 7 ganados contra 2 del rival.
-- En contra: la suma de ángulos va en contra (-5.2 pp).
+- En contra: la suma de ángulos va en contra (-5.5 pp).
 
 _Lectura preliminar: se fija el día del partido._

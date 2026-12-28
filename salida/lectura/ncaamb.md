@@ -5,7 +5,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 ### Gardner-Webb Runnin' Bulldogs @ Kentucky Wildcats
 2026-12-28, 18:00 h CDMX · Rupp Arena
 
-- Pick 1: **Under 146.5**: 50.2 % de probabilidad, momio 1.90 (-111) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Under 146.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
 - Marcador esperado: Gardner-Webb Runnin' Bulldogs 58.0, Kentucky Wildcats 88.5 (total 146.5)
@@ -33,7 +33,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Jackson State Tigers @ Ole Miss Rebels
 2026-12-28, 18:00 h CDMX · The Sandy and John Black Pavilion at Ole Miss
 
-- Pick 1: **Over 141.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 1: **Over 141.5**: 50.9 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
 
 **Predicciones**
 - Marcador esperado: Jackson State Tigers 53.5, Ole Miss Rebels 88.0 (total 141.5)
@@ -60,7 +60,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Mississippi Valley State Delta Devils @ Texas Tech Red Raiders
 2026-12-28, 18:30 h CDMX · United Supermarkets Arena
 
-- Pick 1: **Under 132.5**: 50.2 % de probabilidad, momio 1.90 (-111) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Under 132.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
 - Marcador esperado: Mississippi Valley State Delta Devils 47.5, Texas Tech Red Raiders 85.0 (total 132.5)
@@ -88,11 +88,11 @@ _Lectura preliminar: se fija el día del partido._
 ### Washington State Cougars @ LSU Tigers
 2026-12-28, 19:00 h CDMX · Pete Maravich Assembly Center
 
-- Pick 1: **LSU Tigers -20.5**: 50.6 % de probabilidad, momio 1.89 (-113) en DraftKings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 1: **LSU Tigers -20.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 
 **Predicciones**
 - Marcador esperado: Washington State Cougars 66.0, LSU Tigers 86.5 (total 152.5)
-- Ganador: LSU Tigers, 94.7 % (línea de la casa sin comisión)
+- Ganador: LSU Tigers, 95.9 % (línea de la casa sin comisión)
 - Total: Over 152.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: LSU Tigers -20.5, 50.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: LSU Tigers 94.2 %, marcador 71.4 a 84.3 (visita, local). Es referencia, no otro pick.
@@ -100,7 +100,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Washington State Cougars: récord 6-9, racha W1, últimos 10: 4-6 (anota 71.0, recibe 74.6). Osciladores: forma +0.03, ataque -0.08, defensa -0.04, diferencia últimos 5 -5.3, estable, RSI10 30.
 - LSU Tigers: récord 13-0, racha W13, últimos 10: 10-0 (anota 89.7, recibe 74.6). Osciladores: forma +0.55, ataque +0.12, defensa -0.03, diferencia últimos 5 +12.4, subiendo, RSI10 100.
-- Mercado: LSU Tigers pasó de 94.3 % a 94.7 % desde la apertura; total quieto en 152.5; 95 % de los boletos al ganador van con LSU Tigers; 75 % de los boletos del total van al Over.
+- Mercado: LSU Tigers pasó de 94.3 % a 94.7 % desde la apertura; total quieto en 152.5; 95 % de los boletos al ganador van con LSU Tigers; 78 % de los boletos del total van al Over.
 - Ángulos. A favor de LSU Tigers: gira del visitante (2+ seguidos de visita) (3.7 pp); racha en dosis (el mas caliente) (2.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp).
 - Ángulos. A favor de Washington State Cougars: Pitagoras (record arriba de su diferencial) (3.0 pp); record en juegos cerrados (0.4 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); gira del visitante 3+ (+0.71 puntos); triples en sus juegos contra su temporada (+0.07 puntos); posesiones en sus juegos (-1.31 puntos); tasa de triples de los dos (-0.08 puntos); choque de ritmos (+0.13 puntos).
@@ -116,7 +116,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Incarnate Word Cardinals @ Arizona Wildcats
 2026-12-28, 20:00 h CDMX · McKale Center at ALKEME Arena
 
-- Pick 1: **Under 151.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1: **Under 151.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: Incarnate Word Cardinals 57.5, Arizona Wildcats 94.0 (total 151.5)
