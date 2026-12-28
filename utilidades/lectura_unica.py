@@ -172,7 +172,7 @@ def escribir(out, mej, sello):
     with io.open(os.path.join(dest, "indice.md"), "w", encoding="utf-8") as f:
         f.write("# Lectura única de Edgeline\n\nActualizado %s CDMX. El análisis completo de cada partido está en `<liga>.md`.\n" % sello.replace("T", " "))
         for fecha, ks in mej.items():
-            f.write("\n## %s\n\n**Los mejores del día**\n" % fecha)
+            f.write("\n## %s\n\n**Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)\n" % fecha)
             for i, k in enumerate(ks, 1):
                 f.write("%d. %s, %s h, %s @ %s. %s%s\n" % (i, k["liga"].upper(), k["hora"], k["away"], k["home"], LU.texto_pick(k), "" if k["fija"] else " _(preliminar)_"))
             f.write("\n**Todos los partidos**\n")
