@@ -5,7 +5,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 ### Vegas Golden Knights @ Minnesota Wild
 2026-12-28, 13:00 h CDMX · Grand Casino Arena
 
-- Pick 1: **Minnesota Wild gana**: 56.4 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -4.0 %. Conviene desde 1.78 (-128).
+- Pick 1: **Minnesota Wild gana**: 56.4 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
 
 **Predicciones**
 - Marcador esperado: Vegas Golden Knights 3.1, Minnesota Wild 3.5 (total 6.6)
@@ -38,7 +38,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Detroit Red Wings @ Buffalo Sabres
 2026-12-28, 18:00 h CDMX · KeyBank Center
 
-- Pick 1: **Buffalo Sabres gana**: 56.4 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -4.0 %. Conviene desde 1.78 (-128).
+- Pick 1: **Buffalo Sabres gana**: 56.4 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
 
 **Predicciones**
 - Marcador esperado: Detroit Red Wings 3.1, Buffalo Sabres 3.5 (total 6.6)
@@ -71,8 +71,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Nashville Predators @ Florida Panthers
 2026-12-28, 18:00 h CDMX · Amerant Bank Arena
 
-- Pick 1: **Florida Panthers gana**: 60.9 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -4.3 %. Conviene desde 1.65 (-154).
-- Pick 2: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114).
+- Pick 1: **Florida Panthers gana**: 60.9 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -4.3 %. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
+- Pick 2: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 
 **Predicciones**
 - Marcador esperado: Nashville Predators 2.9, Florida Panthers 3.5 (total 6.5)
@@ -109,8 +109,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Edmonton Oilers @ Washington Capitals
 2026-12-28, 18:00 h CDMX · Capital One Arena
 
-- Pick 1: **Washington Capitals gana**: 58.3 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -4.1 %. Conviene desde 1.72 (-139).
-- Pick 2: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114).
+- Pick 1: **Washington Capitals gana**: 58.3 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -4.1 %. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor.
+- Pick 2: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 
 **Predicciones**
 - Marcador esperado: Edmonton Oilers 3.0, Washington Capitals 3.5 (total 6.5)
@@ -147,8 +147,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Tampa Bay Lightning @ Carolina Hurricanes
 2026-12-28, 18:00 h CDMX · Lenovo Center
 
-- Pick 1: **Carolina Hurricanes gana**: 63.1 % de probabilidad, momio 1.52 (-192) en DraftKings, EV -4.0 %. Conviene desde 1.59 (-169).
-- Pick 2: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118).
+- Pick 1: **Carolina Hurricanes gana**: 63.1 % de probabilidad, momio 1.52 (-192) en DraftKings, EV -4.0 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
+- Pick 2: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 
 **Predicciones**
 - Marcador esperado: Tampa Bay Lightning 2.8, Carolina Hurricanes 3.6 (total 6.4)
@@ -185,7 +185,7 @@ _Lectura preliminar: se fija el día del partido._
 ### San Jose Sharks @ Winnipeg Jets
 2026-12-28, 19:00 h CDMX · Canada Life Centre
 
-- Pick 1: **Winnipeg Jets gana**: 57.2 % de probabilidad, momio 1.68 (-148) en DraftKings, EV -4.1 %. Conviene desde 1.75 (-133).
+- Pick 1: **Winnipeg Jets gana**: 57.2 % de probabilidad, momio 1.68 (-148) en DraftKings, EV -4.1 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
 
 **Predicciones**
 - Marcador esperado: San Jose Sharks 3.1, Winnipeg Jets 3.6 (total 6.7)
@@ -218,7 +218,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Los Angeles Kings @ Vancouver Canucks
 2026-12-28, 20:30 h CDMX · Rogers Arena
 
-- Pick 1: **Under 6.5**: 52.6 % de probabilidad, momio 1.82 (-122) en DraftKings, EV -4.2 %. Conviene desde 1.91 (-110).
+- Pick 1: **Under 6.5**: 52.6 % de probabilidad, momio 1.82 (-122) en DraftKings, EV -4.2 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 
 **Predicciones**
 - Marcador esperado: Los Angeles Kings 3.7, Vancouver Canucks 2.8 (total 6.5)

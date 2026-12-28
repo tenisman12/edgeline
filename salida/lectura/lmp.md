@@ -5,7 +5,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 ### Aguilas de Mexicali @ Charros de Jalisco
 2026-12-28, 19:30 h CDMX · Estadio Panamericano de los Charros
 
-- Pick 1: **Charros de Jalisco gana**: 50.3 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101).
+- Pick 1: **Charros de Jalisco gana**: 50.3 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: Aguilas de Mexicali 6.4, Charros de Jalisco 6.4 (total 12.8)
@@ -35,7 +35,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Mayos de Navojoa @ Tomateros de Culiacan
 2026-12-28, 20:05 h CDMX · Estadio Juan Ley Fong
 
-- Pick 1: **Tomateros de Culiacan gana**: 67.8 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208).
+- Pick 1: **Tomateros de Culiacan gana**: 67.8 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
 
 **Predicciones**
 - Marcador esperado: Mayos de Navojoa 4.1, Tomateros de Culiacan 5.4 (total 9.5)
@@ -65,7 +65,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Venados de Mazatlan @ Yaquis de Obregon
 2026-12-28, 20:10 h CDMX · Estadio de los Yaquis
 
-- Pick 1: **Yaquis de Obregon gana**: 67.7 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208).
+- Pick 1: **Yaquis de Obregon gana**: 67.7 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
 
 **Predicciones**
 - Marcador esperado: Venados de Mazatlan 3.9, Yaquis de Obregon 5.1 (total 9.1)
@@ -95,7 +95,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Caneros de los Mochis @ Algodoneros de Guasave
 2026-12-28, 20:30 h CDMX · Kuroda Park
 
-- Pick 1: **Algodoneros de Guasave gana**: 52.3 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109).
+- Pick 1: **Algodoneros de Guasave gana**: 52.3 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
 
 **Predicciones**
 - Marcador esperado: Caneros de los Mochis 4.6, Algodoneros de Guasave 4.7 (total 9.3)
@@ -125,7 +125,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Jaguares de Nayarit @ Naranjeros de Hermosillo
 2026-12-28, 20:30 h CDMX · Estadio Fernando Valenzuela
 
-- Pick 1: **Naranjeros de Hermosillo gana**: 66.6 % de probabilidad, sin momio todavía. Conviene desde 1.51 (-196).
+- Pick 1: **Naranjeros de Hermosillo gana**: 66.6 % de probabilidad, sin momio todavía. Conviene desde 1.51 (-196). Monto: 1,000 MXN solo a 1.51 (-196) o mejor.
 
 **Predicciones**
 - Marcador esperado: Jaguares de Nayarit 4.0, Naranjeros de Hermosillo 5.1 (total 9.1)

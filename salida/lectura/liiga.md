@@ -5,7 +5,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 ### Tappara @ K-Espoo
 2026-12-28, 09:30 h CDMX · Tapiolan monitoimiareena
 
-- Pick 1: **Tappara gana**: 51.2 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104).
+- Pick 1: **Tappara gana**: 51.2 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Tappara 2.8, K-Espoo 2.7 (total 5.5)
@@ -35,7 +35,7 @@ _Lectura preliminar: se fija el día del partido._
 ### HIFK @ JYP
 2026-12-28, 10:30 h CDMX · Jyväskylän jäähalli
 
-- Pick 1: **JYP gana**: 61.1 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156).
+- Pick 1: **JYP gana**: 61.1 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 1,000 MXN solo a 1.64 (-156) o mejor.
 
 **Predicciones**
 - Marcador esperado: HIFK 2.5, JYP 3.0 (total 5.5)
@@ -65,7 +65,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Kärpät @ KooKoo
 2026-12-28, 10:30 h CDMX · Kouvolan jäähalli
 
-- Pick 1: **KooKoo gana**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132).
+- Pick 1: **KooKoo gana**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
 
 **Predicciones**
 - Marcador esperado: Kärpät 2.6, KooKoo 3.0 (total 5.6)
@@ -95,7 +95,7 @@ _Lectura preliminar: se fija el día del partido._
 ### KalPa @ Lukko
 2026-12-28, 10:30 h CDMX · Rauman jäähalli / Äijänsuo Areena
 
-- Pick 1: **Lukko gana**: 65.4 % de probabilidad, sin momio todavía. Conviene desde 1.53 (-189).
+- Pick 1: **Lukko gana**: 65.4 % de probabilidad, sin momio todavía. Conviene desde 1.53 (-189). Monto: 1,000 MXN solo a 1.53 (-189) o mejor.
 
 **Predicciones**
 - Marcador esperado: KalPa 2.3, Lukko 3.1 (total 5.5)
@@ -124,7 +124,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Pelicans @ SaiPa
 2026-12-28, 10:30 h CDMX · Lappeenrannan jäähalli I
 
-- Pick 1: **SaiPa gana**: 62.5 % de probabilidad, sin momio todavía. Conviene desde 1.60 (-167).
+- Pick 1: **SaiPa gana**: 62.5 % de probabilidad, sin momio todavía. Conviene desde 1.60 (-167). Monto: 1,000 MXN solo a 1.60 (-167) o mejor.
 
 **Predicciones**
 - Marcador esperado: Pelicans 2.4, SaiPa 3.0 (total 5.3)

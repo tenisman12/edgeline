@@ -5,7 +5,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 ### Charlotte Checkers @ Cleveland Monsters
 2026-12-28, 17:30 h CDMX · Rocket Arena
 
-- Pick 1: **Charlotte Checkers gana**: 55.2 % de probabilidad, sin momio todavía. Conviene desde 1.82 (-122).
+- Pick 1: **Charlotte Checkers gana**: 55.2 % de probabilidad, sin momio todavía. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
 
 **Predicciones**
 - Marcador esperado: Charlotte Checkers 3.1, Cleveland Monsters 2.9 (total 6.0)
@@ -35,7 +35,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Henderson Silver Knights @ Calgary Wranglers
 2026-12-28, 18:00 h CDMX · Scotiabank Saddledome
 
-- Pick 1: **Henderson Silver Knights gana**: 55.7 % de probabilidad, sin momio todavía. Conviene desde 1.80 (-125).
+- Pick 1: **Henderson Silver Knights gana**: 55.7 % de probabilidad, sin momio todavía. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
 
 **Predicciones**
 - Marcador esperado: Henderson Silver Knights 3.1, Calgary Wranglers 2.8 (total 6.0)
@@ -65,7 +65,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Rockford IceHogs @ Milwaukee Admirals
 2026-12-28, 18:30 h CDMX · UW-Milwaukee Panther Arena
 
-- Pick 1: **Milwaukee Admirals gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141).
+- Pick 1: **Milwaukee Admirals gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 
 **Predicciones**
 - Marcador esperado: Rockford IceHogs 2.7, Milwaukee Admirals 3.2 (total 6.0)

@@ -5,7 +5,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 ### HV 71 @ Djurgårdens IF
 2026-12-28, 12:00 h CDMX · Avicii Arena
 
-- Pick 1: **Djurgårdens IF gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141).
+- Pick 1: **Djurgårdens IF gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 
 **Predicciones**
 - Marcador esperado: HV 71 2.4, Djurgårdens IF 2.9 (total 5.3)
@@ -35,7 +35,7 @@ _Lectura preliminar: se fija el día del partido._
 ### IF Malmö Redhawks @ IF Björklöven
 2026-12-28, 12:00 h CDMX · Visionite Arena
 
-- Pick 1: **IF Björklöven gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141).
+- Pick 1: **IF Björklöven gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 
 **Predicciones**
 - Marcador esperado: IF Malmö Redhawks 2.4, IF Björklöven 2.8 (total 5.2)
@@ -65,7 +65,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Luleå HF @ Linköping HC
 2026-12-28, 12:00 h CDMX · Saab Arena
 
-- Pick 1: **Linköping HC gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141).
+- Pick 1: **Linköping HC gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 
 **Predicciones**
 - Marcador esperado: Luleå HF 2.5, Linköping HC 2.9 (total 5.4)
@@ -95,7 +95,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Färjestad BK @ Rögle BK
 2026-12-28, 12:00 h CDMX · Catena Arena
 
-- Pick 1: **Rögle BK gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141).
+- Pick 1: **Rögle BK gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 
 **Predicciones**
 - Marcador esperado: Färjestad BK 2.5, Rögle BK 3.0 (total 5.5)
@@ -124,7 +124,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Skellefteå AIK @ Timrå IK
 2026-12-28, 12:00 h CDMX · SCA Arena
 
-- Pick 1: **Timrå IK gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141).
+- Pick 1: **Timrå IK gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 
 **Predicciones**
 - Marcador esperado: Skellefteå AIK 2.6, Timrå IK 3.0 (total 5.6)
@@ -153,7 +153,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Brynäs IF @ Växjö Lakers HC
 2026-12-28, 12:00 h CDMX · Vida Arena
 
-- Pick 1: **Växjö Lakers HC gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141).
+- Pick 1: **Växjö Lakers HC gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 
 **Predicciones**
 - Marcador esperado: Brynäs IF 2.5, Växjö Lakers HC 2.9 (total 5.4)

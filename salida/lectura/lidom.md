@@ -5,7 +5,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 ### Estrellas Orientales @ Leones del Escogido
 2026-12-28, 17:15 h CDMX · Estadio Quisqueya Juan Marichal
 
-- Pick 1: **Leones del Escogido gana**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120).
+- Pick 1: **Leones del Escogido gana**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
 
 **Predicciones**
 - Marcador esperado: Estrellas Orientales 5.2, Leones del Escogido 5.6 (total 10.8)
@@ -35,7 +35,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Tigres del Licey @ Aguilas Cibaenas
 2026-12-28, 17:30 h CDMX · Estadio Cibao
 
-- Pick 1: **Aguilas Cibaenas gana**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120).
+- Pick 1: **Aguilas Cibaenas gana**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
 
 **Predicciones**
 - Marcador esperado: Tigres del Licey 4.4, Aguilas Cibaenas 4.7 (total 9.1)

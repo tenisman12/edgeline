@@ -5,7 +5,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 ### Army Black Knights @ Virginia Tech Hokies
 2026-12-28, 13:00 h CDMX · Navy-Marine Corps Memorial Stadium
 
-- Pick 1: **Army Black Knights gana**: 60.0 % de probabilidad, momio 1.60 (-166) en DraftKings, EV -3.9 %. Conviene desde 1.67 (-149).
+- Pick 1: **Army Black Knights gana**: 60.0 % de probabilidad, momio 1.60 (-166) en DraftKings, EV -3.9 %. Conviene desde 1.67 (-149). Monto: 1,000 MXN solo a 1.67 (-149) o mejor.
 
 **Predicciones**
 - Marcador esperado: Army Black Knights 23.2, Virginia Tech Hokies 20.2 (total 43.5)
@@ -33,7 +33,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Duke Blue Devils @ Arizona Wildcats
 2026-12-28, 16:00 h CDMX · Snapdragon Stadium
 
-- Pick 1: **Over 50.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101).
+- Pick 1: **Over 50.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: Duke Blue Devils 20.5, Arizona Wildcats 30.0 (total 50.5)

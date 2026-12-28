@@ -1,14 +1,13 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-27 21:29 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-27 21:43 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 ## 2026-12-28
 
-**Los mejores del día**
-1. NHL, 18:00 h, Tampa Bay Lightning @ Carolina Hurricanes. **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). _(preliminar)_
-2. NHL, 18:00 h, Nashville Predators @ Florida Panthers. **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). _(preliminar)_
-3. NHL, 18:00 h, Edmonton Oilers @ Washington Capitals. **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). _(preliminar)_
-4. NHL, 20:30 h, Los Angeles Kings @ Vancouver Canucks. **Under 6.5**: 52.6 % de probabilidad, momio 1.82 (-122) en DraftKings, EV -4.2 %. Conviene desde 1.91 (-110). _(preliminar)_
+**Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)
+1. NHL, 18:00 h, Tampa Bay Lightning @ Carolina Hurricanes. **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor. _(preliminar)_
+2. NHL, 18:00 h, Nashville Predators @ Florida Panthers. **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. _(preliminar)_
+3. NHL, 18:00 h, Edmonton Oilers @ Washington Capitals. **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. _(preliminar)_
 
 **Todos los partidos**
 - AHL 17:30, Charlotte Checkers @ Cleveland Monsters: Charlotte Checkers gana 55.2 % (preliminar)

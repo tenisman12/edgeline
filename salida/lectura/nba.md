@@ -5,7 +5,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 ### New Orleans Pelicans @ Toronto Raptors
 2026-12-28, 18:30 h CDMX · Scotiabank Arena
 
-- Pick 1: **Toronto Raptors gana**: 64.8 % de probabilidad, sin momio todavía. Conviene desde 1.55 (-182).
+- Pick 1: **Toronto Raptors gana**: 64.8 % de probabilidad, sin momio todavía. Conviene desde 1.55 (-182). Monto: 1,000 MXN solo a 1.55 (-182) o mejor.
 
 **Predicciones**
 - Marcador esperado: New Orleans Pelicans 107.9, Toronto Raptors 115.5 (total 223.4)
@@ -32,7 +32,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Cleveland Cavaliers @ Boston Celtics
 2026-12-28, 19:00 h CDMX · TD Garden
 
-- Pick 1: **Boston Celtics gana**: 82.8 % de probabilidad, sin momio todavía. Conviene desde 1.21 (-476).
+- Pick 1: **Boston Celtics gana**: 82.8 % de probabilidad, sin momio todavía. Conviene desde 1.21 (-476). Monto: 1,000 MXN solo a 1.21 (-476) o mejor.
 
 **Predicciones**
 - Marcador esperado: Cleveland Cavaliers 105.3, Boston Celtics 116.8 (total 222.1)
@@ -59,7 +59,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Golden State Warriors @ Phoenix Suns
 2026-12-28, 20:00 h CDMX · Mortgage Matchup Center
 
-- Pick 1: **Phoenix Suns gana**: 63.1 % de probabilidad, sin momio todavía. Conviene desde 1.59 (-169).
+- Pick 1: **Phoenix Suns gana**: 63.1 % de probabilidad, sin momio todavía. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
 
 **Predicciones**
 - Marcador esperado: Golden State Warriors 108.7, Phoenix Suns 113.3 (total 222.0)
@@ -86,7 +86,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Minnesota Timberwolves @ Denver Nuggets
 2026-12-28, 21:30 h CDMX · Ball Arena
 
-- Pick 1: **Denver Nuggets gana**: 50.4 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101).
+- Pick 1: **Denver Nuggets gana**: 50.4 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: Minnesota Timberwolves 115.1, Denver Nuggets 115.6 (total 230.6)

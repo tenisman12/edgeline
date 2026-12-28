@@ -5,7 +5,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 ### New York Giants @ Detroit Lions
 2026-12-28, 19:15 h CDMX · Ford Field
 
-- Pick 1: **Detroit Lions -6**: 50.3 % de probabilidad, momio 1.90 (-111) en DraftKings, EV -4.3 %. Conviene desde 1.99 (-101).
+- Pick 1: **Detroit Lions -6**: 50.3 % de probabilidad, momio 1.90 (-111) en DraftKings, EV -4.3 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: New York Giants 22.2, Detroit Lions 28.2 (total 50.5)
