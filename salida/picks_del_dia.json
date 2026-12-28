@@ -56,109 +56,7 @@
   "angulos": "'angulos' de cada partido: angulos situacionales activos (nucleo/angulos.py) con su medicion fuera de muestra (modelos/angulos_medidos.json). efecto_pp = cuanto rindio el equipo al que apunta el angulo contra el modelo. Ninguno paso la validacion: no cambian p ni EV. 'angulos_conteo' = cuantos favorecen a cada lado (los de menos de 1 pp no cuentan). Se miden en vivo en salida/angulos_vivo.json."
  },
  "picks_modelo": {
-  "2026-12-27": [
-   {
-    "liga": "nba",
-    "id": "401910205",
-    "fecha": "2026-12-27",
-    "hora": "20:00",
-    "home": "LA Clippers",
-    "away": "Philadelphia 76ers",
-    "mercado": "Spread +11.5",
-    "lado": "home",
-    "pick": "LA Clippers +11.5",
-    "p": 0.514,
-    "cuota": -117.0,
-    "decimal": 1.855,
-    "casa": "DraftKings",
-    "ev": -0.0467,
-    "cuota_min": 1.95,
-    "cuota_min_americana": -105,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.95 (-105) o mejor"
-   },
-   {
-    "liga": "nba",
-    "id": "401910206",
-    "fecha": "2026-12-27",
-    "hora": "20:00",
-    "home": "Los Angeles Lakers",
-    "away": "Memphis Grizzlies",
-    "mercado": "Spread -1.5",
-    "lado": "home",
-    "pick": "Los Angeles Lakers -1.5",
-    "p": 0.5065,
-    "cuota": -113.0,
-    "decimal": 1.885,
-    "casa": "DraftKings",
-    "ev": -0.0453,
-    "cuota_min": 1.98,
-    "cuota_min_americana": -102,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.98 (-102) o mejor"
-   },
-   {
-    "liga": "abl",
-    "id": "mlbapi-851246",
-    "fecha": "2026-12-27",
-    "hora": "21:00",
-    "home": "Perth Heat",
-    "away": "Adelaide Giants",
-    "mercado": "Ganador",
-    "lado": "away",
-    "pick": "Adelaide Giants",
-    "p": 0.6532,
-    "cuota": null,
-    "decimal": null,
-    "casa": null,
-    "ev": null,
-    "cuota_min": 1.54,
-    "cuota_min_americana": -185,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.54 (-185) o mejor"
-   }
-  ],
   "2026-12-28": [
-   {
-    "liga": "nhl",
-    "id": "401893017",
-    "fecha": "2026-12-28",
-    "hora": "19:00",
-    "home": "Winnipeg Jets",
-    "away": "San Jose Sharks",
-    "mercado": "Spread +1.5",
-    "lado": "away",
-    "pick": "San Jose Sharks +1.5",
-    "p": 0.6423,
-    "cuota": -198.0,
-    "decimal": 1.505,
-    "casa": "DraftKings",
-    "ev": -0.0333,
-    "cuota_min": 1.56,
-    "cuota_min_americana": -179,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.56 (-179) o mejor"
-   },
-   {
-    "liga": "nhl",
-    "id": "401893015",
-    "fecha": "2026-12-28",
-    "hora": "18:00",
-    "home": "Washington Capitals",
-    "away": "Edmonton Oilers",
-    "mercado": "Spread +1.5",
-    "lado": "away",
-    "pick": "Edmonton Oilers +1.5",
-    "p": 0.6376,
-    "cuota": -192.0,
-    "decimal": 1.521,
-    "casa": "DraftKings",
-    "ev": -0.0303,
-    "cuota_min": 1.57,
-    "cuota_min_americana": -175,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.57 (-175) o mejor"
-   },
    {
     "liga": "nhl",
     "id": "401893016",
@@ -166,18 +64,21 @@
     "hora": "18:00",
     "home": "Carolina Hurricanes",
     "away": "Tampa Bay Lightning",
-    "mercado": "Ganador",
-    "lado": "home",
-    "pick": "Carolina Hurricanes",
-    "p": 0.6309,
-    "cuota": -192.0,
-    "decimal": 1.521,
-    "casa": "DraftKings",
-    "ev": -0.0405,
-    "cuota_min": 1.59,
-    "cuota_min_americana": -169,
+    "n": 2,
     "nivel": "modelo",
-    "stake": "1 u solo a 1.59 (-169) o mejor"
+    "mercado": "Total 6.5",
+    "lado": "under",
+    "pick": "Under 6.5",
+    "p": 0.5427,
+    "fuente": "casa",
+    "decimal": 1.769,
+    "cuota": -130,
+    "casa": "DraftKings",
+    "ev": -0.04,
+    "cuota_min": 1.85,
+    "cuota_min_americana": -118,
+    "stake": "1 u solo a 1.85 (-118) o mejor",
+    "fija": false
    },
    {
     "liga": "nhl",
@@ -186,18 +87,67 @@
     "hora": "18:00",
     "home": "Florida Panthers",
     "away": "Nashville Predators",
-    "mercado": "Spread +1.5",
-    "lado": "away",
-    "pick": "Nashville Predators +1.5",
-    "p": 0.6199,
-    "cuota": -175.0,
-    "decimal": 1.571,
-    "casa": "DraftKings",
-    "ev": -0.0259,
-    "cuota_min": 1.62,
-    "cuota_min_americana": -161,
+    "n": 2,
     "nivel": "modelo",
-    "stake": "1 u solo a 1.62 (-161) o mejor"
+    "mercado": "Total 6.5",
+    "lado": "under",
+    "pick": "Under 6.5",
+    "p": 0.5325,
+    "fuente": "casa",
+    "decimal": 1.8,
+    "cuota": -125,
+    "casa": "DraftKings",
+    "ev": -0.0415,
+    "cuota_min": 1.88,
+    "cuota_min_americana": -114,
+    "stake": "1 u solo a 1.88 (-114) o mejor",
+    "fija": false
+   },
+   {
+    "liga": "nhl",
+    "id": "401893015",
+    "fecha": "2026-12-28",
+    "hora": "18:00",
+    "home": "Washington Capitals",
+    "away": "Edmonton Oilers",
+    "n": 2,
+    "nivel": "modelo",
+    "mercado": "Total 6.5",
+    "lado": "under",
+    "pick": "Under 6.5",
+    "p": 0.5325,
+    "fuente": "casa",
+    "decimal": 1.8,
+    "cuota": -125,
+    "casa": "DraftKings",
+    "ev": -0.0415,
+    "cuota_min": 1.88,
+    "cuota_min_americana": -114,
+    "stake": "1 u solo a 1.88 (-114) o mejor",
+    "fija": false
+   },
+   {
+    "liga": "nhl",
+    "id": "401893018",
+    "fecha": "2026-12-28",
+    "hora": "20:30",
+    "home": "Vancouver Canucks",
+    "away": "Los Angeles Kings",
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Total 6.5",
+    "lado": "under",
+    "pick": "Under 6.5",
+    "p": 0.5261,
+    "fuente": "casa",
+    "decimal": 1.82,
+    "cuota": -122,
+    "casa": "DraftKings",
+    "ev": -0.0425,
+    "cuota_min": 1.91,
+    "cuota_min_americana": -110,
+    "stake": "1 u solo a 1.91 (-110) o mejor",
+    "fija": false
    }
   ]
  },
@@ -4264,33 +4214,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.6844,
-    "cuota": null,
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Ganador",
+    "lado": "away",
+    "pick": "Tappara gana",
+    "p": 0.5121,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
-    "cuota_min": 1.47,
-    "cuota_min_americana": -213,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.47 (-213) o mejor",
-    "otras": [
-     {
-      "mercado": "Ganador",
-      "lado": "away",
-      "pick": "Tappara",
-      "p": 0.5121,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.96,
-      "cuota_min_americana": -104
-     }
-    ]
-   }
+    "cuota_min": 1.96,
+    "cuota_min_americana": -104,
+    "stake": "1 u solo a 1.96 (-104) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "liiga",
@@ -4907,33 +4847,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.6929,
-    "cuota": null,
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Ganador",
+    "lado": "home",
+    "pick": "JYP gana",
+    "p": 0.611,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
-    "cuota_min": 1.45,
-    "cuota_min_americana": -222,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.45 (-222) o mejor",
-    "otras": [
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "JYP",
-      "p": 0.611,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.64,
-      "cuota_min_americana": -156
-     }
-    ]
-   }
+    "cuota_min": 1.64,
+    "cuota_min_americana": -156,
+    "stake": "1 u solo a 1.64 (-156) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "liiga",
@@ -5571,33 +5501,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.6633,
-    "cuota": null,
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Ganador",
+    "lado": "home",
+    "pick": "KooKoo gana",
+    "p": 0.569,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
-    "cuota_min": 1.51,
-    "cuota_min_americana": -196,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.51 (-196) o mejor",
-    "otras": [
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "KooKoo",
-      "p": 0.569,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.76,
-      "cuota_min_americana": -132
-     }
-    ]
-   }
+    "cuota_min": 1.76,
+    "cuota_min_americana": -132,
+    "stake": "1 u solo a 1.76 (-132) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "liiga",
@@ -6143,33 +6063,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.6932,
-    "cuota": null,
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Ganador",
+    "lado": "home",
+    "pick": "Lukko gana",
+    "p": 0.6541,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
-    "cuota_min": 1.45,
-    "cuota_min_americana": -222,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.45 (-222) o mejor",
-    "otras": [
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "Lukko",
-      "p": 0.6541,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.53,
-      "cuota_min_americana": -189
-     }
-    ]
-   }
+    "cuota_min": 1.53,
+    "cuota_min_americana": -189,
+    "stake": "1 u solo a 1.53 (-189) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "liiga",
@@ -6719,33 +6629,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.7113,
-    "cuota": null,
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Ganador",
+    "lado": "home",
+    "pick": "SaiPa gana",
+    "p": 0.6253,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
-    "cuota_min": 1.41,
-    "cuota_min_americana": -244,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.41 (-244) o mejor",
-    "otras": [
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "SaiPa",
-      "p": 0.6253,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.6,
-      "cuota_min_americana": -167
-     }
-    ]
-   }
+    "cuota_min": 1.6,
+    "cuota_min_americana": -167,
+    "stake": "1 u solo a 1.60 (-167) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "shl",
@@ -7308,33 +7208,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.7298,
-    "cuota": null,
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Ganador",
+    "lado": "home",
+    "pick": "IF Björklöven gana",
+    "p": 0.5878,
+    "fuente": "tasa",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
-    "cuota_min": 1.38,
-    "cuota_min_americana": -263,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.38 (-263) o mejor",
-    "otras": [
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "IF Björklöven",
-      "p": 0.5004,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 2.0,
-      "cuota_min_americana": 100
-     }
-    ]
-   }
+    "cuota_min": 1.71,
+    "cuota_min_americana": -141,
+    "stake": "1 u solo a 1.71 (-141) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "shl",
@@ -7959,33 +7849,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.7025,
-    "cuota": null,
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Ganador",
+    "lado": "home",
+    "pick": "Linköping HC gana",
+    "p": 0.5878,
+    "fuente": "tasa",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
-    "cuota_min": 1.43,
-    "cuota_min_americana": -233,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.43 (-233) o mejor",
-    "otras": [
-     {
-      "mercado": "Ganador",
-      "lado": "away",
-      "pick": "Luleå HF",
-      "p": 0.5118,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.96,
-      "cuota_min_americana": -104
-     }
-    ]
-   }
+    "cuota_min": 1.71,
+    "cuota_min_americana": -141,
+    "stake": "1 u solo a 1.71 (-141) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "shl",
@@ -8547,33 +8427,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.6893,
-    "cuota": null,
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Ganador",
+    "lado": "home",
+    "pick": "Rögle BK gana",
+    "p": 0.5878,
+    "fuente": "tasa",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
-    "cuota_min": 1.46,
-    "cuota_min_americana": -217,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.46 (-217) o mejor",
-    "otras": [
-     {
-      "mercado": "Ganador",
-      "lado": "away",
-      "pick": "Färjestad BK",
-      "p": 0.5285,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.9,
-      "cuota_min_americana": -111
-     }
-    ]
-   }
+    "cuota_min": 1.71,
+    "cuota_min_americana": -141,
+    "stake": "1 u solo a 1.71 (-141) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "shl",
@@ -9108,33 +8978,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.672,
-    "cuota": null,
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Ganador",
+    "lado": "home",
+    "pick": "Timrå IK gana",
+    "p": 0.5878,
+    "fuente": "tasa",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
-    "cuota_min": 1.49,
-    "cuota_min_americana": -204,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.49 (-204) o mejor",
-    "otras": [
-     {
-      "mercado": "Ganador",
-      "lado": "away",
-      "pick": "Skellefteå AIK",
-      "p": 0.5483,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.83,
-      "cuota_min_americana": -120
-     }
-    ]
-   }
+    "cuota_min": 1.71,
+    "cuota_min_americana": -141,
+    "stake": "1 u solo a 1.71 (-141) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "shl",
@@ -9802,33 +9662,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.7064,
-    "cuota": null,
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Ganador",
+    "lado": "home",
+    "pick": "Växjö Lakers HC gana",
+    "p": 0.5878,
+    "fuente": "tasa",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
-    "cuota_min": 1.42,
-    "cuota_min_americana": -238,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.42 (-238) o mejor",
-    "otras": [
-     {
-      "mercado": "Ganador",
-      "lado": "away",
-      "pick": "Brynäs IF",
-      "p": 0.5033,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.99,
-      "cuota_min_americana": -101
-     }
-    ]
-   }
+    "cuota_min": 1.71,
+    "cuota_min_americana": -141,
+    "stake": "1 u solo a 1.71 (-141) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "shl",
@@ -10395,33 +10245,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.7155,
-    "cuota": null,
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Ganador",
+    "lado": "home",
+    "pick": "Djurgårdens IF gana",
+    "p": 0.5878,
+    "fuente": "tasa",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
-    "cuota_min": 1.4,
-    "cuota_min_americana": -250,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.40 (-250) o mejor",
-    "otras": [
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "Djurgårdens IF",
-      "p": 0.6239,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.61,
-      "cuota_min_americana": -164
-     }
-    ]
-   }
+    "cuota_min": 1.71,
+    "cuota_min_americana": -141,
+    "stake": "1 u solo a 1.71 (-141) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "ncaafb",
@@ -10977,57 +10817,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "away",
-    "pick": "Army Black Knights",
+    "pick": "Army Black Knights gana",
     "p": 0.5996,
-    "cuota": -166.0,
+    "fuente": "casa",
     "decimal": 1.602,
+    "cuota": -166,
     "casa": "DraftKings",
-    "ev": -0.0392,
+    "ev": -0.0394,
     "cuota_min": 1.67,
     "cuota_min_americana": -149,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.67 (-149) o mejor",
-    "otras": [
-     {
-      "mercado": "Total 43.5",
-      "lado": "over",
-      "pick": "Over 43.5",
-      "p": 0.5174,
-      "cuota": -118.0,
-      "decimal": 1.847,
-      "casa": "DraftKings",
-      "ev": -0.0441,
-      "cuota_min": 1.94,
-      "cuota_min_americana": -106
-     },
-     {
-      "mercado": "Spread -3",
-      "lado": "away",
-      "pick": "Army Black Knights -3",
-      "p": 0.5174,
-      "cuota": -118.0,
-      "decimal": 1.847,
-      "casa": "DraftKings",
-      "ev": -0.0441,
-      "cuota_min": 1.94,
-      "cuota_min_americana": -106
-     },
-     {
-      "mercado": "Spread +3",
-      "lado": "home",
-      "pick": "Virginia Tech Hokies +3",
-      "p": 0.4826,
-      "cuota": -102.0,
-      "decimal": 1.98,
-      "casa": "DraftKings",
-      "ev": -0.0443,
-      "cuota_min": 2.08,
-      "cuota_min_americana": 108
-     }
-    ]
-   }
+    "stake": "1 u solo a 1.67 (-149) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "nhl",
@@ -12069,57 +11875,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Minnesota Wild",
+    "pick": "Minnesota Wild gana",
     "p": 0.5635,
-    "cuota": -142.0,
+    "fuente": "casa",
     "decimal": 1.704,
+    "cuota": -142,
     "casa": "DraftKings",
-    "ev": -0.0397,
+    "ev": -0.0398,
     "cuota_min": 1.78,
     "cuota_min_americana": -128,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.78 (-128) o mejor",
-    "otras": [
-     {
-      "mercado": "Total 6.5",
-      "lado": "under",
-      "pick": "Under 6.5",
-      "p": 0.5108,
-      "cuota": -115.0,
-      "decimal": 1.87,
-      "casa": "DraftKings",
-      "ev": -0.045,
-      "cuota_min": 1.96,
-      "cuota_min_americana": -104
-     },
-     {
-      "mercado": "Spread +1.5",
-      "lado": "away",
-      "pick": "Vegas Golden Knights +1.5",
-      "p": 0.6548,
-      "cuota": -205.0,
-      "decimal": 1.488,
-      "casa": "DraftKings",
-      "ev": -0.0258,
-      "cuota_min": 1.53,
-      "cuota_min_americana": -189
-     },
-     {
-      "mercado": "Spread -1.5",
-      "lado": "home",
-      "pick": "Minnesota Wild -1.5",
-      "p": 0.3452,
-      "cuota": 170.0,
-      "decimal": 2.7,
-      "casa": "DraftKings",
-      "ev": -0.068,
-      "cuota_min": 2.9,
-      "cuota_min_americana": 190
-     }
-    ]
-   }
+    "stake": "1 u solo a 1.78 (-128) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "ncaafb",
@@ -12634,57 +12406,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Total 50.5",
     "lado": "over",
     "pick": "Over 50.5",
     "p": 0.5043,
-    "cuota": -112.0,
+    "fuente": "casa",
     "decimal": 1.893,
+    "cuota": -112,
     "casa": "DraftKings",
     "ev": -0.0454,
     "cuota_min": 1.99,
     "cuota_min_americana": -101,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.99 (-101) o mejor",
-    "otras": [
-     {
-      "mercado": "Spread -9.5",
-      "lado": "home",
-      "pick": "Arizona Wildcats -9.5",
-      "p": 0.5,
-      "cuota": -110.0,
-      "decimal": 1.909,
-      "casa": "DraftKings",
-      "ev": -0.0455,
-      "cuota_min": 2.0,
-      "cuota_min_americana": 100
-     },
-     {
-      "mercado": "Spread +9.5",
-      "lado": "away",
-      "pick": "Duke Blue Devils +9.5",
-      "p": 0.5,
-      "cuota": -110.0,
-      "decimal": 1.909,
-      "casa": "DraftKings",
-      "ev": -0.0455,
-      "cuota_min": 2.0,
-      "cuota_min_americana": 100
-     },
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "Arizona Wildcats",
-      "p": 0.7409,
-      "cuota": -340.0,
-      "decimal": 1.294,
-      "casa": "DraftKings",
-      "ev": -0.0412,
-      "cuota_min": 1.35,
-      "cuota_min_americana": -286
-     }
-    ]
-   }
+    "stake": "1 u solo a 1.99 (-101) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "lidom",
@@ -13333,20 +13071,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Leones del Escogido",
-    "p": 0.5306,
-    "cuota": null,
+    "pick": "Leones del Escogido gana",
+    "p": 0.5473,
+    "fuente": "tasa",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
-    "cuota_min": 1.89,
-    "cuota_min_americana": -112,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.89 (-112) o mejor",
-    "otras": []
-   }
+    "cuota_min": 1.83,
+    "cuota_min_americana": -120,
+    "stake": "1 u solo a 1.83 (-120) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "ahl",
@@ -13934,33 +13675,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "away",
-    "pick": "Charlotte Checkers",
+    "pick": "Charlotte Checkers gana",
     "p": 0.5519,
-    "cuota": null,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
     "cuota_min": 1.82,
     "cuota_min_americana": -122,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.82 (-122) o mejor",
-    "otras": [
-     {
-      "mercado": "Total 6.5",
-      "lado": "under",
-      "pick": "Under 6.5",
-      "p": 0.6031,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.66,
-      "cuota_min_americana": -152
-     }
-    ]
-   }
+    "stake": "1 u solo a 1.82 (-122) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "lidom",
@@ -14702,20 +14433,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Aguilas Cibaenas",
-    "p": 0.5412,
-    "cuota": null,
+    "pick": "Aguilas Cibaenas gana",
+    "p": 0.5473,
+    "fuente": "tasa",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
-    "cuota_min": 1.85,
-    "cuota_min_americana": -118,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.85 (-118) o mejor",
-    "otras": []
-   }
+    "cuota_min": 1.83,
+    "cuota_min_americana": -120,
+    "stake": "1 u solo a 1.83 (-120) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "ahl",
@@ -15299,33 +15033,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "away",
-    "pick": "Henderson Silver Knights",
+    "pick": "Henderson Silver Knights gana",
     "p": 0.5571,
-    "cuota": null,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
     "cuota_min": 1.8,
     "cuota_min_americana": -125,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.80 (-125) o mejor",
-    "otras": [
-     {
-      "mercado": "Total 6.5",
-      "lado": "under",
-      "pick": "Under 6.5",
-      "p": 0.6098,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.64,
-      "cuota_min_americana": -156
-     }
-    ]
-   }
+    "stake": "1 u solo a 1.80 (-125) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "ncaamb",
@@ -16137,57 +15861,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Total 142.5",
     "lado": "under",
     "pick": "Under 142.5",
     "p": 0.5022,
-    "cuota": -111.0,
+    "fuente": "casa",
     "decimal": 1.901,
+    "cuota": -111,
     "casa": "DraftKings",
-    "ev": -0.0454,
+    "ev": -0.0453,
     "cuota_min": 2.0,
     "cuota_min_americana": 100,
-    "nivel": "modelo",
-    "stake": "1 u solo a 2.00 (+100) o mejor",
-    "otras": [
-     {
-      "mercado": "Spread -34.5",
-      "lado": "home",
-      "pick": "Ole Miss Rebels -34.5",
-      "p": 0.5022,
-      "cuota": -111.0,
-      "decimal": 1.901,
-      "casa": "DraftKings",
-      "ev": -0.0454,
-      "cuota_min": 2.0,
-      "cuota_min_americana": 100
-     },
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "Ole Miss Rebels",
-      "p": 0.9937,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.01,
-      "cuota_min_americana": -10000
-     },
-     {
-      "mercado": "Spread +34.5",
-      "lado": "away",
-      "pick": "Jackson State Tigers +34.5",
-      "p": 0.4978,
-      "cuota": -109.0,
-      "decimal": 1.917,
-      "casa": "DraftKings",
-      "ev": -0.0455,
-      "cuota_min": 2.01,
-      "cuota_min_americana": 101
-     }
-    ]
-   }
+    "stake": "1 u solo a 2.00 (+100) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "ncaamb",
@@ -16991,57 +16681,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Total 147.5",
     "lado": "over",
     "pick": "Over 147.5",
     "p": 0.5,
-    "cuota": -110.0,
+    "fuente": "casa",
     "decimal": 1.909,
+    "cuota": -110,
     "casa": "DraftKings",
     "ev": -0.0455,
     "cuota_min": 2.0,
     "cuota_min_americana": 100,
-    "nivel": "modelo",
-    "stake": "1 u solo a 2.00 (+100) o mejor",
-    "otras": [
-     {
-      "mercado": "Spread -30.5",
-      "lado": "home",
-      "pick": "Kentucky Wildcats -30.5",
-      "p": 0.5,
-      "cuota": -110.0,
-      "decimal": 1.909,
-      "casa": "DraftKings",
-      "ev": -0.0455,
-      "cuota_min": 2.0,
-      "cuota_min_americana": 100
-     },
-     {
-      "mercado": "Spread +30.5",
-      "lado": "away",
-      "pick": "Gardner-Webb Runnin' Bulldogs +30.5",
-      "p": 0.5,
-      "cuota": -110.0,
-      "decimal": 1.909,
-      "casa": "DraftKings",
-      "ev": -0.0455,
-      "cuota_min": 2.0,
-      "cuota_min_americana": 100
-     },
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "Kentucky Wildcats",
-      "p": 0.9919,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.01,
-      "cuota_min_americana": -10000
-     }
-    ]
-   }
+    "stake": "1 u solo a 2.00 (+100) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "nhl",
@@ -18010,57 +17666,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Buffalo Sabres",
+    "pick": "Buffalo Sabres gana",
     "p": 0.5635,
-    "cuota": -142.0,
+    "fuente": "casa",
     "decimal": 1.704,
+    "cuota": -142,
     "casa": "DraftKings",
-    "ev": -0.0397,
+    "ev": -0.0398,
     "cuota_min": 1.78,
     "cuota_min_americana": -128,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.78 (-128) o mejor",
-    "otras": [
-     {
-      "mercado": "Total 6.5",
-      "lado": "under",
-      "pick": "Under 6.5",
-      "p": 0.5174,
-      "cuota": -118.0,
-      "decimal": 1.847,
-      "casa": "DraftKings",
-      "ev": -0.0441,
-      "cuota_min": 1.94,
-      "cuota_min_americana": -106
-     },
-     {
-      "mercado": "Spread +1.5",
-      "lado": "away",
-      "pick": "Detroit Red Wings +1.5",
-      "p": 0.6572,
-      "cuota": -218.0,
-      "decimal": 1.459,
-      "casa": "DraftKings",
-      "ev": -0.0413,
-      "cuota_min": 1.53,
-      "cuota_min_americana": -189
-     },
-     {
-      "mercado": "Spread -1.5",
-      "lado": "home",
-      "pick": "Buffalo Sabres -1.5",
-      "p": 0.3428,
-      "cuota": 180.0,
-      "decimal": 2.8,
-      "casa": "DraftKings",
-      "ev": -0.0402,
-      "cuota_min": 2.92,
-      "cuota_min_americana": 192
-     }
-    ]
-   }
+    "stake": "1 u solo a 1.78 (-128) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "nhl",
@@ -18790,57 +18412,38 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Spread +1.5",
-    "lado": "away",
-    "pick": "Nashville Predators +1.5",
-    "p": 0.6199,
-    "cuota": -175.0,
-    "decimal": 1.571,
-    "casa": "DraftKings",
-    "ev": -0.0259,
-    "cuota_min": 1.62,
-    "cuota_min_americana": -161,
+    "n": 1,
     "nivel": "modelo",
-    "stake": "1 u solo a 1.62 (-161) o mejor",
-    "otras": [
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "Florida Panthers",
-      "p": 0.6092,
-      "cuota": -175.0,
-      "decimal": 1.571,
-      "casa": "DraftKings",
-      "ev": -0.0427,
-      "cuota_min": 1.65,
-      "cuota_min_americana": -154
-     },
-     {
-      "mercado": "Total 6.5",
-      "lado": "under",
-      "pick": "Under 6.5",
-      "p": 0.5325,
-      "cuota": -125.0,
-      "decimal": 1.8,
-      "casa": "DraftKings",
-      "ev": -0.0415,
-      "cuota_min": 1.88,
-      "cuota_min_americana": -114
-     },
-     {
-      "mercado": "Spread -1.5",
-      "lado": "home",
-      "pick": "Florida Panthers -1.5",
-      "p": 0.3801,
-      "cuota": 145.0,
-      "decimal": 2.45,
-      "casa": "DraftKings",
-      "ev": -0.0688,
-      "cuota_min": 2.64,
-      "cuota_min_americana": 164
-     }
-    ]
-   }
+    "mercado": "Ganador",
+    "lado": "home",
+    "pick": "Florida Panthers gana",
+    "p": 0.6092,
+    "fuente": "casa",
+    "decimal": 1.571,
+    "cuota": -175,
+    "casa": "DraftKings",
+    "ev": -0.0429,
+    "cuota_min": 1.65,
+    "cuota_min_americana": -154,
+    "stake": "1 u solo a 1.65 (-154) o mejor"
+   },
+   "pick_2": {
+    "n": 2,
+    "nivel": "modelo",
+    "mercado": "Total 6.5",
+    "lado": "under",
+    "pick": "Under 6.5",
+    "p": 0.5325,
+    "fuente": "casa",
+    "decimal": 1.8,
+    "cuota": -125,
+    "casa": "DraftKings",
+    "ev": -0.0415,
+    "cuota_min": 1.88,
+    "cuota_min_americana": -114,
+    "stake": "1 u solo a 1.88 (-114) o mejor"
+   },
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "nhl",
@@ -19738,57 +19341,38 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Spread +1.5",
-    "lado": "away",
-    "pick": "Edmonton Oilers +1.5",
-    "p": 0.6376,
-    "cuota": -192.0,
-    "decimal": 1.521,
-    "casa": "DraftKings",
-    "ev": -0.0303,
-    "cuota_min": 1.57,
-    "cuota_min_americana": -175,
+    "n": 1,
     "nivel": "modelo",
-    "stake": "1 u solo a 1.57 (-175) o mejor",
-    "otras": [
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "Washington Capitals",
-      "p": 0.583,
-      "cuota": -155.0,
-      "decimal": 1.645,
-      "casa": "DraftKings",
-      "ev": -0.0409,
-      "cuota_min": 1.72,
-      "cuota_min_americana": -139
-     },
-     {
-      "mercado": "Total 6.5",
-      "lado": "under",
-      "pick": "Under 6.5",
-      "p": 0.5325,
-      "cuota": -125.0,
-      "decimal": 1.8,
-      "casa": "DraftKings",
-      "ev": -0.0415,
-      "cuota_min": 1.88,
-      "cuota_min_americana": -114
-     },
-     {
-      "mercado": "Spread -1.5",
-      "lado": "home",
-      "pick": "Washington Capitals -1.5",
-      "p": 0.3624,
-      "cuota": 160.0,
-      "decimal": 2.6,
-      "casa": "DraftKings",
-      "ev": -0.0578,
-      "cuota_min": 2.76,
-      "cuota_min_americana": 176
-     }
-    ]
-   }
+    "mercado": "Ganador",
+    "lado": "home",
+    "pick": "Washington Capitals gana",
+    "p": 0.583,
+    "fuente": "casa",
+    "decimal": 1.645,
+    "cuota": -155,
+    "casa": "DraftKings",
+    "ev": -0.041,
+    "cuota_min": 1.72,
+    "cuota_min_americana": -139,
+    "stake": "1 u solo a 1.72 (-139) o mejor"
+   },
+   "pick_2": {
+    "n": 2,
+    "nivel": "modelo",
+    "mercado": "Total 6.5",
+    "lado": "under",
+    "pick": "Under 6.5",
+    "p": 0.5325,
+    "fuente": "casa",
+    "decimal": 1.8,
+    "cuota": -125,
+    "casa": "DraftKings",
+    "ev": -0.0415,
+    "cuota_min": 1.88,
+    "cuota_min_americana": -114,
+    "stake": "1 u solo a 1.88 (-114) o mejor"
+   },
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "nhl",
@@ -20760,57 +20344,38 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Carolina Hurricanes",
+    "pick": "Carolina Hurricanes gana",
     "p": 0.6309,
-    "cuota": -192.0,
+    "fuente": "casa",
     "decimal": 1.521,
+    "cuota": -192,
     "casa": "DraftKings",
-    "ev": -0.0405,
+    "ev": -0.0404,
     "cuota_min": 1.59,
     "cuota_min_americana": -169,
+    "stake": "1 u solo a 1.59 (-169) o mejor"
+   },
+   "pick_2": {
+    "n": 2,
     "nivel": "modelo",
-    "stake": "1 u solo a 1.59 (-169) o mejor",
-    "otras": [
-     {
-      "mercado": "Spread +1.5",
-      "lado": "away",
-      "pick": "Tampa Bay Lightning +1.5",
-      "p": 0.589,
-      "cuota": -155.0,
-      "decimal": 1.645,
-      "casa": "DraftKings",
-      "ev": -0.031,
-      "cuota_min": 1.7,
-      "cuota_min_americana": -143
-     },
-     {
-      "mercado": "Total 6.5",
-      "lado": "under",
-      "pick": "Under 6.5",
-      "p": 0.5427,
-      "cuota": -130.0,
-      "decimal": 1.769,
-      "casa": "DraftKings",
-      "ev": -0.0398,
-      "cuota_min": 1.85,
-      "cuota_min_americana": -118
-     },
-     {
-      "mercado": "Spread -1.5",
-      "lado": "home",
-      "pick": "Carolina Hurricanes -1.5",
-      "p": 0.411,
-      "cuota": 130.0,
-      "decimal": 2.3,
-      "casa": "DraftKings",
-      "ev": -0.0547,
-      "cuota_min": 2.44,
-      "cuota_min_americana": 144
-     }
-    ]
-   }
+    "mercado": "Total 6.5",
+    "lado": "under",
+    "pick": "Under 6.5",
+    "p": 0.5427,
+    "fuente": "casa",
+    "decimal": 1.769,
+    "cuota": -130,
+    "casa": "DraftKings",
+    "ev": -0.04,
+    "cuota_min": 1.85,
+    "cuota_min_americana": -118,
+    "stake": "1 u solo a 1.85 (-118) o mejor"
+   },
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "ahl",
@@ -21588,33 +21153,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Milwaukee Admirals",
+    "pick": "Milwaukee Admirals gana",
     "p": 0.5881,
-    "cuota": null,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
     "cuota_min": 1.71,
     "cuota_min_americana": -141,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.71 (-141) o mejor",
-    "otras": [
-     {
-      "mercado": "Total 6.5",
-      "lado": "under",
-      "pick": "Under 6.5",
-      "p": 0.6144,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.63,
-      "cuota_min_americana": -159
-     }
-    ]
-   }
+    "stake": "1 u solo a 1.71 (-141) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "nba",
@@ -22222,20 +21777,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Toronto Raptors",
+    "pick": "Toronto Raptors gana",
     "p": 0.6478,
-    "cuota": null,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
     "cuota_min": 1.55,
     "cuota_min_americana": -182,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.55 (-182) o mejor",
-    "otras": []
-   }
+    "stake": "1 u solo a 1.55 (-182) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "ncaamb",
@@ -23001,57 +22559,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Spread +36.5",
-    "lado": "away",
-    "pick": "Mississippi Valley State Delta Devils +36.5",
-    "p": 0.5118,
-    "cuota": -116.0,
-    "decimal": 1.862,
-    "casa": "DraftKings",
-    "ev": -0.047,
-    "cuota_min": 1.96,
-    "cuota_min_americana": -104,
+    "n": 1,
     "nivel": "modelo",
-    "stake": "1 u solo a 1.96 (-104) o mejor",
-    "otras": [
-     {
-      "mercado": "Total 135.5",
-      "lado": "under",
-      "pick": "Under 135.5",
-      "p": 0.5065,
-      "cuota": -113.0,
-      "decimal": 1.885,
-      "casa": "DraftKings",
-      "ev": -0.0453,
-      "cuota_min": 1.98,
-      "cuota_min_americana": -102
-     },
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "Texas Tech Red Raiders",
-      "p": 0.9976,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.01,
-      "cuota_min_americana": -10000
-     },
-     {
-      "mercado": "Spread -36.5",
-      "lado": "home",
-      "pick": "Texas Tech Red Raiders -36.5",
-      "p": 0.4882,
-      "cuota": -105.0,
-      "decimal": 1.952,
-      "casa": "DraftKings",
-      "ev": -0.0468,
-      "cuota_min": 2.05,
-      "cuota_min_americana": 105
-     }
-    ]
-   }
+    "mercado": "Total 135.5",
+    "lado": "under",
+    "pick": "Under 135.5",
+    "p": 0.5065,
+    "fuente": "casa",
+    "decimal": 1.885,
+    "cuota": -113,
+    "casa": "DraftKings",
+    "ev": -0.0452,
+    "cuota_min": 1.98,
+    "cuota_min_americana": -102,
+    "stake": "1 u solo a 1.98 (-102) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "nba",
@@ -23792,20 +23316,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Boston Celtics",
+    "pick": "Boston Celtics gana",
     "p": 0.8285,
-    "cuota": null,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
     "cuota_min": 1.21,
     "cuota_min_americana": -476,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.21 (-476) o mejor",
-    "otras": []
-   }
+    "stake": "1 u solo a 1.21 (-476) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "ncaamb",
@@ -24487,57 +24014,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Spread -20.5",
     "lado": "home",
     "pick": "LSU Tigers -20.5",
     "p": 0.5065,
-    "cuota": -113.0,
+    "fuente": "casa",
     "decimal": 1.885,
+    "cuota": -113,
     "casa": "DraftKings",
-    "ev": -0.0453,
+    "ev": -0.0452,
     "cuota_min": 1.98,
     "cuota_min_americana": -102,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.98 (-102) o mejor",
-    "otras": [
-     {
-      "mercado": "Total 152.5",
-      "lado": "over",
-      "pick": "Over 152.5",
-      "p": 0.5043,
-      "cuota": -112.0,
-      "decimal": 1.893,
-      "casa": "DraftKings",
-      "ev": -0.0454,
-      "cuota_min": 1.99,
-      "cuota_min_americana": -101
-     },
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "LSU Tigers",
-      "p": 0.9471,
-      "cuota": -3500.0,
-      "decimal": 1.029,
-      "casa": "DraftKings",
-      "ev": -0.0258,
-      "cuota_min": 1.06,
-      "cuota_min_americana": -1667
-     },
-     {
-      "mercado": "Spread +20.5",
-      "lado": "away",
-      "pick": "Washington State Cougars +20.5",
-      "p": 0.4935,
-      "cuota": -107.0,
-      "decimal": 1.935,
-      "casa": "DraftKings",
-      "ev": -0.0453,
-      "cuota_min": 2.03,
-      "cuota_min_americana": 103
-     }
-    ]
-   }
+    "stake": "1 u solo a 1.98 (-102) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "nhl",
@@ -25413,57 +24906,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Spread +1.5",
-    "lado": "away",
-    "pick": "San Jose Sharks +1.5",
-    "p": 0.6423,
-    "cuota": -198.0,
-    "decimal": 1.505,
-    "casa": "DraftKings",
-    "ev": -0.0333,
-    "cuota_min": 1.56,
-    "cuota_min_americana": -179,
+    "n": 1,
     "nivel": "modelo",
-    "stake": "1 u solo a 1.56 (-179) o mejor",
-    "otras": [
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "Winnipeg Jets",
-      "p": 0.5721,
-      "cuota": -148.0,
-      "decimal": 1.676,
-      "casa": "DraftKings",
-      "ev": -0.0413,
-      "cuota_min": 1.75,
-      "cuota_min_americana": -133
-     },
-     {
-      "mercado": "Total 6.5",
-      "lado": "over",
-      "pick": "Over 6.5",
-      "p": 0.5043,
-      "cuota": -112.0,
-      "decimal": 1.893,
-      "casa": "DraftKings",
-      "ev": -0.0454,
-      "cuota_min": 1.99,
-      "cuota_min_americana": -101
-     },
-     {
-      "mercado": "Spread -1.5",
-      "lado": "home",
-      "pick": "Winnipeg Jets -1.5",
-      "p": 0.3577,
-      "cuota": 164.0,
-      "decimal": 2.64,
-      "casa": "DraftKings",
-      "ev": -0.0557,
-      "cuota_min": 2.8,
-      "cuota_min_americana": 180
-     }
-    ]
-   }
+    "mercado": "Ganador",
+    "lado": "home",
+    "pick": "Winnipeg Jets gana",
+    "p": 0.5721,
+    "fuente": "casa",
+    "decimal": 1.676,
+    "cuota": -148,
+    "casa": "DraftKings",
+    "ev": -0.0412,
+    "cuota_min": 1.75,
+    "cuota_min_americana": -133,
+    "stake": "1 u solo a 1.75 (-133) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "nfl",
@@ -26145,57 +25604,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Total 50.5",
-    "lado": "under",
-    "pick": "Under 50.5",
-    "p": 0.5222,
-    "cuota": -108.0,
-    "decimal": 1.926,
-    "casa": "DraftKings",
-    "ev": 0.0057,
-    "cuota_min": 1.92,
-    "cuota_min_americana": -109,
+    "n": 1,
     "nivel": "modelo",
-    "stake": "1 u",
-    "otras": [
-     {
-      "mercado": "Spread -6",
-      "lado": "home",
-      "pick": "Detroit Lions -6",
-      "p": 0.5033,
-      "cuota": -111.0,
-      "decimal": 1.901,
-      "casa": "DraftKings",
-      "ev": -0.0433,
-      "cuota_min": 1.99,
-      "cuota_min_americana": -101
-     },
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "Detroit Lions",
-      "p": 0.7157,
-      "cuota": -292.0,
-      "decimal": 1.342,
-      "casa": "DraftKings",
-      "ev": -0.0392,
-      "cuota_min": 1.4,
-      "cuota_min_americana": -250
-     },
-     {
-      "mercado": "Spread +6",
-      "lado": "away",
-      "pick": "New York Giants +6",
-      "p": 0.4967,
-      "cuota": -108.0,
-      "decimal": 1.926,
-      "casa": "DraftKings",
-      "ev": -0.0434,
-      "cuota_min": 2.02,
-      "cuota_min_americana": 102
-     }
-    ]
-   }
+    "mercado": "Spread -6",
+    "lado": "home",
+    "pick": "Detroit Lions -6",
+    "p": 0.5033,
+    "fuente": "casa",
+    "decimal": 1.901,
+    "cuota": -111,
+    "casa": "DraftKings",
+    "ev": -0.0432,
+    "cuota_min": 1.99,
+    "cuota_min_americana": -101,
+    "stake": "1 u solo a 1.99 (-101) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "lmp",
@@ -26973,20 +26398,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Charros de Jalisco",
+    "pick": "Charros de Jalisco gana",
     "p": 0.5028,
-    "cuota": null,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
     "cuota_min": 1.99,
     "cuota_min_americana": -101,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.99 (-101) o mejor",
-    "otras": []
-   }
+    "stake": "1 u solo a 1.99 (-101) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "nba",
@@ -27546,20 +26974,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Phoenix Suns",
+    "pick": "Phoenix Suns gana",
     "p": 0.6306,
-    "cuota": null,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
     "cuota_min": 1.59,
     "cuota_min_americana": -169,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.59 (-169) o mejor",
-    "otras": []
-   }
+    "stake": "1 u solo a 1.59 (-169) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "ncaamb",
@@ -28264,57 +27695,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Spread +36.5",
-    "lado": "away",
-    "pick": "Incarnate Word Cardinals +36.5",
-    "p": 0.5087,
-    "cuota": -114.0,
-    "decimal": 1.877,
-    "casa": "DraftKings",
-    "ev": -0.0451,
-    "cuota_min": 1.97,
-    "cuota_min_americana": -103,
+    "n": 1,
     "nivel": "modelo",
-    "stake": "1 u solo a 1.97 (-103) o mejor",
-    "otras": [
-     {
-      "mercado": "Total 150.5",
-      "lado": "over",
-      "pick": "Over 150.5",
-      "p": 0.5065,
-      "cuota": -113.0,
-      "decimal": 1.885,
-      "casa": "DraftKings",
-      "ev": -0.0453,
-      "cuota_min": 1.98,
-      "cuota_min_americana": -102
-     },
-     {
-      "mercado": "Ganador",
-      "lado": "home",
-      "pick": "Arizona Wildcats",
-      "p": 0.9959,
-      "cuota": null,
-      "decimal": null,
-      "casa": null,
-      "ev": null,
-      "cuota_min": 1.01,
-      "cuota_min_americana": -10000
-     },
-     {
-      "mercado": "Spread -36.5",
-      "lado": "home",
-      "pick": "Arizona Wildcats -36.5",
-      "p": 0.4913,
-      "cuota": -106.0,
-      "decimal": 1.943,
-      "casa": "DraftKings",
-      "ev": -0.0452,
-      "cuota_min": 2.04,
-      "cuota_min_americana": 104
-     }
-    ]
-   }
+    "mercado": "Total 150.5",
+    "lado": "over",
+    "pick": "Over 150.5",
+    "p": 0.5065,
+    "fuente": "casa",
+    "decimal": 1.885,
+    "cuota": -113,
+    "casa": "DraftKings",
+    "ev": -0.0452,
+    "cuota_min": 1.98,
+    "cuota_min_americana": -102,
+    "stake": "1 u solo a 1.98 (-102) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "lmp",
@@ -28993,20 +28390,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Tomateros de Culiacan",
+    "pick": "Tomateros de Culiacan gana",
     "p": 0.678,
-    "cuota": null,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
     "cuota_min": 1.48,
     "cuota_min_americana": -208,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.48 (-208) o mejor",
-    "otras": []
-   }
+    "stake": "1 u solo a 1.48 (-208) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "lmp",
@@ -29689,20 +29089,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Yaquis de Obregon",
+    "pick": "Yaquis de Obregon gana",
     "p": 0.6773,
-    "cuota": null,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
     "cuota_min": 1.48,
     "cuota_min_americana": -208,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.48 (-208) o mejor",
-    "otras": []
-   }
+    "stake": "1 u solo a 1.48 (-208) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "lmp",
@@ -30405,20 +29808,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Algodoneros de Guasave",
+    "pick": "Algodoneros de Guasave gana",
     "p": 0.5228,
-    "cuota": null,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
     "cuota_min": 1.92,
     "cuota_min_americana": -109,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.92 (-109) o mejor",
-    "otras": []
-   }
+    "stake": "1 u solo a 1.92 (-109) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "lmp",
@@ -31164,20 +30570,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Naranjeros de Hermosillo",
+    "pick": "Naranjeros de Hermosillo gana",
     "p": 0.6657,
-    "cuota": null,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
     "cuota_min": 1.51,
     "cuota_min_americana": -196,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.51 (-196) o mejor",
-    "otras": []
-   }
+    "stake": "1 u solo a 1.51 (-196) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "nhl",
@@ -32059,57 +31468,23 @@
    },
    "empezado": false,
    "pick_partido": {
-    "mercado": "Spread +1.5",
-    "lado": "home",
-    "pick": "Vancouver Canucks +1.5",
-    "p": 0.5552,
-    "cuota": -125.0,
-    "decimal": 1.8,
-    "casa": "DraftKings",
-    "ev": -0.0006,
-    "cuota_min": 1.81,
-    "cuota_min_americana": -123,
+    "n": 1,
     "nivel": "modelo",
-    "stake": "1 u solo a 1.81 (-123) o mejor",
-    "otras": [
-     {
-      "mercado": "Total 6.5",
-      "lado": "under",
-      "pick": "Under 6.5",
-      "p": 0.5261,
-      "cuota": -122.0,
-      "decimal": 1.82,
-      "casa": "DraftKings",
-      "ev": -0.0427,
-      "cuota_min": 1.91,
-      "cuota_min_americana": -110
-     },
-     {
-      "mercado": "Ganador",
-      "lado": "away",
-      "pick": "Los Angeles Kings",
-      "p": 0.675,
-      "cuota": -238.0,
-      "decimal": 1.42,
-      "casa": "DraftKings",
-      "ev": -0.0414,
-      "cuota_min": 1.49,
-      "cuota_min_americana": -204
-     },
-     {
-      "mercado": "Spread -1.5",
-      "lado": "away",
-      "pick": "Los Angeles Kings -1.5",
-      "p": 0.4448,
-      "cuota": 105.0,
-      "decimal": 2.05,
-      "casa": "DraftKings",
-      "ev": -0.0882,
-      "cuota_min": 2.25,
-      "cuota_min_americana": 125
-     }
-    ]
-   }
+    "mercado": "Total 6.5",
+    "lado": "under",
+    "pick": "Under 6.5",
+    "p": 0.5261,
+    "fuente": "casa",
+    "decimal": 1.82,
+    "cuota": -122,
+    "casa": "DraftKings",
+    "ev": -0.0425,
+    "cuota_min": 1.91,
+    "cuota_min_americana": -110,
+    "stake": "1 u solo a 1.91 (-110) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   },
   {
    "liga": "nba",
@@ -32770,20 +32145,23 @@
    },
    "empezado": false,
    "pick_partido": {
+    "n": 1,
+    "nivel": "modelo",
     "mercado": "Ganador",
     "lado": "home",
-    "pick": "Denver Nuggets",
+    "pick": "Denver Nuggets gana",
     "p": 0.5036,
-    "cuota": null,
+    "fuente": "modelo",
     "decimal": null,
+    "cuota": null,
     "casa": null,
     "ev": null,
     "cuota_min": 1.99,
     "cuota_min_americana": -101,
-    "nivel": "modelo",
-    "stake": "1 u solo a 1.99 (-101) o mejor",
-    "otras": []
-   }
+    "stake": "1 u solo a 1.99 (-101) o mejor"
+   },
+   "pick_2": null,
+   "lectura_estado": "preliminar"
   }
  ]
 }
