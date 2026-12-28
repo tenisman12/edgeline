@@ -2,8 +2,6 @@ name: corrida intradia (cuotas, resultados y calificacion)
 
 # GitHub retrasa o se salta corridas programadas cuando tiene carga (el 2-oct hubo retrasos de 4 a 6 h y
 # corridas que nunca salieron). Por eso esta corrida va CADA HORA y cada paso decide por si mismo:
-#   - The Odds API solo se pide si la ultima foto tiene 3 h o mas (--min-horas 3): maximo ~8 fotos al dia,
-#     el mismo gasto que antes, aunque se pierdan corridas.
 #   - Resultados recientes (actualizar_todo.py) en cada corrida: los juegos de Asia se califican en cuanto
 #     terminan, sin esperar a la corrida grande.
 #   - plataforma.py nunca registra picks de partidos ya empezados (bloque 1), asi que un retraso ya no ensucia
@@ -55,17 +53,6 @@ jobs:
         id: guardar_foto_de_cuotas
         continue-on-error: true
         run: python colectores/snapshot_cuotas.py
-
-      # The Odds API, plan de pago (20,000 creditos/mes): 6 creditos por deporte (3 mercados x 2 regiones).
-      # Presupuesto 72 por foto; con --min-horas 3 salen como maximo 8 fotos al dia = 576/dia = ~17,300/mes.
-      - name: Cuotas de todas las casas (The Odds API, si la foto tiene 3 h o mas)
-        id: cuotas_de_todas_las_casas
-        env:
-          EDGELINE_ODDS_KEY: ${{ secrets.ODDS_KEY }}
-          EDGELINE_ODDS_PRESUPUESTO: "72"
-          EDGELINE_ODDS_REGIONES: us,eu
-        continue-on-error: true
-        run: python colectores/recolectar_cuotas.py --solo-compacto --min-horas 3
 
       # LMP y LMB desde Pinnacle (endpoint publico de invitado, 12-nov-2026): sin creditos, una foto en cada corrida.
       # Solo partidos que no han empezado: la primera foto es la apertura y la ultima antes del inicio, el cierre.
