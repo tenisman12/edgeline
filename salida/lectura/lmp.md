@@ -68,7 +68,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Yaquis de Obregon gana**: 67.5 % de probabilidad, sin momio todavía. Conviene desde 1.49 (-204). Monto: 1,000 MXN solo a 1.49 (-204) o mejor.
 
 **Predicciones**
-- Marcador esperado: Venados de Mazatlan 3.9, Yaquis de Obregon 5.1 (total 9.0)
+- Marcador esperado: Venados de Mazatlan 3.9, Yaquis de Obregon 5.1 (total 9.1)
 - Ganador: Yaquis de Obregon, 67.5 % (nuestro modelo)
 - Hándicap: Yaquis de Obregon -1.5, 50.7 % (promedio histórico de la liga)
 - Carreras por equipo: Yaquis de Obregon: Over 4.5, 58.5 % (nuestro modelo recalibrado)
@@ -128,7 +128,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Naranjeros de Hermosillo gana**: 67.6 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
 
 **Predicciones**
-- Marcador esperado: Jaguares de Nayarit 4.0, Naranjeros de Hermosillo 5.2 (total 9.2)
+- Marcador esperado: Jaguares de Nayarit 4.0, Naranjeros de Hermosillo 5.3 (total 9.3)
 - Ganador: Naranjeros de Hermosillo, 67.6 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 51.8 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 59.5 % (nuestro modelo recalibrado)
@@ -154,8 +154,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Naranjeros de Hermosillo @ Jaguares de Nayarit
 2026-12-29, 18:00 h CDMX · Coloso del Pacifico
-
-Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9.
 
 - Pick 1: **Naranjeros de Hermosillo gana**: 54.6 % de probabilidad, sin momio todavía. Conviene desde 1.84 (-119). Monto: 1,000 MXN solo a 1.84 (-119) o mejor.
 
@@ -186,8 +184,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Yaquis de Obregon @ Venados de Mazatlan
 2026-12-29, 19:00 h CDMX · Estadio de los Yaquis
-
-Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9.
 
 - Pick 1: **Yaquis de Obregon gana**: 54.3 % de probabilidad, sin momio todavía. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 
@@ -279,8 +275,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Venados de Mazatlan @ Yaquis de Obregon
 2026-12-29, 20:10 h CDMX · Estadio de los Yaquis
 
-Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9.
-
 - Pick 1: **Yaquis de Obregon gana**: 67.5 % de probabilidad, sin momio todavía. Conviene desde 1.49 (-204). Monto: 1,000 MXN solo a 1.49 (-204) o mejor.
 
 **Predicciones**
@@ -310,8 +304,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Jaguares de Nayarit @ Naranjeros de Hermosillo
 2026-12-29, 20:30 h CDMX · Coloso del Pacifico
-
-Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9.
 
 - Pick 1: **Naranjeros de Hermosillo gana**: 67.6 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
 
