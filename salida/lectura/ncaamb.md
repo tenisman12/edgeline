@@ -17,7 +17,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 **Análisis**
 - Gardner-Webb Runnin' Bulldogs: récord 4-10, racha L1, últimos 10: 3-7 (anota 74.4, recibe 77.3). Osciladores: forma +0.15, ataque +0.10, defensa -0.08, diferencia últimos 5 +6.7, subiendo, RSI10 42.
 - Kentucky Wildcats: récord 10-3, racha W6, últimos 10: 8-2 (anota 80.4, recibe 68.5). Osciladores: forma +0.20, ataque +0.00, defensa -0.08, diferencia últimos 5 +16.8, subiendo, RSI10 89.
-- Mercado: total de 148.5 a 146.5; 96 % de los boletos al ganador van con Kentucky Wildcats; 91 % de los boletos del total van al Over.
+- Mercado: total de 148.5 a 146.5; 97 % de los boletos al ganador van con Kentucky Wildcats; 91 % de los boletos del total van al Over.
 - Ángulos. A favor de Gardner-Webb Runnin' Bulldogs: record en juegos cerrados (0.4 pp).
 - Ángulos. A favor de Kentucky Wildcats: tras perder por 20 o mas (7.8 pp); racha en dosis (el mas caliente) (3.9 pp); tras ganar por mucho (3.8 pp); Pitagoras (record arriba de su diferencial) (3.2 pp); perdio su ultimo juego (2.3 pp); gira del visitante (2+ seguidos de visita) (1.9 pp); diferencia de descanso (0.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.1 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (-0.01 puntos); posesiones en sus juegos (-2.08 puntos); tasa de triples de los dos (+0.34 puntos); choque de ritmos (+0.08 puntos).
@@ -100,7 +100,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Washington State Cougars: récord 6-9, racha W1, últimos 10: 4-6 (anota 71.0, recibe 74.6). Osciladores: forma +0.03, ataque -0.08, defensa -0.04, diferencia últimos 5 -5.3, estable, RSI10 30.
 - LSU Tigers: récord 13-0, racha W13, últimos 10: 10-0 (anota 89.7, recibe 74.6). Osciladores: forma +0.55, ataque +0.12, defensa -0.03, diferencia últimos 5 +12.4, subiendo, RSI10 100.
-- Mercado: LSU Tigers pasó de 94.3 % a 94.7 % desde la apertura; total quieto en 152.5; 96 % de los boletos al ganador van con LSU Tigers; 66 % de los boletos del total van al Over.
+- Mercado: LSU Tigers pasó de 94.3 % a 94.7 % desde la apertura; total quieto en 152.5; 96 % de los boletos al ganador van con LSU Tigers; 59 % de los boletos del total van al Over.
 - Ángulos. A favor de LSU Tigers: gira del visitante (2+ seguidos de visita) (3.7 pp); racha en dosis (el mas caliente) (2.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp).
 - Ángulos. A favor de Washington State Cougars: Pitagoras (record arriba de su diferencial) (3.0 pp); record en juegos cerrados (0.4 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); gira del visitante 3+ (+0.71 puntos); triples en sus juegos contra su temporada (+0.07 puntos); posesiones en sus juegos (-1.31 puntos); tasa de triples de los dos (-0.08 puntos); choque de ritmos (+0.13 puntos).
@@ -157,7 +157,7 @@ _Lectura preliminar: se fija el día del partido._
 - Virginia Cavaliers: récord 12-1, racha W3, últimos 10: 9-1 (anota 81.8, recibe 62.6). Osciladores: forma +0.07, ataque +0.01, defensa -0.09, diferencia últimos 5 +5.2, estable, RSI10 98.
 - Clemson Tigers: récord 7-7, racha W1, últimos 10: 4-6 (anota 64.3, recibe 64.0). Osciladores: forma -0.28, ataque -0.14, defensa -0.06, diferencia últimos 5 -0.8, bajando, RSI10 51.
 - Entre ellos: Clemson Tigers ganó 1 de 2.
-- Mercado: total de 140.5 a 139.5; 95 % de los boletos al ganador van con Virginia Cavaliers; 96 % de los boletos del total van al Over.
+- Mercado: total de 140.5 a 139.5; 95 % de los boletos al ganador van con Virginia Cavaliers; 95 % de los boletos del total van al Over.
 - Ángulos. A favor de Clemson Tigers: Pitagoras (record arriba de su diferencial) (1.6 pp); diferencia de descanso (0.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); record en juegos cerrados (0.1 pp).
 - Ángulos. A favor de Virginia Cavaliers: racha en dosis (el mas caliente) (1.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); triples en sus juegos contra su temporada (-0.09 puntos); posesiones en sus juegos (-1.98 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos (+0.20 puntos).
@@ -337,7 +337,7 @@ _Lectura preliminar: se fija el día del partido._
 - NC State Wolfpack: récord 10-4, racha W1, últimos 10: 6-4 (anota 81.5, recibe 70.2). Osciladores: forma -0.03, ataque -0.01, defensa -0.06, diferencia últimos 5 +5.2, estable, RSI10 83.
 - Miami Hurricanes: récord 11-3, racha W2, últimos 10: 8-2 (anota 95.5, recibe 67.6). Osciladores: forma +0.05, ataque +0.17, defensa -0.04, diferencia últimos 5 +19.8, estable, RSI10 94.
 - Entre ellos: Miami Hurricanes ganó 2 de 3.
-- Mercado: Miami Hurricanes pasó de 80.1 % a 80.7 % desde la apertura; total de 156.5 a 155.5; 96 % de los boletos al ganador van con Miami Hurricanes; 72 % de los boletos del total van al Over.
+- Mercado: Miami Hurricanes pasó de 80.1 % a 80.7 % desde la apertura; total de 156.5 a 155.5; 96 % de los boletos al ganador van con Miami Hurricanes; 73 % de los boletos del total van al Over.
 - Ángulos. A favor de Miami Hurricanes: racha en dosis (el mas caliente) (0.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); Pitagoras (record arriba de su diferencial) (0.3 pp).
 - Ángulos. A favor de NC State Wolfpack: diferencia de descanso (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (-0.67 puntos); tasa de triples de los dos (-0.47 puntos); choque de ritmos (+0.50 puntos).
@@ -458,15 +458,15 @@ _Lectura preliminar: se fija el día del partido._
 
 **Predicciones**
 - Marcador esperado: San Diego State Aztecs 69.5, UCLA Bruins 79.0 (total 148.5)
-- Ganador: UCLA Bruins, 79.1 % (línea de la casa sin comisión)
+- Ganador: UCLA Bruins, 79.7 % (línea de la casa sin comisión)
 - Total: Over 148.5, 50.2 % (línea de la casa sin comisión)
 - Hándicap: San Diego State Aztecs +9.5, 50.4 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: UCLA Bruins 84.6 %, marcador 70.6 a 77.6 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: UCLA Bruins 84.5 %, marcador 70.6 a 77.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - San Diego State Aztecs: récord 10-2, racha W4, últimos 10: 8-2 (anota 80.0, recibe 65.7). Osciladores: forma +0.15, ataque +0.03, defensa -0.08, diferencia últimos 5 +7.8, estable, RSI10 91.
 - UCLA Bruins: récord 12-1, racha W6, últimos 10: 9-1 (anota 87.4, recibe 66.1). Osciladores: forma +0.23, ataque +0.11, defensa -0.06, diferencia últimos 5 +17.5, subiendo, RSI10 94.
-- Mercado: la línea del ganador no se ha movido; total quieto en 148.5; 95 % de los boletos al ganador van con UCLA Bruins; 96 % de los boletos del total van al Over.
+- Mercado: UCLA Bruins pasó de 78.0 % a 78.6 % desde la apertura; total quieto en 148.5; 95 % de los boletos al ganador van con UCLA Bruins; 96 % de los boletos del total van al Over.
 - Ángulos. A favor de San Diego State Aztecs: Pitagoras (record arriba de su diferencial) (0.5 pp).
 - Ángulos. A favor de UCLA Bruins: racha en dosis (el mas caliente) (0.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (-0.02 puntos); posesiones en sus juegos (+0.69 puntos); tasa de triples de los dos (-0.02 puntos); choque de ritmos (+0.23 puntos).

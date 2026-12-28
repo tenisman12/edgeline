@@ -17,8 +17,8 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 **Análisis**
 - Army Black Knights: récord 7-5, racha W2, últimos 10: 6-4 (anota 27.5, recibe 24.8). Osciladores: forma +0.07, ataque +0.08, defensa +0.21, diferencia últimos 5 -10.1, estable, RSI10 64.
 - Virginia Tech Hokies: récord 6-6, racha L4, últimos 10: 4-6 (anota 24.6, recibe 29.6). Osciladores: forma +0.05, ataque -0.07, defensa +0.10, diferencia últimos 5 -16.4, estable, RSI10 27.
-- Clima: 8 °C, viento 35 km/h, lluvia 94 %.
-- Mercado: Virginia Tech Hokies pasó de 58.3 % a 37.8 % desde la apertura; total de 50.5 a 43.5; 63 % de los boletos al ganador van con Virginia Tech Hokies; 60 % de los boletos del total van al Over.
+- Clima: 7 °C, viento 37 km/h, lluvia 96 %.
+- Mercado: Virginia Tech Hokies pasó de 58.3 % a 37.8 % desde la apertura; total de 50.5 a 43.5; 59 % de los boletos al ganador van con Virginia Tech Hokies; 60 % de los boletos del total van al Over.
 - Ángulos. A favor de Army Black Knights: tras perder por 20 o mas (4.9 pp); racha en dosis (el mas caliente) (4.3 pp); perdio su ultimo juego (2.4 pp); supera al modelo en sus ultimos 10 (0.7 pp).
 - Ángulos. Del total: viene de semana libre (cuenta) (-0.53 puntos).
 
@@ -46,7 +46,7 @@ _Lectura preliminar: se fija el día del partido._
 - Duke Blue Devils: récord 7-5, racha L3, últimos 10: 5-5 (anota 29.1, recibe 17.4). Osciladores: forma -0.15, ataque -0.10, defensa -0.40, diferencia últimos 5 -1.9, estable, RSI10 76.
 - Arizona Wildcats: récord 9-3, racha W2, últimos 10: 8-2 (anota 37.2, recibe 23.3). Osciladores: forma +0.21, ataque +0.27, defensa +0.03, diferencia últimos 5 -8.4, subiendo, RSI10 94.
 - Clima: 20 °C, viento 15 km/h, lluvia 0 %.
-- Mercado: Arizona Wildcats pasó de 64.5 % a 74.8 % desde la apertura; total de 51.5 a 50.5; 95 % de los boletos al ganador van con Arizona Wildcats; 52 % de los boletos del total van al Over.
+- Mercado: Arizona Wildcats pasó de 64.5 % a 74.8 % desde la apertura; total de 51.5 a 50.5; 96 % de los boletos al ganador van con Arizona Wildcats; 53 % de los boletos del total van al Over.
 - Ángulos. A favor de Arizona Wildcats: tras perder por 20 o mas (4.9 pp); racha en dosis (el mas caliente) (3.6 pp); perdio su ultimo juego (2.4 pp); segundo juego seguido de visita (2.1 pp); supera al modelo en sus ultimos 10 (1.0 pp).
 
 **Por qué Over 50.5**
@@ -72,8 +72,8 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - East Carolina Pirates: récord 7-5, racha L1, últimos 10: 7-3 (anota 22.1, recibe 19.9). Osciladores: forma +0.11, ataque -0.26, defensa -0.14, diferencia últimos 5 -6.2, estable, RSI10 60.
 - South Carolina Gamecocks: récord 6-6, racha L3, últimos 10: 4-6 (anota 23.9, recibe 29.1). Osciladores: forma -0.07, ataque -0.12, defensa +0.54, diferencia últimos 5 -9.5, estable, RSI10 32.
-- Clima: 9 °C, viento 24 km/h, lluvia 52 %.
-- Mercado: South Carolina Gamecocks pasó de 81.2 % a 82.7 % desde la apertura; total de 45.5 a 46.5; 99 % de los boletos al ganador van con South Carolina Gamecocks; 62 % de los boletos del total van al Over.
+- Clima: 10 °C, viento 24 km/h, lluvia 32 %.
+- Mercado: South Carolina Gamecocks pasó de 81.2 % a 82.7 % desde la apertura; total de 45.5 a 46.5; 98 % de los boletos al ganador van con South Carolina Gamecocks; 61 % de los boletos del total van al Over.
 - Ángulos. A favor de East Carolina Pirates: persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp); racha en dosis (el mas caliente) (1.4 pp).
 - Ángulos. A favor de South Carolina Gamecocks: tras perder por 20 o mas (4.9 pp); supera al modelo en sus ultimos 10 (0.2 pp).
 
@@ -101,7 +101,7 @@ _Lectura preliminar: se fija el día del partido._
 - Oklahoma State Cowboys: récord 8-4, racha W2, últimos 10: 7-3 (anota 45.2, recibe 31.6). Osciladores: forma +0.58, ataque +1.74, defensa -0.11, diferencia últimos 5 +7.3, subiendo, RSI10 85.
 - Clemson Tigers: récord 8-4, racha W2, últimos 10: 7-3 (anota 21.9, recibe 17.5). Osciladores: forma +0.17, ataque -0.16, defensa -0.24, diferencia últimos 5 -1.7, estable, RSI10 66.
 - Clima: 12 °C, viento 11 km/h, lluvia 0 %.
-- Mercado: Clemson Tigers pasó de 43.6 % a 55.1 % desde la apertura; total de 52.5 a 50.5; 77 % de los boletos al ganador van con Clemson Tigers; 51 % de los boletos del total van al Under.
+- Mercado: Clemson Tigers pasó de 43.6 % a 55.1 % desde la apertura; total de 52.5 a 50.5; 78 % de los boletos al ganador van con Clemson Tigers; 51 % de los boletos del total van al Under.
 - Ángulos. A favor de Clemson Tigers: supera al modelo en sus ultimos 10 (0.1 pp).
 
 **Por qué Clemson Tigers gana**
@@ -120,14 +120,14 @@ _Lectura preliminar: se fija el día del partido._
 **Predicciones**
 - Marcador esperado: Houston Cougars 28.0, Oregon Ducks 31.5 (total 59.5)
 - Ganador: Oregon Ducks, 62.8 % (línea de la casa sin comisión)
-- Total: Over 59.5, 51.1 % (línea de la casa sin comisión)
+- Total: Over 59.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: Oregon Ducks -3.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Oregon Ducks 66.0 %, marcador 21.9 a 30.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Houston Cougars: récord 9-3, racha W2, últimos 10: 7-3 (anota 30.5, recibe 26.6). Osciladores: forma -0.01, ataque +0.01, defensa +0.21, diferencia últimos 5 -9.2, estable, RSI10 75.
 - Oregon Ducks: récord 8-4, racha L1, últimos 10: 7-3 (anota 34.5, recibe 18.0). Osciladores: forma -0.12, ataque -0.05, defensa -0.08, diferencia últimos 5 +3.6, estable, RSI10 91.
-- Mercado: la línea del ganador no se ha movido; total de 55.5 a 59.5; 90 % de los boletos al ganador van con Oregon Ducks; 53 % de los boletos del total van al Under.
+- Mercado: la línea del ganador no se ha movido; total de 55.5 a 59.5; 90 % de los boletos al ganador van con Oregon Ducks; 54 % de los boletos del total van al Under.
 - Ángulos. A favor de Houston Cougars: persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp); perdio su ultimo juego (2.4 pp); racha en dosis (el mas caliente) (2.2 pp); supera al modelo en sus ultimos 10 (0.7 pp).
 
 **Por qué Oregon Ducks gana**

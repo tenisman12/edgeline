@@ -23,7 +23,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 - Minnesota Wild: récord 24-16, racha L3, últimos 10: 5-5 (anota 2.9, recibe 3.7). Osciladores: forma -0.07, ataque -0.19, defensa +0.33, diferencia últimos 5 -1.9, estable, RSI10 32.
 - Entre ellos: Minnesota Wild ganó 19 de 42.
 - Bajas. Vegas Golden Knights: Rasmus Andersson (Day-To-Day), Victor Olofsson (Day-To-Day), Brett Howden (Injured Reserve). Minnesota Wild: Marcus Foligno (Day-To-Day), Zach Bogosian (Out), Yakov Trenin (Injured Reserve).
-- Mercado: Minnesota Wild pasó de 56.4 % a 57.2 % desde la apertura; total quieto en 6.5; 77 % de los boletos al ganador van con Minnesota Wild; 60 % de los boletos del total van al Over.
+- Mercado: Minnesota Wild pasó de 56.4 % a 57.2 % desde la apertura; total quieto en 6.5; 77 % de los boletos al ganador van con Minnesota Wild; 72 % de los boletos del total van al Over.
 - Ángulos. A favor de Minnesota Wild: dominio de tiros o yardas (3.4 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.4 pp); carga de 7 dias (1.3 pp); tras perder en prorroga/SO (1.1 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); partido anterior fisico (castigos) (0.3 pp); Pitagoras (record arriba de su diferencial) (0.3 pp); racha en dosis (el mas caliente) (0.2 pp).
 - Ángulos. A favor de Vegas Golden Knights: supera al modelo en sus ultimos 10 (0.6 pp); gira del visitante (2+ seguidos de visita) (0.6 pp); tras prorroga o shootout (0.3 pp); record en juegos cerrados (0.1 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.14 goles); castigos del anterior (suma/10) (-0.04 goles); conversion de tiros en sus juegos (-0.08 goles); volumen de tiros en sus juegos (-0.10 goles).
@@ -60,7 +60,7 @@ _Lectura preliminar: se fija el día del partido._
 - Buffalo Sabres: récord 20-18, racha W7, últimos 10: 8-2 (anota 3.9, recibe 2.9). Osciladores: forma +0.35, ataque +0.24, defensa -0.10, diferencia últimos 5 +2.2, subiendo, RSI10 78.
 - Entre ellos: Buffalo Sabres ganó 14 de 27.
 - Bajas. Detroit Red Wings: Viktor Arvidsson (Day-To-Day), Sam Montembeault (Injured Reserve), Mason Appleton (Injured Reserve). Buffalo Sabres: Josh Norris (Out), Ukko-Pekka Luukkonen (Day-To-Day), Jiri Kulich (Day-To-Day), Jason Zucker (Injured Reserve), Mattias Samuelsson (Injured Reserve).
-- Mercado: Buffalo Sabres pasó de 57.2 % a 56.4 % desde la apertura; total quieto en 6.5; 87 % de los boletos al ganador van con Buffalo Sabres.
+- Mercado: Buffalo Sabres pasó de 57.2 % a 56.4 % desde la apertura; total quieto en 6.5; 88 % de los boletos al ganador van con Buffalo Sabres; 77 % de los boletos del total van al Over.
 - Ángulos. A favor de Buffalo Sabres: bajon tras ganarle a un fuerte (1.8 pp); record en juegos cerrados (1.4 pp); Pitagoras (record arriba de su diferencial) (0.6 pp); racha de 5+ victorias (0.2 pp).
 - Ángulos. A favor de Detroit Red Wings: supera al modelo en sus ultimos 10 (2.0 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.4 pp); dominio de tiros o yardas (1.4 pp); tras ganar por mucho (1.3 pp); racha en dosis (el mas caliente) (1.2 pp); perdio su ultimo juego (0.8 pp); partido anterior fisico (castigos) (0.3 pp); gira del visitante (2+ seguidos de visita) (0.3 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.15 goles).
@@ -93,7 +93,7 @@ _Lectura preliminar: se fija el día del partido._
 - Florida Panthers: récord 22-16, racha W1, últimos 10: 6-4 (anota 3.7, recibe 2.9). Osciladores: forma +0.07, ataque +0.13, defensa -0.07, diferencia últimos 5 +0.0, estable, RSI10 70.
 - Entre ellos: Florida Panthers ganó 13 de 22.
 - Bajas. Nashville Predators: Mavrik Bourque (Day-To-Day). Florida Panthers: Jonah Gadjovich (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 88 % de los boletos al ganador van con Florida Panthers.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 88 % de los boletos al ganador van con Florida Panthers; 67 % de los boletos del total van al Over.
 - Ángulos. A favor de Florida Panthers: record en juegos cerrados (1.0 pp); partido anterior fisico (castigos) (0.3 pp); Pitagoras (record arriba de su diferencial) (0.2 pp).
 - Ángulos. A favor de Nashville Predators: supera al modelo en sus ultimos 10 (0.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.5 pp); dominio de tiros o yardas (0.3 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.05 goles); conversion de tiros en sus juegos (-0.04 goles); volumen de tiros en sus juegos (+0.03 goles).
@@ -127,7 +127,7 @@ _Lectura preliminar: se fija el día del partido._
 - Washington Capitals: récord 20-15, racha W2, últimos 10: 7-3 (anota 3.9, recibe 2.6). Osciladores: forma +0.12, ataque +0.11, defensa -0.22, diferencia últimos 5 -0.3, estable, RSI10 72.
 - Entre ellos: Washington Capitals ganó 6 de 14.
 - Bajas. Edmonton Oilers: Shakir Mukhamadullin (Out), Trent Frederic (Injured Reserve), Frederik Andersen (Injured Reserve), Zach Hyman (Injured Reserve), Filip Hallander (Injured Reserve). Washington Capitals: Jordan Kyrou (Day-To-Day), Boone Jenner (Injured Reserve), Jakob Chychrun (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 64 % de los boletos al ganador van con Washington Capitals.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 62 % de los boletos al ganador van con Washington Capitals; 74 % de los boletos del total van al Over.
 - Ángulos. A favor de Edmonton Oilers: carga de 7 dias (1.3 pp); tras prorroga o shootout (0.3 pp); gira del visitante (2+ seguidos de visita) (0.3 pp); Pitagoras (record arriba de su diferencial) (0.3 pp); record en juegos cerrados (0.2 pp).
 - Ángulos. A favor de Washington Capitals: dominio de tiros o yardas (2.2 pp); visita en segunda noche, local descansado (1.9 pp); un dia de diferencia de descanso (1.7 pp); supera al modelo en sus ultimos 10 (1.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.6 pp); racha en dosis (el mas caliente) (0.4 pp); revancha (perdio el ultimo cruce) (0.1 pp); partido anterior fisico (castigos) (0.1 pp).
 - Ángulos. Del total: segunda noche (cuenta) (-0.02 goles); carga de 7 dias (suma) (-0.09 goles); castigos del anterior (suma/10) (-0.02 goles); conversion de tiros en sus juegos (-0.01 goles); volumen de tiros en sus juegos (-0.18 goles).
@@ -164,7 +164,7 @@ _Lectura preliminar: se fija el día del partido._
 - Carolina Hurricanes: récord 28-9, racha W1, últimos 10: 7-3 (anota 4.0, recibe 2.1). Osciladores: forma -0.07, ataque +0.00, defensa -0.07, diferencia últimos 5 -0.1, estable, RSI10 83.
 - Entre ellos: Carolina Hurricanes ganó 16 de 35.
 - Bajas. Tampa Bay Lightning: Yanni Gourde (Out), Emil Lilleberg (Injured Reserve), Pontus Holmberg (Injured Reserve), Conor Geekie (Injured Reserve).
-- Mercado: Carolina Hurricanes pasó de 60.4 % a 65.8 % desde la apertura; total quieto en 6.5; 94 % de los boletos al ganador van con Carolina Hurricanes.
+- Mercado: Carolina Hurricanes pasó de 60.4 % a 65.8 % desde la apertura; total quieto en 6.5; 94 % de los boletos al ganador van con Carolina Hurricanes; 77 % de los boletos del total van al Over.
 - Ángulos. A favor de Carolina Hurricanes: dominio de tiros o yardas (5.0 pp); record en juegos cerrados (0.3 pp); sequia de anotacion (0.2 pp).
 - Ángulos. A favor de Tampa Bay Lightning: supera al modelo en sus ultimos 10 (2.0 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.4 pp); tras ganar por mucho (1.3 pp); racha en dosis (el mas caliente) (0.8 pp); perdio su ultimo juego (0.8 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); partido anterior fisico (castigos) (0.3 pp); gira del visitante (2+ seguidos de visita) (0.3 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.05 goles); sequia de anotacion (cuenta) (+0.37 goles); conversion de tiros en sus juegos (+0.06 goles); volumen de tiros en sus juegos (+0.03 goles).
@@ -197,7 +197,7 @@ _Lectura preliminar: se fija el día del partido._
 - Winnipeg Jets: récord 20-20, racha W2, últimos 10: 6-4 (anota 3.0, recibe 2.7). Osciladores: forma +0.12, ataque +0.00, defensa -0.20, diferencia últimos 5 +1.1, estable, RSI10 60.
 - Entre ellos: Winnipeg Jets ganó 10 de 21.
 - Bajas. San Jose Sharks: Michael Misa (Day-To-Day), Yaroslav Askarov (Injured Reserve), Igor Chernyshov (Injured Reserve), Quentin Musty (Injured Reserve). Winnipeg Jets: Nico Daws (Injured Reserve), Gabriel Vilardi (Injured Reserve), Dylan DeMelo (Injured Reserve), Nick Bjugstad (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 78 % de los boletos al ganador van con Winnipeg Jets.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 79 % de los boletos al ganador van con Winnipeg Jets; 76 % de los boletos del total van al Over.
 - Ángulos. A favor de San Jose Sharks: dominio de tiros o yardas (2.5 pp); record en juegos cerrados (1.4 pp); Pitagoras (record arriba de su diferencial) (0.7 pp); tras prorroga o shootout (0.3 pp); racha de 5+ victorias (0.2 pp).
 - Ángulos. A favor de Winnipeg Jets: supera al modelo en sus ultimos 10 (1.4 pp); racha en dosis (el mas caliente) (0.6 pp); partido anterior fisico (castigos) (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (+0.03 goles); volumen de tiros en sus juegos (+0.06 goles).

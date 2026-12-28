@@ -155,10 +155,12 @@ _Lectura preliminar: se fija el día del partido._
 ### Naranjeros de Hermosillo @ Jaguares de Nayarit
 2026-12-29, 18:00 h CDMX · Coloso del Pacifico
 
+Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9.
+
 - Pick 1: **Naranjeros de Hermosillo gana**: 54.6 % de probabilidad, sin momio todavía. Conviene desde 1.84 (-119). Monto: 1,000 MXN solo a 1.84 (-119) o mejor.
 
 **Predicciones**
-- Marcador esperado: Naranjeros de Hermosillo 5.9, Jaguares de Nayarit 5.5 (total 11.4)
+- Marcador esperado: Naranjeros de Hermosillo 5.5, Jaguares de Nayarit 5.2 (total 10.7)
 - Ganador: Naranjeros de Hermosillo, 54.6 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 51.1 % (nuestro modelo)
 - Carreras por equipo: Jaguares de Nayarit: Over 4.5, 53.6 % (nuestro modelo recalibrado)
@@ -184,6 +186,8 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Yaquis de Obregon @ Venados de Mazatlan
 2026-12-29, 19:00 h CDMX · Estadio de los Yaquis
+
+Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9.
 
 - Pick 1: **Yaquis de Obregon gana**: 54.3 % de probabilidad, sin momio todavía. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 
@@ -275,6 +279,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Venados de Mazatlan @ Yaquis de Obregon
 2026-12-29, 20:10 h CDMX · Estadio de los Yaquis
 
+Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9.
+
 - Pick 1: **Yaquis de Obregon gana**: 67.5 % de probabilidad, sin momio todavía. Conviene desde 1.49 (-204). Monto: 1,000 MXN solo a 1.49 (-204) o mejor.
 
 **Predicciones**
@@ -304,6 +310,8 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Jaguares de Nayarit @ Naranjeros de Hermosillo
 2026-12-29, 20:30 h CDMX · Coloso del Pacifico
+
+Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9.
 
 - Pick 1: **Naranjeros de Hermosillo gana**: 67.6 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
 
