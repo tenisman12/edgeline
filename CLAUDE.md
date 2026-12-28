@@ -430,6 +430,11 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
 - Tenis: el ganador sale del modelo del handicap (ATP 66.2 %, WTA 66.6 %); T1 solo cuando falta historia.
 - `utilidades/lineas_alternas.py`: puntos que hay que mover la linea para acertar 70 / 80 %.
 
+## Comision del ganador con Shin (28-dic-2026, aprobado por Alejandro)
+- `mercado.sin_vig_ganador`: en NCAAMB, NCAAF y las 7 ligas de futbol la probabilidad de la casa en el ganador se saca con Shin en vez de la proporcional
+  (z 5.53, 3.21 y 2.75; `trabajo/minar/2026-12-28_literatura.md`). Las demas ligas, totales y spread siguen con la proporcional (LMP empeora con Shin).
+  `EDGELINE_SHIN=0` lo apaga. Medir: `python utilidades/minar_literatura.py`.
+
 ## Integridad de lo que lee el modelo (11-oct-2026, Alejandro: "no quiero esos errores para los demas modelos")
 - Tres errores dieron picks malos sin poner nada en rojo: a la DEL le faltaban las jornadas 1-4 (penny-del.org /spiele solo
   muestra el mes en curso; ahora `recolectar_hockey_ligas.del_links_temporada` recorre todas las vistas por mes), ESPN
