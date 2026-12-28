@@ -452,8 +452,18 @@ No cambia la lista oficial (picks_del_dia.json). Corre en Actions despues de la 
 - `calificar_picks.py` busca primero por id del partido y luego por nombres y fecha: dobles carteleras, sede neutral y Champions (sus marcadores
   salen de datos/equipos/espn_champions_equipos.csv). Pospuesto jugado a mas de un dia de la fecha registrada = anulado.
 - `utilidades/lanzar_intradia.sh`: GitHub se salta corridas; pinnacle.yml lanza cuotas.yml si lleva mas de 75 min sin salir.
-- The Odds API respondio 401 del 19 al 28-dic-2026 sin que nada lo dijera: el colector imprime el motivo y `revision.py` lo marca a las 24 h.
+- The Odds API respondio 401 del 19 al 28-dic-2026 sin que nada lo dijera: el colector imprime el motivo.
+  Alejandro ya no la paga (28-dic-2026): no pedirle la llave. NFL, NBA y NHL traen momios de ESPN; AHL, SHL y Liiga quedan sin momio automatico.
 - Archivos con ano (`cuotas_sharp_<ano>`, `pinnacle_beisbol_<ano>`...): leer siempre todos los anos; la temporada cruza enero.
+
+## Diagnostico antes de cada lectura (28-dic-2026, Alejandro: "en cada corrida se tiene que hacer un diagnostico del modelo")
+- `utilidades/diagnostico.py` corre en cuotas.yml y actualizar.yml ANTES de `lectura_unica.py` -> `salida/diagnostico.json` y `salida/lectura/diagnostico.md`:
+  resultado que falta de un equipo, juegos faltantes de su temporada, nombre mal casado, liga o archivo del modelo atrasado, momios que no
+  cuadran, dobles carteleras y mercados donde el modelo promete 10 pp mas de lo que acierta. Trae el acierto de 30 dias por liga.
+- Un pick frenado sale EN REVISION: se ve igual, monto 0, no se fija ni entra a los mejores, y se libera solo cuando llega el dato. Las fallas del
+  modelo no frenan un pick cuya probabilidad sale de la linea de la casa: solo se avisa. No cambia probabilidades ni elige picks.
+- Al entregar la lectura, EN REVISION se dice tal cual y ese pick no se recomienda.
+- Momios: `nucleo/sharp._ev_de_partido` exige que el evento empiece a menos de 8 h del partido (la LMP tomaba la linea del juego de ayer).
 
 ## Notas de lectura
 - `ultimos5` de ESPN van del más viejo al más nuevo y pueden incluir la temporada anterior.

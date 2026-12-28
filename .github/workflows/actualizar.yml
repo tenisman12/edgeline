@@ -195,6 +195,12 @@ jobs:
         continue-on-error: true
         run: python utilidades/calificar_picks.py
 
+      # Diagnostico ANTES de la lectura (28-dic-2026): frena el pick que salga con un dato que falta o un momio de otro juego.
+      - name: Diagnostico de datos y modelo
+        id: diagnostico
+        continue-on-error: true       # si se cae, la lectura lo dice y revision.py pone la corrida en rojo
+        run: python utilidades/diagnostico.py
+
       # Lectura unica (28-dic-2026): un pick igual para todos; se fija el dia del partido. Va al final: copia el mismo pick a
       # picks_del_dia.json y salida/resumen/.
       - name: Lectura unica de cada partido
@@ -206,7 +212,7 @@ jobs:
           python utilidades/lectura_unica.py
 
       - name: Guardar predicciones en main
-        run: bash utilidades/subir_a_main.sh "predicciones" modelos/capa_totales.json modelos/seguimiento_mls_k20.json salida/sgo_creditos.json salida/odds_snapshots_*.csv salida/proximos.json salida/historial_capa_sombra.csv salida/capa_angulos.json salida/historial_picks.csv salida/validacion_futbol.json salida/validacion_mercados.json salida/validacion_linea_casa.json salida/historial_calificado.csv salida/track_record.json salida/historial_predicciones.csv salida/historial_predicciones_calificado.csv salida/cuotas_casas.json salida/cuotas_sharp_*.csv salida/odds_creditos.json salida/mercado_libros.json salida/mercado_publico.json salida/picks_ia.json salida/historial_ia.csv salida/historial_ia_calificado.csv salida/decidir.json salida/historial_decidir_calificado.csv salida/picks_del_dia.json salida/historial_picks_dia.csv salida/historial_picks_dia_calificado.csv salida/publico.json salida/publico_*.csv salida/historial_breaks.csv salida/historial_breaks_calificado.csv salida/resumen/*.json salida/resumen/LEEME.md salida/totales_vs_linea.json salida/capa_angulos.json salida/historial_angulos.csv salida/historial_angulos_total.csv salida/espn_predictor_vivo.csv salida/cobertura_datos.json salida/decision_mixta.json salida/historial_decision_mixta.csv salida/historial_decision_mixta_calificado.csv salida/decision_mixta_resumen.json salida/lmp_sombra.json salida/historial_lmp_sombra.csv salida/lectura.json salida/lectura/*.md salida/historial_lecturas.csv salida/historial_lecturas_calificado.csv
+        run: bash utilidades/subir_a_main.sh "predicciones" modelos/capa_totales.json modelos/seguimiento_mls_k20.json salida/sgo_creditos.json salida/odds_snapshots_*.csv salida/proximos.json salida/historial_capa_sombra.csv salida/capa_angulos.json salida/historial_picks.csv salida/validacion_futbol.json salida/validacion_mercados.json salida/validacion_linea_casa.json salida/historial_calificado.csv salida/track_record.json salida/historial_predicciones.csv salida/historial_predicciones_calificado.csv salida/cuotas_casas.json salida/cuotas_sharp_*.csv salida/odds_creditos.json salida/mercado_libros.json salida/mercado_publico.json salida/picks_ia.json salida/historial_ia.csv salida/historial_ia_calificado.csv salida/decidir.json salida/historial_decidir_calificado.csv salida/picks_del_dia.json salida/historial_picks_dia.csv salida/historial_picks_dia_calificado.csv salida/publico.json salida/publico_*.csv salida/historial_breaks.csv salida/historial_breaks_calificado.csv salida/resumen/*.json salida/resumen/LEEME.md salida/totales_vs_linea.json salida/capa_angulos.json salida/historial_angulos.csv salida/historial_angulos_total.csv salida/espn_predictor_vivo.csv salida/cobertura_datos.json salida/decision_mixta.json salida/historial_decision_mixta.csv salida/historial_decision_mixta_calificado.csv salida/decision_mixta_resumen.json salida/lmp_sombra.json salida/historial_lmp_sombra.csv salida/lectura.json salida/lectura/*.md salida/diagnostico.json salida/historial_lecturas.csv salida/historial_lecturas_calificado.csv
 
       - name: Publicar datos en la rama datos (una sola version, sin historial)
         if: always()          # los datos bajados se guardan aunque falle la prediccion (no se pierde el relleno de jugadores)

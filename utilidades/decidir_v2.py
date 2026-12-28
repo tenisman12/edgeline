@@ -368,7 +368,7 @@ def comprar_linea(rec, w, excluir_casas=None):
     ev = None
     if _sharp is not None and _eventos():
         try:
-            ev = _sharp._ev_de_partido(_eventos(), rec["liga"], rec.get("fecha_utc") or rec.get("fecha"), rec["home"]["nombre"], rec["away"]["nombre"])
+            ev = _sharp._ev_de_partido(_eventos(), rec["liga"], _sharp.utc_de(rec), rec["home"]["nombre"], rec["away"]["nombre"])
         except Exception:
             ev = None
     if not ev:
