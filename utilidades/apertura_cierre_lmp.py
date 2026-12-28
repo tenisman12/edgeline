@@ -28,7 +28,7 @@ def p(a, b):
 
 
 def nombre(s):
-    return "".join(c for c in s.lower().replace("cañeros", "caneros") if c.isalnum())
+    return "".join(c for c in s.lower().replace("ñ", "n").replace("á", "a").replace("Á", "a") if c.isalpha())[:6]      # el apodo: Pinnacle escribe "Algodonerose Guasave"
 
 
 def armar():
