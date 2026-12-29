@@ -162,7 +162,7 @@ jobs:
         continue-on-error: true
         run: python utilidades/analizar_cuotas_lmp.py > /dev/null
 
-      # Lista selecta (27-dic-2026): totales de LMP con p >= 60 % y momio >= 1.75. El modelo bayesiano registra cada juego antes de
+      # Lista selecta (27-dic-2026): totales de LMP con p >= 60 % y momio >= 1.80. El modelo bayesiano registra cada juego antes de
       # empezar y se califica solo. No cambia proximos.json ni la lista oficial. Unico paso con librerias (numpy, pandas, scipy, numba).
       - name: Lista selecta de LMP (modelo bayesiano de totales)
         id: picks_selectos

@@ -1,14 +1,14 @@
 # -*- coding: utf-8 -*-
 """
-utilidades/picks_selectos.py - LISTA SELECTA: picks con 60 % o mas de probabilidad que pagan 1.75 o mas (27-dic-2026, Alejandro:
-"60% de acierto con momios a partir de 1.75").
+utilidades/picks_selectos.py - LISTA SELECTA: picks con 60 % o mas de probabilidad que pagan 1.80 o mas (27-dic-2026, Alejandro:
+"60% de acierto con momios a partir de 1.75"; el 29-dic-2026 subio el piso a 1.80).
 
 Un pick entra solo si pasa TODOS los filtros, en este orden:
   1. mercado donde la regla llego a 60 % fuera de muestra. Hoy solo uno: totales de LMP (MERCADOS). NFL no llega con ningun mercado.
   2. linea y momio de ESE juego (no la copia del juego anterior de la serie). Sin linea: EN ESPERA, y se dice desde que linea entraria.
   3. los dos abridores con datos en LMP. Si falta uno: EN ESPERA.
   4. probabilidad (modelo bayesiano + mercado, utilidades/bayes_lmp_sombra.py) >= 0.60.
-  5. momio >= 1.75.
+  5. momio >= 1.80.
 Los que llegan a 0.65 llevan ademas "fuerte": true (29-dic-2026, Alejandro: "Si hazlo"): 2023-26 41 de 52 contra 102 de 177 los de 0.60 a 0.65
 (trabajo/minar/2026-12-29_super_learner.md). Es una marca: no cambia que picks entran ni el monto.
 Los juegos a 7 entradas (dobles carteleras) quedan fuera: la prueba no los cuenta y la linea a veces es de 9.
@@ -24,7 +24,7 @@ Solo stdlib.
 import argparse, csv, json, math, os, sys
 
 BASE = os.path.abspath(os.environ.get("EDGELINE_BASE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-P_MIN, CUOTA_MIN = 0.60, 1.75
+P_MIN, CUOTA_MIN = 0.60, 1.80
 P_FUERTE = 0.65
 MERCADOS = {("lmp", "Total")}
 # alto: con 30 picks calificados o mas, si el acierto cae debajo del equilibrio de sus momios la regla deja de dar picks
@@ -89,7 +89,7 @@ def decidir(r, w, manual=None):
     if pl < P_MIN:
         return dict(x, estado="FUERA", razon="probabilidad %.1f %%, pide 60 %%" % (100 * pl))
     if c < CUOTA_MIN:
-        return dict(x, estado="FUERA", razon="paga %.2f, pide 1.75" % c)
+        return dict(x, estado="FUERA", razon="paga %.2f, pide %.2f" % (c, CUOTA_MIN))
     return dict(x, estado="SELECTO", fuerte=pl >= P_FUERTE, razon="pasa todos los filtros")
 
 

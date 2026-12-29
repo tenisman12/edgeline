@@ -20,7 +20,7 @@ Solo stdlib.
 import math
 
 CUOTA_PISO = 1.50        # mas barato que esto no es pick si hay otra opcion
-CUOTA_META = 1.75        # piso de los mejores del dia (27-dic-2026)
+CUOTA_META = 1.80        # piso de los mejores del dia (29-dic-2026, Alejandro; antes 1.75)
 P_SIN_MOMIO = 0.75       # sin momio todavia: por arriba de esto la casa va a pagar muy poco
 P_CLARO = 0.55           # ganador directo: solo cuando es claro
 P_SEGUNDO = 0.52
@@ -389,7 +389,7 @@ def _razones(rec, dec, k, marc):
 
 
 def estrella(k):
-    """Senal de los picks que llegan a 60 % pagando 1.75 o mas (nivel selecto): una estrella, dos desde 65 %. Sin titulo (29-dic-2026, Alejandro)."""
+    """Senal de los picks que llegan a 60 % pagando 1.80 o mas (nivel selecto): una estrella, dos desde 65 %. Sin titulo (29-dic-2026, Alejandro)."""
     return "" if k.get("nivel") != "selecto" else "★★ " if k.get("fuerte") else "★ "
 
 

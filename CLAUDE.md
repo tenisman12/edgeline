@@ -74,17 +74,18 @@ Las secciones de abajo explican como se construye y se mide; no son instruccione
 - `/minar <hipótesis>` — probar una señal o feature nueva con el protocolo de validación, sin tocar los modelos.
 - `/auditar` — estado del track record, calibración, Picks IA contra el modelo, mercados que se caen.
 
-## Lista selecta: 60 % o mas con momio desde 1.75 (27-dic-2026, Alejandro)
+## Lista selecta: 60 % o mas con momio desde 1.80 (27-dic-2026, Alejandro; piso subido de 1.75 a 1.80 el 29-dic-2026)
 - `utilidades/picks_selectos.py` -> `salida/picks_selectos.json`. La lectura unica la pone como pick 1 (SELECTO) y primera
   de los mejores del dia; los demas picks nunca se presentan como de 60 %.
 - Filtros, todos obligatorios: total de LMP a 9 entradas, linea y momio de ESE juego, los dos abridores con datos, p >= 0.60 (modelo bayesiano +
-  mercado, `utilidades/bayes_lmp_sombra.py`) y momio >= 1.75. Momios de la casa del usuario: `--linea "Mayos,10.5,1.85,1.87"`.
+  mercado, `utilidades/bayes_lmp_sombra.py`) y momio >= 1.80. Momios de la casa del usuario: `--linea "Mayos,10.5,1.85,1.87"`.
 - Prueba (`trabajo/minar/2026-12-27_picks_selectos.md`): 2017-2026 307 de 474 (64.8 %, momio 1.85); 2023-2026 143 de 229 (62.4 %, +-6).
+  Esas cifras son con el piso de 1.75. Con 1.80: 2018-22 135 de 201 (67.2 %), 2023-26 129 de 194 (66.5 %); los de 1.75-1.79, 37 de 73.
   Con p de 50 a 60 % acierta cerca del 50 %: bajar el corte quita la ventaja.
 - NFL no llega a 60 % en ningun mercado con momio 1.75+ (tope 54 %): no entra. Osciladores, angulos y confianza no votan aqui.
 - ESTRELLA (29-dic-2026, Alejandro: "solo que se senale ahi", "necesito que salgan todos"): se entregan TODOS los partidos con todos sus mercados
-  (`salida/lectura/indice.md`); los selectos solo llevan ★ (p >= 0.60 a 1.75 o mas) o ★★ (p >= 0.65), sin decir "selecto" ni "fuerte". Las ★★ van primero.
-  2023-26: 41 de 52 (78.8 %) contra
+  (`salida/lectura/indice.md`); los selectos solo llevan ★ (p >= 0.60 a 1.80 o mas) o ★★ (p >= 0.65), sin decir "selecto" ni "fuerte". Las ★★ van primero.
+  Con el piso de 1.75, 2023-26: 41 de 52 (78.8 %) contra
   102 de 177 (57.6 %) los de 60 a 65 %; 2018-22: 47 de 62 y 111 de 177. Son unos 13 al ano y el modelo promete 68 %: no prometer 79 %. Mismo monto.
 - Local de LMP +1.5 pagando 1.75 o mas: SOLO seguimiento, sin dinero (`utilidades/local_mas15_lmp.py` -> `salida/local_mas15_lmp.json`). Historia 127 de
   198 (64.1 %), 2024+ 59.7 %. No se da como pick; con 100 juegos en vivo se le lleva a Alejandro. `trabajo/minar/2026-12-29_super_learner.md`.
