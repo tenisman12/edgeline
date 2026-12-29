@@ -408,7 +408,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - New Orleans Pelicans: récord 8-26, racha L8, últimos 10: 1-9 (anota 105.5, recibe 111.9). Osciladores: forma -0.20, ataque -0.08, defensa -0.07, diferencia últimos 5 -3.3, bajando, RSI10 14.
 - Detroit Pistons: récord 19-13, racha W2, últimos 10: 5-5 (anota 111.3, recibe 111.9). Osciladores: forma -0.10, ataque +0.01, defensa +0.06, diferencia últimos 5 -4.3, estable, RSI10 47.
 - Entre ellos: Detroit Pistons ganó 5 de 9.
-- Bajas. Detroit Pistons: Tolu Smith (Day-To-Day), Jalen Duren (Out), John Collins (Out), Taurean Prince (Out), Cade Cunningham (Out).
+- Bajas. New Orleans Pelicans: Saddiq Bey (Day-To-Day). Detroit Pistons: Tolu Smith (Day-To-Day), Jalen Duren (Out), John Collins (Out), Taurean Prince (Out), Cade Cunningham (Out).
 - Ángulos. A favor de Detroit Pistons: diferencia de descanso (3.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. A favor de New Orleans Pelicans: gira del visitante (2+ seguidos de visita) (3.6 pp); ausencias (minutos de los que faltan) (3.4 pp); Pitagoras (record arriba de su diferencial) (1.9 pp); supera al modelo en sus ultimos 10 (1.5 pp); racha en dosis (el mas caliente) (1.3 pp); perdio su ultimo juego (1.1 pp); record en juegos cerrados (0.5 pp); racha de 5+ derrotas (0.2 pp).
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (-0.04 puntos); posesiones en sus juegos (-2.84 puntos); tasa de triples de los dos (-0.08 puntos).
@@ -435,7 +435,7 @@ _Lectura preliminar: se fija el día del partido._
 - Washington Wizards: récord 12-21, racha L1, últimos 10: 4-6 (anota 107.1, recibe 112.7). Osciladores: forma +0.17, ataque -0.04, defensa -0.07, diferencia últimos 5 +5.7, subiendo, RSI10 21.
 - Toronto Raptors: récord 13-19, racha W1, últimos 10: 4-6 (anota 105.3, recibe 110.8). Osciladores: forma -0.05, ataque -0.07, defensa +0.00, diferencia últimos 5 -9.6, estable, RSI10 26.
 - Entre ellos: Toronto Raptors ganó 11 de 17.
-- Bajas. Washington Wizards: Kristaps Porzingis (Out), Moses Moody (Out), Draymond Green (Day-To-Day), Kyshawn George (Day-To-Day), Will Riley (Day-To-Day). Toronto Raptors: Immanuel Quickley (Day-To-Day), Scottie Barnes (Out), Trayce Jackson-Davis (Out), Kawhi Leonard (Out).
+- Bajas. Washington Wizards: Kyshawn George (Day-To-Day), Will Riley (Day-To-Day), Kristaps Porzingis (Out), Moses Moody (Out), Draymond Green (Day-To-Day). Toronto Raptors: Nate Bittle (Day-To-Day), Immanuel Quickley (Day-To-Day), Scottie Barnes (Out), Trayce Jackson-Davis (Out), Kawhi Leonard (Out).
 - Ángulos. A favor de Toronto Raptors: Pitagoras (record arriba de su diferencial) (2.4 pp); conversion neta (PDO, BABIP, triples, perdidas) (2.2 pp); supera al modelo en sus ultimos 10 (1.0 pp).
 - Ángulos. A favor de Washington Wizards: diferencia de descanso (3.2 pp); gira del visitante (2+ seguidos de visita) (1.8 pp); perdio su ultimo juego (1.1 pp); record en juegos cerrados (0.7 pp); racha en dosis (el mas caliente) (0.4 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.18 puntos); posesiones en sus juegos (-0.88 puntos); tasa de triples de los dos (+0.04 puntos); choque de ritmos (+0.30 puntos).
@@ -462,7 +462,7 @@ _Lectura preliminar: se fija el día del partido._
 - Boston Celtics: récord 25-8, racha W13, últimos 10: 10-0 (anota 120.7, recibe 105.6). Osciladores: forma +0.35, ataque +0.07, defensa +0.01, diferencia últimos 5 +7.9, subiendo, RSI10 100.
 - Chicago Bulls: récord 13-18, racha L1, últimos 10: 5-5 (anota 115.2, recibe 113.5). Osciladores: forma +0.17, ataque -0.02, defensa -0.09, diferencia últimos 5 +6.5, subiendo, RSI10 56.
 - Entre ellos: Chicago Bulls ganó 4 de 16.
-- Bajas. Chicago Bulls: Zach Collins (Day-To-Day), Nic Claxton (Day-To-Day), Jalen Smith (Out).
+- Bajas. Boston Celtics: Devin Carter (Day-To-Day). Chicago Bulls: Jalen Smith (Out).
 - Ángulos. A favor de Boston Celtics: record en juegos cerrados (1.3 pp); Pitagoras (record arriba de su diferencial) (1.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. A favor de Chicago Bulls: diferencia de descanso (6.4 pp); racha en dosis (el mas caliente) (1.3 pp); perdio su ultimo juego (1.1 pp); racha de 5+ victorias (0.7 pp); descanso de 4+ dias (0.7 pp); supera al modelo en sus ultimos 10 (0.4 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.38 puntos); posesiones en sus juegos (+2.41 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos (+0.21 puntos).
@@ -516,7 +516,7 @@ _Lectura preliminar: se fija el día del partido._
 - New York Knicks: récord 16-16, racha W1, últimos 10: 4-6 (anota 107.6, recibe 108.3). Osciladores: forma -0.28, ataque -0.04, defensa +0.04, diferencia últimos 5 -9.7, bajando, RSI10 44.
 - Utah Jazz: récord 9-24, racha W1, últimos 10: 4-6 (anota 119.7, recibe 122.7). Osciladores: forma +0.23, ataque +0.06, defensa +0.01, diferencia últimos 5 +7.7, subiendo, RSI10 38.
 - Entre ellos: Utah Jazz ganó 3 de 9.
-- Bajas. New York Knicks: Tyler Nickel (Day-To-Day), Mohamed Diawara (Out), Miles McBride (Out). Utah Jazz: Jusuf Nurkic (Day-To-Day), Josh Okogie (Day-To-Day), Josh Green (Out), Darryn Peterson (Out).
+- Bajas. New York Knicks: Landry Shamet (Day-To-Day), Miles McBride (Out), Tyler Nickel (Day-To-Day), Mohamed Diawara (Out). Utah Jazz: Jusuf Nurkic (Day-To-Day), Josh Okogie (Day-To-Day), Josh Green (Out), Darryn Peterson (Out).
 - Ángulos. A favor de New York Knicks: supera al modelo en sus ultimos 10 (1.9 pp); record en juegos cerrados (1.9 pp); altitud (Denver, Utah) (0.7 pp); Pitagoras (record arriba de su diferencial) (0.1 pp).
 - Ángulos. A favor de Utah Jazz: revancha (perdio el ultimo cruce) (0.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.0 pp).
 - Ángulos. Del total: altitud (Denver, Utah) (+2.53 puntos); descanso largo de los dos (3+ dias) (-0.98 puntos); triples en sus juegos contra su temporada (+0.26 puntos); posesiones en sus juegos (-2.44 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos (+0.47 puntos).

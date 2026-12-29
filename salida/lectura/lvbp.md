@@ -30,7 +30,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 56.3 %; últimos 10: 5 ganados contra 3 del rival.
 - En contra: la suma de ángulos va en contra (-3.5 pp).
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 15:48: ya no cambia._
 
 ---
 

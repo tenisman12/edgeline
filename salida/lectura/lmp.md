@@ -174,14 +174,14 @@ _Lectura fija desde 2026-12-28 18:09: ya no cambia._
 
 Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas.
 
-- Pick 1: **Under 8**: 58.2 % de probabilidad, momio 1.90 (-111), EV +10.6 %. Conviene desde 1.72 (-139). Monto: 1,000 MXN.
-- Solo como consideración: Jaguares de Nayarit a +151: 44.0 % de probabilidad, EV +10.5 %.
+- Pick 1: **Under 7.5**: 53.1 % de probabilidad, momio 1.92 (-109), EV +1.8 %. Conviene desde 1.89 (-112). Monto: 1,000 MXN.
+- Solo como consideración: Jaguares de Nayarit a +150: 44.2 % de probabilidad, EV +10.5 %.
 
 **Predicciones**
 - Marcador esperado: Naranjeros de Hermosillo 3.9, Jaguares de Nayarit 3.6 (total 7.5)
-- Ganador: Naranjeros de Hermosillo, 56.0 % (línea de la casa sin comisión más los ángulos medidos)
-- Total: Under 8, 58.2 % (modelo bayesiano de LMP)
-- Hándicap: Naranjeros de Hermosillo -1.5, 50.2 % (línea de la casa sin comisión)
+- Ganador: Naranjeros de Hermosillo, 55.8 % (línea de la casa sin comisión más los ángulos medidos)
+- Total: Under 7.5, 53.1 % (modelo bayesiano de LMP)
+- Hándicap: Jaguares de Nayarit +1.5, 50.2 % (línea de la casa sin comisión)
 - Carreras por equipo: Jaguares de Nayarit: Over 4.5, 52.6 % (nuestro modelo recalibrado)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 65.8 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 55.6 %, marcador 4.2 a 3.2 (visita, local). Es referencia, no otro pick.
@@ -195,9 +195,9 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas; 
 - Ángulos. A favor de Naranjeros de Hermosillo: bullpen cargado (entradas de relevo en 3 dias) (0.3 pp); FAV CORTO: favorito de -143 o mas corto (0.3 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp).
 - Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); tras paliza (cuenta) (+0.12 carreras); BABIP en sus juegos (-0.01 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+1.60 carreras).
 
-**Por qué Under 8**
+**Por qué Under 7.5**
 - A favor: solo la probabilidad de la lectura.
-- En contra: sus últimos 10 juegos promedian 8.3 en total; los ángulos del total suman +1.73.
+- En contra: sus últimos 10 juegos promedian 8.3 en total; los ángulos del total suman +1.73; es casi un volado: 53.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -208,15 +208,15 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas.
 
-- Pick 1: **Under 7.5**: 57.9 % de probabilidad, momio 1.87 (-115), EV +8.2 %. Conviene desde 1.73 (-137). Monto: 1,000 MXN.
-- Pick 2: **Yaquis de Obregon gana**: 57.2 % de probabilidad, momio 1.52 (-192) en pinnacle, EV -12.9 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
-- Solo como consideración: Venados de Mazatlan a +140: 42.8 % de probabilidad, EV +2.6 %.
+- Pick 1: **Yaquis de Obregon gana**: 56.9 % de probabilidad, momio 1.53 (-189) en pinnacle, EV -13.0 %. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
+- Pick 2: **Under 7**: 52.0 % de probabilidad, momio 1.97 (-103), EV +2.5 %. Conviene desde 1.93 (-108). Monto: 1,000 MXN.
+- Solo como consideración: Venados de Mazatlan a +138: 43.1 % de probabilidad, EV +2.5 %.
 
 **Predicciones**
 - Marcador esperado: Yaquis de Obregon 3.7, Venados de Mazatlan 3.3 (total 7.0)
-- Ganador: Yaquis de Obregon, 57.2 % (línea de la casa sin comisión más los ángulos medidos)
-- Total: Under 7.5, 57.9 % (modelo bayesiano de LMP)
-- Hándicap: Venados de Mazatlan +1.5, 52.5 % (línea de la casa sin comisión)
+- Ganador: Yaquis de Obregon, 56.9 % (línea de la casa sin comisión más los ángulos medidos)
+- Total: Under 7, 52.0 % (modelo bayesiano de LMP)
+- Hándicap: Venados de Mazatlan +1.5, 53.0 % (línea de la casa sin comisión)
 - Carreras por equipo: Venados de Mazatlan: Under 4.5, 66.0 % (nuestro modelo recalibrado)
 - Carreras por equipo: Yaquis de Obregon: Under 4.5, 53.2 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Yaquis de Obregon 54.6 %, marcador 3.9 a 3.1 (visita, local). Es referencia, no otro pick.
@@ -230,13 +230,13 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas; 
 - Ángulos. A favor de Yaquis de Obregon: FAV CORTO: favorito de -143 o mas corto (0.3 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp); supera al modelo en sus ultimos 10 (0.2 pp); record en juegos cerrados (0.1 pp).
 - Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+1.15 carreras).
 
-**Por qué Under 7.5**
-- A favor: solo la probabilidad de la lectura.
-- En contra: sus últimos 10 juegos promedian 8.6 en total; los ángulos del total suman +1.16.
-
 **Por qué Yaquis de Obregon gana**
 - A favor: nuestro modelo por su cuenta le da 54.6 %.
-- En contra: la suma de ángulos va en contra (-2.9 pp); al momio de hoy (1.52) el valor esperado es -12.9 %.
+- En contra: la suma de ángulos va en contra (-2.9 pp); al momio de hoy (1.53) el valor esperado es -13.0 %.
+
+**Por qué Under 7**
+- A favor: solo la probabilidad de la lectura.
+- En contra: sus últimos 10 juegos promedian 8.6 en total; los ángulos del total suman +1.16; es casi un volado: 52.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -427,7 +427,7 @@ _Lectura preliminar: se fija el día del partido._
 - Hándicap: Aguilas de Mexicali +1.5, 65.0 % (promedio histórico de la liga)
 - Carreras por equipo: Charros de Jalisco: Over 4.5, 66.1 % (nuestro modelo recalibrado)
 - Carreras por equipo: Aguilas de Mexicali: Over 4.5, 68.4 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Charros de Jalisco 52.4 %, marcador 6.8 a 6.4 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Charros de Jalisco 52.4 %, marcador 7.5 a 6.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Aguilas de Mexicali) y sin anunciar (Charros de Jalisco).
@@ -457,7 +457,7 @@ _Lectura preliminar: se fija el día del partido._
 - Hándicap: Tomateros de Culiacan -1.5, 53.6 % (promedio histórico de la liga)
 - Carreras por equipo: Tomateros de Culiacan: Over 4.5, 60.8 % (nuestro modelo recalibrado)
 - Carreras por equipo: Mayos de Navojoa: Under 4.5, 57.9 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Tomateros de Culiacan 68.1 %, marcador 4.0 a 6.0 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Tomateros de Culiacan 68.1 %, marcador 3.8 a 5.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Mayos de Navojoa) y sin anunciar (Tomateros de Culiacan).
@@ -487,7 +487,7 @@ _Lectura preliminar: se fija el día del partido._
 - Hándicap: Yaquis de Obregon -1.5, 50.9 % (promedio histórico de la liga)
 - Carreras por equipo: Yaquis de Obregon: Over 4.5, 58.3 % (nuestro modelo recalibrado)
 - Carreras por equipo: Venados de Mazatlan: Under 4.5, 62.4 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Yaquis de Obregon 67.8 %, marcador 3.6 a 5.2 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Yaquis de Obregon 67.8 %, marcador 3.4 a 5.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Venados de Mazatlan) y sin anunciar (Yaquis de Obregon).
@@ -517,7 +517,7 @@ _Lectura preliminar: se fija el día del partido._
 - Hándicap: Naranjeros de Hermosillo -1.5, 53.0 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.7 % (nuestro modelo recalibrado)
 - Carreras por equipo: Jaguares de Nayarit: Under 4.5, 64.3 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 68.4 %, marcador 3.8 a 5.6 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 68.4 %, marcador 3.2 a 5.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Jaguares de Nayarit) y sin anunciar (Naranjeros de Hermosillo).
@@ -547,7 +547,7 @@ _Lectura preliminar: se fija el día del partido._
 - Hándicap: Caneros de los Mochis +1.5, 67.9 % (promedio histórico de la liga)
 - Carreras por equipo: Algodoneros de Guasave: Over 4.5, 50.6 % (nuestro modelo recalibrado)
 - Carreras por equipo: Caneros de los Mochis: Over 4.5, 50.8 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Algodoneros de Guasave 52.1 %, marcador 4.6 a 4.4 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Algodoneros de Guasave 52.1 %, marcador 4.7 a 4.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Caneros de los Mochis) y sin anunciar (Algodoneros de Guasave).
