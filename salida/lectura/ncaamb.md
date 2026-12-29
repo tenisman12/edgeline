@@ -168,7 +168,7 @@ _Lectura fija desde 2026-12-28 09:03: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 55.7 %; sus últimos 10 juegos promedian 136.4 en total; los ángulos del total suman -0.73.
 - En contra: la línea del total pasó de 140.5 a 141.5; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 08:02: ya no cambia._
 
 ---
 

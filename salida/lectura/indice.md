@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-29 06:49 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-29 08:02 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): 6 partidos en revisión, no jugarlos todavía.
 
@@ -99,7 +99,7 @@ Actualizado 2026-12-29 06:49 CDMX. El análisis completo de cada partido está e
 - NCAAFB 13:00, East Carolina Pirates @ South Carolina Gamecocks: Under 47.5 51.7 % (preliminar)
 - NCAAFB 16:30, Oklahoma State Cowboys @ Clemson Tigers: Clemson Tigers gana 58.7 % + Over 49.5 59.2 % (EN REVISIÓN)
 - NCAAFB 20:00, Houston Cougars @ Oregon Ducks: Oregon Ducks gana 63.6 % (preliminar)
-- NCAAMB 11:00, Virginia Cavaliers @ Clemson Tigers: Under 141.5 50.6 % (preliminar)
+- NCAAMB 11:00, Virginia Cavaliers @ Clemson Tigers: Under 141.5 50.6 % (fija)
 - NCAAMB 13:00, Texas A&M-Corpus Christi Islanders @ Houston Cougars: Houston Cougars -34.5 50.9 % (preliminar)
 - NCAAMB 17:00, Long Island University Sharks @ Florida Gators: Under 148.5 51.1 % (preliminar)
 - NCAAMB 18:00, Norfolk State Spartans @ Tennessee Volunteers: Under 140.5 50.2 % (preliminar)
