@@ -174,20 +174,20 @@ _Lectura fija desde 2026-12-28 18:09: ya no cambia._
 
 Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas.
 
-- Pick 1: **Under 7.5**: 53.1 % de probabilidad, momio 1.92 (-109), EV +1.8 %. Conviene desde 1.89 (-112). Monto: 1,000 MXN.
+- Pick 1: **Under 7.5**: 52.2 % de probabilidad, momio 1.92 (-109), EV +0.1 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN.
 - Solo como consideración: Jaguares de Nayarit a +150: 44.2 % de probabilidad, EV +10.5 %.
 
 **Predicciones**
-- Marcador esperado: Naranjeros de Hermosillo 3.9, Jaguares de Nayarit 3.6 (total 7.5)
+- Marcador esperado: Naranjeros de Hermosillo 4.0, Jaguares de Nayarit 3.6 (total 7.6)
 - Ganador: Naranjeros de Hermosillo, 55.8 % (línea de la casa sin comisión más los ángulos medidos)
-- Total: Under 7.5, 53.1 % (modelo bayesiano de LMP)
+- Total: Under 7.5, 52.2 % (modelo bayesiano de LMP)
 - Hándicap: Jaguares de Nayarit +1.5, 50.2 % (línea de la casa sin comisión)
 - Carreras por equipo: Jaguares de Nayarit: Over 4.5, 52.6 % (nuestro modelo recalibrado)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 65.8 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 55.6 %, marcador 4.2 a 3.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Abridores: sin anunciar (Naranjeros de Hermosillo) y sin anunciar (Jaguares de Nayarit).
+- Abridores: Eduardo Vera (Naranjeros de Hermosillo) y Alemao Hernandez (Jaguares de Nayarit).
 - Naranjeros de Hermosillo: récord 37-28, racha W2, últimos 10: 7-3 (anota 5.1, recibe 2.2). Osciladores: forma +0.17, ataque -0.05, defensa -0.51, diferencia últimos 5 +3.5, estable, RSI10 82.
 - Jaguares de Nayarit: récord 22-42, racha L5, últimos 10: 2-8 (anota 2.4, recibe 6.9). Osciladores: forma -0.15, ataque -0.49, defensa +0.05, diferencia últimos 5 -6.3, estable, RSI10 9.
 - Entre ellos: Jaguares de Nayarit ganó 3 de 12.
@@ -197,9 +197,9 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas; 
 
 **Por qué Under 7.5**
 - A favor: solo la probabilidad de la lectura.
-- En contra: sus últimos 10 juegos promedian 8.3 en total; los ángulos del total suman +1.73; es casi un volado: 53.1 %.
+- En contra: sus últimos 10 juegos promedian 8.3 en total; los ángulos del total suman +1.73; es casi un volado: 52.2 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 17:37: ya no cambia._
 
 ---
 
@@ -246,12 +246,12 @@ _Lectura preliminar: se fija el día del partido._
 2026-12-29, 19:30 h CDMX · Estadio Panamericano de los Charros
 
 - Pick 1 (lista oficial): **Charros de Jalisco gana**: 53.4 % de probabilidad, momio 1.89 (-112) en pinnacle, EV +1.1 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN.
-- Pick 2: **Over 11.5**: 56.2 % de probabilidad, momio 1.85 (-118), EV +3.9 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN.
+- Pick 2: **Over 11.5**: 56.7 % de probabilidad, momio 1.83 (-120), EV +3.9 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN.
 
 **Predicciones**
 - Marcador esperado: Aguilas de Mexicali 6.5, Charros de Jalisco 6.8 (total 13.3)
 - Ganador: Charros de Jalisco, 53.4 % (línea de la casa sin comisión más los ángulos medidos)
-- Total: Over 11.5, 56.2 % (modelo bayesiano de LMP)
+- Total: Over 11.5, 56.7 % (modelo bayesiano de LMP)
 - Hándicap: Charros de Jalisco +1.5, 57.4 % (línea de la casa sin comisión)
 - Carreras por equipo: Charros de Jalisco: Over 4.5, 66.1 % (nuestro modelo recalibrado)
 - Carreras por equipo: Aguilas de Mexicali: Over 4.5, 68.4 % (promedio histórico de la liga)
@@ -281,13 +281,13 @@ _Lectura preliminar: se fija el día del partido._
 ### Mayos de Navojoa @ Tomateros de Culiacan
 2026-12-29, 20:05 h CDMX · Estadio Juan Ley Fong
 
-- Pick 1: **Under 10.5**: 57.8 % de probabilidad, momio 1.81 (-123), EV +4.7 %. Conviene desde 1.74 (-135). Monto: 1,000 MXN.
+- Pick 1: **Under 10.5**: 57.5 % de probabilidad, momio 1.81 (-123), EV +4.3 %. Conviene desde 1.74 (-135). Monto: 1,000 MXN.
 - Pick 2: **Tomateros de Culiacan gana**: 56.8 % de probabilidad, momio 1.51 (-197) en pinnacle, EV -14.3 %. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
 
 **Predicciones**
 - Marcador esperado: Mayos de Navojoa 4.8, Tomateros de Culiacan 5.3 (total 10.1)
 - Ganador: Tomateros de Culiacan, 56.8 % (línea de la casa sin comisión más los ángulos medidos)
-- Total: Under 10.5, 57.8 % (modelo bayesiano de LMP)
+- Total: Under 10.5, 57.5 % (modelo bayesiano de LMP)
 - Hándicap: Mayos de Navojoa +1.5, 52.6 % (línea de la casa sin comisión)
 - Carreras por equipo: Tomateros de Culiacan: Over 4.5, 60.8 % (nuestro modelo recalibrado)
 - Carreras por equipo: Mayos de Navojoa: Under 4.5, 57.9 % (promedio histórico de la liga)
@@ -422,7 +422,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Charros de Jalisco gana**: 52.4 % de probabilidad, sin momio todavía. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 
 **Predicciones**
-- Marcador esperado: Aguilas de Mexicali 6.5, Charros de Jalisco 6.7 (total 13.2)
+- Marcador esperado: Aguilas de Mexicali 6.7, Charros de Jalisco 6.9 (total 13.5)
 - Ganador: Charros de Jalisco, 52.4 % (nuestro modelo)
 - Hándicap: Aguilas de Mexicali +1.5, 65.0 % (promedio histórico de la liga)
 - Carreras por equipo: Charros de Jalisco: Over 4.5, 66.1 % (nuestro modelo recalibrado)
@@ -452,7 +452,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Tomateros de Culiacan gana**: 68.1 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor.
 
 **Predicciones**
-- Marcador esperado: Mayos de Navojoa 4.3, Tomateros de Culiacan 5.6 (total 10.0)
+- Marcador esperado: Mayos de Navojoa 4.0, Tomateros de Culiacan 5.2 (total 9.2)
 - Ganador: Tomateros de Culiacan, 68.1 % (nuestro modelo)
 - Hándicap: Tomateros de Culiacan -1.5, 53.6 % (promedio histórico de la liga)
 - Carreras por equipo: Tomateros de Culiacan: Over 4.5, 60.8 % (nuestro modelo recalibrado)
@@ -482,7 +482,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Yaquis de Obregon gana**: 67.8 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
 
 **Predicciones**
-- Marcador esperado: Venados de Mazatlan 3.8, Yaquis de Obregon 5.0 (total 8.8)
+- Marcador esperado: Venados de Mazatlan 3.7, Yaquis de Obregon 4.8 (total 8.5)
 - Ganador: Yaquis de Obregon, 67.8 % (nuestro modelo)
 - Hándicap: Yaquis de Obregon -1.5, 50.9 % (promedio histórico de la liga)
 - Carreras por equipo: Yaquis de Obregon: Over 4.5, 58.3 % (nuestro modelo recalibrado)
@@ -512,7 +512,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Naranjeros de Hermosillo gana**: 68.4 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor.
 
 **Predicciones**
-- Marcador esperado: Jaguares de Nayarit 4.1, Naranjeros de Hermosillo 5.4 (total 9.4)
+- Marcador esperado: Jaguares de Nayarit 3.7, Naranjeros de Hermosillo 4.9 (total 8.6)
 - Ganador: Naranjeros de Hermosillo, 68.4 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 53.0 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.7 % (nuestro modelo recalibrado)
@@ -542,7 +542,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Algodoneros de Guasave gana**: 52.1 % de probabilidad, sin momio todavía. Conviene desde 1.93 (-108). Monto: 1,000 MXN solo a 1.93 (-108) o mejor.
 
 **Predicciones**
-- Marcador esperado: Caneros de los Mochis 4.4, Algodoneros de Guasave 4.6 (total 9.0)
+- Marcador esperado: Caneros de los Mochis 4.5, Algodoneros de Guasave 4.6 (total 9.1)
 - Ganador: Algodoneros de Guasave, 52.1 % (nuestro modelo)
 - Hándicap: Caneros de los Mochis +1.5, 67.9 % (promedio histórico de la liga)
 - Carreras por equipo: Algodoneros de Guasave: Over 4.5, 50.6 % (nuestro modelo recalibrado)

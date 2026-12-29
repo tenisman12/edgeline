@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-29 17:02 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-29 17:37 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
@@ -101,7 +101,7 @@ Actualizado 2026-12-29 17:02 CDMX. El análisis completo de cada partido está e
 3. PREMIER, 13:30 h, Brighton & Hove Albion @ Tottenham Hotspur. **Over 2.5**: 53.7 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -5.0 %. Conviene desde 1.87 (-115). Monto: 1,000 MXN solo a 1.87 (-115) o mejor.
 
 **Todos los partidos, con todos sus mercados**
-- AHL 17:30, Charlotte Checkers @ Cleveland Monsters: Charlotte Checkers gana 55.6 % (preliminar)
+- AHL 17:30, Charlotte Checkers @ Cleveland Monsters: Charlotte Checkers gana 55.6 % (fija)
   - Mercados: Charlotte Checkers gana 55.6 % · Under 6.5 56.9 % · Cleveland Monsters +1.5 69.6 % · Cleveland Monsters: Under 3.5 64.9 % · Charlotte Checkers: Under 3.5 57.8 %
 - AHL 18:00, Utica Comets @ Hamilton Hammers: Utica Comets gana 56.3 % (preliminar)
   - Mercados: Utica Comets gana 56.3 % · Under 6.5 56.9 % · Hamilton Hammers +1.5 70.2 % · Hamilton Hammers: Under 3.5 68.5 % · Utica Comets: Under 3.5 65.2 %
@@ -125,9 +125,9 @@ Actualizado 2026-12-29 17:02 CDMX. El análisis completo de cada partido está e
   - Mercados: Schwenninger Wild Wings gana 63.8 % · Under 6.5 58.3 % · Löwen Frankfurt +1.5 59.5 % · Schwenninger Wild Wings: Under 3.5 53.8 % · Löwen Frankfurt: Over 2.5 51.1 %
 - DEL 12:30, Grizzlys Wolfsburg @ Straubing Tigers: Straubing Tigers gana 67.2 % (fija)
   - Mercados: Straubing Tigers gana 67.2 % · Under 6.5 58.3 % · Grizzlys Wolfsburg +1.5 56.2 % · Straubing Tigers: Under 3.5 51.5 % · Grizzlys Wolfsburg: Over 2.5 51.3 %
-- LIDOM 17:15, Aguilas Cibaenas @ Leones del Escogido: Leones del Escogido gana 54.7 % (preliminar)
+- LIDOM 17:15, Aguilas Cibaenas @ Leones del Escogido: Leones del Escogido gana 54.7 % (fija)
   - Mercados: Leones del Escogido gana 54.7 % · Aguilas Cibaenas +1.5 64.4 % · Leones del Escogido: Over 4.5 52.3 % · Aguilas Cibaenas: Over 4.5 52.5 %
-- LIDOM 17:30, Tigres del Licey @ Estrellas Orientales: Estrellas Orientales gana 54.7 % (preliminar)
+- LIDOM 17:30, Tigres del Licey @ Estrellas Orientales: Estrellas Orientales gana 54.7 % (fija)
   - Mercados: Estrellas Orientales gana 54.7 % · Tigres del Licey +1.5 64.4 % · Estrellas Orientales: Over 4.5 54.2 % · Tigres del Licey: Over 4.5 52.4 %
 - LIIGA 09:30, Jukurit @ Ässät: Ässät gana 56.8 % (fija)
   - Mercados: Ässät gana 56.8 % · Under 6.5 73.5 % · Jukurit +1.5 69.3 % · Ässät: Under 2.5 51.1 % · Jukurit: Under 2.5 57.8 %
@@ -137,14 +137,14 @@ Actualizado 2026-12-29 17:02 CDMX. El análisis completo de cada partido está e
   - Mercados: Pelicans gana 61.1 % · Under 6.5 68.6 % · KalPa +1.5 62.0 % · Pelicans: Over 2.5 59.1 % · KalPa: Under 2.5 53.0 %
 - LIIGA 10:30, K-Espoo @ Jokerit: Jokerit gana 55.0 % (fija)
   - Mercados: Jokerit gana 55.0 % · Under 6.5 67.8 % · K-Espoo +1.5 68.5 % · Jokerit: Over 2.5 56.8 % · K-Espoo: Over 2.5 52.3 %
-- LMP 18:00, Naranjeros de Hermosillo @ Jaguares de Nayarit: Under 7.5 53.1 % (preliminar)
-  - Mercados: Naranjeros de Hermosillo gana 55.8 % a 1.48 · Under 7.5 53.1 % a 1.92 · Jaguares de Nayarit +1.5 50.2 % a 1.86 · Jaguares de Nayarit: Over 4.5 52.6 % · Naranjeros de Hermosillo: Over 4.5 65.8 %
+- LMP 18:00, Naranjeros de Hermosillo @ Jaguares de Nayarit: Under 7.5 52.2 % (fija)
+  - Mercados: Naranjeros de Hermosillo gana 55.8 % a 1.48 · Under 7.5 52.2 % a 1.92 · Jaguares de Nayarit +1.5 50.2 % a 1.86 · Jaguares de Nayarit: Over 4.5 52.6 % · Naranjeros de Hermosillo: Over 4.5 65.8 %
 - LMP 19:00, Yaquis de Obregon @ Venados de Mazatlan: Yaquis de Obregon gana 56.9 % + Under 7 52.0 % (preliminar)
   - Mercados: Yaquis de Obregon gana 56.9 % a 1.53 · Under 7 52.0 % a 1.97 · Venados de Mazatlan +1.5 53.0 % a 1.76 · Venados de Mazatlan: Under 4.5 66.0 % · Yaquis de Obregon: Under 4.5 53.2 %
-- LMP 19:30, Aguilas de Mexicali @ Charros de Jalisco: Charros de Jalisco gana 53.4 % + Over 11.5 56.2 % (preliminar)
-  - Mercados: Charros de Jalisco gana 53.4 % a 1.89 · Over 11.5 56.2 % a 1.85 · Charros de Jalisco +1.5 57.4 % a 1.62 · Charros de Jalisco: Over 4.5 66.1 % · Aguilas de Mexicali: Over 4.5 68.4 %
-- LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Under 10.5 57.8 % + Tomateros de Culiacan gana 56.8 % (preliminar)
-  - Mercados: Tomateros de Culiacan gana 56.8 % a 1.51 · Under 10.5 57.8 % a 1.81 · Mayos de Navojoa +1.5 52.6 % a 1.77 · Tomateros de Culiacan: Over 4.5 60.8 % · Mayos de Navojoa: Under 4.5 57.9 %
+- LMP 19:30, Aguilas de Mexicali @ Charros de Jalisco: Charros de Jalisco gana 53.4 % + Over 11.5 56.7 % (preliminar)
+  - Mercados: Charros de Jalisco gana 53.4 % a 1.89 · Over 11.5 56.7 % a 1.83 · Charros de Jalisco +1.5 57.4 % a 1.62 · Charros de Jalisco: Over 4.5 66.1 % · Aguilas de Mexicali: Over 4.5 68.4 %
+- LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Under 10.5 57.5 % + Tomateros de Culiacan gana 56.8 % (preliminar)
+  - Mercados: Tomateros de Culiacan gana 56.8 % a 1.51 · Under 10.5 57.5 % a 1.81 · Mayos de Navojoa +1.5 52.6 % a 1.77 · Tomateros de Culiacan: Over 4.5 60.8 % · Mayos de Navojoa: Under 4.5 57.9 %
 - LMP 20:10, Venados de Mazatlan @ Yaquis de Obregon: Under 7.5 57.6 % (preliminar)
   - Mercados: Yaquis de Obregon gana 57.7 % a 1.49 · Under 7.5 57.6 % a 1.87 · Venados de Mazatlan +1.5 54.9 % a 1.70 · Yaquis de Obregon: Over 4.5 58.3 % · Venados de Mazatlan: Under 4.5 62.4 %
 - LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Under 8.5 62.3 % (preliminar)
