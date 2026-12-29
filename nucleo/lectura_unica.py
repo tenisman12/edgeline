@@ -388,6 +388,18 @@ def _razones(rec, dec, k, marc):
     return si, no
 
 
+def estrella(k):
+    """Senal de los picks que llegan a 60 % pagando 1.75 o mas (nivel selecto): una estrella, dos desde 65 %. Sin titulo (29-dic-2026, Alejandro)."""
+    return "" if k.get("nivel") != "selecto" else "★★ " if k.get("fuerte") else "★ "
+
+
+def linea_mercados(L):
+    """Todos los mercados del partido en un renglon, con su probabilidad y su momio; el pick lleva la estrella si le toca."""
+    pk = {(k["mercado"], k["lado"]): k for k in L["picks"]}
+    return " · ".join("%s%s %s%s" % (estrella(pk.get((o["mercado"], o["lado"]), {})), o["texto"] + (" gana" if o["mercado"] == "Ganador" else ""), pct(o["p"]),
+                                      " a %.2f" % o["decimal"] if o.get("decimal") else "") for o in L["predicciones"])
+
+
 def texto_pick(k):
     precio = "sin momio todavía" if k["decimal"] is None else "momio %.2f (%+d)%s, EV %+.1f %%" % (
         k["decimal"], k["cuota"], " en %s" % k["casa"] if k.get("casa") else "", 100 * k["ev"])
@@ -400,7 +412,7 @@ def texto(rec, dec, preds, picks, marc, considera, selecto=None):
     a, h, m = _nom(rec, "away"), _nom(rec, "home"), rec.get("modelo") or {}
     L = ["### %s @ %s" % (a, h), "%s, %s h CDMX%s" % (rec["fecha"], (rec.get("hora") or "sin hora")[:5], " · %s" % rec["estadio"] if rec.get("estadio") else ""), ""]
     for k in picks:
-        L.append("- Pick %d%s: %s" % (k["n"], {"selecto": " (SELECTO) ★" if k.get("fuerte") else " (SELECTO)", "oficial": " (lista oficial)"}.get(k["nivel"], ""), texto_pick(k)))
+        L.append("- Pick %d%s: %s%s" % (k["n"], " (lista oficial)" if k["nivel"] == "oficial" else "", estrella(k), texto_pick(k)))
     if not picks:
         L.append("- Pick: pendiente, todavía no hay modelo ni momio.")
     if considera:

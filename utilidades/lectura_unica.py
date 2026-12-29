@@ -108,7 +108,7 @@ def revisar(L, diag):
         if m:
             k["en_revision"] = m
             viejo, k["stake"] = k["stake"], "0 MXN hasta que se corrija el dato"
-            L["texto"] = "\n".join(x.replace("Monto: " + viejo, "Monto: " + k["stake"]) if x.startswith("- Pick %d:" % k["n"]) else x
+            L["texto"] = "\n".join(x.replace("Monto: " + viejo, "Monto: " + k["stake"]) if x.startswith("- Pick %d" % k["n"]) else x
                                    for x in L["texto"].split("\n"))
             L["en_revision"] = True
             notas += [x for x in m if x not in notas]
@@ -206,14 +206,16 @@ def escribir(out, mej, sello, diag=None):
             "%d partidos en revisión, no jugarlos todavía." % len(rev) if rev else "ningún pick frenado."))
         for fecha, ks in mej.items():
             f.write("\n## %s\n\n**Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)%s\n" % (
-                fecha, " ★ = 65 % o más de probabilidad." if any(k.get("fuerte") for k in ks) else ""))
+                fecha, " ★ = 60 % o más pagando 1.75 o más; ★★ = 65 % o más." if any(k["nivel"] == "selecto" for k in ks) else ""))
             for i, k in enumerate(ks, 1):
-                f.write("%d. %s%s, %s h, %s @ %s. %s%s\n" % (i, "★ " if k.get("fuerte") else "", k["liga"].upper(), k["hora"], k["away"], k["home"], LU.texto_pick(k), "" if k["fija"] else " _(preliminar)_"))
-            f.write("\n**Todos los partidos**\n")
+                f.write("%d. %s%s, %s h, %s @ %s. %s%s\n" % (i, LU.estrella(k), k["liga"].upper(), k["hora"], k["away"], k["home"], LU.texto_pick(k), "" if k["fija"] else " _(preliminar)_"))
+            f.write("\n**Todos los partidos, con todos sus mercados**\n")
             for L in out:
                 if L["fecha"] == fecha:
                     f.write("- %s %s, %s @ %s: %s (%s)\n" % (L["liga"].upper(), L["hora"], L["away"], L["home"],
-                            " + ".join("%s %s" % (k["pick"], LU.pct(k["p"])) for k in L["picks"]) or "pendiente", "EN REVISIÓN" if L.get("en_revision") else L["estado"]))
+                            " + ".join("%s%s %s" % (LU.estrella(k), k["pick"], LU.pct(k["p"])) for k in L["picks"]) or "pendiente", "EN REVISIÓN" if L.get("en_revision") else L["estado"]))
+                    if L["predicciones"]:
+                        f.write("  - Mercados: %s\n" % LU.linea_mercados(L))
 
 
 def registrar(fijadas):
