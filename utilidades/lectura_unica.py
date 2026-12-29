@@ -205,9 +205,10 @@ def escribir(out, mej, sello, diag=None):
             "no corrió en esta actualización; tomar los picks con reserva." if diag is None else
             "%d partidos en revisión, no jugarlos todavía." % len(rev) if rev else "ningún pick frenado."))
         for fecha, ks in mej.items():
-            f.write("\n## %s\n\n**Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)\n" % fecha)
+            f.write("\n## %s\n\n**Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)%s\n" % (
+                fecha, " ★ = 65 % o más de probabilidad." if any(k.get("fuerte") for k in ks) else ""))
             for i, k in enumerate(ks, 1):
-                f.write("%d. %s%s, %s h, %s @ %s. %s%s\n" % (i, "FUERTE (65 % o más). " if k.get("fuerte") else "", k["liga"].upper(), k["hora"], k["away"], k["home"], LU.texto_pick(k), "" if k["fija"] else " _(preliminar)_"))
+                f.write("%d. %s%s, %s h, %s @ %s. %s%s\n" % (i, "★ " if k.get("fuerte") else "", k["liga"].upper(), k["hora"], k["away"], k["home"], LU.texto_pick(k), "" if k["fija"] else " _(preliminar)_"))
             f.write("\n**Todos los partidos**\n")
             for L in out:
                 if L["fecha"] == fecha:

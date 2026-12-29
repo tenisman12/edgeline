@@ -169,7 +169,7 @@ def main():
     json.dump({"generado": D["generado"], "regla": {"p_min": P_MIN, "p_fuerte": P_FUERTE, "cuota_min": CUOTA_MIN, "mercados": [list(m) for m in MERCADOS]}, "en_alto": alto,
                "en_vivo": viva, "partidos": P}, open(os.path.join(BASE, "salida", "picks_selectos.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for x in P:
-        print("%-9s | %s %s | %s | espera %.1f | %s | %s | %s" % ("FUERTE" if x.get("fuerte") else x["estado"], x["fecha"], x["hora"], x["partido"], x["total_esperado"],
+        print("%-9s | %s %s | %s | espera %.1f | %s | %s | %s" % (x["estado"] + (" *" if x.get("fuerte") else ""), x["fecha"], x["hora"], x["partido"], x["total_esperado"],
               "%s a %.2f, p %.1f %%" % (x["pick"], x["cuota"], 100 * x["p"]) if "pick" in x else "sin linea", x["razon"], x["entraria"]))
     print("En vivo:", viva)
 

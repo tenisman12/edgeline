@@ -400,7 +400,7 @@ def texto(rec, dec, preds, picks, marc, considera, selecto=None):
     a, h, m = _nom(rec, "away"), _nom(rec, "home"), rec.get("modelo") or {}
     L = ["### %s @ %s" % (a, h), "%s, %s h CDMX%s" % (rec["fecha"], (rec.get("hora") or "sin hora")[:5], " · %s" % rec["estadio"] if rec.get("estadio") else ""), ""]
     for k in picks:
-        L.append("- Pick %d%s: %s" % (k["n"], {"selecto": " (SELECTO FUERTE, 65 % o más)" if k.get("fuerte") else " (SELECTO)", "oficial": " (lista oficial)"}.get(k["nivel"], ""), texto_pick(k)))
+        L.append("- Pick %d%s: %s" % (k["n"], {"selecto": " (SELECTO) ★" if k.get("fuerte") else " (SELECTO)", "oficial": " (lista oficial)"}.get(k["nivel"], ""), texto_pick(k)))
     if not picks:
         L.append("- Pick: pendiente, todavía no hay modelo ni momio.")
     if considera:

@@ -82,7 +82,7 @@ Las secciones de abajo explican como se construye y se mide; no son instruccione
 - Prueba (`trabajo/minar/2026-12-27_picks_selectos.md`): 2017-2026 307 de 474 (64.8 %, momio 1.85); 2023-2026 143 de 229 (62.4 %, +-6).
   Con p de 50 a 60 % acierta cerca del 50 %: bajar el corte quita la ventaja.
 - NFL no llega a 60 % en ningun mercado con momio 1.75+ (tope 54 %): no entra. Osciladores, angulos y confianza no votan aqui.
-- FUERTE (29-dic-2026, Alejandro: "Si hazlo"): el selecto con p >= 0.65 lleva la marca SELECTO FUERTE y va primero. 2023-26: 41 de 52 (78.8 %) contra
+- ESTRELLA (29-dic-2026, Alejandro: "solo que se senale ahi", sin decirle "fuerte"): el selecto con p >= 0.65 lleva ★ y va primero. 2023-26: 41 de 52 (78.8 %) contra
   102 de 177 (57.6 %) los de 60 a 65 %; 2018-22: 47 de 62 y 111 de 177. Son unos 13 al ano y el modelo promete 68 %: no prometer 79 %. Mismo monto.
 - Local de LMP +1.5 pagando 1.75 o mas: SOLO seguimiento, sin dinero (`utilidades/local_mas15_lmp.py` -> `salida/local_mas15_lmp.json`). Historia 127 de
   198 (64.1 %), 2024+ 59.7 %. No se da como pick; con 100 juegos en vivo se le lleva a Alejandro. `trabajo/minar/2026-12-29_super_learner.md`.
