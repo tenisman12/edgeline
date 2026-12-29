@@ -62,19 +62,19 @@ _Lectura fija desde 2026-12-28 09:03: ya no cambia._
 ### East Carolina Pirates @ South Carolina Gamecocks
 2026-12-29, 13:00 h CDMX · Protective Stadium
 
-- Pick 1: **Under 47.5**: 51.7 % de probabilidad, momio 1.85 (-118) en Draft Kings, EV -4.4 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
+- Pick 1: **Under 47.5**: 51.7 % de probabilidad, momio 1.85 (-118) en DraftKings, EV -4.4 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
 
 **Predicciones**
 - Marcador esperado: East Carolina Pirates 16.8, South Carolina Gamecocks 30.8 (total 47.5)
 - Ganador: South Carolina Gamecocks, 83.6 % (línea de la casa sin comisión)
 - Total: Under 47.5, 51.7 % (línea de la casa sin comisión)
-- Hándicap: South Carolina Gamecocks -14, 50.0 % (línea de la casa sin comisión)
+- Hándicap: South Carolina Gamecocks -14, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: South Carolina Gamecocks 80.2 %, marcador 21.4 a 26.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - East Carolina Pirates: récord 7-5, racha L1, últimos 10: 7-3 (anota 22.1, recibe 19.9). Osciladores: forma +0.11, ataque -0.26, defensa -0.14, diferencia últimos 5 -6.2, estable, RSI10 60.
 - South Carolina Gamecocks: récord 6-6, racha L3, últimos 10: 4-6 (anota 23.9, recibe 29.1). Osciladores: forma -0.07, ataque -0.12, defensa +0.54, diferencia últimos 5 -9.5, estable, RSI10 32.
-- Clima: 9 °C, viento 24 km/h, lluvia 57 %.
+- Clima: 9 °C, viento 20 km/h, lluvia 57 %.
 - Mercado: South Carolina Gamecocks pasó de 81.2 % a 82.2 % desde la apertura; total de 45.5 a 47.5; 98 % de los boletos al ganador van con South Carolina Gamecocks; 59 % de los boletos del total van al Over.
 - Ángulos. A favor de East Carolina Pirates: persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp); racha en dosis (el mas caliente) (1.4 pp).
 - Ángulos. A favor de South Carolina Gamecocks: tras perder por 20 o mas (4.9 pp); supera al modelo en sus ultimos 10 (0.2 pp).
@@ -92,7 +92,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **EN REVISIÓN: no jugar todavía Over 49.5.** Total de NCAAFB: el modelo promete 59 % y acierta 49 % en 596 casos.
 
-- Pick 1: **Clemson Tigers gana**: 58.7 % de probabilidad, momio 1.65 (-155) en Draft Kings, EV -3.5 %. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
+- Pick 1: **Clemson Tigers gana**: 58.7 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -3.5 %. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 - Pick 2: **Over 49.5**: 59.2 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 0 MXN hasta que se corrija el dato.
 
 **Predicciones**
@@ -124,11 +124,11 @@ _Lectura preliminar: se fija el día del partido._
 ### Houston Cougars @ Oregon Ducks
 2026-12-29, 20:00 h CDMX · Alamodome
 
-- Pick 1: **Oregon Ducks gana**: 62.8 % de probabilidad, momio 1.54 (-185) en Draft Kings, EV -3.3 %. Conviene desde 1.60 (-167). Monto: 1,000 MXN solo a 1.60 (-167) o mejor.
+- Pick 1: **Oregon Ducks gana**: 63.6 % de probabilidad, momio 1.52 (-192) en DraftKings, EV -3.2 %. Conviene desde 1.58 (-172). Monto: 1,000 MXN solo a 1.58 (-172) o mejor.
 
 **Predicciones**
 - Marcador esperado: Houston Cougars 28.5, Oregon Ducks 32.0 (total 60.5)
-- Ganador: Oregon Ducks, 62.8 % (línea de la casa sin comisión)
+- Ganador: Oregon Ducks, 63.6 % (línea de la casa sin comisión)
 - Total: Over 60.5, 50.0 % (línea de la casa sin comisión)
 - Hándicap: Oregon Ducks -3.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Oregon Ducks 65.9 %, marcador 21.8 a 30.5 (visita, local). Es referencia, no otro pick.
@@ -136,12 +136,12 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Houston Cougars: récord 9-3, racha W2, últimos 10: 7-3 (anota 30.5, recibe 26.6). Osciladores: forma -0.01, ataque +0.01, defensa +0.21, diferencia últimos 5 -9.2, estable, RSI10 75.
 - Oregon Ducks: récord 8-4, racha L1, últimos 10: 7-3 (anota 34.5, recibe 18.0). Osciladores: forma -0.12, ataque -0.05, defensa -0.08, diferencia últimos 5 +3.6, estable, RSI10 91.
-- Mercado: la línea del ganador no se ha movido; total de 55.5 a 60.5; 90 % de los boletos al ganador van con Oregon Ducks; 55 % de los boletos del total van al Under.
+- Mercado: Oregon Ducks pasó de 62.3 % a 63.1 % desde la apertura; total de 55.5 a 60.5; 90 % de los boletos al ganador van con Oregon Ducks; 55 % de los boletos del total van al Under.
 - Ángulos. A favor de Houston Cougars: persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp); perdio su ultimo juego (2.4 pp); racha en dosis (el mas caliente) (2.2 pp); supera al modelo en sus ultimos 10 (0.7 pp).
 
 **Por qué Oregon Ducks gana**
-- A favor: nuestro modelo por su cuenta le da 65.9 %.
-- En contra: la suma de ángulos va en contra (-8.2 pp); al momio de hoy (1.54) el valor esperado es -3.3 %.
+- A favor: nuestro modelo por su cuenta le da 65.9 %; la línea se movió 0.8 puntos hacia este lado.
+- En contra: la suma de ángulos va en contra (-8.2 pp); al momio de hoy (1.52) el valor esperado es -3.2 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -150,7 +150,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Louisville Cardinals @ Auburn Tigers
 2026-12-30, 10:30 h CDMX · EverBank Stadium
 
-- Pick 1: **Over 49.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Over 49.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Louisville Cardinals 19.0, Auburn Tigers 30.5 (total 49.5)
@@ -178,13 +178,13 @@ _Lectura preliminar: se fija el día del partido._
 ### Penn State Nittany Lions @ Kentucky Wildcats
 2026-12-30, 14:00 h CDMX · Nissan Stadium
 
-- Pick 1: **Under 44.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Under 44.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Penn State Nittany Lions 20.0, Kentucky Wildcats 24.5 (total 44.5)
 - Ganador: Kentucky Wildcats, 65.1 % (línea de la casa sin comisión)
 - Total: Under 44.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: Kentucky Wildcats -4.5, 50.0 % (línea de la casa sin comisión)
+- Hándicap: Kentucky Wildcats -4.5, 51.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Penn State Nittany Lions 52.7 %, marcador 23.0 a 25.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -205,7 +205,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Miami Hurricanes @ Utah Utes
 2026-12-30, 18:30 h CDMX · State Farm Stadium
 
-- Pick 1: **Utah Utes +1.5**: 52.6 % de probabilidad, momio 1.82 (-122) en Draft Kings, EV -4.2 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
+- Pick 1: **Utah Utes +1.5**: 52.6 % de probabilidad, momio 1.82 (-122) en DraftKings, EV -4.2 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 
 **Predicciones**
 - Marcador esperado: Miami Hurricanes 31.0, Utah Utes 29.5 (total 60.5)
