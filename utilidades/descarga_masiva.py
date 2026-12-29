@@ -26,6 +26,7 @@ LICENCIA = {
     "nfl": "nflverse, CC BY 4.0",
     "nba": "sportsdataverse (origen ESPN): sin licencia comercial clara",
     "ncaamb": "sportsdataverse (origen ESPN): sin licencia comercial clara",
+    "hf": "Statcast (MLB Advanced Media, sin licencia comercial) y NHL_DB (RentoSaijo), en Hugging Face",
     "pinnacle": "minmaxxxer en Hugging Face, CC BY 4.0",
 }
 
@@ -69,6 +70,11 @@ def fuentes():
     add("pinnacle", "nba_2025_26.csv", HF + "minmaxxxer/nba-nfl-odds-archive/resolve/main/nba_2025_26_one_row_per_game.csv")
     add("pinnacle", "nba_2026_27.csv", HF + "minmaxxxer/nba-nfl-odds-archive/resolve/main/nba_2026_27_one_row_per_game.csv", True)
     add("pinnacle", "nhl_2025_26.csv", HF + "minmaxxxer/nhl-closing-odds-2025-26/resolve/main/nhl_2025_26_closing_odds.csv")
+    # 1.3 GB; aqui quedan con la carpeta que espera utilidades/externos/ (EDGELINE_HF = <destino>/hf/)
+    add("hf", "Jensen-holm__statcast-era-pitches/data/statcast_era_pitches.parquet", HF + "Jensen-holm/statcast-era-pitches/resolve/main/data/statcast_era_pitches.parquet")
+    for a in range(2010, ACTUAL + 1):
+        n = f"data/game/pbps/gc/NHL_PBPS_GC_{a}{a+1}.parquet"
+        add("hf", "RentoSaijo__NHL_DB/" + n, HF + "RentoSaijo/NHL_DB/resolve/main/" + n, a == ACTUAL)
     return f
 
 
