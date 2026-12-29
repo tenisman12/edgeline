@@ -156,7 +156,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - Louisville Cardinals: récord 8-4, racha L1, últimos 10: 7-3 (anota 34.9, recibe 22.7). Osciladores: forma -0.01, ataque +0.06, defensa +0.02, diferencia últimos 5 +10.0, estable, RSI10 94.
 - Auburn Tigers: récord 8-4, racha W4, últimos 10: 6-4 (anota 28.9, recibe 26.2). Osciladores: forma +0.07, ataque +0.01, defensa +0.26, diferencia últimos 5 +9.1, estable, RSI10 58.
 - Clima: 8 °C, viento 9 km/h, lluvia 0 %.
-- Mercado: Auburn Tigers pasó de 70.0 % a 79.6 % desde la apertura; total quieto en 49.5; 96 % de los boletos al ganador van con Auburn Tigers; 63 % de los boletos del total van al Over.
+- Mercado: Auburn Tigers pasó de 70.0 % a 79.6 % desde la apertura; total quieto en 49.5; 96 % de los boletos al ganador van con Auburn Tigers; 62 % de los boletos del total van al Over.
 - Ángulos. A favor de Auburn Tigers: racha en dosis (el mas caliente) (3.6 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp); perdio su ultimo juego (2.4 pp); segundo juego seguido de visita (2.1 pp); supera al modelo en sus ultimos 10 (0.7 pp).
 - Ángulos. A favor de Louisville Cardinals: perdio cerrado su ultimo juego (0.7 pp).
 
@@ -171,25 +171,25 @@ _Lectura preliminar: se fija el día del partido._
 ### Penn State Nittany Lions @ Kentucky Wildcats
 2026-12-30, 14:00 h CDMX · Nissan Stadium
 
-- Pick 1: **Under 44.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Kentucky Wildcats gana**: 62.8 % de probabilidad, momio 1.54 (-185) en DraftKings, EV -3.3 %. Conviene desde 1.60 (-167). Monto: 1,000 MXN solo a 1.60 (-167) o mejor.
 
 **Predicciones**
-- Marcador esperado: Penn State Nittany Lions 20.0, Kentucky Wildcats 24.5 (total 44.5)
-- Ganador: Kentucky Wildcats, 65.1 % (línea de la casa sin comisión)
+- Marcador esperado: Penn State Nittany Lions 20.2, Kentucky Wildcats 24.2 (total 44.5)
+- Ganador: Kentucky Wildcats, 62.8 % (línea de la casa sin comisión)
 - Total: Under 44.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: Kentucky Wildcats -4.5, 50.4 % (línea de la casa sin comisión)
+- Hándicap: Kentucky Wildcats -4, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Penn State Nittany Lions 52.7 %, marcador 23.0 a 25.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Penn State Nittany Lions: récord 7-5, racha W1, últimos 10: 5-5 (anota 28.1, recibe 23.0). Osciladores: forma -0.09, ataque -0.10, defensa +0.23, diferencia últimos 5 +3.7, estable, RSI10 70.
 - Kentucky Wildcats: récord 8-4, racha W1, últimos 10: 7-3 (anota 25.9, recibe 24.4). Osciladores: forma +0.29, ataque +0.06, defensa -0.08, diferencia últimos 5 -6.2, subiendo, RSI10 57.
 - Clima: 5 °C, viento 2 km/h, lluvia 0 %.
-- Mercado: Kentucky Wildcats pasó de 60.9 % a 64.5 % desde la apertura; total de 46.5 a 44.5; 89 % de los boletos al ganador van con Kentucky Wildcats; 67 % de los boletos del total van al Over.
+- Mercado: Kentucky Wildcats pasó de 60.9 % a 62.3 % desde la apertura; total de 46.5 a 44.5; 89 % de los boletos al ganador van con Kentucky Wildcats; 67 % de los boletos del total van al Over.
 - Ángulos. A favor de Kentucky Wildcats: segundo juego seguido de visita (2.1 pp); supera al modelo en sus ultimos 10 (1.1 pp).
 
-**Por qué Under 44.5**
-- A favor: la línea del total pasó de 46.5 a 44.5.
-- En contra: nuestro modelo por su cuenta le da 40.5 %; sus últimos 10 juegos promedian 50.7 en total; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
+**Por qué Kentucky Wildcats gana**
+- A favor: últimos 10: 7 ganados contra 5 del rival; la suma de ángulos va a favor (+3.3 pp); la línea se movió 1.3 puntos hacia este lado.
+- En contra: nuestro modelo por su cuenta le da 47.3 %; al momio de hoy (1.54) el valor esperado es -3.3 %.
 
 _Lectura preliminar: se fija el día del partido._
 

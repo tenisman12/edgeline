@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en LIIGA: 3 de 6 (50 %).
+Acierto de estas lecturas en LIIGA: 5 de 8 (62 %).
 
 ### Tappara @ K-Espoo
 2026-12-28, 09:30 h CDMX · Tapiolan monitoimiareena
@@ -274,16 +274,16 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 ### Sport @ JYP
 2026-12-30, 10:30 h CDMX · Jyväskylän jäähalli
 
-- Pick 1: **JYP gana**: 70.6 % de probabilidad, sin momio todavía. Conviene desde 1.42 (-238). Monto: 1,000 MXN solo a 1.42 (-238) o mejor.
+- Pick 1: **JYP gana**: 70.7 % de probabilidad, sin momio todavía. Conviene desde 1.42 (-238). Monto: 1,000 MXN solo a 1.42 (-238) o mejor.
 
 **Predicciones**
 - Marcador esperado: Sport 2.2, JYP 3.3 (total 5.6)
-- Ganador: JYP, 70.6 % (nuestro modelo)
+- Ganador: JYP, 70.7 % (nuestro modelo)
 - Total: Under 6.5, 67.6 % (nuestro modelo)
 - Hándicap: JYP -1.5, 50.9 % (nuestro modelo recalibrado)
 - Goles por equipo: JYP: Over 2.5, 66.2 % (nuestro modelo)
 - Goles por equipo: Sport: Under 2.5, 58.5 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: JYP 70.6 %, marcador 2.2 a 3.3 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: JYP 70.7 %, marcador 2.2 a 3.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Sport: récord 15-19, racha W2, últimos 10: 4-6 (anota 2.1, recibe 2.6). Osciladores: forma +0.12, ataque +0.29, defensa -0.19, diferencia últimos 5 +2.1, estable, RSI10 37.
@@ -294,7 +294,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.12 goles); tras paliza (cuenta) (-0.01 goles).
 
 **Por qué JYP gana**
-- A favor: nuestro modelo por su cuenta le da 70.6 %; últimos 10: 5 ganados contra 4 del rival.
+- A favor: nuestro modelo por su cuenta le da 70.7 %; últimos 10: 5 ganados contra 4 del rival.
 - En contra: la suma de ángulos va en contra (-3.9 pp).
 
 _Lectura preliminar: se fija el día del partido._
@@ -304,28 +304,28 @@ _Lectura preliminar: se fija el día del partido._
 ### Jokerit @ KooKoo
 2026-12-30, 10:30 h CDMX · Kouvolan jäähalli
 
-- Pick 1: **KooKoo gana**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
+- Pick 1: **KooKoo gana**: 55.8 % de probabilidad, sin momio todavía. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
 
 **Predicciones**
-- Marcador esperado: Jokerit 2.7, KooKoo 2.9 (total 5.6)
-- Ganador: KooKoo, 54.7 % (nuestro modelo)
-- Total: Under 6.5, 67.3 % (nuestro modelo)
-- Hándicap: Jokerit +1.5, 68.3 % (nuestro modelo recalibrado)
-- Goles por equipo: KooKoo: Over 2.5, 57.4 % (nuestro modelo)
-- Goles por equipo: Jokerit: Over 2.5, 53.0 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: KooKoo 54.7 %, marcador 2.7 a 2.9 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Jokerit 2.7, KooKoo 3.0 (total 5.7)
+- Ganador: KooKoo, 55.8 % (nuestro modelo)
+- Total: Under 6.5, 65.0 % (nuestro modelo)
+- Hándicap: Jokerit +1.5, 66.7 % (nuestro modelo recalibrado)
+- Goles por equipo: KooKoo: Over 2.5, 60.8 % (nuestro modelo)
+- Goles por equipo: Jokerit: Over 2.5, 55.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: KooKoo 55.8 %, marcador 2.8 a 3.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Jokerit: récord 12-23, racha W1, últimos 10: 5-5 (anota 2.9, recibe 3.0). Osciladores: forma +0.22, ataque +0.19, defensa -0.09, diferencia últimos 5 +0.3, subiendo, RSI10 47.
+- Jokerit: récord 13-23, racha W2, últimos 10: 6-4 (anota 3.0, recibe 2.7). Osciladores: forma +0.33, ataque +0.22, defensa -0.18, diferencia últimos 5 +1.1, subiendo, RSI10 57.
 - KooKoo: récord 8-28, racha L2, últimos 10: 3-7 (anota 2.1, recibe 2.9). Osciladores: forma -0.07, ataque -0.26, defensa -0.21, diferencia últimos 5 +2.1, estable, RSI10 30.
 - Entre ellos: KooKoo ganó 1 de 2.
-- Ángulos. A favor de Jokerit: tras perder en prorroga/SO (1.6 pp); carga de 7 dias (1.0 pp); tras prorroga o shootout (0.1 pp).
-- Ángulos. A favor de KooKoo: revancha (perdio el ultimo cruce) (3.0 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.12 goles).
+- Ángulos. A favor de Jokerit: tras perder en prorroga/SO (1.6 pp); visita en segunda noche, local descansado (0.3 pp); tras prorroga o shootout (0.1 pp).
+- Ángulos. A favor de KooKoo: revancha (perdio el ultimo cruce) (3.0 pp); un dia de diferencia de descanso (0.5 pp).
+- Ángulos. Del total: segunda noche (cuenta) (-0.01 goles); carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.12 goles).
 
 **Por qué KooKoo gana**
-- A favor: nuestro modelo por su cuenta le da 54.7 %.
-- En contra: últimos 10: 3 ganados contra 5 del rival; es casi un volado: 54.7 %.
+- A favor: nuestro modelo por su cuenta le da 55.8 %; la suma de ángulos va a favor (+1.5 pp).
+- En contra: últimos 10: 3 ganados contra 6 del rival.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -334,7 +334,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Tappara @ Kärpät
 2026-12-30, 10:30 h CDMX · Oulun jäähalli
 
-- Pick 1: **Tappara gana**: 57.5 % de probabilidad, sin momio todavía. Conviene desde 1.74 (-135). Monto: 1,000 MXN solo a 1.74 (-135) o mejor.
+- Pick 1: **Tappara gana**: 57.5 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
 
 **Predicciones**
 - Marcador esperado: Tappara 3.0, Kärpät 2.6 (total 5.5)
@@ -364,16 +364,16 @@ _Lectura preliminar: se fija el día del partido._
 ### Lukko @ SaiPa
 2026-12-30, 10:30 h CDMX · Lappeenrannan jäähalli I
 
-- Pick 1: **SaiPa gana**: 57.5 % de probabilidad, sin momio todavía. Conviene desde 1.74 (-135). Monto: 1,000 MXN solo a 1.74 (-135) o mejor.
+- Pick 1: **SaiPa gana**: 57.6 % de probabilidad, sin momio todavía. Conviene desde 1.74 (-135). Monto: 1,000 MXN solo a 1.74 (-135) o mejor.
 
 **Predicciones**
 - Marcador esperado: Lukko 2.6, SaiPa 2.9 (total 5.5)
-- Ganador: SaiPa, 57.5 % (nuestro modelo)
+- Ganador: SaiPa, 57.6 % (nuestro modelo)
 - Total: Under 6.5, 68.6 % (nuestro modelo)
 - Hándicap: Lukko +1.5, 66.0 % (nuestro modelo recalibrado)
 - Goles por equipo: SaiPa: Over 2.5, 57.1 % (nuestro modelo)
 - Goles por equipo: Lukko: Under 2.5, 50.6 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: SaiPa 57.5 %, marcador 2.5 a 2.8 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: SaiPa 57.6 %, marcador 2.5 a 2.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Lukko: récord 25-11, racha L2, últimos 10: 5-5 (anota 3.2, recibe 3.0). Osciladores: forma -0.23, ataque +0.05, defensa +0.33, diferencia últimos 5 -1.4, bajando, RSI10 54.
@@ -384,7 +384,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.12 goles).
 
 **Por qué SaiPa gana**
-- A favor: nuestro modelo por su cuenta le da 57.5 %; últimos 10: 7 ganados contra 5 del rival; la suma de ángulos va a favor (+3.0 pp).
+- A favor: nuestro modelo por su cuenta le da 57.6 %; últimos 10: 7 ganados contra 5 del rival; la suma de ángulos va a favor (+3.0 pp).
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -394,16 +394,16 @@ _Lectura preliminar: se fija el día del partido._
 ### HPK @ TPS
 2026-12-30, 10:30 h CDMX · Turun Monitoimihalli Oy
 
-- Pick 1: **TPS gana**: 61.6 % de probabilidad, sin momio todavía. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
+- Pick 1: **TPS gana**: 61.7 % de probabilidad, sin momio todavía. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
 
 **Predicciones**
 - Marcador esperado: HPK 2.4, TPS 3.0 (total 5.3)
-- Ganador: TPS, 61.6 % (nuestro modelo)
+- Ganador: TPS, 61.7 % (nuestro modelo)
 - Total: Under 6.5, 71.2 % (nuestro modelo)
-- Hándicap: HPK +1.5, 62.6 % (nuestro modelo recalibrado)
+- Hándicap: HPK +1.5, 62.4 % (nuestro modelo recalibrado)
 - Goles por equipo: TPS: Over 2.5, 55.6 % (nuestro modelo)
-- Goles por equipo: HPK: Under 2.5, 57.2 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: TPS 61.6 %, marcador 2.3 a 2.8 (visita, local). Es referencia, no otro pick.
+- Goles por equipo: HPK: Under 2.5, 57.5 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: TPS 61.7 %, marcador 2.3 a 2.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - HPK: récord 17-18, racha L3, últimos 10: 5-5 (anota 2.4, recibe 2.4). Osciladores: forma +0.00, ataque +0.00, defensa -0.11, diferencia últimos 5 -0.9, estable, RSI10 50.
@@ -414,7 +414,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: carga de 7 dias (suma) (+0.01 goles); prorroga en el anterior (cuenta) (-0.12 goles); descanso largo de los dos (3+ dias) (+0.04 goles).
 
 **Por qué TPS gana**
-- A favor: nuestro modelo por su cuenta le da 61.6 %; últimos 10: 6 ganados contra 5 del rival.
+- A favor: nuestro modelo por su cuenta le da 61.7 %; últimos 10: 6 ganados contra 5 del rival.
 - En contra: la suma de ángulos va en contra (-2.6 pp).
 
 _Lectura preliminar: se fija el día del partido._

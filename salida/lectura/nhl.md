@@ -642,12 +642,12 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 2026-12-30, 15:00 h CDMX · UBS Arena
 
 - Pick 1: **Washington Capitals gana**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
-- Pick 2: **Under 6.5**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+- Pick 2: **Over 5.5**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
 
 **Predicciones**
-- Marcador esperado: Washington Capitals 3.3, New York Islanders 3.0 (total 6.3)
+- Marcador esperado: Washington Capitals 3.1, New York Islanders 2.9 (total 6.0)
 - Ganador: Washington Capitals, 55.1 % (línea de la casa sin comisión)
-- Total: Under 6.5, 55.1 % (línea de la casa sin comisión)
+- Total: Over 5.5, 55.1 % (línea de la casa sin comisión)
 - Hándicap: New York Islanders +1.5, 65.8 % (línea de la casa sin comisión)
 - Goles por equipo: New York Islanders: Under 3.5, 58.9 % (nuestro modelo)
 - Goles por equipo: Washington Capitals: Under 3.5, 54.9 % (nuestro modelo)
@@ -659,7 +659,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - New York Islanders: récord 19-20, racha W1, últimos 10: 5-5 (anota 2.7, recibe 2.8). Osciladores: forma +0.07, ataque -0.05, defensa -0.09, diferencia últimos 5 +0.8, estable, RSI10 47.
 - Entre ellos: New York Islanders ganó 17 de 40.
 - Bajas. Washington Capitals: Jordan Kyrou (Day-To-Day), Boone Jenner (Injured Reserve). New York Islanders: Bo Horvat (Injured Reserve), Mitchell Chaffee (Out), Anthony Duclair (Injured Reserve), Kyle Palmieri (Injured Reserve), Alexander Romanov (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5.
+- Mercado: la línea del ganador no se ha movido; total de 6.5 a 5.5.
 - Ángulos. A favor de New York Islanders: un dia de diferencia de descanso (1.7 pp); supera al modelo en sus ultimos 10 (1.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.9 pp); racha en dosis (el mas caliente) (0.4 pp).
 - Ángulos. A favor de Washington Capitals: dominio de tiros o yardas (3.8 pp); Pitagoras (record arriba de su diferencial) (0.5 pp); record en juegos cerrados (0.2 pp); partido anterior fisico (castigos) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.02 goles); volumen de tiros en sus juegos (-0.05 goles).
@@ -668,9 +668,9 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 54.6 %; últimos 10: 8 ganados contra 5 del rival.
 - En contra: al momio de hoy (1.74) el valor esperado es -4.0 %.
 
-**Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 55.6 %; sus últimos 10 juegos promedian 6.0 en total; los ángulos del total suman -0.19.
-- En contra: al momio de hoy (1.74) el valor esperado es -4.0 %.
+**Por qué Over 5.5**
+- A favor: nuestro modelo por su cuenta le da 60.4 %; sus últimos 10 juegos promedian 6.0 en total.
+- En contra: la línea del total pasó de 6.5 a 5.5; los ángulos del total suman -0.19; al momio de hoy (1.74) el valor esperado es -4.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -684,7 +684,7 @@ _Lectura preliminar: se fija el día del partido._
 **Predicciones**
 - Marcador esperado: Buffalo Sabres 3.1, Florida Panthers 3.6 (total 6.7)
 - Ganador: Florida Panthers, 59.3 % (línea de la casa sin comisión)
-- Total: Over 6.5, 51.1 % (línea de la casa sin comisión)
+- Total: Over 6.5, 50.0 % (línea de la casa sin comisión)
 - Hándicap: Buffalo Sabres +1.5, 62.3 % (línea de la casa sin comisión)
 - Goles por equipo: Florida Panthers: Under 3.5, 51.0 % (nuestro modelo)
 - Goles por equipo: Buffalo Sabres: Under 3.5, 57.6 % (nuestro modelo)
@@ -712,11 +712,12 @@ _Lectura preliminar: se fija el día del partido._
 ### Edmonton Oilers @ Boston Bruins
 2026-12-30, 18:30 h CDMX · TD Garden
 
-- Pick 1: **Under 6.5**: 52.2 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
+- Pick 1: **Edmonton Oilers gana**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+- Pick 2: **Under 6.5**: 52.2 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
 
 **Predicciones**
 - Marcador esperado: Edmonton Oilers 3.4, Boston Bruins 3.1 (total 6.5)
-- Ganador: Edmonton Oilers, 54.3 % (línea de la casa sin comisión)
+- Ganador: Edmonton Oilers, 55.1 % (línea de la casa sin comisión)
 - Total: Under 6.5, 52.2 % (línea de la casa sin comisión)
 - Hándicap: Boston Bruins +1.5, 66.4 % (línea de la casa sin comisión)
 - Goles por equipo: Boston Bruins: Under 3.5, 59.1 % (nuestro modelo)
@@ -729,10 +730,14 @@ _Lectura preliminar: se fija el día del partido._
 - Boston Bruins: récord 21-18, racha W2, últimos 10: 4-6 (anota 3.0, recibe 3.5). Osciladores: forma -0.12, ataque -0.06, defensa +0.18, diferencia últimos 5 -0.7, estable, RSI10 41.
 - Entre ellos: Boston Bruins ganó 6 de 14.
 - Bajas. Edmonton Oilers: Shakir Mukhamadullin (Day-To-Day), Trent Frederic (Injured Reserve), Frederik Andersen (Injured Reserve), Zach Hyman (Injured Reserve), Filip Hallander (Injured Reserve). Boston Bruins: Will Borgen (Injured Reserve), Hampus Lindholm (Injured Reserve), Nikita Zadorov (Injured Reserve), Elias Lindholm (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5.
+- Mercado: Boston Bruins pasó de 45.7 % a 44.9 % desde la apertura; total quieto en 6.5.
 - Ángulos. A favor de Boston Bruins: supera al modelo en sus ultimos 10 (2.0 pp); tercer juego en 4 noches (1.9 pp); un dia de diferencia de descanso (1.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.7 pp); partido anterior fisico (castigos) (0.3 pp).
 - Ángulos. A favor de Edmonton Oilers: dominio de tiros o yardas (4.2 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); gira del visitante (2+ seguidos de visita) (0.6 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); record en juegos cerrados (0.3 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.05 goles); volumen de tiros en sus juegos (-0.16 goles).
+
+**Por qué Edmonton Oilers gana**
+- A favor: nuestro modelo por su cuenta le da 52.3 %; últimos 10: 8 ganados contra 4 del rival; la línea se movió 0.9 puntos hacia este lado.
+- En contra: al momio de hoy (1.74) el valor esperado es -4.0 %.
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 56.7 %; sus últimos 10 juegos promedian 5.8 en total; los ángulos del total suman -0.32.
@@ -751,7 +756,7 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Seattle Kraken 3.3, Vancouver Canucks 3.3 (total 6.7)
 - Ganador: Seattle Kraken, 50.4 % (línea de la casa sin comisión)
 - Total: Over 6.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Vancouver Canucks +1.5, 67.5 % (línea de la casa sin comisión)
+- Hándicap: Vancouver Canucks +1.5, 68.5 % (línea de la casa sin comisión)
 - Goles por equipo: Vancouver Canucks: Under 3.5, 59.1 % (nuestro modelo)
 - Goles por equipo: Seattle Kraken: Under 3.5, 62.0 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Vancouver Canucks 50.9 %, marcador 3.0 a 3.1 (visita, local). Es referencia, no otro pick.

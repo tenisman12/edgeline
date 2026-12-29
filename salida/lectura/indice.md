@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-29 12:51 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-29 13:10 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
@@ -262,16 +262,16 @@ Actualizado 2026-12-29 12:51 CDMX. El análisis completo de cada partido está e
   - Mercados: Aguilas Cibaenas gana 54.7 % · Leones del Escogido +1.5 64.4 % · Aguilas Cibaenas: Over 4.5 54.4 % · Leones del Escogido: Over 4.5 52.4 %
 - LIDOM 17:30, Estrellas Orientales @ Tigres del Licey: Tigres del Licey gana 54.7 % (preliminar)
   - Mercados: Tigres del Licey gana 54.7 % · Estrellas Orientales +1.5 64.4 % · Tigres del Licey: Over 4.5 52.2 % · Estrellas Orientales: Over 4.5 52.5 %
-- LIIGA 10:30, Sport @ JYP: JYP gana 70.6 % (preliminar)
-  - Mercados: JYP gana 70.6 % · Under 6.5 67.6 % · JYP -1.5 50.9 % · JYP: Over 2.5 66.2 % · Sport: Under 2.5 58.5 %
-- LIIGA 10:30, Jokerit @ KooKoo: KooKoo gana 54.7 % (preliminar)
-  - Mercados: KooKoo gana 54.7 % · Under 6.5 67.3 % · Jokerit +1.5 68.3 % · KooKoo: Over 2.5 57.4 % · Jokerit: Over 2.5 53.0 %
+- LIIGA 10:30, Sport @ JYP: JYP gana 70.7 % (preliminar)
+  - Mercados: JYP gana 70.7 % · Under 6.5 67.6 % · JYP -1.5 50.9 % · JYP: Over 2.5 66.2 % · Sport: Under 2.5 58.5 %
+- LIIGA 10:30, Jokerit @ KooKoo: KooKoo gana 55.8 % (preliminar)
+  - Mercados: KooKoo gana 55.8 % · Under 6.5 65.0 % · Jokerit +1.5 66.7 % · KooKoo: Over 2.5 60.8 % · Jokerit: Over 2.5 55.7 %
 - LIIGA 10:30, Tappara @ Kärpät: Tappara gana 57.5 % (preliminar)
   - Mercados: Tappara gana 57.5 % · Under 6.5 68.2 % · Kärpät +1.5 67.8 % · Kärpät: Under 2.5 51.7 % · Tappara: Over 2.5 59.2 %
-- LIIGA 10:30, Lukko @ SaiPa: SaiPa gana 57.5 % (preliminar)
-  - Mercados: SaiPa gana 57.5 % · Under 6.5 68.6 % · Lukko +1.5 66.0 % · SaiPa: Over 2.5 57.1 % · Lukko: Under 2.5 50.6 %
-- LIIGA 10:30, HPK @ TPS: TPS gana 61.6 % (preliminar)
-  - Mercados: TPS gana 61.6 % · Under 6.5 71.2 % · HPK +1.5 62.6 % · TPS: Over 2.5 55.6 % · HPK: Under 2.5 57.2 %
+- LIIGA 10:30, Lukko @ SaiPa: SaiPa gana 57.6 % (preliminar)
+  - Mercados: SaiPa gana 57.6 % · Under 6.5 68.6 % · Lukko +1.5 66.0 % · SaiPa: Over 2.5 57.1 % · Lukko: Under 2.5 50.6 %
+- LIIGA 10:30, HPK @ TPS: TPS gana 61.7 % (preliminar)
+  - Mercados: TPS gana 61.7 % · Under 6.5 71.2 % · HPK +1.5 62.4 % · TPS: Over 2.5 55.6 % · HPK: Under 2.5 57.5 %
 - LMP 19:30, Aguilas de Mexicali @ Charros de Jalisco: Charros de Jalisco gana 52.4 % (preliminar)
   - Mercados: Charros de Jalisco gana 52.4 % · Aguilas de Mexicali +1.5 65.0 % · Charros de Jalisco: Over 4.5 66.1 % · Aguilas de Mexicali: Over 4.5 68.4 %
 - LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Tomateros de Culiacan gana 68.1 % (preliminar)
@@ -298,8 +298,8 @@ Actualizado 2026-12-29 12:51 CDMX. El análisis completo de cada partido está e
   - Mercados: Houston Rockets gana 67.6 %
 - NCAAFB 10:30, Louisville Cardinals @ Auburn Tigers: Under 49.5 50.4 % (preliminar)
   - Mercados: Auburn Tigers gana 80.8 % a 1.21 · Under 49.5 50.4 % a 1.89 · Auburn Tigers -14 50.0 % a 1.91
-- NCAAFB 14:00, Penn State Nittany Lions @ Kentucky Wildcats: Under 44.5 51.1 % (preliminar)
-  - Mercados: Kentucky Wildcats gana 65.1 % a 1.49 · Under 44.5 51.1 % a 1.87 · Kentucky Wildcats -4.5 50.4 % a 1.89
+- NCAAFB 14:00, Penn State Nittany Lions @ Kentucky Wildcats: Kentucky Wildcats gana 62.8 % (preliminar)
+  - Mercados: Kentucky Wildcats gana 62.8 % a 1.54 · Under 44.5 51.1 % a 1.87 · Kentucky Wildcats -4 50.4 % a 1.89
 - NCAAFB 18:30, Miami Hurricanes @ Utah Utes: Under 61.5 51.1 % (preliminar)
   - Mercados: Utah Utes gana 50.0 % a 1.91 · Under 61.5 51.1 % a 1.87 · Miami Hurricanes +1.5 52.2 % a 1.83
 - NCAAMB 13:00, New Haven Chargers @ Nebraska Cornhuskers: Nebraska Cornhuskers gana 99.5 % (preliminar)
@@ -310,14 +310,14 @@ Actualizado 2026-12-29 12:51 CDMX. El análisis completo de cada partido está e
   - Mercados: Purdue Boilermakers gana 56.8 %
 - NCAAMB 18:30, Duke Blue Devils @ Georgia Tech Yellow Jackets: Duke Blue Devils gana 97.0 % (preliminar)
   - Mercados: Duke Blue Devils gana 97.0 %
-- NHL 15:00, Washington Capitals @ New York Islanders: Washington Capitals gana 55.1 % + Under 6.5 55.1 % (preliminar)
-  - Mercados: Washington Capitals gana 55.1 % a 1.74 · Under 6.5 55.1 % a 1.74 · New York Islanders +1.5 65.8 % a 1.46 · New York Islanders: Under 3.5 58.9 % · Washington Capitals: Under 3.5 54.9 %
+- NHL 15:00, Washington Capitals @ New York Islanders: Washington Capitals gana 55.1 % + Over 5.5 55.1 % (preliminar)
+  - Mercados: Washington Capitals gana 55.1 % a 1.74 · Over 5.5 55.1 % a 1.74 · New York Islanders +1.5 65.8 % a 1.46 · New York Islanders: Under 3.5 58.9 % · Washington Capitals: Under 3.5 54.9 %
 - NHL 18:00, Buffalo Sabres @ Florida Panthers: Florida Panthers gana 59.3 % (preliminar)
-  - Mercados: Florida Panthers gana 59.3 % a 1.62 · Over 6.5 51.1 % a 1.87 · Buffalo Sabres +1.5 62.3 % a 1.54 · Florida Panthers: Under 3.5 51.0 % · Buffalo Sabres: Under 3.5 57.6 %
-- NHL 18:30, Edmonton Oilers @ Boston Bruins: Under 6.5 52.2 % (preliminar)
-  - Mercados: Edmonton Oilers gana 54.3 % a 1.77 · Under 6.5 52.2 % a 1.83 · Boston Bruins +1.5 66.4 % a 1.44 · Boston Bruins: Under 3.5 59.1 % · Edmonton Oilers: Under 3.5 58.0 %
+  - Mercados: Florida Panthers gana 59.3 % a 1.62 · Over 6.5 50.0 % a 1.91 · Buffalo Sabres +1.5 62.3 % a 1.54 · Florida Panthers: Under 3.5 51.0 % · Buffalo Sabres: Under 3.5 57.6 %
+- NHL 18:30, Edmonton Oilers @ Boston Bruins: Edmonton Oilers gana 55.1 % + Under 6.5 52.2 % (preliminar)
+  - Mercados: Edmonton Oilers gana 55.1 % a 1.74 · Under 6.5 52.2 % a 1.83 · Boston Bruins +1.5 66.4 % a 1.44 · Boston Bruins: Under 3.5 59.1 % · Edmonton Oilers: Under 3.5 58.0 %
 - NHL 20:30, Seattle Kraken @ Vancouver Canucks: Over 6.5 50.0 % (preliminar)
-  - Mercados: Seattle Kraken gana 50.4 % a 1.89 · Over 6.5 50.0 % a 1.91 · Vancouver Canucks +1.5 67.5 % a 1.42 · Vancouver Canucks: Under 3.5 59.1 % · Seattle Kraken: Under 3.5 62.0 %
+  - Mercados: Seattle Kraken gana 50.4 % a 1.89 · Over 6.5 50.0 % a 1.91 · Vancouver Canucks +1.5 68.5 % a 1.40 · Vancouver Canucks: Under 3.5 59.1 % · Seattle Kraken: Under 3.5 62.0 %
 - NHL 21:00, Toronto Maple Leafs @ Los Angeles Kings: Los Angeles Kings gana 63.1 % + Under 6.5 54.3 % (preliminar)
   - Mercados: Los Angeles Kings gana 63.1 % a 1.52 · Under 6.5 54.3 % a 1.77 · Toronto Maple Leafs +1.5 58.3 % a 1.65 · Los Angeles Kings: Over 3.5 52.5 % · Toronto Maple Leafs: Under 3.5 71.8 %
 - PREMIER 13:30, Brentford @ Coventry City: Over 2.5 59.7 % + Brentford gana 55.7 % (preliminar)
