@@ -1,18 +1,17 @@
 # Diagnóstico de la corrida
 
-2026-12-28 18:38 CDMX. Se hace antes de escribir la lectura.
+2026-12-28 19:44 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
-- AHL: 8 partidos, último resultado 2026-12-27. Al día.
+- AHL: 7 partidos, último resultado 2026-12-27. Al día.
 - DEL: 5 partidos, último resultado 2026-12-27. Al día.
 - LIDOM: 2 partidos, último resultado 2026-12-27. Al día.
 - LIIGA: 4 partidos, último resultado 2026-12-28. Al día.
 - LMP: 7 partidos, último resultado 2026-12-27. Al día, con 4 partidos por revisar.
 - LVBP: 1 partidos, último resultado 2026-12-27. Al día.
-- NBA: 13 partidos, último resultado 2026-12-27. Al día.
+- NBA: 11 partidos, último resultado 2026-12-27. Al día.
 - NCAAFB: 3 partidos, último resultado 2026-12-28. Al día.
-- NCAAMB: 15 partidos, último resultado 2026-12-28. Al día.
-- NFL: 1 partidos, último resultado 2026-12-27. Al día.
+- NCAAMB: 14 partidos, último resultado 2026-12-28. Al día.
 - NHL: 12 partidos, último resultado 2026-12-28. Al día.
 - PREMIER: 3 partidos, último resultado 2026-12-27. Al día.
 
@@ -25,7 +24,6 @@
 **Mercados donde no se le cree al modelo** (la probabilidad sale de la línea de la casa)
 - Total de NBA: el modelo promete 59 % y acierta 46 % en 478 casos
 - Total de NCAAFB: el modelo promete 60 % y acierta 49 % en 595 casos
-- Total de NFL: el modelo promete 59 % y acierta 49 % en 190 casos
 
 **El modelo en los últimos 30 días** (lo que promete contra lo que acierta)
 - ABL Ganador: promete 59 %, acierta 64 % (31 casos)

@@ -29,7 +29,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 - A favor: sus últimos 10 juegos promedian 9.9 en total.
 - En contra: los ángulos del total suman +0.64.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 18:09: ya no cambia._
 
 ---
 
@@ -175,7 +175,7 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y
 - Pick 1: **Naranjeros de Hermosillo gana**: 54.6 % de probabilidad, sin momio todavía. Conviene desde 1.84 (-119). Monto: 1,000 MXN solo a 1.84 (-119) o mejor.
 
 **Predicciones**
-- Marcador esperado: Naranjeros de Hermosillo 5.8, Jaguares de Nayarit 5.4 (total 11.2)
+- Marcador esperado: Naranjeros de Hermosillo 5.7, Jaguares de Nayarit 5.4 (total 11.2)
 - Ganador: Naranjeros de Hermosillo, 54.6 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 51.1 % (nuestro modelo)
 - Carreras por equipo: Jaguares de Nayarit: Over 4.5, 53.6 % (nuestro modelo recalibrado)
@@ -331,7 +331,7 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y
 - Pick 1: **Naranjeros de Hermosillo gana**: 67.6 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
 
 **Predicciones**
-- Marcador esperado: Jaguares de Nayarit 5.0, Naranjeros de Hermosillo 6.4 (total 11.4)
+- Marcador esperado: Jaguares de Nayarit 5.0, Naranjeros de Hermosillo 6.3 (total 11.3)
 - Ganador: Naranjeros de Hermosillo, 67.6 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 51.8 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 59.4 % (nuestro modelo recalibrado)

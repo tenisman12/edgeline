@@ -144,12 +144,12 @@ _Lectura fija desde 2026-12-28 09:03: ya no cambia._
 ### Virginia Cavaliers @ Clemson Tigers
 2026-12-29, 11:00 h CDMX · Littlejohn Coliseum
 
-- Pick 1: **Under 139.5**: 50.9 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 1: **Over 139.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: Virginia Cavaliers 74.5, Clemson Tigers 65.0 (total 139.5)
 - Ganador: Virginia Cavaliers, 81.0 % (línea de la casa sin comisión)
-- Total: Under 139.5, 50.9 % (línea de la casa sin comisión)
+- Total: Over 139.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: Virginia Cavaliers -9.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Virginia Cavaliers 76.7 %, marcador 69.5 a 67.7 (visita, local). Es referencia, no otro pick.
 
@@ -162,9 +162,9 @@ _Lectura fija desde 2026-12-28 09:03: ya no cambia._
 - Ángulos. A favor de Virginia Cavaliers: racha en dosis (el mas caliente) (1.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); triples en sus juegos contra su temporada (-0.09 puntos); posesiones en sus juegos (-1.98 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos (+0.20 puntos).
 
-**Por qué Under 139.5**
-- A favor: nuestro modelo por su cuenta le da 51.2 %; sus últimos 10 juegos promedian 136.4 en total; la línea del total pasó de 140.5 a 139.5; los ángulos del total suman -0.72.
-- En contra: al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
+**Por qué Over 139.5**
+- A favor: solo la probabilidad de la lectura.
+- En contra: nuestro modelo por su cuenta le da 48.8 %; sus últimos 10 juegos promedian 136.4 en total; la línea del total pasó de 140.5 a 139.5; los ángulos del total suman -0.72; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -173,13 +173,13 @@ _Lectura preliminar: se fija el día del partido._
 ### Texas A&M-Corpus Christi Islanders @ Houston Cougars
 2026-12-29, 13:00 h CDMX · Fertitta Center
 
-- Pick 1: **Over 137.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Over 137.5**: 50.2 % de probabilidad, momio 1.90 (-111) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
 - Marcador esperado: Texas A&M-Corpus Christi Islanders 51.0, Houston Cougars 86.5 (total 137.5)
 - Ganador: Houston Cougars, 98.6 % (nuestro modelo)
 - Total: Over 137.5, 50.2 % (línea de la casa sin comisión)
-- Hándicap: Texas A&M-Corpus Christi Islanders +35.5, 50.6 % (línea de la casa sin comisión)
+- Hándicap: Houston Cougars -35.5, 50.2 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Houston Cougars 98.6 %, marcador 61.4 a 78.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -202,12 +202,12 @@ _Lectura preliminar: se fija el día del partido._
 ### Long Island University Sharks @ Florida Gators
 2026-12-29, 17:00 h CDMX · Tower Hill Arena
 
-- Pick 1: **Under 147.5**: 50.9 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 1: **Florida Gators -42.5**: 50.6 % de probabilidad, momio 1.89 (-113) en DraftKings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 
 **Predicciones**
 - Marcador esperado: Long Island University Sharks 52.5, Florida Gators 95.0 (total 147.5)
 - Ganador: Florida Gators, 99.6 % (nuestro modelo)
-- Total: Under 147.5, 50.9 % (línea de la casa sin comisión)
+- Total: Under 147.5, 50.2 % (línea de la casa sin comisión)
 - Hándicap: Florida Gators -42.5, 50.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Florida Gators 99.6 %, marcador 63.6 a 85.3 (visita, local). Es referencia, no otro pick.
 
@@ -219,9 +219,9 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. A favor de Long Island University Sharks: diferencia de descanso (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.1 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); gira del visitante 3+ (+0.71 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (-0.04 puntos); posesiones en sus juegos (-0.96 puntos); tasa de triples de los dos (-0.13 puntos); choque de ritmos (+0.10 puntos).
 
-**Por qué Under 147.5**
-- A favor: la línea del total pasó de 148.5 a 147.5.
-- En contra: nuestro modelo por su cuenta le da 42.8 %; sus últimos 10 juegos promedian 153.8 en total; los ángulos del total suman +2.39; al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
+**Por qué Florida Gators -42.5**
+- A favor: últimos 10: 8 ganados contra 2 del rival; la suma de ángulos va a favor (+24.6 pp).
+- En contra: nuestro modelo por su cuenta le da 7.4 %; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -256,7 +256,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Seattle U Redhawks @ Illinois Fighting Illini
 2026-12-29, 18:00 h CDMX · State Farm Center
 
-- Pick 1: **Over 167.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Over 167.5**: 50.2 % de probabilidad, momio 1.90 (-111) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
 - Marcador esperado: Seattle U Redhawks 70.0, Illinois Fighting Illini 97.5 (total 167.5)
@@ -333,13 +333,13 @@ _Lectura preliminar: se fija el día del partido._
 ### NC State Wolfpack @ Miami Hurricanes
 2026-12-29, 19:00 h CDMX · Watsco Center
 
-- Pick 1: **Miami Hurricanes -9.5**: 50.5 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.3 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 1: **Over 153.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
-- Marcador esperado: NC State Wolfpack 72.0, Miami Hurricanes 81.5 (total 153.5)
+- Marcador esperado: NC State Wolfpack 71.5, Miami Hurricanes 82.0 (total 153.5)
 - Ganador: Miami Hurricanes, 82.0 % (línea de la casa sin comisión)
 - Total: Over 153.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Miami Hurricanes -9.5, 50.5 % (línea de la casa sin comisión)
+- Hándicap: NC State Wolfpack +10.5, 51.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Miami Hurricanes 83.8 %, marcador 72.4 a 82.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -351,9 +351,9 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. A favor de NC State Wolfpack: diferencia de descanso (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (-0.67 puntos); tasa de triples de los dos (-0.47 puntos); choque de ritmos (+0.50 puntos).
 
-**Por qué Miami Hurricanes -9.5**
-- A favor: nuestro modelo por su cuenta le da 50.6 %; últimos 10: 8 ganados contra 6 del rival; la suma de ángulos va a favor (+1.1 pp); la línea se movió 0.7 puntos hacia este lado.
-- En contra: al momio de hoy (1.89) el valor esperado es -4.3 %; es casi un volado: 50.5 %.
+**Por qué Over 153.5**
+- A favor: nuestro modelo por su cuenta le da 56.6 %; sus últimos 10 juegos promedian 157.4 en total; los ángulos del total suman +2.16.
+- En contra: la línea del total pasó de 156.5 a 153.5; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -388,7 +388,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Pennsylvania Quakers @ Michigan State Spartans
 2026-12-29, 19:00 h CDMX · Breslin Center
 
-- Pick 1: **Michigan State Spartans -23.5**: 50.9 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 1: **Michigan State Spartans -23.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
 
 **Predicciones**
 - Marcador esperado: Pennsylvania Quakers 64.0, Michigan State Spartans 87.5 (total 151.5)
@@ -400,7 +400,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Pennsylvania Quakers: récord 10-4, racha W6, últimos 10: 9-1 (anota 82.0, recibe 68.6). Osciladores: forma +0.38, ataque +0.08, defensa -0.11, diferencia últimos 5 +15.8, subiendo, RSI10 93.
 - Michigan State Spartans: récord 12-1, racha W8, últimos 10: 9-1 (anota 80.6, recibe 65.6). Osciladores: forma +0.12, ataque +0.02, defensa -0.04, diferencia últimos 5 +7.0, estable, RSI10 92.
-- Mercado: Michigan State Spartans pasó de 95.6 % a 96.1 % desde la apertura; total de 149.5 a 151.5.
+- Mercado: Michigan State Spartans pasó de 95.6 % a 96.1 % desde la apertura; total de 149.5 a 151.5; 97 % de los boletos al ganador van con Michigan State Spartans.
 - Ángulos. A favor de Michigan State Spartans: tras ganar por mucho (3.8 pp).
 - Ángulos. A favor de Pennsylvania Quakers: conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); record en juegos cerrados (0.3 pp); Pitagoras (record arriba de su diferencial) (0.1 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+1.03 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.02 puntos); posesiones en sus juegos (-0.03 puntos); tasa de triples de los dos (+0.07 puntos); choque de ritmos (+0.39 puntos).
@@ -441,26 +441,26 @@ _Lectura preliminar: se fija el día del partido._
 ### Pacific Tigers @ Utah State Aggies
 2026-12-29, 20:00 h CDMX · Dee Glen Smith Spectrum
 
-- Pick 1: **Utah State Aggies -21.5**: 51.4 % de probabilidad, momio 1.85 (-117) en Draft Kings, EV -4.7 %. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
+- Pick 1: **Over 153.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
-- Marcador esperado: Pacific Tigers 65.5, Utah State Aggies 87.0 (total 152.5)
+- Marcador esperado: Pacific Tigers 65.5, Utah State Aggies 88.0 (total 153.5)
 - Ganador: Utah State Aggies, 95.9 % (nuestro modelo)
-- Total: Over 152.5, 50.6 % (línea de la casa sin comisión)
-- Hándicap: Utah State Aggies -21.5, 51.4 % (línea de la casa sin comisión)
+- Total: Over 153.5, 50.0 % (línea de la casa sin comisión)
+- Hándicap: Pacific Tigers +22.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Utah State Aggies 95.9 %, marcador 66.3 a 81.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Pacific Tigers: récord 10-5, racha W2, últimos 10: 6-4 (anota 70.1, recibe 67.9). Osciladores: forma +0.05, ataque -0.05, defensa -0.00, diferencia últimos 5 -2.8, estable, RSI10 61.
 - Utah State Aggies: récord 11-2, racha L1, últimos 10: 8-2 (anota 92.8, recibe 71.1). Osciladores: forma +0.00, ataque +0.12, defensa +0.01, diferencia últimos 5 +10.4, estable, RSI10 93.
-- Mercado: total quieto en 152.5.
+- Mercado: total de 152.5 a 153.5.
 - Ángulos. A favor de Pacific Tigers: perdio su ultimo juego (2.3 pp); racha en dosis (el mas caliente) (2.0 pp); Pitagoras (record arriba de su diferencial) (1.9 pp); diferencia de descanso (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); record en juegos cerrados (0.1 pp).
 - Ángulos. A favor de Utah State Aggies: gira del visitante (2+ seguidos de visita) (1.9 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); triples en sus juegos contra su temporada (-0.03 puntos); posesiones en sus juegos (-0.02 puntos); tasa de triples de los dos (+0.38 puntos); choque de ritmos (+0.46 puntos).
 
-**Por qué Utah State Aggies -21.5**
-- A favor: últimos 10: 8 ganados contra 6 del rival.
-- En contra: nuestro modelo por su cuenta le da 32.6 %; la suma de ángulos va en contra (-4.8 pp); al momio de hoy (1.85) el valor esperado es -4.7 %; es casi un volado: 51.4 %.
+**Por qué Over 153.5**
+- A favor: la línea del total pasó de 152.5 a 153.5; los ángulos del total suman +1.43.
+- En contra: nuestro modelo por su cuenta le da 40.1 %; sus últimos 10 juegos promedian 150.9 en total; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -469,7 +469,7 @@ _Lectura preliminar: se fija el día del partido._
 ### San Diego State Aztecs @ UCLA Bruins
 2026-12-29, 21:00 h CDMX · Pauley Pavilion
 
-- Pick 1: **Under 148.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 1: **Under 148.5**: 50.6 % de probabilidad, momio 1.89 (-113) en DraftKings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 
 **Predicciones**
 - Marcador esperado: San Diego State Aztecs 69.5, UCLA Bruins 79.0 (total 148.5)
