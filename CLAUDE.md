@@ -88,6 +88,9 @@ Las secciones de abajo explican como se construye y se mide; no son instruccione
   102 de 177 (57.6 %) los de 60 a 65 %; 2018-22: 47 de 62 y 111 de 177. Son unos 13 al ano y el modelo promete 68 %: no prometer 79 %. Mismo monto.
 - Local de LMP +1.5 pagando 1.75 o mas: SOLO seguimiento, sin dinero (`utilidades/local_mas15_lmp.py` -> `salida/local_mas15_lmp.json`). Historia 127 de
   198 (64.1 %), 2024+ 59.7 %. No se da como pick; con 100 juegos en vivo se le lleva a Alejandro. `trabajo/minar/2026-12-29_super_learner.md`.
+- Spread de NCAAB: SOLO seguimiento, sin dinero (29-dic-2026, Alejandro: "Seguirlo sin dinero"; `utilidades/spread_ncaamb.py` -> `salida/spread_ncaamb.json`).
+  Modelo congelado con jugada por jugada. Historia p >= 54 %: 3,090 de 5,685 (54.4 %); con lineas guardadas antes del juego en nov-dic 2026, 68 de 132.
+  No se da como pick; con 300 en vivo se le lleva a Alejandro. Medicion: rama datos-externos, `utilidades/externos/`.
 - Alto automatico: con 30+ picks en vivo y acierto por debajo del equilibrio de sus momios, deja de dar selectos.
 - Abridor de LMP (29-dic-2026, aprobado por Alejandro): `vigia_lmp.py` lo ve en la pizarra (unos 40 min antes), lanza pinnacle.yml y `bayes_lmp_sombra.py`
   lo usa sin captura a mano. `proximos_beisbol.py` usa la fecha de CDMX: con la UTC, desde las 18:00 se borraban los juegos de esa noche.
