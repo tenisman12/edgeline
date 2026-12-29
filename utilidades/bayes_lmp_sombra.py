@@ -14,7 +14,7 @@ Salidas: salida/bayes_lmp.json, salida/historial_bayes_lmp.csv (ultima foto ante
     python utilidades/bayes_lmp_sombra.py --dias 2 --ver
 Necesita numpy, pandas, scipy y numba.
 """
-import argparse, csv, datetime as dt, glob, json, math, os, sys, time
+import argparse, collections, csv, datetime as dt, glob, json, math, os, sys, time
 import numpy as np, pandas as pd
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -120,6 +120,16 @@ def pinnacle(j):
     return r
 
 
+def dobles(J):
+    """ids de los juegos por jugar que son doble cartelera (7 entradas): mismos equipos y fecha, aunque la reposicion traiga el local cambiado.
+    Cuenta tambien lo ya registrado: el juego 1 sale del calendario en cuanto empieza."""
+    v = {str(j["gp"]): (j["x"]["fecha"], frozenset((M.ap(j["x"]["home"]["nombre"]), M.ap(j["x"]["away"]["nombre"])))) for j in J}; hoy = set(v)
+    if os.path.exists(HIST):
+        with open(HIST, encoding="utf-8-sig", newline="") as fh:
+            for r in csv.DictReader(fh): v.setdefault(r["id"], (r["fecha"], frozenset((M.ap(r["local"]), M.ap(r["visita"])))))
+    c = collections.Counter(v.values()); return {k for k in hoy if c[v[k]] > 1}
+
+
 def predecir(datos, dias, ahora):
     P = json.load(open(S("modelos", "bayes_lmp.json"), encoding="utf-8")); J = proximos(dias, ahora)
     g, L = M.cargar(datos); hasta = str(g.fecha.max().date())
@@ -142,7 +152,7 @@ def predecir(datos, dias, ahora):
             if pid: ids[j["gp"]][es] = pid
         filas.append(dict(gp=j["gp"], fecha=F, temp_=temp, h=j["h"], a=j["a"], rh=np.nan, ra=np.nan, clima="%d degrees" % j["t"], wind="", park=j["park"], hr=hr))
     g = pd.concat([g[~g.gp.isin(ids)], pd.DataFrame(filas)], ignore_index=True)
-    g = g.sort_values(["fecha", "hr", "gp"], kind="stable").reset_index(drop=True); g["dh"] = g.duplicated(["fecha", "h", "a"], keep=False)
+    g = g.sort_values(["fecha", "hr", "gp"], kind="stable").reset_index(drop=True); g["dh"] = g.duplicated(["fecha", "h", "a"], keep=False) | g.gp.astype(str).isin(dobles(J))
     O, _, _, _ = M.Datos(g, M.rasgos(g, L, ids)).correr(P["grupos"], P["th"]); ix = {k: i for i, k in enumerate(g.gp)}; out = []
     for j in J:
         i = ix[j["gp"]]; p, Q = M.dist(O[i], math.exp(P["th"][7])); x = j["x"]; k = np.arange(81); mu = np.exp(O[i][:2] + O[i][2:4] / 2)
