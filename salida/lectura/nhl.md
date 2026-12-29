@@ -319,8 +319,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Nashville Predators @ Tampa Bay Lightning
 2026-12-29, 18:00 h CDMX · Benchmark International Arena
 
-- Pick 1: **Tampa Bay Lightning gana**: 59.3 % de probabilidad, momio 1.62 (-162) en DraftKings, EV -4.0 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
-- Pick 2: **Under 6.5**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+- Pick 1: **Tampa Bay Lightning gana**: 59.3 % de probabilidad, momio 1.62 (-162) en Draft Kings, EV -4.0 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
+- Pick 2: **Under 6.5**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
 
 **Predicciones**
 - Marcador esperado: Nashville Predators 2.9, Tampa Bay Lightning 3.4 (total 6.3)
@@ -374,8 +374,8 @@ _Lectura preliminar: se fija el día del partido._
 - Detroit Red Wings: récord 14-24, racha L1, últimos 10: 4-6 (anota 3.2, recibe 3.6). Osciladores: forma +0.07, ataque +0.21, defensa +0.09, diferencia últimos 5 +1.6, estable, RSI10 43.
 - New York Rangers: récord 20-19, racha W2, últimos 10: 5-5 (anota 2.5, recibe 3.9). Osciladores: forma -0.03, ataque -0.19, defensa +0.47, diferencia últimos 5 -0.8, estable, RSI10 23.
 - Entre ellos: New York Rangers ganó 16 de 23.
-- Bajas. Detroit Red Wings: Viktor Arvidsson (Out), Sam Montembeault (Injured Reserve), Mason Appleton (Injured Reserve). New York Rangers: Eeli Tolvanen (Injured Reserve), Oliver Bjorkstrand (Injured Reserve), Alberts Smits (Injured Reserve), Joe Veleno (Injured Reserve), Igor Shesterkin (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total de 6.5 a 5.5; 93 % de los boletos al ganador van con New York Rangers.
+- Bajas. Detroit Red Wings: Viktor Arvidsson (Out), Sam Montembeault (Injured Reserve), Mason Appleton (Injured Reserve). New York Rangers: Eeli Tolvanen (Injured Reserve), Alberts Smits (Injured Reserve), Aidan Thompson (Injured Reserve).
+- Mercado: la línea del ganador no se ha movido; total de 6.5 a 5.5; 94 % de los boletos al ganador van con New York Rangers.
 - Ángulos. A favor de Detroit Red Wings: dominio de tiros o yardas (5.0 pp); un dia de diferencia de descanso (1.7 pp); supera al modelo en sus ultimos 10 (0.9 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); partido anterior fisico (castigos) (0.3 pp); gira del visitante (2+ seguidos de visita) (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. A favor de New York Rangers: record en juegos cerrados (1.4 pp); Pitagoras (record arriba de su diferencial) (0.7 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.17 goles).
@@ -395,7 +395,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Carolina Hurricanes @ Pittsburgh Penguins
 2026-12-29, 18:00 h CDMX · PPG Paints Arena
 
-- Pick 1: **Under 6.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Under 6.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Carolina Hurricanes 3.7, Pittsburgh Penguins 2.9 (total 6.6)
@@ -494,7 +494,7 @@ _Lectura preliminar: se fija el día del partido._
 ### St. Louis Blues @ Colorado Avalanche
 2026-12-29, 20:00 h CDMX · Ball Arena
 
-- Pick 1: **Over 6.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Over 6.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: St. Louis Blues 3.0, Colorado Avalanche 3.8 (total 6.7)
@@ -510,7 +510,7 @@ _Lectura preliminar: se fija el día del partido._
 - St. Louis Blues: récord 21-19, racha L1, últimos 10: 5-5 (anota 3.4, recibe 3.7). Osciladores: forma -0.05, ataque -0.03, defensa +0.18, diferencia últimos 5 +1.1, estable, RSI10 44.
 - Colorado Avalanche: récord 22-15, racha L1, últimos 10: 5-5 (anota 3.0, recibe 2.9). Osciladores: forma -0.12, ataque -0.23, defensa +0.02, diferencia últimos 5 -0.8, estable, RSI10 53.
 - Entre ellos: Colorado Avalanche ganó 28 de 47.
-- Bajas. St. Louis Blues: Dillon Dube (Injured Reserve), Torey Krug (Injured Reserve). Colorado Avalanche: Logan O'Connor (Out), Josh Manson (Injured Reserve), Mackenzie Blackwood (Out), Trent Miner (Out).
+- Bajas. St. Louis Blues: Dillon Dube (Injured Reserve). Colorado Avalanche: Logan O'Connor (Out), Josh Manson (Injured Reserve), Mackenzie Blackwood (Out), Trent Miner (Out).
 - Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 92 % de los boletos al ganador van con Colorado Avalanche.
 - Ángulos. A favor de Colorado Avalanche: dominio de tiros o yardas (5.0 pp); carga de 7 dias (1.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.9 pp); supera al modelo en sus ultimos 10 (0.6 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); altitud (Colorado, Utah) (0.4 pp); perdio cerrado su ultimo juego (0.2 pp); partido anterior fisico (castigos) (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. A favor de St. Louis Blues: record en juegos cerrados (0.8 pp); Pitagoras (record arriba de su diferencial) (0.5 pp).
@@ -527,7 +527,7 @@ _Lectura preliminar: se fija el día del partido._
 ### New Jersey Devils @ Utah Mammoth
 2026-12-29, 20:00 h CDMX · Delta Center
 
-- Pick 1: **Under 6.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1: **Under 6.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: New Jersey Devils 3.4, Utah Mammoth 3.3 (total 6.6)
@@ -560,7 +560,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Philadelphia Flyers @ Seattle Kraken
 2026-12-29, 20:40 h CDMX · Climate Pledge Arena
 
-- Pick 1: **Under 6.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Under 6.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Philadelphia Flyers 3.4, Seattle Kraken 3.2 (total 6.6)
@@ -576,7 +576,7 @@ _Lectura preliminar: se fija el día del partido._
 - Philadelphia Flyers: récord 15-25, racha L2, últimos 10: 5-5 (anota 3.1, recibe 2.4). Osciladores: forma +0.15, ataque +0.25, defensa -0.24, diferencia últimos 5 +1.7, estable, RSI10 68.
 - Seattle Kraken: récord 15-21, racha L4, últimos 10: 2-8 (anota 3.9, recibe 4.5). Osciladores: forma -0.20, ataque +0.36, defensa +0.26, diferencia últimos 5 +0.7, bajando, RSI10 36.
 - Entre ellos: Seattle Kraken ganó 7 de 11.
-- Bajas. Philadelphia Flyers: Owen Tippett (Injured Reserve), Nikita Grebenkin (Injured Reserve). Seattle Kraken: Ryker Evans (Injured Reserve), Mackie Samoskevich (Injured Reserve), Berkly Catton (Injured Reserve).
+- Bajas. Philadelphia Flyers: Owen Tippett (Injured Reserve). Seattle Kraken: Ryker Evans (Injured Reserve), Mackie Samoskevich (Injured Reserve), Berkly Catton (Injured Reserve).
 - Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 76 % de los boletos al ganador van con Philadelphia Flyers.
 - Ángulos. A favor de Philadelphia Flyers: dominio de tiros o yardas (5.0 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); gira del visitante (2+ seguidos de visita) (0.3 pp); revancha (perdio el ultimo cruce) (0.1 pp); regreso de pausa de 7+ dias (0.0 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.0 pp).
 - Ángulos. A favor de Seattle Kraken: supera al modelo en sus ultimos 10 (1.4 pp); record en juegos cerrados (1.1 pp); racha en dosis (el mas caliente) (0.4 pp); Pitagoras (record arriba de su diferencial) (0.1 pp).
@@ -609,7 +609,7 @@ _Lectura preliminar: se fija el día del partido._
 - Toronto Maple Leafs: récord 12-28, racha L7, últimos 10: 1-9 (anota 1.9, recibe 3.6). Osciladores: forma -0.23, ataque -0.36, defensa -0.02, diferencia últimos 5 -1.7, bajando, RSI10 5.
 - Anaheim Ducks: récord 19-21, racha W2, últimos 10: 6-4 (anota 3.0, recibe 3.0). Osciladores: forma +0.15, ataque -0.17, defensa -0.19, diferencia últimos 5 +0.8, estable, RSI10 50.
 - Entre ellos: Anaheim Ducks ganó 3 de 15.
-- Bajas. Toronto Maple Leafs: Miles Wood (Injured Reserve), Marshall Rifai (Injured Reserve), Max Domi (Injured Reserve), Elvis Merzlikins (Injured Reserve), William Villeneuve (Injured Reserve). Anaheim Ducks: Troy Terry (Injured Reserve), Ville Husso (Day-To-Day), Jeff Malott (Injured Reserve), Tim Washe (Injured Reserve).
+- Bajas. Toronto Maple Leafs: Marshall Rifai (Injured Reserve), Elvis Merzlikins (Injured Reserve), William Villeneuve (Injured Reserve). Anaheim Ducks: Troy Terry (Injured Reserve), Ville Husso (Day-To-Day), Jeff Malott (Injured Reserve), Tim Washe (Injured Reserve).
 - Mercado: Anaheim Ducks pasó de 53.2 % a 52.6 % desde la apertura; total quieto en 6.5; 87 % de los boletos al ganador van con Anaheim Ducks.
 - Ángulos. A favor de Anaheim Ducks: dominio de tiros o yardas (4.3 pp); bajon tras ganarle a un fuerte (1.8 pp); racha de 5+ derrotas (1.6 pp); record en juegos cerrados (1.4 pp); tras perder en prorroga/SO (1.1 pp); Pitagoras (record arriba de su diferencial) (0.6 pp); partido anterior fisico (castigos) (0.2 pp).
 - Ángulos. A favor de Toronto Maple Leafs: supera al modelo en sus ultimos 10 (2.0 pp); un dia de diferencia de descanso (1.7 pp); racha en dosis (el mas caliente) (1.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); perdio su ultimo juego (0.8 pp); gira del visitante (2+ seguidos de visita) (0.6 pp); tras prorroga o shootout (0.3 pp); perdio cerrado su ultimo juego (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).

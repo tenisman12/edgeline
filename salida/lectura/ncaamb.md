@@ -144,13 +144,13 @@ _Lectura fija desde 2026-12-28 09:03: ya no cambia._
 ### Virginia Cavaliers @ Clemson Tigers
 2026-12-29, 11:00 h CDMX · Littlejohn Coliseum
 
-- Pick 1: **Under 139.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 1: **Under 139.5**: 50.9 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
 
 **Predicciones**
 - Marcador esperado: Virginia Cavaliers 74.5, Clemson Tigers 65.0 (total 139.5)
 - Ganador: Virginia Cavaliers, 81.0 % (línea de la casa sin comisión)
 - Total: Under 139.5, 50.9 % (línea de la casa sin comisión)
-- Hándicap: Clemson Tigers +9.5, 50.4 % (línea de la casa sin comisión)
+- Hándicap: Virginia Cavaliers -9.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Virginia Cavaliers 76.7 %, marcador 69.5 a 67.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -173,13 +173,13 @@ _Lectura preliminar: se fija el día del partido._
 ### Texas A&M-Corpus Christi Islanders @ Houston Cougars
 2026-12-29, 13:00 h CDMX · Fertitta Center
 
-- Pick 1: **Over 137.5**: 50.2 % de probabilidad, momio 1.90 (-111) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Over 137.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
 - Marcador esperado: Texas A&M-Corpus Christi Islanders 51.0, Houston Cougars 86.5 (total 137.5)
 - Ganador: Houston Cougars, 98.6 % (nuestro modelo)
 - Total: Over 137.5, 50.2 % (línea de la casa sin comisión)
-- Hándicap: Houston Cougars -35.5, 50.2 % (línea de la casa sin comisión)
+- Hándicap: Texas A&M-Corpus Christi Islanders +35.5, 50.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Houston Cougars 98.6 %, marcador 61.4 a 78.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -202,7 +202,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Long Island University Sharks @ Florida Gators
 2026-12-29, 17:00 h CDMX · Tower Hill Arena
 
-- Pick 1: **Under 147.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 1: **Under 147.5**: 50.9 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
 
 **Predicciones**
 - Marcador esperado: Long Island University Sharks 52.5, Florida Gators 95.0 (total 147.5)
@@ -256,7 +256,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Seattle U Redhawks @ Illinois Fighting Illini
 2026-12-29, 18:00 h CDMX · State Farm Center
 
-- Pick 1: **Over 167.5**: 50.2 % de probabilidad, momio 1.90 (-111) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Over 167.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
 - Marcador esperado: Seattle U Redhawks 70.0, Illinois Fighting Illini 97.5 (total 167.5)
@@ -333,7 +333,7 @@ _Lectura preliminar: se fija el día del partido._
 ### NC State Wolfpack @ Miami Hurricanes
 2026-12-29, 19:00 h CDMX · Watsco Center
 
-- Pick 1: **Miami Hurricanes -9.5**: 50.5 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.3 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 1: **Miami Hurricanes -9.5**: 50.5 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.3 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 
 **Predicciones**
 - Marcador esperado: NC State Wolfpack 72.0, Miami Hurricanes 81.5 (total 153.5)
@@ -388,7 +388,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Pennsylvania Quakers @ Michigan State Spartans
 2026-12-29, 19:00 h CDMX · Breslin Center
 
-- Pick 1: **Michigan State Spartans -23.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 1: **Michigan State Spartans -23.5**: 50.9 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
 
 **Predicciones**
 - Marcador esperado: Pennsylvania Quakers 64.0, Michigan State Spartans 87.5 (total 151.5)
@@ -441,7 +441,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Pacific Tigers @ Utah State Aggies
 2026-12-29, 20:00 h CDMX · Dee Glen Smith Spectrum
 
-- Pick 1: **Utah State Aggies -21.5**: 51.4 % de probabilidad, momio 1.85 (-117) en DraftKings, EV -4.7 %. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
+- Pick 1: **Utah State Aggies -21.5**: 51.4 % de probabilidad, momio 1.85 (-117) en Draft Kings, EV -4.7 %. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
 
 **Predicciones**
 - Marcador esperado: Pacific Tigers 65.5, Utah State Aggies 87.0 (total 152.5)
@@ -469,7 +469,7 @@ _Lectura preliminar: se fija el día del partido._
 ### San Diego State Aztecs @ UCLA Bruins
 2026-12-29, 21:00 h CDMX · Pauley Pavilion
 
-- Pick 1: **Under 148.5**: 50.6 % de probabilidad, momio 1.89 (-113) en DraftKings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 1: **Under 148.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 
 **Predicciones**
 - Marcador esperado: San Diego State Aztecs 69.5, UCLA Bruins 79.0 (total 148.5)

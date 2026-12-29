@@ -125,7 +125,7 @@ _Lectura fija desde 2026-12-28 09:03: ya no cambia._
 ### Chicago Bulls @ Atlanta Hawks
 2026-12-29, 18:00 h CDMX · State Farm Arena
 
-- Pick 1: **Atlanta Hawks gana**: 62.9 % de probabilidad, momio 1.53 (-190) en DraftKings, EV -4.0 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
+- Pick 1: **Atlanta Hawks gana**: 62.9 % de probabilidad, momio 1.53 (-190) en Draft Kings, EV -4.0 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
 
 **Predicciones**
 - Marcador esperado: Chicago Bulls 113.5, Atlanta Hawks 118.0 (total 231.5)
@@ -155,7 +155,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Orlando Magic @ Charlotte Hornets
 2026-12-29, 18:00 h CDMX · Spectrum Center
 
-- Pick 1: **Under 206.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Under 206.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Orlando Magic 102.5, Charlotte Hornets 104.0 (total 206.5)
@@ -185,7 +185,7 @@ _Lectura preliminar: se fija el día del partido._
 ### LA Clippers @ Indiana Pacers
 2026-12-29, 18:00 h CDMX · Gainbridge Fieldhouse
 
-- Pick 1: **Indiana Pacers -6.5**: 51.3 % de probabilidad, momio 1.86 (-116) en DraftKings, EV -4.5 %. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
+- Pick 1: **Indiana Pacers -6.5**: 51.3 % de probabilidad, momio 1.86 (-116) en Draft Kings, EV -4.5 %. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
 
 **Predicciones**
 - Marcador esperado: LA Clippers 109.0, Indiana Pacers 115.5 (total 224.5)
@@ -215,7 +215,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Miami Heat @ Dallas Mavericks
 2026-12-29, 19:00 h CDMX · American Airlines Center
 
-- Pick 1: **Over 231.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Over 231.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
 - Marcador esperado: Miami Heat 116.5, Dallas Mavericks 115.0 (total 231.5)
@@ -272,7 +272,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Milwaukee Bucks @ Oklahoma City Thunder
 2026-12-29, 19:00 h CDMX · Paycom Center
 
-- Pick 1: **Over 224.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Over 224.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
 - Marcador esperado: Milwaukee Bucks 106.0, Oklahoma City Thunder 118.5 (total 224.5)

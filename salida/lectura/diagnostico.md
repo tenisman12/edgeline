@@ -1,6 +1,6 @@
 # Diagnóstico de la corrida
 
-2026-12-28 18:23 CDMX. Se hace antes de escribir la lectura.
+2026-12-28 18:38 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - AHL: 8 partidos, último resultado 2026-12-27. Al día.
@@ -11,7 +11,7 @@
 - LVBP: 1 partidos, último resultado 2026-12-27. Al día.
 - NBA: 13 partidos, último resultado 2026-12-27. Al día.
 - NCAAFB: 3 partidos, último resultado 2026-12-28. Al día.
-- NCAAMB: 16 partidos, último resultado 2026-12-28. Al día.
+- NCAAMB: 15 partidos, último resultado 2026-12-28. Al día.
 - NFL: 1 partidos, último resultado 2026-12-27. Al día.
 - NHL: 12 partidos, último resultado 2026-12-28. Al día.
 - PREMIER: 3 partidos, último resultado 2026-12-27. Al día.
