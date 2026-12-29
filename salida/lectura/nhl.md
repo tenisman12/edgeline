@@ -266,7 +266,7 @@ _Lectura fija desde 2026-12-28 09:03: ya no cambia._
 - Montreal Canadiens: récord 20-20, racha W2, últimos 10: 5-5 (anota 3.2, recibe 2.9). Osciladores: forma +0.03, ataque +0.10, defensa -0.08, diferencia últimos 5 +0.5, estable, RSI10 60.
 - Entre ellos: Montreal Canadiens ganó 12 de 23.
 - Bajas. Columbus Blue Jackets: Adam Fantilli (Day-To-Day), Dmitri Voronkov (Out). Montreal Canadiens: Dylan Larkin (Injured Reserve), Juraj Slafkovsky (Out), Ivan Demidov (Out), Kaiden Guhle (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 5.5; 89 % de los boletos al ganador van con Montreal Canadiens; 85 % de los boletos del total van al Over.
+- Mercado: la línea del ganador no se ha movido; total quieto en 5.5; 89 % de los boletos al ganador van con Montreal Canadiens; 86 % de los boletos del total van al Over.
 - Ángulos. A favor de Columbus Blue Jackets: record en juegos cerrados (1.2 pp); racha en dosis (el mas caliente) (0.8 pp); perdio su ultimo juego (0.8 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); supera al modelo en sus ultimos 10 (0.2 pp); perdio cerrado su ultimo juego (0.2 pp); partido anterior fisico (castigos) (0.0 pp); dominio de tiros o yardas (0.0 pp).
 - Ángulos. A favor de Montreal Canadiens: tras perder en prorroga/SO (1.1 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.17 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.12 goles).
@@ -417,7 +417,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pittsburgh Penguins: récord 15-23, racha L2, últimos 10: 5-5 (anota 3.2, recibe 3.6). Osciladores: forma +0.12, ataque +0.04, defensa +0.04, diferencia últimos 5 -0.1, estable, RSI10 41.
 - Entre ellos: Pittsburgh Penguins ganó 6 de 24.
 - Bajas. Pittsburgh Penguins: Samuel Girard (Injured Reserve), Rickard Rakell (Injured Reserve), Blake Lizotte (Injured Reserve), Owen Pickering (Out), Egor Chinakhov (Injured Reserve).
-- Mercado: Pittsburgh Penguins pasó de 36.3 % a 34.2 % desde la apertura; total quieto en 6.5; 96 % de los boletos al ganador van con Carolina Hurricanes; 83 % de los boletos del total van al Over.
+- Mercado: Pittsburgh Penguins pasó de 36.3 % a 34.2 % desde la apertura; total quieto en 6.5; 96 % de los boletos al ganador van con Carolina Hurricanes; 84 % de los boletos del total van al Over.
 - Ángulos. A favor de Carolina Hurricanes: dominio de tiros o yardas (5.0 pp); record en juegos cerrados (0.5 pp); Pitagoras (record arriba de su diferencial) (0.1 pp); partido anterior fisico (castigos) (0.0 pp).
 - Ángulos. A favor de Pittsburgh Penguins: visita en segunda noche, local descansado (1.9 pp); tercer juego en 4 noches (1.9 pp); tras ganar por mucho (1.3 pp); supera al modelo en sus ultimos 10 (1.1 pp); tras perder por 4 o mas (1.0 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.0 pp); racha en dosis (el mas caliente) (0.8 pp); perdio su ultimo juego (0.8 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: segunda noche (cuenta) (-0.02 goles); carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (-0.10 goles); volumen de tiros en sus juegos (-0.07 goles).
@@ -787,11 +787,11 @@ _Lectura preliminar: se fija el día del partido._
 - Entre ellos: Los Angeles Kings ganó 7 de 15.
 - Bajas. Toronto Maple Leafs: Marshall Rifai (Injured Reserve), Elvis Merzlikins (Injured Reserve), William Villeneuve (Injured Reserve). Los Angeles Kings: Mikey Anderson (Injured Reserve), Darcy Kuemper (Injured Reserve).
 - Ángulos. A favor de Los Angeles Kings: dominio de tiros o yardas (4.6 pp); racha de 5+ derrotas (1.6 pp); record en juegos cerrados (1.4 pp); tras perder en prorroga/SO (1.1 pp); Pitagoras (record arriba de su diferencial) (0.5 pp); partido anterior fisico (castigos) (0.3 pp); frio contra caliente (hacia el frio) (0.1 pp).
-- Ángulos. A favor de Toronto Maple Leafs: supera al modelo en sus ultimos 10 (1.8 pp); carga de 7 dias (1.3 pp); racha en dosis (el mas caliente) (1.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.0 pp); perdio su ultimo juego (0.8 pp); gira del visitante (2+ seguidos de visita) (0.6 pp); tras prorroga o shootout (0.3 pp); mirando adelante (0.2 pp); perdio cerrado su ultimo juego (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
+- Ángulos. A favor de Toronto Maple Leafs: supera al modelo en sus ultimos 10 (1.8 pp); carga de 7 dias (1.3 pp); racha en dosis (el mas caliente) (1.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.0 pp); perdio su ultimo juego (0.8 pp); gira del visitante (2+ seguidos de visita) (0.6 pp); tras prorroga o shootout (0.3 pp); perdio cerrado su ultimo juego (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.09 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (+0.03 goles); volumen de tiros en sus juegos (+0.04 goles).
 
 **Por qué Los Angeles Kings gana**
-- A favor: nuestro modelo por su cuenta le da 67.4 %; últimos 10: 5 ganados contra 1 del rival; la suma de ángulos va a favor (+2.3 pp).
+- A favor: nuestro modelo por su cuenta le da 67.4 %; últimos 10: 5 ganados contra 1 del rival; la suma de ángulos va a favor (+2.5 pp).
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._

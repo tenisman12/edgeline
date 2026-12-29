@@ -40,7 +40,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Predicciones**
 - Marcador esperado: Leeds United 1.6, Hull City 0.9 (total 2.5)
-- Ganador: Leeds United, 52.8 % (línea de la casa sin comisión)
+- Ganador: Leeds United, 52.9 % (línea de la casa sin comisión)
 - Total: Under 2.5, 53.7 % (línea de la casa sin comisión)
 - Hándicap: Leeds United -0.5, 52.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Hull City 45.4 %, marcador 0.9 a 1.5 (visita, local). Es referencia, no otro pick.
@@ -49,7 +49,7 @@ _Lectura preliminar: se fija el día del partido._
 - Leeds United: récord 7-6-4, racha L1, últimos 10: 5-3, 2 empates (anota 1.3, recibe 0.8). Osciladores: forma +0.05, ataque +0.08, defensa -0.16, diferencia últimos 5 -0.6, estable, RSI10 65.
 - Hull City: récord 6-7-4, racha D1, últimos 10: 4-2, 4 empates (anota 1.5, recibe 1.0). Osciladores: forma +0.10, ataque +0.31, defensa +0.00, diferencia últimos 5 +0.3, estable, RSI10 78.
 - Clima: 8 °C, viento 13 km/h, lluvia 76 %.
-- Mercado: Hull City pasó de 27.0 % a 28.5 % desde la apertura; total quieto en 2.5.
+- Mercado: Hull City pasó de 27.0 % a 28.1 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Hull City: perdio su ultimo juego (0.9 pp); racha en dosis (el mas caliente) (0.5 pp); supera al modelo en sus ultimos 10 (0.0 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Leeds United: dominio de tiros o yardas (0.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); record en juegos cerrados (0.3 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.04 goles); goles por tiro a puerta en sus juegos (+0.07 goles); volumen de tiros a puerta en sus juegos (-0.02 goles).
@@ -60,7 +60,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Leeds United -0.5**
 - A favor: últimos 10: 5 ganados contra 4 del rival.
-- En contra: nuestro modelo por su cuenta le da 22.1 %; la línea se movió 1.5 puntos hacia el rival; al momio de hoy (1.77) el valor esperado es -7.2 %; es casi un volado: 52.5 %.
+- En contra: nuestro modelo por su cuenta le da 22.1 %; la línea se movió 1.0 puntos hacia el rival; al momio de hoy (1.74) el valor esperado es -8.0 %; es casi un volado: 52.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -70,11 +70,11 @@ _Lectura preliminar: se fija el día del partido._
 2026-12-29, 14:15 h CDMX · Hill Dickinson Stadium
 
 - Pick 1: **Over 2.5**: 59.7 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -5.2 %. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
-- Pick 2: **Manchester City gana**: 58.3 % de probabilidad, momio 1.67 (-150) en DraftKings, EV -2.8 %. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor.
+- Pick 2: **Manchester City gana**: 58.7 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -3.4 %. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 
 **Predicciones**
 - Marcador esperado: Manchester City 2.0, Everton 1.1 (total 3.1)
-- Ganador: Manchester City, 58.3 % (línea de la casa sin comisión)
+- Ganador: Manchester City, 58.7 % (línea de la casa sin comisión)
 - Total: Over 2.5, 59.7 % (línea de la casa sin comisión)
 - Hándicap: Manchester City -0.5, 57.8 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Manchester City 54.6 %, marcador 1.7 a 1.0 (visita, local). Es referencia, no otro pick.
@@ -84,7 +84,7 @@ _Lectura preliminar: se fija el día del partido._
 - Everton: récord 4-6-7, racha L3, últimos 10: 2-6, 2 empates (anota 1.0, recibe 1.8). Osciladores: forma -0.12, ataque -0.26, defensa +0.24, diferencia últimos 5 -0.8, estable, RSI10 21.
 - Entre ellos: Everton ganó 0 de 10.
 - Clima: 9 °C, viento 14 km/h, lluvia 100 %.
-- Mercado: Everton pasó de 27.0 % a 25.4 % desde la apertura; total quieto en 2.5.
+- Mercado: Everton pasó de 27.0 % a 24.8 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Everton: conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp).
 - Ángulos. A favor de Manchester City: dominio de tiros o yardas (5.6 pp); frio contra caliente (hacia el frio) (3.2 pp); racha en dosis (el mas caliente) (2.0 pp); perdio su ultimo juego (0.9 pp); record en juegos cerrados (0.3 pp); supera al modelo en sus ultimos 10 (0.3 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.04 goles); goles por tiro a puerta en sus juegos (-0.03 goles); volumen de tiros a puerta en sus juegos (-0.02 goles).
@@ -94,8 +94,8 @@ _Lectura preliminar: se fija el día del partido._
 - En contra: al momio de hoy (1.59) el valor esperado es -5.2 %.
 
 **Por qué Manchester City gana**
-- A favor: nuestro modelo por su cuenta le da 54.6 %; últimos 10: 3 ganados contra 2 del rival; la suma de ángulos va a favor (+12.0 pp); la línea se movió 1.6 puntos hacia este lado.
-- En contra: al momio de hoy (1.67) el valor esperado es -2.8 %.
+- A favor: nuestro modelo por su cuenta le da 54.6 %; últimos 10: 3 ganados contra 2 del rival; la suma de ángulos va a favor (+12.0 pp); la línea se movió 2.3 puntos hacia este lado.
+- En contra: al momio de hoy (1.65) el valor esperado es -3.4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -142,7 +142,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Predicciones**
 - Marcador esperado: Nottingham Forest 1.2, Newcastle United 1.6 (total 2.7)
-- Ganador: Newcastle United, 46.0 % (línea de la casa sin comisión)
+- Ganador: Newcastle United, 45.7 % (línea de la casa sin comisión)
 - Total: Over 2.5, 51.6 % (línea de la casa sin comisión)
 - Hándicap: Nottingham Forest +0.5, 53.8 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Newcastle United 48.0 %, marcador 1.1 a 1.6 (visita, local). Es referencia, no otro pick.
@@ -152,7 +152,7 @@ _Lectura preliminar: se fija el día del partido._
 - Newcastle United: récord 7-4-6, racha L1, últimos 10: 5-3, 2 empates (anota 1.6, recibe 0.9). Osciladores: forma +0.17, ataque +0.14, defensa -0.46, diferencia últimos 5 +1.2, estable, RSI10 77.
 - Entre ellos: Newcastle United ganó 6 de 8.
 - Clima: 3 °C, viento 13 km/h, lluvia 1 %.
-- Mercado: Newcastle United pasó de 60.8 % a 62.2 % desde la apertura; total quieto en 2.5.
+- Mercado: Newcastle United pasó de 60.8 % a 61.8 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Newcastle United: dominio de tiros o yardas (1.6 pp); supera al modelo en sus ultimos 10 (0.1 pp).
 - Ángulos. A favor de Nottingham Forest: persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (1.4 pp); diferencia de descanso (0.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.6 pp); record en juegos cerrados (0.1 pp); perdio cerrado su ultimo juego (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); volumen de tiros a puerta en sus juegos (-0.06 goles).
@@ -263,14 +263,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Chelsea @ Ipswich Town
 2026-12-30, 14:15 h CDMX · Portman Road
 
-- Pick 1: **Chelsea gana**: 59.5 % de probabilidad, momio 1.62 (-160) en DraftKings, EV -3.4 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
+- Pick 1: **Chelsea gana**: 59.0 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -2.9 %. Conviene desde 1.70 (-143). Monto: 1,000 MXN solo a 1.70 (-143) o mejor.
 - Pick 2: **Over 2.5**: 58.6 % de probabilidad, momio 1.62 (-160) en DraftKings, EV -4.8 %. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 
 **Predicciones**
 - Marcador esperado: Chelsea 2.0, Ipswich Town 1.0 (total 3.0)
-- Ganador: Chelsea, 59.5 % (línea de la casa sin comisión)
+- Ganador: Chelsea, 59.0 % (línea de la casa sin comisión)
 - Total: Over 2.5, 58.6 % (línea de la casa sin comisión)
-- Hándicap: Chelsea -0.5, 58.9 % (línea de la casa sin comisión)
+- Hándicap: Chelsea -0.5, 58.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Chelsea 56.2 %, marcador 2.1 a 1.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -278,14 +278,14 @@ _Lectura preliminar: se fija el día del partido._
 - Ipswich Town: récord 3-4-10, racha D1, últimos 10: 0-6, 4 empates (anota 0.7, recibe 2.0). Osciladores: forma -0.05, ataque -0.42, defensa -0.15, diferencia últimos 5 -1.0, estable, RSI10 0.
 - Entre ellos: Ipswich Town ganó 1 de 2.
 - Clima: 5 °C, viento 10 km/h, lluvia 2 %.
-- Mercado: Ipswich Town pasó de 27.9 % a 24.9 % desde la apertura; total de 3.5 a 2.5.
+- Mercado: Ipswich Town pasó de 27.9 % a 25.1 % desde la apertura; total de 3.5 a 2.5.
 - Ángulos. A favor de Chelsea: dominio de tiros o yardas (5.6 pp); sequia de anotacion (0.7 pp); diferencia de descanso (0.6 pp); racha en dosis (el mas caliente) (0.5 pp); supera al modelo en sus ultimos 10 (0.2 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Ipswich Town: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); sequia de anotacion (cuenta) (+0.02 goles); goles por tiro a puerta en sus juegos (-0.04 goles); volumen de tiros a puerta en sus juegos (-0.04 goles).
 
 **Por qué Chelsea gana**
-- A favor: nuestro modelo por su cuenta le da 56.2 %; últimos 10: 4 ganados contra 0 del rival; la suma de ángulos va a favor (+6.9 pp); la línea se movió 3.0 puntos hacia este lado.
-- En contra: al momio de hoy (1.62) el valor esperado es -3.4 %.
+- A favor: nuestro modelo por su cuenta le da 56.2 %; últimos 10: 4 ganados contra 0 del rival; la suma de ángulos va a favor (+6.9 pp); la línea se movió 2.8 puntos hacia este lado.
+- En contra: al momio de hoy (1.65) el valor esperado es -2.9 %.
 
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 62.8 %; sus últimos 10 juegos promedian 3.0 en total.
@@ -302,7 +302,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Predicciones**
 - Marcador esperado: Liverpool 1.7, Aston Villa 1.7 (total 3.4)
-- Ganador: Liverpool, 38.3 % (línea de la casa sin comisión)
+- Ganador: Liverpool, 38.2 % (línea de la casa sin comisión)
 - Total: Under 3.5, 55.1 % (línea de la casa sin comisión)
 - Hándicap: Aston Villa +0.5, 60.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Aston Villa 40.2 %, marcador 1.5 a 1.5 (visita, local). Es referencia, no otro pick.

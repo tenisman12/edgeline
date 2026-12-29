@@ -177,7 +177,7 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y
 - Pick 1: **Naranjeros de Hermosillo gana**: 55.6 % de probabilidad, sin momio todavía. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
 
 **Predicciones**
-- Marcador esperado: Naranjeros de Hermosillo 4.5, Jaguares de Nayarit 4.1 (total 8.6)
+- Marcador esperado: Naranjeros de Hermosillo 5.7, Jaguares de Nayarit 5.3 (total 11.1)
 - Ganador: Naranjeros de Hermosillo, 55.6 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 52.5 % (nuestro modelo)
 - Carreras por equipo: Jaguares de Nayarit: Over 4.5, 52.6 % (nuestro modelo recalibrado)
@@ -333,7 +333,7 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y
 - Pick 1: **Naranjeros de Hermosillo gana**: 68.4 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor.
 
 **Predicciones**
-- Marcador esperado: Jaguares de Nayarit 3.7, Naranjeros de Hermosillo 5.0 (total 8.7)
+- Marcador esperado: Jaguares de Nayarit 4.9, Naranjeros de Hermosillo 6.3 (total 11.2)
 - Ganador: Naranjeros de Hermosillo, 68.4 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 53.0 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.7 % (nuestro modelo recalibrado)
@@ -393,7 +393,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Charros de Jalisco gana**: 52.4 % de probabilidad, sin momio todavía. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 
 **Predicciones**
-- Marcador esperado: Aguilas de Mexicali 6.7, Charros de Jalisco 6.9 (total 13.6)
+- Marcador esperado: Aguilas de Mexicali 6.2, Charros de Jalisco 6.4 (total 12.7)
 - Ganador: Charros de Jalisco, 52.4 % (nuestro modelo)
 - Hándicap: Aguilas de Mexicali +1.5, 65.0 % (promedio histórico de la liga)
 - Carreras por equipo: Charros de Jalisco: Over 4.5, 66.1 % (nuestro modelo recalibrado)
@@ -423,7 +423,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Tomateros de Culiacan gana**: 68.1 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor.
 
 **Predicciones**
-- Marcador esperado: Mayos de Navojoa 4.0, Tomateros de Culiacan 5.2 (total 9.2)
+- Marcador esperado: Mayos de Navojoa 4.2, Tomateros de Culiacan 5.5 (total 9.6)
 - Ganador: Tomateros de Culiacan, 68.1 % (nuestro modelo)
 - Hándicap: Tomateros de Culiacan -1.5, 53.6 % (promedio histórico de la liga)
 - Carreras por equipo: Tomateros de Culiacan: Over 4.5, 60.7 % (nuestro modelo recalibrado)
@@ -453,7 +453,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Yaquis de Obregon gana**: 67.8 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
 
 **Predicciones**
-- Marcador esperado: Venados de Mazatlan 3.7, Yaquis de Obregon 4.8 (total 8.5)
+- Marcador esperado: Venados de Mazatlan 3.8, Yaquis de Obregon 5.0 (total 8.7)
 - Ganador: Yaquis de Obregon, 67.8 % (nuestro modelo)
 - Hándicap: Yaquis de Obregon -1.5, 50.9 % (promedio histórico de la liga)
 - Carreras por equipo: Yaquis de Obregon: Over 4.5, 58.3 % (nuestro modelo recalibrado)

@@ -247,13 +247,13 @@ _Lectura preliminar: se fija el día del partido._
 ### San Antonio Spurs @ Memphis Grizzlies
 2026-12-29, 19:00 h CDMX · FedExForum
 
-- Pick 1: **San Antonio Spurs gana**: 62.2 % de probabilidad, momio 1.54 (-184) en Draft Kings, EV -4.0 %. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor.
+- Pick 1: **San Antonio Spurs gana**: 62.3 % de probabilidad, momio 1.54 (-185) en Draft Kings, EV -3.9 %. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor.
 
 **Predicciones**
 - Marcador esperado: San Antonio Spurs 111.0, Memphis Grizzlies 106.5 (total 217.5)
-- Ganador: San Antonio Spurs, 62.2 % (línea de la casa sin comisión)
+- Ganador: San Antonio Spurs, 62.3 % (línea de la casa sin comisión)
 - Total: Under 217.5, 50.4 % (línea de la casa sin comisión)
-- Hándicap: Memphis Grizzlies +4.5, 50.4 % (línea de la casa sin comisión)
+- Hándicap: Memphis Grizzlies +4.5, 50.0 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: San Antonio Spurs 63.4 %, marcador 110.8 a 105.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -261,14 +261,14 @@ _Lectura preliminar: se fija el día del partido._
 - Memphis Grizzlies: récord 22-12, racha L1, últimos 10: 6-4 (anota 113.8, recibe 108.7). Osciladores: forma +0.15, ataque +0.00, defensa -0.07, diferencia últimos 5 +11.3, estable, RSI10 64.
 - Entre ellos: Memphis Grizzlies ganó 11 de 17.
 - Bajas. San Antonio Spurs: Jordan McLaughlin (Day-To-Day), Victor Wembanyama (Day-To-Day), Maliq Brown (Day-To-Day), Jayden Quaintance (Out), De'Aaron Fox (Out). Memphis Grizzlies: Quinten Post (Out), Kris Murray (Day-To-Day), Karim Lopez (Out), Lawson Lovering (Day-To-Day), Ty Jerome (Out).
-- Mercado: Memphis Grizzlies pasó de 36.3 % a 37.8 % desde la apertura; total quieto en 217.5; 90 % de los boletos al ganador van con San Antonio Spurs; 81 % de los boletos del total van al Over.
+- Mercado: Memphis Grizzlies pasó de 36.3 % a 37.7 % desde la apertura; total quieto en 217.5; 90 % de los boletos al ganador van con San Antonio Spurs; 81 % de los boletos del total van al Over.
 - Ángulos. A favor de Memphis Grizzlies: conversion neta (PDO, BABIP, triples, perdidas) (2.2 pp); Pitagoras (record arriba de su diferencial) (1.9 pp); racha en dosis (el mas caliente) (1.3 pp); record en juegos cerrados (1.1 pp); perdio su ultimo juego (1.1 pp); racha de 5+ victorias (0.7 pp); supera al modelo en sus ultimos 10 (0.1 pp).
 - Ángulos. A favor de San Antonio Spurs: tercer juego en 4 noches (3.1 pp); tras ganar por mucho (1.4 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. Del total: tercer juego en 4 noches (cuenta) (+0.45 puntos); tras paliza (cuenta) (-0.46 puntos); triples en sus juegos contra su temporada (-0.38 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.40 puntos); choque de ritmos (+0.15 puntos).
 
 **Por qué San Antonio Spurs gana**
 - A favor: nuestro modelo por su cuenta le da 63.4 %; últimos 10: 8 ganados contra 6 del rival.
-- En contra: la suma de ángulos va en contra (-3.8 pp); la línea se movió 1.5 puntos hacia el rival; al momio de hoy (1.54) el valor esperado es -4.0 %.
+- En contra: la suma de ángulos va en contra (-3.8 pp); la línea se movió 1.4 puntos hacia el rival; al momio de hoy (1.54) el valor esperado es -3.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 

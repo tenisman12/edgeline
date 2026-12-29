@@ -1,6 +1,6 @@
 # Diagnóstico de la corrida
 
-2026-12-29 08:10 CDMX. Se hace antes de escribir la lectura.
+2026-12-29 08:25 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - AHL: 15 partidos, último resultado 2026-12-28. Al día.
