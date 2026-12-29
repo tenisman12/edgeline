@@ -146,27 +146,27 @@ _Lectura fija desde 2026-12-28 09:03: ya no cambia._
 ### Virginia Cavaliers @ Clemson Tigers
 2026-12-29, 11:00 h CDMX · Littlejohn Coliseum
 
-- Pick 1: **Over 140.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Over 140.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Virginia Cavaliers 75.5, Clemson Tigers 65.0 (total 140.5)
-- Ganador: Virginia Cavaliers, 82.4 % (línea de la casa sin comisión)
-- Total: Over 140.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Clemson Tigers +10.5, 51.8 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Virginia Cavaliers 76.7 %, marcador 69.5 a 67.8 (visita, local). Es referencia, no otro pick.
+- Ganador: Virginia Cavaliers, 83.2 % (línea de la casa sin comisión)
+- Total: Over 140.5, 51.1 % (línea de la casa sin comisión)
+- Hándicap: Clemson Tigers +10.5, 50.6 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: Virginia Cavaliers 76.6 %, marcador 69.5 a 67.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Virginia Cavaliers: récord 12-1, racha W3, últimos 10: 9-1 (anota 81.8, recibe 62.6). Osciladores: forma +0.07, ataque +0.01, defensa -0.09, diferencia últimos 5 +5.2, estable, RSI10 98.
 - Clemson Tigers: récord 7-7, racha W1, últimos 10: 4-6 (anota 64.3, recibe 64.0). Osciladores: forma -0.28, ataque -0.14, defensa -0.06, diferencia últimos 5 -0.8, bajando, RSI10 51.
 - Entre ellos: Clemson Tigers ganó 1 de 2.
-- Mercado: Clemson Tigers pasó de 16.5 % a 18.8 % desde la apertura; total quieto en 140.5; 95 % de los boletos al ganador van con Virginia Cavaliers; 93 % de los boletos del total van al Over.
+- Mercado: Clemson Tigers pasó de 16.5 % a 18.0 % desde la apertura; total quieto en 140.5; 95 % de los boletos al ganador van con Virginia Cavaliers; 92 % de los boletos del total van al Over.
 - Ángulos. A favor de Clemson Tigers: Pitagoras (record arriba de su diferencial) (1.6 pp); diferencia de descanso (0.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); record en juegos cerrados (0.1 pp).
 - Ángulos. A favor de Virginia Cavaliers: racha en dosis (el mas caliente) (1.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); triples en sus juegos contra su temporada (-0.09 puntos); posesiones en sus juegos (-1.99 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos (+0.20 puntos).
 
 **Por qué Over 140.5**
 - A favor: solo la probabilidad de la lectura.
-- En contra: nuestro modelo por su cuenta le da 46.7 %; sus últimos 10 juegos promedian 136.4 en total; los ángulos del total suman -0.73; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
+- En contra: nuestro modelo por su cuenta le da 46.7 %; sus últimos 10 juegos promedian 136.4 en total; los ángulos del total suman -0.73; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -216,7 +216,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Long Island University Sharks: récord 2-12, racha L2, últimos 10: 2-8 (anota 68.8, recibe 84.9). Osciladores: forma -0.40, ataque -0.05, defensa +0.18, diferencia últimos 5 -22.9, bajando, RSI10 1.
 - Florida Gators: récord 11-2, racha W4, últimos 10: 8-2 (anota 84.9, recibe 69.1). Osciladores: forma +0.00, ataque -0.01, defensa -0.03, diferencia últimos 5 +6.6, estable, RSI10 90.
-- Mercado: total quieto en 148.5; 54 % de los boletos del total van al Over.
+- Mercado: total quieto en 148.5; 60 % de los boletos del total van al Over.
 - Ángulos. A favor de Florida Gators: tras perder por 20 o mas (7.8 pp); racha en dosis (el mas caliente) (3.9 pp); tras ganar por mucho (3.8 pp); gira del visitante (2+ seguidos de visita) (3.7 pp); Pitagoras (record arriba de su diferencial) (3.3 pp); perdio su ultimo juego (2.3 pp); record en juegos cerrados (0.2 pp).
 - Ángulos. A favor de Long Island University Sharks: diferencia de descanso (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.1 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); gira del visitante 3+ (+0.71 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (-0.04 puntos); posesiones en sus juegos (-0.96 puntos); tasa de triples de los dos (-0.13 puntos); choque de ritmos (+0.10 puntos).
@@ -232,27 +232,27 @@ _Lectura preliminar: se fija el día del partido._
 ### Norfolk State Spartans @ Tennessee Volunteers
 2026-12-29, 18:00 h CDMX · Food City Center
 
-- Pick 1: **Over 142.5**: 50.9 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 1: **Under 140.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
-- Marcador esperado: Norfolk State Spartans 55.5, Tennessee Volunteers 87.0 (total 142.5)
+- Marcador esperado: Norfolk State Spartans 55.0, Tennessee Volunteers 85.5 (total 140.5)
 - Ganador: Tennessee Volunteers, 99.3 % (nuestro modelo)
-- Total: Over 142.5, 50.9 % (línea de la casa sin comisión)
-- Hándicap: Norfolk State Spartans +31.5, 50.6 % (línea de la casa sin comisión)
+- Total: Under 140.5, 50.2 % (línea de la casa sin comisión)
+- Hándicap: Norfolk State Spartans +30.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Tennessee Volunteers 99.3 %, marcador 61.6 a 81.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Norfolk State Spartans: récord 5-12, racha L1, últimos 10: 3-7 (anota 72.7, recibe 75.1). Osciladores: forma -0.12, ataque -0.03, defensa -0.00, diferencia últimos 5 +17.3, estable, RSI10 45.
 - Tennessee Volunteers: récord 10-3, racha W2, últimos 10: 7-3 (anota 72.2, recibe 62.7). Osciladores: forma +0.00, ataque -0.09, defensa -0.09, diferencia últimos 5 +3.2, estable, RSI10 75.
 - Entre ellos: Tennessee Volunteers ganó 2 de 2.
-- Mercado: total de 139.5 a 142.5; 90 % de los boletos del total van al Over.
+- Mercado: total de 139.5 a 140.5; 94 % de los boletos al ganador van con Tennessee Volunteers; 90 % de los boletos del total van al Over.
 - Ángulos. A favor de Norfolk State Spartans: diferencia de descanso (0.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp).
 - Ángulos. A favor de Tennessee Volunteers: tras ganar por mucho (3.8 pp); Pitagoras (record arriba de su diferencial) (2.3 pp); perdio su ultimo juego (2.3 pp); racha en dosis (el mas caliente) (2.0 pp); gira del visitante (2+ seguidos de visita) (1.9 pp); record en juegos cerrados (0.2 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+1.03 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (-1.49 puntos); tasa de triples de los dos (+0.23 puntos); choque de ritmos (+0.50 puntos).
 
-**Por qué Over 142.5**
-- A favor: nuestro modelo por su cuenta le da 54.8 %; la línea del total pasó de 139.5 a 142.5; los ángulos del total suman +1.00.
-- En contra: sus últimos 10 juegos promedian 141.4 en total; al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
+**Por qué Under 140.5**
+- A favor: solo la probabilidad de la lectura.
+- En contra: nuestro modelo por su cuenta le da 40.7 %; sus últimos 10 juegos promedian 141.4 en total; la línea del total pasó de 139.5 a 140.5; los ángulos del total suman +1.00; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -261,25 +261,25 @@ _Lectura preliminar: se fija el día del partido._
 ### Seattle U Redhawks @ Illinois Fighting Illini
 2026-12-29, 18:00 h CDMX · State Farm Center
 
-- Pick 1: **Over 167.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Under 168.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 
 **Predicciones**
-- Marcador esperado: Seattle U Redhawks 69.5, Illinois Fighting Illini 98.0 (total 167.5)
-- Ganador: Illinois Fighting Illini, 98.2 % (línea de la casa sin comisión)
-- Total: Over 167.5, 50.2 % (línea de la casa sin comisión)
-- Hándicap: Seattle U Redhawks +28.5, 50.4 % (línea de la casa sin comisión)
+- Marcador esperado: Seattle U Redhawks 70.0, Illinois Fighting Illini 98.5 (total 168.5)
+- Ganador: Illinois Fighting Illini, 97.9 % (línea de la casa sin comisión)
+- Total: Under 168.5, 50.6 % (línea de la casa sin comisión)
+- Hándicap: Illinois Fighting Illini -28.5, 50.2 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Illinois Fighting Illini 98.1 %, marcador 69.1 a 84.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Seattle U Redhawks: récord 11-3, racha W6, últimos 10: 9-1 (anota 82.0, recibe 59.2). Osciladores: forma +0.33, ataque +0.14, defensa -0.13, diferencia últimos 5 +16.4, subiendo, RSI10 99.
 - Illinois Fighting Illini: récord 11-1, racha W9, últimos 10: 9-1 (anota 104.7, recibe 75.8). Osciladores: forma +0.15, ataque +0.24, defensa +0.10, diferencia últimos 5 +11.1, estable, RSI10 98.
-- Mercado: la línea del ganador no se ha movido; total de 169.5 a 167.5; 97 % de los boletos al ganador van con Illinois Fighting Illini; 65 % de los boletos del total van al Under.
+- Mercado: Illinois Fighting Illini pasó de 97.3 % a 96.9 % desde la apertura; total de 169.5 a 168.5; 92 % de los boletos al ganador van con Illinois Fighting Illini; 69 % de los boletos del total van al Under.
 - Ángulos. A favor de Seattle U Redhawks: Pitagoras (record arriba de su diferencial) (1.9 pp); diferencia de descanso (0.5 pp); record en juegos cerrados (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.04 puntos); posesiones en sus juegos (+2.40 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos (+0.32 puntos).
 
-**Por qué Over 167.5**
-- A favor: los ángulos del total suman +3.01.
-- En contra: nuestro modelo por su cuenta le da 23.3 %; sus últimos 10 juegos promedian 160.8 en total; la línea del total pasó de 169.5 a 167.5; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
+**Por qué Under 168.5**
+- A favor: nuestro modelo por su cuenta le da 78.4 %; sus últimos 10 juegos promedian 160.8 en total; la línea del total pasó de 169.5 a 168.5.
+- En contra: los ángulos del total suman +3.01; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -291,16 +291,16 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Over 155.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 
 **Predicciones**
-- Marcador esperado: East Texas A&M Lions 59.0, Texas Longhorns 96.5 (total 155.5)
+- Marcador esperado: East Texas A&M Lions 59.5, Texas Longhorns 96.0 (total 155.5)
 - Ganador: Texas Longhorns, 99.5 % (nuestro modelo)
 - Total: Over 155.5, 50.6 % (línea de la casa sin comisión)
-- Hándicap: Texas Longhorns -37.5, 50.0 % (línea de la casa sin comisión)
+- Hándicap: Texas Longhorns -36.5, 50.2 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Texas Longhorns 99.5 %, marcador 65.4 a 88.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - East Texas A&M Lions: récord 4-9, racha L6, últimos 10: 2-8 (anota 73.2, recibe 85.2). Osciladores: forma -0.17, ataque +0.04, defensa +0.15, diferencia últimos 5 -5.9, bajando, RSI10 18.
 - Texas Longhorns: récord 13-0, racha W13, últimos 10: 10-0 (anota 88.2, recibe 67.3). Osciladores: forma +0.40, ataque +0.05, defensa -0.10, diferencia últimos 5 +17.6, subiendo, RSI10 100.
-- Mercado: total de 150.5 a 155.5.
+- Mercado: total de 150.5 a 155.5; 58 % de los boletos del total van al Over.
 - Ángulos. A favor de East Texas A&M Lions: record en juegos cerrados (0.2 pp).
 - Ángulos. A favor de Texas Longhorns: frio contra caliente (hacia el frio) (5.5 pp); racha en dosis (el mas caliente) (3.9 pp); tras ganar por mucho (3.8 pp); perdio su ultimo juego (2.3 pp); Pitagoras (record arriba de su diferencial) (2.1 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+1.03 puntos); triples en sus juegos contra su temporada (+0.05 puntos); posesiones en sus juegos (+1.23 puntos); tasa de triples de los dos (-0.11 puntos); choque de ritmos (+0.11 puntos).
@@ -351,13 +351,13 @@ _Lectura preliminar: se fija el día del partido._
 - Ganador: Miami Hurricanes, 81.0 % (línea de la casa sin comisión)
 - Total: Over 153.5, 50.0 % (línea de la casa sin comisión)
 - Hándicap: NC State Wolfpack +9.5, 51.4 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Miami Hurricanes 83.8 %, marcador 72.3 a 82.3 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Miami Hurricanes 83.9 %, marcador 72.3 a 82.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - NC State Wolfpack: récord 10-4, racha W1, últimos 10: 6-4 (anota 81.5, recibe 70.2). Osciladores: forma -0.03, ataque -0.01, defensa -0.06, diferencia últimos 5 +5.2, estable, RSI10 83.
 - Miami Hurricanes: récord 11-3, racha W2, últimos 10: 8-2 (anota 95.5, recibe 67.6). Osciladores: forma +0.05, ataque +0.17, defensa -0.04, diferencia últimos 5 +19.8, estable, RSI10 94.
 - Entre ellos: Miami Hurricanes ganó 2 de 3.
-- Mercado: Miami Hurricanes pasó de 80.1 % a 79.8 % desde la apertura; total de 156.5 a 153.5; 97 % de los boletos al ganador van con Miami Hurricanes; 72 % de los boletos del total van al Over.
+- Mercado: Miami Hurricanes pasó de 80.1 % a 79.8 % desde la apertura; total de 156.5 a 153.5; 97 % de los boletos al ganador van con Miami Hurricanes; 71 % de los boletos del total van al Over.
 - Ángulos. A favor de Miami Hurricanes: racha en dosis (el mas caliente) (0.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); Pitagoras (record arriba de su diferencial) (0.3 pp).
 - Ángulos. A favor de NC State Wolfpack: diferencia de descanso (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (-0.67 puntos); tasa de triples de los dos (-0.48 puntos); choque de ritmos (+0.50 puntos).
@@ -386,7 +386,7 @@ _Lectura preliminar: se fija el día del partido._
 - Prairie View A&M Panthers: récord 4-9, racha L1, últimos 10: 2-8 (anota 66.8, recibe 79.3). Osciladores: forma -0.33, ataque -0.15, defensa +0.04, diferencia últimos 5 +3.6, bajando, RSI10 31.
 - Texas A&M Aggies: récord 12-1, racha W6, últimos 10: 9-1 (anota 91.8, recibe 74.1). Osciladores: forma +0.25, ataque +0.05, defensa -0.06, diferencia últimos 5 +16.3, subiendo, RSI10 97.
 - Entre ellos: Texas A&M Aggies ganó 2 de 2.
-- Mercado: total de 161.5 a 162.5.
+- Mercado: total de 161.5 a 162.5; 73 % de los boletos del total van al Under.
 - Ángulos. A favor de Prairie View A&M Panthers: record en juegos cerrados (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp).
 - Ángulos. A favor de Texas A&M Aggies: tras perder por 20 o mas (7.8 pp); racha en dosis (el mas caliente) (3.9 pp); tras ganar por mucho (3.8 pp); Pitagoras (record arriba de su diferencial) (2.5 pp); perdio su ultimo juego (2.3 pp); gira del visitante (2+ seguidos de visita) (1.9 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (-0.01 puntos); posesiones en sus juegos (+2.96 puntos); tasa de triples de los dos (-0.27 puntos); choque de ritmos (+0.50 puntos).
@@ -414,7 +414,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Pennsylvania Quakers: récord 10-4, racha W6, últimos 10: 9-1 (anota 82.0, recibe 68.6). Osciladores: forma +0.38, ataque +0.08, defensa -0.11, diferencia últimos 5 +15.8, subiendo, RSI10 93.
 - Michigan State Spartans: récord 12-1, racha W8, últimos 10: 9-1 (anota 80.6, recibe 65.6). Osciladores: forma +0.12, ataque +0.02, defensa -0.04, diferencia últimos 5 +7.0, estable, RSI10 92.
-- Mercado: Michigan State Spartans pasó de 95.6 % a 96.1 % desde la apertura; total de 149.5 a 151.5; 98 % de los boletos al ganador van con Michigan State Spartans.
+- Mercado: Michigan State Spartans pasó de 95.6 % a 96.1 % desde la apertura; total de 149.5 a 151.5; 97 % de los boletos al ganador van con Michigan State Spartans; 68 % de los boletos del total van al Over.
 - Ángulos. A favor de Michigan State Spartans: tras ganar por mucho (3.8 pp).
 - Ángulos. A favor de Pennsylvania Quakers: conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); record en juegos cerrados (0.3 pp); Pitagoras (record arriba de su diferencial) (0.1 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+1.03 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.02 puntos); posesiones en sus juegos (-0.04 puntos); tasa de triples de los dos (+0.07 puntos); choque de ritmos (+0.39 puntos).
@@ -430,26 +430,26 @@ _Lectura preliminar: se fija el día del partido._
 ### Alcorn State Braves @ Vanderbilt Commodores
 2026-12-29, 19:00 h CDMX · Memorial Gymnasium (TN)
 
-- Pick 1: **Under 167.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 1: **Over 166.5**: 50.9 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
 
 **Predicciones**
-- Marcador esperado: Alcorn State Braves 59.0, Vanderbilt Commodores 108.5 (total 167.5)
+- Marcador esperado: Alcorn State Braves 58.5, Vanderbilt Commodores 108.0 (total 166.5)
 - Ganador: Vanderbilt Commodores, 99.9 % (nuestro modelo)
-- Total: Under 167.5, 50.6 % (línea de la casa sin comisión)
+- Total: Over 166.5, 50.9 % (línea de la casa sin comisión)
 - Hándicap: Vanderbilt Commodores -49.5, 50.2 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Vanderbilt Commodores 99.9 %, marcador 63.8 a 93.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Alcorn State Braves: récord 0-13, racha L13, últimos 10: 0-10 (anota 59.6, recibe 98.4). Osciladores: forma -0.30, ataque -0.11, defensa +0.24, diferencia últimos 5 -21.1, bajando, RSI10 0.
 - Vanderbilt Commodores: récord 13-0, racha W13, últimos 10: 10-0 (anota 91.4, recibe 63.2). Osciladores: forma +0.25, ataque +0.07, defensa -0.14, diferencia últimos 5 +15.3, subiendo, RSI10 100.
-- Mercado: total de 165.5 a 167.5.
+- Mercado: total de 165.5 a 166.5; 73 % de los boletos del total van al Under.
 - Ángulos. A favor de Alcorn State Braves: Pitagoras (record arriba de su diferencial) (0.4 pp).
 - Ángulos. A favor de Vanderbilt Commodores: tras perder por 20 o mas (7.8 pp); frio contra caliente (hacia el frio) (5.5 pp); racha en dosis (el mas caliente) (3.9 pp); tras ganar por mucho (3.8 pp); gira del visitante (2+ seguidos de visita) (3.7 pp); perdio su ultimo juego (2.3 pp); diferencia de descanso (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); gira del visitante 3+ (+0.71 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (+0.08 puntos); posesiones en sus juegos (+2.96 puntos); tasa de triples de los dos (-0.07 puntos); choque de ritmos (+0.48 puntos).
 
-**Por qué Under 167.5**
-- A favor: nuestro modelo por su cuenta le da 69.1 %; sus últimos 10 juegos promedian 156.3 en total.
-- En contra: la línea del total pasó de 165.5 a 167.5; los ángulos del total suman +6.87; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
+**Por qué Over 166.5**
+- A favor: la línea del total pasó de 165.5 a 166.5; los ángulos del total suman +6.87.
+- En contra: nuestro modelo por su cuenta le da 33.2 %; sus últimos 10 juegos promedian 156.3 en total; al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -470,7 +470,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Pacific Tigers: récord 10-5, racha W2, últimos 10: 6-4 (anota 70.1, recibe 67.9). Osciladores: forma +0.05, ataque -0.05, defensa -0.00, diferencia últimos 5 -2.8, estable, RSI10 61.
 - Utah State Aggies: récord 11-2, racha L1, últimos 10: 8-2 (anota 92.8, recibe 71.1). Osciladores: forma +0.00, ataque +0.12, defensa +0.01, diferencia últimos 5 +10.4, estable, RSI10 93.
-- Mercado: la línea del ganador no se ha movido; total de 152.5 a 153.5; 98 % de los boletos al ganador van con Utah State Aggies.
+- Mercado: la línea del ganador no se ha movido; total de 152.5 a 153.5; 98 % de los boletos al ganador van con Utah State Aggies; 62 % de los boletos del total van al Over.
 - Ángulos. A favor de Pacific Tigers: perdio su ultimo juego (2.3 pp); racha en dosis (el mas caliente) (2.0 pp); Pitagoras (record arriba de su diferencial) (1.9 pp); diferencia de descanso (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); record en juegos cerrados (0.1 pp).
 - Ángulos. A favor de Utah State Aggies: gira del visitante (2+ seguidos de visita) (1.9 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); triples en sus juegos contra su temporada (-0.03 puntos); posesiones en sus juegos (-0.03 puntos); tasa de triples de los dos (+0.38 puntos); choque de ritmos (+0.46 puntos).
@@ -565,12 +565,12 @@ _Lectura preliminar: se fija el día del partido._
 ### USC Trojans @ Purdue Boilermakers
 2026-12-30, 17:00 h CDMX · Mackey Arena
 
-- Pick 1: **Purdue Boilermakers gana**: 57.0 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
+- Pick 1: **Purdue Boilermakers gana**: 56.8 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
 
 **Predicciones**
 - Marcador esperado: USC Trojans 68.5, Purdue Boilermakers 77.9 (total 146.4)
-- Ganador: Purdue Boilermakers, 57.0 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Purdue Boilermakers 57.0 %, marcador 68.5 a 77.9 (visita, local). Es referencia, no otro pick.
+- Ganador: Purdue Boilermakers, 56.8 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Purdue Boilermakers 56.8 %, marcador 68.5 a 77.9 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - USC Trojans: récord 13-1, racha W6, últimos 10: 9-1 (anota 79.5, recibe 63.7). Osciladores: forma +0.30, ataque -0.01, defensa -0.16, diferencia últimos 5 +12.0, subiendo, RSI10 98.
@@ -581,7 +581,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.01 puntos); posesiones en sus juegos (-2.56 puntos); tasa de triples de los dos (+0.42 puntos); choque de ritmos (+0.50 puntos).
 
 **Por qué Purdue Boilermakers gana**
-- A favor: nuestro modelo por su cuenta le da 57.0 %; la suma de ángulos va a favor (+3.8 pp).
+- A favor: nuestro modelo por su cuenta le da 56.8 %; la suma de ángulos va a favor (+3.8 pp).
 - En contra: últimos 10: 6 ganados contra 9 del rival.
 
 _Lectura preliminar: se fija el día del partido._

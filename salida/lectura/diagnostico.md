@@ -1,6 +1,6 @@
 # Diagnóstico de la corrida
 
-2026-12-29 01:13 CDMX. Se hace antes de escribir la lectura.
+2026-12-29 05:34 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - AHL: 15 partidos, último resultado 2026-12-28. Al día.
@@ -9,7 +9,7 @@
 - LIIGA: 9 partidos, último resultado 2026-12-28. Al día.
 - LMP: 12 partidos, último resultado 2026-12-28. Al día, con 4 partidos por revisar.
 - LVBP: 2 partidos, último resultado 2026-12-27. Al día.
-- NBA: 15 partidos, último resultado 2026-12-27. Al día.
+- NBA: 15 partidos, último resultado 2026-12-27. Al día, con 5 partidos por revisar.
 - NCAAFB: 6 partidos, último resultado 2026-12-28. Al día.
 - NCAAMB: 17 partidos, último resultado 2026-12-28. Al día.
 - NHL: 16 partidos, último resultado 2026-12-28. Al día.
@@ -21,6 +21,11 @@
 - LMP, Yaquis de Obregon @ Venados de Mazatlan: doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9
 - LMP, Venados de Mazatlan @ Yaquis de Obregon: doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9
 - LMP, Jaguares de Nayarit @ Naranjeros de Hermosillo: doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9
+- NBA, New Orleans Pelicans @ Detroit Pistons: falta el resultado de New Orleans Pelicans contra Toronto Raptors del 2026-12-28
+- NBA, Washington Wizards @ Toronto Raptors: falta el resultado de Toronto Raptors contra New Orleans Pelicans del 2026-12-28
+- NBA, Boston Celtics @ Chicago Bulls: falta el resultado de Boston Celtics contra Cleveland Cavaliers del 2026-12-28
+- NBA, Philadelphia 76ers @ Phoenix Suns: falta el resultado de Phoenix Suns contra Golden State Warriors del 2026-12-28
+- NBA, Houston Rockets @ Golden State Warriors: falta el resultado de Golden State Warriors contra Phoenix Suns del 2026-12-28
 
 **Mercados donde no se le cree al modelo** (la probabilidad sale de la línea de la casa)
 - Total de NBA: el modelo promete 59 % y acierta 46 % en 478 casos

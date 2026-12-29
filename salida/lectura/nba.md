@@ -125,28 +125,28 @@ _Lectura fija desde 2026-12-28 09:03: ya no cambia._
 ### Chicago Bulls @ Atlanta Hawks
 2026-12-29, 18:00 h CDMX · State Farm Arena
 
-- Pick 1: **Over 232.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Over 232.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Chicago Bulls 113.5, Atlanta Hawks 119.0 (total 232.5)
 - Ganador: Atlanta Hawks, 64.4 % (línea de la casa sin comisión)
-- Total: Over 232.5, 50.0 % (línea de la casa sin comisión)
+- Total: Over 232.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Chicago Bulls +5.5, 50.9 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Atlanta Hawks 65.9 %, marcador 111.9 a 117.7 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Atlanta Hawks 65.7 %, marcador 111.9 a 117.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Chicago Bulls: récord 13-18, racha L1, últimos 10: 5-5 (anota 115.2, recibe 113.5). Osciladores: forma +0.17, ataque -0.02, defensa -0.09, diferencia últimos 5 +6.5, subiendo, RSI10 56.
 - Atlanta Hawks: récord 18-13, racha L2, últimos 10: 5-5 (anota 109.4, recibe 111.8). Osciladores: forma -0.07, ataque -0.05, defensa -0.01, diferencia últimos 5 -3.5, estable, RSI10 41.
 - Entre ellos: Atlanta Hawks ganó 5 de 16.
 - Bajas. Chicago Bulls: Nic Claxton (Day-To-Day), Jalen Smith (Out). Atlanta Hawks: Mouhamed Gueye (Out), Aaron Wiggins (Out), Jalen Johnson (Out), Corey Kispert (Day-To-Day), CJ McCollum (Out).
-- Mercado: Atlanta Hawks pasó de 62.9 % a 64.4 % desde la apertura; total de 231.5 a 232.5; 74 % de los boletos al ganador van con Atlanta Hawks; 58 % de los boletos del total van al Over.
+- Mercado: Atlanta Hawks pasó de 62.9 % a 64.4 % desde la apertura; total de 231.5 a 232.5; 74 % de los boletos al ganador van con Atlanta Hawks; 55 % de los boletos del total van al Over.
 - Ángulos. A favor de Atlanta Hawks: conversion neta (PDO, BABIP, triples, perdidas) (1.8 pp); supera al modelo en sus ultimos 10 (1.1 pp); tras perder por 20 o mas (0.7 pp); racha en dosis (el mas caliente) (0.2 pp).
 - Ángulos. A favor de Chicago Bulls: diferencia de descanso (3.2 pp); tercer juego en 4 noches (3.1 pp); Pitagoras (record arriba de su diferencial) (0.7 pp); record en juegos cerrados (0.7 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. Del total: tercer juego en 4 noches (cuenta) (+0.45 puntos); tras paliza (cuenta) (-0.46 puntos); triples en sus juegos contra su temporada (+0.14 puntos); posesiones en sus juegos (-2.14 puntos); tasa de triples de los dos (+0.32 puntos); choque de ritmos (+0.62 puntos).
 
 **Por qué Over 232.5**
 - A favor: la línea del total pasó de 231.5 a 232.5.
-- En contra: nuestro modelo por su cuenta le da 44.9 %; sus últimos 10 juegos promedian 224.9 en total; los ángulos del total suman -1.07; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
+- En contra: nuestro modelo por su cuenta le da 44.9 %; sus últimos 10 juegos promedian 224.9 en total; los ángulos del total suman -1.07; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -162,14 +162,14 @@ _Lectura preliminar: se fija el día del partido._
 - Ganador: Charlotte Hornets, 51.3 % (línea de la casa sin comisión)
 - Total: Over 204.5, 50.6 % (línea de la casa sin comisión)
 - Hándicap: Orlando Magic +1.5, 51.4 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Orlando Magic 50.6 %, marcador 105.2 a 104.9 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Orlando Magic 50.8 %, marcador 105.2 a 104.9 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Orlando Magic: récord 17-14, racha W2, últimos 10: 6-4 (anota 111.3, recibe 104.1). Osciladores: forma +0.05, ataque +0.03, defensa -0.05, diferencia últimos 5 +7.3, estable, RSI10 72.
 - Charlotte Hornets: récord 13-18, racha W4, últimos 10: 8-2 (anota 112.3, recibe 105.7). Osciladores: forma +0.35, ataque +0.03, defensa -0.03, diferencia últimos 5 +5.7, subiendo, RSI10 80.
 - Entre ellos: Charlotte Hornets ganó 6 de 18.
 - Bajas. Orlando Magic: Jonathan Isaac (Out), Paolo Banchero (Out), Jase Richardson (Out), Franz Wagner (Out), Goga Bitadze (Out). Charlotte Hornets: Moussa Diabate (Out), Coby White (Out), Naz Reid (Day-To-Day), Kon Knueppel (Out).
-- Mercado: Charlotte Hornets pasó de 49.7 % a 51.3 % desde la apertura; total de 205.5 a 204.5; 57 % de los boletos al ganador van con Charlotte Hornets; 86 % de los boletos del total van al Over.
+- Mercado: Charlotte Hornets pasó de 49.7 % a 51.3 % desde la apertura; total de 205.5 a 204.5; 57 % de los boletos al ganador van con Charlotte Hornets; 85 % de los boletos del total van al Over.
 - Ángulos. A favor de Charlotte Hornets: record en juegos cerrados (1.9 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. A favor de Orlando Magic: regreso a casa tras gira 3+ (5.3 pp); ausencias (minutos de los que faltan) (4.0 pp); supera al modelo en sus ultimos 10 (1.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.5 pp); tras ganar por mucho (1.4 pp); Pitagoras (record arriba de su diferencial) (0.5 pp); racha en dosis (el mas caliente) (0.4 pp).
 - Ángulos. Del total: tercer juego en 4 noches (cuenta) (+0.91 puntos); tras paliza (cuenta) (-0.46 puntos); triples en sus juegos contra su temporada (+0.02 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos (+0.16 puntos).
@@ -185,13 +185,13 @@ _Lectura preliminar: se fija el día del partido._
 ### LA Clippers @ Indiana Pacers
 2026-12-29, 18:00 h CDMX · Gainbridge Fieldhouse
 
-- Pick 1: **Over 224.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Indiana Pacers -6.5**: 51.4 % de probabilidad, momio 1.85 (-117) en Draft Kings, EV -4.7 %. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
 
 **Predicciones**
-- Marcador esperado: LA Clippers 108.5, Indiana Pacers 116.0 (total 224.5)
+- Marcador esperado: LA Clippers 109.0, Indiana Pacers 115.5 (total 224.5)
 - Ganador: Indiana Pacers, 70.5 % (línea de la casa sin comisión)
 - Total: Over 224.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: LA Clippers +7.5, 50.6 % (línea de la casa sin comisión)
+- Hándicap: Indiana Pacers -6.5, 51.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Indiana Pacers 72.1 %, marcador 108.7 a 116.9 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -199,14 +199,14 @@ _Lectura preliminar: se fija el día del partido._
 - Indiana Pacers: récord 14-18, racha L1, últimos 10: 6-4 (anota 116.5, recibe 109.2). Osciladores: forma +0.30, ataque +0.02, defensa -0.07, diferencia últimos 5 +4.4, subiendo, RSI10 76.
 - Entre ellos: Indiana Pacers ganó 5 de 9.
 - Bajas. LA Clippers: Isaiah Jackson (Out), Baba Miller (Day-To-Day), Darius Garland (Day-To-Day), Bradley Beal (Out), Jordan Miller (Out). Indiana Pacers: Jarace Walker (Day-To-Day), Pascal Siakam (Day-To-Day), Tyrese Haliburton (Out), Quenton Jackson (Out), Ben Sheppard (Out).
-- Mercado: Indiana Pacers pasó de 69.7 % a 70.5 % desde la apertura; total quieto en 224.5; 91 % de los boletos al ganador van con Indiana Pacers; 65 % de los boletos del total van al Over.
+- Mercado: Indiana Pacers pasó de 69.7 % a 70.5 % desde la apertura; total quieto en 224.5; 90 % de los boletos al ganador van con Indiana Pacers; 64 % de los boletos del total van al Over.
 - Ángulos. A favor de Indiana Pacers: tras perder por 20 o mas (0.7 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. A favor de LA Clippers: regreso a casa tras gira 3+ (5.3 pp); record en juegos cerrados (2.0 pp); supera al modelo en sus ultimos 10 (1.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.7 pp); racha en dosis (el mas caliente) (0.2 pp); Pitagoras (record arriba de su diferencial) (0.2 pp); perdio cerrado su ultimo juego (0.1 pp).
 - Ángulos. Del total: tercer juego en 4 noches (cuenta) (+0.91 puntos); tras paliza (cuenta) (-0.46 puntos); triples en sus juegos contra su temporada (+0.07 puntos); posesiones en sus juegos (-0.97 puntos); tasa de triples de los dos (+0.16 puntos); choque de ritmos (+0.34 puntos).
 
-**Por qué Over 224.5**
-- A favor: nuestro modelo por su cuenta le da 53.9 %; sus últimos 10 juegos promedian 224.6 en total.
-- En contra: al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
+**Por qué Indiana Pacers -6.5**
+- A favor: nuestro modelo por su cuenta le da 54.8 %; últimos 10: 6 ganados contra 1 del rival; la línea se movió 0.9 puntos hacia este lado.
+- En contra: la suma de ángulos va en contra (-10.5 pp); al momio de hoy (1.85) el valor esperado es -4.7 %; es casi un volado: 51.4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -222,14 +222,14 @@ _Lectura preliminar: se fija el día del partido._
 - Ganador: Miami Heat, 51.8 % (línea de la casa sin comisión)
 - Total: Under 232.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Dallas Mavericks +1.5, 50.2 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Dallas Mavericks 56.3 %, marcador 116.9 a 119.8 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Dallas Mavericks 56.6 %, marcador 116.9 a 119.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Miami Heat: récord 20-12, racha L3, últimos 10: 6-4 (anota 115.6, recibe 115.8). Osciladores: forma +0.07, ataque -0.04, defensa -0.05, diferencia últimos 5 -14.3, estable, RSI10 50.
 - Dallas Mavericks: récord 19-11, racha W4, últimos 10: 7-3 (anota 118.8, recibe 110.6). Osciladores: forma +0.28, ataque +0.04, defensa -0.07, diferencia últimos 5 +10.2, subiendo, RSI10 85.
 - Entre ellos: Dallas Mavericks ganó 6 de 9.
 - Bajas. Dallas Mavericks: Tobi Lawal (Out), P.J. Washington (Out), Kyrie Irving (Out), Dereck Lively II (Out), Jett Howard (Out).
-- Mercado: Dallas Mavericks pasó de 50.9 % a 48.2 % desde la apertura; total de 230.5 a 232.5; 60 % de los boletos al ganador van con Miami Heat; 59 % de los boletos del total van al Over.
+- Mercado: Dallas Mavericks pasó de 50.9 % a 48.2 % desde la apertura; total de 230.5 a 232.5; 59 % de los boletos al ganador van con Miami Heat; 60 % de los boletos del total van al Over.
 - Ángulos. A favor de Dallas Mavericks: diferencia de descanso (3.2 pp); Pitagoras (record arriba de su diferencial) (1.9 pp); record en juegos cerrados (1.2 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. A favor de Miami Heat: conversion neta (PDO, BABIP, triples, perdidas) (2.1 pp); supera al modelo en sus ultimos 10 (1.4 pp); racha en dosis (el mas caliente) (1.3 pp); perdio su ultimo juego (1.1 pp); frio contra caliente (hacia el frio) (0.7 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.38 puntos); posesiones en sus juegos (-1.90 puntos); tasa de triples de los dos (+0.38 puntos); choque de ritmos (+0.62 puntos).
@@ -248,24 +248,24 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **San Antonio Spurs gana**: 62.2 % de probabilidad, momio 1.54 (-184) en Draft Kings, EV -4.0 %. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor.
 
 **Predicciones**
-- Marcador esperado: San Antonio Spurs 111.5, Memphis Grizzlies 107.0 (total 218.5)
+- Marcador esperado: San Antonio Spurs 111.0, Memphis Grizzlies 106.5 (total 217.5)
 - Ganador: San Antonio Spurs, 62.2 % (línea de la casa sin comisión)
-- Total: Under 218.5, 50.6 % (línea de la casa sin comisión)
+- Total: Under 217.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: Memphis Grizzlies +4.5, 50.4 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: San Antonio Spurs 63.1 %, marcador 110.8 a 105.4 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: San Antonio Spurs 63.4 %, marcador 110.8 a 105.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - San Antonio Spurs: récord 28-7, racha W5, últimos 10: 8-2 (anota 107.1, recibe 99.3). Osciladores: forma +0.12, ataque -0.07, defensa -0.07, diferencia últimos 5 +6.7, estable, RSI10 87.
 - Memphis Grizzlies: récord 22-12, racha L1, últimos 10: 6-4 (anota 113.8, recibe 108.7). Osciladores: forma +0.15, ataque +0.00, defensa -0.07, diferencia últimos 5 +11.3, estable, RSI10 64.
 - Entre ellos: Memphis Grizzlies ganó 11 de 17.
 - Bajas. San Antonio Spurs: Jordan McLaughlin (Day-To-Day), Victor Wembanyama (Day-To-Day), Maliq Brown (Day-To-Day), Jayden Quaintance (Out), De'Aaron Fox (Out). Memphis Grizzlies: Quinten Post (Out), Kris Murray (Day-To-Day), Karim Lopez (Out), Lawson Lovering (Day-To-Day), Ty Jerome (Out).
-- Mercado: Memphis Grizzlies pasó de 36.3 % a 37.8 % desde la apertura; total de 217.5 a 218.5; 91 % de los boletos al ganador van con San Antonio Spurs; 80 % de los boletos del total van al Over.
+- Mercado: Memphis Grizzlies pasó de 36.3 % a 37.8 % desde la apertura; total quieto en 217.5; 91 % de los boletos al ganador van con San Antonio Spurs; 78 % de los boletos del total van al Over.
 - Ángulos. A favor de Memphis Grizzlies: conversion neta (PDO, BABIP, triples, perdidas) (2.2 pp); Pitagoras (record arriba de su diferencial) (1.9 pp); racha en dosis (el mas caliente) (1.3 pp); record en juegos cerrados (1.1 pp); perdio su ultimo juego (1.1 pp); racha de 5+ victorias (0.7 pp); supera al modelo en sus ultimos 10 (0.1 pp).
 - Ángulos. A favor de San Antonio Spurs: tercer juego en 4 noches (3.1 pp); tras ganar por mucho (1.4 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. Del total: tercer juego en 4 noches (cuenta) (+0.45 puntos); tras paliza (cuenta) (-0.46 puntos); triples en sus juegos contra su temporada (-0.38 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.40 puntos); choque de ritmos (+0.15 puntos).
 
 **Por qué San Antonio Spurs gana**
-- A favor: nuestro modelo por su cuenta le da 63.1 %; últimos 10: 8 ganados contra 6 del rival.
+- A favor: nuestro modelo por su cuenta le da 63.4 %; últimos 10: 8 ganados contra 6 del rival.
 - En contra: la suma de ángulos va en contra (-3.8 pp); la línea se movió 1.5 puntos hacia el rival; al momio de hoy (1.54) el valor esperado es -4.0 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -275,13 +275,13 @@ _Lectura preliminar: se fija el día del partido._
 ### Milwaukee Bucks @ Oklahoma City Thunder
 2026-12-29, 19:00 h CDMX · Paycom Center
 
-- Pick 1: **Over 224.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Oklahoma City Thunder -12.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: Milwaukee Bucks 106.0, Oklahoma City Thunder 118.5 (total 224.5)
-- Ganador: Oklahoma City Thunder, 82.2 % (línea de la casa sin comisión)
+- Ganador: Oklahoma City Thunder, 82.6 % (línea de la casa sin comisión)
 - Total: Over 224.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Milwaukee Bucks +12.5, 51.1 % (línea de la casa sin comisión)
+- Hándicap: Oklahoma City Thunder -12.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Oklahoma City Thunder 88.7 %, marcador 102.0 a 119.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -289,14 +289,14 @@ _Lectura preliminar: se fija el día del partido._
 - Oklahoma City Thunder: récord 18-14, racha W3, últimos 10: 7-3 (anota 115.2, recibe 109.8). Osciladores: forma +0.12, ataque +0.01, defensa -0.01, diferencia últimos 5 +3.8, estable, RSI10 76.
 - Entre ellos: Oklahoma City Thunder ganó 4 de 10.
 - Bajas. Milwaukee Bucks: Jaime Jaquez Jr. (Out), Kyle Kuzma (Out), Myles Turner (Out). Oklahoma City Thunder: Jaylin Williams (Out), Ajay Mitchell (Out), Jalen Williams (Out), Thomas Sorber (Out), Cason Wallace (Out).
-- Mercado: Oklahoma City Thunder pasó de 82.5 % a 82.2 % desde la apertura; total quieto en 224.5; 95 % de los boletos al ganador van con Oklahoma City Thunder; 64 % de los boletos del total van al Over.
+- Mercado: Oklahoma City Thunder pasó de 82.5 % a 82.6 % desde la apertura; total quieto en 224.5; 94 % de los boletos al ganador van con Oklahoma City Thunder; 62 % de los boletos del total van al Over.
 - Ángulos. A favor de Milwaukee Bucks: regreso a casa tras gira 3+ (5.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (2.2 pp); supera al modelo en sus ultimos 10 (1.9 pp); gira del visitante (2+ seguidos de visita) (1.8 pp); racha en dosis (el mas caliente) (1.3 pp); perdio su ultimo juego (1.1 pp); tras perder por 20 o mas (0.7 pp); frio contra caliente (hacia el frio) (0.7 pp); Pitagoras (record arriba de su diferencial) (0.6 pp); racha de 5+ derrotas (0.2 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. A favor de Oklahoma City Thunder: ausencias (minutos de los que faltan) (4.9 pp); mirando adelante (1.6 pp); bajon tras ganarle a un fuerte (1.5 pp); sandwich (0.6 pp); record en juegos cerrados (0.0 pp).
 - Ángulos. Del total: tras paliza (cuenta) (-0.46 puntos); triples en sus juegos contra su temporada (-0.14 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.07 puntos); choque de ritmos (+0.33 puntos).
 
-**Por qué Over 224.5**
-- A favor: sus últimos 10 juegos promedian 225.7 en total.
-- En contra: nuestro modelo por su cuenta le da 46.1 %; los ángulos del total suman -3.37; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
+**Por qué Oklahoma City Thunder -12.5**
+- A favor: nuestro modelo por su cuenta le da 60.7 %; últimos 10: 7 ganados contra 0 del rival.
+- En contra: la suma de ángulos va en contra (-7.4 pp); al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -305,28 +305,28 @@ _Lectura preliminar: se fija el día del partido._
 ### Brooklyn Nets @ Portland Trail Blazers
 2026-12-29, 21:00 h CDMX · Moda Center
 
-- Pick 1: **Under 221.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1: **Over 221.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: Brooklyn Nets 107.5, Portland Trail Blazers 114.0 (total 221.5)
 - Ganador: Portland Trail Blazers, 68.6 % (línea de la casa sin comisión)
-- Total: Under 221.5, 50.4 % (línea de la casa sin comisión)
+- Total: Over 221.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: Portland Trail Blazers -6.5, 50.0 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Portland Trail Blazers 70.7 %, marcador 106.5 a 112.6 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Portland Trail Blazers 70.9 %, marcador 106.5 a 112.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Brooklyn Nets: récord 12-20, racha L1, últimos 10: 5-5 (anota 107.5, recibe 107.8). Osciladores: forma +0.25, ataque +0.01, defensa -0.08, diferencia últimos 5 +10.1, subiendo, RSI10 48.
 - Portland Trail Blazers: récord 17-15, racha L4, últimos 10: 2-8 (anota 104.4, recibe 112.6). Osciladores: forma -0.42, ataque -0.09, defensa +0.03, diferencia últimos 5 -7.7, bajando, RSI10 16.
 - Entre ellos: Portland Trail Blazers ganó 5 de 9.
 - Bajas. Brooklyn Nets: Nolan Traore (Out). Portland Trail Blazers: Donovan Clingan (Day-To-Day), Damian Lillard (Out), Vit Krejci (Out), Shaedon Sharpe (Out).
-- Mercado: Portland Trail Blazers pasó de 67.8 % a 68.6 % desde la apertura; total de 222.5 a 221.5; 84 % de los boletos al ganador van con Portland Trail Blazers; 65 % de los boletos del total van al Over.
+- Mercado: Portland Trail Blazers pasó de 67.8 % a 68.6 % desde la apertura; total de 222.5 a 221.5; 84 % de los boletos al ganador van con Portland Trail Blazers; 62 % de los boletos del total van al Over.
 - Ángulos. A favor de Brooklyn Nets: regreso a casa tras gira 3+ (5.3 pp); gira del visitante (2+ seguidos de visita) (1.8 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. A favor de Portland Trail Blazers: conversion neta (PDO, BABIP, triples, perdidas) (2.2 pp); record en juegos cerrados (1.9 pp); supera al modelo en sus ultimos 10 (1.9 pp); Pitagoras (record arriba de su diferencial) (0.8 pp); racha en dosis (el mas caliente) (0.7 pp).
 - Ángulos. Del total: tercer juego en 4 noches (cuenta) (+0.91 puntos); triples en sus juegos contra su temporada (-0.27 puntos); posesiones en sus juegos (+0.16 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos (+0.62 puntos).
 
-**Por qué Under 221.5**
-- A favor: nuestro modelo por su cuenta le da 53.1 %; sus últimos 10 juegos promedian 216.2 en total; la línea del total pasó de 222.5 a 221.5.
-- En contra: los ángulos del total suman +1.84; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
+**Por qué Over 221.5**
+- A favor: los ángulos del total suman +1.84.
+- En contra: nuestro modelo por su cuenta le da 46.9 %; sus últimos 10 juegos promedian 216.2 en total; la línea del total pasó de 222.5 a 221.5; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -335,28 +335,28 @@ _Lectura preliminar: se fija el día del partido._
 ### Philadelphia 76ers @ Sacramento Kings
 2026-12-29, 21:00 h CDMX · Golden 1 Center
 
-- Pick 1: **Over 227.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Over 227.5**: 51.0 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.7 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
 
 **Predicciones**
 - Marcador esperado: Philadelphia 76ers 118.0, Sacramento Kings 109.5 (total 227.5)
-- Ganador: Philadelphia 76ers, 73.8 % (línea de la casa sin comisión)
-- Total: Over 227.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Sacramento Kings +8.5, 51.0 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Philadelphia 76ers 76.6 %, marcador 115.9 a 106.6 (visita, local). Es referencia, no otro pick.
+- Ganador: Philadelphia 76ers, 74.4 % (línea de la casa sin comisión)
+- Total: Over 227.5, 51.0 % (línea de la casa sin comisión)
+- Hándicap: Philadelphia 76ers -8.5, 50.4 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: Philadelphia 76ers 76.5 %, marcador 115.9 a 106.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Philadelphia 76ers: récord 21-11, racha W2, últimos 10: 4-6 (anota 106.0, recibe 113.1). Osciladores: forma -0.23, ataque -0.03, defensa +0.02, diferencia últimos 5 +0.4, bajando, RSI10 27.
 - Sacramento Kings: récord 4-26, racha L4, últimos 10: 2-8 (anota 108.5, recibe 117.8). Osciladores: forma -0.05, ataque -0.01, defensa -0.02, diferencia últimos 5 +2.0, estable, RSI10 12.
 - Entre ellos: Sacramento Kings ganó 2 de 8.
 - Bajas. Philadelphia 76ers: Joel Embiid (Day-To-Day), LeBron James (Day-To-Day), Ariel Hukporti (Out). Sacramento Kings: Leaky Black (Out), Keegan Murray (Out), Ben Simmons (Out).
-- Mercado: la línea del ganador no se ha movido; total de 226.5 a 227.5; 97 % de los boletos al ganador van con Philadelphia 76ers; 60 % de los boletos del total van al Over.
+- Mercado: Sacramento Kings pasó de 26.2 % a 25.6 % desde la apertura; total de 226.5 a 227.5; 96 % de los boletos al ganador van con Philadelphia 76ers; 56 % de los boletos del total van al Over.
 - Ángulos. A favor de Philadelphia 76ers: gira del visitante (2+ seguidos de visita) (3.6 pp); supera al modelo en sus ultimos 10 (0.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.7 pp).
 - Ángulos. A favor de Sacramento Kings: Pitagoras (record arriba de su diferencial) (2.4 pp); racha en dosis (el mas caliente) (1.3 pp); record en juegos cerrados (1.2 pp); perdio su ultimo juego (1.1 pp).
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (+0.37 puntos); posesiones en sus juegos (-2.42 puntos); tasa de triples de los dos (-0.16 puntos); choque de ritmos (+0.37 puntos).
 
 **Por qué Over 227.5**
 - A favor: la línea del total pasó de 226.5 a 227.5.
-- En contra: nuestro modelo por su cuenta le da 40.7 %; sus últimos 10 juegos promedian 222.7 en total; los ángulos del total suman -0.85; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
+- En contra: nuestro modelo por su cuenta le da 40.7 %; sus últimos 10 juegos promedian 222.7 en total; los ángulos del total suman -0.85; al momio de hoy (1.87) el valor esperado es -4.7 %; es casi un volado: 51.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -365,13 +365,13 @@ _Lectura preliminar: se fija el día del partido._
 ### Houston Rockets @ Los Angeles Lakers
 2026-12-29, 21:30 h CDMX · crypto.com Arena
 
-- Pick 1: **Houston Rockets gana**: 56.0 % de probabilidad, momio 1.71 (-140) en Draft Kings, EV -4.0 %. Conviene desde 1.79 (-127). Monto: 1,000 MXN solo a 1.79 (-127) o mejor.
+- Pick 1: **Houston Rockets gana**: 57.1 % de probabilidad, momio 1.68 (-147) en Draft Kings, EV -4.0 %. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
 
 **Predicciones**
-- Marcador esperado: Houston Rockets 114.5, Los Angeles Lakers 112.0 (total 226.5)
-- Ganador: Houston Rockets, 56.0 % (línea de la casa sin comisión)
-- Total: Under 226.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: Houston Rockets -2.5, 50.2 % (línea de la casa sin comisión)
+- Marcador esperado: Houston Rockets 114.5, Los Angeles Lakers 111.0 (total 225.5)
+- Ganador: Houston Rockets, 57.1 % (línea de la casa sin comisión)
+- Total: Over 225.5, 51.1 % (línea de la casa sin comisión)
+- Hándicap: Los Angeles Lakers +3.5, 51.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Houston Rockets 56.2 %, marcador 110.3 a 112.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -379,14 +379,14 @@ _Lectura preliminar: se fija el día del partido._
 - Los Angeles Lakers: récord 24-8, racha W1, últimos 10: 7-3 (anota 114.6, recibe 114.0). Osciladores: forma +0.05, ataque +0.02, defensa +0.03, diferencia últimos 5 -8.9, estable, RSI10 53.
 - Entre ellos: Los Angeles Lakers ganó 12 de 20.
 - Bajas. Los Angeles Lakers: Luka Doncic (Day-To-Day), Cameron Carr (Out).
-- Mercado: Los Angeles Lakers pasó de 46.6 % a 44.0 % desde la apertura; total de 225.5 a 226.5; 50 % de los boletos al ganador van con Los Angeles Lakers; 66 % de los boletos del total van al Over.
+- Mercado: Los Angeles Lakers pasó de 46.6 % a 42.9 % desde la apertura; total quieto en 225.5; 51 % de los boletos al ganador van con Los Angeles Lakers; 63 % de los boletos del total van al Over.
 - Ángulos. A favor de Houston Rockets: Pitagoras (record arriba de su diferencial) (2.4 pp); record en juegos cerrados (1.9 pp); supera al modelo en sus ultimos 10 (1.4 pp); perdio su ultimo juego (1.1 pp); racha en dosis (el mas caliente) (0.4 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. A favor de Los Angeles Lakers: conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.1 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.17 puntos); posesiones en sus juegos (-1.86 puntos); tasa de triples de los dos (+0.04 puntos); choque de ritmos (+0.14 puntos).
 
 **Por qué Houston Rockets gana**
-- A favor: nuestro modelo por su cuenta le da 56.2 %; la suma de ángulos va a favor (+7.0 pp); la línea se movió 2.6 puntos hacia este lado.
-- En contra: últimos 10: 6 ganados contra 7 del rival; al momio de hoy (1.71) el valor esperado es -4.0 %.
+- A favor: nuestro modelo por su cuenta le da 56.2 %; la suma de ángulos va a favor (+7.0 pp); la línea se movió 3.8 puntos hacia este lado.
+- En contra: últimos 10: 6 ganados contra 7 del rival; al momio de hoy (1.68) el valor esperado es -4.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -395,12 +395,14 @@ _Lectura preliminar: se fija el día del partido._
 ### New Orleans Pelicans @ Detroit Pistons
 2026-12-30, 18:00 h CDMX · Little Caesars Arena
 
-- Pick 1: **Detroit Pistons gana**: 82.0 % de probabilidad, sin momio todavía. Conviene desde 1.22 (-455). Monto: 1,000 MXN solo a 1.22 (-455) o mejor.
+**EN REVISIÓN: no jugar todavía Detroit Pistons gana.** Falta el resultado de New Orleans Pelicans contra Toronto Raptors del 2026-12-28.
+
+- Pick 1: **Detroit Pistons gana**: 82.1 % de probabilidad, sin momio todavía. Conviene desde 1.22 (-455). Monto: 0 MXN hasta que se corrija el dato.
 
 **Predicciones**
 - Marcador esperado: New Orleans Pelicans 103.7, Detroit Pistons 117.1 (total 220.8)
-- Ganador: Detroit Pistons, 82.0 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Detroit Pistons 82.0 %, marcador 103.7 a 117.2 (visita, local). Es referencia, no otro pick.
+- Ganador: Detroit Pistons, 82.1 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Detroit Pistons 82.1 %, marcador 103.7 a 117.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - New Orleans Pelicans: récord 8-25, racha L7, últimos 10: 1-9 (anota 107.9, recibe 113.1). Osciladores: forma -0.23, ataque -0.07, defensa -0.06, diferencia últimos 5 -3.4, bajando, RSI10 16.
@@ -412,7 +414,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (-0.98 puntos); triples en sus juegos contra su temporada (-0.07 puntos); posesiones en sus juegos (-2.83 puntos); tasa de triples de los dos (-0.06 puntos); choque de ritmos (+0.01 puntos).
 
 **Por qué Detroit Pistons gana**
-- A favor: nuestro modelo por su cuenta le da 82.0 %; últimos 10: 5 ganados contra 1 del rival.
+- A favor: nuestro modelo por su cuenta le da 82.1 %; últimos 10: 5 ganados contra 1 del rival.
 - En contra: la suma de ángulos va en contra (-12.0 pp).
 
 _Lectura preliminar: se fija el día del partido._
@@ -422,12 +424,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Washington Wizards @ Toronto Raptors
 2026-12-30, 18:30 h CDMX · Scotiabank Arena
 
-- Pick 1: **Toronto Raptors gana**: 61.0 % de probabilidad, sin momio todavía. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
+**EN REVISIÓN: no jugar todavía Toronto Raptors gana.** Falta el resultado de Toronto Raptors contra New Orleans Pelicans del 2026-12-28.
+
+- Pick 1: **Toronto Raptors gana**: 61.3 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 0 MXN hasta que se corrija el dato.
 
 **Predicciones**
 - Marcador esperado: Washington Wizards 108.2, Toronto Raptors 114.9 (total 223.0)
-- Ganador: Toronto Raptors, 61.0 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Toronto Raptors 61.0 %, marcador 108.1 a 114.8 (visita, local). Es referencia, no otro pick.
+- Ganador: Toronto Raptors, 61.3 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Toronto Raptors 61.3 %, marcador 108.1 a 114.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Washington Wizards: récord 12-21, racha L1, últimos 10: 4-6 (anota 107.1, recibe 112.7). Osciladores: forma +0.17, ataque -0.04, defensa -0.07, diferencia últimos 5 +5.7, subiendo, RSI10 21.
@@ -439,7 +443,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (-0.98 puntos); triples en sus juegos contra su temporada (+0.20 puntos); posesiones en sus juegos (-1.01 puntos); tasa de triples de los dos (+0.01 puntos); choque de ritmos (+0.33 puntos).
 
 **Por qué Toronto Raptors gana**
-- A favor: nuestro modelo por su cuenta le da 61.0 %; la suma de ángulos va a favor (+1.9 pp).
+- A favor: nuestro modelo por su cuenta le da 61.3 %; la suma de ángulos va a favor (+1.9 pp).
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -449,12 +453,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Boston Celtics @ Chicago Bulls
 2026-12-30, 19:00 h CDMX · United Center
 
-- Pick 1: **Boston Celtics gana**: 82.7 % de probabilidad, sin momio todavía. Conviene desde 1.21 (-476). Monto: 1,000 MXN solo a 1.21 (-476) o mejor.
+**EN REVISIÓN: no jugar todavía Boston Celtics gana.** Falta el resultado de Boston Celtics contra Cleveland Cavaliers del 2026-12-28.
+
+- Pick 1: **Boston Celtics gana**: 82.8 % de probabilidad, sin momio todavía. Conviene desde 1.21 (-476). Monto: 0 MXN hasta que se corrija el dato.
 
 **Predicciones**
 - Marcador esperado: Boston Celtics 118.9, Chicago Bulls 108.7 (total 227.6)
-- Ganador: Boston Celtics, 82.7 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Boston Celtics 82.7 %, marcador 118.9 a 108.7 (visita, local). Es referencia, no otro pick.
+- Ganador: Boston Celtics, 82.8 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Boston Celtics 82.8 %, marcador 118.9 a 108.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Boston Celtics: récord 24-8, racha W12, últimos 10: 10-0 (anota 119.0, recibe 103.9). Osciladores: forma +0.35, ataque +0.06, defensa -0.01, diferencia últimos 5 +5.4, subiendo, RSI10 100.
@@ -466,7 +472,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (-0.98 puntos); tras paliza (cuenta) (-0.46 puntos); triples en sus juegos contra su temporada (+0.31 puntos); posesiones en sus juegos (+2.82 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos (+0.30 puntos).
 
 **Por qué Boston Celtics gana**
-- A favor: nuestro modelo por su cuenta le da 82.7 %; últimos 10: 10 ganados contra 5 del rival; la suma de ángulos va a favor (+4.8 pp).
+- A favor: nuestro modelo por su cuenta le da 82.8 %; últimos 10: 10 ganados contra 5 del rival; la suma de ángulos va a favor (+4.8 pp).
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -476,12 +482,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Philadelphia 76ers @ Phoenix Suns
 2026-12-30, 20:00 h CDMX · Mortgage Matchup Center
 
-- Pick 1: **Phoenix Suns gana**: 57.0 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
+**EN REVISIÓN: no jugar todavía Phoenix Suns gana.** Falta el resultado de Phoenix Suns contra Golden State Warriors del 2026-12-28.
+
+- Pick 1: **Phoenix Suns gana**: 56.6 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 0 MXN hasta que se corrija el dato.
 
 **Predicciones**
 - Marcador esperado: Philadelphia 76ers 109.0, Phoenix Suns 109.5 (total 218.6)
-- Ganador: Phoenix Suns, 57.0 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Phoenix Suns 57.0 %, marcador 109.1 a 109.6 (visita, local). Es referencia, no otro pick.
+- Ganador: Phoenix Suns, 56.6 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Phoenix Suns 56.6 %, marcador 109.1 a 109.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Philadelphia 76ers: récord 21-11, racha W2, últimos 10: 4-6 (anota 106.0, recibe 113.1). Osciladores: forma -0.23, ataque -0.03, defensa +0.02, diferencia últimos 5 +0.4, bajando, RSI10 27.
@@ -493,7 +501,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (-0.98 puntos); gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (+0.34 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (-0.29 puntos).
 
 **Por qué Phoenix Suns gana**
-- A favor: nuestro modelo por su cuenta le da 57.0 %; últimos 10: 5 ganados contra 4 del rival; la suma de ángulos va a favor (+4.9 pp).
+- A favor: nuestro modelo por su cuenta le da 56.6 %; últimos 10: 5 ganados contra 4 del rival; la suma de ángulos va a favor (+4.9 pp).
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -503,12 +511,12 @@ _Lectura preliminar: se fija el día del partido._
 ### New York Knicks @ Utah Jazz
 2026-12-30, 20:00 h CDMX · Delta Center
 
-- Pick 1: **New York Knicks gana**: 67.8 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
+- Pick 1: **New York Knicks gana**: 67.7 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
 
 **Predicciones**
 - Marcador esperado: New York Knicks 114.9, Utah Jazz 107.3 (total 222.2)
-- Ganador: New York Knicks, 67.8 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: New York Knicks 67.8 %, marcador 114.9 a 107.3 (visita, local). Es referencia, no otro pick.
+- Ganador: New York Knicks, 67.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: New York Knicks 67.7 %, marcador 114.9 a 107.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - New York Knicks: récord 16-16, racha W1, últimos 10: 4-6 (anota 107.6, recibe 108.3). Osciladores: forma -0.28, ataque -0.04, defensa +0.04, diferencia últimos 5 -9.7, bajando, RSI10 44.
@@ -520,7 +528,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: altitud (Denver, Utah) (+2.53 puntos); descanso largo de los dos (3+ dias) (-0.98 puntos); triples en sus juegos contra su temporada (+0.26 puntos); posesiones en sus juegos (-2.44 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos (+0.47 puntos).
 
 **Por qué New York Knicks gana**
-- A favor: nuestro modelo por su cuenta le da 67.8 %; la suma de ángulos va a favor (+4.3 pp).
+- A favor: nuestro modelo por su cuenta le da 67.7 %; la suma de ángulos va a favor (+4.3 pp).
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -530,12 +538,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Houston Rockets @ Golden State Warriors
 2026-12-30, 21:00 h CDMX · Chase Center
 
-- Pick 1: **Houston Rockets gana**: 69.6 % de probabilidad, sin momio todavía. Conviene desde 1.44 (-227). Monto: 1,000 MXN solo a 1.44 (-227) o mejor.
+**EN REVISIÓN: no jugar todavía Houston Rockets gana.** Falta el resultado de Golden State Warriors contra Phoenix Suns del 2026-12-28.
+
+- Pick 1: **Houston Rockets gana**: 69.3 % de probabilidad, sin momio todavía. Conviene desde 1.45 (-222). Monto: 0 MXN hasta que se corrija el dato.
 
 **Predicciones**
 - Marcador esperado: Houston Rockets 116.4, Golden State Warriors 107.4 (total 223.8)
-- Ganador: Houston Rockets, 69.6 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Houston Rockets 69.6 %, marcador 116.4 a 107.4 (visita, local). Es referencia, no otro pick.
+- Ganador: Houston Rockets, 69.3 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Houston Rockets 69.3 %, marcador 116.4 a 107.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Houston Rockets: récord 22-9, racha L1, últimos 10: 6-4 (anota 116.6, recibe 110.4). Osciladores: forma -0.10, ataque +0.00, defensa +0.02, diferencia últimos 5 +1.5, estable, RSI10 74.
@@ -547,7 +557,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (-0.98 puntos); triples en sus juegos contra su temporada (-0.02 puntos); posesiones en sus juegos (-1.20 puntos); tasa de triples de los dos (+0.31 puntos).
 
 **Por qué Houston Rockets gana**
-- A favor: nuestro modelo por su cuenta le da 69.6 %; últimos 10: 6 ganados contra 4 del rival; la suma de ángulos va a favor (+13.7 pp).
+- A favor: nuestro modelo por su cuenta le da 69.3 %; últimos 10: 6 ganados contra 4 del rival; la suma de ángulos va a favor (+13.7 pp).
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._

@@ -266,7 +266,7 @@ _Lectura fija desde 2026-12-28 09:03: ya no cambia._
 - Montreal Canadiens: récord 20-20, racha W2, últimos 10: 5-5 (anota 3.2, recibe 2.9). Osciladores: forma +0.03, ataque +0.10, defensa -0.08, diferencia últimos 5 +0.5, estable, RSI10 60.
 - Entre ellos: Montreal Canadiens ganó 12 de 23.
 - Bajas. Columbus Blue Jackets: Adam Fantilli (Day-To-Day), Dmitri Voronkov (Out). Montreal Canadiens: Dylan Larkin (Injured Reserve), Juraj Slafkovsky (Out), Ivan Demidov (Out), Kaiden Guhle (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 5.5; 89 % de los boletos al ganador van con Montreal Canadiens.
+- Mercado: la línea del ganador no se ha movido; total quieto en 5.5; 89 % de los boletos al ganador van con Montreal Canadiens; 82 % de los boletos del total van al Over.
 - Ángulos. A favor de Columbus Blue Jackets: record en juegos cerrados (1.2 pp); racha en dosis (el mas caliente) (0.8 pp); perdio su ultimo juego (0.8 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); supera al modelo en sus ultimos 10 (0.2 pp); perdio cerrado su ultimo juego (0.2 pp); partido anterior fisico (castigos) (0.0 pp); dominio de tiros o yardas (0.0 pp).
 - Ángulos. A favor de Montreal Canadiens: tras perder en prorroga/SO (1.1 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.17 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.12 goles).
@@ -304,7 +304,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ottawa Senators: récord 23-16, racha L1, últimos 10: 5-5 (anota 2.8, recibe 2.3). Osciladores: forma -0.07, ataque -0.12, defensa -0.16, diferencia últimos 5 -1.2, estable, RSI10 59.
 - Entre ellos: Ottawa Senators ganó 7 de 14.
 - Bajas. Dallas Stars: Casey DeSmith (Out), Jason Robertson (Injured Reserve), Tyler Seguin (Injured Reserve), Mikko Rantanen (Injured Reserve), Radek Faksa (Injured Reserve). Ottawa Senators: William Eklund (Injured Reserve), Warren Foegele (Injured Reserve).
-- Mercado: Ottawa Senators pasó de 56.4 % a 57.2 % desde la apertura; total quieto en 5.5; 82 % de los boletos al ganador van con Ottawa Senators.
+- Mercado: Ottawa Senators pasó de 56.4 % a 57.2 % desde la apertura; total quieto en 5.5; 82 % de los boletos al ganador van con Ottawa Senators; 69 % de los boletos del total van al Over.
 - Ángulos. A favor de Dallas Stars: dominio de tiros o yardas (3.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.7 pp); tras prorroga o shootout (0.3 pp); gira del visitante (2+ seguidos de visita) (0.3 pp); partido anterior fisico (castigos) (0.2 pp); Pitagoras (record arriba de su diferencial) (0.1 pp); record en juegos cerrados (0.0 pp).
 - Ángulos. A favor de Ottawa Senators: carga de 7 dias (1.3 pp); tras perder en prorroga/SO (1.1 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); supera al modelo en sus ultimos 10 (0.2 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.09 goles); castigos del anterior (suma/10) (-0.04 goles); conversion de tiros en sus juegos (-0.06 goles); volumen de tiros en sus juegos (-0.18 goles).
@@ -342,7 +342,7 @@ _Lectura preliminar: se fija el día del partido._
 - Tampa Bay Lightning: récord 20-19, racha L4, últimos 10: 3-7 (anota 2.5, recibe 3.5). Osciladores: forma -0.25, ataque -0.14, defensa +0.25, diferencia últimos 5 -1.5, bajando, RSI10 33.
 - Entre ellos: Tampa Bay Lightning ganó 16 de 23.
 - Bajas. Nashville Predators: Ross Colton (Out). Tampa Bay Lightning: Charle-Edouard D'Astous (Out), Jake Guentzel (Out), Sam O'Reilly (Out), Brandon Hagel (Out), Yanni Gourde (Out).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 79 % de los boletos al ganador van con Tampa Bay Lightning.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 78 % de los boletos al ganador van con Tampa Bay Lightning; 68 % de los boletos del total van al Over.
 - Ángulos. A favor de Nashville Predators: dominio de tiros o yardas (2.5 pp); gira del visitante (2+ seguidos de visita) (0.3 pp); perdio cerrado su ultimo juego (0.2 pp).
 - Ángulos. A favor de Tampa Bay Lightning: supera al modelo en sus ultimos 10 (1.5 pp); tras perder por 4 o mas (1.0 pp); record en juegos cerrados (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); Pitagoras (record arriba de su diferencial) (0.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: segunda noche (cuenta) (-0.03 goles); carga de 7 dias (suma) (-0.17 goles); volumen de tiros en sus juegos (+0.02 goles).
@@ -380,7 +380,7 @@ _Lectura preliminar: se fija el día del partido._
 - New York Rangers: récord 20-19, racha W2, últimos 10: 5-5 (anota 2.5, recibe 3.9). Osciladores: forma -0.03, ataque -0.19, defensa +0.47, diferencia últimos 5 -0.8, estable, RSI10 23.
 - Entre ellos: New York Rangers ganó 16 de 23.
 - Bajas. Detroit Red Wings: Michael Brandsegg-Nygard (Day-To-Day), Viktor Arvidsson (Out), Sam Montembeault (Injured Reserve), Mason Appleton (Injured Reserve). New York Rangers: Eeli Tolvanen (Injured Reserve), Alberts Smits (Injured Reserve), Aidan Thompson (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total de 6.5 a 5.5; 88 % de los boletos al ganador van con New York Rangers.
+- Mercado: la línea del ganador no se ha movido; total de 6.5 a 5.5; 88 % de los boletos al ganador van con New York Rangers; 83 % de los boletos del total van al Over.
 - Ángulos. A favor de Detroit Red Wings: dominio de tiros o yardas (5.0 pp); ultimo juego de gira del visitante (1.1 pp); gira del visitante (2+ seguidos de visita) (0.6 pp); supera al modelo en sus ultimos 10 (0.2 pp); racha en dosis (el mas caliente) (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. A favor de New York Rangers: visita en segunda noche, local descansado (1.9 pp); tercer juego en 4 noches (1.9 pp); un dia de diferencia de descanso (1.7 pp); record en juegos cerrados (1.4 pp); carga de 7 dias (1.3 pp); tras ganar por mucho (1.3 pp); Pitagoras (record arriba de su diferencial) (0.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp).
 - Ángulos. Del total: segunda noche (cuenta) (-0.02 goles); carga de 7 dias (suma) (-0.14 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.17 goles).
@@ -400,12 +400,12 @@ _Lectura preliminar: se fija el día del partido._
 ### Carolina Hurricanes @ Pittsburgh Penguins
 2026-12-29, 18:00 h CDMX · PPG Paints Arena
 
-- Pick 1: **Under 6.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Under 6.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
-- Marcador esperado: Carolina Hurricanes 3.7, Pittsburgh Penguins 2.9 (total 6.6)
+- Marcador esperado: Carolina Hurricanes 3.8, Pittsburgh Penguins 2.9 (total 6.6)
 - Ganador: Carolina Hurricanes, 65.8 % (línea de la casa sin comisión)
-- Total: Under 6.5, 51.1 % (línea de la casa sin comisión)
+- Total: Under 6.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: Pittsburgh Penguins +1.5, 55.1 % (línea de la casa sin comisión)
 - Goles por equipo: Pittsburgh Penguins: Under 3.5, 62.8 % (nuestro modelo)
 - Goles por equipo: Carolina Hurricanes: Over 3.5, 50.4 % (nuestro modelo)
@@ -417,14 +417,14 @@ _Lectura preliminar: se fija el día del partido._
 - Pittsburgh Penguins: récord 15-23, racha L2, últimos 10: 5-5 (anota 3.2, recibe 3.6). Osciladores: forma +0.12, ataque +0.04, defensa +0.04, diferencia últimos 5 -0.1, estable, RSI10 41.
 - Entre ellos: Pittsburgh Penguins ganó 6 de 24.
 - Bajas. Pittsburgh Penguins: Samuel Girard (Injured Reserve), Rickard Rakell (Injured Reserve), Blake Lizotte (Injured Reserve), Owen Pickering (Out), Egor Chinakhov (Injured Reserve).
-- Mercado: Pittsburgh Penguins pasó de 36.3 % a 34.2 % desde la apertura; total quieto en 6.5; 95 % de los boletos al ganador van con Carolina Hurricanes.
+- Mercado: Pittsburgh Penguins pasó de 36.3 % a 34.2 % desde la apertura; total quieto en 6.5; 95 % de los boletos al ganador van con Carolina Hurricanes; 78 % de los boletos del total van al Over.
 - Ángulos. A favor de Carolina Hurricanes: dominio de tiros o yardas (5.0 pp); record en juegos cerrados (0.5 pp); Pitagoras (record arriba de su diferencial) (0.1 pp).
 - Ángulos. A favor de Pittsburgh Penguins: visita en segunda noche, local descansado (1.9 pp); tercer juego en 4 noches (1.9 pp); tras ganar por mucho (1.3 pp); supera al modelo en sus ultimos 10 (1.1 pp); tras perder por 4 o mas (1.0 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.9 pp); racha en dosis (el mas caliente) (0.8 pp); perdio su ultimo juego (0.8 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: segunda noche (cuenta) (-0.02 goles); carga de 7 dias (suma) (-0.12 goles); conversion de tiros en sus juegos (-0.08 goles); volumen de tiros en sus juegos (-0.05 goles).
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 55.0 %; los ángulos del total suman -0.26.
-- En contra: sus últimos 10 juegos promedian 6.6 en total; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
+- En contra: sus últimos 10 juegos promedian 6.6 en total; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -451,7 +451,7 @@ _Lectura preliminar: se fija el día del partido._
 - Chicago Blackhawks: récord 14-23, racha W1, últimos 10: 3-7 (anota 2.1, recibe 3.9). Osciladores: forma -0.05, ataque -0.19, defensa +0.02, diferencia últimos 5 +0.1, estable, RSI10 22.
 - Entre ellos: Chicago Blackhawks ganó 8 de 27.
 - Bajas. Vegas Golden Knights: Rasmus Andersson (Out), Victor Olofsson (Out), Brett Howden (Injured Reserve). Chicago Blackhawks: Patrick Kane (Day-To-Day), Teuvo Teravainen (Day-To-Day), Bowen Byram (Injured Reserve), Connor Bedard (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 93 % de los boletos al ganador van con Vegas Golden Knights.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 94 % de los boletos al ganador van con Vegas Golden Knights; 80 % de los boletos del total van al Over.
 - Ángulos. A favor de Chicago Blackhawks: carga de 7 dias (2.6 pp); visita en segunda noche, local descansado (1.9 pp); tercer juego en 4 noches (1.9 pp); un dia de diferencia de descanso (1.7 pp); record en juegos cerrados (1.3 pp); tras perder en prorroga/SO (1.1 pp); Pitagoras (record arriba de su diferencial) (0.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.6 pp); partido anterior fisico (castigos) (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. A favor de Vegas Golden Knights: dominio de tiros o yardas (4.1 pp); supera al modelo en sus ultimos 10 (1.1 pp); ultimo juego de gira del visitante (1.1 pp); gira del visitante (2+ seguidos de visita) (0.8 pp); racha en dosis (el mas caliente) (0.8 pp); perdio su ultimo juego (0.8 pp); tras prorroga o shootout (0.3 pp); perdio cerrado su ultimo juego (0.2 pp).
 - Ángulos. Del total: segunda noche (cuenta) (-0.02 goles); carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.02 goles); conversion de tiros en sus juegos (-0.07 goles); volumen de tiros en sus juegos (-0.18 goles).
@@ -477,7 +477,7 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: San Jose Sharks 3.2, Calgary Flames 3.4 (total 6.7)
 - Ganador: Calgary Flames, 53.2 % (línea de la casa sin comisión)
 - Total: Over 6.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: San Jose Sharks +1.5, 70.5 % (línea de la casa sin comisión)
+- Hándicap: San Jose Sharks +1.5, 69.6 % (línea de la casa sin comisión)
 - Goles por equipo: Calgary Flames: Under 3.5, 57.1 % (nuestro modelo)
 - Goles por equipo: San Jose Sharks: Under 3.5, 60.5 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Calgary Flames 51.2 %, marcador 3.1 a 3.2 (visita, local). Es referencia, no otro pick.
@@ -488,7 +488,7 @@ _Lectura preliminar: se fija el día del partido._
 - Calgary Flames: récord 15-24, racha W1, últimos 10: 3-7 (anota 2.3, recibe 4.3). Osciladores: forma -0.10, ataque -0.12, defensa +0.27, diferencia últimos 5 -0.4, estable, RSI10 12.
 - Entre ellos: Calgary Flames ganó 19 de 28.
 - Bajas. San Jose Sharks: Zack Ostapchuk (Injured Reserve), Michael Misa (Out), Yaroslav Askarov (Injured Reserve). Calgary Flames: Zayne Parekh (Day-To-Day), Kevin Bahl (Injured Reserve).
-- Mercado: Calgary Flames pasó de 52.2 % a 53.2 % desde la apertura; total quieto en 6.5; 54 % de los boletos al ganador van con Calgary Flames.
+- Mercado: Calgary Flames pasó de 52.2 % a 53.2 % desde la apertura; total quieto en 6.5; 53 % de los boletos al ganador van con Calgary Flames; 74 % de los boletos del total van al Over.
 - Ángulos. A favor de Calgary Flames: supera al modelo en sus ultimos 10 (2.0 pp); visita en segunda noche, local descansado (1.9 pp); tercer juego en 4 noches (1.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.4 pp); carga de 7 dias (1.3 pp); tras ganar por mucho (1.3 pp); racha en dosis (el mas caliente) (0.8 pp).
 - Ángulos. A favor de San Jose Sharks: record en juegos cerrados (1.0 pp); dominio de tiros o yardas (0.7 pp); racha de derrotas cortada (0.4 pp); gira del visitante (2+ seguidos de visita) (0.3 pp); Pitagoras (record arriba de su diferencial) (0.2 pp); racha de 5+ victorias (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: segunda noche (cuenta) (-0.02 goles); carga de 7 dias (suma) (-0.14 goles); conversion de tiros en sus juegos (-0.06 goles); volumen de tiros en sus juegos (+0.06 goles).
@@ -521,7 +521,7 @@ _Lectura preliminar: se fija el día del partido._
 - Colorado Avalanche: récord 22-15, racha L1, últimos 10: 5-5 (anota 3.0, recibe 2.9). Osciladores: forma -0.12, ataque -0.23, defensa +0.02, diferencia últimos 5 -0.8, estable, RSI10 53.
 - Entre ellos: Colorado Avalanche ganó 28 de 47.
 - Bajas. St. Louis Blues: Dillon Dube (Injured Reserve). Colorado Avalanche: Logan O'Connor (Out), Josh Manson (Injured Reserve), Mackenzie Blackwood (Out), Trent Miner (Out).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 92 % de los boletos al ganador van con Colorado Avalanche.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 92 % de los boletos al ganador van con Colorado Avalanche; 84 % de los boletos del total van al Over.
 - Ángulos. A favor de Colorado Avalanche: dominio de tiros o yardas (5.0 pp); carga de 7 dias (1.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.9 pp); supera al modelo en sus ultimos 10 (0.6 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); altitud (Colorado, Utah) (0.4 pp); perdio cerrado su ultimo juego (0.2 pp); partido anterior fisico (castigos) (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. A favor de St. Louis Blues: record en juegos cerrados (0.8 pp); Pitagoras (record arriba de su diferencial) (0.5 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.09 goles); castigos del anterior (suma/10) (-0.01 goles); altitud (Colorado, Utah) (+0.19 goles); conversion de tiros en sus juegos (-0.03 goles); volumen de tiros en sus juegos (+0.07 goles).
@@ -554,7 +554,7 @@ _Lectura preliminar: se fija el día del partido._
 - Utah Mammoth: récord 20-20, racha L3, últimos 10: 4-6 (anota 2.1, recibe 2.9). Osciladores: forma -0.07, ataque -0.36, defensa -0.19, diferencia últimos 5 -1.7, estable, RSI10 36.
 - Entre ellos: Utah Mammoth ganó 1 de 5.
 - Bajas. New Jersey Devils: Cody Glass (Day-To-Day), Brett Pesce (Injured Reserve), Johnathan Kovacevic (Injured Reserve). Utah Mammoth: Michael Carcone (Injured Reserve), Maveric Lamoureux (Injured Reserve).
-- Mercado: Utah Mammoth pasó de 49.6 % a 48.9 % desde la apertura; total quieto en 6.5; 72 % de los boletos al ganador van con New Jersey Devils.
+- Mercado: Utah Mammoth pasó de 49.6 % a 48.9 % desde la apertura; total quieto en 6.5; 74 % de los boletos al ganador van con New Jersey Devils.
 - Ángulos. A favor de New Jersey Devils: dominio de tiros o yardas (2.7 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); partido anterior fisico (castigos) (0.3 pp); racha en dosis (el mas caliente) (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. A favor de Utah Mammoth: carga de 7 dias (2.6 pp); tercer juego en 4 noches (1.9 pp); un dia de diferencia de descanso (1.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.1 pp); tras perder por 4 o mas (1.0 pp); regreso a casa tras gira de 3+ (0.5 pp); altitud (Colorado, Utah) (0.4 pp); Pitagoras (record arriba de su diferencial) (0.1 pp); supera al modelo en sus ultimos 10 (0.0 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.05 goles); altitud (Colorado, Utah) (+0.19 goles); los dos frios (+0.21 goles); conversion de tiros en sus juegos (+0.01 goles); volumen de tiros en sus juegos (-0.18 goles).
@@ -587,7 +587,7 @@ _Lectura preliminar: se fija el día del partido._
 - Seattle Kraken: récord 15-21, racha L4, últimos 10: 2-8 (anota 3.9, recibe 4.5). Osciladores: forma -0.20, ataque +0.36, defensa +0.26, diferencia últimos 5 +0.7, bajando, RSI10 36.
 - Entre ellos: Seattle Kraken ganó 7 de 11.
 - Bajas. Philadelphia Flyers: Owen Tippett (Injured Reserve). Seattle Kraken: Ryker Evans (Injured Reserve), Mackie Samoskevich (Injured Reserve), Berkly Catton (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 82 % de los boletos al ganador van con Philadelphia Flyers.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 76 % de los boletos al ganador van con Philadelphia Flyers; 66 % de los boletos del total van al Under.
 - Ángulos. A favor de Philadelphia Flyers: dominio de tiros o yardas (5.0 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); gira del visitante (2+ seguidos de visita) (0.3 pp); revancha (perdio el ultimo cruce) (0.1 pp); regreso de pausa de 7+ dias (0.0 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.0 pp).
 - Ángulos. A favor de Seattle Kraken: supera al modelo en sus ultimos 10 (1.4 pp); record en juegos cerrados (1.1 pp); racha en dosis (el mas caliente) (0.4 pp); Pitagoras (record arriba de su diferencial) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.06 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.06 goles).
@@ -620,7 +620,7 @@ _Lectura preliminar: se fija el día del partido._
 - Anaheim Ducks: récord 19-21, racha W2, últimos 10: 6-4 (anota 3.0, recibe 3.0). Osciladores: forma +0.15, ataque -0.17, defensa -0.19, diferencia últimos 5 +0.8, estable, RSI10 50.
 - Entre ellos: Anaheim Ducks ganó 3 de 15.
 - Bajas. Toronto Maple Leafs: Marshall Rifai (Injured Reserve), Elvis Merzlikins (Injured Reserve), William Villeneuve (Injured Reserve). Anaheim Ducks: Troy Terry (Injured Reserve), Ville Husso (Day-To-Day), Jeff Malott (Injured Reserve), Tim Washe (Injured Reserve).
-- Mercado: Anaheim Ducks pasó de 53.2 % a 51.7 % desde la apertura; total quieto en 6.5; 83 % de los boletos al ganador van con Anaheim Ducks.
+- Mercado: Anaheim Ducks pasó de 53.2 % a 51.7 % desde la apertura; total quieto en 6.5; 80 % de los boletos al ganador van con Anaheim Ducks; 85 % de los boletos del total van al Over.
 - Ángulos. A favor de Anaheim Ducks: dominio de tiros o yardas (4.3 pp); bajon tras ganarle a un fuerte (1.8 pp); racha de 5+ derrotas (1.6 pp); record en juegos cerrados (1.4 pp); tras perder en prorroga/SO (1.1 pp); Pitagoras (record arriba de su diferencial) (0.6 pp); partido anterior fisico (castigos) (0.2 pp).
 - Ángulos. A favor de Toronto Maple Leafs: supera al modelo en sus ultimos 10 (2.0 pp); un dia de diferencia de descanso (1.7 pp); racha en dosis (el mas caliente) (1.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); perdio su ultimo juego (0.8 pp); gira del visitante (2+ seguidos de visita) (0.6 pp); tras prorroga o shootout (0.3 pp); perdio cerrado su ultimo juego (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.01 goles); conversion de tiros en sus juegos (+0.04 goles); volumen de tiros en sus juegos (-0.09 goles).

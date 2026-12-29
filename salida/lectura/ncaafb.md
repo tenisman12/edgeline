@@ -69,13 +69,13 @@ _Lectura fija desde 2026-12-28 09:03: ya no cambia._
 - Ganador: South Carolina Gamecocks, 83.6 % (línea de la casa sin comisión)
 - Total: Under 47.5, 51.7 % (línea de la casa sin comisión)
 - Hándicap: South Carolina Gamecocks -14, 50.0 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: South Carolina Gamecocks 80.4 %, marcador 21.4 a 26.6 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: South Carolina Gamecocks 80.2 %, marcador 21.4 a 26.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - East Carolina Pirates: récord 7-5, racha L1, últimos 10: 7-3 (anota 22.1, recibe 19.9). Osciladores: forma +0.11, ataque -0.26, defensa -0.14, diferencia últimos 5 -6.2, estable, RSI10 60.
 - South Carolina Gamecocks: récord 6-6, racha L3, últimos 10: 4-6 (anota 23.9, recibe 29.1). Osciladores: forma -0.07, ataque -0.12, defensa +0.54, diferencia últimos 5 -9.5, estable, RSI10 32.
-- Clima: 9 °C, viento 20 km/h, lluvia 63 %.
-- Mercado: South Carolina Gamecocks pasó de 81.2 % a 82.2 % desde la apertura; total de 45.5 a 47.5; 98 % de los boletos al ganador van con South Carolina Gamecocks; 60 % de los boletos del total van al Over.
+- Clima: 9 °C, viento 24 km/h, lluvia 57 %.
+- Mercado: South Carolina Gamecocks pasó de 81.2 % a 82.2 % desde la apertura; total de 45.5 a 47.5; 98 % de los boletos al ganador van con South Carolina Gamecocks; 59 % de los boletos del total van al Over.
 - Ángulos. A favor de East Carolina Pirates: persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp); racha en dosis (el mas caliente) (1.4 pp).
 - Ángulos. A favor de South Carolina Gamecocks: tras perder por 20 o mas (4.9 pp); supera al modelo en sus ultimos 10 (0.2 pp).
 
@@ -90,25 +90,32 @@ _Lectura preliminar: se fija el día del partido._
 ### Oklahoma State Cowboys @ Clemson Tigers
 2026-12-29, 16:30 h CDMX · Camping World Stadium
 
+**EN REVISIÓN: no jugar todavía Over 49.5.** Total de NCAAFB: el modelo promete 59 % y acierta 49 % en 596 casos.
+
 - Pick 1: **Clemson Tigers gana**: 58.7 % de probabilidad, momio 1.65 (-155) en Draft Kings, EV -3.5 %. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
+- Pick 2: **Over 49.5**: 59.2 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 0 MXN hasta que se corrija el dato.
 
 **Predicciones**
-- Marcador esperado: Oklahoma State Cowboys 23.8, Clemson Tigers 26.8 (total 50.5)
+- Marcador esperado: Oklahoma State Cowboys 25.3, Clemson Tigers 28.3 (total 53.5)
 - Ganador: Clemson Tigers, 58.7 % (línea de la casa sin comisión)
-- Total: Over 50.5, 50.4 % (línea de la casa sin comisión)
+- Total: Over 49.5, 59.2 % (nuestro modelo)
 - Hándicap: Clemson Tigers -3, 50.0 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Oklahoma State Cowboys 56.6 %, marcador 22.3 a 31.2 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Oklahoma State Cowboys 57.0 %, marcador 22.3 a 31.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Oklahoma State Cowboys: récord 8-4, racha W2, últimos 10: 7-3 (anota 45.2, recibe 31.6). Osciladores: forma +0.58, ataque +1.74, defensa -0.11, diferencia últimos 5 +7.3, subiendo, RSI10 85.
 - Clemson Tigers: récord 8-4, racha W2, últimos 10: 7-3 (anota 21.9, recibe 17.5). Osciladores: forma +0.17, ataque -0.16, defensa -0.24, diferencia últimos 5 -1.7, estable, RSI10 66.
-- Clima: 14 °C, viento 11 km/h, lluvia 0 %.
-- Mercado: Clemson Tigers pasó de 43.6 % a 58.3 % desde la apertura; total de 52.5 a 50.5; 79 % de los boletos al ganador van con Clemson Tigers; 52 % de los boletos del total van al Over.
+- Clima: 13 °C, viento 10 km/h, lluvia 0 %.
+- Mercado: Clemson Tigers pasó de 43.6 % a 58.3 % desde la apertura; total de 52.5 a 49.5; 79 % de los boletos al ganador van con Clemson Tigers; 52 % de los boletos del total van al Over.
 - Ángulos. A favor de Clemson Tigers: supera al modelo en sus ultimos 10 (0.1 pp).
 
 **Por qué Clemson Tigers gana**
 - A favor: la línea se movió 14.7 puntos hacia este lado.
-- En contra: nuestro modelo por su cuenta le da 43.4 %; al momio de hoy (1.65) el valor esperado es -3.5 %.
+- En contra: nuestro modelo por su cuenta le da 43.0 %; al momio de hoy (1.65) el valor esperado es -3.5 %.
+
+**Por qué Over 49.5**
+- A favor: nuestro modelo por su cuenta le da 59.2 %; sus últimos 10 juegos promedian 58.1 en total.
+- En contra: la línea del total pasó de 52.5 a 49.5.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -117,24 +124,24 @@ _Lectura preliminar: se fija el día del partido._
 ### Houston Cougars @ Oregon Ducks
 2026-12-29, 20:00 h CDMX · Alamodome
 
-- Pick 1: **Oregon Ducks gana**: 61.4 % de probabilidad, momio 1.57 (-175) en Draft Kings, EV -3.5 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
+- Pick 1: **Oregon Ducks gana**: 62.8 % de probabilidad, momio 1.54 (-185) en Draft Kings, EV -3.3 %. Conviene desde 1.60 (-167). Monto: 1,000 MXN solo a 1.60 (-167) o mejor.
 
 **Predicciones**
 - Marcador esperado: Houston Cougars 28.5, Oregon Ducks 32.0 (total 60.5)
-- Ganador: Oregon Ducks, 61.4 % (línea de la casa sin comisión)
+- Ganador: Oregon Ducks, 62.8 % (línea de la casa sin comisión)
 - Total: Over 60.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Houston Cougars +3.5, 50.4 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Oregon Ducks 66.0 %, marcador 21.8 a 30.5 (visita, local). Es referencia, no otro pick.
+- Hándicap: Oregon Ducks -3.5, 50.4 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: Oregon Ducks 65.9 %, marcador 21.8 a 30.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Houston Cougars: récord 9-3, racha W2, últimos 10: 7-3 (anota 30.5, recibe 26.6). Osciladores: forma -0.01, ataque +0.01, defensa +0.21, diferencia últimos 5 -9.2, estable, RSI10 75.
 - Oregon Ducks: récord 8-4, racha L1, últimos 10: 7-3 (anota 34.5, recibe 18.0). Osciladores: forma -0.12, ataque -0.05, defensa -0.08, diferencia últimos 5 +3.6, estable, RSI10 91.
-- Mercado: Oregon Ducks pasó de 62.3 % a 60.9 % desde la apertura; total de 55.5 a 60.5; 90 % de los boletos al ganador van con Oregon Ducks; 54 % de los boletos del total van al Under.
+- Mercado: la línea del ganador no se ha movido; total de 55.5 a 60.5; 90 % de los boletos al ganador van con Oregon Ducks; 55 % de los boletos del total van al Under.
 - Ángulos. A favor de Houston Cougars: persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp); perdio su ultimo juego (2.4 pp); racha en dosis (el mas caliente) (2.2 pp); supera al modelo en sus ultimos 10 (0.7 pp).
 
 **Por qué Oregon Ducks gana**
-- A favor: nuestro modelo por su cuenta le da 66.0 %.
-- En contra: la suma de ángulos va en contra (-8.2 pp); la línea se movió 1.3 puntos hacia el rival; al momio de hoy (1.57) el valor esperado es -3.5 %.
+- A favor: nuestro modelo por su cuenta le da 65.9 %.
+- En contra: la suma de ángulos va en contra (-8.2 pp); al momio de hoy (1.54) el valor esperado es -3.3 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -150,7 +157,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ganador: Auburn Tigers, 78.3 % (línea de la casa sin comisión)
 - Total: Over 49.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Louisville Cardinals +11.5, 50.4 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Louisville Cardinals 57.2 %, marcador 25.7 a 27.5 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Louisville Cardinals 57.0 %, marcador 25.7 a 27.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Louisville Cardinals: récord 8-4, racha L1, últimos 10: 7-3 (anota 34.9, recibe 22.7). Osciladores: forma -0.01, ataque +0.06, defensa +0.02, diferencia últimos 5 +10.0, estable, RSI10 94.
@@ -205,7 +212,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ganador: Utah Utes, 50.0 % (línea de la casa sin comisión)
 - Total: Under 60.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: Utah Utes +1.5, 52.6 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Utah Utes 50.9 %, marcador 26.0 a 31.5 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Utah Utes 51.4 %, marcador 26.0 a 31.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Miami Hurricanes: récord 12-2, racha W1, últimos 10: 8-2 (anota 37.3, recibe 26.0). Osciladores: forma -0.02, ataque +0.09, defensa +0.89, diferencia últimos 5 -10.6, estable, RSI10 92.
