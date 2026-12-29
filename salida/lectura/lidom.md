@@ -30,7 +30,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 53.1 %.
 - En contra: es casi un volado: 54.7 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 14:25: ya no cambia._
 
 ---
 
@@ -62,7 +62,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 54.1 %.
 - En contra: es casi un volado: 54.7 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 14:25: ya no cambia._
 
 ---
 

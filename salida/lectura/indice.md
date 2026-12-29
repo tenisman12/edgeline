@@ -1,8 +1,8 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-28 14:25 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-28 18:09 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
-**Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
+**Diagnóstico de datos** (detalle en `diagnostico.md`): no corrió en esta actualización; tomar los picks con reserva.
 
 ## 2026-12-28
 
@@ -12,21 +12,21 @@ Actualizado 2026-12-28 14:25 CDMX. El análisis completo de cada partido está e
 3. NHL, 13:00 h, Vegas Golden Knights @ Minnesota Wild. **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 
 **Todos los partidos**
-- AHL 17:30, Charlotte Checkers @ Cleveland Monsters: Charlotte Checkers gana 55.2 % (preliminar)
-- AHL 18:00, Henderson Silver Knights @ Calgary Wranglers: Henderson Silver Knights gana 55.7 % (preliminar)
+- AHL 17:30, Charlotte Checkers @ Cleveland Monsters: Charlotte Checkers gana 55.2 % (fija)
+- AHL 18:00, Henderson Silver Knights @ Calgary Wranglers: Henderson Silver Knights gana 55.7 % (fija)
 - AHL 18:30, Rockford IceHogs @ Milwaukee Admirals: Milwaukee Admirals gana 58.8 % (preliminar)
-- LIDOM 17:15, Estrellas Orientales @ Leones del Escogido: Leones del Escogido gana 54.7 % (preliminar)
-- LIDOM 17:30, Tigres del Licey @ Aguilas Cibaenas: Aguilas Cibaenas gana 54.7 % (preliminar)
+- LIDOM 17:15, Estrellas Orientales @ Leones del Escogido: Leones del Escogido gana 54.7 % (fija)
+- LIDOM 17:30, Tigres del Licey @ Aguilas Cibaenas: Aguilas Cibaenas gana 54.7 % (fija)
 - LIIGA 09:30, Tappara @ K-Espoo: Tappara gana 51.2 % (fija)
 - LIIGA 10:30, HIFK @ JYP: JYP gana 61.1 % (fija)
 - LIIGA 10:30, Kärpät @ KooKoo: KooKoo gana 56.9 % (fija)
 - LIIGA 10:30, KalPa @ Lukko: Lukko gana 65.4 % (fija)
 - LIIGA 10:30, Pelicans @ SaiPa: SaiPa gana 62.5 % (fija)
-- LMP 19:30, Aguilas de Mexicali @ Charros de Jalisco: Charros de Jalisco gana 51.1 % (preliminar)
-- LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Tomateros de Culiacan gana 55.8 % + Under 9.5 53.6 % (preliminar)
-- LMP 20:10, Venados de Mazatlan @ Yaquis de Obregon: Yaquis de Obregon gana 67.5 % (preliminar)
-- LMP 20:30, Caneros de los Mochis @ Algodoneros de Guasave: Algodoneros de Guasave gana 52.2 % (preliminar)
-- LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Under 10 59.5 % (preliminar)
+- LMP 19:30, Aguilas de Mexicali @ Charros de Jalisco: Under 14 59.5 % (preliminar)
+- LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Tomateros de Culiacan gana 55.8 % + Under 9.5 53.4 % (preliminar)
+- LMP 20:10, Venados de Mazatlan @ Yaquis de Obregon: Over 8.5 50.3 % + Yaquis de Obregon gana 67.5 % (preliminar)
+- LMP 20:30, Caneros de los Mochis @ Algodoneros de Guasave: Under 10.5 61.7 % (preliminar)
+- LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Under 10.5 62.7 % (preliminar)
 - NBA 18:30, New Orleans Pelicans @ Toronto Raptors: Toronto Raptors gana 62.3 % (fija)
 - NBA 19:00, Cleveland Cavaliers @ Boston Celtics: Over 221.5 50.0 % (fija)
 - NBA 20:00, Golden State Warriors @ Phoenix Suns: Under 219.5 50.1 % (fija)
