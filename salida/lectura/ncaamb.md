@@ -517,9 +517,9 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - Pick 1: **Nebraska Cornhuskers gana**: 99.5 % de probabilidad, sin momio todavía. Conviene desde 1.01 (-10000). Monto: 1,000 MXN solo a 1.01 (-10000) o mejor.
 
 **Predicciones**
-- Marcador esperado: New Haven Chargers 58.5, Nebraska Cornhuskers 76.4 (total 134.9)
+- Marcador esperado: New Haven Chargers 60.5, Nebraska Cornhuskers 79.0 (total 139.5)
 - Ganador: Nebraska Cornhuskers, 99.5 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Nebraska Cornhuskers 99.5 %, marcador 58.5 a 76.4 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Nebraska Cornhuskers 99.5 %, marcador 60.5 a 79.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - New Haven Chargers: récord 6-8, racha L3, últimos 10: 5-5 (anota 67.2, recibe 63.3). Osciladores: forma +0.07, ataque +0.05, defensa -0.06, diferencia últimos 5 -8.1, estable, RSI10 59.
@@ -542,9 +542,9 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **St. John's Red Storm gana**: 68.2 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor.
 
 **Predicciones**
-- Marcador esperado: St. John's Red Storm 79.8, Providence Friars 73.4 (total 153.2)
+- Marcador esperado: St. John's Red Storm 79.9, Providence Friars 73.5 (total 153.3)
 - Ganador: St. John's Red Storm, 68.2 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: St. John's Red Storm 68.2 %, marcador 79.8 a 73.4 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: St. John's Red Storm 68.2 %, marcador 79.9 a 73.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - St. John's Red Storm: récord 12-2, racha W2, últimos 10: 8-2 (anota 85.0, recibe 71.2). Osciladores: forma -0.03, ataque +0.05, defensa +0.04, diferencia últimos 5 -3.7, estable, RSI10 94.
@@ -568,7 +568,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Purdue Boilermakers gana**: 56.8 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
 
 **Predicciones**
-- Marcador esperado: USC Trojans 68.4, Purdue Boilermakers 77.9 (total 146.3)
+- Marcador esperado: USC Trojans 68.4, Purdue Boilermakers 77.8 (total 146.3)
 - Ganador: Purdue Boilermakers, 56.8 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Purdue Boilermakers 56.8 %, marcador 68.4 a 77.8 (visita, local). Es referencia, no otro pick.
 
@@ -594,9 +594,9 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Duke Blue Devils gana**: 97.0 % de probabilidad, sin momio todavía. Conviene desde 1.04 (-2500). Monto: 1,000 MXN solo a 1.04 (-2500) o mejor.
 
 **Predicciones**
-- Marcador esperado: Duke Blue Devils 82.0, Georgia Tech Yellow Jackets 66.2 (total 148.3)
+- Marcador esperado: Duke Blue Devils 84.0, Georgia Tech Yellow Jackets 67.8 (total 151.9)
 - Ganador: Duke Blue Devils, 97.0 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Duke Blue Devils 97.0 %, marcador 82.0 a 66.2 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Duke Blue Devils 97.0 %, marcador 84.0 a 67.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Duke Blue Devils: récord 11-2, racha W8, últimos 10: 9-1 (anota 79.6, recibe 63.6). Osciladores: forma +0.00, ataque -0.03, defensa +0.00, diferencia últimos 5 +6.7, estable, RSI10 90.

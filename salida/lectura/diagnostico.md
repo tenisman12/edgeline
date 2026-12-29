@@ -1,6 +1,6 @@
 # Diagnóstico de la corrida
 
-2026-12-29 13:35 CDMX. Se hace antes de escribir la lectura.
+2026-12-29 14:19 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - AHL: 15 partidos, último resultado 2026-12-28. Al día.
@@ -13,14 +13,14 @@
 - NCAAFB: 5 partidos, último resultado 2026-12-28. Al día.
 - NCAAMB: 15 partidos, último resultado 2026-12-29. Al día.
 - NHL: 16 partidos, último resultado 2026-12-28. Al día.
-- PREMIER: 10 partidos, último resultado 2026-12-27. Al día.
+- PREMIER: 8 partidos, último resultado 2026-12-27. Al día.
 - SHL: 6 partidos, último resultado 2026-12-28. Al día.
 
 **Partidos con algo por revisar**
-- LMP, Naranjeros de Hermosillo @ Jaguares de Nayarit: doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9
-- LMP, Yaquis de Obregon @ Venados de Mazatlan: doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9
-- LMP, Venados de Mazatlan @ Yaquis de Obregon: doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9
-- LMP, Jaguares de Nayarit @ Naranjeros de Hermosillo: doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9
+- LMP, Naranjeros de Hermosillo @ Jaguares de Nayarit: doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas
+- LMP, Yaquis de Obregon @ Venados de Mazatlan: doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas
+- LMP, Venados de Mazatlan @ Yaquis de Obregon: doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas
+- LMP, Jaguares de Nayarit @ Naranjeros de Hermosillo: doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas
 
 **Mercados donde no se le cree al modelo** (la probabilidad sale de la línea de la casa)
 - Total de NBA: el modelo promete 59 % y acierta 46 % en 482 casos

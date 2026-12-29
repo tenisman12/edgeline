@@ -212,7 +212,6 @@ _Lectura preliminar: se fija el día del partido._
 - Arsenal: récord 11-5-1, racha D1, últimos 10: 5-0, 5 empates (anota 1.8, recibe 1.0). Osciladores: forma -0.05, ataque +0.09, defensa +0.33, diferencia últimos 5 -0.1, estable, RSI10 100.
 - Fulham: récord 2-7-8, racha L3, últimos 10: 1-4, 5 empates (anota 0.8, recibe 1.7). Osciladores: forma -0.07, ataque -0.16, defensa +0.42, diferencia últimos 5 -1.6, estable, RSI10 9.
 - Entre ellos: Fulham ganó 1 de 8.
-- Clima: 7 °C, viento 18 km/h, lluvia 6 %.
 - Mercado: Fulham pasó de 24.1 % a 18.8 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Arsenal: dominio de tiros o yardas (5.3 pp); racha en dosis (el mas caliente) (1.5 pp); perdio su ultimo juego (0.9 pp); tras perder por 3 o mas (0.8 pp); sequia de anotacion (0.7 pp); diferencia de descanso (0.6 pp); record en juegos cerrados (0.4 pp); derbi (el no favorito) (0.3 pp); supera al modelo en sus ultimos 10 (0.3 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Fulham: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp).
@@ -246,7 +245,6 @@ _Lectura preliminar: se fija el día del partido._
 - AFC Bournemouth: récord 6-5-6, racha L1, últimos 10: 5-3, 2 empates (anota 1.3, recibe 1.0). Osciladores: forma +0.03, ataque +0.00, defensa -0.13, diferencia últimos 5 -1.8, estable, RSI10 60.
 - Crystal Palace: récord 3-4-10, racha D2, últimos 10: 1-6, 3 empates (anota 1.4, recibe 2.2). Osciladores: forma -0.12, ataque +0.17, defensa +0.13, diferencia últimos 5 +1.2, estable, RSI10 10.
 - Entre ellos: Crystal Palace ganó 2 de 8.
-- Clima: 7 °C, viento 18 km/h, lluvia 6 %.
 - Mercado: Crystal Palace pasó de 39.4 % a 34.8 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AFC Bournemouth: dominio de tiros o yardas (5.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); supera al modelo en sus ultimos 10 (0.3 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Crystal Palace: perdio su ultimo juego (0.9 pp); diferencia de descanso (0.6 pp); racha en dosis (el mas caliente) (0.5 pp); perdio cerrado su ultimo juego (0.1 pp).
@@ -298,13 +296,13 @@ _Lectura preliminar: se fija el día del partido._
 ### Liverpool @ Aston Villa
 2026-12-30, 14:15 h CDMX · Villa Park
 
-- Pick 1: **Under 3.5**: 55.1 % de probabilidad, momio 1.71 (-140) en DraftKings, EV -5.6 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+- Pick 1: **Under 3.5**: 54.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -5.9 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 
 **Predicciones**
-- Marcador esperado: Liverpool 1.7, Aston Villa 1.7 (total 3.4)
-- Ganador: Liverpool, 38.2 % (línea de la casa sin comisión)
-- Total: Under 3.5, 55.1 % (línea de la casa sin comisión)
-- Hándicap: Aston Villa +0.5, 60.6 % (línea de la casa sin comisión)
+- Marcador esperado: Liverpool 1.7, Aston Villa 1.7 (total 3.5)
+- Ganador: Aston Villa, 38.3 % (línea de la casa sin comisión)
+- Total: Under 3.5, 54.1 % (línea de la casa sin comisión)
+- Hándicap: Liverpool +0.5, 60.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Aston Villa 40.2 %, marcador 1.5 a 1.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -312,13 +310,13 @@ _Lectura preliminar: se fija el día del partido._
 - Aston Villa: récord 7-7-3, racha W3, últimos 10: 5-0, 5 empates (anota 2.4, recibe 1.2). Osciladores: forma +0.28, ataque +0.78, defensa -0.27, diferencia últimos 5 +2.1, subiendo, RSI10 100.
 - Entre ellos: Aston Villa ganó 1 de 10.
 - Clima: 4 °C, viento 17 km/h, lluvia 3 %.
-- Mercado: Aston Villa pasó de 45.5 % a 49.5 % desde la apertura; total quieto en 3.5.
+- Mercado: Aston Villa pasó de 45.5 % a 50.5 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Aston Villa: dominio de tiros o yardas (1.9 pp); racha en dosis (el mas caliente) (1.5 pp); supera al modelo en sus ultimos 10 (0.3 pp).
 - Ángulos. A favor de Liverpool: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. Del total: goles por tiro a puerta en sus juegos (+0.01 goles); volumen de tiros a puerta en sus juegos (+0.04 goles).
 
 **Por qué Under 3.5**
 - A favor: nuestro modelo por su cuenta le da 65.4 %; sus últimos 10 juegos promedian 3.0 en total.
-- En contra: al momio de hoy (1.71) el valor esperado es -5.6 %.
+- En contra: al momio de hoy (1.74) el valor esperado es -5.9 %; es casi un volado: 54.1 %.
 
 _Lectura preliminar: se fija el día del partido._

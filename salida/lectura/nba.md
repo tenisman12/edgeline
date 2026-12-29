@@ -400,9 +400,9 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - Pick 1: **Detroit Pistons gana**: 82.0 % de probabilidad, sin momio todavía. Conviene desde 1.23 (-435). Monto: 1,000 MXN solo a 1.23 (-435) o mejor.
 
 **Predicciones**
-- Marcador esperado: New Orleans Pelicans 103.8, Detroit Pistons 116.2 (total 220.0)
+- Marcador esperado: New Orleans Pelicans 103.5, Detroit Pistons 115.9 (total 219.4)
 - Ganador: Detroit Pistons, 82.0 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Detroit Pistons 82.0 %, marcador 103.7 a 116.2 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Detroit Pistons 82.0 %, marcador 103.4 a 115.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - New Orleans Pelicans: récord 8-26, racha L8, últimos 10: 1-9 (anota 105.5, recibe 111.9). Osciladores: forma -0.20, ataque -0.08, defensa -0.07, diferencia últimos 5 -3.3, bajando, RSI10 14.
@@ -427,9 +427,9 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Toronto Raptors gana**: 61.1 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 1,000 MXN solo a 1.64 (-156) o mejor.
 
 **Predicciones**
-- Marcador esperado: Washington Wizards 107.8, Toronto Raptors 114.8 (total 222.6)
+- Marcador esperado: Washington Wizards 106.6, Toronto Raptors 113.4 (total 220.0)
 - Ganador: Toronto Raptors, 61.1 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Toronto Raptors 61.1 %, marcador 107.8 a 114.8 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Toronto Raptors 61.1 %, marcador 106.6 a 113.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Washington Wizards: récord 12-21, racha L1, últimos 10: 4-6 (anota 107.1, recibe 112.7). Osciladores: forma +0.17, ataque -0.04, defensa -0.07, diferencia últimos 5 +5.7, subiendo, RSI10 21.
@@ -454,9 +454,9 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Boston Celtics gana**: 82.5 % de probabilidad, sin momio todavía. Conviene desde 1.22 (-455). Monto: 1,000 MXN solo a 1.22 (-455) o mejor.
 
 **Predicciones**
-- Marcador esperado: Boston Celtics 119.4, Chicago Bulls 108.9 (total 228.4)
+- Marcador esperado: Boston Celtics 118.6, Chicago Bulls 108.1 (total 226.7)
 - Ganador: Boston Celtics, 82.5 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Boston Celtics 82.5 %, marcador 119.4 a 108.9 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Boston Celtics 82.5 %, marcador 118.6 a 108.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Boston Celtics: récord 25-8, racha W13, últimos 10: 10-0 (anota 120.7, recibe 105.6). Osciladores: forma +0.35, ataque +0.07, defensa +0.01, diferencia últimos 5 +7.9, subiendo, RSI10 100.
@@ -478,12 +478,12 @@ _Lectura preliminar: se fija el día del partido._
 ### Philadelphia 76ers @ Phoenix Suns
 2026-12-30, 20:00 h CDMX · Mortgage Matchup Center
 
-- Pick 1: **Phoenix Suns gana**: 56.4 % de probabilidad, sin momio todavía. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
+- Pick 1: **Phoenix Suns gana**: 59.1 % de probabilidad, sin momio todavía. Conviene desde 1.70 (-143). Monto: 1,000 MXN solo a 1.70 (-143) o mejor.
 
 **Predicciones**
-- Marcador esperado: Philadelphia 76ers 108.7, Phoenix Suns 109.3 (total 218.0)
-- Ganador: Phoenix Suns, 56.4 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Phoenix Suns 56.4 %, marcador 108.6 a 109.3 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Philadelphia 76ers 109.0, Phoenix Suns 109.7 (total 218.7)
+- Ganador: Phoenix Suns, 59.1 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Phoenix Suns 59.1 %, marcador 108.9 a 109.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Philadelphia 76ers: récord 21-11, racha W2, últimos 10: 4-6 (anota 106.0, recibe 113.1). Osciladores: forma -0.23, ataque -0.03, defensa +0.02, diferencia últimos 5 +0.4, bajando, RSI10 27.
@@ -495,7 +495,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (+0.28 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (-0.24 puntos); choque de ritmos (+0.10 puntos).
 
 **Por qué Phoenix Suns gana**
-- A favor: nuestro modelo por su cuenta le da 56.4 %; últimos 10: 6 ganados contra 4 del rival.
+- A favor: nuestro modelo por su cuenta le da 59.1 %; últimos 10: 6 ganados contra 4 del rival.
 - En contra: la suma de ángulos va en contra (-3.7 pp).
 
 _Lectura preliminar: se fija el día del partido._
@@ -508,9 +508,9 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **New York Knicks gana**: 67.7 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
 
 **Predicciones**
-- Marcador esperado: New York Knicks 114.9, Utah Jazz 107.3 (total 222.2)
+- Marcador esperado: New York Knicks 114.3, Utah Jazz 106.8 (total 221.1)
 - Ganador: New York Knicks, 67.7 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: New York Knicks 67.7 %, marcador 114.9 a 107.3 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: New York Knicks 67.7 %, marcador 114.3 a 106.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - New York Knicks: récord 16-16, racha W1, últimos 10: 4-6 (anota 107.6, recibe 108.3). Osciladores: forma -0.28, ataque -0.04, defensa +0.04, diferencia últimos 5 -9.7, bajando, RSI10 44.
@@ -535,9 +535,9 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Houston Rockets gana**: 67.6 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
 
 **Predicciones**
-- Marcador esperado: Houston Rockets 114.6, Golden State Warriors 108.8 (total 223.4)
+- Marcador esperado: Houston Rockets 114.9, Golden State Warriors 109.1 (total 224.1)
 - Ganador: Houston Rockets, 67.6 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Houston Rockets 67.6 %, marcador 114.6 a 108.8 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Houston Rockets 67.6 %, marcador 114.9 a 109.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Houston Rockets: récord 22-9, racha L1, últimos 10: 6-4 (anota 116.6, recibe 110.4). Osciladores: forma -0.10, ataque +0.00, defensa +0.02, diferencia últimos 5 +1.5, estable, RSI10 74.
