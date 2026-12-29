@@ -260,12 +260,12 @@ _Lectura preliminar: se fija el día del partido._
 - Jokerit: récord 12-23, racha W1, últimos 10: 5-5 (anota 2.9, recibe 3.0). Osciladores: forma +0.22, ataque +0.19, defensa -0.09, diferencia últimos 5 +0.3, subiendo, RSI10 47.
 - Entre ellos: Jokerit ganó 0 de 1.
 - Ángulos. A favor de Jokerit: carga de 7 dias (1.0 pp).
-- Ángulos. A favor de K-Espoo: revancha (perdio el ultimo cruce) (3.0 pp); tercer juego en 4 noches (0.4 pp); visita en segunda noche, local descansado (0.3 pp).
+- Ángulos. A favor de K-Espoo: revancha (perdio el ultimo cruce) (3.0 pp); tercer juego en 4 noches (0.4 pp); visita en segunda noche, local descansado (0.3 pp); mirando adelante (0.2 pp).
 - Ángulos. Del total: segunda noche (cuenta) (-0.01 goles); carga de 7 dias (suma) (+0.02 goles).
 
 **Por qué Jokerit gana**
 - A favor: nuestro modelo por su cuenta le da 55.0 %.
-- En contra: la suma de ángulos va en contra (-2.8 pp).
+- En contra: la suma de ángulos va en contra (-3.0 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -320,7 +320,7 @@ _Lectura preliminar: se fija el día del partido._
 - KooKoo: récord 8-28, racha L2, últimos 10: 3-7 (anota 2.1, recibe 2.9). Osciladores: forma -0.07, ataque -0.26, defensa -0.21, diferencia últimos 5 +2.1, estable, RSI10 30.
 - Entre ellos: KooKoo ganó 1 de 2.
 - Ángulos. A favor de Jokerit: tras perder en prorroga/SO (1.6 pp); carga de 7 dias (1.0 pp); tras prorroga o shootout (0.1 pp).
-- Ángulos. A favor de KooKoo: revancha (perdio el ultimo cruce) (3.0 pp).
+- Ángulos. A favor de KooKoo: revancha (perdio el ultimo cruce) (3.0 pp); mirando adelante (0.2 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.12 goles).
 
 **Por qué KooKoo gana**

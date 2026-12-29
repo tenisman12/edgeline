@@ -221,13 +221,13 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y
 - Yaquis de Obregon: récord 33-31, racha W1, últimos 10: 5-5 (anota 3.9, recibe 3.3). Osciladores: forma +0.00, ataque -0.25, defensa -0.23, diferencia últimos 5 -1.6, estable, RSI10 57.
 - Venados de Mazatlan: récord 24-37, racha L1, últimos 10: 5-5 (anota 5.5, recibe 4.6). Osciladores: forma +0.15, ataque +0.43, defensa -0.23, diferencia últimos 5 +3.1, estable, RSI10 63.
 - Entre ellos: Venados de Mazatlan ganó 54 de 120.
-- Ángulos. A favor de Venados de Mazatlan: revancha (perdio el ultimo cruce) (0.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.6 pp); primer juego de serie (0.5 pp); perdio su ultimo juego (0.5 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); racha en dosis (el mas caliente) (0.2 pp); dias seguidos jugando (0.1 pp); bullpen cargado (entradas de relevo en 3 dias) (0.0 pp).
+- Ángulos. A favor de Venados de Mazatlan: revancha (perdio el ultimo cruce) (0.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.6 pp); primer juego de serie (0.5 pp); perdio su ultimo juego (0.5 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); racha en dosis (el mas caliente) (0.2 pp); dias seguidos jugando (0.1 pp); underdog con mejor abridor por FIP (0.1 pp); favorito con peor abridor por FIP (0.1 pp); bullpen cargado (entradas de relevo en 3 dias) (0.0 pp).
 - Ángulos. A favor de Yaquis de Obregon: PAREJO: visitante con momios parejos (1.80-2.05) (0.5 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp); supera al modelo en sus ultimos 10 (0.2 pp); record en juegos cerrados (0.1 pp).
 - Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+0.84 carreras).
 
 **Por qué Yaquis de Obregon gana**
 - A favor: nuestro modelo por su cuenta le da 54.6 %.
-- En contra: la suma de ángulos va en contra (-2.3 pp); es casi un volado: 54.6 %.
+- En contra: la suma de ángulos va en contra (-2.5 pp); es casi un volado: 54.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -282,11 +282,11 @@ _Lectura preliminar: se fija el día del partido._
 - Tomateros de Culiacan: récord 37-28, racha L1, últimos 10: 5-5 (anota 3.9, recibe 3.9). Osciladores: forma -0.05, ataque -0.37, defensa -0.20, diferencia últimos 5 -0.5, estable, RSI10 50.
 - Entre ellos: Tomateros de Culiacan ganó 60 de 112.
 - Ángulos. A favor de Mayos de Navojoa: fin de temporada: debil vs en contienda (0.7 pp); bullpen cargado (entradas de relevo en 3 dias) (0.3 pp); record en juegos cerrados (0.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); Pitagoras (record arriba de su diferencial) (0.2 pp); underdog con mejor abridor por FIP (0.1 pp); favorito con peor abridor por FIP (0.1 pp).
-- Ángulos. A favor de Tomateros de Culiacan: revancha (perdio el ultimo cruce) (0.9 pp); perdio su ultimo juego (0.5 pp); supera al modelo en sus ultimos 10 (0.4 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.3 pp); FAV CORTO: favorito de -143 o mas corto (0.3 pp); racha en dosis (el mas caliente) (0.2 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp); gira del visitante (2+ seguidos de visita) (0.0 pp).
+- Ángulos. A favor de Tomateros de Culiacan: revancha (perdio el ultimo cruce) (0.9 pp); contra el abridor caliente (su equipo +3 o mas en sus aperturas) (0.5 pp); a favor del abridor caliente (su equipo +3 o mas en sus aperturas) (0.5 pp); perdio su ultimo juego (0.5 pp); supera al modelo en sus ultimos 10 (0.4 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.3 pp); FAV CORTO: favorito de -143 o mas corto (0.3 pp); racha en dosis (el mas caliente) (0.2 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp); gira del visitante (2+ seguidos de visita) (0.0 pp).
 - Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); BABIP en sus juegos (+0.03 carreras); ponches esperados del juego (-0.01 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+1.42 carreras).
 
 **Por qué Tomateros de Culiacan gana**
-- A favor: nuestro modelo por su cuenta le da 68.1 %; la suma de ángulos va a favor (+1.0 pp).
+- A favor: nuestro modelo por su cuenta le da 68.1 %; la suma de ángulos va a favor (+2.0 pp).
 - En contra: últimos 10: 5 ganados contra 6 del rival.
 
 _Lectura preliminar: se fija el día del partido._
@@ -313,13 +313,13 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y
 - Venados de Mazatlan: récord 24-37, racha L1, últimos 10: 5-5 (anota 5.5, recibe 4.6). Osciladores: forma +0.15, ataque +0.43, defensa -0.23, diferencia últimos 5 +3.1, estable, RSI10 63.
 - Yaquis de Obregon: récord 33-31, racha W1, últimos 10: 5-5 (anota 3.9, recibe 3.3). Osciladores: forma +0.00, ataque -0.25, defensa -0.23, diferencia últimos 5 -1.6, estable, RSI10 57.
 - Entre ellos: Yaquis de Obregon ganó 62 de 120.
-- Ángulos. A favor de Venados de Mazatlan: revancha (perdio el ultimo cruce) (0.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.6 pp); perdio su ultimo juego (0.5 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); racha en dosis (el mas caliente) (0.2 pp); dias seguidos jugando (0.1 pp); bullpen cargado (entradas de relevo en 3 dias) (0.0 pp).
+- Ángulos. A favor de Venados de Mazatlan: revancha (perdio el ultimo cruce) (0.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.6 pp); perdio su ultimo juego (0.5 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); racha en dosis (el mas caliente) (0.2 pp); dias seguidos jugando (0.1 pp); underdog con mejor abridor por FIP (0.1 pp); favorito con peor abridor por FIP (0.1 pp); bullpen cargado (entradas de relevo en 3 dias) (0.0 pp).
 - Ángulos. A favor de Yaquis de Obregon: FAV CORTO: favorito de -143 o mas corto (0.3 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp); supera al modelo en sus ultimos 10 (0.2 pp); record en juegos cerrados (0.1 pp); gira del visitante (2+ seguidos de visita) (0.0 pp).
 - Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+0.84 carreras).
 
 **Por qué Yaquis de Obregon gana**
 - A favor: nuestro modelo por su cuenta le da 67.8 %.
-- En contra: la suma de ángulos va en contra (-2.0 pp).
+- En contra: la suma de ángulos va en contra (-2.2 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -496,12 +496,12 @@ _Lectura preliminar: se fija el día del partido._
 - Naranjeros de Hermosillo: récord 37-28, racha W2, últimos 10: 7-3 (anota 5.1, recibe 2.2). Osciladores: forma +0.17, ataque -0.05, defensa -0.51, diferencia últimos 5 +3.5, estable, RSI10 82.
 - Entre ellos: Naranjeros de Hermosillo ganó 9 de 12.
 - Ángulos. A favor de Jaguares de Nayarit: REBOTE: underdog que viene de 3+ derrotas (1.4 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.2 pp); RESACA: contra el equipo que viene de ganar por 7+ (1.0 pp); revancha (perdio el ultimo cruce) (0.9 pp); racha en dosis (el mas caliente) (0.8 pp); fin de temporada: debil vs en contienda (0.7 pp); tras perder por 7 o mas (0.6 pp); supera al modelo en sus ultimos 10 (0.5 pp); perdio su ultimo juego (0.5 pp); racha de 5+ derrotas (0.4 pp); Pitagoras (record arriba de su diferencial) (0.3 pp); tras ganar por mucho (0.3 pp); bullpen cargado (entradas de relevo en 3 dias) (0.3 pp); record en juegos cerrados (0.1 pp).
-- Ángulos. A favor de Naranjeros de Hermosillo: primer juego de serie (0.5 pp); contra el abridor caliente (su equipo +3 o mas en sus aperturas) (0.5 pp); a favor del abridor caliente (su equipo +3 o mas en sus aperturas) (0.5 pp); FAV CORTO: favorito de -143 o mas corto (0.3 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp); gira del visitante (2+ seguidos de visita) (0.0 pp).
+- Ángulos. A favor de Naranjeros de Hermosillo: primer juego de serie (0.5 pp); FAV CORTO: favorito de -143 o mas corto (0.3 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp); gira del visitante (2+ seguidos de visita) (0.0 pp).
 - Ángulos. Del total: los dos vienen de dia libre (-0.06 carreras); tras paliza (cuenta) (+0.12 carreras); BABIP en sus juegos (-0.01 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+0.56 carreras).
 
 **Por qué Naranjeros de Hermosillo gana**
 - A favor: nuestro modelo por su cuenta le da 68.4 %; últimos 10: 7 ganados contra 2 del rival.
-- En contra: la suma de ángulos va en contra (-7.0 pp).
+- En contra: la suma de ángulos va en contra (-8.0 pp).
 
 _Lectura preliminar: se fija el día del partido._
 

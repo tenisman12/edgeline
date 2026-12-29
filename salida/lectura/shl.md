@@ -278,10 +278,11 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - HV 71: récord 7-19, racha L2, últimos 10: 3-7 (anota 1.8, recibe 2.8). Osciladores: forma -0.05, ataque -0.33, defensa -0.18, diferencia últimos 5 -1.2, estable, RSI10 25.
 - Entre ellos: HV 71 ganó 3 de 6.
 - Ángulos. A favor de HV 71: revancha (perdio el ultimo cruce) (1.0 pp); tras perder por 4 o mas (0.6 pp); carga de 7 dias (0.3 pp).
+- Ángulos. A favor de Örebro HK: mirando adelante (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.29 goles); tras paliza (cuenta) (-0.46 goles).
 
 **Por qué HV 71 gana**
-- A favor: nuestro modelo por su cuenta le da 50.7 %; la suma de ángulos va a favor (+2.0 pp).
+- A favor: nuestro modelo por su cuenta le da 50.7 %; la suma de ángulos va a favor (+1.9 pp).
 - En contra: últimos 10: 3 ganados contra 6 del rival.
 
 _Lectura preliminar: se fija el día del partido._

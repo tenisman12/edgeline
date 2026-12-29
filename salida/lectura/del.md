@@ -139,11 +139,12 @@ _Lectura preliminar: se fija el día del partido._
 - Grizzlys Wolfsburg: récord 12-19, racha L1, últimos 10: 3-7 (anota 2.8, recibe 3.4). Osciladores: forma -0.12, ataque +0.01, defensa +0.05, diferencia últimos 5 +0.5, estable, RSI10 33.
 - Straubing Tigers: récord 16-14, racha W1, últimos 10: 5-5 (anota 2.3, recibe 2.5). Osciladores: forma -0.07, ataque -0.32, defensa -0.20, diferencia últimos 5 +0.8, estable, RSI10 46.
 - Entre ellos: Straubing Tigers ganó 7 de 10.
+- Ángulos. A favor de Grizzlys Wolfsburg: mirando adelante (0.3 pp).
 - Ángulos. A favor de Straubing Tigers: revancha (perdio el ultimo cruce) (1.4 pp); tras ganar por mucho (0.6 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.11 goles); tras paliza (cuenta) (+0.03 goles).
 
 **Por qué Straubing Tigers gana**
-- A favor: nuestro modelo por su cuenta le da 67.2 %; últimos 10: 5 ganados contra 3 del rival; la suma de ángulos va a favor (+2.0 pp).
+- A favor: nuestro modelo por su cuenta le da 67.2 %; últimos 10: 5 ganados contra 3 del rival; la suma de ángulos va a favor (+1.8 pp).
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
