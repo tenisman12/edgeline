@@ -143,7 +143,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 ### Louisville Cardinals @ Auburn Tigers
 2026-12-30, 10:30 h CDMX · EverBank Stadium
 
-- Pick 1: **Under 49.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1: **Under 49.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: Louisville Cardinals 17.8, Auburn Tigers 31.8 (total 49.5)
@@ -171,20 +171,20 @@ _Lectura preliminar: se fija el día del partido._
 ### Penn State Nittany Lions @ Kentucky Wildcats
 2026-12-30, 14:00 h CDMX · Nissan Stadium
 
-- Pick 1: **Under 44.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Under 44.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
-- Marcador esperado: Penn State Nittany Lions 19.2, Kentucky Wildcats 25.2 (total 44.5)
-- Ganador: Kentucky Wildcats, 67.1 % (línea de la casa sin comisión)
+- Marcador esperado: Penn State Nittany Lions 20.0, Kentucky Wildcats 24.5 (total 44.5)
+- Ganador: Kentucky Wildcats, 65.1 % (línea de la casa sin comisión)
 - Total: Under 44.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: Kentucky Wildcats -6, 50.4 % (línea de la casa sin comisión)
+- Hándicap: Kentucky Wildcats -4.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Penn State Nittany Lions 52.7 %, marcador 23.0 a 25.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Penn State Nittany Lions: récord 7-5, racha W1, últimos 10: 5-5 (anota 28.1, recibe 23.0). Osciladores: forma -0.09, ataque -0.10, defensa +0.23, diferencia últimos 5 +3.7, estable, RSI10 70.
 - Kentucky Wildcats: récord 8-4, racha W1, últimos 10: 7-3 (anota 25.9, recibe 24.4). Osciladores: forma +0.29, ataque +0.06, defensa -0.08, diferencia últimos 5 -6.2, subiendo, RSI10 57.
 - Clima: 5 °C, viento 2 km/h, lluvia 0 %.
-- Mercado: Kentucky Wildcats pasó de 60.9 % a 66.4 % desde la apertura; total de 46.5 a 44.5; 89 % de los boletos al ganador van con Kentucky Wildcats; 67 % de los boletos del total van al Over.
+- Mercado: Kentucky Wildcats pasó de 60.9 % a 64.5 % desde la apertura; total de 46.5 a 44.5; 89 % de los boletos al ganador van con Kentucky Wildcats; 67 % de los boletos del total van al Over.
 - Ángulos. A favor de Kentucky Wildcats: segundo juego seguido de visita (2.1 pp); supera al modelo en sus ultimos 10 (1.1 pp).
 
 **Por qué Under 44.5**
@@ -198,7 +198,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Miami Hurricanes @ Utah Utes
 2026-12-30, 18:30 h CDMX · State Farm Stadium
 
-- Pick 1: **Under 61.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Under 61.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Miami Hurricanes 30.0, Utah Utes 31.5 (total 61.5)

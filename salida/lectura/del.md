@@ -27,7 +27,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 - A favor: nuestro modelo por su cuenta le da 72.3 %; la suma de ángulos va a favor (+1.4 pp).
 - En contra: últimos 10: 6 ganados contra 7 del rival.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 11:38: ya no cambia._
 
 ---
 
@@ -57,7 +57,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 51.9 %; últimos 10: 4 ganados contra 3 del rival; la suma de ángulos va a favor (+1.1 pp).
 - En contra: es casi un volado: 51.9 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 11:38: ya no cambia._
 
 ---
 
@@ -87,7 +87,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 53.3 %; últimos 10: 9 ganados contra 4 del rival; la suma de ángulos va a favor (+1.1 pp).
 - En contra: es casi un volado: 53.3 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 11:38: ya no cambia._
 
 ---
 
@@ -117,7 +117,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 63.8 %.
 - En contra: últimos 10: 3 ganados contra 5 del rival.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 11:38: ya no cambia._
 
 ---
 
@@ -146,7 +146,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 67.2 %; últimos 10: 5 ganados contra 3 del rival; la suma de ángulos va a favor (+2.0 pp).
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 11:38: ya no cambia._
 
 ---
 

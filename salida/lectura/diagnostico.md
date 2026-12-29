@@ -1,12 +1,12 @@
 # Diagnóstico de la corrida
 
-2026-12-29 11:37 CDMX. Se hace antes de escribir la lectura.
+2026-12-29 12:51 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - AHL: 15 partidos, último resultado 2026-12-28. Al día.
-- DEL: 6 partidos, último resultado 2026-12-27. Al día.
+- DEL: 1 partidos, último resultado 2026-12-27. Al día.
 - LIDOM: 4 partidos, último resultado 2026-12-28. Al día.
-- LIIGA: 5 partidos, último resultado 2026-12-28. Al día.
+- LIIGA: 5 partidos, último resultado 2026-12-29. Al día.
 - LMP: 12 partidos, último resultado 2026-12-28. Al día, con 4 partidos por revisar.
 - LVBP: 2 partidos, último resultado 2026-12-27. Al día.
 - NBA: 15 partidos, último resultado 2026-12-28. Al día.
@@ -45,8 +45,8 @@
 - LIGAMX Total: promete 56 %, acierta 62 % (8 casos)
 - LIGUE1 Ganador: promete 50 %, acierta 48 % (21 casos)
 - LIGUE1 Total: promete 59 %, acierta 71 % (21 casos)
-- LIIGA Ganador: promete 58 %, acierta 60 % (80 casos)
-- LIIGA Total: promete 62 %, acierta 65 % (80 casos)
+- LIIGA Ganador: promete 58 %, acierta 59 % (81 casos)
+- LIIGA Total: promete 62 %, acierta 64 % (81 casos)
 - LMP Ganador: promete 58 %, acierta 55 % (125 casos)
 - LMP Total: promete 56 %, acierta 43 % (95 casos)
 - LVBP Ganador: promete 57 %, acierta 64 % (78 casos)

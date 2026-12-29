@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T17:33:13",
- "escrito": "2026-12-29T17:36:24Z",
+ "generado": "2026-12-29T18:46:30",
+ "escrito": "2026-12-29T18:49:45Z",
  "fechas": [
   "2026-12-29",
   "2026-12-30"
@@ -172,12 +172,36 @@
     "fuente": "casa",
     "decimal": 1.769,
     "cuota": -130,
-    "casa": "Draft Kings",
+    "casa": "DraftKings",
     "ev": -0.04,
     "cuota_min": 1.85,
     "cuota_min_americana": -118,
     "monto_mxn": 1000,
     "stake": "1,000 MXN solo a 1.85 (-118) o mejor",
+    "fija": false
+   },
+   {
+    "liga": "premier",
+    "id": "401879187",
+    "fecha": "2026-12-30",
+    "hora": "13:30",
+    "home": "Newcastle United",
+    "away": "Nottingham Forest",
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Total 2.5",
+    "lado": "over",
+    "pick": "Over 2.5",
+    "p": 0.5263,
+    "fuente": "casa",
+    "decimal": 1.8,
+    "cuota": -125,
+    "casa": "DraftKings",
+    "ev": -0.0527,
+    "cuota_min": 1.91,
+    "cuota_min_americana": -110,
+    "monto_mxn": 1000,
+    "stake": "1,000 MXN solo a 1.91 (-110) o mejor",
     "fija": false
    },
    {
@@ -192,40 +216,16 @@
     "mercado": "Total 2.5",
     "lado": "over",
     "pick": "Over 2.5",
-    "p": 0.5368,
+    "p": 0.5263,
     "fuente": "casa",
-    "decimal": 1.769,
-    "cuota": -130,
+    "decimal": 1.8,
+    "cuota": -125,
     "casa": "DraftKings",
-    "ev": -0.0504,
-    "cuota_min": 1.87,
-    "cuota_min_americana": -115,
+    "ev": -0.0527,
+    "cuota_min": 1.91,
+    "cuota_min_americana": -110,
     "monto_mxn": 1000,
-    "stake": "1,000 MXN solo a 1.87 (-115) o mejor",
-    "fija": false
-   },
-   {
-    "liga": "nhl",
-    "id": "401893032",
-    "fecha": "2026-12-30",
-    "hora": "18:30",
-    "home": "Boston Bruins",
-    "away": "Edmonton Oilers",
-    "n": 1,
-    "nivel": "modelo",
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.5217,
-    "fuente": "casa",
-    "decimal": 1.833,
-    "cuota": -120,
-    "casa": "Draft Kings",
-    "ev": -0.0437,
-    "cuota_min": 1.92,
-    "cuota_min_americana": -109,
-    "monto_mxn": 1000,
-    "stake": "1,000 MXN solo a 1.92 (-109) o mejor",
+    "stake": "1,000 MXN solo a 1.91 (-110) o mejor",
     "fija": false
    }
   ]
@@ -238,9 +238,9 @@
    "archivo": "ahl.json"
   },
   "del": {
-   "partidos": 6,
-   "con_modelo": 6,
-   "kb": 140,
+   "partidos": 1,
+   "con_modelo": 1,
+   "kb": 26,
    "archivo": "del.json"
   },
   "lidom": {
@@ -270,18 +270,18 @@
   "nba": {
    "partidos": 15,
    "con_modelo": 15,
-   "kb": 610,
+   "kb": 612,
    "archivo": "nba.json",
    "por_dia": {
     "2026-12-29": {
      "archivo": "nba_2026-12-29.json",
      "partidos": 9,
-     "kb": 389
+     "kb": 391
     },
     "2026-12-30": {
      "archivo": "nba_2026-12-30.json",
      "partidos": 6,
-     "kb": 221
+     "kb": 222
     }
    }
   },
@@ -300,7 +300,7 @@
     "2026-12-29": {
      "archivo": "ncaamb_2026-12-29.json",
      "partidos": 12,
-     "kb": 474
+     "kb": 475
     },
     "2026-12-30": {
      "archivo": "ncaamb_2026-12-30.json",
@@ -312,18 +312,18 @@
   "nhl": {
    "partidos": 16,
    "con_modelo": 16,
-   "kb": 650,
+   "kb": 651,
    "archivo": "nhl.json",
    "por_dia": {
     "2026-12-29": {
      "archivo": "nhl_2026-12-29.json",
      "partidos": 11,
-     "kb": 454
+     "kb": 456
     },
     "2026-12-30": {
      "archivo": "nhl_2026-12-30.json",
      "partidos": 5,
-     "kb": 197
+     "kb": 196
     }
    }
   },

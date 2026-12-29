@@ -397,25 +397,25 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 ### New Orleans Pelicans @ Detroit Pistons
 2026-12-30, 18:00 h CDMX · Little Caesars Arena
 
-- Pick 1: **Detroit Pistons gana**: 82.6 % de probabilidad, sin momio todavía. Conviene desde 1.22 (-455). Monto: 1,000 MXN solo a 1.22 (-455) o mejor.
+- Pick 1: **Detroit Pistons gana**: 82.0 % de probabilidad, sin momio todavía. Conviene desde 1.23 (-435). Monto: 1,000 MXN solo a 1.23 (-435) o mejor.
 
 **Predicciones**
-- Marcador esperado: New Orleans Pelicans 103.2, Detroit Pistons 116.8 (total 220.0)
-- Ganador: Detroit Pistons, 82.6 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Detroit Pistons 82.6 %, marcador 103.1 a 116.8 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: New Orleans Pelicans 103.8, Detroit Pistons 116.2 (total 220.0)
+- Ganador: Detroit Pistons, 82.0 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Detroit Pistons 82.0 %, marcador 103.7 a 116.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - New Orleans Pelicans: récord 8-26, racha L8, últimos 10: 1-9 (anota 105.5, recibe 111.9). Osciladores: forma -0.20, ataque -0.08, defensa -0.07, diferencia últimos 5 -3.3, bajando, RSI10 14.
 - Detroit Pistons: récord 19-13, racha W2, últimos 10: 5-5 (anota 111.3, recibe 111.9). Osciladores: forma -0.10, ataque +0.01, defensa +0.06, diferencia últimos 5 -4.3, estable, RSI10 47.
 - Entre ellos: Detroit Pistons ganó 5 de 9.
-- Bajas. Detroit Pistons: Tolu Smith (Day-To-Day), John Collins (Day-To-Day), Taurean Prince (Out), Jalen Duren (Out), Cade Cunningham (Out).
+- Bajas. Detroit Pistons: John Collins (Out), Tolu Smith (Day-To-Day), Taurean Prince (Out), Jalen Duren (Out), Cade Cunningham (Out).
 - Ángulos. A favor de Detroit Pistons: diferencia de descanso (3.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); revancha (perdio el ultimo cruce) (0.2 pp).
-- Ángulos. A favor de New Orleans Pelicans: gira del visitante (2+ seguidos de visita) (3.6 pp); Pitagoras (record arriba de su diferencial) (1.9 pp); supera al modelo en sus ultimos 10 (1.5 pp); racha en dosis (el mas caliente) (1.3 pp); perdio su ultimo juego (1.1 pp); record en juegos cerrados (0.5 pp); racha de 5+ derrotas (0.2 pp).
+- Ángulos. A favor de New Orleans Pelicans: gira del visitante (2+ seguidos de visita) (3.6 pp); ausencias (minutos de los que faltan) (3.4 pp); Pitagoras (record arriba de su diferencial) (1.9 pp); supera al modelo en sus ultimos 10 (1.5 pp); racha en dosis (el mas caliente) (1.3 pp); perdio su ultimo juego (1.1 pp); record en juegos cerrados (0.5 pp); racha de 5+ derrotas (0.2 pp).
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (-0.04 puntos); posesiones en sus juegos (-2.84 puntos); tasa de triples de los dos (-0.08 puntos).
 
 **Por qué Detroit Pistons gana**
-- A favor: nuestro modelo por su cuenta le da 82.6 %; últimos 10: 5 ganados contra 1 del rival.
-- En contra: la suma de ángulos va en contra (-5.9 pp).
+- A favor: nuestro modelo por su cuenta le da 82.0 %; últimos 10: 5 ganados contra 1 del rival.
+- En contra: la suma de ángulos va en contra (-9.2 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -489,7 +489,7 @@ _Lectura preliminar: se fija el día del partido._
 - Philadelphia 76ers: récord 21-11, racha W2, últimos 10: 4-6 (anota 106.0, recibe 113.1). Osciladores: forma -0.23, ataque -0.03, defensa +0.02, diferencia últimos 5 +0.4, bajando, RSI10 27.
 - Phoenix Suns: récord 16-16, racha W1, últimos 10: 6-4 (anota 111.1, recibe 112.5). Osciladores: forma +0.17, ataque -0.01, defensa -0.01, diferencia últimos 5 -1.1, subiendo, RSI10 44.
 - Entre ellos: Phoenix Suns ganó 5 de 8.
-- Bajas. Philadelphia 76ers: Joel Embiid (Day-To-Day), LeBron James (Day-To-Day), Ariel Hukporti (Out). Phoenix Suns: Dillon Brooks (Out), Koa Peat (Out), Mark Williams (Out).
+- Bajas. Philadelphia 76ers: Jaylen Brown (Day-To-Day), Joel Embiid (Day-To-Day), LeBron James (Day-To-Day), Ariel Hukporti (Out). Phoenix Suns: Dillon Brooks (Out), Koa Peat (Out), Mark Williams (Out).
 - Ángulos. A favor de Philadelphia 76ers: gira del visitante (2+ seguidos de visita) (3.6 pp); diferencia de descanso (3.2 pp); supera al modelo en sus ultimos 10 (1.9 pp).
 - Ángulos. A favor de Phoenix Suns: Pitagoras (record arriba de su diferencial) (2.4 pp); record en juegos cerrados (1.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.1 pp); racha en dosis (el mas caliente) (0.2 pp).
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (+0.28 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (-0.24 puntos); choque de ritmos (+0.10 puntos).
@@ -543,7 +543,7 @@ _Lectura preliminar: se fija el día del partido._
 - Houston Rockets: récord 22-9, racha L1, últimos 10: 6-4 (anota 116.6, recibe 110.4). Osciladores: forma -0.10, ataque +0.00, defensa +0.02, diferencia últimos 5 +1.5, estable, RSI10 74.
 - Golden State Warriors: récord 16-17, racha L1, últimos 10: 3-7 (anota 112.6, recibe 115.8). Osciladores: forma -0.17, ataque +0.00, defensa +0.01, diferencia últimos 5 -3.3, estable, RSI10 31.
 - Entre ellos: Golden State Warriors ganó 15 de 23.
-- Bajas. Golden State Warriors: Draymond Green (Day-To-Day), Al Horford (Day-To-Day), Stephen Curry (Day-To-Day), Will Richard (Day-To-Day), De'Anthony Melton (Out).
+- Bajas. Golden State Warriors: Anthony Davis (Day-To-Day), Al Horford (Day-To-Day), Stephen Curry (Day-To-Day), Will Richard (Day-To-Day), De'Anthony Melton (Out).
 - Ángulos. A favor de Golden State Warriors: conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp); supera al modelo en sus ultimos 10 (0.3 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.1 pp); perdio cerrado su ultimo juego (0.1 pp).
 - Ángulos. A favor de Houston Rockets: diferencia de descanso (3.2 pp); tercer juego en 4 noches (3.1 pp); cuarto juego en 6 noches (2.6 pp); record en juegos cerrados (2.4 pp); Pitagoras (record arriba de su diferencial) (0.9 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. Del total: tercer juego en 4 noches (cuenta) (+0.45 puntos); posesiones en sus juegos (-1.35 puntos); tasa de triples de los dos (+0.26 puntos); choque de ritmos (+0.03 puntos).

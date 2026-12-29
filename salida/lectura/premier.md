@@ -99,32 +99,32 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 ### Brentford @ Coventry City
 2026-12-30, 13:30 h CDMX · Coventry Building Society Arena
 
-- Pick 1: **Over 2.5**: 59.4 % de probabilidad, momio 1.61 (-165) en DraftKings, EV -4.6 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
-- Pick 2: **Brentford -0.5**: 53.8 % de probabilidad, momio 1.71 (-140) en DraftKings, EV -7.7 %. Conviene desde 1.86 (-116). Monto: 1,000 MXN solo a 1.86 (-116) o mejor.
+- Pick 1: **Over 2.5**: 59.7 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -5.2 %. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
+- Pick 2: **Brentford gana**: 55.7 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -3.1 %. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
 
 **Predicciones**
-- Marcador esperado: Brentford 1.9, Coventry City 1.2 (total 3.1)
-- Ganador: Brentford, 54.7 % (línea de la casa sin comisión)
-- Total: Over 2.5, 59.4 % (línea de la casa sin comisión)
-- Hándicap: Brentford -0.5, 53.8 % (línea de la casa sin comisión)
+- Marcador esperado: Brentford 2.0, Coventry City 1.1 (total 3.1)
+- Ganador: Brentford, 55.7 % (línea de la casa sin comisión)
+- Total: Over 2.5, 59.7 % (línea de la casa sin comisión)
+- Hándicap: Brentford -0.5, 55.2 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Brentford 52.0 %, marcador 1.9 a 1.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Brentford: récord 6-8-3, racha D1, últimos 10: 4-2, 4 empates (anota 1.6, recibe 0.9). Osciladores: forma +0.10, ataque +0.10, defensa -0.31, diferencia últimos 5 -0.8, estable, RSI10 71.
 - Coventry City: récord 5-1-11, racha L1, últimos 10: 3-6, 1 empate (anota 1.2, recibe 2.3). Osciladores: forma +0.06, ataque +0.40, defensa +0.15, diferencia últimos 5 -0.7, estable, RSI10 24.
 - Clima: 5 °C, viento 18 km/h, lluvia 8 %.
-- Mercado: Coventry City pasó de 32.4 % a 29.6 % desde la apertura; total quieto en 2.5.
+- Mercado: Coventry City pasó de 32.4 % a 28.3 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Brentford: perdio su ultimo juego (0.9 pp); racha en dosis (el mas caliente) (0.5 pp); supera al modelo en sus ultimos 10 (0.3 pp).
 - Ángulos. A favor de Coventry City: dominio de tiros o yardas (1.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); diferencia de descanso (0.6 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); goles por tiro a puerta en sus juegos (+0.04 goles); volumen de tiros a puerta en sus juegos (+0.06 goles).
 
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 59.5 %; sus últimos 10 juegos promedian 3.0 en total; los ángulos del total suman +0.12.
-- En contra: al momio de hoy (1.61) el valor esperado es -4.6 %.
+- En contra: al momio de hoy (1.59) el valor esperado es -5.2 %.
 
-**Por qué Brentford -0.5**
-- A favor: nuestro modelo por su cuenta le da 54.0 %; últimos 10: 4 ganados contra 3 del rival; la línea se movió 2.8 puntos hacia este lado.
-- En contra: la suma de ángulos va en contra (-1.2 pp); al momio de hoy (1.71) el valor esperado es -7.7 %; es casi un volado: 53.8 %.
+**Por qué Brentford gana**
+- A favor: nuestro modelo por su cuenta le da 52.0 %; últimos 10: 4 ganados contra 3 del rival; la línea se movió 4.1 puntos hacia este lado.
+- En contra: la suma de ángulos va en contra (-1.2 pp); al momio de hoy (1.74) el valor esperado es -3.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -133,12 +133,12 @@ _Lectura preliminar: se fija el día del partido._
 ### Nottingham Forest @ Newcastle United
 2026-12-30, 13:30 h CDMX · St. James' Park
 
-- Pick 1: **Over 2.5**: 51.6 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -5.5 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
+- Pick 1: **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 
 **Predicciones**
-- Marcador esperado: Nottingham Forest 1.2, Newcastle United 1.6 (total 2.7)
+- Marcador esperado: Nottingham Forest 1.2, Newcastle United 1.6 (total 2.8)
 - Ganador: Newcastle United, 45.7 % (línea de la casa sin comisión)
-- Total: Over 2.5, 51.6 % (línea de la casa sin comisión)
+- Total: Over 2.5, 52.6 % (línea de la casa sin comisión)
 - Hándicap: Nottingham Forest +0.5, 54.8 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Newcastle United 48.0 %, marcador 1.1 a 1.6 (visita, local). Es referencia, no otro pick.
 
@@ -154,7 +154,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 51.9 %.
-- En contra: al momio de hoy (1.83) el valor esperado es -5.5 %; es casi un volado: 51.6 %.
+- En contra: al momio de hoy (1.80) el valor esperado es -5.3 %; es casi un volado: 52.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -199,12 +199,12 @@ _Lectura preliminar: se fija el día del partido._
 2026-12-30, 13:30 h CDMX · Craven Cottage
 
 - Pick 1: **Arsenal gana**: 64.9 % de probabilidad, momio 1.50 (-200) en DraftKings, EV -2.6 %. Conviene desde 1.55 (-182). Monto: 1,000 MXN solo a 1.55 (-182) o mejor.
-- Pick 2: **Over 2.5**: 53.7 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -5.0 %. Conviene desde 1.87 (-115). Monto: 1,000 MXN solo a 1.87 (-115) o mejor.
+- Pick 2: **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 
 **Predicciones**
 - Marcador esperado: Arsenal 2.0, Fulham 0.8 (total 2.8)
 - Ganador: Arsenal, 64.9 % (línea de la casa sin comisión)
-- Total: Over 2.5, 53.7 % (línea de la casa sin comisión)
+- Total: Over 2.5, 52.6 % (línea de la casa sin comisión)
 - Hándicap: Fulham +1.5, 59.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Arsenal 57.3 %, marcador 1.6 a 0.8 (visita, local). Es referencia, no otro pick.
 
@@ -224,7 +224,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Over 2.5**
 - A favor: sus últimos 10 juegos promedian 2.6 en total.
-- En contra: nuestro modelo por su cuenta le da 44.7 %; los ángulos del total suman -0.14; al momio de hoy (1.77) el valor esperado es -5.0 %; es casi un volado: 53.7 %.
+- En contra: nuestro modelo por su cuenta le da 44.7 %; los ángulos del total suman -0.14; al momio de hoy (1.80) el valor esperado es -5.3 %; es casi un volado: 52.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -233,13 +233,13 @@ _Lectura preliminar: se fija el día del partido._
 ### AFC Bournemouth @ Crystal Palace
 2026-12-30, 13:30 h CDMX · Selhurst Park
 
-- Pick 1: **Over 2.5**: 56.9 % de probabilidad, momio 1.67 (-150) en DraftKings, EV -5.1 %. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
+- Pick 1: **Over 2.5**: 56.0 % de probabilidad, momio 1.69 (-145) en DraftKings, EV -5.4 %. Conviene desde 1.79 (-127). Monto: 1,000 MXN solo a 1.79 (-127) o mejor.
 
 **Predicciones**
-- Marcador esperado: AFC Bournemouth 1.7, Crystal Palace 1.2 (total 3.0)
-- Ganador: AFC Bournemouth, 48.3 % (línea de la casa sin comisión)
-- Total: Over 2.5, 56.9 % (línea de la casa sin comisión)
-- Hándicap: Crystal Palace +0.5, 51.5 % (línea de la casa sin comisión)
+- Marcador esperado: AFC Bournemouth 1.7, Crystal Palace 1.2 (total 2.9)
+- Ganador: AFC Bournemouth, 49.4 % (línea de la casa sin comisión)
+- Total: Over 2.5, 56.0 % (línea de la casa sin comisión)
+- Hándicap: Crystal Palace +0.5, 50.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: AFC Bournemouth 40.9 %, marcador 1.4 a 1.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -247,14 +247,14 @@ _Lectura preliminar: se fija el día del partido._
 - Crystal Palace: récord 3-4-10, racha D2, últimos 10: 1-6, 3 empates (anota 1.4, recibe 2.2). Osciladores: forma -0.12, ataque +0.17, defensa +0.13, diferencia últimos 5 +1.2, estable, RSI10 10.
 - Entre ellos: Crystal Palace ganó 2 de 8.
 - Clima: 7 °C, viento 17 km/h, lluvia 6 %.
-- Mercado: Crystal Palace pasó de 39.4 % a 36.0 % desde la apertura; total quieto en 2.5.
+- Mercado: Crystal Palace pasó de 39.4 % a 34.8 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AFC Bournemouth: dominio de tiros o yardas (5.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); supera al modelo en sus ultimos 10 (0.3 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Crystal Palace: perdio su ultimo juego (0.9 pp); diferencia de descanso (0.6 pp); racha en dosis (el mas caliente) (0.5 pp); perdio cerrado su ultimo juego (0.1 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); goles por tiro a puerta en sus juegos (+0.05 goles); volumen de tiros a puerta en sus juegos (+0.06 goles).
 
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 52.4 %; sus últimos 10 juegos promedian 3.0 en total; los ángulos del total suman +0.13.
-- En contra: al momio de hoy (1.67) el valor esperado es -5.1 %.
+- En contra: al momio de hoy (1.69) el valor esperado es -5.4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
