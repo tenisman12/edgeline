@@ -260,11 +260,11 @@ _Lectura preliminar: se fija el día del partido._
 - Jokerit: récord 12-23, racha W1, últimos 10: 5-5 (anota 2.9, recibe 3.0). Osciladores: forma +0.22, ataque +0.19, defensa -0.09, diferencia últimos 5 +0.3, subiendo, RSI10 47.
 - Entre ellos: Jokerit ganó 0 de 1.
 - Ángulos. A favor de Jokerit: carga de 7 dias (1.0 pp).
-- Ángulos. A favor de K-Espoo: revancha (perdio el ultimo cruce) (3.0 pp); tercer juego en 4 noches (0.4 pp); visita en segunda noche, local descansado (0.3 pp).
+- Ángulos. A favor de K-Espoo: revancha (perdio el ultimo cruce) (3.0 pp); tercer juego en 4 noches (0.4 pp); visita en segunda noche, local descansado (0.3 pp); mirando adelante (0.2 pp).
 - Ángulos. Del total: segunda noche (cuenta) (-0.01 goles); carga de 7 dias (suma) (+0.02 goles).
 
 **Por qué Jokerit gana**
 - A favor: nuestro modelo por su cuenta le da 55.0 %.
-- En contra: la suma de ángulos va en contra (-2.8 pp).
+- En contra: la suma de ángulos va en contra (-3.0 pp).
 
 _Lectura preliminar: se fija el día del partido._

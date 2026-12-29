@@ -65,7 +65,7 @@ _Lectura fija desde 2026-12-28 18:09: ya no cambia._
 - A favor: sus últimos 10 juegos promedian 8.8 en total.
 - En contra: los ángulos del total suman +1.16; al momio de hoy (1.86) el valor esperado es -0.6 %; es casi un volado: 53.4 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 18:09: ya no cambia._
 
 ---
 
@@ -101,7 +101,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 67.5 %; la suma de ángulos va a favor (+2.2 pp).
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 18:09: ya no cambia._
 
 ---
 
@@ -132,7 +132,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: sus últimos 10 juegos promedian 9.4 en total.
 - En contra: los ángulos del total suman +1.37.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 18:09: ya no cambia._
 
 ---
 
@@ -163,7 +163,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: sus últimos 10 juegos promedian 8.3 en total.
 - En contra: los ángulos del total suman +0.83.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-28 18:09: ya no cambia._
 
 ---
 

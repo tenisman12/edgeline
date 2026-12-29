@@ -2,6 +2,8 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
+Acierto de estas lecturas en AHL: 1 de 2 (50 %).
+
 ### Charlotte Checkers @ Cleveland Monsters
 2026-12-28, 17:30 h CDMX · Rocket Arena
 
@@ -95,27 +97,27 @@ _Lectura fija desde 2026-12-28 18:23: ya no cambia._
 ### Charlotte Checkers @ Cleveland Monsters
 2026-12-29, 17:30 h CDMX · Rocket Arena
 
-- Pick 1: **Charlotte Checkers gana**: 55.2 % de probabilidad, sin momio todavía. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+- Pick 1: **Charlotte Checkers gana**: 55.6 % de probabilidad, sin momio todavía. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
 
 **Predicciones**
-- Marcador esperado: Charlotte Checkers 3.1, Cleveland Monsters 2.9 (total 6.0)
-- Ganador: Charlotte Checkers, 55.2 % (nuestro modelo)
+- Marcador esperado: Charlotte Checkers 3.2, Cleveland Monsters 2.9 (total 6.1)
+- Ganador: Charlotte Checkers, 55.6 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
-- Hándicap: Cleveland Monsters +1.5, 70.3 % (nuestro modelo)
-- Goles por equipo: Cleveland Monsters: Under 3.5, 65.6 % (nuestro modelo recalibrado)
-- Goles por equipo: Charlotte Checkers: Under 3.5, 60.2 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Charlotte Checkers 55.2 %, marcador 3.1 a 2.9 (visita, local). Es referencia, no otro pick.
+- Hándicap: Cleveland Monsters +1.5, 69.6 % (nuestro modelo)
+- Goles por equipo: Cleveland Monsters: Under 3.5, 64.9 % (nuestro modelo recalibrado)
+- Goles por equipo: Charlotte Checkers: Under 3.5, 57.8 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Charlotte Checkers 55.6 %, marcador 3.2 a 2.9 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Charlotte Checkers: récord 16-16, racha L1, últimos 10: 4-6 (anota 2.2, recibe 3.0). Osciladores: forma -0.23, ataque -0.28, defensa +0.22, diferencia últimos 5 -2.1, bajando, RSI10 35.
-- Cleveland Monsters: récord 12-16, racha W1, últimos 10: 3-7 (anota 2.5, recibe 4.2). Osciladores: forma -0.17, ataque -0.21, defensa +0.21, diferencia últimos 5 -1.3, estable, RSI10 16.
-- Entre ellos: Cleveland Monsters ganó 5 de 8.
-- Ángulos. A favor de Charlotte Checkers: tras perder por 4 o mas (2.9 pp); un dia de diferencia de descanso (0.2 pp).
-- Ángulos. A favor de Cleveland Monsters: tras prorroga o shootout (0.2 pp).
-- Ángulos. Del total: prorroga en el anterior (cuenta) (-0.06 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
+- Charlotte Checkers: récord 17-16, racha W1, últimos 10: 5-5 (anota 2.5, recibe 2.9). Osciladores: forma -0.10, ataque -0.16, defensa +0.16, diferencia últimos 5 -1.3, estable, RSI10 42.
+- Cleveland Monsters: récord 12-17, racha L1, últimos 10: 3-7 (anota 2.7, recibe 4.2). Osciladores: forma -0.15, ataque -0.14, defensa +0.18, diferencia últimos 5 -1.3, estable, RSI10 17.
+- Entre ellos: Cleveland Monsters ganó 5 de 9.
+- Ángulos. A favor de Charlotte Checkers: gira del visitante (2+ seguidos de visita) (2.7 pp).
+- Ángulos. A favor de Cleveland Monsters: ida y vuelta: revancha inmediata (0.7 pp); revancha (perdio el ultimo cruce) (0.3 pp); tras perder en prorroga/SO (0.2 pp).
+- Ángulos. Del total: segunda noche (cuenta) (+0.16 goles); carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.11 goles).
 
 **Por qué Charlotte Checkers gana**
-- A favor: nuestro modelo por su cuenta le da 55.2 %; últimos 10: 4 ganados contra 3 del rival; la suma de ángulos va a favor (+2.8 pp).
+- A favor: nuestro modelo por su cuenta le da 55.6 %; últimos 10: 5 ganados contra 3 del rival; la suma de ángulos va a favor (+1.5 pp).
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._

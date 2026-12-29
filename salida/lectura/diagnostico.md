@@ -1,18 +1,18 @@
 # Diagnóstico de la corrida
 
-2026-12-28 19:44 CDMX. Se hace antes de escribir la lectura.
+2026-12-28 20:54 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
-- AHL: 7 partidos, último resultado 2026-12-27. Al día.
+- AHL: 7 partidos, último resultado 2026-12-28. Al día.
 - DEL: 5 partidos, último resultado 2026-12-27. Al día.
 - LIDOM: 2 partidos, último resultado 2026-12-27. Al día.
 - LIIGA: 4 partidos, último resultado 2026-12-28. Al día.
 - LMP: 7 partidos, último resultado 2026-12-27. Al día, con 4 partidos por revisar.
 - LVBP: 1 partidos, último resultado 2026-12-27. Al día.
-- NBA: 11 partidos, último resultado 2026-12-27. Al día.
+- NBA: 10 partidos, último resultado 2026-12-27. Al día.
 - NCAAFB: 3 partidos, último resultado 2026-12-28. Al día.
-- NCAAMB: 14 partidos, último resultado 2026-12-28. Al día.
-- NHL: 12 partidos, último resultado 2026-12-28. Al día.
+- NCAAMB: 13 partidos, último resultado 2026-12-28. Al día.
+- NHL: 11 partidos, último resultado 2026-12-28. Al día.
 - PREMIER: 3 partidos, último resultado 2026-12-27. Al día.
 
 **Partidos con algo por revisar**
@@ -23,12 +23,12 @@
 
 **Mercados donde no se le cree al modelo** (la probabilidad sale de la línea de la casa)
 - Total de NBA: el modelo promete 59 % y acierta 46 % en 478 casos
-- Total de NCAAFB: el modelo promete 60 % y acierta 49 % en 595 casos
+- Total de NCAAFB: el modelo promete 59 % y acierta 49 % en 596 casos
 
 **El modelo en los últimos 30 días** (lo que promete contra lo que acierta)
 - ABL Ganador: promete 59 %, acierta 64 % (31 casos)
-- AHL Ganador: promete 56 %, acierta 52 % (167 casos)
-- AHL Total: promete 58 %, acierta 59 % (167 casos)
+- AHL Ganador: promete 56 %, acierta 52 % (169 casos)
+- AHL Total: promete 58 %, acierta 59 % (169 casos)
 - ATP Ganador: promete 58 %, acierta 50 % (4 casos)
 - ATP Total: promete 57 %, acierta 50 % (4 casos)
 - BUNDESLIGA Ganador: promete 53 %, acierta 46 % (35 casos)
@@ -53,10 +53,10 @@
 - MLS Total: promete 59 %, acierta 44 % (16 casos)
 - NBA Ganador: promete 68 %, acierta 62 % (197 casos)
 - NBA Total: promete 57 %, acierta 44 % (197 casos)
-- NCAAFB Ganador: promete 69 %, acierta 72 % (90 casos)
-- NCAAFB Total: promete 60 %, acierta 62 % (90 casos)
-- NCAAMB Ganador: promete 82 %, acierta 82 % (235 casos)
-- NCAAMB Total: promete 60 %, acierta 52 % (213 casos)
+- NCAAFB Ganador: promete 69 %, acierta 72 % (91 casos)
+- NCAAFB Total: promete 60 %, acierta 62 % (91 casos)
+- NCAAMB Ganador: promete 82 %, acierta 82 % (238 casos)
+- NCAAMB Total: promete 60 %, acierta 52 % (216 casos)
 - NFL Ganador: promete 65 %, acierta 63 % (71 casos)
 - NFL Total: promete 59 %, acierta 49 % (71 casos)
 - NHL Ganador: promete 57 %, acierta 64 % (205 casos)
