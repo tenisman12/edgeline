@@ -143,12 +143,12 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 ### Louisville Cardinals @ Auburn Tigers
 2026-12-30, 10:30 h CDMX · EverBank Stadium
 
-- Pick 1: **Under 49.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1: **Over 50.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
-- Marcador esperado: Louisville Cardinals 17.8, Auburn Tigers 31.8 (total 49.5)
+- Marcador esperado: Louisville Cardinals 18.2, Auburn Tigers 32.2 (total 50.5)
 - Ganador: Auburn Tigers, 80.8 % (línea de la casa sin comisión)
-- Total: Under 49.5, 50.4 % (línea de la casa sin comisión)
+- Total: Over 50.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Auburn Tigers -14, 50.0 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Louisville Cardinals 57.0 %, marcador 27.1 a 28.9 (visita, local). Es referencia, no otro pick.
 
@@ -156,13 +156,13 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - Louisville Cardinals: récord 8-4, racha L1, últimos 10: 7-3 (anota 34.9, recibe 22.7). Osciladores: forma -0.01, ataque +0.06, defensa +0.02, diferencia últimos 5 +10.0, estable, RSI10 94.
 - Auburn Tigers: récord 8-4, racha W4, últimos 10: 6-4 (anota 28.9, recibe 26.2). Osciladores: forma +0.07, ataque +0.01, defensa +0.26, diferencia últimos 5 +9.1, estable, RSI10 58.
 - Clima: 8 °C, viento 9 km/h, lluvia 0 %.
-- Mercado: Auburn Tigers pasó de 70.0 % a 79.6 % desde la apertura; total quieto en 49.5; 96 % de los boletos al ganador van con Auburn Tigers; 62 % de los boletos del total van al Over.
+- Mercado: Auburn Tigers pasó de 70.0 % a 79.6 % desde la apertura; total de 49.5 a 50.5; 96 % de los boletos al ganador van con Auburn Tigers; 62 % de los boletos del total van al Over.
 - Ángulos. A favor de Auburn Tigers: racha en dosis (el mas caliente) (3.6 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp); perdio su ultimo juego (2.4 pp); segundo juego seguido de visita (2.1 pp); supera al modelo en sus ultimos 10 (0.7 pp).
 - Ángulos. A favor de Louisville Cardinals: perdio cerrado su ultimo juego (0.7 pp).
 
-**Por qué Under 49.5**
-- A favor: solo la probabilidad de la lectura.
-- En contra: nuestro modelo por su cuenta le da 35.5 %; sus últimos 10 juegos promedian 56.3 en total; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
+**Por qué Over 50.5**
+- A favor: nuestro modelo por su cuenta le da 62.1 %; sus últimos 10 juegos promedian 56.3 en total; la línea del total pasó de 49.5 a 50.5.
+- En contra: al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -177,7 +177,7 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Penn State Nittany Lions 20.2, Kentucky Wildcats 24.2 (total 44.5)
 - Ganador: Kentucky Wildcats, 62.8 % (línea de la casa sin comisión)
 - Total: Under 44.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: Kentucky Wildcats -4, 50.0 % (línea de la casa sin comisión)
+- Hándicap: Penn State Nittany Lions +4, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Penn State Nittany Lions 52.7 %, marcador 23.3 a 26.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**

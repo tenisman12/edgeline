@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NCAAMB: 4 de 6 (67 %).
+Acierto de estas lecturas en NCAAMB: 4 de 7 (57 %).
 
 ### Gardner-Webb Runnin' Bulldogs @ Kentucky Wildcats
 2026-12-28, 18:00 h CDMX · Rupp Arena
@@ -517,9 +517,9 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - Pick 1: **Nebraska Cornhuskers gana**: 99.5 % de probabilidad, sin momio todavía. Conviene desde 1.01 (-10000). Monto: 1,000 MXN solo a 1.01 (-10000) o mejor.
 
 **Predicciones**
-- Marcador esperado: New Haven Chargers 60.5, Nebraska Cornhuskers 79.0 (total 139.5)
+- Marcador esperado: New Haven Chargers 60.4, Nebraska Cornhuskers 79.0 (total 139.4)
 - Ganador: Nebraska Cornhuskers, 99.5 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Nebraska Cornhuskers 99.5 %, marcador 60.5 a 79.0 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Nebraska Cornhuskers 99.5 %, marcador 60.4 a 78.9 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - New Haven Chargers: récord 6-8, racha L3, últimos 10: 5-5 (anota 67.2, recibe 63.3). Osciladores: forma +0.07, ataque +0.05, defensa -0.06, diferencia últimos 5 -8.1, estable, RSI10 59.
@@ -539,24 +539,27 @@ _Lectura preliminar: se fija el día del partido._
 ### St. John's Red Storm @ Providence Friars
 2026-12-30, 17:00 h CDMX · Amica Mutual Pavilion
 
-- Pick 1: **St. John's Red Storm gana**: 68.2 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor.
+- Pick 1: **St. John's Red Storm gana**: 61.3 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -3.6 %. Conviene desde 1.64 (-156). Monto: 1,000 MXN solo a 1.64 (-156) o mejor.
 
 **Predicciones**
-- Marcador esperado: St. John's Red Storm 79.9, Providence Friars 73.5 (total 153.3)
-- Ganador: St. John's Red Storm, 68.2 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: St. John's Red Storm 68.2 %, marcador 79.9 a 73.5 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: St. John's Red Storm 78.5, Providence Friars 75.0 (total 153.5)
+- Ganador: St. John's Red Storm, 61.3 % (línea de la casa sin comisión)
+- Total: Under 153.5, 50.9 % (línea de la casa sin comisión)
+- Hándicap: St. John's Red Storm -3.5, 50.2 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: St. John's Red Storm 68.2 %, marcador 79.8 a 73.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - St. John's Red Storm: récord 12-2, racha W2, últimos 10: 8-2 (anota 85.0, recibe 71.2). Osciladores: forma -0.03, ataque +0.05, defensa +0.04, diferencia últimos 5 -3.7, estable, RSI10 94.
 - Providence Friars: récord 8-6, racha L2, últimos 10: 5-5 (anota 75.2, recibe 70.5). Osciladores: forma +0.05, ataque -0.09, defensa -0.13, diferencia últimos 5 +4.1, estable, RSI10 65.
 - Entre ellos: Providence Friars ganó 2 de 7.
+- Mercado: la línea del ganador no se ha movido; total de 152.5 a 153.5.
 - Ángulos. A favor de Providence Friars: Pitagoras (record arriba de su diferencial) (3.2 pp); gira del visitante (2+ seguidos de visita) (1.9 pp); record en juegos cerrados (0.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.1 pp).
 - Ángulos. A favor de St. John's Red Storm: racha en dosis (el mas caliente) (2.6 pp); perdio su ultimo juego (2.3 pp); diferencia de descanso (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); triples en sus juegos contra su temporada (-0.01 puntos); posesiones en sus juegos (+1.66 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos (+0.10 puntos).
 
 **Por qué St. John's Red Storm gana**
 - A favor: nuestro modelo por su cuenta le da 68.2 %; últimos 10: 8 ganados contra 5 del rival.
-- En contra: nada medido.
+- En contra: al momio de hoy (1.57) el valor esperado es -3.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -565,24 +568,27 @@ _Lectura preliminar: se fija el día del partido._
 ### USC Trojans @ Purdue Boilermakers
 2026-12-30, 17:00 h CDMX · Mackey Arena
 
-- Pick 1: **Purdue Boilermakers gana**: 56.8 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
+- Pick 1: **Over 144.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
-- Marcador esperado: USC Trojans 68.4, Purdue Boilermakers 77.8 (total 146.3)
-- Ganador: Purdue Boilermakers, 56.8 % (nuestro modelo)
+- Marcador esperado: USC Trojans 71.0, Purdue Boilermakers 73.5 (total 144.5)
+- Ganador: Purdue Boilermakers, 54.7 % (línea de la casa sin comisión)
+- Total: Over 144.5, 50.0 % (línea de la casa sin comisión)
+- Hándicap: USC Trojans +2.5, 50.2 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Purdue Boilermakers 56.8 %, marcador 68.4 a 77.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - USC Trojans: récord 13-1, racha W6, últimos 10: 9-1 (anota 79.5, recibe 63.7). Osciladores: forma +0.30, ataque -0.01, defensa -0.16, diferencia últimos 5 +12.0, subiendo, RSI10 98.
 - Purdue Boilermakers: récord 8-6, racha W4, últimos 10: 6-4 (anota 75.8, recibe 66.3). Osciladores: forma -0.12, ataque -0.06, defensa -0.06, diferencia últimos 5 +1.4, estable, RSI10 76.
 - Entre ellos: Purdue Boilermakers ganó 3 de 3.
+- Mercado: la línea del ganador no se ha movido; total quieto en 144.5.
 - Ángulos. A favor de Purdue Boilermakers: Pitagoras (record arriba de su diferencial) (4.3 pp); record en juegos cerrados (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.0 pp).
 - Ángulos. A favor de USC Trojans: racha en dosis (el mas caliente) (0.7 pp); diferencia de descanso (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.01 puntos); posesiones en sus juegos (-2.56 puntos); tasa de triples de los dos (+0.42 puntos); choque de ritmos (+0.50 puntos).
 
-**Por qué Purdue Boilermakers gana**
-- A favor: nuestro modelo por su cuenta le da 56.8 %; la suma de ángulos va a favor (+3.8 pp).
-- En contra: últimos 10: 6 ganados contra 9 del rival.
+**Por qué Over 144.5**
+- A favor: nuestro modelo por su cuenta le da 53.0 %; los ángulos del total suman +0.20.
+- En contra: sus últimos 10 juegos promedian 142.6 en total; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -591,23 +597,26 @@ _Lectura preliminar: se fija el día del partido._
 ### Duke Blue Devils @ Georgia Tech Yellow Jackets
 2026-12-30, 18:30 h CDMX · McCamish Pavilion
 
-- Pick 1: **Duke Blue Devils gana**: 97.0 % de probabilidad, sin momio todavía. Conviene desde 1.04 (-2500). Monto: 1,000 MXN solo a 1.04 (-2500) o mejor.
+- Pick 1: **Over 155.5**: 50.2 % de probabilidad, momio 1.90 (-111) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
-- Marcador esperado: Duke Blue Devils 84.0, Georgia Tech Yellow Jackets 67.8 (total 151.9)
+- Marcador esperado: Duke Blue Devils 88.0, Georgia Tech Yellow Jackets 67.5 (total 155.5)
 - Ganador: Duke Blue Devils, 97.0 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Duke Blue Devils 97.0 %, marcador 84.0 a 67.8 (visita, local). Es referencia, no otro pick.
+- Total: Over 155.5, 50.2 % (línea de la casa sin comisión)
+- Hándicap: Georgia Tech Yellow Jackets +20.5, 51.1 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: Duke Blue Devils 97.0 %, marcador 84.1 a 67.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Duke Blue Devils: récord 11-2, racha W8, últimos 10: 9-1 (anota 79.6, recibe 63.6). Osciladores: forma +0.00, ataque -0.03, defensa +0.00, diferencia últimos 5 +6.7, estable, RSI10 90.
 - Georgia Tech Yellow Jackets: récord 8-6, racha W1, últimos 10: 4-6 (anota 81.0, recibe 81.8). Osciladores: forma -0.03, ataque +0.10, defensa +0.07, diferencia últimos 5 -1.5, estable, RSI10 46.
 - Entre ellos: Georgia Tech Yellow Jackets ganó 1 de 5.
+- Mercado: total quieto en 155.5.
 - Ángulos. A favor de Duke Blue Devils: tras ganar por mucho (3.8 pp); racha en dosis (el mas caliente) (2.6 pp); Pitagoras (record arriba de su diferencial) (2.1 pp); record en juegos cerrados (0.2 pp).
 - Ángulos. A favor de Georgia Tech Yellow Jackets: gira del visitante (2+ seguidos de visita) (1.9 pp); diferencia de descanso (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.0 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+1.03 puntos); triples en sus juegos contra su temporada (+0.03 puntos); posesiones en sus juegos (-1.03 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos (+0.29 puntos).
 
-**Por qué Duke Blue Devils gana**
-- A favor: nuestro modelo por su cuenta le da 97.0 %; últimos 10: 9 ganados contra 4 del rival; la suma de ángulos va a favor (+6.6 pp).
-- En contra: nada medido.
+**Por qué Over 155.5**
+- A favor: los ángulos del total suman +1.48.
+- En contra: nuestro modelo por su cuenta le da 39.6 %; sus últimos 10 juegos promedian 153.0 en total; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
 
 _Lectura preliminar: se fija el día del partido._

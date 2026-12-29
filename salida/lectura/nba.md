@@ -408,7 +408,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - New Orleans Pelicans: récord 8-26, racha L8, últimos 10: 1-9 (anota 105.5, recibe 111.9). Osciladores: forma -0.20, ataque -0.08, defensa -0.07, diferencia últimos 5 -3.3, bajando, RSI10 14.
 - Detroit Pistons: récord 19-13, racha W2, últimos 10: 5-5 (anota 111.3, recibe 111.9). Osciladores: forma -0.10, ataque +0.01, defensa +0.06, diferencia últimos 5 -4.3, estable, RSI10 47.
 - Entre ellos: Detroit Pistons ganó 5 de 9.
-- Bajas. Detroit Pistons: John Collins (Out), Tolu Smith (Day-To-Day), Taurean Prince (Out), Jalen Duren (Out), Cade Cunningham (Out).
+- Bajas. Detroit Pistons: Tolu Smith (Day-To-Day), Jalen Duren (Out), John Collins (Out), Taurean Prince (Out), Cade Cunningham (Out).
 - Ángulos. A favor de Detroit Pistons: diferencia de descanso (3.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. A favor de New Orleans Pelicans: gira del visitante (2+ seguidos de visita) (3.6 pp); ausencias (minutos de los que faltan) (3.4 pp); Pitagoras (record arriba de su diferencial) (1.9 pp); supera al modelo en sus ultimos 10 (1.5 pp); racha en dosis (el mas caliente) (1.3 pp); perdio su ultimo juego (1.1 pp); record en juegos cerrados (0.5 pp); racha de 5+ derrotas (0.2 pp).
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (-0.04 puntos); posesiones en sus juegos (-2.84 puntos); tasa de triples de los dos (-0.08 puntos).
@@ -424,24 +424,24 @@ _Lectura preliminar: se fija el día del partido._
 ### Washington Wizards @ Toronto Raptors
 2026-12-30, 18:30 h CDMX · Scotiabank Arena
 
-- Pick 1: **Toronto Raptors gana**: 61.1 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 1,000 MXN solo a 1.64 (-156) o mejor.
+- Pick 1: **Toronto Raptors gana**: 65.7 % de probabilidad, sin momio todavía. Conviene desde 1.53 (-189). Monto: 1,000 MXN solo a 1.53 (-189) o mejor.
 
 **Predicciones**
 - Marcador esperado: Washington Wizards 106.6, Toronto Raptors 113.4 (total 220.0)
-- Ganador: Toronto Raptors, 61.1 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Toronto Raptors 61.1 %, marcador 106.6 a 113.4 (visita, local). Es referencia, no otro pick.
+- Ganador: Toronto Raptors, 65.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Toronto Raptors 65.7 %, marcador 106.6 a 113.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Washington Wizards: récord 12-21, racha L1, últimos 10: 4-6 (anota 107.1, recibe 112.7). Osciladores: forma +0.17, ataque -0.04, defensa -0.07, diferencia últimos 5 +5.7, subiendo, RSI10 21.
 - Toronto Raptors: récord 13-19, racha W1, últimos 10: 4-6 (anota 105.3, recibe 110.8). Osciladores: forma -0.05, ataque -0.07, defensa +0.00, diferencia últimos 5 -9.6, estable, RSI10 26.
 - Entre ellos: Toronto Raptors ganó 11 de 17.
-- Bajas. Washington Wizards: Kristaps Porzingis (Out), Moses Moody (Out), Draymond Green (Day-To-Day), Kyshawn George (Day-To-Day), Will Riley (Day-To-Day). Toronto Raptors: Scottie Barnes (Out), Trayce Jackson-Davis (Out), Kawhi Leonard (Out).
+- Bajas. Washington Wizards: Kristaps Porzingis (Out), Moses Moody (Out), Draymond Green (Day-To-Day), Kyshawn George (Day-To-Day), Will Riley (Day-To-Day). Toronto Raptors: Immanuel Quickley (Day-To-Day), Scottie Barnes (Out), Trayce Jackson-Davis (Out), Kawhi Leonard (Out).
 - Ángulos. A favor de Toronto Raptors: Pitagoras (record arriba de su diferencial) (2.4 pp); conversion neta (PDO, BABIP, triples, perdidas) (2.2 pp); supera al modelo en sus ultimos 10 (1.0 pp).
 - Ángulos. A favor de Washington Wizards: diferencia de descanso (3.2 pp); gira del visitante (2+ seguidos de visita) (1.8 pp); perdio su ultimo juego (1.1 pp); record en juegos cerrados (0.7 pp); racha en dosis (el mas caliente) (0.4 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.18 puntos); posesiones en sus juegos (-0.88 puntos); tasa de triples de los dos (+0.04 puntos); choque de ritmos (+0.30 puntos).
 
 **Por qué Toronto Raptors gana**
-- A favor: nuestro modelo por su cuenta le da 61.1 %.
+- A favor: nuestro modelo por su cuenta le da 65.7 %.
 - En contra: la suma de ángulos va en contra (-1.8 pp).
 
 _Lectura preliminar: se fija el día del partido._
@@ -478,25 +478,25 @@ _Lectura preliminar: se fija el día del partido._
 ### Philadelphia 76ers @ Phoenix Suns
 2026-12-30, 20:00 h CDMX · Mortgage Matchup Center
 
-- Pick 1: **Phoenix Suns gana**: 59.1 % de probabilidad, sin momio todavía. Conviene desde 1.70 (-143). Monto: 1,000 MXN solo a 1.70 (-143) o mejor.
+- Pick 1: **Phoenix Suns gana**: 60.7 % de probabilidad, sin momio todavía. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
 
 **Predicciones**
-- Marcador esperado: Philadelphia 76ers 109.0, Phoenix Suns 109.7 (total 218.7)
-- Ganador: Phoenix Suns, 59.1 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Phoenix Suns 59.1 %, marcador 108.9 a 109.6 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Philadelphia 76ers 108.1, Phoenix Suns 110.6 (total 218.7)
+- Ganador: Phoenix Suns, 60.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Phoenix Suns 60.7 %, marcador 108.1 a 110.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Philadelphia 76ers: récord 21-11, racha W2, últimos 10: 4-6 (anota 106.0, recibe 113.1). Osciladores: forma -0.23, ataque -0.03, defensa +0.02, diferencia últimos 5 +0.4, bajando, RSI10 27.
 - Phoenix Suns: récord 16-16, racha W1, últimos 10: 6-4 (anota 111.1, recibe 112.5). Osciladores: forma +0.17, ataque -0.01, defensa -0.01, diferencia últimos 5 -1.1, subiendo, RSI10 44.
 - Entre ellos: Phoenix Suns ganó 5 de 8.
-- Bajas. Philadelphia 76ers: Jaylen Brown (Day-To-Day), Joel Embiid (Day-To-Day), LeBron James (Day-To-Day), Ariel Hukporti (Out). Phoenix Suns: Dillon Brooks (Out), Koa Peat (Out), Mark Williams (Out).
+- Bajas. Philadelphia 76ers: Jaylen Brown (Out), Joel Embiid (Day-To-Day), LeBron James (Day-To-Day), Ariel Hukporti (Out). Phoenix Suns: Dillon Brooks (Out), Koa Peat (Out), Mark Williams (Out).
 - Ángulos. A favor de Philadelphia 76ers: gira del visitante (2+ seguidos de visita) (3.6 pp); diferencia de descanso (3.2 pp); supera al modelo en sus ultimos 10 (1.9 pp).
-- Ángulos. A favor de Phoenix Suns: Pitagoras (record arriba de su diferencial) (2.4 pp); record en juegos cerrados (1.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.1 pp); racha en dosis (el mas caliente) (0.2 pp).
+- Ángulos. A favor de Phoenix Suns: ausencias (minutos de los que faltan) (4.7 pp); Pitagoras (record arriba de su diferencial) (2.4 pp); record en juegos cerrados (1.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.1 pp); racha en dosis (el mas caliente) (0.2 pp).
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (+0.28 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (-0.24 puntos); choque de ritmos (+0.10 puntos).
 
 **Por qué Phoenix Suns gana**
-- A favor: nuestro modelo por su cuenta le da 59.1 %; últimos 10: 6 ganados contra 4 del rival.
-- En contra: la suma de ángulos va en contra (-3.7 pp).
+- A favor: nuestro modelo por su cuenta le da 60.7 %; últimos 10: 6 ganados contra 4 del rival; la suma de ángulos va a favor (+1.0 pp).
+- En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -532,24 +532,24 @@ _Lectura preliminar: se fija el día del partido._
 ### Houston Rockets @ Golden State Warriors
 2026-12-30, 21:00 h CDMX · Chase Center
 
-- Pick 1: **Houston Rockets gana**: 67.6 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
+- Pick 1: **Houston Rockets gana**: 67.2 % de probabilidad, sin momio todavía. Conviene desde 1.49 (-204). Monto: 1,000 MXN solo a 1.49 (-204) o mejor.
 
 **Predicciones**
 - Marcador esperado: Houston Rockets 114.9, Golden State Warriors 109.1 (total 224.1)
-- Ganador: Houston Rockets, 67.6 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Houston Rockets 67.6 %, marcador 114.9 a 109.1 (visita, local). Es referencia, no otro pick.
+- Ganador: Houston Rockets, 67.2 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Houston Rockets 67.2 %, marcador 114.9 a 109.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Houston Rockets: récord 22-9, racha L1, últimos 10: 6-4 (anota 116.6, recibe 110.4). Osciladores: forma -0.10, ataque +0.00, defensa +0.02, diferencia últimos 5 +1.5, estable, RSI10 74.
 - Golden State Warriors: récord 16-17, racha L1, últimos 10: 3-7 (anota 112.6, recibe 115.8). Osciladores: forma -0.17, ataque +0.00, defensa +0.01, diferencia últimos 5 -3.3, estable, RSI10 31.
 - Entre ellos: Golden State Warriors ganó 15 de 23.
-- Bajas. Golden State Warriors: Anthony Davis (Day-To-Day), Al Horford (Day-To-Day), Stephen Curry (Day-To-Day), Will Richard (Day-To-Day), De'Anthony Melton (Out).
+- Bajas. Houston Rockets: Tari Eason (Day-To-Day). Golden State Warriors: Anthony Davis (Day-To-Day), Al Horford (Day-To-Day), Stephen Curry (Day-To-Day), Will Richard (Day-To-Day), De'Anthony Melton (Out).
 - Ángulos. A favor de Golden State Warriors: conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp); supera al modelo en sus ultimos 10 (0.3 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.1 pp); perdio cerrado su ultimo juego (0.1 pp).
 - Ángulos. A favor de Houston Rockets: diferencia de descanso (3.2 pp); tercer juego en 4 noches (3.1 pp); cuarto juego en 6 noches (2.6 pp); record en juegos cerrados (2.4 pp); Pitagoras (record arriba de su diferencial) (0.9 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. Del total: tercer juego en 4 noches (cuenta) (+0.45 puntos); posesiones en sus juegos (-1.35 puntos); tasa de triples de los dos (+0.26 puntos); choque de ritmos (+0.03 puntos).
 
 **Por qué Houston Rockets gana**
-- A favor: nuestro modelo por su cuenta le da 67.6 %; últimos 10: 6 ganados contra 3 del rival; la suma de ángulos va a favor (+11.5 pp).
+- A favor: nuestro modelo por su cuenta le da 67.2 %; últimos 10: 6 ganados contra 3 del rival; la suma de ángulos va a favor (+11.5 pp).
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._

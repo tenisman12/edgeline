@@ -139,7 +139,7 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Nottingham Forest 1.2, Newcastle United 1.6 (total 2.8)
 - Ganador: Newcastle United, 45.7 % (línea de la casa sin comisión)
 - Total: Over 2.5, 52.6 % (línea de la casa sin comisión)
-- Hándicap: Nottingham Forest +0.5, 54.8 % (línea de la casa sin comisión)
+- Hándicap: Nottingham Forest +0.5, 53.8 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Newcastle United 48.0 %, marcador 1.1 a 1.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -177,7 +177,6 @@ _Lectura preliminar: se fija el día del partido._
 - Sunderland: récord 4-5-8, racha W1, últimos 10: 3-3, 4 empates (anota 1.0, recibe 1.1). Osciladores: forma +0.10, ataque -0.05, defensa -0.33, diferencia últimos 5 +1.0, estable, RSI10 44.
 - Manchester United: récord 3-5-9, racha W1, últimos 10: 2-7, 1 empate (anota 1.3, recibe 2.5). Osciladores: forma -0.38, ataque -0.21, defensa +1.08, diferencia últimos 5 +0.6, bajando, RSI10 20.
 - Entre ellos: Manchester United ganó 1 de 2.
-- Clima: 4 °C, viento 10 km/h, lluvia 89 %.
 - Mercado: Manchester United pasó de 73.4 % a 77.0 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Manchester United: dominio de tiros o yardas (2.5 pp); diferencia de descanso (0.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.5 pp).
 - Ángulos. A favor de Sunderland: record en juegos cerrados (0.3 pp); supera al modelo en sus ultimos 10 (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
@@ -198,28 +197,29 @@ _Lectura preliminar: se fija el día del partido._
 ### Arsenal @ Fulham
 2026-12-30, 13:30 h CDMX · Craven Cottage
 
-- Pick 1: **Arsenal gana**: 64.9 % de probabilidad, momio 1.50 (-200) en DraftKings, EV -2.6 %. Conviene desde 1.55 (-182). Monto: 1,000 MXN solo a 1.55 (-182) o mejor.
+- Pick 1: **Arsenal gana**: 64.4 % de probabilidad, momio 1.51 (-195) en DraftKings, EV -2.6 %. Conviene desde 1.56 (-179). Monto: 1,000 MXN solo a 1.56 (-179) o mejor.
 - Pick 2: **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 
 **Predicciones**
 - Marcador esperado: Arsenal 2.0, Fulham 0.8 (total 2.8)
-- Ganador: Arsenal, 64.9 % (línea de la casa sin comisión)
+- Ganador: Arsenal, 64.4 % (línea de la casa sin comisión)
 - Total: Over 2.5, 52.6 % (línea de la casa sin comisión)
-- Hándicap: Fulham +1.5, 59.9 % (línea de la casa sin comisión)
+- Hándicap: Fulham +1.5, 60.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Arsenal 57.3 %, marcador 1.6 a 0.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Arsenal: récord 11-5-1, racha D1, últimos 10: 5-0, 5 empates (anota 1.8, recibe 1.0). Osciladores: forma -0.05, ataque +0.09, defensa +0.33, diferencia últimos 5 -0.1, estable, RSI10 100.
 - Fulham: récord 2-7-8, racha L3, últimos 10: 1-4, 5 empates (anota 0.8, recibe 1.7). Osciladores: forma -0.07, ataque -0.16, defensa +0.42, diferencia últimos 5 -1.6, estable, RSI10 9.
 - Entre ellos: Fulham ganó 1 de 8.
-- Mercado: Fulham pasó de 24.1 % a 18.8 % desde la apertura; total quieto en 2.5.
+- Clima: 7 °C, viento 18 km/h, lluvia 6 %.
+- Mercado: Fulham pasó de 24.1 % a 18.9 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Arsenal: dominio de tiros o yardas (5.3 pp); racha en dosis (el mas caliente) (1.5 pp); perdio su ultimo juego (0.9 pp); tras perder por 3 o mas (0.8 pp); sequia de anotacion (0.7 pp); diferencia de descanso (0.6 pp); record en juegos cerrados (0.4 pp); derbi (el no favorito) (0.3 pp); supera al modelo en sus ultimos 10 (0.3 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Fulham: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); derbi (misma ciudad) (-0.15 goles); tras paliza (cuenta) (-0.06 goles); sequia de anotacion (cuenta) (+0.02 goles); volumen de tiros a puerta en sus juegos (+0.03 goles).
 
 **Por qué Arsenal gana**
-- A favor: nuestro modelo por su cuenta le da 57.3 %; últimos 10: 5 ganados contra 1 del rival; la suma de ángulos va a favor (+10.0 pp); la línea se movió 5.4 puntos hacia este lado.
-- En contra: al momio de hoy (1.50) el valor esperado es -2.6 %.
+- A favor: nuestro modelo por su cuenta le da 57.3 %; últimos 10: 5 ganados contra 1 del rival; la suma de ángulos va a favor (+10.0 pp); la línea se movió 5.2 puntos hacia este lado.
+- En contra: al momio de hoy (1.51) el valor esperado es -2.6 %.
 
 **Por qué Over 2.5**
 - A favor: sus últimos 10 juegos promedian 2.6 en total.
@@ -245,6 +245,7 @@ _Lectura preliminar: se fija el día del partido._
 - AFC Bournemouth: récord 6-5-6, racha L1, últimos 10: 5-3, 2 empates (anota 1.3, recibe 1.0). Osciladores: forma +0.03, ataque +0.00, defensa -0.13, diferencia últimos 5 -1.8, estable, RSI10 60.
 - Crystal Palace: récord 3-4-10, racha D2, últimos 10: 1-6, 3 empates (anota 1.4, recibe 2.2). Osciladores: forma -0.12, ataque +0.17, defensa +0.13, diferencia últimos 5 +1.2, estable, RSI10 10.
 - Entre ellos: Crystal Palace ganó 2 de 8.
+- Clima: 7 °C, viento 18 km/h, lluvia 6 %.
 - Mercado: Crystal Palace pasó de 39.4 % a 34.8 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AFC Bournemouth: dominio de tiros o yardas (5.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); supera al modelo en sus ultimos 10 (0.3 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Crystal Palace: perdio su ultimo juego (0.9 pp); diferencia de descanso (0.6 pp); racha en dosis (el mas caliente) (0.5 pp); perdio cerrado su ultimo juego (0.1 pp).

@@ -642,12 +642,12 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 2026-12-30, 15:00 h CDMX · UBS Arena
 
 - Pick 1: **Washington Capitals gana**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
-- Pick 2: **Under 6.5**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+- Pick 2: **Over 5.5**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
 
 **Predicciones**
-- Marcador esperado: Washington Capitals 3.3, New York Islanders 3.0 (total 6.3)
+- Marcador esperado: Washington Capitals 3.1, New York Islanders 2.9 (total 6.0)
 - Ganador: Washington Capitals, 55.1 % (línea de la casa sin comisión)
-- Total: Under 6.5, 55.1 % (línea de la casa sin comisión)
+- Total: Over 5.5, 55.1 % (línea de la casa sin comisión)
 - Hándicap: New York Islanders +1.5, 65.8 % (línea de la casa sin comisión)
 - Goles por equipo: New York Islanders: Under 3.5, 58.9 % (nuestro modelo)
 - Goles por equipo: Washington Capitals: Under 3.5, 54.9 % (nuestro modelo)
@@ -659,7 +659,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - New York Islanders: récord 19-20, racha W1, últimos 10: 5-5 (anota 2.7, recibe 2.8). Osciladores: forma +0.07, ataque -0.05, defensa -0.09, diferencia últimos 5 +0.8, estable, RSI10 47.
 - Entre ellos: New York Islanders ganó 17 de 40.
 - Bajas. Washington Capitals: Jordan Kyrou (Day-To-Day), Boone Jenner (Injured Reserve). New York Islanders: Bo Horvat (Injured Reserve), Mitchell Chaffee (Out), Anthony Duclair (Injured Reserve), Kyle Palmieri (Injured Reserve), Alexander Romanov (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 89 % de los boletos al ganador van con Washington Capitals.
+- Mercado: la línea del ganador no se ha movido; total de 6.5 a 5.5; 89 % de los boletos al ganador van con Washington Capitals.
 - Ángulos. A favor de New York Islanders: un dia de diferencia de descanso (1.7 pp); supera al modelo en sus ultimos 10 (1.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.9 pp); racha en dosis (el mas caliente) (0.4 pp).
 - Ángulos. A favor de Washington Capitals: dominio de tiros o yardas (3.8 pp); Pitagoras (record arriba de su diferencial) (0.5 pp); record en juegos cerrados (0.2 pp); partido anterior fisico (castigos) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.02 goles); volumen de tiros en sus juegos (-0.05 goles).
@@ -668,9 +668,9 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 54.6 %; últimos 10: 8 ganados contra 5 del rival.
 - En contra: al momio de hoy (1.74) el valor esperado es -4.0 %.
 
-**Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 55.6 %; sus últimos 10 juegos promedian 6.0 en total; los ángulos del total suman -0.19.
-- En contra: al momio de hoy (1.74) el valor esperado es -4.0 %.
+**Por qué Over 5.5**
+- A favor: nuestro modelo por su cuenta le da 60.4 %; sus últimos 10 juegos promedian 6.0 en total.
+- En contra: la línea del total pasó de 6.5 a 5.5; los ángulos del total suman -0.19; al momio de hoy (1.74) el valor esperado es -4.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -685,7 +685,7 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Buffalo Sabres 3.0, Florida Panthers 3.6 (total 6.7)
 - Ganador: Florida Panthers, 60.4 % (línea de la casa sin comisión)
 - Total: Over 6.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Buffalo Sabres +1.5, 62.3 % (línea de la casa sin comisión)
+- Hándicap: Buffalo Sabres +1.5, 60.9 % (línea de la casa sin comisión)
 - Goles por equipo: Florida Panthers: Under 3.5, 51.0 % (nuestro modelo)
 - Goles por equipo: Buffalo Sabres: Under 3.5, 57.6 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Florida Panthers 53.7 %, marcador 3.2 a 3.5 (visita, local). Es referencia, no otro pick.
@@ -719,7 +719,7 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Edmonton Oilers 3.4, Boston Bruins 3.1 (total 6.5)
 - Ganador: Edmonton Oilers, 55.1 % (línea de la casa sin comisión)
 - Total: Under 6.5, 52.2 % (línea de la casa sin comisión)
-- Hándicap: Boston Bruins +1.5, 66.4 % (línea de la casa sin comisión)
+- Hándicap: Boston Bruins +1.5, 66.9 % (línea de la casa sin comisión)
 - Goles por equipo: Boston Bruins: Under 3.5, 59.1 % (nuestro modelo)
 - Goles por equipo: Edmonton Oilers: Under 3.5, 58.0 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Edmonton Oilers 52.3 %, marcador 3.2 a 3.1 (visita, local). Es referencia, no otro pick.
@@ -730,7 +730,7 @@ _Lectura preliminar: se fija el día del partido._
 - Boston Bruins: récord 21-18, racha W2, últimos 10: 4-6 (anota 3.0, recibe 3.5). Osciladores: forma -0.12, ataque -0.06, defensa +0.18, diferencia últimos 5 -0.7, estable, RSI10 41.
 - Entre ellos: Boston Bruins ganó 6 de 14.
 - Bajas. Edmonton Oilers: Shakir Mukhamadullin (Day-To-Day), Trent Frederic (Injured Reserve), Frederik Andersen (Injured Reserve), Zach Hyman (Injured Reserve), Filip Hallander (Injured Reserve). Boston Bruins: Will Borgen (Injured Reserve), Hampus Lindholm (Injured Reserve), Nikita Zadorov (Injured Reserve), Elias Lindholm (Injured Reserve).
-- Mercado: Boston Bruins pasó de 45.7 % a 44.9 % desde la apertura; total quieto en 6.5.
+- Mercado: Boston Bruins pasó de 45.7 % a 44.9 % desde la apertura; total quieto en 6.5; 91 % de los boletos al ganador van con Edmonton Oilers.
 - Ángulos. A favor de Boston Bruins: supera al modelo en sus ultimos 10 (2.0 pp); tercer juego en 4 noches (1.9 pp); un dia de diferencia de descanso (1.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.7 pp); partido anterior fisico (castigos) (0.3 pp).
 - Ángulos. A favor de Edmonton Oilers: dominio de tiros o yardas (4.2 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); gira del visitante (2+ seguidos de visita) (0.6 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); record en juegos cerrados (0.3 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.05 goles); volumen de tiros en sus juegos (-0.16 goles).
@@ -801,7 +801,7 @@ _Lectura preliminar: se fija el día del partido._
 - Los Angeles Kings: récord 17-20, racha W3, últimos 10: 5-5 (anota 3.6, recibe 3.2). Osciladores: forma +0.05, ataque +0.24, defensa +0.02, diferencia últimos 5 +1.8, estable, RSI10 58.
 - Entre ellos: Los Angeles Kings ganó 7 de 15.
 - Bajas. Toronto Maple Leafs: Miles Wood (Injured Reserve), Marshall Rifai (Injured Reserve), Max Domi (Injured Reserve), Elvis Merzlikins (Injured Reserve), William Villeneuve (Injured Reserve). Los Angeles Kings: Mikey Anderson (Injured Reserve), Darcy Kuemper (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 99 % de los boletos al ganador van con Los Angeles Kings.
 - Ángulos. A favor de Los Angeles Kings: dominio de tiros o yardas (4.6 pp); racha de 5+ derrotas (1.6 pp); record en juegos cerrados (1.4 pp); tras perder en prorroga/SO (1.1 pp); Pitagoras (record arriba de su diferencial) (0.5 pp); partido anterior fisico (castigos) (0.3 pp); frio contra caliente (hacia el frio) (0.1 pp).
 - Ángulos. A favor de Toronto Maple Leafs: supera al modelo en sus ultimos 10 (1.8 pp); carga de 7 dias (1.3 pp); racha en dosis (el mas caliente) (1.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.0 pp); perdio su ultimo juego (0.8 pp); gira del visitante (2+ seguidos de visita) (0.6 pp); tras prorroga o shootout (0.3 pp); perdio cerrado su ultimo juego (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.09 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (+0.03 goles); volumen de tiros en sus juegos (+0.04 goles).

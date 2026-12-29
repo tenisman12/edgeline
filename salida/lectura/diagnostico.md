@@ -1,6 +1,6 @@
 # Diagnóstico de la corrida
 
-2026-12-29 14:19 CDMX. Se hace antes de escribir la lectura.
+2026-12-29 15:41 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - AHL: 15 partidos, último resultado 2026-12-28. Al día.
@@ -13,7 +13,7 @@
 - NCAAFB: 5 partidos, último resultado 2026-12-28. Al día.
 - NCAAMB: 15 partidos, último resultado 2026-12-29. Al día.
 - NHL: 16 partidos, último resultado 2026-12-28. Al día.
-- PREMIER: 8 partidos, último resultado 2026-12-27. Al día.
+- PREMIER: 7 partidos, último resultado 2026-12-27. Al día.
 - SHL: 6 partidos, último resultado 2026-12-28. Al día.
 
 **Partidos con algo por revisar**
@@ -56,8 +56,8 @@
 - NBA Total: promete 56 %, acierta 44 % (196 casos)
 - NCAAFB Ganador: promete 64 %, acierta 74 % (38 casos)
 - NCAAFB Total: promete 60 %, acierta 63 % (38 casos)
-- NCAAMB Ganador: promete 84 %, acierta 84 % (167 casos)
-- NCAAMB Total: promete 59 %, acierta 54 % (155 casos)
+- NCAAMB Ganador: promete 85 %, acierta 84 % (168 casos)
+- NCAAMB Total: promete 59 %, acierta 55 % (156 casos)
 - NFL Ganador: promete 65 %, acierta 64 % (72 casos)
 - NFL Total: promete 59 %, acierta 50 % (72 casos)
 - NHL Ganador: promete 57 %, acierta 63 % (198 casos)
