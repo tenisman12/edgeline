@@ -10,12 +10,12 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - Pick 1: **Tiburones de La Guaira gana**: 55.5 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor.
 
 **Predicciones**
-- Marcador esperado: Navegantes del Magallanes 6.3, Tiburones de La Guaira 6.8 (total 13.1)
+- Marcador esperado: Navegantes del Magallanes 6.3, Tiburones de La Guaira 6.7 (total 13.0)
 - Ganador: Tiburones de La Guaira, 55.5 % (promedio histórico de la liga)
 - Hándicap: Navegantes del Magallanes +1.5, 62.6 % (promedio histórico de la liga)
 - Carreras por equipo: Tiburones de La Guaira: Over 5.5, 55.6 % (nuestro modelo recalibrado)
 - Carreras por equipo: Navegantes del Magallanes: Under 5.5, 50.7 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Tiburones de La Guaira 56.3 %, marcador 6.2 a 6.9 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Tiburones de La Guaira 56.3 %, marcador 6.1 a 6.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Navegantes del Magallanes) y sin anunciar (Tiburones de La Guaira).

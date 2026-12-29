@@ -1,8 +1,8 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-28 18:09 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-28 18:23 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
-**Diagnóstico de datos** (detalle en `diagnostico.md`): no corrió en esta actualización; tomar los picks con reserva.
+**Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
 ## 2026-12-28
 
@@ -57,8 +57,8 @@ Actualizado 2026-12-28 18:09 CDMX. El análisis completo de cada partido está e
 
 **Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)
 1. PREMIER, 13:30 h, Leeds United @ Hull City. **Under 2.5**: 53.7 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -5.0 %. Conviene desde 1.87 (-115). Monto: 1,000 MXN solo a 1.87 (-115) o mejor. _(preliminar)_
-2. NHL, 18:00 h, Columbus Blue Jackets @ Montreal Canadiens. **Over 5.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. _(preliminar)_
-3. NHL, 18:00 h, Detroit Red Wings @ New York Rangers. **Over 5.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. _(preliminar)_
+2. NHL, 18:00 h, Columbus Blue Jackets @ Montreal Canadiens. **Over 5.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. _(preliminar)_
+3. NHL, 18:00 h, Detroit Red Wings @ New York Rangers. **Over 5.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. _(preliminar)_
 
 **Todos los partidos**
 - AHL 17:30, Charlotte Checkers @ Cleveland Monsters: Charlotte Checkers gana 55.2 % (preliminar)
@@ -87,41 +87,41 @@ Actualizado 2026-12-28 18:09 CDMX. El análisis completo de cada partido está e
 - LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Naranjeros de Hermosillo gana 67.6 % (preliminar)
 - LMP 20:30, Caneros de los Mochis @ Algodoneros de Guasave: Algodoneros de Guasave gana 52.2 % (preliminar)
 - LVBP 17:00, Navegantes del Magallanes @ Tiburones de La Guaira: Tiburones de La Guaira gana 55.5 % (preliminar)
-- NBA 18:00, Chicago Bulls @ Atlanta Hawks: Atlanta Hawks gana 66.1 % (preliminar)
-- NBA 18:00, Orlando Magic @ Charlotte Hornets: Charlotte Hornets gana 51.5 % (preliminar)
-- NBA 18:00, LA Clippers @ Indiana Pacers: Indiana Pacers gana 74.5 % (preliminar)
-- NBA 19:00, Miami Heat @ Dallas Mavericks: Dallas Mavericks gana 57.0 % (preliminar)
+- NBA 18:00, Chicago Bulls @ Atlanta Hawks: Atlanta Hawks gana 62.9 % (preliminar)
+- NBA 18:00, Orlando Magic @ Charlotte Hornets: Under 206.5 51.1 % (preliminar)
+- NBA 18:00, LA Clippers @ Indiana Pacers: Indiana Pacers -6.5 51.3 % (preliminar)
+- NBA 19:00, Miami Heat @ Dallas Mavericks: Over 231.5 50.0 % (preliminar)
 - NBA 19:00, San Antonio Spurs @ Memphis Grizzlies: San Antonio Spurs gana 63.4 % (preliminar)
-- NBA 19:00, Milwaukee Bucks @ Oklahoma City Thunder: Oklahoma City Thunder gana 82.0 % (preliminar)
+- NBA 19:00, Milwaukee Bucks @ Oklahoma City Thunder: Over 224.5 50.0 % (preliminar)
 - NBA 21:00, Brooklyn Nets @ Portland Trail Blazers: Portland Trail Blazers gana 70.8 % (preliminar)
 - NBA 21:00, Philadelphia 76ers @ Sacramento Kings: Philadelphia 76ers gana 79.2 % (preliminar)
 - NBA 21:30, Houston Rockets @ Los Angeles Lakers: Houston Rockets gana 56.1 % (preliminar)
 - NCAAFB 13:00, East Carolina Pirates @ South Carolina Gamecocks: Over 46.5 51.7 % (preliminar)
 - NCAAFB 16:30, Oklahoma State Cowboys @ Clemson Tigers: Clemson Tigers gana 57.5 % (preliminar)
 - NCAAFB 20:00, Houston Cougars @ Oregon Ducks: Oregon Ducks gana 61.4 % (preliminar)
-- NCAAMB 11:00, Virginia Cavaliers @ Clemson Tigers: Virginia Cavaliers -9.5 50.6 % (preliminar)
-- NCAAMB 13:00, Texas A&M-Corpus Christi Islanders @ Houston Cougars: Houston Cougars gana 98.6 % (preliminar)
-- NCAAMB 17:00, Long Island University Sharks @ Florida Gators: Florida Gators gana 99.6 % (preliminar)
+- NCAAMB 11:00, Virginia Cavaliers @ Clemson Tigers: Under 139.5 50.9 % (preliminar)
+- NCAAMB 13:00, Texas A&M-Corpus Christi Islanders @ Houston Cougars: Over 137.5 50.2 % (preliminar)
+- NCAAMB 17:00, Long Island University Sharks @ Florida Gators: Under 147.5 50.9 % (preliminar)
 - NCAAMB 18:00, Norfolk State Spartans @ Tennessee Volunteers: Tennessee Volunteers gana 99.3 % (preliminar)
-- NCAAMB 18:00, Seattle U Redhawks @ Illinois Fighting Illini: Over 170.5 50.6 % (preliminar)
+- NCAAMB 18:00, Seattle U Redhawks @ Illinois Fighting Illini: Over 167.5 50.2 % (preliminar)
 - NCAAMB 19:00, East Texas A&M Lions @ Texas Longhorns: Texas Longhorns gana 99.5 % (preliminar)
 - NCAAMB 19:00, LSU New Orleans Privateers @ Kansas Jayhawks: Kansas Jayhawks gana 99.6 % (preliminar)
-- NCAAMB 19:00, NC State Wolfpack @ Miami Hurricanes: Over 153.5 50.0 % (preliminar)
+- NCAAMB 19:00, NC State Wolfpack @ Miami Hurricanes: Miami Hurricanes -9.5 50.5 % (preliminar)
 - NCAAMB 19:00, Prairie View A&M Panthers @ Texas A&M Aggies: Texas A&M Aggies gana 98.8 % (preliminar)
-- NCAAMB 19:00, Pennsylvania Quakers @ Michigan State Spartans: Michigan State Spartans -22.5 51.3 % (preliminar)
+- NCAAMB 19:00, Pennsylvania Quakers @ Michigan State Spartans: Michigan State Spartans -23.5 50.9 % (preliminar)
 - NCAAMB 19:00, Alcorn State Braves @ Vanderbilt Commodores: Vanderbilt Commodores gana 99.9 % (preliminar)
-- NCAAMB 20:00, Pacific Tigers @ Utah State Aggies: Utah State Aggies gana 95.9 % (preliminar)
-- NCAAMB 21:00, San Diego State Aztecs @ UCLA Bruins: UCLA Bruins -9.5 51.9 % (preliminar)
+- NCAAMB 20:00, Pacific Tigers @ Utah State Aggies: Utah State Aggies -21.5 51.4 % (preliminar)
+- NCAAMB 21:00, San Diego State Aztecs @ UCLA Bruins: Under 148.5 50.6 % (preliminar)
 - NHL 18:00, Columbus Blue Jackets @ Montreal Canadiens: Montreal Canadiens gana 58.3 % + Over 5.5 53.2 % (preliminar)
 - NHL 18:00, Dallas Stars @ Ottawa Senators: Ottawa Senators gana 56.4 % (preliminar)
-- NHL 18:00, Nashville Predators @ Tampa Bay Lightning: Tampa Bay Lightning gana 59.3 % + Over 5.5 55.1 % (preliminar)
+- NHL 18:00, Nashville Predators @ Tampa Bay Lightning: Tampa Bay Lightning gana 59.3 % + Under 6.5 55.1 % (preliminar)
 - NHL 18:00, Detroit Red Wings @ New York Rangers: New York Rangers gana 58.3 % + Over 5.5 53.2 % (preliminar)
-- NHL 18:00, Carolina Hurricanes @ Pittsburgh Penguins: Carolina Hurricanes gana 63.7 % (preliminar)
+- NHL 18:00, Carolina Hurricanes @ Pittsburgh Penguins: Under 6.5 51.1 % (preliminar)
 - NHL 19:00, Vegas Golden Knights @ Chicago Blackhawks: Vegas Golden Knights gana 62.3 % (preliminar)
 - NHL 19:00, San Jose Sharks @ Calgary Flames: Over 6.5 51.1 % (preliminar)
-- NHL 20:00, St. Louis Blues @ Colorado Avalanche: Over 6.5 52.2 % (preliminar)
-- NHL 20:00, New Jersey Devils @ Utah Mammoth: Over 6.5 50.4 % (preliminar)
-- NHL 20:40, Philadelphia Flyers @ Seattle Kraken: Over 6.5 50.0 % (preliminar)
+- NHL 20:00, St. Louis Blues @ Colorado Avalanche: Over 6.5 51.1 % (preliminar)
+- NHL 20:00, New Jersey Devils @ Utah Mammoth: Under 6.5 50.4 % (preliminar)
+- NHL 20:40, Philadelphia Flyers @ Seattle Kraken: Under 6.5 51.1 % (preliminar)
 - NHL 21:00, Toronto Maple Leafs @ Anaheim Ducks: Over 6.5 51.7 % (preliminar)
 - PREMIER 13:30, Brighton & Hove Albion @ Tottenham Hotspur: Over 2.5 52.2 % (preliminar)
 - PREMIER 13:30, Leeds United @ Hull City: Under 2.5 53.7 % (preliminar)

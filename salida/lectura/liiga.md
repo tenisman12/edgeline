@@ -2,6 +2,8 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
+Acierto de estas lecturas en LIIGA: 3 de 5 (60 %).
+
 ### Tappara @ K-Espoo
 2026-12-28, 09:30 h CDMX · Tapiolan monitoimiareena
 

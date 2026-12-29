@@ -2,6 +2,8 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
+Acierto de estas lecturas en SHL: 2 de 6 (33 %).
+
 ### HV 71 @ Djurgårdens IF
 2026-12-28, 12:00 h CDMX · Avicii Arena
 

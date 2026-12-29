@@ -1,21 +1,20 @@
 # Diagnóstico de la corrida
 
-2026-12-28 14:24 CDMX. Se hace antes de escribir la lectura.
+2026-12-28 18:23 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
-- AHL: 10 partidos, último resultado 2026-12-27. Al día.
+- AHL: 8 partidos, último resultado 2026-12-27. Al día.
 - DEL: 5 partidos, último resultado 2026-12-27. Al día.
-- LIDOM: 4 partidos, último resultado 2026-12-27. Al día.
+- LIDOM: 2 partidos, último resultado 2026-12-27. Al día.
 - LIIGA: 4 partidos, último resultado 2026-12-28. Al día.
-- LMP: 12 partidos, último resultado 2026-12-27. Al día, con 4 partidos por revisar.
+- LMP: 7 partidos, último resultado 2026-12-27. Al día, con 4 partidos por revisar.
 - LVBP: 1 partidos, último resultado 2026-12-27. Al día.
 - NBA: 13 partidos, último resultado 2026-12-27. Al día.
-- NCAAFB: 4 partidos, último resultado 2026-12-26. Al día.
-- NCAAMB: 18 partidos, último resultado 2026-12-28. Al día.
+- NCAAFB: 3 partidos, último resultado 2026-12-28. Al día.
+- NCAAMB: 16 partidos, último resultado 2026-12-28. Al día.
 - NFL: 1 partidos, último resultado 2026-12-27. Al día.
-- NHL: 17 partidos, último resultado 2026-12-27. Al día.
+- NHL: 12 partidos, último resultado 2026-12-28. Al día.
 - PREMIER: 3 partidos, último resultado 2026-12-27. Al día.
-- SHL: 4 partidos, último resultado 2026-12-28. Al día.
 
 **Partidos con algo por revisar**
 - LMP, Naranjeros de Hermosillo @ Jaguares de Nayarit: doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9
@@ -25,7 +24,7 @@
 
 **Mercados donde no se le cree al modelo** (la probabilidad sale de la línea de la casa)
 - Total de NBA: el modelo promete 59 % y acierta 46 % en 478 casos
-- Total de NCAAFB: el modelo promete 60 % y acierta 49 % en 594 casos
+- Total de NCAAFB: el modelo promete 60 % y acierta 49 % en 595 casos
 - Total de NFL: el modelo promete 59 % y acierta 49 % en 190 casos
 
 **El modelo en los últimos 30 días** (lo que promete contra lo que acierta)
@@ -56,19 +55,19 @@
 - MLS Total: promete 59 %, acierta 44 % (16 casos)
 - NBA Ganador: promete 68 %, acierta 62 % (197 casos)
 - NBA Total: promete 57 %, acierta 44 % (197 casos)
-- NCAAFB Ganador: promete 69 %, acierta 73 % (89 casos)
-- NCAAFB Total: promete 60 %, acierta 62 % (89 casos)
+- NCAAFB Ganador: promete 69 %, acierta 72 % (90 casos)
+- NCAAFB Total: promete 60 %, acierta 62 % (90 casos)
 - NCAAMB Ganador: promete 82 %, acierta 82 % (235 casos)
 - NCAAMB Total: promete 60 %, acierta 52 % (213 casos)
 - NFL Ganador: promete 65 %, acierta 63 % (71 casos)
 - NFL Total: promete 59 %, acierta 49 % (71 casos)
-- NHL Ganador: promete 57 %, acierta 64 % (204 casos)
-- NHL Total: promete 57 %, acierta 54 % (204 casos)
+- NHL Ganador: promete 57 %, acierta 64 % (205 casos)
+- NHL Total: promete 57 %, acierta 54 % (205 casos)
 - PREMIER Ganador: promete 49 %, acierta 48 % (59 casos)
 - PREMIER Total: promete 58 %, acierta 56 % (59 casos)
 - SERIEA Ganador: promete 50 %, acierta 46 % (39 casos)
 - SERIEA Total: promete 58 %, acierta 41 % (39 casos)
-- SHL Ganador: promete 60 %, acierta 60 % (42 casos)
-- SHL Total: promete 59 %, acierta 57 % (42 casos)
+- SHL Ganador: promete 59 %, acierta 60 % (47 casos)
+- SHL Total: promete 60 %, acierta 55 % (47 casos)
 - WTA Ganador: promete 62 %, acierta 52 % (21 casos)
 - WTA Total: promete 60 %, acierta 57 % (21 casos)

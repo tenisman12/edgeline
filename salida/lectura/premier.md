@@ -18,7 +18,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 - Brighton & Hove Albion: récord 10-3-4, racha W3, últimos 10: 5-3, 2 empates (anota 1.3, recibe 0.6). Osciladores: forma -0.05, ataque -0.37, defensa -0.33, diferencia últimos 5 +0.8, estable, RSI10 71.
 - Tottenham Hotspur: récord 6-5-6, racha W1, últimos 10: 5-3, 2 empates (anota 1.2, recibe 0.7). Osciladores: forma +0.25, ataque +0.26, defensa -0.56, diferencia últimos 5 -0.5, subiendo, RSI10 69.
 - Entre ellos: Tottenham Hotspur ganó 4 de 10.
-- Clima: 10 °C, viento 20 km/h, lluvia 14 %.
+- Clima: 10 °C, viento 19 km/h, lluvia 8 %.
 - Mercado: Tottenham Hotspur pasó de 51.0 % a 45.8 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Brighton & Hove Albion: dominio de tiros o yardas (3.1 pp); tras ganar por mucho (2.1 pp); racha en dosis (el mas caliente) (1.0 pp); record en juegos cerrados (0.1 pp); supera al modelo en sus ultimos 10 (0.1 pp).
 - Ángulos. A favor de Tottenham Hotspur: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
@@ -39,7 +39,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Predicciones**
 - Marcador esperado: Leeds United 1.6, Hull City 0.9 (total 2.5)
-- Ganador: Leeds United, 51.6 % (línea de la casa sin comisión)
+- Ganador: Leeds United, 51.8 % (línea de la casa sin comisión)
 - Total: Under 2.5, 53.7 % (línea de la casa sin comisión)
 - Hándicap: Leeds United -0.5, 51.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Hull City 45.4 %, marcador 0.9 a 1.5 (visita, local). Es referencia, no otro pick.
@@ -47,8 +47,8 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Leeds United: récord 7-6-4, racha L1, últimos 10: 5-3, 2 empates (anota 1.3, recibe 0.8). Osciladores: forma +0.05, ataque +0.08, defensa -0.16, diferencia últimos 5 -0.6, estable, RSI10 65.
 - Hull City: récord 6-7-4, racha D1, últimos 10: 4-2, 4 empates (anota 1.5, recibe 1.0). Osciladores: forma +0.10, ataque +0.31, defensa +0.00, diferencia últimos 5 +0.3, estable, RSI10 78.
-- Clima: 8 °C, viento 12 km/h, lluvia 47 %.
-- Mercado: Hull City pasó de 27.0 % a 30.3 % desde la apertura; total quieto en 2.5.
+- Clima: 8 °C, viento 14 km/h, lluvia 67 %.
+- Mercado: Hull City pasó de 27.0 % a 29.8 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Hull City: perdio su ultimo juego (0.9 pp); racha en dosis (el mas caliente) (0.5 pp); supera al modelo en sus ultimos 10 (0.0 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Leeds United: dominio de tiros o yardas (0.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); record en juegos cerrados (0.3 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.04 goles); goles por tiro a puerta en sus juegos (+0.07 goles); volumen de tiros a puerta en sus juegos (-0.02 goles).
@@ -78,7 +78,7 @@ _Lectura preliminar: se fija el día del partido._
 - Manchester City: récord 10-4-3, racha W2, últimos 10: 3-3, 4 empates (anota 1.5, recibe 1.5). Osciladores: forma -0.35, ataque -0.33, defensa +0.67, diferencia últimos 5 -0.1, bajando, RSI10 50.
 - Everton: récord 4-6-7, racha L3, últimos 10: 2-6, 2 empates (anota 1.0, recibe 1.8). Osciladores: forma -0.12, ataque -0.26, defensa +0.24, diferencia últimos 5 -0.8, estable, RSI10 21.
 - Entre ellos: Everton ganó 0 de 10.
-- Clima: 9 °C, viento 16 km/h, lluvia 97 %.
+- Clima: 9 °C, viento 17 km/h, lluvia 100 %.
 - Mercado: Everton pasó de 27.0 % a 24.5 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Everton: conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp).
 - Ángulos. A favor de Manchester City: dominio de tiros o yardas (5.6 pp); frio contra caliente (hacia el frio) (3.2 pp); racha en dosis (el mas caliente) (2.0 pp); perdio su ultimo juego (0.9 pp); record en juegos cerrados (0.3 pp); supera al modelo en sus ultimos 10 (0.3 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
