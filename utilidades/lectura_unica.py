@@ -187,7 +187,7 @@ def escribir(out, mej, sello, diag=None):
         ligas.setdefault(L["liga"], []).append(L)
     for v in glob.glob(os.path.join(dest, "*.md")):      # se reescribe en vez de borrar: la subida a main no lleva borrados
         lg = os.path.basename(v)[:-3]
-        if lg not in ("indice", "diagnostico") and lg not in ligas:
+        if lg not in ("indice", "diagnostico", "ganancia") and lg not in ligas:
             with io.open(v, "w", encoding="utf-8") as f:
                 f.write("# Lectura única: %s\n\nSin partidos hoy ni mañana (%s).\n" % (lg.upper(), sello[:10]))
     est = lambda L: "Lectura fija desde %s: ya no cambia." % L["escrita"].replace("T", " ") if L["estado"] == "fija" else \
@@ -199,7 +199,7 @@ def escribir(out, mej, sello, diag=None):
         with io.open(os.path.join(dest, lg + ".md"), "w", encoding="utf-8") as f:
             f.write(cab + "\n" + "\n\n---\n\n".join(L["texto"] + "\n\n_" + est(L) + "_" for L in Ls) + "\n")
     with io.open(os.path.join(dest, "indice.md"), "w", encoding="utf-8") as f:
-        f.write("# Lectura única de Edgeline\n\nActualizado %s CDMX. El análisis completo de cada partido está en `<liga>.md`.\n" % sello.replace("T", " "))
+        f.write("# Lectura única de Edgeline\n\nActualizado %s CDMX. El análisis completo de cada partido está en `<liga>.md`. Lo que tiene ganancia medida va aparte, en `ganancia.md`.\n" % sello.replace("T", " "))
         rev = [L for L in out if L.get("en_revision") and L["estado"] != "fija"]
         f.write("\n**Diagnóstico de datos** (detalle en `diagnostico.md`): %s\n" % (
             "no corrió en esta actualización; tomar los picks con reserva." if diag is None else

@@ -381,6 +381,8 @@ def _razones(rec, dec, k, marc):
             pone((mv > 0) == (k["lado"] == "over"), "los ángulos del total suman %+.2f" % mv)
     if k["ev"] is not None and k["ev"] < 0:
         no.append("al momio de hoy (%.2f) el valor esperado es %+.1f %%" % (k["decimal"], 100 * k["ev"]))
+    if k["fuente"] == "modelo LMP" and k["p"] < 0.60:      # medido en modelos/sistemas_ganancia.json (29-dic-2026)
+        no.append("los totales de LMP por debajo de 60 % no han dejado ganancia desde 2023, aunque aquí el valor esperado salga positivo")
     if k["p"] < 0.55:
         no.append("es casi un volado: %s" % pct(k["p"]))
     return si, no

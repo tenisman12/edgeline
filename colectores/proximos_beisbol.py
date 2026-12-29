@@ -179,8 +179,10 @@ def juegos_kbo(fecha, texto=None):
 
 
 def recolectar(ligas, dias, hoy=None, verbose=True):
+    # En America el dia va en hora de CDMX: con la fecha UTC, desde las 18:00 CDMX se borraban los juegos de esa misma noche (LMP, 28-dic-2026)
+    cdmx = hoy or (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=6)).date()
     hoy = hoy or dt.date.today()
-    d1, d2 = hoy.isoformat(), (hoy + dt.timedelta(days=dias)).isoformat()
+    d1, d2 = cdmx.isoformat(), (hoy + dt.timedelta(days=dias)).isoformat()
     res = []
     for lg in ligas:
         n = 0

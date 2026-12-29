@@ -84,6 +84,16 @@ Las secciones de abajo explican como se construye y se mide; no son instruccione
 - NFL no llega a 60 % en ningun mercado con momio 1.75+ (tope 54 %): no entra. Osciladores, angulos y confianza no votan aqui.
 - Alto automatico: con 30+ picks en vivo y acierto por debajo del equilibrio de sus momios, deja de dar selectos.
 
+## Picks de ganancia (29-dic-2026, Alejandro: "que el sistema arroje analisis y picks ganadores en ganancia")
+- `utilidades/picks_ganancia.py` -> `salida/lectura/ganancia.md` y `salida/ganancia.json`, despues de la lectura unica. No elige otro pick: separa lo que
+  tiene ganancia medida (GANANCIA / EN ESPERA / FUERA, con cada capa a la vista y su historial en vivo) de la mejor apuesta de los demas partidos.
+- Entra un sistema solo si `modelos/sistemas_ganancia.json` dice `paga`: 200+ apuestas recientes, ROI positivo en los dos periodos y ROI reciente positivo
+  aun restando su margen de error. Hoy solo totales de LMP con p >= 60 %. Se regenera con `utilidades/medir_mejor_apuesta.py` (fuera de Actions).
+- La regla de la lectura unica repetida en 58,547 partidos (NBA, NCAA, NFL, NHL, MLB, futbol) deja -4.0 % a la cuota de cierre y ninguna liga pasa:
+  esos picks se entregan como lectura, nunca como ganancia. `trabajo/minar/2026-12-29_mejor_apuesta.md`.
+- Abridor de LMP: `vigia_lmp.py` lo ve en la pizarra (unos 40 min antes), lanza pinnacle.yml y `bayes_lmp_sombra.py` lo usa sin captura a mano.
+- `proximos_beisbol.py` usa la fecha de CDMX: con la UTC, desde las 18:00 se borraban los juegos de LMP de esa noche y nunca se recalculaban con abridor.
+
 ## Archivos clave al leer predicciones
 - `salida/proximos.json`: ficha completa por partido (`ficha: 2`). Volcar con `python utilidades/volcar_partidos.py`.
 - `salida/odds_snapshots_2026.csv` y `salida/cuotas_sharp_2026.csv`: cuotas más recientes por `game_id`.
