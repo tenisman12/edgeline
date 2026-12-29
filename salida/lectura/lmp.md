@@ -177,7 +177,7 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y
 - Pick 1: **Naranjeros de Hermosillo gana**: 55.6 % de probabilidad, sin momio todavía. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
 
 **Predicciones**
-- Marcador esperado: Naranjeros de Hermosillo 5.7, Jaguares de Nayarit 5.3 (total 11.1)
+- Marcador esperado: Naranjeros de Hermosillo 4.5, Jaguares de Nayarit 4.1 (total 8.6)
 - Ganador: Naranjeros de Hermosillo, 55.6 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 52.5 % (nuestro modelo)
 - Carreras por equipo: Jaguares de Nayarit: Over 4.5, 52.6 % (nuestro modelo recalibrado)
@@ -209,7 +209,7 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y
 - Pick 1: **Yaquis de Obregon gana**: 54.6 % de probabilidad, sin momio todavía. Conviene desde 1.84 (-119). Monto: 1,000 MXN solo a 1.84 (-119) o mejor.
 
 **Predicciones**
-- Marcador esperado: Yaquis de Obregon 4.6, Venados de Mazatlan 4.3 (total 8.9)
+- Marcador esperado: Yaquis de Obregon 3.6, Venados de Mazatlan 3.3 (total 6.9)
 - Ganador: Yaquis de Obregon, 54.6 % (nuestro modelo)
 - Hándicap: Venados de Mazatlan +1.5, 55.3 % (nuestro modelo)
 - Carreras por equipo: Venados de Mazatlan: Under 4.5, 66.0 % (nuestro modelo recalibrado)
@@ -301,7 +301,7 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y
 - Pick 1: **Yaquis de Obregon gana**: 67.8 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
 
 **Predicciones**
-- Marcador esperado: Venados de Mazatlan 3.9, Yaquis de Obregon 5.1 (total 9.0)
+- Marcador esperado: Venados de Mazatlan 3.0, Yaquis de Obregon 4.0 (total 7.0)
 - Ganador: Yaquis de Obregon, 67.8 % (nuestro modelo)
 - Hándicap: Yaquis de Obregon -1.5, 50.9 % (promedio histórico de la liga)
 - Carreras por equipo: Yaquis de Obregon: Over 4.5, 58.3 % (nuestro modelo recalibrado)
@@ -333,7 +333,7 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y
 - Pick 1: **Naranjeros de Hermosillo gana**: 68.4 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor.
 
 **Predicciones**
-- Marcador esperado: Jaguares de Nayarit 4.9, Naranjeros de Hermosillo 6.3 (total 11.2)
+- Marcador esperado: Jaguares de Nayarit 3.7, Naranjeros de Hermosillo 5.0 (total 8.7)
 - Ganador: Naranjeros de Hermosillo, 68.4 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 53.0 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.7 % (nuestro modelo recalibrado)
