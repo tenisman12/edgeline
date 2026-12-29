@@ -83,7 +83,7 @@ def mejores_del_dia(lecturas, previos, ahora):
         ya = {(x["liga"], x["id"]) for x in fijos}
         cand = [(L, k) for key, L in Ls.items() if key not in ya and _inicio(L) > ahora for k in L["picks"] if not k.get("en_revision")]
         paga = lambda k: (k["decimal"] or 1 / k["p"]) >= LU.CUOTA_META
-        orden = lambda c: (c[1]["nivel"] != "selecto", c[1]["nivel"] != "oficial", c[1]["decimal"] is None, not paga(c[1]), -c[1]["p"], c[0]["liga"], c[0]["id"])
+        orden = lambda c: (c[1]["nivel"] != "selecto", not c[1].get("fuerte"), c[1]["nivel"] != "oficial", c[1]["decimal"] is None, not paga(c[1]), -c[1]["p"], c[0]["liga"], c[0]["id"])
         nuevos = []
         for L, k in sorted(cand, key=orden):
             if (L["liga"], L["id"]) in ya:
@@ -93,7 +93,7 @@ def mejores_del_dia(lecturas, previos, ahora):
             if (bueno and not lleno) or k["nivel"] == "selecto" or not (fijos or nuevos):
                 ya.add((L["liga"], L["id"]))
                 nuevos.append(dict(_resumen(L, k), fija=L["estado"] == "fija"))
-        out[fecha] = sorted(fijos + nuevos, key=lambda k: k["nivel"] != "selecto")      # estable: solo sube al SELECTO
+        out[fecha] = sorted(fijos + nuevos, key=lambda k: (k["nivel"] != "selecto", not k.get("fuerte")))      # estable: solo sube al SELECTO, y el fuerte primero
     return out
 
 
@@ -207,7 +207,7 @@ def escribir(out, mej, sello, diag=None):
         for fecha, ks in mej.items():
             f.write("\n## %s\n\n**Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)\n" % fecha)
             for i, k in enumerate(ks, 1):
-                f.write("%d. %s, %s h, %s @ %s. %s%s\n" % (i, k["liga"].upper(), k["hora"], k["away"], k["home"], LU.texto_pick(k), "" if k["fija"] else " _(preliminar)_"))
+                f.write("%d. %s%s, %s h, %s @ %s. %s%s\n" % (i, "FUERTE (65 % o más). " if k.get("fuerte") else "", k["liga"].upper(), k["hora"], k["away"], k["home"], LU.texto_pick(k), "" if k["fija"] else " _(preliminar)_"))
             f.write("\n**Todos los partidos**\n")
             for L in out:
                 if L["fecha"] == fecha:
@@ -228,7 +228,7 @@ def registrar(fijadas):
         for L in fijadas:
             for k in L["picks"]:
                 if (L["liga"], L["id"], str(k["n"])) not in vistos:
-                    w.writerow(dict(_resumen(L, k), registrado=L["escrita"], confianza=k["nivel"], stake=0 if k.get("en_revision") else 0.1))
+                    w.writerow(dict(_resumen(L, k), registrado=L["escrita"], confianza="selecto fuerte" if k.get("fuerte") else k["nivel"], stake=0 if k.get("en_revision") else 0.1))
 
 
 def copiar(out, mej, pdd):

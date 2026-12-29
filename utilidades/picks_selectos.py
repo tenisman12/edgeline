@@ -9,6 +9,8 @@ Un pick entra solo si pasa TODOS los filtros, en este orden:
   3. los dos abridores con datos en LMP. Si falta uno: EN ESPERA.
   4. probabilidad (modelo bayesiano + mercado, utilidades/bayes_lmp_sombra.py) >= 0.60.
   5. momio >= 1.75.
+Los que llegan a 0.65 llevan ademas "fuerte": true (29-dic-2026, Alejandro: "Si hazlo"): 2023-26 41 de 52 contra 102 de 177 los de 0.60 a 0.65
+(trabajo/minar/2026-12-29_super_learner.md). Es una marca: no cambia que picks entran ni el monto.
 Los juegos a 7 entradas (dobles carteleras) quedan fuera: la prueba no los cuenta y la linea a veces es de 9.
 Lo que no pasa queda FUERA de la selecta y conserva su pick de partido de siempre (nucleo/pick_partido.py).
 Osciladores, angulos y marcadores recientes no votan: medidos, no suben el acierto.
@@ -23,6 +25,7 @@ import argparse, csv, json, math, os, sys
 
 BASE = os.path.abspath(os.environ.get("EDGELINE_BASE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 P_MIN, CUOTA_MIN = 0.60, 1.75
+P_FUERTE = 0.65
 MERCADOS = {("lmp", "Total")}
 # alto: con 30 picks calificados o mas, si el acierto cae debajo del equilibrio de sus momios la regla deja de dar picks
 N_ALTO = 30
@@ -87,7 +90,7 @@ def decidir(r, w, manual=None):
         return dict(x, estado="FUERA", razon="probabilidad %.1f %%, pide 60 %%" % (100 * pl))
     if c < CUOTA_MIN:
         return dict(x, estado="FUERA", razon="paga %.2f, pide 1.75" % c)
-    return dict(x, estado="SELECTO", razon="pasa todos los filtros")
+    return dict(x, estado="SELECTO", fuerte=pl >= P_FUERTE, razon="pasa todos los filtros")
 
 
 def marca(F):
@@ -113,11 +116,12 @@ def calificados(filas, linea, over, under, p, rh, ra):
 def en_vivo():
     f = os.path.join(BASE, "salida", "historial_bayes_lmp.csv")
     if not os.path.exists(f):
-        return {"n": 0}
+        return {"n": 0, "fuerte": {"n": 0}, "resto": {"n": 0}}
     R = [r for r in csv.DictReader(open(f, encoding="utf-8-sig", newline=""))
          if r["abridor_local"] and r["abridor_visita"] and "sin cruce" not in r["abridor_local"] + r["abridor_visita"]
          and _f(r["entradas"]) == 9]
-    return marca([(p, c, g) for _, _, p, c, g in calificados(R, "linea", "over", "under", "p_over_mezcla", "real_local", "real_visita") if pasa(p, c)])
+    F = [(p, c, g) for _, _, p, c, g in calificados(R, "linea", "over", "under", "p_over_mezcla", "real_local", "real_visita") if pasa(p, c)]
+    return dict(marca(F), fuerte=marca([x for x in F if x[0] >= P_FUERTE]), resto=marca([x for x in F if x[0] < P_FUERTE]))
 
 
 def medir(ruta):
@@ -160,12 +164,12 @@ def main():
     if alto:
         for x in P:
             if x["estado"] == "SELECTO":
-                x.update(estado="FUERA", razon="regla en alto: en vivo acierta menos que el equilibrio")
+                x.update(estado="FUERA", fuerte=False, razon="regla en alto: en vivo acierta menos que el equilibrio")
     P.sort(key=lambda x: ({"SELECTO": 0, "EN ESPERA": 1, "FUERA": 2}[x["estado"]], -(x.get("p") or 0)))
-    json.dump({"generado": D["generado"], "regla": {"p_min": P_MIN, "cuota_min": CUOTA_MIN, "mercados": [list(m) for m in MERCADOS]}, "en_alto": alto,
+    json.dump({"generado": D["generado"], "regla": {"p_min": P_MIN, "p_fuerte": P_FUERTE, "cuota_min": CUOTA_MIN, "mercados": [list(m) for m in MERCADOS]}, "en_alto": alto,
                "en_vivo": viva, "partidos": P}, open(os.path.join(BASE, "salida", "picks_selectos.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for x in P:
-        print("%-9s | %s %s | %s | espera %.1f | %s | %s | %s" % (x["estado"], x["fecha"], x["hora"], x["partido"], x["total_esperado"],
+        print("%-9s | %s %s | %s | espera %.1f | %s | %s | %s" % ("FUERTE" if x.get("fuerte") else x["estado"], x["fecha"], x["hora"], x["partido"], x["total_esperado"],
               "%s a %.2f, p %.1f %%" % (x["pick"], x["cuota"], 100 * x["p"]) if "pick" in x else "sin linea", x["razon"], x["entraria"]))
     print("En vivo:", viva)
 

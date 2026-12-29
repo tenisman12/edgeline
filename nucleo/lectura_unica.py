@@ -164,6 +164,8 @@ def elegir(rec, preds, selecto=None, oficiales=()):
                 -round(o["p"], 2), 0 if (o["p_modelo"] or 0) >= 0.5 else 1, -o["p"])       # a igual p, donde el modelo tambien esta de ese lado
     uno = min(ops, key=orden)
     picks = [_pick(uno, nivel.get(id(uno), "modelo"), 1)]
+    if picks[0]["nivel"] == "selecto" and selecto.get("fuerte"):
+        picks[0]["fuerte"] = True          # total de LMP con p >= 0.65: solo una marca, el pick es el mismo
     otros = [o for o in ops if _grupo(o) != _grupo(uno) and _vale(o) < 2 and o["p"] >= P_SEGUNDO_LIGA.get(rec["liga"], P_SEGUNDO)]
     if otros:
         dos = min(otros, key=orden)
@@ -398,7 +400,7 @@ def texto(rec, dec, preds, picks, marc, considera, selecto=None):
     a, h, m = _nom(rec, "away"), _nom(rec, "home"), rec.get("modelo") or {}
     L = ["### %s @ %s" % (a, h), "%s, %s h CDMX%s" % (rec["fecha"], (rec.get("hora") or "sin hora")[:5], " · %s" % rec["estadio"] if rec.get("estadio") else ""), ""]
     for k in picks:
-        L.append("- Pick %d%s: %s" % (k["n"], {"selecto": " (SELECTO)", "oficial": " (lista oficial)"}.get(k["nivel"], ""), texto_pick(k)))
+        L.append("- Pick %d%s: %s" % (k["n"], {"selecto": " (SELECTO FUERTE, 65 % o más)" if k.get("fuerte") else " (SELECTO)", "oficial": " (lista oficial)"}.get(k["nivel"], ""), texto_pick(k)))
     if not picks:
         L.append("- Pick: pendiente, todavía no hay modelo ni momio.")
     if considera:
