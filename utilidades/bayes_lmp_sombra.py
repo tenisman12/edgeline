@@ -6,14 +6,15 @@ Predice ganador y total de los proximos juegos con el modelo de utilidades/minar
 Sin dinero: no toca proximos.json, picks_del_dia.json ni ninguna probabilidad de produccion.
   - Parametros: modelos/bayes_lmp.json (se regenera con: python utilidades/minar_bayes_lmp.py --guardar).
   - Ganador: 35 % modelo + 65 % Pinnacle sin margen. Total: mezcla medida con el mercado. Sin linea se guarda solo el modelo.
-  - Abridor: el probable de proximos.json o semillas/lmp_abridores_2026.csv (fecha,equipo,abridor,fuente). Sin abridor = promedio de liga.
-  - Temperatura: pronostico Open-Meteo; si no responde, el promedio de ese parque en la temporada.
+  - Abridor: el de la pizarra oficial (salida/lmp_alineaciones_<T>.csv, unos 40 min antes); si no, el probable de proximos.json o
+    semillas/lmp_abridores_2026.csv (fecha,equipo,abridor,fuente). Sin abridor = promedio de liga.
+  - Temperatura: pronostico Open-Meteo; si no responde, el ultimo guardado de ese juego y luego el promedio del parque en la temporada.
 Salidas: salida/bayes_lmp.json, salida/historial_bayes_lmp.csv (ultima foto antes del inicio + resultado) y salida/bayes_lmp_resumen.json.
 
     python utilidades/bayes_lmp_sombra.py --dias 2 --ver
 Necesita numpy, pandas, scipy y numba.
 """
-import argparse, csv, datetime as dt, glob, json, math, os, sys
+import argparse, csv, datetime as dt, glob, json, math, os, sys, time
 import numpy as np, pandas as pd
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -71,14 +72,33 @@ def buscar(L, nombre, eq, temp):
     return int(ids[0]) if len(ids) == 1 else None
 
 
-def temperatura(park, ini, g, temp):
+def pizarra(temp):
+    """{(game_id, es_local): (player_id, nombre)}: el abridor que vio colectores/vigia_lmp.py en la pizarra oficial, ultima version."""
+    f = S("salida", "lmp_alineaciones_%d.csv" % temp); out = {}
+    if os.path.exists(f):
+        with open(f, encoding="utf-8-sig", newline="") as fh:
+            for r in sorted((r for r in csv.DictReader(fh) if r["orden"] == "0"), key=lambda r: int(r["version"])):
+                if r["visto_utc"] <= r["inicio_utc"]:
+                    out[(int(r["game_id"]), int(r["es_local"]))] = (int(r["player_id"]), r["jugador"])
+    return out
+
+
+def temperatura(park, ini, g, temp, gp=None, espera=3):
+    """pronostico (3 intentos: Open-Meteo rechaza a ratos con 429); si no, el ultimo que se guardo de ese juego; si no, el promedio del parque.
+    Sin esto la probabilidad de un mismo juego saltaba 2 o 3 puntos entre corridas."""
     if park in PARQUES:
-        try:
-            from colectores.clima import FC, _get
-            h = _get(FC % PARQUES[park][:2], timeout=15)["hourly"]; i = h["time"].index(ini.strftime("%Y-%m-%dT%H:00"))
-            return round(h["temperature_2m"][i] * 9 / 5 + 32), "pronostico"
-        except Exception:
-            pass
+        from colectores.clima import FC, _get
+        for n in range(3):
+            try:
+                h = _get(FC % PARQUES[park][:2], timeout=15)["hourly"]; i = h["time"].index(ini.strftime("%Y-%m-%dT%H:00"))
+                return round(h["temperature_2m"][i] * 9 / 5 + 32), "pronostico"
+            except Exception:
+                time.sleep(espera * (n + 1) if n < 2 else 0)
+        if os.path.exists(HIST):
+            with open(HIST, encoding="utf-8-sig", newline="") as fh:
+                for r in csv.DictReader(fh):
+                    if r["id"] == str(gp) and r["temp_fuente"].startswith("pronostico") and num(r["temp_f"]) is not None:
+                        return round(float(r["temp_f"])), "pronostico anterior"
     t = g[(g.park == park) & (g.temp_ == temp)].clima.astype(str).str.extract(r"(-?\d+) deg")[0].astype(float)
     return (round(t.mean()), "promedio del parque") if t.notna().any() else (75, "neutral")
 
@@ -107,14 +127,17 @@ def predecir(datos, dias, ahora):
     N = lanzadores(datos); f = S("semillas", "lmp_abridores_2026.csv"); an = {}
     if os.path.exists(f):
         for r in csv.DictReader(open(f, encoding="utf-8-sig", newline="")): an[(r["fecha"], M.ap(r["equipo"]))] = r["abridor"]
-    filas, ids = [], {}
+    filas, ids, piz = [], {}, {}; con_historia = set(N.player_id)
     for j in J:
         x = j["x"]; F = pd.Timestamp(x["fecha"]); temp = F.year if F.month >= 7 else F.year - 1
         hr = int(x["hora"][:2]) + int(x["hora"][3:5]) / 60 + PARQUES.get(j["park"], (0, 0, -1))[2]
-        j["t"], j["tf"] = temperatura(j["park"], j["ini"], g, temp); ids[j["gp"]] = {}
+        j["t"], j["tf"] = temperatura(j["park"], j["ini"], g, temp, j["gp"]); ids[j["gp"]] = {}
         for lado, es, e in (("home", 1, j["h"]), ("away", 0, j["a"])):
             nom = x[lado].get("probable") or an.get((x["fecha"], e)); nom = nom.get("nombre") if isinstance(nom, dict) else nom
             pid = buscar(N, nom, e, temp) if nom else None
+            if temp not in piz: piz[temp] = pizarra(temp)
+            if (j["gp"], es) in piz[temp]:                      # la pizarra oficial manda sobre la prensa y trae el id del lanzador
+                pid, nom = piz[temp][(j["gp"], es)]; pid = pid if pid in con_historia else None
             j["ab_" + lado] = (nom + ("" if pid else " (sin cruce en LMP)")) if nom else ""
             if pid: ids[j["gp"]][es] = pid
         filas.append(dict(gp=j["gp"], fecha=F, temp_=temp, h=j["h"], a=j["a"], rh=np.nan, ra=np.nan, clima="%d degrees" % j["t"], wind="", park=j["park"], hr=hr))

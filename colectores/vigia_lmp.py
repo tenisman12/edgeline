@@ -149,6 +149,30 @@ def novedades(por_lado, previas):
     return out
 
 
+def completos(filas, t):
+    """juegos sin empezar con los dos abridores ya vistos en la pizarra."""
+    v = {}
+    for r in filas:
+        if int(r["orden"]) == 0 and fecha(r["inicio_utc"]) > t:
+            v.setdefault(str(r["game_id"]), {})[int(r["es_local"])] = str(r["player_id"])
+    return {(g, x[1], x[0]) for g, x in v.items() if len(x) == 2}
+
+
+def lanzar_selectos():
+    """corre pinnacle.yml: momio fresco y modelo de totales con los abridores confirmados."""
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if not (os.environ.get("GH_TOKEN") and repo):
+        return False
+    ok = subprocess.call(["gh", "api", "-X", "POST", "repos/%s/actions/workflows/pinnacle.yml/dispatches" % repo, "-f", "ref=main"]) == 0
+    print("  abridores completos: corrida lanzada" if ok else "::warning::no se pudo lanzar pinnacle.yml"); return ok
+
+
+def pausa(t, juegos, listos, cada):
+    """minutos hasta la siguiente revision: 4 si un juego empieza en 75 min o menos y le falta un abridor."""
+    ya = {x[0] for x in listos}
+    return min(cada, 4) if any(dt.timedelta(0) < fecha(g["gameDate"]) - t <= dt.timedelta(minutes=75) and str(g["gamePk"]) not in ya for g in juegos or []) else cada
+
+
 def revisar_alineaciones(t, juegos):
     ruta = os.path.join(BASE, "salida", "lmp_alineaciones_%d.csv" % temporada(t)); prev = leer(ruta); n = []
     for g in juegos:
@@ -252,14 +276,20 @@ def main():
         sucio += historia(hoy - dt.timedelta(days=5), hoy)
     except Exception as e:
         print("::warning::historia: %s" % e)
+    ruta = os.path.join(BASE, "salida", "lmp_alineaciones_%d.csv" % temporada(ahora())); lanzados = completos(leer(ruta), ahora()); primera = True
     while True:
         n, falta = revision(); sucio += n
         if sucio and a.subir and subir(ahora()) == 0:
             sucio = 0
+        faltan = {str(g["gamePk"]) for g in falta or []}      # sin esto un pospuesto relanzaria pinnacle.yml, que relanza al vigia, sin fin
+        listos = {x for x in completos(leer(ruta), ahora()) if x[0] in faltan}
+        if a.subir and not sucio and listos and (primera or listos - lanzados) and lanzar_selectos():      # ya subidos: la corrida los lee de main
+            lanzados = listos
+        primera = False
         intradia()
         if falta == []:
             print("No faltan juegos por empezar."); break
-        m = espera(falta, ahora(), a.cada)
+        m = pausa(ahora(), falta, listos, espera(falta, ahora(), a.cada))
         if time.time() + 60 * m > fin:
             if falta and a.subir:
                 relevo()

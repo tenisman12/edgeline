@@ -83,6 +83,9 @@ Las secciones de abajo explican como se construye y se mide; no son instruccione
   Con p de 50 a 60 % acierta cerca del 50 %: bajar el corte quita la ventaja.
 - NFL no llega a 60 % en ningun mercado con momio 1.75+ (tope 54 %): no entra. Osciladores, angulos y confianza no votan aqui.
 - Alto automatico: con 30+ picks en vivo y acierto por debajo del equilibrio de sus momios, deja de dar selectos.
+- Abridor de LMP (29-dic-2026, aprobado por Alejandro): `vigia_lmp.py` lo ve en la pizarra (unos 40 min antes), lanza pinnacle.yml y `bayes_lmp_sombra.py`
+  lo usa sin captura a mano. `proximos_beisbol.py` usa la fecha de CDMX: con la UTC, desde las 18:00 se borraban los juegos de esa noche.
+  Temperatura: si Open-Meteo falla se usa el ultimo pronostico guardado de ese juego.
 
 ## Archivos clave al leer predicciones
 - `salida/proximos.json`: ficha completa por partido (`ficha: 2`). Volcar con `python utilidades/volcar_partidos.py`.
