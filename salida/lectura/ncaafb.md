@@ -62,26 +62,26 @@ _Lectura fija desde 2026-12-28 09:03: ya no cambia._
 ### East Carolina Pirates @ South Carolina Gamecocks
 2026-12-29, 13:00 h CDMX · Protective Stadium
 
-- Pick 1: **Over 46.5**: 51.7 % de probabilidad, momio 1.85 (-118) en Draft Kings, EV -4.4 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
+- Pick 1: **Under 47.5**: 51.7 % de probabilidad, momio 1.85 (-118) en Draft Kings, EV -4.4 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
 
 **Predicciones**
-- Marcador esperado: East Carolina Pirates 16.2, South Carolina Gamecocks 30.2 (total 46.5)
+- Marcador esperado: East Carolina Pirates 16.8, South Carolina Gamecocks 30.8 (total 47.5)
 - Ganador: South Carolina Gamecocks, 83.1 % (línea de la casa sin comisión)
-- Total: Over 46.5, 51.7 % (línea de la casa sin comisión)
+- Total: Under 47.5, 51.7 % (línea de la casa sin comisión)
 - Hándicap: East Carolina Pirates +14, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: South Carolina Gamecocks 80.4 %, marcador 21.4 a 26.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - East Carolina Pirates: récord 7-5, racha L1, últimos 10: 7-3 (anota 22.1, recibe 19.9). Osciladores: forma +0.11, ataque -0.26, defensa -0.14, diferencia últimos 5 -6.2, estable, RSI10 60.
 - South Carolina Gamecocks: récord 6-6, racha L3, últimos 10: 4-6 (anota 23.9, recibe 29.1). Osciladores: forma -0.07, ataque -0.12, defensa +0.54, diferencia últimos 5 -9.5, estable, RSI10 32.
-- Clima: 9 °C, viento 21 km/h, lluvia 50 %.
-- Mercado: South Carolina Gamecocks pasó de 81.2 % a 81.7 % desde la apertura; total de 45.5 a 46.5; 98 % de los boletos al ganador van con South Carolina Gamecocks; 61 % de los boletos del total van al Over.
+- Clima: 9 °C, viento 21 km/h, lluvia 63 %.
+- Mercado: South Carolina Gamecocks pasó de 81.2 % a 81.7 % desde la apertura; total de 45.5 a 47.5; 98 % de los boletos al ganador van con South Carolina Gamecocks; 61 % de los boletos del total van al Over.
 - Ángulos. A favor de East Carolina Pirates: persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp); racha en dosis (el mas caliente) (1.4 pp).
 - Ángulos. A favor de South Carolina Gamecocks: tras perder por 20 o mas (4.9 pp); supera al modelo en sus ultimos 10 (0.2 pp).
 
-**Por qué Over 46.5**
-- A favor: nuestro modelo por su cuenta le da 52.4 %; sus últimos 10 juegos promedian 47.5 en total; la línea del total pasó de 45.5 a 46.5.
-- En contra: al momio de hoy (1.85) el valor esperado es -4.4 %; es casi un volado: 51.7 %.
+**Por qué Under 47.5**
+- A favor: solo la probabilidad de la lectura.
+- En contra: nuestro modelo por su cuenta le da 49.6 %; la línea del total pasó de 45.5 a 47.5; al momio de hoy (1.85) el valor esperado es -4.4 %; es casi un volado: 51.7 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -123,7 +123,7 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Houston Cougars 28.5, Oregon Ducks 32.0 (total 60.5)
 - Ganador: Oregon Ducks, 61.4 % (línea de la casa sin comisión)
 - Total: Over 60.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Houston Cougars +3.5, 51.7 % (línea de la casa sin comisión)
+- Hándicap: Houston Cougars +3.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Oregon Ducks 66.0 %, marcador 21.8 a 30.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**

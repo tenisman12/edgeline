@@ -207,7 +207,7 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y
 - Pick 1: **Yaquis de Obregon gana**: 54.3 % de probabilidad, sin momio todavía. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 
 **Predicciones**
-- Marcador esperado: Yaquis de Obregon 4.6, Venados de Mazatlan 4.4 (total 9.0)
+- Marcador esperado: Yaquis de Obregon 4.7, Venados de Mazatlan 4.4 (total 9.0)
 - Ganador: Yaquis de Obregon, 54.3 % (nuestro modelo)
 - Hándicap: Venados de Mazatlan +1.5, 55.5 % (nuestro modelo)
 - Carreras por equipo: Venados de Mazatlan: Under 4.5, 65.7 % (nuestro modelo recalibrado)
@@ -299,7 +299,7 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y
 - Pick 1: **Yaquis de Obregon gana**: 67.5 % de probabilidad, sin momio todavía. Conviene desde 1.49 (-204). Monto: 1,000 MXN solo a 1.49 (-204) o mejor.
 
 **Predicciones**
-- Marcador esperado: Venados de Mazatlan 3.9, Yaquis de Obregon 5.1 (total 9.1)
+- Marcador esperado: Venados de Mazatlan 4.0, Yaquis de Obregon 5.2 (total 9.1)
 - Ganador: Yaquis de Obregon, 67.5 % (nuestro modelo)
 - Hándicap: Yaquis de Obregon -1.5, 50.7 % (promedio histórico de la liga)
 - Carreras por equipo: Yaquis de Obregon: Over 4.5, 58.5 % (nuestro modelo recalibrado)

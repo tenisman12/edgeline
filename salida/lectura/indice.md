@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-28 20:54 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-28 21:18 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
@@ -94,12 +94,12 @@ Actualizado 2026-12-28 20:54 CDMX. El análisis completo de cada partido está e
 - NBA 19:00, San Antonio Spurs @ Memphis Grizzlies: San Antonio Spurs gana 63.7 % (preliminar)
 - NBA 19:00, Milwaukee Bucks @ Oklahoma City Thunder: Over 224.5 50.0 % (preliminar)
 - NBA 21:00, Brooklyn Nets @ Portland Trail Blazers: Over 222.5 50.0 % (preliminar)
-- NBA 21:00, Philadelphia 76ers @ Sacramento Kings: Philadelphia 76ers gana 79.2 % (preliminar)
+- NBA 21:00, Philadelphia 76ers @ Sacramento Kings: Philadelphia 76ers gana 76.5 % (preliminar)
 - NBA 21:30, Houston Rockets @ Los Angeles Lakers: Houston Rockets -1.5 51.1 % (preliminar)
-- NCAAFB 13:00, East Carolina Pirates @ South Carolina Gamecocks: Over 46.5 51.7 % (preliminar)
+- NCAAFB 13:00, East Carolina Pirates @ South Carolina Gamecocks: Under 47.5 51.7 % (preliminar)
 - NCAAFB 16:30, Oklahoma State Cowboys @ Clemson Tigers: Clemson Tigers gana 58.7 % (preliminar)
 - NCAAFB 20:00, Houston Cougars @ Oregon Ducks: Oregon Ducks gana 61.4 % (preliminar)
-- NCAAMB 11:00, Virginia Cavaliers @ Clemson Tigers: Over 139.5 50.4 % (preliminar)
+- NCAAMB 11:00, Virginia Cavaliers @ Clemson Tigers: Under 140.5 51.1 % (preliminar)
 - NCAAMB 13:00, Texas A&M-Corpus Christi Islanders @ Houston Cougars: Over 137.5 50.2 % (preliminar)
 - NCAAMB 17:00, Long Island University Sharks @ Florida Gators: Under 147.5 50.2 % (preliminar)
 - NCAAMB 18:00, Norfolk State Spartans @ Tennessee Volunteers: Under 144.5 50.2 % (preliminar)

@@ -291,7 +291,7 @@ _Lectura preliminar: se fija el día del partido._
 - Bajas. Milwaukee Bucks: Jaime Jaquez Jr. (Out), Kyle Kuzma (Out), Myles Turner (Out). Oklahoma City Thunder: Jaylin Williams (Out), Ajay Mitchell (Out), Jalen Williams (Out), Thomas Sorber (Out), Cason Wallace (Out).
 - Mercado: la línea del ganador no se ha movido; total quieto en 224.5; 94 % de los boletos al ganador van con Oklahoma City Thunder; 66 % de los boletos del total van al Over.
 - Ángulos. A favor de Milwaukee Bucks: regreso a casa tras gira 3+ (5.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (2.2 pp); supera al modelo en sus ultimos 10 (1.9 pp); gira del visitante (2+ seguidos de visita) (1.8 pp); racha en dosis (el mas caliente) (1.3 pp); perdio su ultimo juego (1.1 pp); tras perder por 20 o mas (0.7 pp); frio contra caliente (hacia el frio) (0.7 pp); Pitagoras (record arriba de su diferencial) (0.6 pp); racha de 5+ derrotas (0.2 pp); revancha (perdio el ultimo cruce) (0.2 pp).
-- Ángulos. A favor de Oklahoma City Thunder: ausencias (minutos de los que faltan) (4.9 pp); mirando adelante (1.6 pp); bajon tras ganarle a un fuerte (1.5 pp); sandwich (0.6 pp); record en juegos cerrados (0.0 pp).
+- Ángulos. A favor de Oklahoma City Thunder: ausencias (minutos de los que faltan) (4.9 pp); bajon tras ganarle a un fuerte (1.5 pp); record en juegos cerrados (0.0 pp).
 - Ángulos. Del total: tras paliza (cuenta) (-0.46 puntos); triples en sus juegos contra su temporada (-0.14 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.07 puntos); choque de ritmos (+0.33 puntos).
 
 **Por qué Over 224.5**
@@ -312,7 +312,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ganador: Portland Trail Blazers, 67.8 % (línea de la casa sin comisión)
 - Total: Over 222.5, 50.0 % (línea de la casa sin comisión)
 - Hándicap: Brooklyn Nets +6.5, 51.7 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Portland Trail Blazers 70.8 %, marcador 106.5 a 112.6 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Portland Trail Blazers 70.9 %, marcador 106.5 a 112.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Brooklyn Nets: récord 12-20, racha L1, últimos 10: 5-5 (anota 107.5, recibe 107.8). Osciladores: forma +0.25, ataque +0.01, defensa -0.08, diferencia últimos 5 +10.1, subiendo, RSI10 48.
@@ -321,7 +321,7 @@ _Lectura preliminar: se fija el día del partido._
 - Bajas. Brooklyn Nets: Nolan Traore (Out). Portland Trail Blazers: Donovan Clingan (Day-To-Day), Damian Lillard (Out), Vit Krejci (Out), Shaedon Sharpe (Out).
 - Mercado: la línea del ganador no se ha movido; total quieto en 222.5; 83 % de los boletos al ganador van con Portland Trail Blazers.
 - Ángulos. A favor de Brooklyn Nets: regreso a casa tras gira 3+ (5.3 pp); gira del visitante (2+ seguidos de visita) (1.8 pp); revancha (perdio el ultimo cruce) (0.2 pp).
-- Ángulos. A favor de Portland Trail Blazers: conversion neta (PDO, BABIP, triples, perdidas) (2.2 pp); record en juegos cerrados (1.9 pp); supera al modelo en sus ultimos 10 (1.9 pp); mirando adelante (1.6 pp); Pitagoras (record arriba de su diferencial) (0.8 pp); racha en dosis (el mas caliente) (0.7 pp).
+- Ángulos. A favor de Portland Trail Blazers: conversion neta (PDO, BABIP, triples, perdidas) (2.2 pp); record en juegos cerrados (1.9 pp); supera al modelo en sus ultimos 10 (1.9 pp); Pitagoras (record arriba de su diferencial) (0.8 pp); racha en dosis (el mas caliente) (0.7 pp).
 - Ángulos. Del total: tercer juego en 4 noches (cuenta) (+0.91 puntos); triples en sus juegos contra su temporada (-0.27 puntos); posesiones en sus juegos (+0.16 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos (+0.62 puntos).
 
 **Por qué Over 222.5**
@@ -335,12 +335,12 @@ _Lectura preliminar: se fija el día del partido._
 ### Philadelphia 76ers @ Sacramento Kings
 2026-12-29, 21:00 h CDMX · Golden 1 Center
 
-- Pick 1: **Philadelphia 76ers gana**: 79.2 % de probabilidad, sin momio todavía. Conviene desde 1.27 (-370). Monto: 1,000 MXN solo a 1.27 (-370) o mejor.
+- Pick 1: **Philadelphia 76ers gana**: 76.5 % de probabilidad, sin momio todavía. Conviene desde 1.31 (-323). Monto: 1,000 MXN solo a 1.31 (-323) o mejor.
 
 **Predicciones**
 - Marcador esperado: Philadelphia 76ers 115.9, Sacramento Kings 106.6 (total 222.5)
-- Ganador: Philadelphia 76ers, 79.2 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Philadelphia 76ers 79.2 %, marcador 115.9 a 106.6 (visita, local). Es referencia, no otro pick.
+- Ganador: Philadelphia 76ers, 76.5 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Philadelphia 76ers 76.5 %, marcador 115.9 a 106.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Philadelphia 76ers: récord 21-11, racha W2, últimos 10: 4-6 (anota 106.0, recibe 113.1). Osciladores: forma -0.23, ataque -0.03, defensa +0.02, diferencia últimos 5 +0.4, bajando, RSI10 27.
@@ -352,7 +352,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (+0.37 puntos); posesiones en sus juegos (-2.42 puntos); tasa de triples de los dos (-0.16 puntos); choque de ritmos (+0.37 puntos).
 
 **Por qué Philadelphia 76ers gana**
-- A favor: nuestro modelo por su cuenta le da 79.2 %; últimos 10: 4 ganados contra 2 del rival.
+- A favor: nuestro modelo por su cuenta le da 76.5 %; últimos 10: 4 ganados contra 2 del rival.
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._

@@ -1,6 +1,6 @@
 # Diagnóstico de la corrida
 
-2026-12-28 20:54 CDMX. Se hace antes de escribir la lectura.
+2026-12-28 21:18 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - AHL: 7 partidos, último resultado 2026-12-28. Al día.
@@ -55,12 +55,12 @@
 - NBA Total: promete 57 %, acierta 44 % (197 casos)
 - NCAAFB Ganador: promete 69 %, acierta 72 % (91 casos)
 - NCAAFB Total: promete 60 %, acierta 62 % (91 casos)
-- NCAAMB Ganador: promete 82 %, acierta 82 % (238 casos)
-- NCAAMB Total: promete 60 %, acierta 52 % (216 casos)
+- NCAAMB Ganador: promete 82 %, acierta 82 % (239 casos)
+- NCAAMB Total: promete 60 %, acierta 52 % (217 casos)
 - NFL Ganador: promete 65 %, acierta 63 % (71 casos)
 - NFL Total: promete 59 %, acierta 49 % (71 casos)
-- NHL Ganador: promete 57 %, acierta 64 % (205 casos)
-- NHL Total: promete 57 %, acierta 54 % (205 casos)
+- NHL Ganador: promete 57 %, acierta 64 % (210 casos)
+- NHL Total: promete 57 %, acierta 54 % (210 casos)
 - PREMIER Ganador: promete 49 %, acierta 48 % (59 casos)
 - PREMIER Total: promete 58 %, acierta 56 % (59 casos)
 - SERIEA Ganador: promete 50 %, acierta 46 % (39 casos)

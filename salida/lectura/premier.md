@@ -18,7 +18,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 - Brighton & Hove Albion: récord 10-3-4, racha W3, últimos 10: 5-3, 2 empates (anota 1.3, recibe 0.6). Osciladores: forma -0.05, ataque -0.37, defensa -0.33, diferencia últimos 5 +0.8, estable, RSI10 71.
 - Tottenham Hotspur: récord 6-5-6, racha W1, últimos 10: 5-3, 2 empates (anota 1.2, recibe 0.7). Osciladores: forma +0.25, ataque +0.26, defensa -0.56, diferencia últimos 5 -0.5, subiendo, RSI10 69.
 - Entre ellos: Tottenham Hotspur ganó 4 de 10.
-- Clima: 11 °C, viento 18 km/h, lluvia 8 %.
+- Clima: 11 °C, viento 18 km/h, lluvia 7 %.
 - Mercado: Tottenham Hotspur pasó de 51.0 % a 45.8 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Brighton & Hove Albion: dominio de tiros o yardas (3.1 pp); tras ganar por mucho (2.1 pp); racha en dosis (el mas caliente) (1.0 pp); record en juegos cerrados (0.1 pp); supera al modelo en sus ultimos 10 (0.1 pp).
 - Ángulos. A favor de Tottenham Hotspur: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
@@ -47,7 +47,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Leeds United: récord 7-6-4, racha L1, últimos 10: 5-3, 2 empates (anota 1.3, recibe 0.8). Osciladores: forma +0.05, ataque +0.08, defensa -0.16, diferencia últimos 5 -0.6, estable, RSI10 65.
 - Hull City: récord 6-7-4, racha D1, últimos 10: 4-2, 4 empates (anota 1.5, recibe 1.0). Osciladores: forma +0.10, ataque +0.31, defensa +0.00, diferencia últimos 5 +0.3, estable, RSI10 78.
-- Clima: 8 °C, viento 15 km/h, lluvia 67 %.
+- Clima: 8 °C, viento 15 km/h, lluvia 59 %.
 - Mercado: Hull City pasó de 27.0 % a 29.8 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Hull City: perdio su ultimo juego (0.9 pp); racha en dosis (el mas caliente) (0.5 pp); supera al modelo en sus ultimos 10 (0.0 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Leeds United: dominio de tiros o yardas (0.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); record en juegos cerrados (0.3 pp).

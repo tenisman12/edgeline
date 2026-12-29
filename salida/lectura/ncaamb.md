@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NCAAMB: 2 de 3 (67 %).
+Acierto de estas lecturas en NCAAMB: 2 de 4 (50 %).
 
 ### Gardner-Webb Runnin' Bulldogs @ Kentucky Wildcats
 2026-12-28, 18:00 h CDMX · Rupp Arena
@@ -146,27 +146,27 @@ _Lectura fija desde 2026-12-28 09:03: ya no cambia._
 ### Virginia Cavaliers @ Clemson Tigers
 2026-12-29, 11:00 h CDMX · Littlejohn Coliseum
 
-- Pick 1: **Over 139.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1: **Under 140.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
-- Marcador esperado: Virginia Cavaliers 75.0, Clemson Tigers 64.5 (total 139.5)
-- Ganador: Virginia Cavaliers, 82.9 % (línea de la casa sin comisión)
-- Total: Over 139.5, 50.4 % (línea de la casa sin comisión)
-- Hándicap: Clemson Tigers +10.5, 50.7 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Virginia Cavaliers 76.7 %, marcador 69.6 a 67.7 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Virginia Cavaliers 75.5, Clemson Tigers 65.0 (total 140.5)
+- Ganador: Virginia Cavaliers, 82.4 % (línea de la casa sin comisión)
+- Total: Under 140.5, 51.1 % (línea de la casa sin comisión)
+- Hándicap: Clemson Tigers +10.5, 51.8 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: Virginia Cavaliers 76.7 %, marcador 69.5 a 67.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Virginia Cavaliers: récord 12-1, racha W3, últimos 10: 9-1 (anota 81.8, recibe 62.6). Osciladores: forma +0.07, ataque +0.01, defensa -0.09, diferencia últimos 5 +5.2, estable, RSI10 98.
 - Clemson Tigers: récord 7-7, racha W1, últimos 10: 4-6 (anota 64.3, recibe 64.0). Osciladores: forma -0.28, ataque -0.14, defensa -0.06, diferencia últimos 5 -0.8, bajando, RSI10 51.
 - Entre ellos: Clemson Tigers ganó 1 de 2.
-- Mercado: Clemson Tigers pasó de 16.5 % a 18.3 % desde la apertura; total de 140.5 a 139.5; 95 % de los boletos al ganador van con Virginia Cavaliers; 92 % de los boletos del total van al Over.
+- Mercado: Clemson Tigers pasó de 16.5 % a 18.8 % desde la apertura; total quieto en 140.5; 95 % de los boletos al ganador van con Virginia Cavaliers; 92 % de los boletos del total van al Over.
 - Ángulos. A favor de Clemson Tigers: Pitagoras (record arriba de su diferencial) (1.6 pp); diferencia de descanso (0.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); record en juegos cerrados (0.1 pp).
 - Ángulos. A favor de Virginia Cavaliers: racha en dosis (el mas caliente) (1.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); triples en sus juegos contra su temporada (-0.09 puntos); posesiones en sus juegos (-1.99 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos (+0.20 puntos).
 
-**Por qué Over 139.5**
-- A favor: solo la probabilidad de la lectura.
-- En contra: nuestro modelo por su cuenta le da 48.6 %; sus últimos 10 juegos promedian 136.4 en total; la línea del total pasó de 140.5 a 139.5; los ángulos del total suman -0.73; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
+**Por qué Under 140.5**
+- A favor: nuestro modelo por su cuenta le da 53.5 %; sus últimos 10 juegos promedian 136.4 en total; los ángulos del total suman -0.73.
+- En contra: al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -194,7 +194,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); triples en sus juegos contra su temporada (-0.01 puntos); posesiones en sus juegos (+0.43 puntos); tasa de triples de los dos (-0.50 puntos); choque de ritmos (+0.50 puntos).
 
 **Por qué Over 137.5**
-- A favor: nuestro modelo por su cuenta le da 59.5 %; sus últimos 10 juegos promedian 149.0 en total; los ángulos del total suman +1.07.
+- A favor: nuestro modelo por su cuenta le da 59.6 %; sus últimos 10 juegos promedian 149.0 en total; los ángulos del total suman +1.07.
 - En contra: la línea del total pasó de 138.5 a 137.5; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -211,7 +211,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ganador: Florida Gators, 99.6 % (nuestro modelo)
 - Total: Under 147.5, 50.2 % (línea de la casa sin comisión)
 - Hándicap: Long Island University Sharks +42.5, 50.6 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Florida Gators 99.6 %, marcador 63.5 a 85.2 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Florida Gators 99.6 %, marcador 63.6 a 85.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Long Island University Sharks: récord 2-12, racha L2, últimos 10: 2-8 (anota 68.8, recibe 84.9). Osciladores: forma -0.40, ataque -0.05, defensa +0.18, diferencia últimos 5 -22.9, bajando, RSI10 1.
@@ -223,7 +223,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Under 147.5**
 - A favor: la línea del total pasó de 148.5 a 147.5.
-- En contra: nuestro modelo por su cuenta le da 43.0 %; sus últimos 10 juegos promedian 153.8 en total; los ángulos del total suman +2.39; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
+- En contra: nuestro modelo por su cuenta le da 42.8 %; sus últimos 10 juegos promedian 153.8 en total; los ángulos del total suman +2.39; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -235,10 +235,10 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Under 144.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
-- Marcador esperado: Norfolk State Spartans 56.5, Tennessee Volunteers 88.0 (total 144.5)
+- Marcador esperado: Norfolk State Spartans 56.0, Tennessee Volunteers 88.5 (total 144.5)
 - Ganador: Tennessee Volunteers, 99.3 % (nuestro modelo)
 - Total: Under 144.5, 50.2 % (línea de la casa sin comisión)
-- Hándicap: Norfolk State Spartans +31.5, 51.3 % (línea de la casa sin comisión)
+- Hándicap: Norfolk State Spartans +32.5, 50.2 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Tennessee Volunteers 99.3 %, marcador 61.5 a 81.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -251,7 +251,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+1.03 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (-1.49 puntos); tasa de triples de los dos (+0.23 puntos); choque de ritmos (+0.50 puntos).
 
 **Por qué Under 144.5**
-- A favor: nuestro modelo por su cuenta le da 50.1 %; sus últimos 10 juegos promedian 141.4 en total.
+- A favor: nuestro modelo por su cuenta le da 50.0 %; sus últimos 10 juegos promedian 141.4 en total.
 - En contra: la línea del total pasó de 139.5 a 144.5; los ángulos del total suman +1.00; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -279,7 +279,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Over 167.5**
 - A favor: los ángulos del total suman +3.01.
-- En contra: nuestro modelo por su cuenta le da 23.1 %; sus últimos 10 juegos promedian 160.8 en total; la línea del total pasó de 169.5 a 167.5; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
+- En contra: nuestro modelo por su cuenta le da 23.2 %; sus últimos 10 juegos promedian 160.8 en total; la línea del total pasó de 169.5 a 167.5; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -323,7 +323,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ganador: Kansas Jayhawks, 99.6 % (nuestro modelo)
 - Total: Over 156.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Kansas Jayhawks -37.5, 50.4 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Kansas Jayhawks 99.6 %, marcador 64.0 a 86.1 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Kansas Jayhawks 99.6 %, marcador 64.0 a 86.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - LSU New Orleans Privateers: récord 3-10, racha L8, últimos 10: 1-9 (anota 70.4, recibe 83.3). Osciladores: forma -0.33, ataque -0.06, defensa +0.06, diferencia últimos 5 -4.2, bajando, RSI10 4.
@@ -335,7 +335,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Over 156.5**
 - A favor: la línea del total pasó de 153.5 a 156.5; los ángulos del total suman +2.26.
-- En contra: nuestro modelo por su cuenta le da 39.5 %; sus últimos 10 juegos promedian 155.4 en total; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
+- En contra: nuestro modelo por su cuenta le da 39.6 %; sus últimos 10 juegos promedian 155.4 en total; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -363,7 +363,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (-0.67 puntos); tasa de triples de los dos (-0.48 puntos); choque de ritmos (+0.50 puntos).
 
 **Por qué Over 153.5**
-- A favor: nuestro modelo por su cuenta le da 56.4 %; sus últimos 10 juegos promedian 157.4 en total; los ángulos del total suman +2.16.
+- A favor: nuestro modelo por su cuenta le da 56.6 %; sus últimos 10 juegos promedian 157.4 en total; los ángulos del total suman +2.16.
 - En contra: la línea del total pasó de 156.5 a 153.5; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -380,7 +380,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ganador: Texas A&M Aggies, 98.8 % (nuestro modelo)
 - Total: Under 162.5, 50.3 % (línea de la casa sin comisión)
 - Hándicap: Prairie View A&M Panthers +36.5, 50.9 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Texas A&M Aggies 98.8 %, marcador 72.5 a 88.7 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Texas A&M Aggies 98.8 %, marcador 72.5 a 88.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Prairie View A&M Panthers: récord 4-9, racha L1, últimos 10: 2-8 (anota 66.8, recibe 79.3). Osciladores: forma -0.33, ataque -0.15, defensa +0.04, diferencia últimos 5 +3.6, bajando, RSI10 31.
@@ -393,7 +393,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Under 162.5**
 - A favor: sus últimos 10 juegos promedian 156.0 en total.
-- En contra: nuestro modelo por su cuenta le da 49.3 %; la línea del total pasó de 161.5 a 162.5; los ángulos del total suman +5.90; al momio de hoy (1.90) el valor esperado es -4.3 %; es casi un volado: 50.3 %.
+- En contra: nuestro modelo por su cuenta le da 49.1 %; la línea del total pasó de 161.5 a 162.5; los ángulos del total suman +5.90; al momio de hoy (1.90) el valor esperado es -4.3 %; es casi un volado: 50.3 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -409,7 +409,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ganador: Michigan State Spartans, 97.8 % (línea de la casa sin comisión)
 - Total: Under 151.5, 50.3 % (línea de la casa sin comisión)
 - Hándicap: Pennsylvania Quakers +24.5, 50.2 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Michigan State Spartans 96.4 %, marcador 67.2 a 81.5 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Michigan State Spartans 96.4 %, marcador 67.1 a 81.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Pennsylvania Quakers: récord 10-4, racha W6, últimos 10: 9-1 (anota 82.0, recibe 68.6). Osciladores: forma +0.38, ataque +0.08, defensa -0.11, diferencia últimos 5 +15.8, subiendo, RSI10 93.
@@ -433,11 +433,11 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Under 165.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
-- Marcador esperado: Alcorn State Braves 57.5, Vanderbilt Commodores 108.0 (total 165.5)
+- Marcador esperado: Alcorn State Braves 58.0, Vanderbilt Commodores 107.5 (total 165.5)
 - Ganador: Vanderbilt Commodores, 99.9 % (nuestro modelo)
 - Total: Under 165.5, 50.4 % (línea de la casa sin comisión)
-- Hándicap: Alcorn State Braves +50.5, 50.9 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Vanderbilt Commodores 99.9 %, marcador 63.7 a 93.3 (visita, local). Es referencia, no otro pick.
+- Hándicap: Vanderbilt Commodores -49.5, 50.2 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: Vanderbilt Commodores 99.9 %, marcador 63.7 a 93.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Alcorn State Braves: récord 0-13, racha L13, últimos 10: 0-10 (anota 59.6, recibe 98.4). Osciladores: forma -0.30, ataque -0.11, defensa +0.24, diferencia últimos 5 -21.1, bajando, RSI10 0.
@@ -448,7 +448,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); gira del visitante 3+ (+0.71 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (+0.08 puntos); posesiones en sus juegos (+2.96 puntos); tasa de triples de los dos (-0.07 puntos); choque de ritmos (+0.48 puntos).
 
 **Por qué Under 165.5**
-- A favor: nuestro modelo por su cuenta le da 65.3 %; sus últimos 10 juegos promedian 156.3 en total.
+- A favor: nuestro modelo por su cuenta le da 65.0 %; sus últimos 10 juegos promedian 156.3 en total.
 - En contra: los ángulos del total suman +6.87; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -465,7 +465,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ganador: Utah State Aggies, 96.9 % (línea de la casa sin comisión)
 - Total: Under 153.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Pacific Tigers +22.5, 50.4 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Utah State Aggies 95.9 %, marcador 66.2 a 81.1 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Utah State Aggies 95.9 %, marcador 66.3 a 81.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Pacific Tigers: récord 10-5, racha W2, últimos 10: 6-4 (anota 70.1, recibe 67.9). Osciladores: forma +0.05, ataque -0.05, defensa -0.00, diferencia últimos 5 -2.8, estable, RSI10 61.
@@ -476,7 +476,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); triples en sus juegos contra su temporada (-0.03 puntos); posesiones en sus juegos (-0.03 puntos); tasa de triples de los dos (+0.38 puntos); choque de ritmos (+0.46 puntos).
 
 **Por qué Under 153.5**
-- A favor: nuestro modelo por su cuenta le da 60.1 %; sus últimos 10 juegos promedian 150.9 en total.
+- A favor: nuestro modelo por su cuenta le da 59.9 %; sus últimos 10 juegos promedian 150.9 en total.
 - En contra: la línea del total pasó de 152.5 a 153.5; los ángulos del total suman +1.43; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -505,6 +505,6 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Under 148.5**
 - A favor: solo la probabilidad de la lectura.
-- En contra: nuestro modelo por su cuenta le da 46.9 %; sus últimos 10 juegos promedian 149.6 en total; los ángulos del total suman +2.70; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
+- En contra: nuestro modelo por su cuenta le da 46.7 %; sus últimos 10 juegos promedian 149.6 en total; los ángulos del total suman +2.70; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
 
 _Lectura preliminar: se fija el día del partido._
