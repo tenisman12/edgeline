@@ -462,7 +462,7 @@ _Lectura preliminar: se fija el día del partido._
 - Boston Celtics: récord 25-8, racha W13, últimos 10: 10-0 (anota 120.7, recibe 105.6). Osciladores: forma +0.35, ataque +0.07, defensa +0.01, diferencia últimos 5 +7.9, subiendo, RSI10 100.
 - Chicago Bulls: récord 13-18, racha L1, últimos 10: 5-5 (anota 115.2, recibe 113.5). Osciladores: forma +0.17, ataque -0.02, defensa -0.09, diferencia últimos 5 +6.5, subiendo, RSI10 56.
 - Entre ellos: Chicago Bulls ganó 4 de 16.
-- Bajas. Chicago Bulls: Nic Claxton (Day-To-Day), Jalen Smith (Out).
+- Bajas. Chicago Bulls: Zach Collins (Day-To-Day), Nic Claxton (Day-To-Day), Jalen Smith (Out).
 - Ángulos. A favor de Boston Celtics: record en juegos cerrados (1.3 pp); Pitagoras (record arriba de su diferencial) (1.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. A favor de Chicago Bulls: diferencia de descanso (6.4 pp); racha en dosis (el mas caliente) (1.3 pp); perdio su ultimo juego (1.1 pp); racha de 5+ victorias (0.7 pp); descanso de 4+ dias (0.7 pp); supera al modelo en sus ultimos 10 (0.4 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.38 puntos); posesiones en sus juegos (+2.41 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos (+0.21 puntos).

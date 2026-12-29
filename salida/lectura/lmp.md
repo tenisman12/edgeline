@@ -170,14 +170,14 @@ _Lectura fija desde 2026-12-28 18:09: ya no cambia._
 ---
 
 ### Naranjeros de Hermosillo @ Jaguares de Nayarit
-2026-12-29, 18:00 h CDMX · Coloso del Pacifico
+2026-12-29, 18:00 h CDMX · Estadio Fernando Valenzuela
 
 Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9.
 
 - Pick 1: **Naranjeros de Hermosillo gana**: 55.6 % de probabilidad, sin momio todavía. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
 
 **Predicciones**
-- Marcador esperado: Naranjeros de Hermosillo 4.5, Jaguares de Nayarit 4.1 (total 8.6)
+- Marcador esperado: Naranjeros de Hermosillo 3.8, Jaguares de Nayarit 3.5 (total 7.3)
 - Ganador: Naranjeros de Hermosillo, 55.6 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 52.5 % (nuestro modelo)
 - Carreras por equipo: Jaguares de Nayarit: Over 4.5, 52.6 % (nuestro modelo recalibrado)
@@ -326,14 +326,14 @@ _Lectura preliminar: se fija el día del partido._
 ---
 
 ### Jaguares de Nayarit @ Naranjeros de Hermosillo
-2026-12-29, 20:30 h CDMX · Coloso del Pacifico
+2026-12-29, 20:30 h CDMX · Estadio Fernando Valenzuela
 
 Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9.
 
 - Pick 1: **Naranjeros de Hermosillo gana**: 68.4 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor.
 
 **Predicciones**
-- Marcador esperado: Jaguares de Nayarit 3.7, Naranjeros de Hermosillo 5.0 (total 8.7)
+- Marcador esperado: Jaguares de Nayarit 3.1, Naranjeros de Hermosillo 4.2 (total 7.3)
 - Ganador: Naranjeros de Hermosillo, 68.4 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 53.0 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.7 % (nuestro modelo recalibrado)

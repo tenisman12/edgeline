@@ -198,23 +198,23 @@ _Lectura preliminar: se fija el día del partido._
 ### Miami Hurricanes @ Utah Utes
 2026-12-30, 18:30 h CDMX · State Farm Stadium
 
-- Pick 1: **Under 60.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1: **Under 61.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
-- Marcador esperado: Miami Hurricanes 29.5, Utah Utes 31.0 (total 60.5)
+- Marcador esperado: Miami Hurricanes 30.0, Utah Utes 31.5 (total 61.5)
 - Ganador: Utah Utes, 50.0 % (línea de la casa sin comisión)
-- Total: Under 60.5, 50.4 % (línea de la casa sin comisión)
+- Total: Under 61.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Miami Hurricanes +1.5, 52.2 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Utah Utes 51.4 %, marcador 26.0 a 31.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Miami Hurricanes: récord 12-2, racha W1, últimos 10: 8-2 (anota 37.3, recibe 26.0). Osciladores: forma -0.02, ataque +0.09, defensa +0.89, diferencia últimos 5 -10.6, estable, RSI10 92.
 - Utah Utes: récord 13-0, racha W13, últimos 10: 10-0 (anota 36.1, recibe 24.0). Osciladores: forma +0.12, ataque -0.13, defensa +0.44, diferencia últimos 5 -11.8, estable, RSI10 100.
-- Mercado: Utah Utes pasó de 46.8 % a 50.0 % desde la apertura; total de 59.5 a 60.5; 59 % de los boletos al ganador van con Miami Hurricanes; 54 % de los boletos del total van al Under.
+- Mercado: Utah Utes pasó de 46.8 % a 50.0 % desde la apertura; total de 59.5 a 61.5; 58 % de los boletos al ganador van con Miami Hurricanes; 54 % de los boletos del total van al Under.
 - Ángulos. A favor de Utah Utes: racha en dosis (el mas caliente) (2.9 pp); supera al modelo en sus ultimos 10 (0.9 pp).
 
-**Por qué Under 60.5**
-- A favor: nuestro modelo por su cuenta le da 57.9 %.
-- En contra: sus últimos 10 juegos promedian 61.7 en total; la línea del total pasó de 59.5 a 60.5; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
+**Por qué Under 61.5**
+- A favor: nuestro modelo por su cuenta le da 60.0 %.
+- En contra: sus últimos 10 juegos promedian 61.7 en total; la línea del total pasó de 59.5 a 61.5; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
