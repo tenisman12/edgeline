@@ -694,7 +694,41 @@ def _pred_capas(g, c, fecha, eventos=None):
             _motor_beisbol(g, c, fecha, m, eventos)
         except Exception as e:
             m["motor_carreras"] = {"aplicado": False, "motivo": "error: %s" % str(e)[:120]}
+    if g.get("liga") == "lmp":
+        try:
+            _total_bayes_lmp(g, m)
+        except Exception as e:
+            m["total_bayes"] = {"aplicado": False, "motivo": "error: %s" % str(e)[:120]}
     return m, motivo
+
+
+def _total_bayes_lmp(g, m):
+    """Total de LMP = modelo bayesiano (salida/bayes_lmp.json, utilidades/bayes_lmp_sombra.py; 29-dic-2026, trabajo/minar/2026-12-29_totales_fuerza.md):
+    2018-2026, n 3,030, error medio 3.374 contra 3.413 de la capa (z 2.92), y O/U en la linea z 3.24. Es el mismo que ya decide los picks de LMP.
+    Trae abridor, parque, temperatura y dobles carteleras a 7 entradas. Sin foto de ese juego (o de mas de 36 h) queda lo de siempre.
+    EDGELINE_TOTALES_FUERZA=0 lo apaga."""
+    if os.environ.get("EDGELINE_TOTALES_FUERZA", "1") == "0":
+        return
+    with open(os.path.join(BASE, "salida", "bayes_lmp.json"), encoding="utf-8") as f:
+        d = json.load(f)
+    edad = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(d["generado"].replace("Z", "+00:00"))
+    r = next((x for x in d.get("partidos") or [] if str(x.get("id")) == str(g.get("id")).split("-")[-1]), None)
+    if not r or not r.get("total") or edad > dt.timedelta(hours=36):
+        return
+    m["total_bayes"] = {"aplicado": True, "total": r["total"], "total_antes": m.get("total"), "entradas": r.get("entradas"), "generado": d["generado"],
+                        "p_over_por_linea": r.get("p_over_por_linea")}
+    m["total"], m["x_home"], m["x_away"] = r["total"], r["carreras_local"], r["carreras_visita"]
+    L, P = m.get("linea_total"), {float(k): v for k, v in (r.get("p_over_por_linea") or {}).items()}
+    if L is not None:
+        L = float(L)
+        if L in P:
+            po = P[L]
+        elif L - .5 in P and L + .5 in P:             # linea entera: sin contar el empate
+            po = P[L + .5] / max(1e-9, P[L + .5] + 1 - P[L - .5])
+        else:
+            po = None
+        if po is not None:
+            m["p_over"] = round(po, 4); m["total_bayes"]["p_over"] = m["p_over"]
 
 
 # ================================================================== recalibracion (11-dic-2026)
@@ -767,7 +801,9 @@ def _recalibrar(g, m):
                 det["Over/Under (motor)"] = d
                 if d["uso"] == "recalibrado":
                     mc["p_over_recal"] = round(q, 4)
-        if mc.get("p_over_capa") is not None:
+        if (m.get("total_bayes") or {}).get("p_over") is not None:
+            mv = None                                      # LMP bayesiano: ya calibrado (minar_bayes_lmp)
+        elif mc.get("p_over_capa") is not None:
             mv = None                                      # MLB apilado capa + motor: validado en modelos/motor_carreras.json
         elif (m.get("capa_totales") or {}).get("p_over") is not None:
             mv = "Over/Under (capa)"

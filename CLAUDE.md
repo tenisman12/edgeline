@@ -286,6 +286,13 @@ Las secciones de abajo explican como se construye y se mide; no son instruccione
   APLICADO en plataforma: p_60 empate = tasa de la liga (`motor_goles.tasa_empate60`, ultimos 1,500 juegos), local y visita
   con la proporcion del modelo (la AHL solo se cotiza a 3 vias).
 
+## Totales por fuerzas de equipo (29-dic-2026, Alejandro: "que dejes el mejor")
+- `nucleo/totales_fuerza.py` + `utilidades/totales_fuerza.py` (numpy, antes de plataforma.py) -> `salida/totales_fuerza.json`: en NCAAMB, NBA, NCAAF y NFL el
+  total sale de la capa mezclada con fuerzas de ataque y defensa por rendimiento. Error medio: NCAAMB 13.71 -> 13.43 (z 11.9), NBA 14.97 -> 14.75 (6.6),
+  NCAAF 12.91 -> 12.71 (4.6), NFL 10.77 -> 10.71 (2.2, justo). Contra la linea de la casa el lado sigue cerca de 50 %: no prometer ahi.
+- LMP: el total de la ficha es el del modelo bayesiano (`salida/bayes_lmp.json`, `modelo.total_bayes`), el mismo que decide los picks (3.413 -> 3.374, z 2.9).
+- `EDGELINE_TOTALES_FUERZA=0` regresa a lo anterior. Medicion y lo que no paso: `trabajo/minar/2026-12-29_totales_fuerza.md`.
+
 ## NFL: motor de puntos y peso del modelo (10-oct-2026)
 - `nucleo/motor_puntos.py` (ataque, defensa y QB titular con Kalman, viento, divisional; `utilidades/motor_puntos.py`,
   `trabajo/minar/2026-10-10_motor_puntos.md`): le gana a modelos/americano.py sin llegar a z 2 (ganador 1.65, total 1.41) y

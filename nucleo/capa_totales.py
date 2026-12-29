@@ -320,16 +320,24 @@ def aplicar(base, clave, deporte, liga, home, away, fecha, pred, linea):
             P = None
         if P is not None:
             t = total_pos(d["coef_pos"], pred, M, E, P); campo = "residuos_pos"
+    # total por fuerzas de equipo (29-dic-2026, nucleo/totales_fuerza.py): NCAAMB, NBA, NCAAF y NFL
+    from nucleo import totales_fuerza as TF
+    t_capa, fz = t, TF.total(base, clave, home, away, t, fecha)
+    if fz and TF.residuos(base, clave):
+        t = fz["total"]; campo = "residuos_fuerza"
+    else:
+        fz = None
     po = None
     if linea is not None:
         if abs(float(linea) - round(float(linea))) < 1e-9:      # linea entera: over sin contar el empate (push)
             r3 = probs_linea(base, clave, t, float(linea), campo)
             po = r3[0] / max(1e-9, r3[0] + r3[1]) if r3 else None
         else:
-            po = p_over(d[campo], t, float(linea))
+            po = p_over(TF.residuos(base, clave) if fz else d[campo], t, float(linea))
     return {"aplicado": True, "clave": clave, "total_modelo": round(float(pred), 2), "total": round(t, 2),
             "p_over": None if po is None else round(po, 4),
             "media_liga": round(M, 2), "ritmo": round(E, 2), "coef": d["coef_pos"] if P is not None else d["coef"],
+            "total_capa": round(t_capa, 2), "fuerzas": fz,
             "posesiones": None if P is None else round(P, 4), "residuos": campo, "n": d.get("n_pos") if P is not None else d.get("n")}
 
 
@@ -338,6 +346,9 @@ def probs_linea(base, clave, t, linea, campo="residuos"):
     residuos que caen a menos de medio punto de la linea). campo = "residuos_pos" con la capa de posesiones."""
     d = cargar(base).get(clave) or {}
     res = d.get(campo) or d.get("residuos") or []
+    if campo == "residuos_fuerza":
+        from nucleo import totales_fuerza as TF
+        res = TF.residuos(base, clave) or res
     if not res or t is None:
         return None
     n = float(len(res))

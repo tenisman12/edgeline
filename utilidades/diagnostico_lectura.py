@@ -163,7 +163,7 @@ def diagnosticar(ahora):
             if m:
                 f.append((tipo, m))
         if dobles.get((p["liga"], p["fecha"], frozenset((p["home"]["nombre"], p["away"]["nombre"]))), 0) > 1:
-            f.append(("total", "doble cartelera: puede jugarse a 7 entradas y el total esta calculado a 9"))
+            f.append(("total", "doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas"))
         f += [("modelo", m) for m in liga_mal.get(p["liga"], [])]
         if f:
             out.append({"liga": k[0], "id": k[1], "partido": "%s @ %s" % (p["away"]["nombre"], p["home"]["nombre"]), "fallas": [{"tipo": a, "motivo": b} for a, b in f]})

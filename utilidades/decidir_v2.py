@@ -314,6 +314,9 @@ def p_over_modelo(rec, linea):
     mu = m.get("total")
     if mu is None:
         return None
+    P = {float(k): v for k, v in ((m.get("total_bayes") or {}).get("p_over_por_linea") or {}).items()}
+    if linea in P: return P[linea], 1 - P[linea], 0.0            # LMP: distribucion del modelo bayesiano (29-dic-2026)
+    if linea - .5 in P and linea + .5 in P: return P[linea + .5], 1 - P[linea - .5], P[linea - .5] - P[linea + .5]
     ct = m.get("capa_totales") or {}
     if ct.get("aplicado") and ct.get("clave"):
         # capa de totales (nucleo/capa_totales.py): la distribucion es la de sus residuos, la misma con que se valido
