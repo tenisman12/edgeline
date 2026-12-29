@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en LIIGA: 5 de 8 (62 %).
+Acierto de estas lecturas en LIIGA: 5 de 9 (56 %).
 
 ### Tappara @ K-Espoo
 2026-12-28, 09:30 h CDMX · Tapiolan monitoimiareena
@@ -304,16 +304,16 @@ _Lectura preliminar: se fija el día del partido._
 ### Jokerit @ KooKoo
 2026-12-30, 10:30 h CDMX · Kouvolan jäähalli
 
-- Pick 1: **KooKoo gana**: 55.8 % de probabilidad, sin momio todavía. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
+- Pick 1: **KooKoo gana**: 55.7 % de probabilidad, sin momio todavía. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
 
 **Predicciones**
 - Marcador esperado: Jokerit 2.7, KooKoo 3.0 (total 5.7)
-- Ganador: KooKoo, 55.8 % (nuestro modelo)
+- Ganador: KooKoo, 55.7 % (nuestro modelo)
 - Total: Under 6.5, 65.0 % (nuestro modelo)
 - Hándicap: Jokerit +1.5, 66.7 % (nuestro modelo recalibrado)
 - Goles por equipo: KooKoo: Over 2.5, 60.8 % (nuestro modelo)
 - Goles por equipo: Jokerit: Over 2.5, 55.7 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: KooKoo 55.8 %, marcador 2.8 a 3.0 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: KooKoo 55.7 %, marcador 2.8 a 3.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Jokerit: récord 13-23, racha W2, últimos 10: 6-4 (anota 3.0, recibe 2.7). Osciladores: forma +0.33, ataque +0.22, defensa -0.18, diferencia últimos 5 +1.1, subiendo, RSI10 57.
@@ -324,7 +324,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: segunda noche (cuenta) (-0.01 goles); carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.12 goles).
 
 **Por qué KooKoo gana**
-- A favor: nuestro modelo por su cuenta le da 55.8 %; la suma de ángulos va a favor (+1.5 pp).
+- A favor: nuestro modelo por su cuenta le da 55.7 %; la suma de ángulos va a favor (+1.5 pp).
 - En contra: últimos 10: 3 ganados contra 6 del rival.
 
 _Lectura preliminar: se fija el día del partido._
@@ -334,7 +334,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Tappara @ Kärpät
 2026-12-30, 10:30 h CDMX · Oulun jäähalli
 
-- Pick 1: **Tappara gana**: 57.5 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
+- Pick 1: **Tappara gana**: 57.5 % de probabilidad, sin momio todavía. Conviene desde 1.74 (-135). Monto: 1,000 MXN solo a 1.74 (-135) o mejor.
 
 **Predicciones**
 - Marcador esperado: Tappara 3.0, Kärpät 2.6 (total 5.5)
@@ -394,27 +394,26 @@ _Lectura preliminar: se fija el día del partido._
 ### HPK @ TPS
 2026-12-30, 10:30 h CDMX · Turun Monitoimihalli Oy
 
-- Pick 1: **TPS gana**: 61.7 % de probabilidad, sin momio todavía. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
+- Pick 1: **TPS gana**: 62.5 % de probabilidad, sin momio todavía. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor.
 
 **Predicciones**
-- Marcador esperado: HPK 2.4, TPS 3.0 (total 5.3)
-- Ganador: TPS, 61.7 % (nuestro modelo)
-- Total: Under 6.5, 71.2 % (nuestro modelo)
-- Hándicap: HPK +1.5, 62.4 % (nuestro modelo recalibrado)
-- Goles por equipo: TPS: Over 2.5, 55.6 % (nuestro modelo)
-- Goles por equipo: HPK: Under 2.5, 57.5 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: TPS 61.7 %, marcador 2.3 a 2.8 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: HPK 2.5, TPS 3.1 (total 5.5)
+- Ganador: TPS, 62.5 % (nuestro modelo)
+- Total: Under 6.5, 67.8 % (nuestro modelo)
+- Hándicap: HPK +1.5, 59.9 % (nuestro modelo recalibrado)
+- Goles por equipo: TPS: Over 2.5, 61.1 % (nuestro modelo)
+- Goles por equipo: HPK: Under 2.5, 52.8 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: TPS 62.5 %, marcador 2.5 a 3.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- HPK: récord 17-18, racha L3, últimos 10: 5-5 (anota 2.4, recibe 2.4). Osciladores: forma +0.00, ataque +0.00, defensa -0.11, diferencia últimos 5 -0.9, estable, RSI10 50.
-- TPS: récord 19-16, racha W1, últimos 10: 6-4 (anota 2.8, recibe 3.0). Osciladores: forma +0.17, ataque +0.09, defensa -0.03, diferencia últimos 5 -1.9, subiendo, RSI10 45.
-- Entre ellos: TPS ganó 6 de 9.
-- Ángulos. A favor de HPK: revancha (perdio el ultimo cruce) (3.0 pp); tras prorroga o shootout (0.1 pp).
-- Ángulos. A favor de TPS: gira del visitante (2+ seguidos de visita) (0.5 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.01 goles); prorroga en el anterior (cuenta) (-0.12 goles); descanso largo de los dos (3+ dias) (+0.04 goles).
+- HPK: récord 17-19, racha L4, últimos 10: 5-5 (anota 2.5, recibe 2.5). Osciladores: forma +0.03, ataque +0.07, defensa -0.07, diferencia últimos 5 -1.5, estable, RSI10 50.
+- TPS: récord 20-16, racha W2, últimos 10: 6-4 (anota 2.8, recibe 2.9). Osciladores: forma +0.15, ataque +0.05, defensa -0.06, diferencia últimos 5 -0.6, estable, RSI10 48.
+- Entre ellos: TPS ganó 7 de 10.
+- Ángulos. A favor de TPS: revancha (perdio el ultimo cruce) (3.0 pp); ida y vuelta: revancha inmediata (1.1 pp).
+- Ángulos. Del total: segunda noche (cuenta) (-0.02 goles); carga de 7 dias (suma) (+0.02 goles).
 
 **Por qué TPS gana**
-- A favor: nuestro modelo por su cuenta le da 61.7 %; últimos 10: 6 ganados contra 5 del rival.
-- En contra: la suma de ángulos va en contra (-2.6 pp).
+- A favor: nuestro modelo por su cuenta le da 62.5 %; últimos 10: 6 ganados contra 5 del rival; la suma de ángulos va a favor (+4.1 pp).
+- En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._

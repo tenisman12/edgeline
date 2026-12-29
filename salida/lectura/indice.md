@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-29 13:10 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-29 13:35 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
@@ -144,13 +144,13 @@ Actualizado 2026-12-29 13:10 CDMX. El análisis completo de cada partido está e
 - LMP 19:30, Aguilas de Mexicali @ Charros de Jalisco: Charros de Jalisco gana 52.4 % (preliminar)
   - Mercados: Charros de Jalisco gana 52.4 % · Aguilas de Mexicali +1.5 65.0 % · Charros de Jalisco: Over 4.5 66.1 % · Aguilas de Mexicali: Over 4.5 68.4 %
 - LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Tomateros de Culiacan gana 68.1 % (preliminar)
-  - Mercados: Tomateros de Culiacan gana 68.1 % · Tomateros de Culiacan -1.5 53.6 % · Tomateros de Culiacan: Over 4.5 60.7 % · Mayos de Navojoa: Under 4.5 57.9 %
+  - Mercados: Tomateros de Culiacan gana 68.1 % · Tomateros de Culiacan -1.5 53.6 % · Tomateros de Culiacan: Over 4.5 60.8 % · Mayos de Navojoa: Under 4.5 57.9 %
 - LMP 20:10, Venados de Mazatlan @ Yaquis de Obregon: Yaquis de Obregon gana 67.8 % (preliminar)
   - Mercados: Yaquis de Obregon gana 67.8 % · Yaquis de Obregon -1.5 50.9 % · Yaquis de Obregon: Over 4.5 58.3 % · Venados de Mazatlan: Under 4.5 62.4 %
 - LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Naranjeros de Hermosillo gana 68.4 % (preliminar)
   - Mercados: Naranjeros de Hermosillo gana 68.4 % · Naranjeros de Hermosillo -1.5 53.0 % · Naranjeros de Hermosillo: Over 4.5 60.7 % · Jaguares de Nayarit: Under 4.5 64.3 %
 - LMP 20:30, Caneros de los Mochis @ Algodoneros de Guasave: Algodoneros de Guasave gana 52.1 % (preliminar)
-  - Mercados: Algodoneros de Guasave gana 52.1 % · Caneros de los Mochis +1.5 67.9 % · Algodoneros de Guasave: Over 4.5 50.6 % · Caneros de los Mochis: Over 4.5 50.7 %
+  - Mercados: Algodoneros de Guasave gana 52.1 % · Caneros de los Mochis +1.5 67.9 % · Algodoneros de Guasave: Over 4.5 50.6 % · Caneros de los Mochis: Over 4.5 50.8 %
 - LVBP 17:00, Navegantes del Magallanes @ Tiburones de La Guaira: Tiburones de La Guaira gana 55.5 % (preliminar)
   - Mercados: Tiburones de La Guaira gana 55.5 % · Navegantes del Magallanes +1.5 62.6 % · Tiburones de La Guaira: Over 5.5 55.6 % · Navegantes del Magallanes: Under 5.5 50.7 %
 - NBA 18:00, Chicago Bulls @ Atlanta Hawks: Under 233.5 50.6 % (fija)
@@ -235,7 +235,7 @@ Actualizado 2026-12-29 13:10 CDMX. El análisis completo de cada partido está e
 ## 2026-12-30
 
 **Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)
-1. NHL, 21:00 h, Toronto Maple Leafs @ Los Angeles Kings. **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor. _(preliminar)_
+1. NHL, 21:00 h, Toronto Maple Leafs @ Los Angeles Kings. **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor. _(preliminar)_
 2. PREMIER, 13:30 h, Nottingham Forest @ Newcastle United. **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor. _(preliminar)_
 3. PREMIER, 13:30 h, Arsenal @ Fulham. **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor. _(preliminar)_
 
@@ -264,24 +264,24 @@ Actualizado 2026-12-29 13:10 CDMX. El análisis completo de cada partido está e
   - Mercados: Tigres del Licey gana 54.7 % · Estrellas Orientales +1.5 64.4 % · Tigres del Licey: Over 4.5 52.2 % · Estrellas Orientales: Over 4.5 52.5 %
 - LIIGA 10:30, Sport @ JYP: JYP gana 70.7 % (preliminar)
   - Mercados: JYP gana 70.7 % · Under 6.5 67.6 % · JYP -1.5 50.9 % · JYP: Over 2.5 66.2 % · Sport: Under 2.5 58.5 %
-- LIIGA 10:30, Jokerit @ KooKoo: KooKoo gana 55.8 % (preliminar)
-  - Mercados: KooKoo gana 55.8 % · Under 6.5 65.0 % · Jokerit +1.5 66.7 % · KooKoo: Over 2.5 60.8 % · Jokerit: Over 2.5 55.7 %
+- LIIGA 10:30, Jokerit @ KooKoo: KooKoo gana 55.7 % (preliminar)
+  - Mercados: KooKoo gana 55.7 % · Under 6.5 65.0 % · Jokerit +1.5 66.7 % · KooKoo: Over 2.5 60.8 % · Jokerit: Over 2.5 55.7 %
 - LIIGA 10:30, Tappara @ Kärpät: Tappara gana 57.5 % (preliminar)
   - Mercados: Tappara gana 57.5 % · Under 6.5 68.2 % · Kärpät +1.5 67.8 % · Kärpät: Under 2.5 51.7 % · Tappara: Over 2.5 59.2 %
 - LIIGA 10:30, Lukko @ SaiPa: SaiPa gana 57.6 % (preliminar)
   - Mercados: SaiPa gana 57.6 % · Under 6.5 68.6 % · Lukko +1.5 66.0 % · SaiPa: Over 2.5 57.1 % · Lukko: Under 2.5 50.6 %
-- LIIGA 10:30, HPK @ TPS: TPS gana 61.7 % (preliminar)
-  - Mercados: TPS gana 61.7 % · Under 6.5 71.2 % · HPK +1.5 62.4 % · TPS: Over 2.5 55.6 % · HPK: Under 2.5 57.5 %
+- LIIGA 10:30, HPK @ TPS: TPS gana 62.5 % (preliminar)
+  - Mercados: TPS gana 62.5 % · Under 6.5 67.8 % · HPK +1.5 59.9 % · TPS: Over 2.5 61.1 % · HPK: Under 2.5 52.8 %
 - LMP 19:30, Aguilas de Mexicali @ Charros de Jalisco: Charros de Jalisco gana 52.4 % (preliminar)
   - Mercados: Charros de Jalisco gana 52.4 % · Aguilas de Mexicali +1.5 65.0 % · Charros de Jalisco: Over 4.5 66.1 % · Aguilas de Mexicali: Over 4.5 68.4 %
 - LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Tomateros de Culiacan gana 68.1 % (preliminar)
-  - Mercados: Tomateros de Culiacan gana 68.1 % · Tomateros de Culiacan -1.5 53.6 % · Tomateros de Culiacan: Over 4.5 60.7 % · Mayos de Navojoa: Under 4.5 57.9 %
+  - Mercados: Tomateros de Culiacan gana 68.1 % · Tomateros de Culiacan -1.5 53.6 % · Tomateros de Culiacan: Over 4.5 60.8 % · Mayos de Navojoa: Under 4.5 57.9 %
 - LMP 20:10, Venados de Mazatlan @ Yaquis de Obregon: Yaquis de Obregon gana 67.8 % (preliminar)
   - Mercados: Yaquis de Obregon gana 67.8 % · Yaquis de Obregon -1.5 50.9 % · Yaquis de Obregon: Over 4.5 58.3 % · Venados de Mazatlan: Under 4.5 62.4 %
 - LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Naranjeros de Hermosillo gana 68.4 % (preliminar)
   - Mercados: Naranjeros de Hermosillo gana 68.4 % · Naranjeros de Hermosillo -1.5 53.0 % · Naranjeros de Hermosillo: Over 4.5 60.7 % · Jaguares de Nayarit: Under 4.5 64.3 %
 - LMP 20:30, Caneros de los Mochis @ Algodoneros de Guasave: Algodoneros de Guasave gana 52.1 % (preliminar)
-  - Mercados: Algodoneros de Guasave gana 52.1 % · Caneros de los Mochis +1.5 67.9 % · Algodoneros de Guasave: Over 4.5 50.6 % · Caneros de los Mochis: Over 4.5 50.7 %
+  - Mercados: Algodoneros de Guasave gana 52.1 % · Caneros de los Mochis +1.5 67.9 % · Algodoneros de Guasave: Over 4.5 50.6 % · Caneros de los Mochis: Over 4.5 50.8 %
 - LVBP 17:00, Navegantes del Magallanes @ Tiburones de La Guaira: Tiburones de La Guaira gana 55.5 % (preliminar)
   - Mercados: Tiburones de La Guaira gana 55.5 % · Navegantes del Magallanes +1.5 62.6 % · Tiburones de La Guaira: Over 5.5 55.6 % · Navegantes del Magallanes: Under 5.5 50.7 %
 - NBA 18:00, New Orleans Pelicans @ Detroit Pistons: Detroit Pistons gana 82.0 % (preliminar)

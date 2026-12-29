@@ -1,6 +1,6 @@
 # Diagnóstico de la corrida
 
-2026-12-29 13:10 CDMX. Se hace antes de escribir la lectura.
+2026-12-29 13:35 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - AHL: 15 partidos, último resultado 2026-12-28. Al día.
@@ -11,7 +11,7 @@
 - LVBP: 2 partidos, último resultado 2026-12-27. Al día.
 - NBA: 15 partidos, último resultado 2026-12-28. Al día.
 - NCAAFB: 5 partidos, último resultado 2026-12-28. Al día.
-- NCAAMB: 15 partidos, último resultado 2026-12-28. Al día.
+- NCAAMB: 15 partidos, último resultado 2026-12-29. Al día.
 - NHL: 16 partidos, último resultado 2026-12-28. Al día.
 - PREMIER: 10 partidos, último resultado 2026-12-27. Al día.
 - SHL: 6 partidos, último resultado 2026-12-28. Al día.
@@ -45,8 +45,8 @@
 - LIGAMX Total: promete 56 %, acierta 62 % (8 casos)
 - LIGUE1 Ganador: promete 50 %, acierta 48 % (21 casos)
 - LIGUE1 Total: promete 59 %, acierta 71 % (21 casos)
-- LIIGA Ganador: promete 58 %, acierta 60 % (83 casos)
-- LIIGA Total: promete 62 %, acierta 64 % (83 casos)
+- LIIGA Ganador: promete 58 %, acierta 60 % (84 casos)
+- LIIGA Total: promete 62 %, acierta 63 % (84 casos)
 - LMP Ganador: promete 58 %, acierta 55 % (125 casos)
 - LMP Total: promete 56 %, acierta 43 % (95 casos)
 - LVBP Ganador: promete 57 %, acierta 64 % (78 casos)
@@ -56,8 +56,8 @@
 - NBA Total: promete 56 %, acierta 44 % (196 casos)
 - NCAAFB Ganador: promete 64 %, acierta 74 % (38 casos)
 - NCAAFB Total: promete 60 %, acierta 63 % (38 casos)
-- NCAAMB Ganador: promete 85 %, acierta 84 % (166 casos)
-- NCAAMB Total: promete 59 %, acierta 54 % (154 casos)
+- NCAAMB Ganador: promete 84 %, acierta 84 % (167 casos)
+- NCAAMB Total: promete 59 %, acierta 54 % (155 casos)
 - NFL Ganador: promete 65 %, acierta 64 % (72 casos)
 - NFL Total: promete 59 %, acierta 50 % (72 casos)
 - NHL Ganador: promete 57 %, acierta 63 % (198 casos)

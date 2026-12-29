@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NCAAMB: 3 de 5 (60 %).
+Acierto de estas lecturas en NCAAMB: 4 de 6 (67 %).
 
 ### Gardner-Webb Runnin' Bulldogs @ Kentucky Wildcats
 2026-12-28, 18:00 h CDMX · Rupp Arena
@@ -517,7 +517,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - Pick 1: **Nebraska Cornhuskers gana**: 99.5 % de probabilidad, sin momio todavía. Conviene desde 1.01 (-10000). Monto: 1,000 MXN solo a 1.01 (-10000) o mejor.
 
 **Predicciones**
-- Marcador esperado: New Haven Chargers 58.6, Nebraska Cornhuskers 76.4 (total 134.9)
+- Marcador esperado: New Haven Chargers 58.5, Nebraska Cornhuskers 76.4 (total 134.9)
 - Ganador: Nebraska Cornhuskers, 99.5 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Nebraska Cornhuskers 99.5 %, marcador 58.5 a 76.4 (visita, local). Es referencia, no otro pick.
 
@@ -568,9 +568,9 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Purdue Boilermakers gana**: 56.8 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
 
 **Predicciones**
-- Marcador esperado: USC Trojans 68.5, Purdue Boilermakers 77.9 (total 146.3)
+- Marcador esperado: USC Trojans 68.4, Purdue Boilermakers 77.9 (total 146.3)
 - Ganador: Purdue Boilermakers, 56.8 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Purdue Boilermakers 56.8 %, marcador 68.5 a 77.9 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Purdue Boilermakers 56.8 %, marcador 68.4 a 77.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - USC Trojans: récord 13-1, racha W6, últimos 10: 9-1 (anota 79.5, recibe 63.7). Osciladores: forma +0.30, ataque -0.01, defensa -0.16, diferencia últimos 5 +12.0, subiendo, RSI10 98.
@@ -594,7 +594,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Duke Blue Devils gana**: 97.0 % de probabilidad, sin momio todavía. Conviene desde 1.04 (-2500). Monto: 1,000 MXN solo a 1.04 (-2500) o mejor.
 
 **Predicciones**
-- Marcador esperado: Duke Blue Devils 82.1, Georgia Tech Yellow Jackets 66.2 (total 148.3)
+- Marcador esperado: Duke Blue Devils 82.0, Georgia Tech Yellow Jackets 66.2 (total 148.3)
 - Ganador: Duke Blue Devils, 97.0 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Duke Blue Devils 97.0 %, marcador 82.0 a 66.2 (visita, local). Es referencia, no otro pick.
 
