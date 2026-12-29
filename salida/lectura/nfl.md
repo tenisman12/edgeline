@@ -2,6 +2,8 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
+Acierto de estas lecturas en NFL: 2 de 2 (100 %).
+
 ### New York Giants @ Detroit Lions
 2026-12-28, 19:15 h CDMX · Ford Field
 

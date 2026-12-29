@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T03:18:01Z",
+ "generado": "2026-12-29T07:13:01Z",
  "n0": 300,
  "como_leer": "w_vivo = peso del modelo que mejor predice en vivo (0 = solo Pinnacle, 1 = solo modelo); el peso que se usa = (n * w_vivo + n0 * previo) / (n + n0). z = mejora de log loss de w_vivo contra Pinnacle solo.",
  "pesos": {
@@ -171,6 +171,20 @@
    "previo": 0.35,
    "w_usado": 0.427
   },
+  "lmp|Ganador": {
+   "w_vivo": 0.95,
+   "n": 177,
+   "mejora_milesimas": 5.866,
+   "z": 0.7,
+   "mitades": [
+    4.937,
+    6.785
+   ],
+   "brier_pinnacle": 0.2401,
+   "brier_modelo": 0.2373,
+   "previo": 0.25,
+   "w_usado": 0.51
+  },
   "nfl|Ganador": {
    "w_vivo": 0.3,
    "n": 175,
@@ -184,20 +198,6 @@
    "brier_modelo": 0.2138,
    "previo": 0.0,
    "w_usado": 0.111
-  },
-  "lmp|Ganador": {
-   "w_vivo": 0.95,
-   "n": 173,
-   "mejora_milesimas": 6.04,
-   "z": 0.71,
-   "mitades": [
-    4.635,
-    7.429
-   ],
-   "brier_pinnacle": 0.2403,
-   "brier_modelo": 0.2374,
-   "previo": 0.25,
-   "w_usado": 0.506
   },
   "liiga|Ganador": {
    "w_vivo": 0.05,
@@ -255,6 +255,20 @@
    "previo": 0.5,
    "w_usado": 0.656
   },
+  "lmp|Total": {
+   "w_vivo": 0.0,
+   "n": 118,
+   "mejora_milesimas": -0.0,
+   "z": -0.94,
+   "mitades": [
+    -0.0,
+    0.0
+   ],
+   "brier_pinnacle": 0.2517,
+   "brier_modelo": 0.2592,
+   "previo": 0.25,
+   "w_usado": 0.179
+  },
   "mls|Ganador": {
    "w_vivo": 0.6,
    "n": 117,
@@ -268,20 +282,6 @@
    "brier_modelo": 0.2371,
    "previo": 0.25,
    "w_usado": 0.348
-  },
-  "lmp|Total": {
-   "w_vivo": 0.0,
-   "n": 116,
-   "mejora_milesimas": -0.0,
-   "z": -0.94,
-   "mitades": [
-    -0.0,
-    0.0
-   ],
-   "brier_pinnacle": 0.2517,
-   "brier_modelo": 0.2599,
-   "previo": 0.25,
-   "w_usado": 0.18
   },
   "mls|Total": {
    "w_vivo": 0.0,
@@ -383,17 +383,17 @@
   },
   "lmp|Spread": {
    "w_vivo": 1.0,
-   "n": 75,
-   "mejora_milesimas": 104.791,
-   "z": 2.69,
+   "n": 76,
+   "mejora_milesimas": 97.676,
+   "z": 2.49,
    "mitades": [
-    96.205,
-    113.15
+    93.496,
+    101.856
    ],
-   "brier_pinnacle": 0.2772,
-   "brier_modelo": 0.2258,
+   "brier_pinnacle": 0.2766,
+   "brier_modelo": 0.2287,
    "previo": 0.25,
-   "w_usado": 0.4
+   "w_usado": 0.402
   },
   "shl|Ganador": {
    "w_vivo": 1.0,

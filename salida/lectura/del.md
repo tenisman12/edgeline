@@ -147,3 +147,33 @@ _Lectura preliminar: se fija el día del partido._
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
+
+---
+
+### Iserlohn Roosters @ ERC Ingolstadt
+2026-12-30, 12:30 h CDMX
+
+- Pick 1: **ERC Ingolstadt gana**: 69.4 % de probabilidad, sin momio todavía. Conviene desde 1.45 (-222). Monto: 1,000 MXN solo a 1.45 (-222) o mejor.
+
+**Predicciones**
+- Marcador esperado: Iserlohn Roosters 2.6, ERC Ingolstadt 3.6 (total 6.2)
+- Ganador: ERC Ingolstadt, 69.4 % (nuestro modelo)
+- Total: Under 6.5, 58.3 % (promedio histórico de la liga)
+- Hándicap: Iserlohn Roosters +1.5, 53.6 % (promedio histórico de la liga)
+- Goles por equipo: ERC Ingolstadt: Over 3.5, 51.0 % (promedio histórico de la liga)
+- Goles por equipo: Iserlohn Roosters: Over 2.5, 53.3 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: ERC Ingolstadt 69.4 %, marcador 2.7 a 3.6 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Iserlohn Roosters: récord 12-18, racha L3, últimos 10: 5-5 (anota 2.9, recibe 2.8). Osciladores: forma +0.07, ataque +0.10, defensa -0.18, diferencia últimos 5 +0.1, estable, RSI10 53.
+- ERC Ingolstadt: récord 15-16, racha L2, últimos 10: 5-5 (anota 3.2, recibe 2.6). Osciladores: forma +0.03, ataque +0.02, defensa -0.25, diferencia últimos 5 +1.0, estable, RSI10 64.
+- Entre ellos: ERC Ingolstadt ganó 7 de 10.
+- Ángulos. A favor de ERC Ingolstadt: tras prorroga o shootout (1.4 pp); gira del visitante (2+ seguidos de visita) (0.3 pp).
+- Ángulos. A favor de Iserlohn Roosters: revancha (perdio el ultimo cruce) (1.4 pp); tras perder en prorroga/SO (0.4 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (-0.11 goles); prorroga en el anterior (cuenta) (+0.03 goles); descanso largo de los dos (3+ dias) (+0.24 goles).
+
+**Por qué ERC Ingolstadt gana**
+- A favor: nuestro modelo por su cuenta le da 69.4 %.
+- En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._
