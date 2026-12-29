@@ -33,6 +33,12 @@ STATS = ("plateAppearances", "atBats", "hits", "doubles", "triples", "homeRuns",
 MUERTOS = ("Postponed", "Cancelled", "Suspended")
 
 
+def previo(g):
+    """aun no empieza. La API ya marca "Live" durante el calentamiento (Warmup), unos 10 min antes del primer lanzamiento."""
+    s = g.get("status") or {}
+    return s.get("detailedState") not in MUERTOS and (s.get("abstractGameState") == "Preview" or s.get("detailedState") == "Warmup")
+
+
 def ahora():
     return dt.datetime.now(dt.timezone.utc).replace(tzinfo=None, microsecond=0)
 
@@ -117,7 +123,7 @@ def filas_alineacion(g, t, buscar_abridor=abridor):
             except RuntimeError as e:
                 print("  abridor sin leer:", e)
         base = {"visto_utc": t.isoformat() + "Z", "game_id": g["gamePk"], "inicio_utc": ini.isoformat() + "Z", "estado": est,
-                "previa": int(vivo == "Preview"), "equipo": eq["team"]["name"], "es_local": es_local}
+                "previa": int(previo(g)), "equipo": eq["team"]["name"], "es_local": es_local}
         x = [dict(base, orden=0, player_id=p["id"], jugador=p.get("fullName", ""), posicion="P")] if p.get("id") else []
         x += [dict(base, orden=i + 1, player_id=j["id"], jugador=j.get("fullName", ""), posicion=(j.get("primaryPosition") or {}).get("abbreviation", ""))
               for i, j in enumerate(nueve[:9])]
@@ -189,9 +195,20 @@ def historia(desde, hasta):
 
 # ------------------------------------------------------------------ vigilancia
 def pendientes(juegos, t):
-    """juegos que faltan por empezar en las proximas 12 horas."""
-    return [g for g in juegos if (g.get("status") or {}).get("detailedState") not in MUERTOS and (g.get("status") or {}).get("abstractGameState") == "Preview"
-            and dt.timedelta(minutes=-90) <= fecha(g["gameDate"]) - t <= dt.timedelta(hours=12)]
+    """juegos que faltan por empezar en las proximas 16 horas."""
+    return [g for g in juegos if previo(g) and dt.timedelta(minutes=-90) <= fecha(g["gameDate"]) - t <= dt.timedelta(hours=16)]
+
+
+def espera(falta, t, cada):
+    """minutos hasta la siguiente vuelta: 30 mientras falten mas de 4 horas para el primer juego."""
+    return max(cada, 30) if falta and min(fecha(g["gameDate"]) for g in falta) - t > dt.timedelta(hours=4) else cada
+
+
+def relevo():
+    """la corrida llego a su limite de tiempo con juegos por empezar: deja otra en su lugar."""
+    if os.environ.get("GH_TOKEN") and os.environ.get("GITHUB_REPOSITORY"):
+        subprocess.call(["gh", "api", "-X", "POST", "repos/%s/actions/workflows/vigia_lmp.yml/dispatches" % os.environ["GITHUB_REPOSITORY"], "-f", "ref=main"])
+        print("Quedan juegos: se lanzo el relevo.")
 
 
 def revision():
@@ -242,9 +259,12 @@ def main():
         intradia()
         if falta == []:
             print("No faltan juegos por empezar."); break
-        if time.time() + 60 * a.cada > fin:
+        m = espera(falta, ahora(), a.cada)
+        if time.time() + 60 * m > fin:
+            if falta and a.subir:
+                relevo()
             break
-        time.sleep(60 * a.cada)
+        time.sleep(60 * m)
     if sucio and a.subir:
         sys.exit(subir(ahora()))
 

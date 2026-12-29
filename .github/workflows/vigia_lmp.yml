@@ -6,6 +6,9 @@ name: vigia LMP (alineaciones y cuota de apertura a cierre)
 on:
   schedule:
     - cron: "11,41 0-4,15-23 * * *"   # 09:11 a 22:41 CDMX
+  workflow_run:                       # GitHub se salta estos horarios (el 28-dic solo salio el de las 18:09): arranca tambien detras de estas
+    workflows: ["pinnacle (lineas de LMP y LMB cada 30 min)", "corrida intradia (cuotas, resultados y calificacion)", "actualizar datos y predicciones"]
+    types: [completed]
   workflow_dispatch:
 
 concurrency:
