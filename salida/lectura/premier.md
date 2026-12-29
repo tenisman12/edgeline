@@ -212,6 +212,7 @@ _Lectura preliminar: se fija el día del partido._
 - Arsenal: récord 11-5-1, racha D1, últimos 10: 5-0, 5 empates (anota 1.8, recibe 1.0). Osciladores: forma -0.05, ataque +0.09, defensa +0.33, diferencia últimos 5 -0.1, estable, RSI10 100.
 - Fulham: récord 2-7-8, racha L3, últimos 10: 1-4, 5 empates (anota 0.8, recibe 1.7). Osciladores: forma -0.07, ataque -0.16, defensa +0.42, diferencia últimos 5 -1.6, estable, RSI10 9.
 - Entre ellos: Fulham ganó 1 de 8.
+- Clima: 7 °C, viento 17 km/h, lluvia 6 %.
 - Mercado: Fulham pasó de 24.1 % a 18.8 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Arsenal: dominio de tiros o yardas (5.3 pp); racha en dosis (el mas caliente) (1.5 pp); perdio su ultimo juego (0.9 pp); tras perder por 3 o mas (0.8 pp); sequia de anotacion (0.7 pp); diferencia de descanso (0.6 pp); record en juegos cerrados (0.4 pp); derbi (el no favorito) (0.3 pp); supera al modelo en sus ultimos 10 (0.3 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Fulham: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp).
@@ -245,6 +246,7 @@ _Lectura preliminar: se fija el día del partido._
 - AFC Bournemouth: récord 6-5-6, racha L1, últimos 10: 5-3, 2 empates (anota 1.3, recibe 1.0). Osciladores: forma +0.03, ataque +0.00, defensa -0.13, diferencia últimos 5 -1.8, estable, RSI10 60.
 - Crystal Palace: récord 3-4-10, racha D2, últimos 10: 1-6, 3 empates (anota 1.4, recibe 2.2). Osciladores: forma -0.12, ataque +0.17, defensa +0.13, diferencia últimos 5 +1.2, estable, RSI10 10.
 - Entre ellos: Crystal Palace ganó 2 de 8.
+- Clima: 7 °C, viento 17 km/h, lluvia 6 %.
 - Mercado: Crystal Palace pasó de 39.4 % a 36.0 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AFC Bournemouth: dominio de tiros o yardas (5.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); supera al modelo en sus ultimos 10 (0.3 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Crystal Palace: perdio su ultimo juego (0.9 pp); diferencia de descanso (0.6 pp); racha en dosis (el mas caliente) (0.5 pp); perdio cerrado su ultimo juego (0.1 pp).
