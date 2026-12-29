@@ -177,7 +177,7 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y
 - Pick 1: **Naranjeros de Hermosillo gana**: 55.6 % de probabilidad, sin momio todavía. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
 
 **Predicciones**
-- Marcador esperado: Naranjeros de Hermosillo 5.7, Jaguares de Nayarit 5.3 (total 11.1)
+- Marcador esperado: Naranjeros de Hermosillo 4.5, Jaguares de Nayarit 4.1 (total 8.6)
 - Ganador: Naranjeros de Hermosillo, 55.6 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 52.5 % (nuestro modelo)
 - Carreras por equipo: Jaguares de Nayarit: Over 4.5, 52.6 % (nuestro modelo recalibrado)
@@ -333,7 +333,7 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas y
 - Pick 1: **Naranjeros de Hermosillo gana**: 68.4 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor.
 
 **Predicciones**
-- Marcador esperado: Jaguares de Nayarit 4.9, Naranjeros de Hermosillo 6.3 (total 11.2)
+- Marcador esperado: Jaguares de Nayarit 3.7, Naranjeros de Hermosillo 5.0 (total 8.7)
 - Ganador: Naranjeros de Hermosillo, 68.4 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 53.0 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.7 % (nuestro modelo recalibrado)
@@ -483,7 +483,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Naranjeros de Hermosillo gana**: 68.4 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor.
 
 **Predicciones**
-- Marcador esperado: Jaguares de Nayarit 3.7, Naranjeros de Hermosillo 4.9 (total 8.6)
+- Marcador esperado: Jaguares de Nayarit 4.0, Naranjeros de Hermosillo 5.3 (total 9.2)
 - Ganador: Naranjeros de Hermosillo, 68.4 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 53.0 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.7 % (nuestro modelo recalibrado)
@@ -513,7 +513,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Algodoneros de Guasave gana**: 52.1 % de probabilidad, sin momio todavía. Conviene desde 1.93 (-108). Monto: 1,000 MXN solo a 1.93 (-108) o mejor.
 
 **Predicciones**
-- Marcador esperado: Caneros de los Mochis 4.5, Algodoneros de Guasave 4.6 (total 9.1)
+- Marcador esperado: Caneros de los Mochis 4.3, Algodoneros de Guasave 4.5 (total 8.8)
 - Ganador: Algodoneros de Guasave, 52.1 % (nuestro modelo)
 - Hándicap: Caneros de los Mochis +1.5, 67.9 % (promedio histórico de la liga)
 - Carreras por equipo: Algodoneros de Guasave: Over 4.5, 50.6 % (nuestro modelo recalibrado)

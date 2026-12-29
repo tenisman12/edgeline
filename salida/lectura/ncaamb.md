@@ -175,57 +175,57 @@ _Lectura fija desde 2026-12-29 08:02: ya no cambia._
 ### Texas A&M-Corpus Christi Islanders @ Houston Cougars
 2026-12-29, 13:00 h CDMX · Fertitta Center
 
-- Pick 1: **Under 139.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Under 138.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
-- Marcador esperado: Texas A&M-Corpus Christi Islanders 52.5, Houston Cougars 87.0 (total 139.5)
+- Marcador esperado: Texas A&M-Corpus Christi Islanders 60.7, Houston Cougars 77.8 (total 138.5)
 - Ganador: Houston Cougars, 98.6 % (nuestro modelo)
-- Total: Under 139.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: Texas A&M-Corpus Christi Islanders +34.5, 51.4 % (línea de la casa sin comisión)
+- Total: Under 138.5, 51.1 % (línea de la casa sin comisión)
+- Hándicap: Texas A&M-Corpus Christi Islanders +34.5, 88.9 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Houston Cougars 98.6 %, marcador 61.4 a 78.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Texas A&M-Corpus Christi Islanders: récord 7-6, racha W2, últimos 10: 5-5 (anota 75.7, recibe 75.9). Osciladores: forma -0.07, ataque +0.04, defensa +0.15, diferencia últimos 5 -2.4, estable, RSI10 49.
 - Houston Cougars: récord 12-1, racha W1, últimos 10: 9-1 (anota 81.3, recibe 65.1). Osciladores: forma +0.07, ataque +0.04, defensa +0.05, diferencia últimos 5 -2.6, estable, RSI10 93.
 - Entre ellos: Houston Cougars ganó 2 de 2.
-- Mercado: total de 138.5 a 139.5; 93 % de los boletos del total van al Over.
+- Mercado: total quieto en 138.5; 92 % de los boletos del total van al Over.
 - Ángulos. A favor de Houston Cougars: record en juegos cerrados (0.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.1 pp).
 - Ángulos. A favor de Texas A&M-Corpus Christi Islanders: Pitagoras (record arriba de su diferencial) (0.8 pp); racha en dosis (el mas caliente) (0.7 pp); diferencia de descanso (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); triples en sus juegos contra su temporada (-0.01 puntos); posesiones en sus juegos (+0.43 puntos); tasa de triples de los dos (-0.50 puntos); choque de ritmos (+0.50 puntos).
 
-**Por qué Under 139.5**
+**Por qué Under 138.5**
 - A favor: solo la probabilidad de la lectura.
-- En contra: nuestro modelo por su cuenta le da 44.7 %; sus últimos 10 juegos promedian 149.0 en total; la línea del total pasó de 138.5 a 139.5; los ángulos del total suman +1.07; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
+- En contra: nuestro modelo por su cuenta le da 42.3 %; sus últimos 10 juegos promedian 149.0 en total; los ángulos del total suman +1.07; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 09:51: ya no cambia._
 
 ---
 
 ### Long Island University Sharks @ Florida Gators
 2026-12-29, 17:00 h CDMX · Tower Hill Arena
 
-- Pick 1: **Over 147.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1: **Florida Gators -40.5**: 51.3 % de probabilidad, momio 1.86 (-116) en Draft Kings, EV -4.5 %. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
 
 **Predicciones**
-- Marcador esperado: Long Island University Sharks 52.5, Florida Gators 95.0 (total 147.5)
+- Marcador esperado: Long Island University Sharks 53.5, Florida Gators 94.0 (total 147.5)
 - Ganador: Florida Gators, 99.6 % (nuestro modelo)
 - Total: Over 147.5, 50.4 % (línea de la casa sin comisión)
-- Hándicap: Florida Gators -42.5, 50.0 % (línea de la casa sin comisión)
+- Hándicap: Florida Gators -40.5, 51.3 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Florida Gators 99.6 %, marcador 63.5 a 85.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Long Island University Sharks: récord 2-12, racha L2, últimos 10: 2-8 (anota 68.8, recibe 84.9). Osciladores: forma -0.40, ataque -0.05, defensa +0.18, diferencia últimos 5 -22.9, bajando, RSI10 1.
 - Florida Gators: récord 11-2, racha W4, últimos 10: 8-2 (anota 84.9, recibe 69.1). Osciladores: forma +0.00, ataque -0.01, defensa -0.03, diferencia últimos 5 +6.6, estable, RSI10 90.
-- Mercado: total de 148.5 a 147.5; 61 % de los boletos del total van al Over.
+- Mercado: total de 148.5 a 147.5; 67 % de los boletos del total van al Over.
 - Ángulos. A favor de Florida Gators: tras perder por 20 o mas (7.8 pp); racha en dosis (el mas caliente) (3.9 pp); tras ganar por mucho (3.8 pp); gira del visitante (2+ seguidos de visita) (3.7 pp); Pitagoras (record arriba de su diferencial) (3.3 pp); perdio su ultimo juego (2.3 pp); record en juegos cerrados (0.2 pp).
 - Ángulos. A favor de Long Island University Sharks: diferencia de descanso (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.1 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); gira del visitante 3+ (+0.71 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (-0.04 puntos); posesiones en sus juegos (-0.96 puntos); tasa de triples de los dos (-0.14 puntos); choque de ritmos (+0.10 puntos).
 
-**Por qué Over 147.5**
-- A favor: nuestro modelo por su cuenta le da 57.4 %; sus últimos 10 juegos promedian 153.8 en total; los ángulos del total suman +2.39.
-- En contra: la línea del total pasó de 148.5 a 147.5; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
+**Por qué Florida Gators -40.5**
+- A favor: últimos 10: 8 ganados contra 2 del rival; la suma de ángulos va a favor (+24.6 pp).
+- En contra: nuestro modelo por su cuenta le da 9.6 %; al momio de hoy (1.86) el valor esperado es -4.5 %; es casi un volado: 51.3 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 09:51: ya no cambia._
 
 ---
 
@@ -235,53 +235,53 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Under 140.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
-- Marcador esperado: Norfolk State Spartans 54.5, Tennessee Volunteers 86.0 (total 140.5)
+- Marcador esperado: Norfolk State Spartans 55.0, Tennessee Volunteers 85.5 (total 140.5)
 - Ganador: Tennessee Volunteers, 99.3 % (nuestro modelo)
 - Total: Under 140.5, 50.2 % (línea de la casa sin comisión)
-- Hándicap: Norfolk State Spartans +31.5, 51.2 % (línea de la casa sin comisión)
+- Hándicap: Norfolk State Spartans +30.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Tennessee Volunteers 99.3 %, marcador 61.6 a 81.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Norfolk State Spartans: récord 5-12, racha L1, últimos 10: 3-7 (anota 72.7, recibe 75.1). Osciladores: forma -0.12, ataque -0.03, defensa -0.00, diferencia últimos 5 +17.3, estable, RSI10 45.
 - Tennessee Volunteers: récord 10-3, racha W2, últimos 10: 7-3 (anota 72.2, recibe 62.7). Osciladores: forma +0.00, ataque -0.09, defensa -0.09, diferencia últimos 5 +3.2, estable, RSI10 75.
 - Entre ellos: Tennessee Volunteers ganó 2 de 2.
-- Mercado: total de 139.5 a 140.5; 96 % de los boletos al ganador van con Tennessee Volunteers; 89 % de los boletos del total van al Over.
+- Mercado: total de 139.5 a 140.5; 97 % de los boletos al ganador van con Tennessee Volunteers; 88 % de los boletos del total van al Over.
 - Ángulos. A favor de Norfolk State Spartans: diferencia de descanso (0.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp).
 - Ángulos. A favor de Tennessee Volunteers: tras ganar por mucho (3.8 pp); Pitagoras (record arriba de su diferencial) (2.3 pp); perdio su ultimo juego (2.3 pp); racha en dosis (el mas caliente) (2.0 pp); gira del visitante (2+ seguidos de visita) (1.9 pp); record en juegos cerrados (0.2 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+1.03 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (-1.50 puntos); tasa de triples de los dos (+0.23 puntos); choque de ritmos (+0.50 puntos).
 
-**Por qué Tennessee Volunteers -29.5**
-- A favor: últimos 10: 7 ganados contra 3 del rival; la suma de ángulos va a favor (+11.5 pp).
-- En contra: nuestro modelo por su cuenta le da 25.5 %; al momio de hoy (1.86) el valor esperado es -4.5 %; es casi un volado: 51.3 %.
+**Por qué Under 140.5**
+- A favor: solo la probabilidad de la lectura.
+- En contra: nuestro modelo por su cuenta le da 40.7 %; sus últimos 10 juegos promedian 141.4 en total; la línea del total pasó de 139.5 a 140.5; los ángulos del total suman +1.00; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 09:51: ya no cambia._
 
 ---
 
 ### Seattle U Redhawks @ Illinois Fighting Illini
 2026-12-29, 18:00 h CDMX · State Farm Center
 
-- Pick 1: **Under 168.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 1: **Under 168.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: Seattle U Redhawks 70.0, Illinois Fighting Illini 98.5 (total 168.5)
-- Ganador: Illinois Fighting Illini, 97.9 % (línea de la casa sin comisión)
-- Total: Under 168.5, 50.6 % (línea de la casa sin comisión)
-- Hándicap: Illinois Fighting Illini -28.5, 50.2 % (línea de la casa sin comisión)
+- Ganador: Illinois Fighting Illini, 97.5 % (línea de la casa sin comisión)
+- Total: Under 168.5, 50.4 % (línea de la casa sin comisión)
+- Hándicap: Seattle U Redhawks +28.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Illinois Fighting Illini 98.1 %, marcador 69.1 a 84.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Seattle U Redhawks: récord 11-3, racha W6, últimos 10: 9-1 (anota 82.0, recibe 59.2). Osciladores: forma +0.33, ataque +0.14, defensa -0.13, diferencia últimos 5 +16.4, subiendo, RSI10 99.
 - Illinois Fighting Illini: récord 11-1, racha W9, últimos 10: 9-1 (anota 104.7, recibe 75.8). Osciladores: forma +0.15, ataque +0.24, defensa +0.10, diferencia últimos 5 +11.1, estable, RSI10 98.
-- Mercado: Illinois Fighting Illini pasó de 97.3 % a 96.9 % desde la apertura; total de 169.5 a 168.5; 94 % de los boletos al ganador van con Illinois Fighting Illini; 71 % de los boletos del total van al Under.
+- Mercado: Illinois Fighting Illini pasó de 97.3 % a 96.5 % desde la apertura; total de 169.5 a 168.5; 95 % de los boletos al ganador van con Illinois Fighting Illini; 71 % de los boletos del total van al Under.
 - Ángulos. A favor de Seattle U Redhawks: Pitagoras (record arriba de su diferencial) (1.9 pp); diferencia de descanso (0.5 pp); record en juegos cerrados (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.04 puntos); posesiones en sus juegos (+2.40 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos (+0.32 puntos).
 
 **Por qué Under 168.5**
 - A favor: nuestro modelo por su cuenta le da 78.4 %; sus últimos 10 juegos promedian 160.8 en total; la línea del total pasó de 169.5 a 168.5.
-- En contra: los ángulos del total suman +3.01; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
+- En contra: los ángulos del total suman +3.01; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 09:51: ya no cambia._
 
 ---
 
@@ -291,10 +291,10 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Over 155.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 
 **Predicciones**
-- Marcador esperado: East Texas A&M Lions 60.0, Texas Longhorns 95.5 (total 155.5)
+- Marcador esperado: East Texas A&M Lions 59.5, Texas Longhorns 96.0 (total 155.5)
 - Ganador: Texas Longhorns, 99.5 % (nuestro modelo)
 - Total: Over 155.5, 50.6 % (línea de la casa sin comisión)
-- Hándicap: Texas Longhorns -35.5, 50.4 % (línea de la casa sin comisión)
+- Hándicap: East Texas A&M Lions +36.5, 50.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Texas Longhorns 99.5 %, marcador 65.4 a 88.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -309,64 +309,64 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 50.2 %; sus últimos 10 juegos promedian 156.9 en total; la línea del total pasó de 150.5 a 155.5; los ángulos del total suman +2.96.
 - En contra: al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 09:51: ya no cambia._
 
 ---
 
 ### LSU New Orleans Privateers @ Kansas Jayhawks
 2026-12-29, 19:00 h CDMX · Allen Fieldhouse
 
-- Pick 1: **Over 157.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Under 156.5**: 50.9 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
 
 **Predicciones**
-- Marcador esperado: LSU New Orleans Privateers 59.5, Kansas Jayhawks 98.0 (total 157.5)
+- Marcador esperado: LSU New Orleans Privateers 59.5, Kansas Jayhawks 97.0 (total 156.5)
 - Ganador: Kansas Jayhawks, 99.6 % (nuestro modelo)
-- Total: Over 157.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Kansas Jayhawks -38.5, 50.0 % (línea de la casa sin comisión)
+- Total: Under 156.5, 50.9 % (línea de la casa sin comisión)
+- Hándicap: LSU New Orleans Privateers +37.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Kansas Jayhawks 99.6 %, marcador 64.1 a 86.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - LSU New Orleans Privateers: récord 3-10, racha L8, últimos 10: 1-9 (anota 70.4, recibe 83.3). Osciladores: forma -0.33, ataque -0.06, defensa +0.06, diferencia últimos 5 -4.2, bajando, RSI10 4.
 - Kansas Jayhawks: récord 11-2, racha W2, últimos 10: 8-2 (anota 85.5, recibe 71.6). Osciladores: forma +0.12, ataque +0.12, defensa +0.04, diferencia últimos 5 +10.0, estable, RSI10 91.
-- Mercado: total de 153.5 a 157.5.
+- Mercado: total de 153.5 a 156.5; 65 % de los boletos del total van al Under.
 - Ángulos. A favor de Kansas Jayhawks: racha en dosis (el mas caliente) (3.9 pp); tras ganar por mucho (3.8 pp); gira del visitante (2+ seguidos de visita) (3.7 pp); Pitagoras (record arriba de su diferencial) (3.5 pp); perdio su ultimo juego (2.3 pp); diferencia de descanso (0.3 pp).
 - Ángulos. A favor de LSU New Orleans Privateers: record en juegos cerrados (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.1 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); gira del visitante 3+ (+0.71 puntos); tras paliza (cuenta) (+1.03 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (-0.37 puntos); tasa de triples de los dos (+0.02 puntos); choque de ritmos (+0.13 puntos).
 
-**Por qué Over 157.5**
-- A favor: la línea del total pasó de 153.5 a 157.5; los ángulos del total suman +2.26.
-- En contra: nuestro modelo por su cuenta le da 37.6 %; sus últimos 10 juegos promedian 155.4 en total; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
+**Por qué Under 156.5**
+- A favor: nuestro modelo por su cuenta le da 60.2 %; sus últimos 10 juegos promedian 155.4 en total.
+- En contra: la línea del total pasó de 153.5 a 156.5; los ángulos del total suman +2.26; al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 09:51: ya no cambia._
 
 ---
 
 ### NC State Wolfpack @ Miami Hurricanes
 2026-12-29, 19:00 h CDMX · Watsco Center
 
-- Pick 1: **Miami Hurricanes -8.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Over 152.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
 - Marcador esperado: NC State Wolfpack 72.0, Miami Hurricanes 80.5 (total 152.5)
 - Ganador: Miami Hurricanes, 78.9 % (línea de la casa sin comisión)
 - Total: Over 152.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Miami Hurricanes -8.5, 50.2 % (línea de la casa sin comisión)
+- Hándicap: NC State Wolfpack +8.5, 50.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Miami Hurricanes 83.9 %, marcador 72.3 a 82.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - NC State Wolfpack: récord 10-4, racha W1, últimos 10: 6-4 (anota 81.5, recibe 70.2). Osciladores: forma -0.03, ataque -0.01, defensa -0.06, diferencia últimos 5 +5.2, estable, RSI10 83.
 - Miami Hurricanes: récord 11-3, racha W2, últimos 10: 8-2 (anota 95.5, recibe 67.6). Osciladores: forma +0.05, ataque +0.17, defensa -0.04, diferencia últimos 5 +19.8, estable, RSI10 94.
 - Entre ellos: Miami Hurricanes ganó 2 de 3.
-- Mercado: Miami Hurricanes pasó de 80.1 % a 77.8 % desde la apertura; total de 156.5 a 152.5; 97 % de los boletos al ganador van con Miami Hurricanes; 71 % de los boletos del total van al Over.
+- Mercado: Miami Hurricanes pasó de 80.1 % a 77.8 % desde la apertura; total de 156.5 a 152.5; 97 % de los boletos al ganador van con Miami Hurricanes; 70 % de los boletos del total van al Over.
 - Ángulos. A favor de Miami Hurricanes: racha en dosis (el mas caliente) (0.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); Pitagoras (record arriba de su diferencial) (0.3 pp).
 - Ángulos. A favor de NC State Wolfpack: diferencia de descanso (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (-0.67 puntos); tasa de triples de los dos (-0.48 puntos); choque de ritmos (+0.50 puntos).
 
-**Por qué Miami Hurricanes -8.5**
-- A favor: nuestro modelo por su cuenta le da 53.5 %; últimos 10: 8 ganados contra 6 del rival; la suma de ángulos va a favor (+1.1 pp).
-- En contra: la línea se movió 2.3 puntos hacia el rival; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
+**Por qué Over 152.5**
+- A favor: nuestro modelo por su cuenta le da 58.9 %; sus últimos 10 juegos promedian 157.4 en total; los ángulos del total suman +2.16.
+- En contra: la línea del total pasó de 156.5 a 152.5; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 09:51: ya no cambia._
 
 ---
 
@@ -379,14 +379,14 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Prairie View A&M Panthers 63.0, Texas A&M Aggies 99.5 (total 162.5)
 - Ganador: Texas A&M Aggies, 98.8 % (nuestro modelo)
 - Total: Over 162.5, 50.9 % (línea de la casa sin comisión)
-- Hándicap: Prairie View A&M Panthers +36.5, 50.2 % (línea de la casa sin comisión)
+- Hándicap: Texas A&M Aggies -36.5, 50.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Texas A&M Aggies 98.8 %, marcador 72.6 a 88.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Prairie View A&M Panthers: récord 4-9, racha L1, últimos 10: 2-8 (anota 66.8, recibe 79.3). Osciladores: forma -0.33, ataque -0.15, defensa +0.04, diferencia últimos 5 +3.6, bajando, RSI10 31.
 - Texas A&M Aggies: récord 12-1, racha W6, últimos 10: 9-1 (anota 91.8, recibe 74.1). Osciladores: forma +0.25, ataque +0.05, defensa -0.06, diferencia últimos 5 +16.3, subiendo, RSI10 97.
 - Entre ellos: Texas A&M Aggies ganó 2 de 2.
-- Mercado: total de 161.5 a 162.5; 73 % de los boletos del total van al Under.
+- Mercado: total de 161.5 a 162.5; 72 % de los boletos del total van al Under.
 - Ángulos. A favor de Prairie View A&M Panthers: record en juegos cerrados (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp).
 - Ángulos. A favor de Texas A&M Aggies: tras perder por 20 o mas (7.8 pp); racha en dosis (el mas caliente) (3.9 pp); tras ganar por mucho (3.8 pp); Pitagoras (record arriba de su diferencial) (2.5 pp); perdio su ultimo juego (2.3 pp); gira del visitante (2+ seguidos de visita) (1.9 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (-0.01 puntos); posesiones en sus juegos (+2.96 puntos); tasa de triples de los dos (-0.27 puntos); choque de ritmos (+0.50 puntos).
@@ -395,7 +395,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 51.1 %; la línea del total pasó de 161.5 a 162.5; los ángulos del total suman +5.90.
 - En contra: sus últimos 10 juegos promedian 156.0 en total; al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 09:51: ya no cambia._
 
 ---
 
@@ -423,91 +423,91 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: la suma de ángulos va a favor (+3.0 pp); la línea se movió 0.5 puntos hacia este lado.
 - En contra: nuestro modelo por su cuenta le da 23.4 %; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 09:51: ya no cambia._
 
 ---
 
 ### Alcorn State Braves @ Vanderbilt Commodores
 2026-12-29, 19:00 h CDMX · Memorial Gymnasium (TN)
 
-- Pick 1: **Over 166.5**: 50.9 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 1: **Under 166.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: Alcorn State Braves 58.5, Vanderbilt Commodores 108.0 (total 166.5)
 - Ganador: Vanderbilt Commodores, 99.9 % (nuestro modelo)
-- Total: Over 166.5, 50.9 % (línea de la casa sin comisión)
-- Hándicap: Vanderbilt Commodores -49.5, 50.2 % (línea de la casa sin comisión)
+- Total: Under 166.5, 50.4 % (línea de la casa sin comisión)
+- Hándicap: Alcorn State Braves +49.5, 50.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Vanderbilt Commodores 99.9 %, marcador 63.8 a 93.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Alcorn State Braves: récord 0-13, racha L13, últimos 10: 0-10 (anota 59.6, recibe 98.4). Osciladores: forma -0.30, ataque -0.11, defensa +0.24, diferencia últimos 5 -21.1, bajando, RSI10 0.
 - Vanderbilt Commodores: récord 13-0, racha W13, últimos 10: 10-0 (anota 91.4, recibe 63.2). Osciladores: forma +0.25, ataque +0.07, defensa -0.14, diferencia últimos 5 +15.3, subiendo, RSI10 100.
-- Mercado: total de 165.5 a 166.5; 74 % de los boletos del total van al Under.
+- Mercado: total de 165.5 a 166.5; 76 % de los boletos del total van al Under.
 - Ángulos. A favor de Alcorn State Braves: Pitagoras (record arriba de su diferencial) (0.4 pp).
 - Ángulos. A favor de Vanderbilt Commodores: tras perder por 20 o mas (7.8 pp); frio contra caliente (hacia el frio) (5.5 pp); racha en dosis (el mas caliente) (3.9 pp); tras ganar por mucho (3.8 pp); gira del visitante (2+ seguidos de visita) (3.7 pp); perdio su ultimo juego (2.3 pp); diferencia de descanso (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); gira del visitante 3+ (+0.71 puntos); tras paliza (cuenta) (+2.07 puntos); triples en sus juegos contra su temporada (+0.08 puntos); posesiones en sus juegos (+2.96 puntos); tasa de triples de los dos (-0.07 puntos); choque de ritmos (+0.48 puntos).
 
-**Por qué Over 166.5**
-- A favor: la línea del total pasó de 165.5 a 166.5; los ángulos del total suman +6.87.
-- En contra: nuestro modelo por su cuenta le da 33.2 %; sus últimos 10 juegos promedian 156.3 en total; al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
+**Por qué Under 166.5**
+- A favor: nuestro modelo por su cuenta le da 66.8 %; sus últimos 10 juegos promedian 156.3 en total.
+- En contra: la línea del total pasó de 165.5 a 166.5; los ángulos del total suman +6.87; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 09:51: ya no cambia._
 
 ---
 
 ### Pacific Tigers @ Utah State Aggies
 2026-12-29, 20:00 h CDMX · Dee Glen Smith Spectrum
 
-- Pick 1: **Under 153.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Under 154.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
-- Marcador esperado: Pacific Tigers 65.5, Utah State Aggies 88.0 (total 153.5)
+- Marcador esperado: Pacific Tigers 66.0, Utah State Aggies 88.5 (total 154.5)
 - Ganador: Utah State Aggies, 96.9 % (línea de la casa sin comisión)
-- Total: Under 153.5, 50.2 % (línea de la casa sin comisión)
+- Total: Under 154.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Pacific Tigers +22.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Utah State Aggies 95.9 %, marcador 66.2 a 81.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Pacific Tigers: récord 10-5, racha W2, últimos 10: 6-4 (anota 70.1, recibe 67.9). Osciladores: forma +0.05, ataque -0.05, defensa -0.00, diferencia últimos 5 -2.8, estable, RSI10 61.
 - Utah State Aggies: récord 11-2, racha L1, últimos 10: 8-2 (anota 92.8, recibe 71.1). Osciladores: forma +0.00, ataque +0.12, defensa +0.01, diferencia últimos 5 +10.4, estable, RSI10 93.
-- Mercado: la línea del ganador no se ha movido; total de 152.5 a 153.5; 97 % de los boletos al ganador van con Utah State Aggies; 58 % de los boletos del total van al Over.
+- Mercado: la línea del ganador no se ha movido; total de 152.5 a 154.5; 97 % de los boletos al ganador van con Utah State Aggies; 51 % de los boletos del total van al Over.
 - Ángulos. A favor de Pacific Tigers: perdio su ultimo juego (2.3 pp); racha en dosis (el mas caliente) (2.0 pp); Pitagoras (record arriba de su diferencial) (1.9 pp); diferencia de descanso (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); record en juegos cerrados (0.1 pp).
 - Ángulos. A favor de Utah State Aggies: gira del visitante (2+ seguidos de visita) (1.9 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); triples en sus juegos contra su temporada (-0.03 puntos); posesiones en sus juegos (-0.03 puntos); tasa de triples de los dos (+0.38 puntos); choque de ritmos (+0.46 puntos).
 
-**Por qué Under 153.5**
-- A favor: nuestro modelo por su cuenta le da 59.8 %; sus últimos 10 juegos promedian 150.9 en total.
-- En contra: la línea del total pasó de 152.5 a 153.5; los ángulos del total suman +1.42; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
+**Por qué Under 154.5**
+- A favor: nuestro modelo por su cuenta le da 62.1 %; sus últimos 10 juegos promedian 150.9 en total.
+- En contra: la línea del total pasó de 152.5 a 154.5; los ángulos del total suman +1.42; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 09:51: ya no cambia._
 
 ---
 
 ### San Diego State Aztecs @ UCLA Bruins
 2026-12-29, 21:00 h CDMX · Pauley Pavilion
 
-- Pick 1: **Over 147.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 1: **Over 146.5**: 51.2 % de probabilidad, momio 1.86 (-116) en Draft Kings, EV -4.7 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
-- Marcador esperado: San Diego State Aztecs 69.0, UCLA Bruins 78.5 (total 147.5)
+- Marcador esperado: San Diego State Aztecs 68.5, UCLA Bruins 78.0 (total 146.5)
 - Ganador: UCLA Bruins, 80.3 % (línea de la casa sin comisión)
-- Total: Over 147.5, 50.6 % (línea de la casa sin comisión)
+- Total: Over 146.5, 51.2 % (línea de la casa sin comisión)
 - Hándicap: UCLA Bruins -9.5, 50.0 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: UCLA Bruins 84.5 %, marcador 70.6 a 77.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - San Diego State Aztecs: récord 10-2, racha W4, últimos 10: 8-2 (anota 80.0, recibe 65.7). Osciladores: forma +0.15, ataque +0.03, defensa -0.08, diferencia últimos 5 +7.8, estable, RSI10 91.
 - UCLA Bruins: récord 12-1, racha W6, últimos 10: 9-1 (anota 87.4, recibe 66.1). Osciladores: forma +0.23, ataque +0.11, defensa -0.06, diferencia últimos 5 +17.5, subiendo, RSI10 94.
-- Mercado: UCLA Bruins pasó de 78.0 % a 79.1 % desde la apertura; total de 148.5 a 147.5; 96 % de los boletos al ganador van con UCLA Bruins; 89 % de los boletos del total van al Over.
+- Mercado: UCLA Bruins pasó de 78.0 % a 79.1 % desde la apertura; total de 148.5 a 146.5; 97 % de los boletos al ganador van con UCLA Bruins; 88 % de los boletos del total van al Over.
 - Ángulos. A favor de San Diego State Aztecs: Pitagoras (record arriba de su diferencial) (0.5 pp).
 - Ángulos. A favor de UCLA Bruins: racha en dosis (el mas caliente) (0.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (-0.02 puntos); posesiones en sus juegos (+0.69 puntos); tasa de triples de los dos (-0.02 puntos); choque de ritmos (+0.23 puntos).
 
-**Por qué Over 147.5**
-- A favor: nuestro modelo por su cuenta le da 55.5 %; sus últimos 10 juegos promedian 149.6 en total; los ángulos del total suman +2.70.
-- En contra: la línea del total pasó de 148.5 a 147.5; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
+**Por qué Over 146.5**
+- A favor: nuestro modelo por su cuenta le da 58.0 %; sus últimos 10 juegos promedian 149.6 en total; los ángulos del total suman +2.70.
+- En contra: la línea del total pasó de 148.5 a 146.5; al momio de hoy (1.86) el valor esperado es -4.7 %; es casi un volado: 51.2 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 09:51: ya no cambia._
 
 ---
 
