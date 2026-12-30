@@ -7,7 +7,7 @@ y escribe salida/lmp_apertura_cierre.csv. Momios americanos; p_local = probabili
 
     python utilidades/apertura_cierre_lmp.py [--ver]
 """
-import argparse, csv, datetime as dt, glob, os
+import argparse, csv, datetime as dt, glob, os, re
 
 BASE = os.path.abspath(os.environ.get("EDGELINE_BASE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 COLS = ["fecha_cdmx", "inicio_utc", "matchup_id", "local", "visita", "fotos", "horas_antes_apertura", "min_antes_cierre",
@@ -28,6 +28,7 @@ def p(a, b):
 
 
 def nombre(s):
+    s = re.sub(r"^G\d\s+|\s*\(.*?\)", "", s.strip(), flags=re.I)      # doble cartelera: "G1 Venados de Mazatlan (7 innings)"
     return "".join(c for c in s.lower().replace("ñ", "n").replace("á", "a").replace("Á", "a") if c.isalpha())[:6]      # el apodo: Pinnacle escribe "Algodonerose Guasave"
 
 
