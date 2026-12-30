@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en SHL: 5 de 9 (56 %).
+Acierto de estas lecturas en SHL: 6 de 12 (50 %).
 
 ### Djurgårdens IF @ Brynäs IF
 2026-12-30, 12:00 h CDMX · Monitor ERP Arena

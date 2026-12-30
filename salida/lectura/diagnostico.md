@@ -1,6 +1,6 @@
 # Diagnóstico de la corrida
 
-2026-12-30 14:42 CDMX. Se hace antes de escribir la lectura.
+2026-12-30 16:05 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - ABL: 2 partidos, último resultado 2026-12-28. Al día.
@@ -12,7 +12,7 @@
 - NCAAFB: 5 partidos, último resultado 2026-12-30. Al día.
 - NCAAMB: 4 partidos, último resultado 2026-12-30. Al día.
 - NFL: 1 partidos, último resultado 2026-12-28. Al día.
-- NHL: 13 partidos, último resultado 2026-12-29. Al día.
+- NHL: 12 partidos, último resultado 2026-12-29. Al día.
 
 **Partidos con algo por revisar**
 Ninguno.
@@ -51,8 +51,8 @@ Ninguno.
 - NBA Total: promete 56 %, acierta 45 % (195 casos)
 - NCAAFB Ganador: promete 65 %, acierta 74 % (42 casos)
 - NCAAFB Total: promete 60 %, acierta 67 % (42 casos)
-- NCAAMB Ganador: promete 85 %, acierta 85 % (177 casos)
-- NCAAMB Total: promete 59 %, acierta 56 % (165 casos)
+- NCAAMB Ganador: promete 85 %, acierta 85 % (178 casos)
+- NCAAMB Total: promete 59 %, acierta 55 % (166 casos)
 - NFL Ganador: promete 65 %, acierta 61 % (62 casos)
 - NFL Total: promete 59 %, acierta 52 % (62 casos)
 - NHL Ganador: promete 57 %, acierta 63 % (207 casos)
@@ -61,7 +61,7 @@ Ninguno.
 - PREMIER Total: promete 57 %, acierta 53 % (53 casos)
 - SERIEA Ganador: promete 50 %, acierta 41 % (32 casos)
 - SERIEA Total: promete 58 %, acierta 47 % (32 casos)
-- SHL Ganador: promete 59 %, acierta 65 % (43 casos)
-- SHL Total: promete 61 %, acierta 58 % (43 casos)
+- SHL Ganador: promete 60 %, acierta 65 % (46 casos)
+- SHL Total: promete 62 %, acierta 61 % (46 casos)
 - WTA Ganador: promete 61 %, acierta 53 % (19 casos)
 - WTA Total: promete 60 %, acierta 58 % (19 casos)

@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NCAAMB: 11 de 18 (61 %).
+Acierto de estas lecturas en NCAAMB: 11 de 19 (58 %).
 
 ### Virginia Cavaliers @ Clemson Tigers
 2026-12-29, 11:00 h CDMX · Littlejohn Coliseum
@@ -509,13 +509,13 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - UConn Huskies: récord 9-4, racha W1, últimos 10: 6-4 (anota 81.0, recibe 68.3). Osciladores: forma -0.25, ataque +0.07, defensa +0.05, diferencia últimos 5 +9.3, bajando, RSI10 77.
 - Butler Bulldogs: récord 8-6, racha L1, últimos 10: 6-4 (anota 80.1, recibe 72.0). Osciladores: forma +0.10, ataque +0.00, defensa -0.07, diferencia últimos 5 -1.2, estable, RSI10 76.
 - Entre ellos: Butler Bulldogs ganó 0 de 6.
-- Mercado: Butler Bulldogs pasó de 24.1 % a 25.1 % desde la apertura; total de 148.5 a 147.5.
+- Mercado: Butler Bulldogs pasó de 24.1 % a 25.1 % desde la apertura; total de 148.5 a 147.5; 99 % de los boletos al ganador van con UConn Huskies.
 - Ángulos. A favor de Butler Bulldogs: Butler Bulldogs perdió cerrado su último juego (1.3 pp); UConn Huskies ha ganado más juegos cerrados que Butler Bulldogs (0.3 pp).
 - Ángulos. A favor de UConn Huskies: UConn Huskies ganó su último juego por mucho (3.8 pp); Butler Bulldogs perdió su último juego y UConn Huskies no (2.3 pp); UConn Huskies llega con mejor racha que Butler Bulldogs: 1 victoria contra 1 derrota (1.3 pp); Butler Bulldogs trae más victorias de las que dice su diferencial que UConn Huskies (0.8 pp); UConn Huskies viene con mejor conversión que Butler Bulldogs (0.2 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+1.03 puntos); triples en sus juegos contra su temporada (+0.04 puntos); posesiones en sus juegos (-0.01 puntos); tasa de triples de los dos (+0.28 puntos); choque de ritmos contra lo normal (+0.16 puntos).
 
 **Por qué Over 147.5**
-- A favor: nuestro modelo por su cuenta le da 52.8 %; sus últimos 10 juegos promedian 150.7 en total; los ángulos del total suman +2.15.
+- A favor: nuestro modelo por su cuenta le da 52.7 %; sus últimos 10 juegos promedian 150.7 en total; los ángulos del total suman +2.15.
 - En contra: la línea del total pasó de 148.5 a 147.5; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
 
 **Por qué UConn Huskies gana**

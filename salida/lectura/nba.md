@@ -491,26 +491,26 @@ _Lectura preliminar: se fija el día del partido._
 ### Milwaukee Bucks @ Atlanta Hawks
 2026-12-31, 14:00 h CDMX · State Farm Arena
 
-- Pick 1, moneyline: **Atlanta Hawks gana**: 83.5 % de probabilidad, sin momio todavía. Conviene desde 1.20 (-500). Monto: 1,000 MXN solo a 1.20 (-500) o mejor.
+- Pick 1, moneyline: **Atlanta Hawks gana**: 84.4 % de probabilidad, sin momio todavía. Conviene desde 1.19 (-526). Monto: 1,000 MXN solo a 1.19 (-526) o mejor.
 - Total: todavía no hay línea; nuestro modelo espera 225.8: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: Milwaukee Bucks 106.5, Atlanta Hawks 119.3 (total 225.8)
-- Ganador: Atlanta Hawks, 83.5 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Atlanta Hawks 83.5 %, marcador 106.5 a 119.3 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Milwaukee Bucks 105.6, Atlanta Hawks 120.2 (total 225.8)
+- Ganador: Atlanta Hawks, 84.4 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Atlanta Hawks 84.4 %, marcador 105.6 a 120.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Milwaukee Bucks: récord 5-29, racha L11, últimos 10: 0-10 (anota 104.6, recibe 119.3). Osciladores: forma -0.25, ataque -0.05, defensa -0.01, diferencia últimos 5 -3.9, bajando, RSI10 0.
 - Atlanta Hawks: récord 19-13, racha W1, últimos 10: 5-5 (anota 109.9, recibe 113.1). Osciladores: forma -0.10, ataque -0.04, defensa +0.00, diferencia últimos 5 -4.9, estable, RSI10 38.
 - Entre ellos: Atlanta Hawks ganó 9 de 16.
-- Bajas. Milwaukee Bucks: Ryan Rollins (Day-To-Day), Kyle Kuzma (Day-To-Day), Jaime Jaquez Jr. (Out), Myles Turner (Out). Atlanta Hawks: Mouhamed Gueye (Out), Aaron Wiggins (Out), Jalen Johnson (Out), Asa Newell (Out), Henri Veesaar (Out).
-- Ángulos. A favor de Atlanta Hawks: Atlanta Hawks enfrenta hoy a un débil y después a un fuerte (1.6 pp); Milwaukee Bucks viene con mejor conversión que Atlanta Hawks (1.0 pp); Milwaukee Bucks perdió el último cruce contra Atlanta Hawks (0.2 pp).
+- Bajas. Milwaukee Bucks: Ryan Rollins (Out), Kyle Kuzma (Out), Jaime Jaquez Jr. (Out), Myles Turner (Out). Atlanta Hawks: Mouhamed Gueye (Out), Aaron Wiggins (Out), Jalen Johnson (Out), Asa Newell (Out), Henri Veesaar (Out).
+- Ángulos. A favor de Atlanta Hawks: Milwaukee Bucks trae más minutos fuera por lesión que Atlanta Hawks (5.0 pp); Milwaukee Bucks viene con mejor conversión que Atlanta Hawks (1.0 pp); Milwaukee Bucks perdió el último cruce contra Atlanta Hawks (0.2 pp).
 - Ángulos. A favor de Milwaukee Bucks: Milwaukee Bucks juega su partido 3 seguido de visita (3.6 pp); cuarto juego de Atlanta Hawks en 6 noches (2.6 pp); Atlanta Hawks ha ganado más juegos cerrados que Milwaukee Bucks (2.4 pp); Atlanta Hawks trae más victorias de las que dice su diferencial que Milwaukee Bucks (2.4 pp); Atlanta Hawks llega con mejor racha que Milwaukee Bucks: 1 victoria contra 5 o más derrotas (1.3 pp); Atlanta Hawks ha rendido más de lo que esperaba el modelo que Milwaukee Bucks en sus últimos 10 (1.3 pp); Milwaukee Bucks perdió su último juego y Atlanta Hawks no (1.1 pp); Milwaukee Bucks trae 5 o más derrotas seguidas (0.2 pp).
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (-0.18 puntos); posesiones en sus juegos (-2.89 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos contra lo normal (-0.08 puntos).
 
 **Por qué Atlanta Hawks gana**
-- A favor: nuestro modelo por su cuenta le da 83.5 %; últimos 10: 5 ganados contra 0 del rival.
-- En contra: la suma de ángulos va en contra (-11.8 pp).
+- A favor: nuestro modelo por su cuenta le da 84.4 %; últimos 10: 5 ganados contra 0 del rival.
+- En contra: la suma de ángulos va en contra (-13.5 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -587,7 +587,7 @@ _Lectura preliminar: se fija el día del partido._
 - Denver Nuggets: récord 18-13, racha L1, últimos 10: 6-4 (anota 119.5, recibe 113.3). Osciladores: forma -0.05, ataque +0.01, defensa -0.02, diferencia últimos 5 +14.7, estable, RSI10 69.
 - Minnesota Timberwolves: récord 22-12, racha W1, últimos 10: 4-6 (anota 113.1, recibe 113.0). Osciladores: forma -0.28, ataque -0.01, defensa +0.02, diferencia últimos 5 -2.8, bajando, RSI10 51.
 - Entre ellos: Minnesota Timberwolves ganó 19 de 35.
-- Bajas. Denver Nuggets: Derrick Jones Jr. (Out), Rui Hachimura (Out), Trevon Brazile (Out), Spencer Jones (Out). Minnesota Timberwolves: Jaylen Clark (Day-To-Day), Jonathan Kuminga (Out), Joan Beringer (Out), Terrence Shannon Jr. (Out), Bones Hyland (Out).
+- Bajas. Denver Nuggets: Rui Hachimura (Out), Derrick Jones Jr. (Out), Trevon Brazile (Out), Spencer Jones (Out). Minnesota Timberwolves: Jaylen Clark (Day-To-Day), Jonathan Kuminga (Out), Joan Beringer (Out), Terrence Shannon Jr. (Out), Bones Hyland (Out).
 - Ángulos. A favor de Denver Nuggets: Minnesota Timberwolves trae más minutos fuera por lesión que Denver Nuggets (1.0 pp); Minnesota Timberwolves llega con mejor racha que Denver Nuggets: 1 victoria contra 1 derrota (0.4 pp).
 - Ángulos. A favor de Minnesota Timberwolves: Denver Nuggets trae más victorias de las que dice su diferencial que Minnesota Timberwolves (2.0 pp); Denver Nuggets ha rendido más de lo que esperaba el modelo que Minnesota Timberwolves en sus últimos 10 (1.9 pp); Denver Nuggets ha ganado más juegos cerrados que Minnesota Timberwolves (1.2 pp); Denver Nuggets viene con mejor conversión que Minnesota Timberwolves (1.1 pp); Denver Nuggets perdió el último cruce contra Minnesota Timberwolves (0.2 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (-0.98 puntos); triples en sus juegos contra su temporada (-0.26 puntos); posesiones en sus juegos (+0.84 puntos); tasa de triples de los dos (+0.07 puntos); choque de ritmos contra lo normal (-0.20 puntos).
