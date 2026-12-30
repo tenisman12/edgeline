@@ -531,7 +531,7 @@ _Lectura preliminar: se fija el día del partido._
 - LA Clippers: récord 6-26, racha L3, últimos 10: 1-9 (anota 107.2, recibe 119.2). Osciladores: forma -0.25, ataque -0.04, defensa +0.04, diferencia últimos 5 -8.6, bajando, RSI10 4.
 - Cleveland Cavaliers: récord 15-18, racha L1, últimos 10: 5-5 (anota 114.1, recibe 116.7). Osciladores: forma +0.07, ataque +0.02, defensa +0.02, diferencia últimos 5 +8.9, estable, RSI10 41.
 - Entre ellos: Cleveland Cavaliers ganó 5 de 8.
-- Bajas. LA Clippers: Darius Garland (Out), Bradley Beal (Out), Jordan Miller (Out). Cleveland Cavaliers: Jaylon Tyson (Out), Nae'Qwan Tomlin (Out).
+- Bajas. LA Clippers: Baba Miller (Day-To-Day), Keaton Wagler (Day-To-Day), Darius Garland (Out), Bradley Beal (Out), Jordan Miller (Out). Cleveland Cavaliers: Jaylon Tyson (Out), Nae'Qwan Tomlin (Out).
 - Ángulos. A favor de Cleveland Cavaliers: Cleveland Cavaliers descansó más que LA Clippers (3.2 pp); cuarto juego de LA Clippers en 6 noches (2.6 pp).
 - Ángulos. A favor de LA Clippers: Cleveland Cavaliers ha ganado más juegos cerrados que LA Clippers (2.4 pp); Cleveland Cavaliers trae más victorias de las que dice su diferencial que LA Clippers (2.3 pp); LA Clippers juega su partido 2 seguido de visita (1.8 pp); Cleveland Cavaliers ha rendido más de lo que esperaba el modelo que LA Clippers en sus últimos 10 (1.4 pp); Cleveland Cavaliers viene con mejor conversión que LA Clippers (0.6 pp); Cleveland Cavaliers llega con mejor racha que LA Clippers: 1 derrota contra 3 derrotas (0.4 pp); LA Clippers perdió cerrado su último juego (0.1 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.03 puntos); posesiones en sus juegos (-0.54 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos contra lo normal (-0.08 puntos).
@@ -559,7 +559,7 @@ _Lectura preliminar: se fija el día del partido._
 - Orlando Magic: récord 17-15, racha L1, últimos 10: 6-4 (anota 109.1, recibe 103.7). Osciladores: forma +0.07, ataque +0.01, defensa -0.05, diferencia últimos 5 +4.6, estable, RSI10 65.
 - Indiana Pacers: récord 15-18, racha W1, últimos 10: 6-4 (anota 114.7, recibe 110.0). Osciladores: forma +0.28, ataque +0.00, defensa -0.07, diferencia últimos 5 +2.8, subiendo, RSI10 71.
 - Entre ellos: Indiana Pacers ganó 6 de 14.
-- Bajas. Orlando Magic: Noah Penda (Out), Jonathan Isaac (Out), Paolo Banchero (Out), Franz Wagner (Out), Goga Bitadze (Out). Indiana Pacers: Tyrese Haliburton (Out), Quenton Jackson (Out), Ben Sheppard (Out).
+- Bajas. Orlando Magic: Franz Wagner (Out), Noah Penda (Out), Jonathan Isaac (Out), Paolo Banchero (Out), Goga Bitadze (Out). Indiana Pacers: Tyrese Haliburton (Out), Quenton Jackson (Out), Ben Sheppard (Out).
 - Ángulos. A favor de Indiana Pacers: Orlando Magic trae más victorias de las que dice su diferencial que Indiana Pacers (1.9 pp); Orlando Magic ha ganado más juegos cerrados que Indiana Pacers (1.2 pp).
 - Ángulos. A favor de Orlando Magic: Indiana Pacers viene con mejor conversión que Orlando Magic (2.2 pp); Orlando Magic juega su partido 2 seguido de visita (1.8 pp); Orlando Magic perdió su último juego y Indiana Pacers no (1.1 pp); Orlando Magic perdió su último juego por 20 o más (0.7 pp); Indiana Pacers ha rendido más de lo que esperaba el modelo que Orlando Magic en sus últimos 10 (0.5 pp); Indiana Pacers llega con mejor racha que Orlando Magic: 1 victoria contra 1 derrota (0.4 pp).
 - Ángulos. Del total: tras paliza (-0.46 puntos); triples en sus juegos contra su temporada (-0.23 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.24 puntos); choque de ritmos contra lo normal (-0.12 puntos).
@@ -587,7 +587,7 @@ _Lectura preliminar: se fija el día del partido._
 - Denver Nuggets: récord 18-13, racha L1, últimos 10: 6-4 (anota 119.5, recibe 113.3). Osciladores: forma -0.05, ataque +0.01, defensa -0.02, diferencia últimos 5 +14.7, estable, RSI10 69.
 - Minnesota Timberwolves: récord 22-12, racha W1, últimos 10: 4-6 (anota 113.1, recibe 113.0). Osciladores: forma -0.28, ataque -0.01, defensa +0.02, diferencia últimos 5 -2.8, bajando, RSI10 51.
 - Entre ellos: Minnesota Timberwolves ganó 19 de 35.
-- Bajas. Denver Nuggets: Rui Hachimura (Out), Derrick Jones Jr. (Out), Trevon Brazile (Out), Spencer Jones (Out). Minnesota Timberwolves: Jaylen Clark (Day-To-Day), Jonathan Kuminga (Out), Joan Beringer (Out), Terrence Shannon Jr. (Out), Bones Hyland (Out).
+- Bajas. Denver Nuggets: Rui Hachimura (Out), Derrick Jones Jr. (Out), Trevon Brazile (Out), Spencer Jones (Out). Minnesota Timberwolves: Jaylen Clark (Out), Bones Hyland (Out), Jonathan Kuminga (Out), Joan Beringer (Out), Terrence Shannon Jr. (Out).
 - Ángulos. A favor de Denver Nuggets: Minnesota Timberwolves trae más minutos fuera por lesión que Denver Nuggets (1.0 pp); Minnesota Timberwolves llega con mejor racha que Denver Nuggets: 1 victoria contra 1 derrota (0.4 pp).
 - Ángulos. A favor de Minnesota Timberwolves: Denver Nuggets trae más victorias de las que dice su diferencial que Minnesota Timberwolves (2.0 pp); Denver Nuggets ha rendido más de lo que esperaba el modelo que Minnesota Timberwolves en sus últimos 10 (1.9 pp); Denver Nuggets ha ganado más juegos cerrados que Minnesota Timberwolves (1.2 pp); Denver Nuggets viene con mejor conversión que Minnesota Timberwolves (1.1 pp); Denver Nuggets perdió el último cruce contra Minnesota Timberwolves (0.2 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (-0.98 puntos); triples en sus juegos contra su temporada (-0.26 puntos); posesiones en sus juegos (+0.84 puntos); tasa de triples de los dos (+0.07 puntos); choque de ritmos contra lo normal (-0.20 puntos).
@@ -631,25 +631,25 @@ _Lectura preliminar: se fija el día del partido._
 ### Los Angeles Lakers @ New Orleans Pelicans
 2026-12-31, 19:00 h CDMX · Smoothie King Center
 
-- Pick 1, moneyline: **Los Angeles Lakers gana**: 83.4 % de probabilidad, sin momio todavía. Conviene desde 1.20 (-500). Monto: 1,000 MXN solo a 1.20 (-500) o mejor.
+- Pick 1, moneyline: **Los Angeles Lakers gana**: 84.3 % de probabilidad, sin momio todavía. Conviene desde 1.19 (-526). Monto: 1,000 MXN solo a 1.19 (-526) o mejor.
 - Total: todavía no hay línea; nuestro modelo espera 224.6: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: Los Angeles Lakers 119.1, New Orleans Pelicans 105.5 (total 224.6)
-- Ganador: Los Angeles Lakers, 83.4 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Los Angeles Lakers 83.4 %, marcador 119.1 a 105.5 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Los Angeles Lakers 120.0, New Orleans Pelicans 104.6 (total 224.6)
+- Ganador: Los Angeles Lakers, 84.3 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Los Angeles Lakers 84.3 %, marcador 120.0 a 104.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Los Angeles Lakers: récord 25-8, racha W2, últimos 10: 7-3 (anota 116.0, recibe 114.0). Osciladores: forma +0.05, ataque +0.03, defensa +0.03, diferencia últimos 5 -6.8, estable, RSI10 59.
 - New Orleans Pelicans: récord 8-26, racha L8, últimos 10: 1-9 (anota 105.5, recibe 111.9). Osciladores: forma -0.20, ataque -0.08, defensa -0.07, diferencia últimos 5 -3.3, bajando, RSI10 14.
 - Entre ellos: New Orleans Pelicans ganó 2 de 18.
-- Bajas. Los Angeles Lakers: Cameron Carr (Day-To-Day). New Orleans Pelicans: Saddiq Bey (Out), Michael Porter Jr. (Day-To-Day).
-- Ángulos. A favor de Los Angeles Lakers: New Orleans Pelicans vuelve a casa tras una gira de 3 o más (5.3 pp); New Orleans Pelicans juega en noches seguidas y Los Angeles Lakers descansó (5.0 pp); New Orleans Pelicans trae más minutos fuera por lesión que Los Angeles Lakers (4.0 pp); Los Angeles Lakers descansó más que New Orleans Pelicans (3.2 pp); tercer juego de New Orleans Pelicans en 4 noches (3.1 pp); cuarto juego de New Orleans Pelicans en 6 noches (2.6 pp); New Orleans Pelicans viene con mejor conversión que Los Angeles Lakers (0.6 pp); New Orleans Pelicans perdió el último cruce contra Los Angeles Lakers (0.2 pp).
+- Bajas. Los Angeles Lakers: Cameron Carr (Day-To-Day). New Orleans Pelicans: Michael Porter Jr. (Out), Saddiq Bey (Out).
+- Ángulos. A favor de Los Angeles Lakers: New Orleans Pelicans trae más minutos fuera por lesión que Los Angeles Lakers (8.6 pp); New Orleans Pelicans vuelve a casa tras una gira de 3 o más (5.3 pp); New Orleans Pelicans juega en noches seguidas y Los Angeles Lakers descansó (5.0 pp); Los Angeles Lakers descansó más que New Orleans Pelicans (3.2 pp); tercer juego de New Orleans Pelicans en 4 noches (3.1 pp); cuarto juego de New Orleans Pelicans en 6 noches (2.6 pp); New Orleans Pelicans viene con mejor conversión que Los Angeles Lakers (0.6 pp); New Orleans Pelicans perdió el último cruce contra Los Angeles Lakers (0.2 pp).
 - Ángulos. A favor de New Orleans Pelicans: Los Angeles Lakers ha ganado más juegos cerrados que New Orleans Pelicans (2.4 pp); Los Angeles Lakers trae más victorias de las que dice su diferencial que New Orleans Pelicans (2.4 pp); Los Angeles Lakers ha rendido más de lo que esperaba el modelo que New Orleans Pelicans en sus últimos 10 (1.9 pp).
 - Ángulos. Del total: segunda noche (+0.32 puntos); tercer juego en 4 noches (+0.45 puntos); triples en sus juegos contra su temporada (-0.04 puntos); posesiones en sus juegos (-2.64 puntos); choque de ritmos contra lo normal (-0.27 puntos).
 
 **Por qué Los Angeles Lakers gana**
-- A favor: nuestro modelo por su cuenta le da 83.4 %; últimos 10: 7 ganados contra 1 del rival; la suma de ángulos va a favor (+4.5 pp).
+- A favor: nuestro modelo por su cuenta le da 84.3 %; últimos 10: 7 ganados contra 1 del rival; la suma de ángulos va a favor (+4.5 pp).
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -671,7 +671,7 @@ _Lectura preliminar: se fija el día del partido._
 - Miami Heat: récord 20-13, racha L4, últimos 10: 5-5 (anota 111.6, recibe 118.4). Osciladores: forma -0.03, ataque -0.07, defensa -0.02, diferencia últimos 5 -20.2, estable, RSI10 27.
 - Oklahoma City Thunder: récord 19-14, racha W4, últimos 10: 8-2 (anota 115.5, recibe 108.5). Osciladores: forma +0.25, ataque +0.02, defensa -0.02, diferencia últimos 5 +4.2, subiendo, RSI10 81.
 - Entre ellos: Oklahoma City Thunder ganó 5 de 9.
-- Bajas. Oklahoma City Thunder: Jaylin Williams (Out), Ajay Mitchell (Out), Jalen Williams (Out), Thomas Sorber (Out), Cason Wallace (Out).
+- Bajas. Oklahoma City Thunder: Ajay Mitchell (Out), Jalen Williams (Out), Thomas Sorber (Out), Cason Wallace (Out), Chet Holmgren (Out).
 - Ángulos. A favor de Miami Heat: Oklahoma City Thunder viene con mejor conversión que Miami Heat (2.2 pp); Oklahoma City Thunder ha rendido más de lo que esperaba el modelo que Miami Heat en sus últimos 10 (1.9 pp); Miami Heat juega su partido 2 seguido de visita (1.8 pp); Oklahoma City Thunder llega con mejor racha que Miami Heat: 4 victorias contra 4 derrotas (1.3 pp); Miami Heat perdió su último juego y Oklahoma City Thunder no (1.1 pp); Miami Heat viene frío y Oklahoma City Thunder caliente (0.7 pp); Oklahoma City Thunder perdió el último cruce contra Miami Heat (0.2 pp).
 - Ángulos. A favor de Oklahoma City Thunder: Miami Heat trae más victorias de las que dice su diferencial que Oklahoma City Thunder (2.4 pp); Miami Heat ha ganado más juegos cerrados que Oklahoma City Thunder (1.8 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.38 puntos); posesiones en sus juegos (-2.92 puntos); tasa de triples de los dos (+0.24 puntos); choque de ritmos contra lo normal (+0.28 puntos).

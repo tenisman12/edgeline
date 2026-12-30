@@ -239,14 +239,14 @@ _Lectura fija desde 2026-12-29 19:39: ya no cambia._
 ### Aguilas de Mexicali @ Charros de Jalisco
 2026-12-30, 19:30 h CDMX · Estadio Panamericano de los Charros
 
-- Pick 1, total: **Over 11.5**: 59.1 % de probabilidad, momio 1.85 (-117), EV +9.7 %. Conviene desde 1.70 (-143). Monto: 1,000 MXN.
+- Pick 1, total: **Over 11.5**: 59.9 % de probabilidad, momio 1.82 (-122), EV +8.9 %. Conviene desde 1.68 (-147). Monto: 1,000 MXN.
 - Pick 2, moneyline: **Charros de Jalisco gana**: 50.0 % de probabilidad, momio 1.87 (-115) en pinnacle, EV -6.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
-- **El mejor de los dos: Over 11.5.** Es más probable: 59.1 % contra 50.0 %; valor esperado +9.7 % contra -6.5 %.
+- **El mejor de los dos: Over 11.5.** Es más probable: 59.9 % contra 50.0 %; valor esperado +8.9 % contra -6.5 %.
 
 **Predicciones**
 - Marcador esperado: Aguilas de Mexicali 7.0, Charros de Jalisco 7.0 (total 13.9)
 - Ganador: Charros de Jalisco, 50.0 % (línea de la casa sin comisión)
-- Total: Over 11.5, 59.1 % (modelo bayesiano de LMP)
+- Total: Over 11.5, 59.9 % (modelo bayesiano de LMP)
 - Hándicap: Aguilas de Mexicali +1.5, 63.4 % (línea de la casa sin comisión)
 - Carreras por equipo: Charros de Jalisco: Over 4.5, 67.5 % (nuestro modelo recalibrado)
 - Carreras por equipo: Aguilas de Mexicali: Over 4.5, 68.0 % (promedio histórico de la liga)
@@ -276,18 +276,18 @@ _Lectura preliminar: se fija el día del partido._
 ### Mayos de Navojoa @ Tomateros de Culiacan
 2026-12-30, 20:05 h CDMX · Estadio Juan Ley Fong
 
-- Pick 1, total: **Under 10.5**: 56.3 % de probabilidad, momio 1.87 (-115), EV +5.2 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN.
+- Pick 1, total: **Under 10.5**: 56.5 % de probabilidad, momio 1.87 (-115), EV +5.7 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN.
 - Pick 2, moneyline: **Tomateros de Culiacan gana**: 66.8 % de probabilidad, momio 1.39 (-259) en pinnacle, EV -7.4 %. Conviene desde 1.50 (-200). Monto: 1,000 MXN solo a 1.50 (-200) o mejor.
-- **El mejor de los dos: Under 10.5.** Aunque es menos probable: 56.3 % contra 66.8 %; el otro paga muy poco (1.39); valor esperado +5.2 % contra -7.4 %.
+- **El mejor de los dos: Under 10.5.** Aunque es menos probable: 56.5 % contra 66.8 %; el otro paga muy poco (1.39); valor esperado +5.7 % contra -7.4 %.
 
 **Predicciones**
 - Marcador esperado: Mayos de Navojoa 4.4, Tomateros de Culiacan 5.7 (total 10.1)
 - Ganador: Tomateros de Culiacan, 66.8 % (línea de la casa sin comisión)
-- Total: Under 10.5, 56.3 % (modelo bayesiano de LMP)
+- Total: Under 10.5, 56.5 % (modelo bayesiano de LMP)
 - Hándicap: Tomateros de Culiacan -1.5, 53.6 % (línea de la casa sin comisión)
 - Carreras por equipo: Tomateros de Culiacan: Over 4.5, 60.9 % (nuestro modelo recalibrado)
 - Carreras por equipo: Mayos de Navojoa: Under 4.5, 58.0 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Tomateros de Culiacan 68.4 %, marcador 4.1 a 6.0 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Tomateros de Culiacan 68.4 %, marcador 4.2 a 6.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Mayos de Navojoa) y sin anunciar (Tomateros de Culiacan).
@@ -313,15 +313,15 @@ _Lectura preliminar: se fija el día del partido._
 ### Venados de Mazatlan @ Yaquis de Obregon
 2026-12-30, 20:10 h CDMX · Estadio de los Yaquis
 
-- Pick 1, total: **Under 10.5**: 62.6 % de probabilidad, momio 1.83 (-120), EV +14.8 %. Conviene desde 1.60 (-167). Monto: 1,000 MXN.
-- Pick 2, moneyline: **Yaquis de Obregon gana**: 50.0 % de probabilidad, momio 1.87 (-115) en pinnacle, EV -6.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
-- **El mejor de los dos: Under 10.5.** Es más probable: 62.6 % contra 50.0 %; valor esperado +14.8 % contra -6.5 %.
+- Pick 1, total: **Under 10**: 58.9 % de probabilidad, momio 1.89 (-112), EV +11.4 %. Conviene desde 1.70 (-143). Monto: 1,000 MXN.
+- Pick 2, moneyline: **Yaquis de Obregon gana**: 50.6 % de probabilidad, momio 1.85 (-118) en pinnacle, EV -6.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- **El mejor de los dos: Under 10.** Es más probable: 58.9 % contra 50.6 %; valor esperado +11.4 % contra -6.5 %.
 
 **Predicciones**
-- Marcador esperado: Venados de Mazatlan 4.6, Yaquis de Obregon 4.6 (total 9.3)
-- Ganador: Yaquis de Obregon, 50.0 % (línea de la casa sin comisión)
-- Total: Under 10.5, 62.6 % (modelo bayesiano de LMP)
-- Hándicap: Venados de Mazatlan +1.5, 64.3 % (línea de la casa sin comisión)
+- Marcador esperado: Venados de Mazatlan 4.6, Yaquis de Obregon 4.7 (total 9.3)
+- Ganador: Yaquis de Obregon, 50.6 % (línea de la casa sin comisión)
+- Total: Under 10, 58.9 % (modelo bayesiano de LMP)
+- Hándicap: Venados de Mazatlan +1.5, 64.2 % (línea de la casa sin comisión)
 - Carreras por equipo: Yaquis de Obregon: Over 4.5, 61.3 % (nuestro modelo recalibrado)
 - Carreras por equipo: Venados de Mazatlan: Under 4.5, 62.6 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Yaquis de Obregon 65.4 %, marcador 3.9 a 5.4 (visita, local). Es referencia, no otro pick.
@@ -331,17 +331,17 @@ _Lectura preliminar: se fija el día del partido._
 - Venados de Mazatlan: récord 24-39, racha L3, últimos 10: 5-5 (anota 5.7, recibe 5.5). Osciladores: forma +0.17, ataque +0.49, defensa -0.09, diferencia últimos 5 -0.5, subiendo, RSI10 52.
 - Yaquis de Obregon: récord 35-31, racha W3, últimos 10: 7-3 (anota 5.3, recibe 2.7). Osciladores: forma +0.23, ataque +0.04, defensa -0.39, diferencia últimos 5 -0.1, subiendo, RSI10 76.
 - Entre ellos: Yaquis de Obregon ganó 64 de 122.
-- Ángulos. A favor de Venados de Mazatlan: Venados de Mazatlan va 0-2 en la serie y hoy es el juego 3 (3.8 pp); Venados de Mazatlan viene frío y Yaquis de Obregon caliente (3.1 pp); Yaquis de Obregon viene con mejor conversión que Venados de Mazatlan (1.2 pp); Venados de Mazatlan perdió el último cruce contra Yaquis de Obregon (0.9 pp); Yaquis de Obregon es local en el último juego de la serie (0.8 pp); Yaquis de Obregon llega con mejor racha que Venados de Mazatlan: 3 victorias contra 3 derrotas (0.8 pp); Venados de Mazatlan es visitante con momio de 1.80 a 2.05 (0.5 pp); Venados de Mazatlan trae el bullpen más cargado que Yaquis de Obregon (0.5 pp); Venados de Mazatlan trae más victorias de las que dice su diferencial que Yaquis de Obregon (0.4 pp); Venados de Mazatlan lleva más días seguidos jugando que Yaquis de Obregon (0.1 pp).
+- Ángulos. A favor de Venados de Mazatlan: Venados de Mazatlan va 0-2 en la serie y hoy es el juego 3 (3.8 pp); Venados de Mazatlan viene frío y Yaquis de Obregon caliente (3.1 pp); Venados de Mazatlan es el no favorito y trae 3 o más derrotas seguidas (1.4 pp); Yaquis de Obregon viene con mejor conversión que Venados de Mazatlan (1.2 pp); Venados de Mazatlan perdió el último cruce contra Yaquis de Obregon (0.9 pp); Yaquis de Obregon es local en el último juego de la serie (0.8 pp); Yaquis de Obregon llega con mejor racha que Venados de Mazatlan: 3 victorias contra 3 derrotas (0.8 pp); Venados de Mazatlan es visitante con momio de 1.80 a 2.05 (0.5 pp); Venados de Mazatlan trae el bullpen más cargado que Yaquis de Obregon (0.5 pp); Venados de Mazatlan trae más victorias de las que dice su diferencial que Yaquis de Obregon (0.4 pp); Venados de Mazatlan lleva más días seguidos jugando que Yaquis de Obregon (0.1 pp).
 - Ángulos. A favor de Yaquis de Obregon: Yaquis de Obregon trae mejor balance de ponches que Venados de Mazatlan (0.2 pp); Venados de Mazatlan ha rendido más de lo que esperaba el modelo que Yaquis de Obregon en sus últimos 10 (0.1 pp); Venados de Mazatlan juega su partido 4 seguido de visita (0.1 pp); Venados de Mazatlan ha ganado más juegos cerrados que Yaquis de Obregon (0.1 pp).
 - Ángulos. Del total: BABIP en sus juegos (-0.02 carreras); relevo de los dos en 3 dias contra lo normal (+0.52 carreras).
 
-**Por qué Under 10.5**
+**Por qué Under 10**
 - A favor: sus últimos 10 juegos promedian 9.6 en total.
 - En contra: los ángulos del total suman +0.50.
 
 **Por qué Yaquis de Obregon gana**
 - A favor: nuestro modelo por su cuenta le da 65.4 %; últimos 10: 7 ganados contra 5 del rival.
-- En contra: la suma de ángulos va en contra (-8.4 pp); al momio de hoy (1.87) el valor esperado es -6.5 %; es casi un volado: 50.0 %.
+- En contra: la suma de ángulos va en contra (-9.1 pp); al momio de hoy (1.85) el valor esperado es -6.5 %; es casi un volado: 50.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -350,14 +350,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Jaguares de Nayarit @ Naranjeros de Hermosillo
 2026-12-30, 20:30 h CDMX · Estadio Fernando Valenzuela
 
-- Pick 1, total: **Under 9.5**: 53.1 % de probabilidad, momio 1.85 (-118), EV -2.0 %. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
+- Pick 1, total: **Under 9.5**: 52.8 % de probabilidad, momio 1.85 (-118), EV -2.4 %. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
 - Pick 2, moneyline: **Naranjeros de Hermosillo gana**: 59.4 % de probabilidad, momio 1.45 (-223) en pinnacle, EV -14.1 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
-- **El mejor de los dos: Under 9.5.** Aunque es menos probable: 53.1 % contra 59.4 %; el otro paga muy poco (1.45); valor esperado -2.0 % contra -14.1 %. A su momio de hoy no conviene: solo desde 1.89.
+- **El mejor de los dos: Under 9.5.** Aunque es menos probable: 52.8 % contra 59.4 %; el otro paga muy poco (1.45); valor esperado -2.4 % contra -14.1 %. A su momio de hoy no conviene: solo desde 1.90.
 
 **Predicciones**
 - Marcador esperado: Jaguares de Nayarit 4.5, Naranjeros de Hermosillo 5.2 (total 9.7)
 - Ganador: Naranjeros de Hermosillo, 59.4 % (línea de la casa sin comisión más los ángulos medidos)
-- Total: Under 9.5, 53.1 % (modelo bayesiano de LMP)
+- Total: Under 9.5, 52.8 % (modelo bayesiano de LMP)
 - Hándicap: Jaguares de Nayarit +1.5, 50.2 % (línea de la casa sin comisión)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.1 % (nuestro modelo recalibrado)
 - Carreras por equipo: Jaguares de Nayarit: Under 4.5, 64.9 % (promedio histórico de la liga)
@@ -374,7 +374,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Under 9.5**
 - A favor: sus últimos 10 juegos promedian 8.8 en total.
-- En contra: los ángulos del total suman +1.00; al momio de hoy (1.85) el valor esperado es -2.0 %; es casi un volado: 53.1 %.
+- En contra: los ángulos del total suman +1.00; al momio de hoy (1.85) el valor esperado es -2.4 %; es casi un volado: 52.8 %.
 
 **Por qué Naranjeros de Hermosillo gana**
 - A favor: nuestro modelo por su cuenta le da 65.2 %; últimos 10: 7 ganados contra 1 del rival.
@@ -388,13 +388,13 @@ _Lectura preliminar: se fija el día del partido._
 2026-12-30, 20:30 h CDMX · Kuroda Park
 
 - Pick 1, moneyline (lista oficial): **Algodoneros de Guasave gana**: 53.7 % de probabilidad, momio 1.89 (-113) en pinnacle, EV +1.2 %. Conviene desde 1.87 (-115). Monto: 1,000 MXN.
-- Pick 2, total: **Under 10**: 60.5 % de probabilidad, momio 1.85 (-117), EV +12.1 %. Conviene desde 1.66 (-152). Monto: 1,000 MXN.
-- **El mejor de los dos: Algodoneros de Guasave gana.** Es de la lista oficial; aunque es menos probable: 53.7 % contra 60.5 %; valor esperado +1.2 % contra +12.1 %.
+- Pick 2, total: **Under 10**: 60.2 % de probabilidad, momio 1.85 (-117), EV +11.6 %. Conviene desde 1.67 (-149). Monto: 1,000 MXN.
+- **El mejor de los dos: Algodoneros de Guasave gana.** Es de la lista oficial; aunque es menos probable: 53.7 % contra 60.2 %; valor esperado +1.2 % contra +11.6 %.
 
 **Predicciones**
 - Marcador esperado: Caneros de los Mochis 4.5, Algodoneros de Guasave 4.7 (total 9.2)
 - Ganador: Algodoneros de Guasave, 53.7 % (línea de la casa sin comisión más los ángulos medidos)
-- Total: Under 10, 60.5 % (modelo bayesiano de LMP)
+- Total: Under 10, 60.2 % (modelo bayesiano de LMP)
 - Hándicap: Algodoneros de Guasave +1.5, 59.7 % (línea de la casa sin comisión)
 - Carreras por equipo: Algodoneros de Guasave: Over 4.5, 50.3 % (nuestro modelo recalibrado)
 - Carreras por equipo: Caneros de los Mochis: Under 4.5, 50.4 % (promedio histórico de la liga)
