@@ -291,7 +291,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - Detroit Pistons: récord 19-13, racha W2, últimos 10: 5-5 (anota 111.3, recibe 111.9). Osciladores: forma -0.10, ataque +0.01, defensa +0.06, diferencia últimos 5 -4.3, estable, RSI10 47.
 - Entre ellos: Detroit Pistons ganó 5 de 9.
 - Bajas. New Orleans Pelicans: Saddiq Bey (Day-To-Day). Detroit Pistons: Tolu Smith (Day-To-Day), Jalen Duren (Out), John Collins (Out), Taurean Prince (Out), Cade Cunningham (Out).
-- Mercado: la línea del ganador no se ha movido; total de 220.5 a 219.5; 93 % de los boletos al ganador van con Detroit Pistons; 51 % de los boletos del total van al Over.
+- Mercado: la línea del ganador no se ha movido; total de 220.5 a 219.5; 93 % de los boletos al ganador van con Detroit Pistons; 50 % de los boletos del total van al Over.
 - Ángulos. A favor de Detroit Pistons: diferencia de descanso (3.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. A favor de New Orleans Pelicans: gira del visitante (2+ seguidos de visita) (3.6 pp); ausencias (minutos de los que faltan) (3.4 pp); Pitagoras (record arriba de su diferencial) (1.9 pp); supera al modelo en sus ultimos 10 (1.5 pp); racha en dosis (el mas caliente) (1.3 pp); perdio su ultimo juego (1.1 pp); record en juegos cerrados (0.5 pp); racha de 5+ derrotas (0.2 pp).
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (-0.04 puntos); posesiones en sus juegos (-2.84 puntos); tasa de triples de los dos (-0.08 puntos).
@@ -351,7 +351,7 @@ _Lectura preliminar: se fija el día del partido._
 - Chicago Bulls: récord 13-19, racha L2, últimos 10: 5-5 (anota 117.2, recibe 112.9). Osciladores: forma +0.17, ataque +0.00, defensa -0.09, diferencia últimos 5 +4.7, subiendo, RSI10 67.
 - Entre ellos: Chicago Bulls ganó 4 de 16.
 - Bajas. Boston Celtics: Devin Carter (Day-To-Day). Chicago Bulls: Jalen Smith (Out).
-- Mercado: Chicago Bulls pasó de 18.0 % a 18.4 % desde la apertura; total quieto en 225.5; 91 % de los boletos al ganador van con Boston Celtics; 71 % de los boletos del total van al Over.
+- Mercado: Chicago Bulls pasó de 18.0 % a 18.4 % desde la apertura; total quieto en 225.5; 91 % de los boletos al ganador van con Boston Celtics; 72 % de los boletos del total van al Over.
 - Ángulos. A favor de Boston Celtics: segunda noche (5.0 pp); diferencia de descanso (3.2 pp); Pitagoras (record arriba de su diferencial) (0.9 pp); record en juegos cerrados (0.6 pp); revancha (perdio el ultimo cruce) (0.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.1 pp).
 - Ángulos. A favor de Chicago Bulls: racha en dosis (el mas caliente) (1.3 pp); perdio su ultimo juego (1.1 pp); racha de 5+ victorias (0.7 pp); supera al modelo en sus ultimos 10 (0.2 pp); perdio cerrado su ultimo juego (0.1 pp).
 - Ángulos. Del total: segunda noche (cuenta) (+0.32 puntos); triples en sus juegos contra su temporada (+0.34 puntos); posesiones en sus juegos (+3.18 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos (+0.02 puntos).
@@ -367,13 +367,13 @@ _Lectura preliminar: se fija el día del partido._
 ### Philadelphia 76ers @ Phoenix Suns
 2026-12-30, 20:00 h CDMX · Mortgage Matchup Center
 
-- Pick 1: **Phoenix Suns gana**: 59.5 % de probabilidad, momio 1.61 (-163) en DraftKings, EV -4.0 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
+- Pick 1: **Phoenix Suns gana**: 56.6 % de probabilidad, momio 1.69 (-144) en DraftKings, EV -4.1 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
 
 **Predicciones**
 - Marcador esperado: Philadelphia 76ers 108.0, Phoenix Suns 111.5 (total 219.5)
-- Ganador: Phoenix Suns, 59.5 % (línea de la casa sin comisión)
+- Ganador: Phoenix Suns, 56.6 % (línea de la casa sin comisión)
 - Total: Under 219.5, 50.2 % (línea de la casa sin comisión)
-- Hándicap: Phoenix Suns -3.5, 51.7 % (línea de la casa sin comisión)
+- Hándicap: Philadelphia 76ers +3.5, 50.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Phoenix Suns 50.8 %, marcador 109.3 a 109.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -381,14 +381,14 @@ _Lectura preliminar: se fija el día del partido._
 - Phoenix Suns: récord 16-16, racha W1, últimos 10: 6-4 (anota 111.1, recibe 112.5). Osciladores: forma +0.17, ataque -0.01, defensa -0.01, diferencia últimos 5 -1.1, subiendo, RSI10 44.
 - Entre ellos: Phoenix Suns ganó 5 de 8.
 - Bajas. Philadelphia 76ers: Jaylen Brown (Day-To-Day), Ariel Hukporti (Out). Phoenix Suns: Dillon Brooks (Out), Koa Peat (Out), Mark Williams (Out).
-- Mercado: Phoenix Suns pasó de 59.7 % a 59.5 % desde la apertura; total quieto en 219.5; 64 % de los boletos al ganador van con Philadelphia 76ers; 75 % de los boletos del total van al Over.
+- Mercado: Phoenix Suns pasó de 59.7 % a 56.6 % desde la apertura; total quieto en 219.5; 64 % de los boletos al ganador van con Philadelphia 76ers; 75 % de los boletos del total van al Over.
 - Ángulos. A favor de Philadelphia 76ers: gira del visitante (2+ seguidos de visita) (5.3 pp); supera al modelo en sus ultimos 10 (1.9 pp); tras ganar por mucho (1.4 pp).
 - Ángulos. A favor de Phoenix Suns: segunda noche (5.0 pp); diferencia de descanso (3.2 pp); tercer juego en 4 noches (3.1 pp); cuarto juego en 6 noches (2.6 pp); Pitagoras (record arriba de su diferencial) (2.4 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.4 pp); record en juegos cerrados (1.2 pp); racha en dosis (el mas caliente) (0.4 pp).
 - Ángulos. Del total: segunda noche (cuenta) (+0.32 puntos); tercer juego en 4 noches (cuenta) (+0.45 puntos); gira del visitante 3+ (+0.99 puntos); tras paliza (cuenta) (-0.46 puntos); triples en sus juegos contra su temporada (+0.20 puntos); posesiones en sus juegos (-3.15 puntos); tasa de triples de los dos (-0.22 puntos); choque de ritmos (+0.41 puntos).
 
 **Por qué Phoenix Suns gana**
 - A favor: nuestro modelo por su cuenta le da 50.8 %; últimos 10: 6 ganados contra 4 del rival; la suma de ángulos va a favor (+10.7 pp).
-- En contra: al momio de hoy (1.61) el valor esperado es -4.0 %.
+- En contra: la línea se movió 3.0 puntos hacia el rival; al momio de hoy (1.69) el valor esperado es -4.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -411,7 +411,7 @@ _Lectura preliminar: se fija el día del partido._
 - Utah Jazz: récord 9-24, racha W1, últimos 10: 4-6 (anota 119.7, recibe 122.7). Osciladores: forma +0.23, ataque +0.06, defensa +0.01, diferencia últimos 5 +7.7, subiendo, RSI10 38.
 - Entre ellos: Utah Jazz ganó 3 de 9.
 - Bajas. New York Knicks: Landry Shamet (Day-To-Day), Miles McBride (Out), Tyler Nickel (Day-To-Day), Mohamed Diawara (Out). Utah Jazz: Jusuf Nurkic (Out), Josh Green (Out), Darryn Peterson (Out).
-- Mercado: Utah Jazz pasó de 37.2 % a 35.7 % desde la apertura; total quieto en 226.5; 88 % de los boletos al ganador van con New York Knicks; 52 % de los boletos del total van al Over.
+- Mercado: Utah Jazz pasó de 37.2 % a 35.7 % desde la apertura; total quieto en 226.5; 88 % de los boletos al ganador van con New York Knicks; 54 % de los boletos del total van al Over.
 - Ángulos. A favor de New York Knicks: ausencias (minutos de los que faltan) (3.4 pp); supera al modelo en sus ultimos 10 (1.9 pp); record en juegos cerrados (1.9 pp); altitud (Denver, Utah) (0.7 pp); Pitagoras (record arriba de su diferencial) (0.1 pp).
 - Ángulos. A favor de Utah Jazz: revancha (perdio el ultimo cruce) (0.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.0 pp).
 - Ángulos. Del total: altitud (Denver, Utah) (+2.53 puntos); descanso largo de los dos (3+ dias) (-0.98 puntos); triples en sus juegos contra su temporada (+0.26 puntos); posesiones en sus juegos (-2.44 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos (+0.47 puntos).
@@ -433,7 +433,7 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Houston Rockets 114.5, Golden State Warriors 107.0 (total 221.5)
 - Ganador: Houston Rockets, 71.2 % (línea de la casa sin comisión)
 - Total: Over 221.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Golden State Warriors +7.5, 51.6 % (línea de la casa sin comisión)
+- Hándicap: Golden State Warriors +7.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Houston Rockets 71.7 %, marcador 115.8 a 108.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -441,7 +441,7 @@ _Lectura preliminar: se fija el día del partido._
 - Golden State Warriors: récord 16-17, racha L1, últimos 10: 3-7 (anota 112.6, recibe 115.8). Osciladores: forma -0.17, ataque +0.00, defensa +0.01, diferencia últimos 5 -3.3, estable, RSI10 31.
 - Entre ellos: Golden State Warriors ganó 15 de 23.
 - Bajas. Houston Rockets: Tari Eason (Day-To-Day). Golden State Warriors: Will Richard (Day-To-Day), De'Anthony Melton (Out), Stephen Curry (Out), Anthony Davis (Out), Jimmy Butler III (Out).
-- Mercado: Golden State Warriors pasó de 28.6 % a 28.8 % desde la apertura; total de 219.5 a 221.5; 79 % de los boletos al ganador van con Houston Rockets; 76 % de los boletos del total van al Over.
+- Mercado: Golden State Warriors pasó de 28.6 % a 28.8 % desde la apertura; total de 219.5 a 221.5; 80 % de los boletos al ganador van con Houston Rockets; 76 % de los boletos del total van al Over.
 - Ángulos. A favor de Golden State Warriors: segunda noche (5.0 pp); diferencia de descanso (3.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.1 pp); perdio cerrado su ultimo juego (0.1 pp).
 - Ángulos. A favor de Houston Rockets: ausencias (minutos de los que faltan) (5.0 pp); cuarto juego en 6 noches (2.6 pp); record en juegos cerrados (2.4 pp); gira del visitante (2+ seguidos de visita) (1.8 pp); Pitagoras (record arriba de su diferencial) (1.0 pp); racha en dosis (el mas caliente) (0.2 pp); supera al modelo en sus ultimos 10 (0.2 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. Del total: segunda noche (cuenta) (+0.32 puntos); tercer juego en 4 noches (cuenta) (+0.91 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (-1.84 puntos); tasa de triples de los dos (+0.36 puntos); choque de ritmos (+0.07 puntos).

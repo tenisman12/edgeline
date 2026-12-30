@@ -455,7 +455,7 @@ _Lectura preliminar: se fija el día del partido._
 - Florida Panthers: récord 23-16, racha W2, últimos 10: 6-4 (anota 3.8, recibe 3.0). Osciladores: forma +0.05, ataque +0.16, defensa -0.02, diferencia últimos 5 +0.3, estable, RSI10 70.
 - Entre ellos: Florida Panthers ganó 18 de 28.
 - Bajas. Buffalo Sabres: Josh Norris (Out), Mattias Samuelsson (Injured Reserve), Jason Zucker (Injured Reserve), Noah Ostlund (Injured Reserve), Matt Grzelcyk (Injured Reserve). Florida Panthers: Jonah Gadjovich (Injured Reserve).
-- Mercado: Florida Panthers pasó de 59.3 % a 60.4 % desde la apertura; total quieto en 6.5; 91 % de los boletos al ganador van con Florida Panthers; 76 % de los boletos del total van al Over.
+- Mercado: Florida Panthers pasó de 59.3 % a 60.4 % desde la apertura; total quieto en 6.5; 91 % de los boletos al ganador van con Florida Panthers; 77 % de los boletos del total van al Over.
 - Ángulos. A favor de Buffalo Sabres: tras perder por 4 o mas (1.0 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.1 pp); revancha (perdio el ultimo cruce) (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Florida Panthers: dominio de tiros o yardas (1.1 pp); supera al modelo en sus ultimos 10 (0.5 pp); racha de victorias cortada (0.5 pp); tras prorroga o shootout (0.3 pp); partido anterior fisico (castigos) (0.2 pp); record en juegos cerrados (0.2 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (-0.07 goles); volumen de tiros en sus juegos (+0.03 goles).
@@ -526,7 +526,7 @@ _Lectura preliminar: se fija el día del partido._
 - Vancouver Canucks: récord 8-33, racha L2, últimos 10: 2-8 (anota 2.1, recibe 3.3). Osciladores: forma -0.05, ataque -0.26, defensa -0.25, diferencia últimos 5 +1.4, estable, RSI10 23.
 - Entre ellos: Vancouver Canucks ganó 9 de 20.
 - Bajas. Seattle Kraken: Ryker Evans (Injured Reserve), Berkly Catton (Injured Reserve). Vancouver Canucks: Arshdeep Bains (Day-To-Day), Cole Reinhardt (Injured Reserve), Elias Pettersson (Injured Reserve), Jake DeBrusk (Injured Reserve), Zeev Buium (Injured Reserve).
-- Mercado: Vancouver Canucks pasó de 48.3 % a 49.6 % desde la apertura; total quieto en 6.5; 77 % de los boletos al ganador van con Seattle Kraken; 70 % de los boletos del total van al Over.
+- Mercado: Vancouver Canucks pasó de 48.3 % a 49.6 % desde la apertura; total quieto en 6.5; 77 % de los boletos al ganador van con Seattle Kraken; 73 % de los boletos del total van al Over.
 - Ángulos. A favor de Seattle Kraken: carga de 7 dias (1.3 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); record en juegos cerrados (0.1 pp).
 - Ángulos. A favor de Vancouver Canucks: visita en segunda noche, local descansado (1.9 pp); un dia de diferencia de descanso (1.7 pp); dominio de tiros o yardas (1.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.4 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); supera al modelo en sus ultimos 10 (0.5 pp); partido anterior fisico (castigos) (0.2 pp); perdio cerrado su ultimo juego (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: segunda noche (cuenta) (-0.02 goles); carga de 7 dias (suma) (-0.09 goles); castigos del anterior (suma/10) (-0.04 goles); conversion de tiros en sus juegos (-0.10 goles); volumen de tiros en sus juegos (-0.10 goles).
@@ -560,7 +560,7 @@ _Lectura preliminar: se fija el día del partido._
 - Los Angeles Kings: récord 17-20, racha W3, últimos 10: 5-5 (anota 3.6, recibe 3.2). Osciladores: forma +0.05, ataque +0.24, defensa +0.02, diferencia últimos 5 +1.8, estable, RSI10 58.
 - Entre ellos: Los Angeles Kings ganó 7 de 15.
 - Bajas. Toronto Maple Leafs: Miles Wood (Injured Reserve), Marshall Rifai (Injured Reserve), Max Domi (Injured Reserve), Elvis Merzlikins (Injured Reserve), William Villeneuve (Injured Reserve). Los Angeles Kings: Mikey Anderson (Injured Reserve), Darcy Kuemper (Injured Reserve).
-- Mercado: Los Angeles Kings pasó de 63.1 % a 60.9 % desde la apertura; total quieto en 6.5; 90 % de los boletos al ganador van con Los Angeles Kings; 82 % de los boletos del total van al Over.
+- Mercado: Los Angeles Kings pasó de 63.1 % a 60.9 % desde la apertura; total quieto en 6.5; 89 % de los boletos al ganador van con Los Angeles Kings; 83 % de los boletos del total van al Over.
 - Ángulos. A favor de Los Angeles Kings: dominio de tiros o yardas (4.1 pp); visita en segunda noche, local descansado (1.9 pp); un dia de diferencia de descanso (1.7 pp); record en juegos cerrados (1.4 pp); Pitagoras (record arriba de su diferencial) (0.5 pp); racha de derrotas cortada (0.4 pp); partido anterior fisico (castigos) (0.3 pp).
 - Ángulos. A favor de Toronto Maple Leafs: supera al modelo en sus ultimos 10 (1.2 pp); gira del visitante (2+ seguidos de visita) (0.8 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); racha en dosis (el mas caliente) (0.4 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. Del total: segunda noche (cuenta) (-0.02 goles); carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.04 goles); conversion de tiros en sus juegos (+0.02 goles); volumen de tiros en sus juegos (+0.04 goles).
@@ -612,19 +612,19 @@ _Lectura preliminar: se fija el día del partido._
 ### Carolina Hurricanes @ Detroit Red Wings
 2026-12-31, 13:00 h CDMX · Little Caesars Arena
 
-- Pick 1: **Carolina Hurricanes gana**: 66.8 % de probabilidad, sin momio todavía. Conviene desde 1.50 (-200). Monto: 1,000 MXN solo a 1.50 (-200) o mejor.
+- Pick 1: **Carolina Hurricanes gana**: 66.1 % de probabilidad, sin momio todavía. Conviene desde 1.52 (-192). Monto: 1,000 MXN solo a 1.52 (-192) o mejor.
 
 **Predicciones**
-- Marcador esperado: Carolina Hurricanes 3.6, Detroit Red Wings 2.7 (total 6.3)
-- Ganador: Carolina Hurricanes, 66.8 % (nuestro modelo)
+- Marcador esperado: Carolina Hurricanes 3.6, Detroit Red Wings 2.7 (total 6.2)
+- Ganador: Carolina Hurricanes, 66.1 % (nuestro modelo)
 - Total: Under 6.5, 55.3 % (promedio histórico de la liga)
-- Hándicap: Detroit Red Wings +1.5, 59.6 % (nuestro modelo)
+- Hándicap: Detroit Red Wings +1.5, 60.2 % (nuestro modelo)
 - Goles por equipo: Detroit Red Wings: Under 3.5, 68.2 % (nuestro modelo)
-- Goles por equipo: Carolina Hurricanes: Over 3.5, 51.8 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Carolina Hurricanes 66.8 %, marcador 3.7 a 2.7 (visita, local). Es referencia, no otro pick.
+- Goles por equipo: Carolina Hurricanes: Over 3.5, 51.0 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Carolina Hurricanes 66.1 %, marcador 3.6 a 2.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Brandon Bussi (Carolina Hurricanes, sin confirmar, +0.04 goles evitados por juego) y Daniil Tarasov (Detroit Red Wings, sin confirmar, +0.01 goles evitados por juego).
+- Porteros: Brandon Bussi (Carolina Hurricanes, sin confirmar, +0.04 goles evitados por juego) y Michal Postava (Detroit Red Wings, sin confirmar, +0.20 goles evitados por juego).
 - Carolina Hurricanes: récord 30-9, racha W3, últimos 10: 8-2 (anota 4.7, recibe 2.1). Osciladores: forma +0.05, ataque +0.18, defensa -0.10, diferencia últimos 5 +0.3, estable, RSI10 88.
 - Detroit Red Wings: récord 15-25, racha L1, últimos 10: 5-5 (anota 3.8, recibe 3.0). Osciladores: forma +0.20, ataque +0.48, defensa -0.14, diferencia últimos 5 +2.1, subiendo, RSI10 67.
 - Entre ellos: Detroit Red Wings ganó 11 de 29.
@@ -634,7 +634,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: carga de 7 dias (suma) (-0.17 goles); castigos del anterior (suma/10) (-0.02 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.12 goles).
 
 **Por qué Carolina Hurricanes gana**
-- A favor: nuestro modelo por su cuenta le da 66.8 %; últimos 10: 8 ganados contra 5 del rival; la suma de ángulos va a favor (+2.2 pp).
+- A favor: nuestro modelo por su cuenta le da 66.1 %; últimos 10: 8 ganados contra 5 del rival; la suma de ángulos va a favor (+2.2 pp).
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
