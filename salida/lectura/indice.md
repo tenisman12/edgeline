@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-29 18:21 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-29 18:31 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
@@ -139,8 +139,8 @@ Actualizado 2026-12-29 18:21 CDMX. El análisis completo de cada partido está e
   - Mercados: Jokerit gana 55.0 % · Under 6.5 67.8 % · K-Espoo +1.5 68.5 % · Jokerit: Over 2.5 56.8 % · K-Espoo: Over 2.5 52.3 %
 - LMP 18:00, Naranjeros de Hermosillo @ Jaguares de Nayarit: Under 7.5 52.2 % (fija)
   - Mercados: Naranjeros de Hermosillo gana 55.8 % a 1.48 · Under 7.5 52.2 % a 1.92 · Jaguares de Nayarit +1.5 50.2 % a 1.86 · Jaguares de Nayarit: Over 4.5 52.6 % · Naranjeros de Hermosillo: Over 4.5 65.8 %
-- LMP 19:00, Yaquis de Obregon @ Venados de Mazatlan: Yaquis de Obregon gana 56.9 % + Under 7 52.0 % (preliminar)
-  - Mercados: Yaquis de Obregon gana 56.9 % a 1.53 · Under 7 52.0 % a 1.97 · Venados de Mazatlan +1.5 53.0 % a 1.76 · Venados de Mazatlan: Under 4.5 66.0 % · Yaquis de Obregon: Under 4.5 53.2 %
+- LMP 19:00, Yaquis de Obregon @ Venados de Mazatlan: Yaquis de Obregon gana 56.9 % (fija)
+  - Mercados: Yaquis de Obregon gana 56.9 % a 1.53 · Under 7 51.2 % a 1.97 · Venados de Mazatlan +1.5 53.0 % a 1.76 · Venados de Mazatlan: Under 4.5 66.0 % · Yaquis de Obregon: Under 4.5 53.2 %
 - LMP 19:30, Aguilas de Mexicali @ Charros de Jalisco: Charros de Jalisco gana 53.5 % (preliminar)
   - Mercados: Charros de Jalisco gana 53.5 % a 1.89 · Over 12 51.6 % a 1.94 · Charros de Jalisco +1.5 57.4 % a 1.63 · Charros de Jalisco: Over 4.5 66.1 % · Aguilas de Mexicali: Over 4.5 68.4 %
 - LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Under 10.5 57.5 % + Tomateros de Culiacan gana 56.8 % (preliminar)
@@ -149,8 +149,8 @@ Actualizado 2026-12-29 18:21 CDMX. El análisis completo de cada partido está e
   - Mercados: Yaquis de Obregon gana 57.7 % a 1.49 · Under 7.5 57.6 % a 1.87 · Venados de Mazatlan +1.5 54.9 % a 1.70 · Yaquis de Obregon: Over 4.5 58.3 % · Venados de Mazatlan: Under 4.5 62.4 %
 - LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Under 8.5 62.3 % (preliminar)
   - Mercados: Naranjeros de Hermosillo gana 65.1 % a 1.42 · Under 8.5 62.3 % a 1.85 · Jaguares de Nayarit +1.5 50.4 % a 1.85 · Naranjeros de Hermosillo: Over 4.5 60.7 % · Jaguares de Nayarit: Under 4.5 64.3 %
-- LMP 20:30, Caneros de los Mochis @ Algodoneros de Guasave: Under 10 60.8 % + Algodoneros de Guasave +1.5 59.7 % (preliminar)
-  - Mercados: Algodoneros de Guasave gana 53.4 % a 1.86 · Under 10 60.8 % a 1.85 · Algodoneros de Guasave +1.5 59.7 % a 1.56 · Algodoneros de Guasave: Over 4.5 50.6 % · Caneros de los Mochis: Over 4.5 50.8 %
+- LMP 20:30, Caneros de los Mochis @ Algodoneros de Guasave: Under 10 61.0 % + Algodoneros de Guasave +1.5 59.7 % (preliminar)
+  - Mercados: Algodoneros de Guasave gana 53.4 % a 1.86 · Under 10 61.0 % a 1.85 · Algodoneros de Guasave +1.5 59.7 % a 1.56 · Algodoneros de Guasave: Over 4.5 50.6 % · Caneros de los Mochis: Over 4.5 50.8 %
 - LVBP 17:00, Navegantes del Magallanes @ Tiburones de La Guaira: Tiburones de La Guaira gana 55.5 % (fija)
   - Mercados: Tiburones de La Guaira gana 55.5 % · Navegantes del Magallanes +1.5 62.6 % · Tiburones de La Guaira: Over 5.5 55.6 % · Navegantes del Magallanes: Under 5.5 50.7 %
 - NBA 18:00, Chicago Bulls @ Atlanta Hawks: Under 233.5 50.6 % (fija)
