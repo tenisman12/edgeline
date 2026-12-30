@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en LIDOM: 2 de 2 (100 %).
+Acierto de estas lecturas en LIDOM: 2 de 3 (67 %).
 
 ### Estrellas Orientales @ Leones del Escogido
 2026-12-28, 17:15 h CDMX · Estadio Quisqueya Juan Marichal
@@ -140,24 +140,24 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - Pick 1: **Aguilas Cibaenas gana**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
 
 **Predicciones**
-- Marcador esperado: Leones del Escogido 4.8, Aguilas Cibaenas 5.2 (total 10.0)
+- Marcador esperado: Leones del Escogido 4.8, Aguilas Cibaenas 5.1 (total 9.8)
 - Ganador: Aguilas Cibaenas, 54.7 % (promedio histórico de la liga)
 - Hándicap: Leones del Escogido +1.5, 64.4 % (promedio histórico de la liga)
-- Carreras por equipo: Aguilas Cibaenas: Over 4.5, 54.4 % (promedio histórico de la liga)
+- Carreras por equipo: Aguilas Cibaenas: Over 4.5, 54.1 % (promedio histórico de la liga)
 - Carreras por equipo: Leones del Escogido: Over 4.5, 52.4 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Aguilas Cibaenas 53.8 %, marcador 4.7 a 5.2 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Aguilas Cibaenas 54.0 %, marcador 4.6 a 5.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Leones del Escogido) y sin anunciar (Aguilas Cibaenas).
-- Leones del Escogido: récord 29-23, racha W2, últimos 10: 6-4 (anota 6.0, recibe 7.0). Osciladores: forma +0.03, ataque +0.23, defensa +0.57, diferencia últimos 5 -0.7, estable, RSI10 39.
-- Aguilas Cibaenas: récord 25-27, racha W1, últimos 10: 5-5 (anota 5.2, recibe 4.6). Osciladores: forma +0.00, ataque +0.07, defensa -0.08, diferencia últimos 5 -0.3, estable, RSI10 58.
-- Entre ellos: Aguilas Cibaenas ganó 30 de 62.
-- Ángulos. A favor de Aguilas Cibaenas: revancha (perdio el ultimo cruce) (0.9 pp); primer juego de serie (0.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp); supera al modelo en sus ultimos 10 (0.2 pp); racha en dosis (el mas caliente) (0.1 pp); record en juegos cerrados (0.1 pp).
-- Ángulos. A favor de Leones del Escogido: Pitagoras (record arriba de su diferencial) (0.4 pp); ventaja de ponches (pitcheo - bateo) (0.0 pp).
-- Ángulos. Del total: los dos vienen de dia libre (-0.06 carreras); BABIP en sus juegos (-0.03 carreras).
+- Leones del Escogido: récord 29-24, racha L1, últimos 10: 6-4 (anota 5.9, recibe 6.1). Osciladores: forma +0.03, ataque +0.20, defensa +0.33, diferencia últimos 5 +0.5, estable, RSI10 47.
+- Aguilas Cibaenas: récord 26-27, racha W2, últimos 10: 5-5 (anota 4.9, recibe 4.4). Osciladores: forma -0.02, ataque -0.01, defensa -0.10, diferencia últimos 5 -1.4, estable, RSI10 57.
+- Entre ellos: Aguilas Cibaenas ganó 31 de 63.
+- Ángulos. A favor de Aguilas Cibaenas: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); primer juego de serie (0.5 pp); perdio cerrado su ultimo juego (0.3 pp); supera al modelo en sus ultimos 10 (0.1 pp); ventaja de ponches (pitcheo - bateo) (0.1 pp).
+- Ángulos. A favor de Leones del Escogido: revancha (perdio el ultimo cruce) (0.9 pp); perdio su ultimo juego (0.5 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); racha en dosis (el mas caliente) (0.4 pp).
+- Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); BABIP en sus juegos (-0.03 carreras).
 
 **Por qué Aguilas Cibaenas gana**
-- A favor: nuestro modelo por su cuenta le da 53.8 %; la suma de ángulos va a favor (+1.7 pp).
+- A favor: nuestro modelo por su cuenta le da 54.0 %.
 - En contra: últimos 10: 5 ganados contra 6 del rival; es casi un volado: 54.7 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -172,10 +172,10 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - Pick 1: **Tigres del Licey gana**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
 
 **Predicciones**
-- Marcador esperado: Estrellas Orientales 4.8, Tigres del Licey 5.1 (total 9.9)
+- Marcador esperado: Estrellas Orientales 4.8, Tigres del Licey 5.2 (total 10.0)
 - Ganador: Tigres del Licey, 54.7 % (promedio histórico de la liga)
 - Hándicap: Estrellas Orientales +1.5, 64.4 % (promedio histórico de la liga)
-- Carreras por equipo: Tigres del Licey: Over 4.5, 52.2 % (promedio histórico de la liga)
+- Carreras por equipo: Tigres del Licey: Over 4.5, 52.3 % (promedio histórico de la liga)
 - Carreras por equipo: Estrellas Orientales: Over 4.5, 52.5 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Tigres del Licey 52.6 %, marcador 5.0 a 5.0 (visita, local). Es referencia, no otro pick.
 

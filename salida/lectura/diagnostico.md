@@ -1,35 +1,32 @@
 # Diagnóstico de la corrida
 
-2026-12-29 19:39 CDMX. Se hace antes de escribir la lectura.
+2026-12-29 20:54 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
-- AHL: 9 partidos, último resultado 2026-12-28. Al día.
+- AHL: 8 partidos, último resultado 2026-12-29. Al día.
 - DEL: 1 partidos, último resultado 2026-12-29. Al día.
-- LIDOM: 4 partidos, último resultado 2026-12-28. Al día.
+- LIDOM: 3 partidos, último resultado 2026-12-29. Al día.
 - LIIGA: 5 partidos, último resultado 2026-12-29. Al día.
-- LMP: 12 partidos, último resultado 2026-12-28. Al día, con 4 partidos por revisar.
-- LVBP: 2 partidos, último resultado 2026-12-27. Al día.
+- LMP: 11 partidos, último resultado 2026-12-29. Al día, con 2 partidos por revisar.
 - NBA: 9 partidos, último resultado 2026-12-28. Al día.
-- NCAAFB: 4 partidos, último resultado 2026-12-29. Al día.
-- NCAAMB: 6 partidos, último resultado 2026-12-29. Al día.
-- NHL: 9 partidos, último resultado 2026-12-28. Al día.
+- NCAAFB: 3 partidos, último resultado 2026-12-29. Al día.
+- NCAAMB: 5 partidos, último resultado 2026-12-29. Al día.
+- NHL: 6 partidos, último resultado 2026-12-29. Al día.
 - PREMIER: 7 partidos, último resultado 2026-12-29. Al día.
 - SHL: 6 partidos, último resultado 2026-12-28. Al día.
 
 **Partidos con algo por revisar**
-- LMP, Naranjeros de Hermosillo @ Jaguares de Nayarit: doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas
 - LMP, Yaquis de Obregon @ Venados de Mazatlan: doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas
 - LMP, Venados de Mazatlan @ Yaquis de Obregon: doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas
-- LMP, Jaguares de Nayarit @ Naranjeros de Hermosillo: doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas
 
 **Mercados donde no se le cree al modelo** (la probabilidad sale de la línea de la casa)
 - Total de NBA: el modelo promete 59 % y acierta 46 % en 482 casos
-- Total de NCAAFB: el modelo promete 59 % y acierta 49 % en 597 casos
+- Total de NCAAFB: el modelo promete 59 % y acierta 49 % en 598 casos
 
 **El modelo en los últimos 30 días** (lo que promete contra lo que acierta)
 - ABL Ganador: promete 59 %, acierta 63 % (30 casos)
-- AHL Ganador: promete 56 %, acierta 52 % (157 casos)
-- AHL Total: promete 57 %, acierta 58 % (157 casos)
+- AHL Ganador: promete 56 %, acierta 52 % (158 casos)
+- AHL Total: promete 57 %, acierta 58 % (158 casos)
 - ATP Ganador: promete 58 %, acierta 50 % (4 casos)
 - ATP Total: promete 57 %, acierta 50 % (4 casos)
 - BUNDESLIGA Ganador: promete 53 %, acierta 47 % (30 casos)
@@ -40,7 +37,7 @@
 - DEL Total: promete 60 %, acierta 66 % (74 casos)
 - LALIGA Ganador: promete 53 %, acierta 57 % (37 casos)
 - LALIGA Total: promete 56 %, acierta 65 % (37 casos)
-- LIDOM Ganador: promete 54 %, acierta 58 % (55 casos)
+- LIDOM Ganador: promete 54 %, acierta 57 % (56 casos)
 - LIGAMX Ganador: promete 47 %, acierta 62 % (8 casos)
 - LIGAMX Total: promete 56 %, acierta 62 % (8 casos)
 - LIGUE1 Ganador: promete 50 %, acierta 48 % (21 casos)
@@ -49,19 +46,19 @@
 - LIIGA Total: promete 62 %, acierta 63 % (84 casos)
 - LMP Ganador: promete 58 %, acierta 55 % (125 casos)
 - LMP Total: promete 56 %, acierta 43 % (95 casos)
-- LVBP Ganador: promete 57 %, acierta 64 % (78 casos)
+- LVBP Ganador: promete 57 %, acierta 65 % (79 casos)
 - MLS Ganador: promete 49 %, acierta 90 % (10 casos)
 - MLS Total: promete 60 %, acierta 30 % (10 casos)
 - NBA Ganador: promete 68 %, acierta 62 % (196 casos)
 - NBA Total: promete 56 %, acierta 44 % (196 casos)
-- NCAAFB Ganador: promete 65 %, acierta 74 % (39 casos)
-- NCAAFB Total: promete 60 %, acierta 64 % (39 casos)
-- NCAAMB Ganador: promete 85 %, acierta 84 % (169 casos)
-- NCAAMB Total: promete 59 %, acierta 54 % (157 casos)
+- NCAAFB Ganador: promete 65 %, acierta 75 % (40 casos)
+- NCAAFB Total: promete 60 %, acierta 65 % (40 casos)
+- NCAAMB Ganador: promete 85 %, acierta 84 % (171 casos)
+- NCAAMB Total: promete 59 %, acierta 54 % (159 casos)
 - NFL Ganador: promete 65 %, acierta 64 % (72 casos)
 - NFL Total: promete 59 %, acierta 50 % (72 casos)
-- NHL Ganador: promete 57 %, acierta 63 % (198 casos)
-- NHL Total: promete 57 %, acierta 54 % (198 casos)
+- NHL Ganador: promete 57 %, acierta 63 % (201 casos)
+- NHL Total: promete 57 %, acierta 53 % (201 casos)
 - PREMIER Ganador: promete 48 %, acierta 46 % (59 casos)
 - PREMIER Total: promete 57 %, acierta 52 % (59 casos)
 - SERIEA Ganador: promete 50 %, acierta 42 % (36 casos)

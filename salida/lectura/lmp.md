@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en LMP: 4 de 7 (57 %).
+Acierto de estas lecturas en LMP: 4 de 8 (50 %).
 
 ### Aguilas de Mexicali @ Charros de Jalisco
 2026-12-28, 19:30 h CDMX · Estadio Panamericano de los Charros
@@ -410,9 +410,9 @@ _Lectura fija desde 2026-12-29 19:39: ya no cambia._
 - Marcador esperado: Aguilas de Mexicali 6.5, Charros de Jalisco 6.7 (total 13.2)
 - Ganador: Charros de Jalisco, 52.4 % (nuestro modelo)
 - Hándicap: Aguilas de Mexicali +1.5, 65.0 % (promedio histórico de la liga)
-- Carreras por equipo: Charros de Jalisco: Over 4.5, 66.1 % (nuestro modelo recalibrado)
-- Carreras por equipo: Aguilas de Mexicali: Over 4.5, 68.4 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Charros de Jalisco 52.4 %, marcador 7.5 a 6.1 (visita, local). Es referencia, no otro pick.
+- Carreras por equipo: Charros de Jalisco: Over 4.5, 66.0 % (nuestro modelo recalibrado)
+- Carreras por equipo: Aguilas de Mexicali: Over 4.5, 68.3 % (promedio histórico de la liga)
+- Nuestro modelo sin mirar a la casa: Charros de Jalisco 52.4 %, marcador 6.8 a 6.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Aguilas de Mexicali) y sin anunciar (Charros de Jalisco).
@@ -439,10 +439,10 @@ _Lectura preliminar: se fija el día del partido._
 **Predicciones**
 - Marcador esperado: Mayos de Navojoa 4.3, Tomateros de Culiacan 5.6 (total 9.9)
 - Ganador: Tomateros de Culiacan, 68.1 % (nuestro modelo)
-- Hándicap: Tomateros de Culiacan -1.5, 53.6 % (promedio histórico de la liga)
-- Carreras por equipo: Tomateros de Culiacan: Over 4.5, 60.8 % (nuestro modelo recalibrado)
+- Hándicap: Tomateros de Culiacan -1.5, 53.5 % (promedio histórico de la liga)
+- Carreras por equipo: Tomateros de Culiacan: Over 4.5, 60.7 % (nuestro modelo recalibrado)
 - Carreras por equipo: Mayos de Navojoa: Under 4.5, 57.9 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Tomateros de Culiacan 68.1 %, marcador 3.8 a 5.4 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Tomateros de Culiacan 68.1 %, marcador 4.0 a 5.9 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Mayos de Navojoa) y sin anunciar (Tomateros de Culiacan).
@@ -469,10 +469,10 @@ _Lectura preliminar: se fija el día del partido._
 **Predicciones**
 - Marcador esperado: Venados de Mazatlan 3.8, Yaquis de Obregon 5.0 (total 8.8)
 - Ganador: Yaquis de Obregon, 67.8 % (nuestro modelo)
-- Hándicap: Yaquis de Obregon -1.5, 50.9 % (promedio histórico de la liga)
-- Carreras por equipo: Yaquis de Obregon: Over 4.5, 58.3 % (nuestro modelo recalibrado)
+- Hándicap: Yaquis de Obregon -1.5, 51.0 % (promedio histórico de la liga)
+- Carreras por equipo: Yaquis de Obregon: Over 4.5, 58.2 % (nuestro modelo recalibrado)
 - Carreras por equipo: Venados de Mazatlan: Under 4.5, 62.4 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Yaquis de Obregon 67.8 %, marcador 3.4 a 5.1 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Yaquis de Obregon 67.8 %, marcador 3.6 a 5.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Venados de Mazatlan) y sin anunciar (Yaquis de Obregon).
@@ -494,28 +494,28 @@ _Lectura preliminar: se fija el día del partido._
 ### Jaguares de Nayarit @ Naranjeros de Hermosillo
 2026-12-30, 20:30 h CDMX · Estadio Fernando Valenzuela
 
-- Pick 1: **Naranjeros de Hermosillo gana**: 68.4 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor.
+- Pick 1: **Naranjeros de Hermosillo gana**: 65.1 % de probabilidad, sin momio todavía. Conviene desde 1.54 (-185). Monto: 1,000 MXN solo a 1.54 (-185) o mejor.
 
 **Predicciones**
-- Marcador esperado: Jaguares de Nayarit 4.1, Naranjeros de Hermosillo 5.4 (total 9.4)
-- Ganador: Naranjeros de Hermosillo, 68.4 % (nuestro modelo)
-- Hándicap: Naranjeros de Hermosillo -1.5, 53.0 % (promedio histórico de la liga)
-- Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.7 % (nuestro modelo recalibrado)
-- Carreras por equipo: Jaguares de Nayarit: Under 4.5, 64.3 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 68.4 %, marcador 3.2 a 5.4 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Jaguares de Nayarit 4.2, Naranjeros de Hermosillo 5.3 (total 9.5)
+- Ganador: Naranjeros de Hermosillo, 65.1 % (nuestro modelo)
+- Hándicap: Naranjeros de Hermosillo -1.5, 53.6 % (promedio histórico de la liga)
+- Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 61.0 % (nuestro modelo recalibrado)
+- Carreras por equipo: Jaguares de Nayarit: Under 4.5, 63.9 % (promedio histórico de la liga)
+- Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 65.1 %, marcador 3.8 a 5.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Jaguares de Nayarit) y sin anunciar (Naranjeros de Hermosillo).
-- Jaguares de Nayarit: récord 22-42, racha L5, últimos 10: 2-8 (anota 2.4, recibe 6.9). Osciladores: forma -0.15, ataque -0.49, defensa +0.05, diferencia últimos 5 -6.3, estable, RSI10 9.
-- Naranjeros de Hermosillo: récord 37-28, racha W2, últimos 10: 7-3 (anota 5.1, recibe 2.2). Osciladores: forma +0.17, ataque -0.05, defensa -0.51, diferencia últimos 5 +3.5, estable, RSI10 82.
-- Entre ellos: Naranjeros de Hermosillo ganó 9 de 12.
-- Ángulos. A favor de Jaguares de Nayarit: REBOTE: underdog que viene de 3+ derrotas (1.4 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.2 pp); RESACA: contra el equipo que viene de ganar por 7+ (1.0 pp); revancha (perdio el ultimo cruce) (0.9 pp); racha en dosis (el mas caliente) (0.8 pp); fin de temporada: debil vs en contienda (0.7 pp); tras perder por 7 o mas (0.6 pp); supera al modelo en sus ultimos 10 (0.5 pp); perdio su ultimo juego (0.5 pp); racha de 5+ derrotas (0.4 pp); Pitagoras (record arriba de su diferencial) (0.3 pp); tras ganar por mucho (0.3 pp); record en juegos cerrados (0.1 pp).
-- Ángulos. A favor de Naranjeros de Hermosillo: primer juego de serie (0.5 pp); FAV CORTO: favorito de -143 o mas corto (0.3 pp); bullpen cargado (entradas de relevo en 3 dias) (0.2 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp); gira del visitante (2+ seguidos de visita) (0.0 pp).
-- Ángulos. Del total: los dos vienen de dia libre (-0.06 carreras); tras paliza (cuenta) (+0.12 carreras); BABIP en sus juegos (-0.01 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+1.11 carreras).
+- Jaguares de Nayarit: récord 22-43, racha L6, últimos 10: 2-8 (anota 2.5, recibe 7.1). Osciladores: forma -0.15, ataque -0.47, defensa +0.07, diferencia últimos 5 -5.5, estable, RSI10 9.
+- Naranjeros de Hermosillo: récord 38-28, racha W3, últimos 10: 7-3 (anota 5.7, recibe 2.7). Osciladores: forma +0.17, ataque +0.09, defensa -0.40, diferencia últimos 5 +3.0, estable, RSI10 83.
+- Entre ellos: Naranjeros de Hermosillo ganó 10 de 13.
+- Ángulos. A favor de Jaguares de Nayarit: frio contra caliente (hacia el frio) (3.1 pp); REBOTE: underdog que viene de 3+ derrotas (1.4 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.2 pp); revancha (perdio el ultimo cruce) (0.9 pp); racha en dosis (el mas caliente) (0.8 pp); fin de temporada: debil vs en contienda (0.7 pp); supera al modelo en sus ultimos 10 (0.5 pp); FAV INFLADO: favorito que viene de 3+ victorias (0.5 pp); perdio su ultimo juego (0.5 pp); racha de 5+ derrotas (0.4 pp); Pitagoras (record arriba de su diferencial) (0.3 pp); record en juegos cerrados (0.1 pp).
+- Ángulos. A favor de Naranjeros de Hermosillo: primer juego de serie (0.5 pp); FAV CORTO: favorito de -143 o mas corto (0.3 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp); bullpen cargado (entradas de relevo en 3 dias) (0.2 pp).
+- Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); BABIP en sus juegos (-0.01 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+1.11 carreras).
 
 **Por qué Naranjeros de Hermosillo gana**
-- A favor: nuestro modelo por su cuenta le da 68.4 %; últimos 10: 7 ganados contra 2 del rival.
-- En contra: la suma de ángulos va en contra (-7.5 pp).
+- A favor: nuestro modelo por su cuenta le da 65.1 %; últimos 10: 7 ganados contra 2 del rival.
+- En contra: la suma de ángulos va en contra (-9.1 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -530,9 +530,9 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Caneros de los Mochis 4.4, Algodoneros de Guasave 4.6 (total 9.0)
 - Ganador: Algodoneros de Guasave, 52.1 % (nuestro modelo)
 - Hándicap: Caneros de los Mochis +1.5, 67.9 % (promedio histórico de la liga)
-- Carreras por equipo: Algodoneros de Guasave: Over 4.5, 50.6 % (nuestro modelo recalibrado)
+- Carreras por equipo: Algodoneros de Guasave: Over 4.5, 50.5 % (nuestro modelo recalibrado)
 - Carreras por equipo: Caneros de los Mochis: Over 4.5, 50.8 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Algodoneros de Guasave 52.1 %, marcador 4.7 a 4.3 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Algodoneros de Guasave 52.1 %, marcador 4.6 a 4.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Caneros de los Mochis) y sin anunciar (Algodoneros de Guasave).

@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en AHL: 2 de 3 (67 %).
+Acierto de estas lecturas en AHL: 3 de 4 (75 %).
 
 ### Charlotte Checkers @ Cleveland Monsters
 2026-12-28, 17:30 h CDMX · Rocket Arena
@@ -306,16 +306,16 @@ _Lectura fija desde 2026-12-29 19:20: ya no cambia._
 ### Providence Bruins @ Wilkes-Barre/Scranton Penguins
 2026-12-30, 17:35 h CDMX · Mohegan Arena at Casey Plaza
 
-- Pick 1: **Wilkes-Barre/Scranton Penguins gana**: 50.4 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1: **Wilkes-Barre/Scranton Penguins gana**: 50.3 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: Providence Bruins 3.0, Wilkes-Barre/Scranton Penguins 3.0 (total 6.1)
-- Ganador: Wilkes-Barre/Scranton Penguins, 50.4 % (nuestro modelo)
+- Ganador: Wilkes-Barre/Scranton Penguins, 50.3 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: Providence Bruins +1.5, 70.3 % (promedio histórico de la liga)
 - Goles por equipo: Wilkes-Barre/Scranton Penguins: Under 3.5, 63.3 % (nuestro modelo recalibrado)
 - Goles por equipo: Providence Bruins: Under 3.5, 64.0 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Wilkes-Barre/Scranton Penguins 50.4 %, marcador 2.9 a 3.1 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Wilkes-Barre/Scranton Penguins 50.3 %, marcador 2.9 a 3.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Providence Bruins: récord 16-15, racha L4, últimos 10: 3-7 (anota 2.4, recibe 3.1). Osciladores: forma -0.33, ataque -0.30, defensa +0.14, diferencia últimos 5 -2.4, bajando, RSI10 35.
@@ -326,8 +326,8 @@ _Lectura fija desde 2026-12-29 19:20: ya no cambia._
 - Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
 
 **Por qué Wilkes-Barre/Scranton Penguins gana**
-- A favor: nuestro modelo por su cuenta le da 50.4 %; últimos 10: 7 ganados contra 3 del rival.
-- En contra: la suma de ángulos va en contra (-9.8 pp); es casi un volado: 50.4 %.
+- A favor: nuestro modelo por su cuenta le da 50.3 %; últimos 10: 7 ganados contra 3 del rival.
+- En contra: la suma de ángulos va en contra (-9.8 pp); es casi un volado: 50.3 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -336,16 +336,16 @@ _Lectura preliminar: se fija el día del partido._
 ### Henderson Silver Knights @ Calgary Wranglers
 2026-12-30, 18:00 h CDMX · Scotiabank Saddledome
 
-- Pick 1: **Henderson Silver Knights gana**: 53.2 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 1: **Henderson Silver Knights gana**: 53.3 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 
 **Predicciones**
 - Marcador esperado: Henderson Silver Knights 3.1, Calgary Wranglers 2.9 (total 5.9)
-- Ganador: Henderson Silver Knights, 53.2 % (nuestro modelo)
+- Ganador: Henderson Silver Knights, 53.3 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: Calgary Wranglers +1.5, 72.7 % (nuestro modelo)
 - Goles por equipo: Calgary Wranglers: Under 3.5, 65.7 % (nuestro modelo recalibrado)
 - Goles por equipo: Henderson Silver Knights: Under 3.5, 63.8 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Henderson Silver Knights 53.2 %, marcador 2.9 a 2.9 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Henderson Silver Knights 53.3 %, marcador 2.9 a 2.9 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Henderson Silver Knights: récord 19-11, racha L2, últimos 10: 6-4 (anota 2.9, recibe 2.3). Osciladores: forma -0.10, ataque -0.18, defensa -0.06, diferencia últimos 5 -1.6, estable, RSI10 65.
@@ -355,8 +355,8 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); tras paliza (cuenta) (-0.02 goles).
 
 **Por qué Henderson Silver Knights gana**
-- A favor: nuestro modelo por su cuenta le da 53.2 %; la suma de ángulos va a favor (+7.0 pp).
-- En contra: últimos 10: 6 ganados contra 8 del rival; es casi un volado: 53.2 %.
+- A favor: nuestro modelo por su cuenta le da 53.3 %; la suma de ángulos va a favor (+7.0 pp).
+- En contra: últimos 10: 6 ganados contra 8 del rival; es casi un volado: 53.3 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -395,16 +395,16 @@ _Lectura preliminar: se fija el día del partido._
 ### Rochester Americans @ Hershey Bears
 2026-12-30, 18:00 h CDMX · Giant Center
 
-- Pick 1: **Rochester Americans gana**: 51.4 % de probabilidad, sin momio todavía. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
+- Pick 1: **Rochester Americans gana**: 51.5 % de probabilidad, sin momio todavía. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
 
 **Predicciones**
 - Marcador esperado: Rochester Americans 3.1, Hershey Bears 3.1 (total 6.2)
-- Ganador: Rochester Americans, 51.4 % (nuestro modelo)
+- Ganador: Rochester Americans, 51.5 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: Hershey Bears +1.5, 73.7 % (nuestro modelo)
 - Goles por equipo: Hershey Bears: Under 3.5, 62.5 % (nuestro modelo recalibrado)
 - Goles por equipo: Rochester Americans: Under 3.5, 59.1 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Rochester Americans 51.4 %, marcador 3.1 a 3.2 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Rochester Americans 51.5 %, marcador 3.1 a 3.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Rochester Americans: récord 21-10, racha W5, últimos 10: 8-2 (anota 4.1, recibe 2.6). Osciladores: forma +0.30, ataque +0.34, defensa -0.17, diferencia últimos 5 +2.0, subiendo, RSI10 90.
@@ -414,8 +414,8 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
 
 **Por qué Rochester Americans gana**
-- A favor: nuestro modelo por su cuenta le da 51.4 %; últimos 10: 8 ganados contra 6 del rival.
-- En contra: la suma de ángulos va en contra (-2.2 pp); es casi un volado: 51.4 %.
+- A favor: nuestro modelo por su cuenta le da 51.5 %; últimos 10: 8 ganados contra 6 del rival.
+- En contra: la suma de ángulos va en contra (-2.2 pp); es casi un volado: 51.5 %.
 
 _Lectura preliminar: se fija el día del partido._
 

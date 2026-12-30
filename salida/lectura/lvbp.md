@@ -2,6 +2,8 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
+Acierto de estas lecturas en LVBP: 1 de 1 (100 %).
+
 ### Navegantes del Magallanes @ Tiburones de La Guaira
 2026-12-29, 17:00 h CDMX · Estadio Universitario
 
