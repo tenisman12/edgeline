@@ -271,20 +271,20 @@ _Lectura fija desde 2026-12-29 18:39: ya no cambia._
 ### Mayos de Navojoa @ Tomateros de Culiacan
 2026-12-29, 20:05 h CDMX · Estadio Juan Ley Fong
 
-- Pick 1: **Under 10.5**: 57.5 % de probabilidad, momio 1.81 (-123), EV +4.3 %. Conviene desde 1.74 (-135). Monto: 1,000 MXN.
+- Pick 1: **Under 10.5**: 58.7 % de probabilidad, momio 1.81 (-123), EV +6.4 %. Conviene desde 1.71 (-141). Monto: 1,000 MXN.
 - Pick 2: **Tomateros de Culiacan gana**: 56.8 % de probabilidad, momio 1.51 (-197) en pinnacle, EV -14.3 %. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
 
 **Predicciones**
-- Marcador esperado: Mayos de Navojoa 4.8, Tomateros de Culiacan 5.3 (total 10.1)
+- Marcador esperado: Mayos de Navojoa 4.7, Tomateros de Culiacan 5.2 (total 9.9)
 - Ganador: Tomateros de Culiacan, 56.8 % (línea de la casa sin comisión más los ángulos medidos)
-- Total: Under 10.5, 57.5 % (modelo bayesiano de LMP)
+- Total: Under 10.5, 58.7 % (modelo bayesiano de LMP)
 - Hándicap: Mayos de Navojoa +1.5, 52.6 % (línea de la casa sin comisión)
 - Carreras por equipo: Tomateros de Culiacan: Over 4.5, 60.8 % (nuestro modelo recalibrado)
 - Carreras por equipo: Mayos de Navojoa: Under 4.5, 57.9 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Tomateros de Culiacan 68.1 %, marcador 4.1 a 6.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Abridores: sin anunciar (Mayos de Navojoa) y sin anunciar (Tomateros de Culiacan).
+- Abridores: Collin Wiles (Mayos de Navojoa) y Manny Barreda (Tomateros de Culiacan).
 - Mayos de Navojoa: récord 25-41, racha W1, últimos 10: 6-4 (anota 4.5, recibe 6.0). Osciladores: forma +0.27, ataque -0.03, defensa +0.05, diferencia últimos 5 -0.4, subiendo, RSI10 33.
 - Tomateros de Culiacan: récord 37-28, racha L1, últimos 10: 5-5 (anota 3.9, recibe 3.9). Osciladores: forma -0.05, ataque -0.37, defensa -0.20, diferencia últimos 5 -0.5, estable, RSI10 50.
 - Entre ellos: Tomateros de Culiacan ganó 60 de 112.
@@ -300,7 +300,7 @@ _Lectura fija desde 2026-12-29 18:39: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 68.1 %; la suma de ángulos va a favor (+2.0 pp).
 - En contra: últimos 10: 5 ganados contra 6 del rival; al momio de hoy (1.51) el valor esperado es -14.3 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 19:03: ya no cambia._
 
 ---
 
