@@ -169,7 +169,7 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 ### Florida Gators @ Nebraska Cornhuskers
 2026-12-31, 11:00 h CDMX · Raymond James Stadium
 
-- Pick 1: **Florida Gators gana**: 55.4 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -3.6 %. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor.
+- Pick 1: **Florida Gators gana**: 55.4 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -3.6 %. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor.
 
 **Predicciones**
 - Marcador esperado: Florida Gators 25.0, Nebraska Cornhuskers 22.5 (total 47.5)
@@ -198,13 +198,13 @@ _Lectura preliminar: se fija el día del partido._
 ### SMU Mustangs @ UCLA Bruins
 2026-12-31, 13:00 h CDMX · Sun Bowl
 
-- Pick 1: **Over 48.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Over 48.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
-- Marcador esperado: SMU Mustangs 20.5, UCLA Bruins 28.0 (total 48.5)
+- Marcador esperado: SMU Mustangs 20.0, UCLA Bruins 28.5 (total 48.5)
 - Ganador: UCLA Bruins, 72.7 % (línea de la casa sin comisión)
 - Total: Over 48.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: UCLA Bruins -7.5, 51.1 % (línea de la casa sin comisión)
+- Hándicap: SMU Mustangs +8.5, 51.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: UCLA Bruins 56.0 %, marcador 24.3 a 27.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -227,7 +227,7 @@ _Lectura preliminar: se fija el día del partido._
 ### USC Trojans @ Ole Miss Rebels
 2026-12-31, 14:45 h CDMX · Allegiant Stadium
 
-- Pick 1: **Ole Miss Rebels gana**: 61.4 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -3.5 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
+- Pick 1: **Ole Miss Rebels gana**: 61.4 % de probabilidad, momio 1.57 (-175) en Draft Kings, EV -3.5 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
 
 **Predicciones**
 - Marcador esperado: USC Trojans 32.0, Ole Miss Rebels 35.5 (total 67.5)
@@ -255,19 +255,19 @@ _Lectura preliminar: se fija el día del partido._
 ### Baylor Bears @ Missouri Tigers
 2026-12-31, 18:30 h CDMX · Reliant Stadium
 
-- Pick 1: **Missouri Tigers gana**: 56.6 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -3.5 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
+- Pick 1: **Missouri Tigers gana**: 56.6 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -3.5 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
 
 **Predicciones**
-- Marcador esperado: Baylor Bears 20.0, Missouri Tigers 22.5 (total 42.5)
+- Marcador esperado: Baylor Bears 20.5, Missouri Tigers 23.0 (total 43.5)
 - Ganador: Missouri Tigers, 56.6 % (línea de la casa sin comisión)
-- Total: Over 42.5, 51.1 % (línea de la casa sin comisión)
+- Total: Under 43.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Missouri Tigers -2.5, 51.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Missouri Tigers 55.1 %, marcador 23.2 a 31.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Baylor Bears: récord 6-6, racha L3, últimos 10: 5-5 (anota 27.1, recibe 21.1). Osciladores: forma +0.03, ataque -0.13, defensa -0.26, diferencia últimos 5 -3.1, estable, RSI10 70.
 - Missouri Tigers: récord 7-5, racha L1, últimos 10: 5-5 (anota 26.0, recibe 24.2). Osciladores: forma -0.21, ataque -0.18, defensa +0.26, diferencia últimos 5 -8.3, bajando, RSI10 55.
-- Mercado: Missouri Tigers pasó de 70.5 % a 56.4 % desde la apertura; total de 48.5 a 42.5; 93 % de los boletos al ganador van con Missouri Tigers; 76 % de los boletos del total van al Over.
+- Mercado: Missouri Tigers pasó de 70.5 % a 56.4 % desde la apertura; total de 48.5 a 43.5; 93 % de los boletos al ganador van con Missouri Tigers; 76 % de los boletos del total van al Over.
 - Ángulos. A favor de Baylor Bears: persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp).
 - Ángulos. A favor de Missouri Tigers: segundo juego seguido de visita (2.1 pp); racha en dosis (el mas caliente) (1.4 pp); jueves por la noche (0.6 pp); supera al modelo en sus ultimos 10 (0.4 pp).
 - Ángulos. Del total: jueves por la noche (+1.21 puntos).
