@@ -419,9 +419,10 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - Entre ellos: New York Islanders ganó 17 de 40.
 - Bajas. Washington Capitals: Jordan Kyrou (Day-To-Day), Boone Jenner (Injured Reserve). New York Islanders: Bo Horvat (Injured Reserve), Mitchell Chaffee (Out), Anthony Duclair (Injured Reserve), Kyle Palmieri (Injured Reserve), Alexander Romanov (Injured Reserve).
 - Mercado: New York Islanders pasó de 44.9 % a 43.6 % desde la apertura; total de 6.5 a 5.5; 83 % de los boletos al ganador van con Washington Capitals; 71 % de los boletos del total van al Over.
-- Ángulos. A favor de New York Islanders: un dia de diferencia de descanso (1.7 pp); supera al modelo en sus ultimos 10 (1.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.9 pp); racha en dosis (el mas caliente) (0.4 pp).
-- Ángulos. A favor de Washington Capitals: dominio de tiros o yardas (3.8 pp); Pitagoras (record arriba de su diferencial) (0.5 pp); record en juegos cerrados (0.2 pp); partido anterior fisico (castigos) (0.1 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.02 goles); volumen de tiros en sus juegos (-0.05 goles).
+- Ángulos. A favor de New York Islanders: New York Islanders descansó un día más que Washington Capitals (1.7 pp); Washington Capitals ha rendido más de lo que esperaba el modelo que New York Islanders en sus últimos 10 (1.5 pp); Washington Capitals viene con mejor conversión que New York Islanders (0.9 pp); Washington Capitals llega con mejor racha que New York Islanders: 3 victorias contra 1 victoria (0.4 pp).
+- Ángulos. A favor de Washington Capitals: Washington Capitals domina más que New York Islanders en tiros o yardas (3.8 pp); Washington Capitals trae más victorias de las que dice su diferencial que New York Islanders (0.5 pp); Washington Capitals ha ganado más juegos cerrados que New York Islanders (0.2 pp); Washington Capitals trae más castigos que New York Islanders en su último partido (0.1 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); volumen de tiros en sus juegos (-0.05 goles).
+- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
 
 **Por qué Washington Capitals gana**
 - A favor: nuestro modelo por su cuenta le da 59.9 %; últimos 10: 8 ganados contra 5 del rival; la línea se movió 1.2 puntos hacia este lado.
@@ -456,12 +457,13 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Entre ellos: Florida Panthers ganó 18 de 28.
 - Bajas. Buffalo Sabres: Josh Norris (Out), Mattias Samuelsson (Injured Reserve), Jason Zucker (Injured Reserve), Noah Ostlund (Injured Reserve), Matt Grzelcyk (Injured Reserve). Florida Panthers: Jonah Gadjovich (Injured Reserve).
 - Mercado: Florida Panthers pasó de 59.3 % a 60.4 % desde la apertura; total quieto en 6.5; 91 % de los boletos al ganador van con Florida Panthers; 80 % de los boletos del total van al Over.
-- Ángulos. A favor de Buffalo Sabres: tras perder por 4 o mas (1.0 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.1 pp); revancha (perdio el ultimo cruce) (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
-- Ángulos. A favor de Florida Panthers: dominio de tiros o yardas (1.1 pp); supera al modelo en sus ultimos 10 (0.5 pp); racha de victorias cortada (0.5 pp); tras prorroga o shootout (0.3 pp); partido anterior fisico (castigos) (0.2 pp); record en juegos cerrados (0.2 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (-0.07 goles); volumen de tiros en sus juegos (+0.03 goles).
+- Ángulos. A favor de Buffalo Sabres: Buffalo Sabres perdió su último juego por 4 o más (1.0 pp); Buffalo Sabres perdió su último juego y Florida Panthers no (0.8 pp); Florida Panthers llega con mejor racha que Buffalo Sabres: 2 victorias contra 1 derrota (0.6 pp); Florida Panthers viene con mejor conversión que Buffalo Sabres (0.1 pp); Buffalo Sabres perdió el último cruce contra Florida Panthers (0.1 pp); Buffalo Sabres trae más victorias de las que dice su diferencial que Florida Panthers (0.0 pp).
+- Ángulos. A favor de Florida Panthers: Florida Panthers domina más que Buffalo Sabres en tiros o yardas (1.1 pp); Buffalo Sabres ha rendido más de lo que esperaba el modelo que Florida Panthers en sus últimos 10 (0.5 pp); a Buffalo Sabres le acaban de cortar una racha de victorias (0.5 pp); Florida Panthers viene de tiempo extra o shootout (0.3 pp); Florida Panthers trae más castigos que Buffalo Sabres en su último partido (0.2 pp); Florida Panthers ha ganado más juegos cerrados que Buffalo Sabres (0.2 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); conversion de tiros en sus juegos (-0.07 goles); volumen de tiros en sus juegos (+0.03 goles).
+- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
 
 **Por qué Florida Panthers gana**
-- A favor: nuestro modelo por su cuenta le da 61.7 %; la línea se movió 1.0 puntos hacia este lado.
+- A favor: nuestro modelo por su cuenta le da 61.7 %; la línea se movió 1.0 puntos hacia este lado; la suma de ángulos va a favor (+1.0 pp).
 - En contra: últimos 10: 6 ganados contra 7 del rival; al momio de hoy (1.59) el valor esperado es -4.1 %.
 
 _Lectura fija desde 2026-12-30 10:16: ya no cambia._
@@ -490,12 +492,13 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Entre ellos: Boston Bruins ganó 6 de 14.
 - Bajas. Edmonton Oilers: Shakir Mukhamadullin (Injured Reserve), Trent Frederic (Injured Reserve), Frederik Andersen (Injured Reserve), Zach Hyman (Injured Reserve), Filip Hallander (Injured Reserve). Boston Bruins: Will Borgen (Injured Reserve), Hampus Lindholm (Injured Reserve), Nikita Zadorov (Injured Reserve), Elias Lindholm (Injured Reserve).
 - Mercado: Boston Bruins pasó de 45.7 % a 44.9 % desde la apertura; total quieto en 6.5; 87 % de los boletos al ganador van con Edmonton Oilers; 78 % de los boletos del total van al Over.
-- Ángulos. A favor de Boston Bruins: supera al modelo en sus ultimos 10 (2.0 pp); tercer juego en 4 noches (1.9 pp); un dia de diferencia de descanso (1.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.7 pp); partido anterior fisico (castigos) (0.3 pp).
-- Ángulos. A favor de Edmonton Oilers: dominio de tiros o yardas (4.2 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); gira del visitante (2+ seguidos de visita) (0.6 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); record en juegos cerrados (0.3 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.05 goles); volumen de tiros en sus juegos (-0.16 goles).
+- Ángulos. A favor de Boston Bruins: Edmonton Oilers ha rendido más de lo que esperaba el modelo que Boston Bruins en sus últimos 10 (2.0 pp); tercer juego de Edmonton Oilers en 4 noches (1.9 pp); Boston Bruins descansó un día más que Edmonton Oilers (1.7 pp); Edmonton Oilers viene con mejor conversión que Boston Bruins (0.7 pp); Boston Bruins trae más castigos que Edmonton Oilers en su último partido (0.3 pp).
+- Ángulos. A favor de Edmonton Oilers: Edmonton Oilers domina más que Boston Bruins en tiros o yardas (4.2 pp); Edmonton Oilers perdió su último juego y Boston Bruins no (0.8 pp); Boston Bruins llega con mejor racha que Edmonton Oilers: 2 victorias contra 1 derrota (0.6 pp); Edmonton Oilers juega su partido 3 seguido de visita (0.6 pp); Edmonton Oilers trae más victorias de las que dice su diferencial que Boston Bruins (0.4 pp); Edmonton Oilers ha ganado más juegos cerrados que Boston Bruins (0.3 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); castigos del partido anterior contra lo normal (-0.03 goles); volumen de tiros en sus juegos (-0.16 goles).
+- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
 
 **Por qué Edmonton Oilers gana**
-- A favor: nuestro modelo por su cuenta le da 56.4 %; últimos 10: 8 ganados contra 4 del rival; la línea se movió 0.9 puntos hacia este lado.
+- A favor: nuestro modelo por su cuenta le da 56.4 %; últimos 10: 8 ganados contra 4 del rival; la línea se movió 0.9 puntos hacia este lado; la suma de ángulos va a favor (+2.0 pp).
 - En contra: al momio de hoy (1.74) el valor esperado es -4.0 %.
 
 **Por qué Under 6.5**
@@ -527,9 +530,10 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Entre ellos: Vancouver Canucks ganó 9 de 20.
 - Bajas. Seattle Kraken: Ryker Evans (Injured Reserve), Berkly Catton (Injured Reserve). Vancouver Canucks: Arshdeep Bains (Day-To-Day), Cole Reinhardt (Injured Reserve), Elias Pettersson (Injured Reserve), Jake DeBrusk (Injured Reserve), Zeev Buium (Injured Reserve).
 - Mercado: Vancouver Canucks pasó de 48.3 % a 49.6 % desde la apertura; total quieto en 6.5; 78 % de los boletos al ganador van con Seattle Kraken; 76 % de los boletos del total van al Over.
-- Ángulos. A favor de Seattle Kraken: carga de 7 dias (1.3 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); record en juegos cerrados (0.1 pp).
-- Ángulos. A favor de Vancouver Canucks: visita en segunda noche, local descansado (1.9 pp); un dia de diferencia de descanso (1.7 pp); dominio de tiros o yardas (1.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.4 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); supera al modelo en sus ultimos 10 (0.5 pp); partido anterior fisico (castigos) (0.2 pp); perdio cerrado su ultimo juego (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
-- Ángulos. Del total: segunda noche (cuenta) (-0.02 goles); carga de 7 dias (suma) (-0.09 goles); castigos del anterior (suma/10) (-0.04 goles); conversion de tiros en sus juegos (-0.10 goles); volumen de tiros en sus juegos (-0.10 goles).
+- Ángulos. A favor de Seattle Kraken: Vancouver Canucks trae más juegos que Seattle Kraken en los últimos 7 días (1.3 pp); Seattle Kraken trae más victorias de las que dice su diferencial que Vancouver Canucks (0.4 pp); Seattle Kraken ha ganado más juegos cerrados que Vancouver Canucks (0.1 pp).
+- Ángulos. A favor de Vancouver Canucks: Seattle Kraken juega en noches seguidas y Vancouver Canucks descansó (1.9 pp); Vancouver Canucks descansó un día más que Seattle Kraken (1.7 pp); Vancouver Canucks domina más que Seattle Kraken en tiros o yardas (1.7 pp); Seattle Kraken viene con mejor conversión que Vancouver Canucks (1.4 pp); Vancouver Canucks perdió su último juego y Seattle Kraken no (0.8 pp); Seattle Kraken llega con mejor racha que Vancouver Canucks: 1 victoria contra 2 derrotas (0.6 pp); Seattle Kraken ha rendido más de lo que esperaba el modelo que Vancouver Canucks en sus últimos 10 (0.5 pp); Vancouver Canucks trae más castigos que Seattle Kraken en su último partido (0.2 pp); Vancouver Canucks perdió cerrado su último juego (0.2 pp); Vancouver Canucks perdió el último cruce contra Seattle Kraken (0.1 pp).
+- Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (+0.09 goles); castigos del partido anterior contra lo normal (-0.01 goles); conversion de tiros en sus juegos (-0.10 goles); volumen de tiros en sus juegos (-0.10 goles).
+- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
 
 **Por qué Over 6.5**
 - A favor: solo la probabilidad de la lectura.
@@ -561,12 +565,13 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Entre ellos: Los Angeles Kings ganó 7 de 15.
 - Bajas. Toronto Maple Leafs: Miles Wood (Injured Reserve), Marshall Rifai (Injured Reserve), Max Domi (Injured Reserve), Elvis Merzlikins (Injured Reserve), William Villeneuve (Injured Reserve). Los Angeles Kings: Mikey Anderson (Injured Reserve), Darcy Kuemper (Injured Reserve).
 - Mercado: Los Angeles Kings pasó de 63.1 % a 60.9 % desde la apertura; total quieto en 6.5; 88 % de los boletos al ganador van con Los Angeles Kings; 84 % de los boletos del total van al Over.
-- Ángulos. A favor de Los Angeles Kings: dominio de tiros o yardas (4.1 pp); visita en segunda noche, local descansado (1.9 pp); un dia de diferencia de descanso (1.7 pp); record en juegos cerrados (1.4 pp); Pitagoras (record arriba de su diferencial) (0.5 pp); racha de derrotas cortada (0.4 pp); partido anterior fisico (castigos) (0.3 pp).
-- Ángulos. A favor de Toronto Maple Leafs: supera al modelo en sus ultimos 10 (1.2 pp); gira del visitante (2+ seguidos de visita) (0.8 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); racha en dosis (el mas caliente) (0.4 pp); mirando adelante (0.2 pp); revancha (perdio el ultimo cruce) (0.1 pp).
-- Ángulos. Del total: segunda noche (cuenta) (-0.02 goles); carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.04 goles); conversion de tiros en sus juegos (+0.02 goles); volumen de tiros en sus juegos (+0.04 goles).
+- Ángulos. A favor de Los Angeles Kings: Los Angeles Kings domina más que Toronto Maple Leafs en tiros o yardas (4.1 pp); Toronto Maple Leafs juega en noches seguidas y Los Angeles Kings descansó (1.9 pp); Los Angeles Kings descansó un día más que Toronto Maple Leafs (1.7 pp); Los Angeles Kings ha ganado más juegos cerrados que Toronto Maple Leafs (1.4 pp); Los Angeles Kings trae más victorias de las que dice su diferencial que Toronto Maple Leafs (0.5 pp); Toronto Maple Leafs acaba de cortar una racha de derrotas (0.4 pp); Los Angeles Kings trae más castigos que Toronto Maple Leafs en su último partido (0.3 pp).
+- Ángulos. A favor de Toronto Maple Leafs: Los Angeles Kings ha rendido más de lo que esperaba el modelo que Toronto Maple Leafs en sus últimos 10 (1.2 pp); Toronto Maple Leafs juega su partido 4 seguido de visita (0.8 pp); Los Angeles Kings viene con mejor conversión que Toronto Maple Leafs (0.8 pp); Los Angeles Kings llega con mejor racha que Toronto Maple Leafs: 3 victorias contra 1 victoria (0.4 pp); Toronto Maple Leafs perdió el último cruce contra Los Angeles Kings (0.1 pp).
+- Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (+0.06 goles); castigos del partido anterior contra lo normal (-0.01 goles); conversion de tiros en sus juegos (+0.02 goles); volumen de tiros en sus juegos (+0.04 goles).
+- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
 
 **Por qué Los Angeles Kings gana**
-- A favor: nuestro modelo por su cuenta le da 64.5 %; últimos 10: 5 ganados contra 2 del rival; la suma de ángulos va a favor (+6.9 pp).
+- A favor: nuestro modelo por su cuenta le da 64.5 %; últimos 10: 5 ganados contra 2 del rival; la suma de ángulos va a favor (+5.4 pp).
 - En contra: la línea se movió 2.2 puntos hacia el rival; al momio de hoy (1.57) el valor esperado es -4.3 %.
 
 **Por qué Under 6.5**
@@ -580,8 +585,8 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 ### Pittsburgh Penguins @ Ottawa Senators
 2026-12-31, 13:00 h CDMX · Canadian Tire Centre
 
-- Pick 1: **Ottawa Senators gana**: 63.1 % de probabilidad, momio 1.52 (-192) en Draft Kings, EV -4.0 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
-- Pick 2: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 1: **Ottawa Senators gana**: 63.1 % de probabilidad, momio 1.52 (-192) en DraftKings, EV -4.0 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
+- Pick 2: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 
 **Predicciones**
 - Marcador esperado: Pittsburgh Penguins 2.9, Ottawa Senators 3.6 (total 6.5)
@@ -599,16 +604,16 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Entre ellos: Ottawa Senators ganó 13 de 21.
 - Bajas. Pittsburgh Penguins: Samuel Girard (Injured Reserve), Rickard Rakell (Injured Reserve), Blake Lizotte (Injured Reserve), Owen Pickering (Out), Egor Chinakhov (Injured Reserve). Ottawa Senators: William Eklund (Injured Reserve), Warren Foegele (Injured Reserve).
 - Mercado: la línea del ganador no se ha movido; total quieto en 6.5.
-- Ángulos. A favor de Ottawa Senators: dominio de tiros o yardas (0.8 pp); record en juegos cerrados (0.6 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); partido anterior fisico (castigos) (0.1 pp).
-- Ángulos. A favor de Pittsburgh Penguins: conversion neta (PDO, BABIP, triples, perdidas) (1.3 pp); racha en dosis (el mas caliente) (0.8 pp); perdio su ultimo juego (0.8 pp); revancha (perdio el ultimo cruce) (0.1 pp); supera al modelo en sus ultimos 10 (0.1 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.01 goles); conversion de tiros en sus juegos (-0.08 goles); volumen de tiros en sus juegos (-0.18 goles).
+- Ángulos. A favor de Ottawa Senators: Ottawa Senators domina más que Pittsburgh Penguins en tiros o yardas (0.8 pp); Ottawa Senators ha ganado más juegos cerrados que Pittsburgh Penguins (0.6 pp); Ottawa Senators trae más victorias de las que dice su diferencial que Pittsburgh Penguins (0.4 pp); Ottawa Senators trae más castigos que Pittsburgh Penguins en su último partido (0.1 pp).
+- Ángulos. A favor de Pittsburgh Penguins: Ottawa Senators viene con mejor conversión que Pittsburgh Penguins (1.3 pp); Ottawa Senators llega con mejor racha que Pittsburgh Penguins: 1 victoria contra 3 derrotas (0.8 pp); Pittsburgh Penguins perdió su último juego y Ottawa Senators no (0.8 pp); Pittsburgh Penguins perdió el último cruce contra Ottawa Senators (0.1 pp); Ottawa Senators ha rendido más de lo que esperaba el modelo que Pittsburgh Penguins en sus últimos 10 (0.1 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); castigos del partido anterior contra lo normal (+0.02 goles); conversion de tiros en sus juegos (-0.08 goles); volumen de tiros en sus juegos (-0.18 goles).
 
 **Por qué Ottawa Senators gana**
 - A favor: nuestro modelo por su cuenta le da 66.0 %; últimos 10: 6 ganados contra 5 del rival.
 - En contra: la suma de ángulos va en contra (-1.1 pp); al momio de hoy (1.52) el valor esperado es -4.0 %.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 56.8 %; sus últimos 10 juegos promedian 6.0 en total; los ángulos del total suman -0.39.
+- A favor: nuestro modelo por su cuenta le da 56.8 %; sus últimos 10 juegos promedian 6.0 en total; los ángulos del total suman -0.19.
 - En contra: al momio de hoy (1.80) el valor esperado es -4.2 %; es casi un volado: 53.2 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -618,7 +623,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Carolina Hurricanes @ Detroit Red Wings
 2026-12-31, 13:00 h CDMX · Little Caesars Arena
 
-- Pick 1: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 1: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 
 **Predicciones**
 - Marcador esperado: Carolina Hurricanes 3.8, Detroit Red Wings 2.7 (total 6.5)
@@ -636,12 +641,12 @@ _Lectura preliminar: se fija el día del partido._
 - Entre ellos: Detroit Red Wings ganó 11 de 29.
 - Bajas. Detroit Red Wings: Viktor Arvidsson (Injured Reserve), Sam Montembeault (Injured Reserve), Mason Appleton (Injured Reserve).
 - Mercado: la línea del ganador no se ha movido; total quieto en 6.5.
-- Ángulos. A favor de Carolina Hurricanes: dominio de tiros o yardas (4.4 pp); record en juegos cerrados (1.4 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); gira del visitante (2+ seguidos de visita) (0.3 pp).
-- Ángulos. A favor de Detroit Red Wings: supera al modelo en sus ultimos 10 (1.1 pp); racha en dosis (el mas caliente) (0.8 pp); perdio su ultimo juego (0.8 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); regreso a casa tras gira de 3+ (0.5 pp); partido anterior fisico (castigos) (0.2 pp); perdio cerrado su ultimo juego (0.2 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (-0.17 goles); castigos del anterior (suma/10) (-0.02 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.12 goles).
+- Ángulos. A favor de Carolina Hurricanes: Carolina Hurricanes domina más que Detroit Red Wings en tiros o yardas (4.4 pp); Carolina Hurricanes ha ganado más juegos cerrados que Detroit Red Wings (1.4 pp); Carolina Hurricanes trae más victorias de las que dice su diferencial que Detroit Red Wings (0.4 pp); Carolina Hurricanes juega su partido 2 seguido de visita (0.3 pp).
+- Ángulos. A favor de Detroit Red Wings: Carolina Hurricanes ha rendido más de lo que esperaba el modelo que Detroit Red Wings en sus últimos 10 (1.1 pp); Carolina Hurricanes llega con mejor racha que Detroit Red Wings: 3 victorias contra 1 derrota (0.8 pp); Detroit Red Wings perdió su último juego y Carolina Hurricanes no (0.8 pp); Carolina Hurricanes viene con mejor conversión que Detroit Red Wings (0.8 pp); Detroit Red Wings vuelve a casa tras una gira de 3 o más (0.5 pp); Detroit Red Wings trae más castigos que Carolina Hurricanes en su último partido (0.2 pp); Detroit Red Wings perdió cerrado su último juego (0.2 pp).
+- Ángulos. Del total: conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.12 goles).
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 56.5 %; los ángulos del total suman -0.45.
+- A favor: nuestro modelo por su cuenta le da 56.5 %; los ángulos del total suman -0.25.
 - En contra: sus últimos 10 juegos promedian 6.8 en total; al momio de hoy (1.80) el valor esperado es -4.2 %; es casi un volado: 53.2 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -651,8 +656,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Montreal Canadiens @ Tampa Bay Lightning
 2026-12-31, 13:00 h CDMX · Benchmark International Arena
 
-- Pick 1: **Tampa Bay Lightning gana**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
-- Pick 2: **Over 5.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 1: **Tampa Bay Lightning gana**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+- Pick 2: **Over 5.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 
 **Predicciones**
 - Marcador esperado: Montreal Canadiens 2.8, Tampa Bay Lightning 3.1 (total 5.9)
@@ -670,17 +675,17 @@ _Lectura preliminar: se fija el día del partido._
 - Entre ellos: Tampa Bay Lightning ganó 27 de 39.
 - Bajas. Montreal Canadiens: Ivan Demidov (Injured Reserve), Dylan Larkin (Injured Reserve), Juraj Slafkovsky (Out), Kaiden Guhle (Injured Reserve). Tampa Bay Lightning: Brandon Hagel (Out), Sam O'Reilly (Injured Reserve), Yanni Gourde (Injured Reserve), Charle-Edouard D'Astous (Out), Jake Guentzel (Out).
 - Mercado: Tampa Bay Lightning pasó de 56.4 % a 55.1 % desde la apertura; total quieto en 5.5.
-- Ángulos. A favor de Montreal Canadiens: tercer juego en 4 noches (1.9 pp); racha de 5+ derrotas (1.6 pp); tras perder en prorroga/SO (1.1 pp); dominio de tiros o yardas (0.6 pp); revancha (perdio el ultimo cruce) (0.1 pp).
-- Ángulos. A favor de Tampa Bay Lightning: supera al modelo en sus ultimos 10 (1.6 pp); racha en dosis (el mas caliente) (0.8 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); tras prorroga o shootout (0.3 pp); partido anterior fisico (castigos) (0.2 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.1 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (-0.17 goles); castigos del anterior (suma/10) (-0.01 goles); conversion de tiros en sus juegos (-0.07 goles); volumen de tiros en sus juegos (-0.07 goles).
+- Ángulos. A favor de Montreal Canadiens: tercer juego de Tampa Bay Lightning en 4 noches (1.9 pp); Tampa Bay Lightning trae 5 o más derrotas seguidas (1.6 pp); Tampa Bay Lightning perdió su último juego en tiempo extra o shootout (1.1 pp); Montreal Canadiens domina más que Tampa Bay Lightning en tiros o yardas (0.6 pp); Montreal Canadiens perdió el último cruce contra Tampa Bay Lightning (0.1 pp).
+- Ángulos. A favor de Tampa Bay Lightning: Montreal Canadiens ha rendido más de lo que esperaba el modelo que Tampa Bay Lightning en sus últimos 10 (1.6 pp); Montreal Canadiens llega con mejor racha que Tampa Bay Lightning: 1 derrota contra 5 o más derrotas (0.8 pp); Montreal Canadiens viene con mejor conversión que Tampa Bay Lightning (0.8 pp); el modelo eligió a Tampa Bay Lightning, perdió y hoy lo vuelve a elegir (0.4 pp); Tampa Bay Lightning viene de tiempo extra o shootout (0.3 pp); Tampa Bay Lightning trae más castigos que Montreal Canadiens en su último partido (0.2 pp); Tampa Bay Lightning ha ganado más juegos cerrados que Montreal Canadiens (0.1 pp); Tampa Bay Lightning trae más victorias de las que dice su diferencial que Montreal Canadiens (0.1 pp).
+- Ángulos. Del total: castigos del partido anterior contra lo normal (+0.01 goles); conversion de tiros en sus juegos (-0.07 goles); volumen de tiros en sus juegos (-0.07 goles).
 
 **Por qué Tampa Bay Lightning gana**
 - A favor: nuestro modelo por su cuenta le da 55.2 %.
-- En contra: últimos 10: 3 ganados contra 5 del rival; la línea se movió 1.2 puntos hacia el rival; al momio de hoy (1.74) el valor esperado es -4.0 %.
+- En contra: últimos 10: 3 ganados contra 5 del rival; la suma de ángulos va en contra (-1.4 pp); la línea se movió 1.2 puntos hacia el rival; al momio de hoy (1.74) el valor esperado es -4.0 %.
 
 **Por qué Over 5.5**
 - A favor: nuestro modelo por su cuenta le da 59.3 %; sus últimos 10 juegos promedian 6.4 en total.
-- En contra: los ángulos del total suman -0.32; al momio de hoy (1.80) el valor esperado es -4.2 %; es casi un volado: 53.2 %.
+- En contra: los ángulos del total suman -0.12; al momio de hoy (1.80) el valor esperado es -4.2 %; es casi un volado: 53.2 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -689,13 +694,13 @@ _Lectura preliminar: se fija el día del partido._
 ### Washington Capitals @ Columbus Blue Jackets
 2026-12-31, 13:00 h CDMX · Nationwide Arena
 
-- Pick 1: **Over 6.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Over 6.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
 - Marcador esperado: Washington Capitals 3.4, Columbus Blue Jackets 3.3 (total 6.7)
 - Ganador: Washington Capitals, 51.7 % (línea de la casa sin comisión)
 - Total: Over 6.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Columbus Blue Jackets +1.5, 68.1 % (línea de la casa sin comisión)
+- Hándicap: Columbus Blue Jackets +1.5, 67.5 % (línea de la casa sin comisión)
 - Goles por equipo: Columbus Blue Jackets: Under 3.5, 62.1 % (nuestro modelo)
 - Goles por equipo: Washington Capitals: Under 3.5, 51.7 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Washington Capitals 56.7 %, marcador 3.5 a 3.0 (visita, local). Es referencia, no otro pick.
@@ -707,13 +712,13 @@ _Lectura preliminar: se fija el día del partido._
 - Entre ellos: Columbus Blue Jackets ganó 9 de 27.
 - Bajas. Washington Capitals: Jordan Kyrou (Day-To-Day), Boone Jenner (Injured Reserve). Columbus Blue Jackets: Dmitri Voronkov (Out).
 - Mercado: la línea del ganador no se ha movido; total quieto en 6.5.
-- Ángulos. A favor de Columbus Blue Jackets: supera al modelo en sus ultimos 10 (1.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.4 pp); record en juegos cerrados (0.6 pp); racha en dosis (el mas caliente) (0.4 pp); Pitagoras (record arriba de su diferencial) (0.3 pp); revancha (perdio el ultimo cruce) (0.1 pp).
-- Ángulos. A favor de Washington Capitals: dominio de tiros o yardas (4.3 pp); un dia de diferencia de descanso (1.7 pp); cuarto juego en 6 noches (1.6 pp); carga de 7 dias (1.3 pp); partido anterior fisico (castigos) (0.2 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (-0.14 goles); castigos del anterior (suma/10) (-0.02 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.14 goles).
+- Ángulos. A favor de Columbus Blue Jackets: Washington Capitals juega en noches seguidas y Columbus Blue Jackets descansó (1.9 pp); tercer juego de Washington Capitals en 4 noches (1.9 pp); Columbus Blue Jackets descansó un día más que Washington Capitals (1.7 pp); Washington Capitals ha rendido más de lo que esperaba el modelo que Columbus Blue Jackets en sus últimos 10 (1.7 pp); Washington Capitals viene con mejor conversión que Columbus Blue Jackets (1.4 pp); Columbus Blue Jackets ha ganado más juegos cerrados que Washington Capitals (0.6 pp); Columbus Blue Jackets trae más victorias de las que dice su diferencial que Washington Capitals (0.3 pp); Columbus Blue Jackets perdió el último cruce contra Washington Capitals (0.1 pp).
+- Ángulos. A favor de Washington Capitals: Washington Capitals domina más que Columbus Blue Jackets en tiros o yardas (4.3 pp); Washington Capitals juega su partido 2 seguido de visita (0.3 pp).
+- Ángulos. Del total: segunda noche (-0.02 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.14 goles).
 
 **Por qué Over 6.5**
 - A favor: sus últimos 10 juegos promedian 7.0 en total.
-- En contra: nuestro modelo por su cuenta le da 44.5 %; los ángulos del total suman -0.44; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
+- En contra: nuestro modelo por su cuenta le da 44.5 %; los ángulos del total suman -0.29; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -722,7 +727,7 @@ _Lectura preliminar: se fija el día del partido._
 ### St. Louis Blues @ Vegas Golden Knights
 2026-12-31, 14:00 h CDMX · T-Mobile Arena
 
-- Pick 1: **Vegas Golden Knights gana**: 60.0 % de probabilidad, momio 1.60 (-166) en Draft Kings, EV -3.9 %. Conviene desde 1.67 (-149). Monto: 1,000 MXN solo a 1.67 (-149) o mejor.
+- Pick 1: **Vegas Golden Knights gana**: 60.0 % de probabilidad, momio 1.60 (-166) en DraftKings, EV -3.9 %. Conviene desde 1.67 (-149). Monto: 1,000 MXN solo a 1.67 (-149) o mejor.
 
 **Predicciones**
 - Marcador esperado: St. Louis Blues 3.0, Vegas Golden Knights 3.6 (total 6.6)
@@ -738,15 +743,15 @@ _Lectura preliminar: se fija el día del partido._
 - St. Louis Blues: récord 21-20, racha L2, últimos 10: 4-6 (anota 3.2, recibe 4.0). Osciladores: forma -0.17, ataque -0.09, defensa +0.31, diferencia últimos 5 +0.2, bajando, RSI10 33.
 - Vegas Golden Knights: récord 21-20, racha W1, últimos 10: 3-7 (anota 3.1, recibe 3.3). Osciladores: forma -0.28, ataque -0.10, defensa +0.10, diferencia últimos 5 +0.2, bajando, RSI10 44.
 - Entre ellos: Vegas Golden Knights ganó 18 de 31.
-- Bajas. St. Louis Blues: Dillon Dube (Injured Reserve). Vegas Golden Knights: Brett Howden (Injured Reserve).
+- Bajas. St. Louis Blues: Dillon Dube (Injured Reserve), Torey Krug (Injured Reserve). Vegas Golden Knights: Brett Howden (Injured Reserve).
 - Mercado: la línea del ganador no se ha movido; total quieto en 6.5.
-- Ángulos. A favor de St. Louis Blues: tercer juego en 4 noches (1.9 pp); cuarto juego en 6 noches (1.6 pp); carga de 7 dias (1.3 pp); record en juegos cerrados (0.9 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); Pitagoras (record arriba de su diferencial) (0.5 pp); gira del visitante (2+ seguidos de visita) (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); partido anterior fisico (castigos) (0.1 pp).
-- Ángulos. A favor de Vegas Golden Knights: dominio de tiros o yardas (1.4 pp); supera al modelo en sus ultimos 10 (1.1 pp); regreso a casa tras gira de 3+ (0.5 pp); revancha (perdio el ultimo cruce) (0.1 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (-0.14 goles); castigos del anterior (suma/10) (-0.02 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.07 goles).
+- Ángulos. A favor de St. Louis Blues: tercer juego de Vegas Golden Knights en 4 noches (1.9 pp); cuarto juego de Vegas Golden Knights en 6 noches (1.6 pp); Vegas Golden Knights trae más juegos que St. Louis Blues en los últimos 7 días (1.3 pp); St. Louis Blues ha ganado más juegos cerrados que Vegas Golden Knights (0.9 pp); St. Louis Blues perdió su último juego y Vegas Golden Knights no (0.8 pp); Vegas Golden Knights llega con mejor racha que St. Louis Blues: 1 victoria contra 2 derrotas (0.6 pp); St. Louis Blues trae más victorias de las que dice su diferencial que Vegas Golden Knights (0.5 pp); St. Louis Blues juega su partido 2 seguido de visita (0.3 pp); Vegas Golden Knights viene con mejor conversión que St. Louis Blues (0.2 pp); St. Louis Blues trae más castigos que Vegas Golden Knights en su último partido (0.1 pp).
+- Ángulos. A favor de Vegas Golden Knights: Vegas Golden Knights domina más que St. Louis Blues en tiros o yardas (1.4 pp); St. Louis Blues ha rendido más de lo que esperaba el modelo que Vegas Golden Knights en sus últimos 10 (1.1 pp); Vegas Golden Knights vuelve a casa tras una gira de 3 o más (0.5 pp); Vegas Golden Knights perdió el último cruce contra St. Louis Blues (0.1 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.07 goles).
 
 **Por qué Vegas Golden Knights gana**
 - A favor: nuestro modelo por su cuenta le da 59.2 %.
-- En contra: últimos 10: 3 ganados contra 4 del rival; la suma de ángulos va en contra (-5.0 pp); al momio de hoy (1.60) el valor esperado es -3.9 %.
+- En contra: últimos 10: 3 ganados contra 4 del rival; la suma de ángulos va en contra (-2.2 pp); al momio de hoy (1.60) el valor esperado es -3.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -755,7 +760,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Colorado Avalanche @ Utah Mammoth
 2026-12-31, 17:00 h CDMX · Rice-Eccles Stadium
 
-- Pick 1: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+- Pick 1: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 
 **Predicciones**
 - Marcador esperado: Colorado Avalanche 3.3, Utah Mammoth 3.1 (total 6.4)
@@ -773,13 +778,13 @@ _Lectura preliminar: se fija el día del partido._
 - Entre ellos: Utah Mammoth ganó 4 de 9.
 - Bajas. Colorado Avalanche: Mackenzie Blackwood (Injured Reserve), Trent Miner (Out). Utah Mammoth: Michael Carcone (Injured Reserve), Maveric Lamoureux (Injured Reserve).
 - Mercado: la línea del ganador no se ha movido; total quieto en 6.5.
-- Ángulos. A favor de Colorado Avalanche: dominio de tiros o yardas (3.3 pp); supera al modelo en sus ultimos 10 (0.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.7 pp); revancha (perdio el ultimo cruce) (0.1 pp).
-- Ángulos. A favor de Utah Mammoth: record en juegos cerrados (1.4 pp); Pitagoras (record arriba de su diferencial) (0.7 pp); partido anterior fisico (castigos) (0.2 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (+0.08 goles); volumen de tiros en sus juegos (-0.04 goles).
+- Ángulos. A favor de Colorado Avalanche: Colorado Avalanche domina más que Utah Mammoth en tiros o yardas (3.3 pp); Utah Mammoth ha rendido más de lo que esperaba el modelo que Colorado Avalanche en sus últimos 10 (0.7 pp); Utah Mammoth viene con mejor conversión que Colorado Avalanche (0.7 pp); Colorado Avalanche perdió el último cruce contra Utah Mammoth (0.1 pp).
+- Ángulos. A favor de Utah Mammoth: Utah Mammoth ha ganado más juegos cerrados que Colorado Avalanche (1.4 pp); Utah Mammoth trae más victorias de las que dice su diferencial que Colorado Avalanche (0.7 pp); Utah Mammoth trae más castigos que Colorado Avalanche en su último partido (0.2 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); conversion de tiros en sus juegos (+0.08 goles); volumen de tiros en sus juegos (-0.04 goles).
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 56.0 %; sus últimos 10 juegos promedian 5.7 en total.
-- En contra: al momio de hoy (1.77) el valor esperado es -4.0 %; es casi un volado: 54.3 %.
+- En contra: los ángulos del total suman +0.10; al momio de hoy (1.77) el valor esperado es -4.0 %; es casi un volado: 54.3 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -788,8 +793,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Winnipeg Jets @ Calgary Flames
 2026-12-31, 19:00 h CDMX · Scotiabank Saddledome
 
-- Pick 1: **Winnipeg Jets gana**: 56.4 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
-- Pick 2: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 1: **Winnipeg Jets gana**: 56.4 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
+- Pick 2: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 
 **Predicciones**
 - Marcador esperado: Winnipeg Jets 3.4, Calgary Flames 3.1 (total 6.5)
@@ -805,19 +810,19 @@ _Lectura preliminar: se fija el día del partido._
 - Winnipeg Jets: récord 20-21, racha L1, últimos 10: 6-4 (anota 2.8, recibe 2.9). Osciladores: forma +0.15, ataque -0.05, defensa -0.15, diferencia últimos 5 -0.1, estable, RSI10 47.
 - Calgary Flames: récord 16-24, racha W2, últimos 10: 4-6 (anota 2.8, recibe 4.0). Osciladores: forma +0.00, ataque +0.09, defensa +0.17, diferencia últimos 5 +0.6, estable, RSI10 27.
 - Entre ellos: Calgary Flames ganó 14 de 32.
-- Bajas. Winnipeg Jets: Gabriel Vilardi (Injured Reserve). Calgary Flames: Kevin Bahl (Injured Reserve).
+- Bajas. Winnipeg Jets: Gabriel Vilardi (Injured Reserve), Nick Bjugstad (Injured Reserve). Calgary Flames: Kevin Bahl (Injured Reserve).
 - Mercado: la línea del ganador no se ha movido; total quieto en 6.5.
-- Ángulos. A favor de Calgary Flames: supera al modelo en sus ultimos 10 (0.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); record en juegos cerrados (0.6 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); dominio de tiros o yardas (0.1 pp).
-- Ángulos. A favor de Winnipeg Jets: un dia de diferencia de descanso (1.7 pp); tras ganar por mucho (1.3 pp); tras perder por 4 o mas (1.0 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); partido anterior fisico (castigos) (0.3 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.05 goles); conversion de tiros en sus juegos (+0.04 goles); volumen de tiros en sus juegos (+0.12 goles).
+- Ángulos. A favor de Calgary Flames: Winnipeg Jets ha rendido más de lo que esperaba el modelo que Calgary Flames en sus últimos 10 (0.9 pp); Winnipeg Jets viene con mejor conversión que Calgary Flames (0.8 pp); Calgary Flames ha ganado más juegos cerrados que Winnipeg Jets (0.6 pp); Calgary Flames trae más victorias de las que dice su diferencial que Winnipeg Jets (0.4 pp); Calgary Flames domina más que Winnipeg Jets en tiros o yardas (0.1 pp).
+- Ángulos. A favor de Winnipeg Jets: Winnipeg Jets descansó un día más que Calgary Flames (1.7 pp); Calgary Flames ganó su último juego por mucho (1.3 pp); Winnipeg Jets perdió su último juego por 4 o más (1.0 pp); Winnipeg Jets perdió su último juego y Calgary Flames no (0.8 pp); Calgary Flames llega con mejor racha que Winnipeg Jets: 2 victorias contra 1 derrota (0.6 pp); el modelo eligió a Winnipeg Jets, perdió y hoy lo vuelve a elegir (0.4 pp); Winnipeg Jets trae más castigos que Calgary Flames en su último partido (0.3 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); castigos del partido anterior contra lo normal (-0.03 goles); conversion de tiros en sus juegos (+0.04 goles); volumen de tiros en sus juegos (+0.12 goles).
 
 **Por qué Winnipeg Jets gana**
-- A favor: nuestro modelo por su cuenta le da 56.6 %; últimos 10: 6 ganados contra 4 del rival; la suma de ángulos va a favor (+3.3 pp).
+- A favor: nuestro modelo por su cuenta le da 56.6 %; últimos 10: 6 ganados contra 4 del rival; la suma de ángulos va a favor (+1.5 pp).
 - En contra: al momio de hoy (1.70) el valor esperado es -4.0 %.
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 55.9 %; sus últimos 10 juegos promedian 6.2 en total.
-- En contra: al momio de hoy (1.80) el valor esperado es -4.2 %; es casi un volado: 53.2 %.
+- En contra: los ángulos del total suman +0.19; al momio de hoy (1.80) el valor esperado es -4.2 %; es casi un volado: 53.2 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -826,7 +831,7 @@ _Lectura preliminar: se fija el día del partido._
 ### New York Rangers @ Dallas Stars
 2026-12-31, 20:00 h CDMX · American Airlines Center
 
-- Pick 1: **Dallas Stars gana**: 59.3 % de probabilidad, momio 1.62 (-162) en Draft Kings, EV -4.0 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
+- Pick 1: **Dallas Stars gana**: 59.3 % de probabilidad, momio 1.62 (-162) en DraftKings, EV -4.0 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
 
 **Predicciones**
 - Marcador esperado: New York Rangers 2.6, Dallas Stars 3.1 (total 5.7)
@@ -842,11 +847,11 @@ _Lectura preliminar: se fija el día del partido._
 - New York Rangers: récord 21-19, racha W3, últimos 10: 6-4 (anota 2.8, recibe 3.4). Osciladores: forma +0.07, ataque -0.09, defensa +0.23, diferencia últimos 5 -0.1, estable, RSI10 35.
 - Dallas Stars: récord 22-16, racha L2, últimos 10: 5-5 (anota 3.4, recibe 3.1). Osciladores: forma -0.10, ataque +0.14, defensa +0.09, diferencia últimos 5 -0.3, estable, RSI10 56.
 - Entre ellos: Dallas Stars ganó 6 de 14.
-- Bajas. New York Rangers: Eeli Tolvanen (Injured Reserve), Alberts Smits (Injured Reserve), Aidan Thompson (Injured Reserve). Dallas Stars: Casey DeSmith (Out), Jason Robertson (Injured Reserve), Tyler Seguin (Injured Reserve), Mikko Rantanen (Injured Reserve), Radek Faksa (Injured Reserve).
+- Bajas. New York Rangers: Eeli Tolvanen (Injured Reserve), Oliver Bjorkstrand (Injured Reserve), Alberts Smits (Injured Reserve), Joe Veleno (Injured Reserve), Igor Shesterkin (Injured Reserve). Dallas Stars: Casey DeSmith (Out), Jason Robertson (Injured Reserve), Tyler Seguin (Injured Reserve), Mikko Rantanen (Injured Reserve), Radek Faksa (Injured Reserve).
 - Mercado: la línea del ganador no se ha movido; total quieto en 5.5.
-- Ángulos. A favor de Dallas Stars: dominio de tiros o yardas (4.6 pp); supera al modelo en sus ultimos 10 (1.2 pp); racha en dosis (el mas caliente) (1.0 pp); perdio su ultimo juego (0.8 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.1 pp); record en juegos cerrados (0.0 pp).
-- Ángulos. A favor de New York Rangers: Pitagoras (record arriba de su diferencial) (0.3 pp); partido anterior fisico (castigos) (0.2 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.01 goles); conversion de tiros en sus juegos (-0.12 goles); volumen de tiros en sus juegos (-0.18 goles).
+- Ángulos. A favor de Dallas Stars: Dallas Stars domina más que New York Rangers en tiros o yardas (4.6 pp); New York Rangers ha rendido más de lo que esperaba el modelo que Dallas Stars en sus últimos 10 (1.2 pp); New York Rangers llega con mejor racha que Dallas Stars: 3 victorias contra 2 derrotas (1.0 pp); Dallas Stars perdió su último juego y New York Rangers no (0.8 pp); New York Rangers viene con mejor conversión que Dallas Stars (0.1 pp); Dallas Stars ha ganado más juegos cerrados que New York Rangers (0.0 pp).
+- Ángulos. A favor de New York Rangers: New York Rangers trae más victorias de las que dice su diferencial que Dallas Stars (0.3 pp); New York Rangers trae más castigos que Dallas Stars en su último partido (0.2 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); castigos del partido anterior contra lo normal (+0.01 goles); conversion de tiros en sus juegos (-0.12 goles); volumen de tiros en sus juegos (-0.18 goles).
 
 **Por qué Dallas Stars gana**
 - A favor: nuestro modelo por su cuenta le da 55.6 %; la suma de ángulos va a favor (+7.2 pp).

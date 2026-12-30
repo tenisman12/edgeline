@@ -88,9 +88,9 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - Leones del Escogido: récord 29-24, racha L1, últimos 10: 6-4 (anota 5.9, recibe 6.1). Osciladores: forma +0.03, ataque +0.20, defensa +0.33, diferencia últimos 5 +0.5, estable, RSI10 47.
 - Aguilas Cibaenas: récord 26-27, racha W2, últimos 10: 5-5 (anota 4.9, recibe 4.4). Osciladores: forma -0.02, ataque -0.01, defensa -0.10, diferencia últimos 5 -1.4, estable, RSI10 57.
 - Entre ellos: Aguilas Cibaenas ganó 31 de 63.
-- Ángulos. A favor de Aguilas Cibaenas: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); primer juego de serie (0.5 pp); perdio cerrado su ultimo juego (0.3 pp); supera al modelo en sus ultimos 10 (0.1 pp); ventaja de ponches (pitcheo - bateo) (0.1 pp).
-- Ángulos. A favor de Leones del Escogido: revancha (perdio el ultimo cruce) (0.9 pp); perdio su ultimo juego (0.5 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); racha en dosis (el mas caliente) (0.4 pp).
-- Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); BABIP en sus juegos (-0.03 carreras).
+- Ángulos. A favor de Aguilas Cibaenas: Leones del Escogido viene con mejor conversión que Aguilas Cibaenas (0.8 pp); Leones del Escogido perdió cerrado su último juego (0.3 pp); Leones del Escogido ha rendido más de lo que esperaba el modelo que Aguilas Cibaenas en sus últimos 10 (0.1 pp); Aguilas Cibaenas trae mejor balance de ponches que Leones del Escogido (0.1 pp).
+- Ángulos. A favor de Leones del Escogido: Leones del Escogido perdió el último cruce contra Aguilas Cibaenas (0.9 pp); Leones del Escogido trae más victorias de las que dice su diferencial que Aguilas Cibaenas (0.4 pp); Aguilas Cibaenas llega con mejor racha que Leones del Escogido: 2 victorias contra 1 derrota (0.4 pp).
+- Ángulos. Del total: BABIP en sus juegos (-0.03 carreras).
 
 **Por qué Aguilas Cibaenas gana**
 - A favor: nuestro modelo por su cuenta le da 54.0 %.
@@ -120,12 +120,12 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - Estrellas Orientales: récord 32-21, racha W1, últimos 10: 5-5 (anota 5.3, recibe 5.8). Osciladores: forma -0.07, ataque +0.03, defensa +0.21, diferencia últimos 5 +0.7, estable, RSI10 44.
 - Tigres del Licey: récord 27-26, racha L3, últimos 10: 5-5 (anota 6.8, recibe 5.9). Osciladores: forma +0.02, ataque +0.56, defensa +0.30, diferencia últimos 5 -1.0, estable, RSI10 60.
 - Entre ellos: Tigres del Licey ganó 27 de 66.
-- Ángulos. A favor de Estrellas Orientales: Pitagoras (record arriba de su diferencial) (0.2 pp); supera al modelo en sus ultimos 10 (0.1 pp); record en juegos cerrados (0.0 pp); ventaja de ponches (pitcheo - bateo) (0.0 pp).
-- Ángulos. A favor de Tigres del Licey: REBOTE: underdog que viene de 3+ derrotas (1.4 pp); revancha (perdio el ultimo cruce) (0.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.9 pp); racha en dosis (el mas caliente) (0.5 pp); primer juego de serie (0.5 pp); perdio su ultimo juego (0.5 pp).
-- Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (+0.01 carreras).
+- Ángulos. A favor de Estrellas Orientales: Estrellas Orientales trae más victorias de las que dice su diferencial que Tigres del Licey (0.2 pp); Tigres del Licey ha rendido más de lo que esperaba el modelo que Estrellas Orientales en sus últimos 10 (0.1 pp); Tigres del Licey ha ganado más juegos cerrados que Estrellas Orientales (0.0 pp); Estrellas Orientales trae mejor balance de ponches que Tigres del Licey (0.0 pp).
+- Ángulos. A favor de Tigres del Licey: Tigres del Licey perdió el último cruce contra Estrellas Orientales (0.9 pp); Estrellas Orientales viene con mejor conversión que Tigres del Licey (0.9 pp); Estrellas Orientales llega con mejor racha que Tigres del Licey: 1 victoria contra 3 derrotas (0.5 pp).
+- Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (+0.01 carreras).
 
 **Por qué Tigres del Licey gana**
-- A favor: nuestro modelo por su cuenta le da 52.2 %; la suma de ángulos va a favor (+4.3 pp).
+- A favor: nuestro modelo por su cuenta le da 52.2 %; la suma de ángulos va a favor (+2.0 pp).
 - En contra: es casi un volado: 54.7 %.
 
 _Lectura preliminar: se fija el día del partido._

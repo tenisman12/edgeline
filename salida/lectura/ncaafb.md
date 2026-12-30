@@ -130,10 +130,11 @@ _Lectura fija desde 2026-12-30 08:35: ya no cambia._
 - Kentucky Wildcats: récord 8-4, racha W1, últimos 10: 7-3 (anota 25.9, recibe 24.4). Osciladores: forma +0.29, ataque +0.06, defensa -0.08, diferencia últimos 5 -6.2, subiendo, RSI10 57.
 - Clima: 5 °C, viento 3 km/h, lluvia 0 %.
 - Mercado: Kentucky Wildcats pasó de 60.9 % a 53.2 % desde la apertura; total de 46.5 a 43.5; 84 % de los boletos al ganador van con Kentucky Wildcats; 70 % de los boletos del total van al Over.
-- Ángulos. A favor de Kentucky Wildcats: segundo juego seguido de visita (2.1 pp); supera al modelo en sus ultimos 10 (1.1 pp).
+- Ángulos. A favor de Kentucky Wildcats: Kentucky Wildcats ha rendido más de lo que esperaba el modelo que Penn State Nittany Lions en sus últimos 10 (1.1 pp).
+- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
 
 **Por qué Kentucky Wildcats -1.5**
-- A favor: nuestro modelo por su cuenta le da 52.6 %; últimos 10: 7 ganados contra 5 del rival; la suma de ángulos va a favor (+3.3 pp).
+- A favor: nuestro modelo por su cuenta le da 52.6 %; últimos 10: 7 ganados contra 5 del rival; la suma de ángulos va a favor (+1.1 pp).
 - En contra: la línea se movió 7.7 puntos hacia el rival; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura fija desde 2026-12-30 10:16: ya no cambia._
@@ -156,7 +157,8 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Miami Hurricanes: récord 12-2, racha W1, últimos 10: 8-2 (anota 37.3, recibe 26.0). Osciladores: forma -0.02, ataque +0.09, defensa +0.89, diferencia últimos 5 -10.6, estable, RSI10 92.
 - Utah Utes: récord 13-0, racha W13, últimos 10: 10-0 (anota 36.1, recibe 24.0). Osciladores: forma +0.12, ataque -0.13, defensa +0.44, diferencia últimos 5 -11.8, estable, RSI10 100.
 - Mercado: Utah Utes pasó de 46.8 % a 50.4 % desde la apertura; total de 59.5 a 62.5; 55 % de los boletos al ganador van con Miami Hurricanes; 53 % de los boletos del total van al Under.
-- Ángulos. A favor de Utah Utes: racha en dosis (el mas caliente) (2.9 pp); supera al modelo en sus ultimos 10 (0.9 pp).
+- Ángulos. A favor de Utah Utes: Utah Utes llega con mejor racha que Miami Hurricanes: 5 o más victorias contra 1 victoria (2.9 pp); Utah Utes ha rendido más de lo que esperaba el modelo que Miami Hurricanes en sus últimos 10 (0.9 pp).
+- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
 
 **Por qué Under 62.5**
 - A favor: nuestro modelo por su cuenta le da 57.3 %; sus últimos 10 juegos promedian 61.7 en total.
@@ -169,7 +171,7 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 ### Florida Gators @ Nebraska Cornhuskers
 2026-12-31, 11:00 h CDMX · Raymond James Stadium
 
-- Pick 1: **Florida Gators gana**: 55.4 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -3.6 %. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor.
+- Pick 1: **Florida Gators gana**: 55.4 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -3.6 %. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor.
 
 **Predicciones**
 - Marcador esperado: Florida Gators 25.0, Nebraska Cornhuskers 22.5 (total 47.5)
@@ -183,12 +185,11 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Nebraska Cornhuskers: récord 7-5, racha L1, últimos 10: 5-5 (anota 23.6, recibe 18.0). Osciladores: forma -0.09, ataque -0.21, defensa -0.19, diferencia últimos 5 -5.8, estable, RSI10 68.
 - Clima: 14 °C, viento 16 km/h, lluvia 0 %.
 - Mercado: Nebraska Cornhuskers pasó de 43.6 % a 44.9 % desde la apertura; total quieto en 47.5; 88 % de los boletos al ganador van con Florida Gators; 60 % de los boletos del total van al Over.
-- Ángulos. A favor de Florida Gators: tras perder por 20 o mas (4.9 pp); racha en dosis (el mas caliente) (2.9 pp); perdio su ultimo juego (2.4 pp); supera al modelo en sus ultimos 10 (0.7 pp).
-- Ángulos. A favor de Nebraska Cornhuskers: segundo juego seguido de visita (2.1 pp); jueves por la noche (0.6 pp).
-- Ángulos. Del total: jueves por la noche (+1.21 puntos).
+- Ángulos. A favor de Florida Gators: Nebraska Cornhuskers perdió su último juego por 20 o más (4.9 pp); Florida Gators llega con mejor racha que Nebraska Cornhuskers: 3 victorias contra 1 derrota (2.9 pp); Nebraska Cornhuskers perdió su último juego y Florida Gators no (2.4 pp); Florida Gators ha rendido más de lo que esperaba el modelo que Nebraska Cornhuskers en sus últimos 10 (0.7 pp).
+- Ángulos. Del total: partido en jueves (+1.21 puntos).
 
 **Por qué Florida Gators gana**
-- A favor: nuestro modelo por su cuenta le da 51.5 %; últimos 10: 6 ganados contra 5 del rival; la suma de ángulos va a favor (+8.1 pp).
+- A favor: nuestro modelo por su cuenta le da 51.5 %; últimos 10: 6 ganados contra 5 del rival; la suma de ángulos va a favor (+8.5 pp).
 - En contra: la línea se movió 1.2 puntos hacia el rival; al momio de hoy (1.74) el valor esperado es -3.6 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -198,7 +199,7 @@ _Lectura preliminar: se fija el día del partido._
 ### SMU Mustangs @ UCLA Bruins
 2026-12-31, 13:00 h CDMX · Sun Bowl
 
-- Pick 1: **Over 48.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Over 48.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: SMU Mustangs 20.0, UCLA Bruins 28.5 (total 48.5)
@@ -212,9 +213,9 @@ _Lectura preliminar: se fija el día del partido._
 - UCLA Bruins: récord 10-3, racha L3, últimos 10: 7-3 (anota 24.6, recibe 16.3). Osciladores: forma +0.29, ataque +0.11, defensa -0.45, diferencia últimos 5 -7.5, subiendo, RSI10 73.
 - Clima: 16 °C, viento 5 km/h, lluvia 0 %.
 - Mercado: UCLA Bruins pasó de 62.3 % a 71.8 % desde la apertura; total de 49.5 a 48.5; 95 % de los boletos al ganador van con UCLA Bruins; 62 % de los boletos del total van al Over.
-- Ángulos. A favor de SMU Mustangs: perdio cerrado su ultimo juego (0.7 pp).
-- Ángulos. A favor de UCLA Bruins: segundo juego seguido de visita (2.1 pp); supera al modelo en sus ultimos 10 (0.9 pp); jueves por la noche (0.6 pp).
-- Ángulos. Del total: jueves por la noche (+1.21 puntos).
+- Ángulos. A favor de SMU Mustangs: SMU Mustangs perdió cerrado su último juego (0.7 pp).
+- Ángulos. A favor de UCLA Bruins: UCLA Bruins ha rendido más de lo que esperaba el modelo que SMU Mustangs en sus últimos 10 (0.9 pp).
+- Ángulos. Del total: partido en jueves (+1.21 puntos).
 
 **Por qué Over 48.5**
 - A favor: nuestro modelo por su cuenta le da 55.7 %; sus últimos 10 juegos promedian 49.2 en total; los ángulos del total suman +1.21.
@@ -227,7 +228,7 @@ _Lectura preliminar: se fija el día del partido._
 ### USC Trojans @ Ole Miss Rebels
 2026-12-31, 14:45 h CDMX · Allegiant Stadium
 
-- Pick 1: **Ole Miss Rebels gana**: 61.4 % de probabilidad, momio 1.57 (-175) en Draft Kings, EV -3.5 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
+- Pick 1: **Ole Miss Rebels gana**: 61.4 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -3.5 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
 
 **Predicciones**
 - Marcador esperado: USC Trojans 32.0, Ole Miss Rebels 35.5 (total 67.5)
@@ -240,12 +241,11 @@ _Lectura preliminar: se fija el día del partido._
 - USC Trojans: récord 9-3, racha W2, últimos 10: 7-3 (anota 30.4, recibe 25.0). Osciladores: forma -0.01, ataque -0.16, defensa +0.05, diferencia últimos 5 -1.6, estable, RSI10 69.
 - Ole Miss Rebels: récord 8-4, racha W2, últimos 10: 6-4 (anota 33.9, recibe 24.5). Osciladores: forma -0.28, ataque -0.09, defensa +0.15, diferencia últimos 5 -1.2, bajando, RSI10 70.
 - Mercado: Ole Miss Rebels pasó de 48.9 % a 60.9 % desde la apertura; total de 58.5 a 67.5; 62 % de los boletos al ganador van con Ole Miss Rebels; 58 % de los boletos del total van al Under.
-- Ángulos. A favor de Ole Miss Rebels: segundo juego seguido de visita (2.1 pp); jueves por la noche (0.6 pp).
-- Ángulos. A favor de USC Trojans: supera al modelo en sus ultimos 10 (0.8 pp).
-- Ángulos. Del total: jueves por la noche (+1.21 puntos).
+- Ángulos. A favor de USC Trojans: USC Trojans ha rendido más de lo que esperaba el modelo que Ole Miss Rebels en sus últimos 10 (0.5 pp).
+- Ángulos. Del total: partido en jueves (+1.21 puntos).
 
 **Por qué Ole Miss Rebels gana**
-- A favor: nuestro modelo por su cuenta le da 52.5 %; la suma de ángulos va a favor (+2.0 pp); la línea se movió 12.0 puntos hacia este lado.
+- A favor: nuestro modelo por su cuenta le da 52.5 %; la línea se movió 12.0 puntos hacia este lado.
 - En contra: últimos 10: 6 ganados contra 7 del rival; al momio de hoy (1.57) el valor esperado es -3.5 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -255,7 +255,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Baylor Bears @ Missouri Tigers
 2026-12-31, 18:30 h CDMX · Reliant Stadium
 
-- Pick 1: **Missouri Tigers gana**: 56.6 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -3.5 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
+- Pick 1: **Missouri Tigers gana**: 56.6 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -3.5 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
 
 **Predicciones**
 - Marcador esperado: Baylor Bears 20.5, Missouri Tigers 23.0 (total 43.5)
@@ -268,12 +268,12 @@ _Lectura preliminar: se fija el día del partido._
 - Baylor Bears: récord 6-6, racha L3, últimos 10: 5-5 (anota 27.1, recibe 21.1). Osciladores: forma +0.03, ataque -0.13, defensa -0.26, diferencia últimos 5 -3.1, estable, RSI10 70.
 - Missouri Tigers: récord 7-5, racha L1, últimos 10: 5-5 (anota 26.0, recibe 24.2). Osciladores: forma -0.21, ataque -0.18, defensa +0.26, diferencia últimos 5 -8.3, bajando, RSI10 55.
 - Mercado: Missouri Tigers pasó de 70.5 % a 56.4 % desde la apertura; total de 48.5 a 43.5; 93 % de los boletos al ganador van con Missouri Tigers; 76 % de los boletos del total van al Over.
-- Ángulos. A favor de Baylor Bears: persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp).
-- Ángulos. A favor de Missouri Tigers: segundo juego seguido de visita (2.1 pp); racha en dosis (el mas caliente) (1.4 pp); jueves por la noche (0.6 pp); supera al modelo en sus ultimos 10 (0.4 pp).
-- Ángulos. Del total: jueves por la noche (+1.21 puntos).
+- Ángulos. A favor de Baylor Bears: el modelo eligió a Missouri Tigers, perdió y hoy lo vuelve a elegir (3.0 pp).
+- Ángulos. A favor de Missouri Tigers: Missouri Tigers llega con mejor racha que Baylor Bears: 1 derrota contra 3 derrotas (1.4 pp); Missouri Tigers ha rendido más de lo que esperaba el modelo que Baylor Bears en sus últimos 10 (0.4 pp).
+- Ángulos. Del total: partido en jueves (+1.21 puntos).
 
 **Por qué Missouri Tigers gana**
-- A favor: nuestro modelo por su cuenta le da 55.1 %; la suma de ángulos va a favor (+1.7 pp).
-- En contra: la línea se movió 14.2 puntos hacia el rival; al momio de hoy (1.70) el valor esperado es -3.5 %.
+- A favor: nuestro modelo por su cuenta le da 55.1 %.
+- En contra: la suma de ángulos va en contra (-1.1 pp); la línea se movió 14.2 puntos hacia el rival; al momio de hoy (1.70) el valor esperado es -3.5 %.
 
 _Lectura preliminar: se fija el día del partido._

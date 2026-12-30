@@ -170,9 +170,9 @@ _Lectura fija desde 2026-12-29 11:38: ya no cambia._
 - Iserlohn Roosters: récord 12-18, racha L3, últimos 10: 5-5 (anota 2.9, recibe 2.8). Osciladores: forma +0.07, ataque +0.10, defensa -0.18, diferencia últimos 5 +0.1, estable, RSI10 53.
 - ERC Ingolstadt: récord 15-16, racha L2, últimos 10: 5-5 (anota 3.2, recibe 2.6). Osciladores: forma +0.03, ataque +0.02, defensa -0.25, diferencia últimos 5 +1.0, estable, RSI10 64.
 - Entre ellos: ERC Ingolstadt ganó 7 de 10.
-- Ángulos. A favor de ERC Ingolstadt: tras prorroga o shootout (1.4 pp); gira del visitante (2+ seguidos de visita) (0.3 pp).
-- Ángulos. A favor de Iserlohn Roosters: revancha (perdio el ultimo cruce) (1.4 pp); tras perder en prorroga/SO (0.4 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (-0.11 goles); prorroga en el anterior (cuenta) (+0.03 goles); descanso largo de los dos (3+ dias) (+0.24 goles).
+- Ángulos. A favor de ERC Ingolstadt: Iserlohn Roosters viene de tiempo extra o shootout (1.4 pp); Iserlohn Roosters juega su partido 2 seguido de visita (0.3 pp).
+- Ángulos. A favor de Iserlohn Roosters: ERC Ingolstadt perdió el último cruce contra Iserlohn Roosters (1.4 pp); Iserlohn Roosters perdió su último juego en tiempo extra o shootout (0.4 pp).
+- Ángulos. Del total: prorroga en el anterior (+0.03 goles); descanso largo de los dos (3+ dias) (+0.24 goles).
 
 **Por qué ERC Ingolstadt gana**
 - A favor: nuestro modelo por su cuenta le da 69.3 %.
@@ -200,9 +200,8 @@ _Lectura preliminar: se fija el día del partido._
 - Pinguins Bremerhaven: récord 14-17, racha L1, últimos 10: 4-6 (anota 2.7, recibe 3.1). Osciladores: forma -0.10, ataque -0.03, defensa +0.18, diferencia últimos 5 -0.6, estable, RSI10 38.
 - Kölner Haie: récord 14-18, racha L3, últimos 10: 4-6 (anota 2.5, recibe 3.1). Osciladores: forma -0.20, ataque -0.31, defensa +0.02, diferencia últimos 5 -2.5, bajando, RSI10 40.
 - Entre ellos: Kölner Haie ganó 7 de 10.
-- Ángulos. A favor de Kölner Haie: gira del visitante (2+ seguidos de visita) (0.3 pp); sequia de anotacion (0.1 pp).
-- Ángulos. A favor de Pinguins Bremerhaven: revancha (perdio el ultimo cruce) (1.4 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (-0.11 goles).
+- Ángulos. A favor de Kölner Haie: Pinguins Bremerhaven juega su partido 2 seguido de visita (0.3 pp); Kölner Haie trae sequía de anotación (0.1 pp).
+- Ángulos. A favor de Pinguins Bremerhaven: Kölner Haie perdió el último cruce contra Pinguins Bremerhaven (1.4 pp).
 
 **Por qué Kölner Haie gana**
 - A favor: nuestro modelo por su cuenta le da 59.8 %.

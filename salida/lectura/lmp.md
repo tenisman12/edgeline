@@ -254,13 +254,13 @@ _Lectura fija desde 2026-12-29 19:39: ya no cambia._
 - Aguilas de Mexicali: récord 38-29, racha L2, últimos 10: 4-6 (anota 3.8, recibe 4.9). Osciladores: forma -0.18, ataque -0.31, defensa +0.18, diferencia últimos 5 -2.4, bajando, RSI10 36.
 - Charros de Jalisco: récord 35-32, racha W7, últimos 10: 8-2 (anota 8.6, recibe 5.4). Osciladores: forma +0.30, ataque +0.59, defensa -0.12, diferencia últimos 5 +8.9, subiendo, RSI10 77.
 - Entre ellos: Charros de Jalisco ganó 70 de 137.
-- Ángulos. A favor de Aguilas de Mexicali: BARRIDA: el que va 2-0 en la serie, en el juego 3 (3.8 pp); ANTI-BARRIDA: el que va 0-2 en la serie, en el juego 3 (3.8 pp); evitar la barrida (2.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.1 pp); revancha (perdio el ultimo cruce) (0.9 pp); ultimo juego de serie (getaway) (0.8 pp); racha en dosis (el mas caliente) (0.8 pp); supera al modelo en sus ultimos 10 (0.5 pp); racha de 5+ victorias (0.5 pp); FAV INFLADO: favorito que viene de 3+ victorias (0.5 pp); contra el abridor caliente (su equipo +3 o mas en sus aperturas) (0.5 pp); a favor del abridor caliente (su equipo +3 o mas en sus aperturas) (0.5 pp); perdio su ultimo juego (0.5 pp); record en juegos cerrados (0.2 pp); bullpen cargado (entradas de relevo en 3 dias) (0.2 pp); underdog con mejor abridor por FIP (0.1 pp); favorito con peor abridor por FIP (0.1 pp).
-- Ángulos. A favor de Charros de Jalisco: Pitagoras (record arriba de su diferencial) (0.4 pp); dias seguidos jugando (0.1 pp); ventaja de ponches (pitcheo - bateo) (0.1 pp); gira del visitante (2+ seguidos de visita) (0.1 pp).
-- Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); BABIP en sus juegos (-0.06 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+0.97 carreras).
+- Ángulos. A favor de Aguilas de Mexicali: Aguilas de Mexicali va 0-2 en la serie y hoy es el juego 3 (3.8 pp); Charros de Jalisco viene con mejor conversión que Aguilas de Mexicali (1.1 pp); Aguilas de Mexicali perdió el último cruce contra Charros de Jalisco (0.9 pp); Charros de Jalisco es local en el último juego de la serie (0.8 pp); Charros de Jalisco llega con mejor racha que Aguilas de Mexicali: 5 o más victorias contra 2 derrotas (0.8 pp); Charros de Jalisco trae 5 o más victorias seguidas (0.5 pp); Charros de Jalisco ha rendido más de lo que esperaba el modelo que Aguilas de Mexicali en sus últimos 10 (0.5 pp); Charros de Jalisco ha ganado más juegos cerrados que Aguilas de Mexicali (0.2 pp); Aguilas de Mexicali trae el bullpen más cargado que Charros de Jalisco (0.2 pp).
+- Ángulos. A favor de Charros de Jalisco: Charros de Jalisco trae más victorias de las que dice su diferencial que Aguilas de Mexicali (0.4 pp); Charros de Jalisco lleva más días seguidos jugando que Aguilas de Mexicali (0.1 pp); Charros de Jalisco trae mejor balance de ponches que Aguilas de Mexicali (0.1 pp); Aguilas de Mexicali juega su partido 3 seguido de visita (0.1 pp).
+- Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); relevo de los dos en 3 dias contra lo normal (-0.02 carreras).
 
 **Por qué Charros de Jalisco gana**
 - A favor: nuestro modelo por su cuenta le da 53.4 %; últimos 10: 8 ganados contra 4 del rival.
-- En contra: la suma de ángulos va en contra (-17.1 pp); es casi un volado: 53.4 %.
+- En contra: la suma de ángulos va en contra (-7.6 pp); es casi un volado: 53.4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -284,13 +284,13 @@ _Lectura preliminar: se fija el día del partido._
 - Mayos de Navojoa: récord 25-42, racha L1, últimos 10: 5-5 (anota 4.2, recibe 6.1). Osciladores: forma +0.15, ataque -0.10, defensa +0.06, diferencia últimos 5 -0.7, estable, RSI10 28.
 - Tomateros de Culiacan: récord 38-28, racha W1, últimos 10: 6-4 (anota 4.5, recibe 3.5). Osciladores: forma +0.07, ataque -0.26, defensa -0.30, diferencia últimos 5 -1.3, estable, RSI10 73.
 - Entre ellos: Tomateros de Culiacan ganó 61 de 113.
-- Ángulos. A favor de Mayos de Navojoa: revancha (perdio el ultimo cruce) (0.9 pp); ultimo juego de serie (getaway) (0.8 pp); fin de temporada: debil vs en contienda (0.7 pp); perdio su ultimo juego (0.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); bullpen cargado (entradas de relevo en 3 dias) (0.3 pp); racha en dosis (el mas caliente) (0.2 pp); record en juegos cerrados (0.2 pp); Pitagoras (record arriba de su diferencial) (0.2 pp).
-- Ángulos. A favor de Tomateros de Culiacan: FAV CORTO: favorito de -143 o mas corto (0.3 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp); supera al modelo en sus ultimos 10 (0.1 pp); gira del visitante (2+ seguidos de visita) (0.1 pp).
-- Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); BABIP en sus juegos (+0.02 carreras); ponches esperados del juego (-0.02 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+1.56 carreras).
+- Ángulos. A favor de Mayos de Navojoa: Mayos de Navojoa perdió el último cruce contra Tomateros de Culiacan (0.9 pp); Tomateros de Culiacan es local en el último juego de la serie (0.8 pp); Mayos de Navojoa es débil al final de la temporada y Tomateros de Culiacan sigue en contienda (0.7 pp); Tomateros de Culiacan viene con mejor conversión que Mayos de Navojoa (0.4 pp); Mayos de Navojoa trae el bullpen más cargado que Tomateros de Culiacan (0.3 pp); Tomateros de Culiacan llega con mejor racha que Mayos de Navojoa: 1 victoria contra 1 derrota (0.2 pp); Tomateros de Culiacan ha ganado más juegos cerrados que Mayos de Navojoa (0.2 pp); Mayos de Navojoa trae más victorias de las que dice su diferencial que Tomateros de Culiacan (0.2 pp).
+- Ángulos. A favor de Tomateros de Culiacan: Tomateros de Culiacan trae mejor balance de ponches que Mayos de Navojoa (0.2 pp); Mayos de Navojoa ha rendido más de lo que esperaba el modelo que Tomateros de Culiacan en sus últimos 10 (0.1 pp); Mayos de Navojoa juega su partido 3 seguido de visita (0.1 pp).
+- Ángulos. Del total: BABIP en sus juegos (+0.02 carreras); ponches esperados del juego (-0.02 carreras); relevo de los dos en 3 dias contra lo normal (+0.58 carreras).
 
 **Por qué Tomateros de Culiacan gana**
 - A favor: nuestro modelo por su cuenta le da 68.4 %; últimos 10: 6 ganados contra 5 del rival.
-- En contra: la suma de ángulos va en contra (-3.5 pp).
+- En contra: la suma de ángulos va en contra (-3.3 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -314,13 +314,13 @@ _Lectura preliminar: se fija el día del partido._
 - Venados de Mazatlan: récord 24-39, racha L3, últimos 10: 5-5 (anota 5.7, recibe 5.5). Osciladores: forma +0.17, ataque +0.49, defensa -0.09, diferencia últimos 5 -0.5, subiendo, RSI10 52.
 - Yaquis de Obregon: récord 35-31, racha W3, últimos 10: 7-3 (anota 5.3, recibe 2.7). Osciladores: forma +0.23, ataque +0.04, defensa -0.39, diferencia últimos 5 -0.1, subiendo, RSI10 76.
 - Entre ellos: Yaquis de Obregon ganó 64 de 122.
-- Ángulos. A favor de Venados de Mazatlan: frio contra caliente (hacia el frio) (3.1 pp); REBOTE: underdog que viene de 3+ derrotas (1.4 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.2 pp); revancha (perdio el ultimo cruce) (0.9 pp); racha en dosis (el mas caliente) (0.8 pp); FAV INFLADO: favorito que viene de 3+ victorias (0.5 pp); perdio su ultimo juego (0.5 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); dias seguidos jugando (0.1 pp); bullpen cargado (entradas de relevo en 3 dias) (0.1 pp); underdog con mejor abridor por FIP (0.1 pp); favorito con peor abridor por FIP (0.1 pp); supera al modelo en sus ultimos 10 (0.1 pp).
-- Ángulos. A favor de Yaquis de Obregon: primer juego de serie (0.5 pp); FAV CORTO: favorito de -143 o mas corto (0.3 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp); record en juegos cerrados (0.1 pp).
-- Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); BABIP en sus juegos (-0.02 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+0.66 carreras).
+- Ángulos. A favor de Venados de Mazatlan: Venados de Mazatlan va 0-2 en la serie y hoy es el juego 3 (3.8 pp); Venados de Mazatlan viene frío y Yaquis de Obregon caliente (3.1 pp); Yaquis de Obregon viene con mejor conversión que Venados de Mazatlan (1.2 pp); Venados de Mazatlan perdió el último cruce contra Yaquis de Obregon (0.9 pp); Yaquis de Obregon es local en el último juego de la serie (0.8 pp); Yaquis de Obregon llega con mejor racha que Venados de Mazatlan: 3 victorias contra 3 derrotas (0.8 pp); Venados de Mazatlan trae más victorias de las que dice su diferencial que Yaquis de Obregon (0.4 pp); Venados de Mazatlan lleva más días seguidos jugando que Yaquis de Obregon (0.1 pp); Venados de Mazatlan trae el bullpen más cargado que Yaquis de Obregon (0.1 pp).
+- Ángulos. A favor de Yaquis de Obregon: Yaquis de Obregon trae mejor balance de ponches que Venados de Mazatlan (0.2 pp); Venados de Mazatlan ha rendido más de lo que esperaba el modelo que Yaquis de Obregon en sus últimos 10 (0.1 pp); Venados de Mazatlan juega su partido 4 seguido de visita (0.1 pp); Venados de Mazatlan ha ganado más juegos cerrados que Yaquis de Obregon (0.1 pp).
+- Ángulos. Del total: BABIP en sus juegos (-0.02 carreras); relevo de los dos en 3 dias contra lo normal (-0.33 carreras).
 
 **Por qué Yaquis de Obregon gana**
 - A favor: nuestro modelo por su cuenta le da 65.4 %; últimos 10: 7 ganados contra 5 del rival.
-- En contra: la suma de ángulos va en contra (-8.2 pp).
+- En contra: la suma de ángulos va en contra (-7.6 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -337,20 +337,20 @@ _Lectura preliminar: se fija el día del partido._
 - Hándicap: Naranjeros de Hermosillo -1.5, 53.4 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.0 % (nuestro modelo recalibrado)
 - Carreras por equipo: Jaguares de Nayarit: Under 4.5, 64.8 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 65.3 %, marcador 4.0 a 5.4 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 65.3 %, marcador 4.0 a 5.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Jaguares de Nayarit) y sin anunciar (Naranjeros de Hermosillo).
 - Jaguares de Nayarit: récord 22-44, racha L7, últimos 10: 1-9 (anota 2.3, recibe 7.3). Osciladores: forma -0.27, ataque -0.51, defensa +0.16, diferencia últimos 5 -4.9, bajando, RSI10 4.
 - Naranjeros de Hermosillo: récord 39-28, racha W4, últimos 10: 7-3 (anota 5.4, recibe 2.5). Osciladores: forma +0.17, ataque +0.05, defensa -0.44, diferencia últimos 5 +3.7, estable, RSI10 82.
 - Entre ellos: Naranjeros de Hermosillo ganó 11 de 14.
-- Ángulos. A favor de Jaguares de Nayarit: frio contra caliente (hacia el frio) (3.1 pp); REBOTE: underdog que viene de 3+ derrotas (1.4 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.2 pp); revancha (perdio el ultimo cruce) (0.9 pp); racha en dosis (el mas caliente) (0.8 pp); fin de temporada: debil vs en contienda (0.7 pp); supera al modelo en sus ultimos 10 (0.5 pp); FAV INFLADO: favorito que viene de 3+ victorias (0.5 pp); perdio su ultimo juego (0.5 pp); racha de 5+ derrotas (0.4 pp); Pitagoras (record arriba de su diferencial) (0.2 pp); record en juegos cerrados (0.1 pp).
-- Ángulos. A favor de Naranjeros de Hermosillo: primer juego de serie (0.5 pp); FAV CORTO: favorito de -143 o mas corto (0.3 pp); bullpen cargado (entradas de relevo en 3 dias) (0.2 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp).
-- Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+1.11 carreras).
+- Ángulos. A favor de Jaguares de Nayarit: Jaguares de Nayarit va 0-2 en la serie y hoy es el juego 3 (3.8 pp); Jaguares de Nayarit viene frío y Naranjeros de Hermosillo caliente (3.1 pp); Naranjeros de Hermosillo viene con mejor conversión que Jaguares de Nayarit (1.2 pp); Jaguares de Nayarit perdió el último cruce contra Naranjeros de Hermosillo (0.9 pp); Naranjeros de Hermosillo es local en el último juego de la serie (0.8 pp); Naranjeros de Hermosillo llega con mejor racha que Jaguares de Nayarit: 4 victorias contra 5 o más derrotas (0.8 pp); Jaguares de Nayarit es débil al final de la temporada y Naranjeros de Hermosillo sigue en contienda (0.7 pp); Naranjeros de Hermosillo ha rendido más de lo que esperaba el modelo que Jaguares de Nayarit en sus últimos 10 (0.5 pp); Jaguares de Nayarit trae 5 o más derrotas seguidas (0.4 pp); Jaguares de Nayarit trae más victorias de las que dice su diferencial que Naranjeros de Hermosillo (0.2 pp); Naranjeros de Hermosillo ha ganado más juegos cerrados que Jaguares de Nayarit (0.1 pp).
+- Ángulos. A favor de Naranjeros de Hermosillo: Naranjeros de Hermosillo trae el bullpen más cargado que Jaguares de Nayarit (0.2 pp); Naranjeros de Hermosillo trae mejor balance de ponches que Jaguares de Nayarit (0.2 pp); Jaguares de Nayarit juega su partido 4 seguido de visita (0.1 pp).
+- Ángulos. Del total: relevo de los dos en 3 dias contra lo normal (+0.12 carreras).
 
 **Por qué Naranjeros de Hermosillo gana**
 - A favor: nuestro modelo por su cuenta le da 65.2 %; últimos 10: 7 ganados contra 1 del rival.
-- En contra: la suma de ángulos va en contra (-9.1 pp).
+- En contra: la suma de ángulos va en contra (-8.6 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -374,12 +374,12 @@ _Lectura preliminar: se fija el día del partido._
 - Caneros de los Mochis: récord 38-29, racha L1, últimos 10: 4-6 (anota 3.6, recibe 4.7). Osciladores: forma -0.17, ataque -0.35, defensa -0.05, diferencia últimos 5 -1.2, estable, RSI10 33.
 - Algodoneros de Guasave: récord 36-28, racha W1, últimos 10: 3-7 (anota 4.7, recibe 5.3). Osciladores: forma -0.27, ataque -0.05, defensa +0.07, diferencia últimos 5 -1.5, bajando, RSI10 38.
 - Entre ellos: Algodoneros de Guasave ganó 47 de 87.
-- Ángulos. A favor de Algodoneros de Guasave: supera al modelo en sus ultimos 10 (0.2 pp); Pitagoras (record arriba de su diferencial) (0.1 pp); bullpen cargado (entradas de relevo en 3 dias) (0.1 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.1 pp); gira del visitante (2+ seguidos de visita) (0.1 pp).
-- Ángulos. A favor de Caneros de los Mochis: abridor con peor ERA pero mejor FIP que el rival (1.3 pp); revancha (perdio el ultimo cruce) (0.9 pp); ultimo juego de serie (getaway) (0.8 pp); perdio su ultimo juego (0.5 pp); racha en dosis (el mas caliente) (0.2 pp); ventaja de ponches (pitcheo - bateo) (0.1 pp); record en juegos cerrados (0.1 pp).
-- Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); BABIP en sus juegos (-0.02 carreras); ponches esperados del juego (-0.01 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+0.91 carreras).
+- Ángulos. A favor de Algodoneros de Guasave: Caneros de los Mochis ha rendido más de lo que esperaba el modelo que Algodoneros de Guasave en sus últimos 10 (0.2 pp); Algodoneros de Guasave trae más victorias de las que dice su diferencial que Caneros de los Mochis (0.1 pp); Algodoneros de Guasave trae el bullpen más cargado que Caneros de los Mochis (0.1 pp); Caneros de los Mochis viene con mejor conversión que Algodoneros de Guasave (0.1 pp); Caneros de los Mochis juega su partido 3 seguido de visita (0.1 pp).
+- Ángulos. A favor de Caneros de los Mochis: Caneros de los Mochis perdió el último cruce contra Algodoneros de Guasave (0.9 pp); Algodoneros de Guasave es local en el último juego de la serie (0.8 pp); Algodoneros de Guasave llega con mejor racha que Caneros de los Mochis: 1 victoria contra 1 derrota (0.2 pp); Caneros de los Mochis trae mejor balance de ponches que Algodoneros de Guasave (0.1 pp); Algodoneros de Guasave ha ganado más juegos cerrados que Caneros de los Mochis (0.1 pp).
+- Ángulos. Del total: BABIP en sus juegos (-0.02 carreras); ponches esperados del juego (-0.01 carreras); relevo de los dos en 3 dias contra lo normal (-0.08 carreras).
 
 **Por qué Algodoneros de Guasave gana**
 - A favor: nuestro modelo por su cuenta le da 52.7 %.
-- En contra: últimos 10: 3 ganados contra 4 del rival; la suma de ángulos va en contra (-3.3 pp); es casi un volado: 52.7 %.
+- En contra: últimos 10: 3 ganados contra 4 del rival; la suma de ángulos va en contra (-1.5 pp); es casi un volado: 52.7 %.
 
 _Lectura preliminar: se fija el día del partido._

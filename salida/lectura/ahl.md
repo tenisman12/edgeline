@@ -231,13 +231,13 @@ _Lectura fija desde 2026-12-29 19:20: ya no cambia._
 - Providence Bruins: récord 16-15, racha L4, últimos 10: 3-7 (anota 2.4, recibe 3.1). Osciladores: forma -0.33, ataque -0.30, defensa +0.14, diferencia últimos 5 -2.4, bajando, RSI10 35.
 - Wilkes-Barre/Scranton Penguins: récord 17-15, racha W5, últimos 10: 7-3 (anota 3.5, recibe 2.9). Osciladores: forma +0.20, ataque +0.08, defensa +0.00, diferencia últimos 5 +1.4, subiendo, RSI10 65.
 - Entre ellos: Wilkes-Barre/Scranton Penguins ganó 4 de 10.
-- Ángulos. A favor de Providence Bruins: gira del visitante (2+ seguidos de visita) (5.3 pp); tras perder por 4 o mas (2.9 pp); frio contra caliente (hacia el frio) (1.4 pp); racha de 5+ victorias (0.6 pp).
-- Ángulos. A favor de Wilkes-Barre/Scranton Penguins: revancha (perdio el ultimo cruce) (0.3 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
+- Ángulos. A favor de Providence Bruins: Providence Bruins juega su partido 3 seguido de visita (5.3 pp); Providence Bruins perdió su último juego por 4 o más (2.9 pp); Providence Bruins viene frío y Wilkes-Barre/Scranton Penguins caliente (1.4 pp); Wilkes-Barre/Scranton Penguins trae 5 o más victorias seguidas (0.6 pp).
+- Ángulos. A favor de Wilkes-Barre/Scranton Penguins: Wilkes-Barre/Scranton Penguins perdió el último cruce contra Providence Bruins (0.3 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.02 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (-0.01 goles).
 
 **Por qué Wilkes-Barre/Scranton Penguins gana**
 - A favor: nuestro modelo por su cuenta le da 50.4 %; últimos 10: 7 ganados contra 3 del rival.
-- En contra: la suma de ángulos va en contra (-9.8 pp); es casi un volado: 50.4 %.
+- En contra: la suma de ángulos va en contra (-9.2 pp); es casi un volado: 50.4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -261,11 +261,11 @@ _Lectura preliminar: se fija el día del partido._
 - Henderson Silver Knights: récord 19-11, racha L2, últimos 10: 6-4 (anota 2.9, recibe 2.3). Osciladores: forma -0.10, ataque -0.18, defensa -0.06, diferencia últimos 5 -1.6, estable, RSI10 65.
 - Calgary Wranglers: récord 21-12, racha W1, últimos 10: 8-2 (anota 3.8, recibe 2.2). Osciladores: forma +0.38, ataque +0.23, defensa -0.34, diferencia últimos 5 +2.2, subiendo, RSI10 86.
 - Entre ellos: Calgary Wranglers ganó 7 de 15.
-- Ángulos. A favor de Henderson Silver Knights: tras perder por 4 o mas (2.9 pp); gira del visitante (2+ seguidos de visita) (2.7 pp); ida y vuelta: revancha inmediata (0.7 pp); tras ganar por mucho (0.5 pp); revancha (perdio el ultimo cruce) (0.3 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); tras paliza (cuenta) (-0.02 goles).
+- Ángulos. A favor de Henderson Silver Knights: Henderson Silver Knights perdió su último juego por 4 o más (2.9 pp); Henderson Silver Knights juega su partido 2 seguido de visita (2.7 pp); Calgary Wranglers ganó su último juego por mucho (0.5 pp); Henderson Silver Knights perdió el último cruce contra Calgary Wranglers (0.3 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.02 goles); tras paliza (-0.02 goles).
 
 **Por qué Henderson Silver Knights gana**
-- A favor: nuestro modelo por su cuenta le da 53.2 %; la suma de ángulos va a favor (+7.0 pp).
+- A favor: nuestro modelo por su cuenta le da 53.2 %; la suma de ángulos va a favor (+5.8 pp).
 - En contra: últimos 10: 6 ganados contra 8 del rival; es casi un volado: 53.2 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -290,12 +290,12 @@ _Lectura preliminar: se fija el día del partido._
 - Syracuse Crunch: récord 12-18, racha L3, últimos 10: 3-7 (anota 3.0, recibe 3.1). Osciladores: forma -0.17, ataque +0.03, defensa +0.07, diferencia últimos 5 -0.6, estable, RSI10 48.
 - Hamilton Hammers: récord 14-19, racha W2, últimos 10: 6-4 (anota 2.5, recibe 2.5). Osciladores: forma +0.25, ataque -0.07, defensa -0.30, diferencia últimos 5 +1.2, subiendo, RSI10 50.
 - Entre ellos: Hamilton Hammers ganó 1 de 4.
-- Ángulos. A favor de Hamilton Hammers: tercer juego en 4 noches (1.5 pp); carga de 7 dias (0.3 pp); bajon tras ganarle a un fuerte (0.3 pp).
-- Ángulos. A favor de Syracuse Crunch: gira del visitante (2+ seguidos de visita) (5.3 pp); ultimo juego de gira del visitante (1.9 pp); tras ganar por mucho (0.5 pp); revancha (perdio el ultimo cruce) (0.3 pp).
-- Ángulos. Del total: segunda noche (cuenta) (+0.16 goles); carga de 7 dias (suma) (+0.02 goles); gira del visitante 3+ (-0.04 goles); tras paliza (cuenta) (-0.01 goles).
+- Ángulos. A favor de Hamilton Hammers: tercer juego de Syracuse Crunch en 4 noches (1.5 pp); Syracuse Crunch trae más juegos que Hamilton Hammers en los últimos 7 días (0.3 pp); Hamilton Hammers viene de ganarle a un fuerte y hoy enfrenta a un débil (0.3 pp).
+- Ángulos. A favor de Syracuse Crunch: Syracuse Crunch juega su partido 8 seguido de visita (5.3 pp); último juego de la gira de Syracuse Crunch (1.9 pp); Hamilton Hammers ganó su último juego por mucho (0.5 pp); Syracuse Crunch perdió el último cruce contra Hamilton Hammers (0.3 pp).
+- Ángulos. Del total: segunda noche (+0.16 goles); juegos de los dos en 7 dias contra lo normal (-0.02 goles); gira del visitante 3+ (-0.04 goles); tras paliza (-0.01 goles).
 
 **Por qué Syracuse Crunch gana**
-- A favor: nuestro modelo por su cuenta le da 53.6 %; la suma de ángulos va a favor (+5.8 pp).
+- A favor: nuestro modelo por su cuenta le da 53.6 %; la suma de ángulos va a favor (+4.2 pp).
 - En contra: últimos 10: 3 ganados contra 6 del rival; es casi un volado: 53.6 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -320,13 +320,13 @@ _Lectura preliminar: se fija el día del partido._
 - Rochester Americans: récord 22-10, racha W6, últimos 10: 8-2 (anota 4.0, recibe 2.6). Osciladores: forma +0.28, ataque +0.30, defensa -0.16, diferencia últimos 5 +1.6, subiendo, RSI10 89.
 - Hershey Bears: récord 18-12, racha L3, últimos 10: 6-4 (anota 3.5, recibe 2.9). Osciladores: forma +0.10, ataque +0.11, defensa -0.09, diferencia últimos 5 -0.6, estable, RSI10 65.
 - Entre ellos: Hershey Bears ganó 6 de 8.
-- Ángulos. A favor de Hershey Bears: tercer juego en 4 noches (1.5 pp); frio contra caliente (hacia el frio) (1.4 pp); racha de 5+ victorias (0.6 pp); visita en segunda noche, local descansado (0.4 pp); carga de 7 dias (0.3 pp); revancha (perdio el ultimo cruce) (0.3 pp).
-- Ángulos. A favor de Rochester Americans: gira del visitante (2+ seguidos de visita) (2.7 pp).
-- Ángulos. Del total: segunda noche (cuenta) (+0.08 goles); carga de 7 dias (suma) (+0.02 goles).
+- Ángulos. A favor de Hershey Bears: tercer juego de Rochester Americans en 4 noches (1.5 pp); Hershey Bears viene frío y Rochester Americans caliente (1.4 pp); Rochester Americans trae 5 o más victorias seguidas (0.6 pp); Rochester Americans juega en noches seguidas y Hershey Bears descansó (0.4 pp); Rochester Americans trae más juegos que Hershey Bears en los últimos 7 días (0.3 pp); Hershey Bears perdió el último cruce contra Rochester Americans (0.3 pp).
+- Ángulos. A favor de Rochester Americans: Rochester Americans juega su partido 2 seguido de visita (2.7 pp).
+- Ángulos. Del total: segunda noche (+0.08 goles); juegos de los dos en 7 dias contra lo normal (-0.02 goles).
 
 **Por qué Rochester Americans gana**
 - A favor: nuestro modelo por su cuenta le da 51.1 %; últimos 10: 8 ganados contra 6 del rival.
-- En contra: la suma de ángulos va en contra (-1.8 pp); es casi un volado: 51.1 %.
+- En contra: es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -350,13 +350,13 @@ _Lectura preliminar: se fija el día del partido._
 - Belleville Senators: récord 15-16, racha W2, últimos 10: 6-4 (anota 3.2, recibe 3.1). Osciladores: forma +0.20, ataque +0.12, defensa -0.10, diferencia últimos 5 -0.1, subiendo, RSI10 52.
 - Laval Rocket: récord 18-14, racha W1, últimos 10: 4-6 (anota 3.0, recibe 2.9). Osciladores: forma -0.15, ataque -0.15, defensa +0.06, diferencia últimos 5 +0.2, estable, RSI10 52.
 - Entre ellos: Laval Rocket ganó 14 de 23.
-- Ángulos. A favor de Belleville Senators: gira del visitante (2+ seguidos de visita) (2.7 pp); regreso a casa tras gira de 3+ (2.4 pp); tras prorroga o shootout (0.2 pp).
-- Ángulos. A favor de Laval Rocket: revancha (perdio el ultimo cruce) (0.3 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.06 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
+- Ángulos. A favor de Belleville Senators: Belleville Senators juega su partido 2 seguido de visita (2.7 pp); Laval Rocket vuelve a casa tras una gira de 3 o más (2.4 pp); Belleville Senators viene de tiempo extra o shootout (0.2 pp).
+- Ángulos. A favor de Laval Rocket: Laval Rocket perdió el último cruce contra Belleville Senators (0.3 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.02 goles); prorroga en el anterior (-0.06 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
 
 **Por qué Laval Rocket gana**
 - A favor: nuestro modelo por su cuenta le da 60.3 %.
-- En contra: últimos 10: 4 ganados contra 6 del rival; la suma de ángulos va en contra (-4.9 pp).
+- En contra: últimos 10: 4 ganados contra 6 del rival; la suma de ángulos va en contra (-2.6 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -380,12 +380,12 @@ _Lectura preliminar: se fija el día del partido._
 - Hartford Wolf Pack: récord 16-16, racha L1, últimos 10: 4-6 (anota 2.7, recibe 3.1). Osciladores: forma -0.03, ataque +0.01, defensa -0.02, diferencia últimos 5 +0.5, estable, RSI10 41.
 - Springfield Thunderbirds: récord 13-16, racha W2, últimos 10: 7-3 (anota 3.4, recibe 2.5). Osciladores: forma +0.25, ataque +0.17, defensa -0.15, diferencia últimos 5 +1.0, subiendo, RSI10 67.
 - Entre ellos: Springfield Thunderbirds ganó 14 de 27.
-- Ángulos. A favor de Hartford Wolf Pack: gira del visitante (2+ seguidos de visita) (2.7 pp); tras ganar por mucho (0.5 pp); revancha (perdio el ultimo cruce) (0.3 pp); tras perder en prorroga/SO (0.2 pp); tras prorroga o shootout (0.2 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.06 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
+- Ángulos. A favor de Hartford Wolf Pack: Hartford Wolf Pack juega su partido 2 seguido de visita (2.7 pp); Springfield Thunderbirds ganó su último juego por mucho (0.5 pp); Hartford Wolf Pack perdió el último cruce contra Springfield Thunderbirds (0.3 pp); Hartford Wolf Pack perdió su último juego en tiempo extra o shootout (0.2 pp); Hartford Wolf Pack viene de tiempo extra o shootout (0.2 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.02 goles); prorroga en el anterior (-0.06 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (-0.01 goles).
 
 **Por qué Springfield Thunderbirds gana**
 - A favor: nuestro modelo por su cuenta le da 53.9 %; últimos 10: 7 ganados contra 4 del rival.
-- En contra: la suma de ángulos va en contra (-3.9 pp); es casi un volado: 53.9 %.
+- En contra: la suma de ángulos va en contra (-3.6 pp); es casi un volado: 53.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -409,9 +409,9 @@ _Lectura preliminar: se fija el día del partido._
 - Chicago Wolves: récord 14-16, racha L1, últimos 10: 5-5 (anota 3.0, recibe 3.0). Osciladores: forma +0.07, ataque +0.05, defensa -0.07, diferencia últimos 5 -0.2, estable, RSI10 50.
 - Milwaukee Admirals: récord 21-10, racha W1, últimos 10: 8-2 (anota 3.7, recibe 2.3). Osciladores: forma +0.23, ataque +0.34, defensa -0.14, diferencia últimos 5 +1.7, subiendo, RSI10 89.
 - Entre ellos: Milwaukee Admirals ganó 17 de 30.
-- Ángulos. A favor de Chicago Wolves: tras ganar por mucho (0.5 pp); revancha (perdio el ultimo cruce) (0.3 pp).
-- Ángulos. A favor de Milwaukee Admirals: un dia de diferencia de descanso (0.2 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); tras paliza (cuenta) (-0.01 goles).
+- Ángulos. A favor de Chicago Wolves: Milwaukee Admirals ganó su último juego por mucho (0.5 pp); Chicago Wolves perdió el último cruce contra Milwaukee Admirals (0.3 pp).
+- Ángulos. A favor de Milwaukee Admirals: Chicago Wolves descansó un día más que Milwaukee Admirals (0.2 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.02 goles); tras paliza (-0.01 goles).
 
 **Por qué Milwaukee Admirals gana**
 - A favor: nuestro modelo por su cuenta le da 56.6 %; últimos 10: 8 ganados contra 5 del rival.
@@ -439,9 +439,9 @@ _Lectura preliminar: se fija el día del partido._
 - San Jose Barracuda: récord 16-16, racha W2, últimos 10: 8-2 (anota 4.2, recibe 3.2). Osciladores: forma +0.45, ataque +0.46, defensa -0.14, diferencia últimos 5 +2.1, subiendo, RSI10 81.
 - San Diego Gulls: récord 15-17, racha L2, últimos 10: 4-6 (anota 3.4, recibe 4.2). Osciladores: forma -0.10, ataque +0.02, defensa +0.35, diferencia últimos 5 -0.8, estable, RSI10 33.
 - Entre ellos: San Diego Gulls ganó 11 de 21.
-- Ángulos. A favor de San Diego Gulls: revancha (perdio el ultimo cruce) (0.3 pp); tras perder en prorroga/SO (0.2 pp); tras prorroga o shootout (0.2 pp).
-- Ángulos. A favor de San Jose Barracuda: gira del visitante (2+ seguidos de visita) (5.3 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.06 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
+- Ángulos. A favor de San Diego Gulls: San Diego Gulls perdió el último cruce contra San Jose Barracuda (0.3 pp); San Diego Gulls perdió su último juego en tiempo extra o shootout (0.2 pp); San Diego Gulls viene de tiempo extra o shootout (0.2 pp).
+- Ángulos. A favor de San Jose Barracuda: San Jose Barracuda juega su partido 8 seguido de visita (5.3 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.02 goles); prorroga en el anterior (-0.06 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
 
 **Por qué San Diego Gulls gana**
 - A favor: nuestro modelo por su cuenta le da 52.1 %.
@@ -469,12 +469,12 @@ _Lectura preliminar: se fija el día del partido._
 - Abbotsford Canucks: récord 15-16, racha L1, últimos 10: 6-4 (anota 3.3, recibe 2.8). Osciladores: forma +0.12, ataque +0.18, defensa -0.05, diferencia últimos 5 -0.2, estable, RSI10 62.
 - Manitoba Moose: récord 21-14, racha W1, últimos 10: 5-5 (anota 3.4, recibe 3.4). Osciladores: forma -0.05, ataque +0.14, defensa +0.14, diferencia últimos 5 -1.2, estable, RSI10 50.
 - Entre ellos: Manitoba Moose ganó 3 de 9.
-- Ángulos. A favor de Abbotsford Canucks: gira del visitante (2+ seguidos de visita) (5.3 pp); ida y vuelta: revancha inmediata (0.7 pp); revancha (perdio el ultimo cruce) (0.3 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); gira del visitante 3+ (-0.04 goles).
+- Ángulos. A favor de Abbotsford Canucks: Abbotsford Canucks juega su partido 4 seguido de visita (5.3 pp); Abbotsford Canucks perdió el último cruce contra Manitoba Moose (0.3 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.02 goles); gira del visitante 3+ (-0.04 goles).
 
 **Por qué Manitoba Moose gana**
 - A favor: nuestro modelo por su cuenta le da 52.3 %.
-- En contra: últimos 10: 5 ganados contra 6 del rival; la suma de ángulos va en contra (-6.3 pp); es casi un volado: 52.3 %.
+- En contra: últimos 10: 5 ganados contra 6 del rival; la suma de ángulos va en contra (-5.6 pp); es casi un volado: 52.3 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -498,13 +498,13 @@ _Lectura preliminar: se fija el día del partido._
 - Chicago Wolves: récord 14-16, racha L1, últimos 10: 5-5 (anota 3.0, recibe 3.0). Osciladores: forma +0.07, ataque +0.05, defensa -0.07, diferencia últimos 5 -0.2, estable, RSI10 50.
 - Rockford IceHogs: récord 13-19, racha L1, últimos 10: 6-4 (anota 3.5, recibe 3.7). Osciladores: forma +0.20, ataque +0.40, defensa +0.12, diferencia últimos 5 +1.4, subiendo, RSI10 46.
 - Entre ellos: Rockford IceHogs ganó 9 de 26.
-- Ángulos. A favor de Chicago Wolves: racha de victorias cortada (1.4 pp); carga de 7 dias (0.3 pp); revancha (perdio el ultimo cruce) (0.3 pp).
-- Ángulos. A favor de Rockford IceHogs: tras perder por 4 o mas (2.9 pp); un dia de diferencia de descanso (0.2 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
+- Ángulos. A favor de Chicago Wolves: Chicago Wolves juega su partido 2 seguido de visita (2.7 pp); Chicago Wolves perdió el último cruce contra Rockford IceHogs (0.3 pp).
+- Ángulos. A favor de Rockford IceHogs: Chicago Wolves juega en noches seguidas y Rockford IceHogs descansó (0.4 pp).
+- Ángulos. Del total: segunda noche (+0.08 goles); juegos de los dos en 7 dias contra lo normal (-0.01 goles).
 
 **Por qué Chicago Wolves gana**
-- A favor: nuestro modelo por su cuenta le da 54.1 %.
-- En contra: últimos 10: 5 ganados contra 6 del rival; la suma de ángulos va en contra (-1.0 pp); es casi un volado: 54.1 %.
+- A favor: nuestro modelo por su cuenta le da 54.1 %; la suma de ángulos va a favor (+2.6 pp).
+- En contra: últimos 10: 5 ganados contra 6 del rival; es casi un volado: 54.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -528,12 +528,12 @@ _Lectura preliminar: se fija el día del partido._
 - Milwaukee Admirals: récord 21-10, racha W1, últimos 10: 8-2 (anota 3.7, recibe 2.3). Osciladores: forma +0.23, ataque +0.34, defensa -0.14, diferencia últimos 5 +1.7, subiendo, RSI10 89.
 - Grand Rapids Griffins: récord 23-10, racha W1, últimos 10: 6-4 (anota 3.1, recibe 2.6). Osciladores: forma -0.05, ataque -0.18, defensa -0.04, diferencia últimos 5 -0.6, estable, RSI10 61.
 - Entre ellos: Grand Rapids Griffins ganó 13 de 24.
-- Ángulos. A favor de Grand Rapids Griffins: tras ganar por mucho (0.5 pp).
-- Ángulos. A favor de Milwaukee Admirals: revancha (perdio el ultimo cruce) (0.3 pp); un dia de diferencia de descanso (0.2 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
+- Ángulos. A favor de Grand Rapids Griffins: tercer juego de Milwaukee Admirals en 4 noches (1.5 pp); Milwaukee Admirals juega en noches seguidas y Grand Rapids Griffins descansó (0.4 pp); Milwaukee Admirals trae más juegos que Grand Rapids Griffins en los últimos 7 días (0.3 pp).
+- Ángulos. A favor de Milwaukee Admirals: Milwaukee Admirals perdió el último cruce contra Grand Rapids Griffins (0.3 pp).
+- Ángulos. Del total: segunda noche (+0.08 goles); juegos de los dos en 7 dias contra lo normal (-0.02 goles).
 
 **Por qué Grand Rapids Griffins gana**
-- A favor: nuestro modelo por su cuenta le da 56.2 %.
+- A favor: nuestro modelo por su cuenta le da 56.2 %; la suma de ángulos va a favor (+1.2 pp).
 - En contra: últimos 10: 6 ganados contra 8 del rival.
 
 _Lectura preliminar: se fija el día del partido._
@@ -558,12 +558,12 @@ _Lectura preliminar: se fija el día del partido._
 - Colorado Eagles: récord 12-20, racha L2, últimos 10: 3-7 (anota 3.3, recibe 3.9). Osciladores: forma -0.12, ataque +0.07, defensa +0.22, diferencia últimos 5 +0.0, estable, RSI10 35.
 - Tucson Roadrunners: récord 21-11, racha W3, últimos 10: 5-5 (anota 2.7, recibe 2.8). Osciladores: forma -0.12, ataque -0.19, defensa +0.08, diferencia últimos 5 -0.6, estable, RSI10 47.
 - Entre ellos: Tucson Roadrunners ganó 7 de 21.
-- Ángulos. A favor de Colorado Eagles: gira del visitante (2+ seguidos de visita) (2.7 pp); ida y vuelta: revancha inmediata (0.7 pp); carga de 7 dias (0.3 pp); revancha (perdio el ultimo cruce) (0.3 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles).
+- Ángulos. A favor de Colorado Eagles: Colorado Eagles juega su partido 2 seguido de visita (2.7 pp); Tucson Roadrunners trae más juegos que Colorado Eagles en los últimos 7 días (0.3 pp); Colorado Eagles perdió el último cruce contra Tucson Roadrunners (0.3 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.02 goles).
 
 **Por qué Tucson Roadrunners gana**
 - A favor: nuestro modelo por su cuenta le da 57.1 %; últimos 10: 5 ganados contra 3 del rival.
-- En contra: la suma de ángulos va en contra (-4.0 pp).
+- En contra: la suma de ángulos va en contra (-3.3 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -587,12 +587,12 @@ _Lectura preliminar: se fija el día del partido._
 - Texas Stars: récord 8-23, racha L9, últimos 10: 1-9 (anota 1.6, recibe 3.0). Osciladores: forma -0.35, ataque -0.47, defensa -0.14, diferencia últimos 5 -1.1, bajando, RSI10 15.
 - Iowa Wild: récord 12-20, racha W1, últimos 10: 4-6 (anota 2.9, recibe 3.2). Osciladores: forma +0.00, ataque +0.07, defensa +0.04, diferencia últimos 5 +0.3, estable, RSI10 41.
 - Entre ellos: Iowa Wild ganó 11 de 19.
-- Ángulos. A favor de Texas Stars: gira del visitante (2+ seguidos de visita) (2.7 pp); ida y vuelta: revancha inmediata (0.7 pp); racha de 5+ derrotas (0.4 pp); carga de 7 dias (0.3 pp); revancha (perdio el ultimo cruce) (0.3 pp); tras perder en prorroga/SO (0.2 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.11 goles).
+- Ángulos. A favor de Texas Stars: Texas Stars juega su partido 2 seguido de visita (2.7 pp); Texas Stars trae 5 o más derrotas seguidas (0.4 pp); Iowa Wild trae más juegos que Texas Stars en los últimos 7 días (0.3 pp); Texas Stars perdió el último cruce contra Iowa Wild (0.3 pp); Texas Stars perdió su último juego en tiempo extra o shootout (0.2 pp).
+- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.02 goles); prorroga en el anterior (-0.11 goles).
 
 **Por qué Iowa Wild gana**
 - A favor: nuestro modelo por su cuenta le da 52.9 %; últimos 10: 4 ganados contra 1 del rival.
-- En contra: la suma de ángulos va en contra (-4.6 pp); es casi un volado: 52.9 %.
+- En contra: la suma de ángulos va en contra (-3.9 pp); es casi un volado: 52.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -616,12 +616,13 @@ _Lectura preliminar: se fija el día del partido._
 - San Diego Gulls: récord 15-17, racha L2, últimos 10: 4-6 (anota 3.4, recibe 4.2). Osciladores: forma -0.10, ataque +0.02, defensa +0.35, diferencia últimos 5 -0.8, estable, RSI10 33.
 - Coachella Valley Firebirds: récord 16-17, racha W2, últimos 10: 3-7 (anota 3.0, recibe 3.4). Osciladores: forma -0.30, ataque -0.05, defensa +0.14, diferencia últimos 5 -0.0, bajando, RSI10 43.
 - Entre ellos: Coachella Valley Firebirds ganó 14 de 20.
-- Ángulos. A favor de San Diego Gulls: tras ganar por mucho (0.5 pp); revancha (perdio el ultimo cruce) (0.3 pp); tras perder en prorroga/SO (0.2 pp); tras prorroga o shootout (0.2 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.06 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
+- Ángulos. A favor de Coachella Valley Firebirds: San Diego Gulls juega en noches seguidas y Coachella Valley Firebirds descansó (0.4 pp); San Diego Gulls trae más juegos que Coachella Valley Firebirds en los últimos 7 días (0.3 pp).
+- Ángulos. A favor de San Diego Gulls: San Diego Gulls perdió el último cruce contra Coachella Valley Firebirds (0.3 pp).
+- Ángulos. Del total: segunda noche (+0.08 goles); juegos de los dos en 7 dias contra lo normal (-0.02 goles).
 
 **Por qué Coachella Valley Firebirds gana**
 - A favor: nuestro modelo por su cuenta le da 52.6 %.
-- En contra: últimos 10: 3 ganados contra 4 del rival; la suma de ángulos va en contra (-1.2 pp); es casi un volado: 52.6 %.
+- En contra: últimos 10: 3 ganados contra 4 del rival; es casi un volado: 52.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -645,12 +646,12 @@ _Lectura preliminar: se fija el día del partido._
 - San Jose Barracuda: récord 16-16, racha W2, últimos 10: 8-2 (anota 4.2, recibe 3.2). Osciladores: forma +0.45, ataque +0.46, defensa -0.14, diferencia últimos 5 +2.1, subiendo, RSI10 81.
 - Ontario Reign: récord 17-15, racha L1, últimos 10: 5-5 (anota 2.6, recibe 3.1). Osciladores: forma -0.07, ataque -0.13, defensa +0.17, diferencia últimos 5 -1.8, estable, RSI10 38.
 - Entre ellos: Ontario Reign ganó 8 de 18.
-- Ángulos. A favor de Ontario Reign: tras perder por 4 o mas (2.9 pp); revancha (perdio el ultimo cruce) (0.3 pp).
-- Ángulos. A favor de San Jose Barracuda: gira del visitante (2+ seguidos de visita) (5.3 pp); regreso a casa tras gira de 3+ (2.4 pp); ultimo juego de gira del visitante (1.9 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
+- Ángulos. A favor de Ontario Reign: San Jose Barracuda juega en noches seguidas y Ontario Reign descansó (0.4 pp); San Jose Barracuda trae más juegos que Ontario Reign en los últimos 7 días (0.3 pp); Ontario Reign perdió el último cruce contra San Jose Barracuda (0.3 pp).
+- Ángulos. A favor de San Jose Barracuda: San Jose Barracuda juega su partido 9 seguido de visita (5.3 pp); Ontario Reign vuelve a casa tras una gira de 3 o más (2.4 pp); último juego de la gira de San Jose Barracuda (1.9 pp).
+- Ángulos. Del total: segunda noche (+0.08 goles); juegos de los dos en 7 dias contra lo normal (-0.02 goles); gira del visitante 3+ (-0.04 goles).
 
 **Por qué Ontario Reign gana**
 - A favor: nuestro modelo por su cuenta le da 54.0 %.
-- En contra: últimos 10: 5 ganados contra 8 del rival; la suma de ángulos va en contra (-6.5 pp); es casi un volado: 54.0 %.
+- En contra: últimos 10: 5 ganados contra 8 del rival; la suma de ángulos va en contra (-4.7 pp); es casi un volado: 54.0 %.
 
 _Lectura preliminar: se fija el día del partido._

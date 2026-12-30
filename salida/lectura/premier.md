@@ -116,9 +116,10 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - Coventry City: récord 5-1-11, racha L1, últimos 10: 3-6, 1 empate (anota 1.2, recibe 2.3). Osciladores: forma +0.06, ataque +0.40, defensa +0.15, diferencia últimos 5 -0.7, estable, RSI10 24.
 - Clima: 5 °C, viento 12 km/h, lluvia 57 %.
 - Mercado: Coventry City pasó de 32.4 % a 27.6 % desde la apertura; total quieto en 2.5.
-- Ángulos. A favor de Brentford: perdio su ultimo juego (0.9 pp); racha en dosis (el mas caliente) (0.5 pp); supera al modelo en sus ultimos 10 (0.3 pp).
-- Ángulos. A favor de Coventry City: dominio de tiros o yardas (1.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); diferencia de descanso (0.6 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
-- Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); goles por tiro a puerta en sus juegos (+0.04 goles); volumen de tiros a puerta en sus juegos (+0.06 goles).
+- Ángulos. A favor de Brentford: Coventry City perdió su último juego y Brentford no (0.9 pp); Brentford llega con mejor racha que Coventry City: sin racha (empató) contra 1 derrota (0.5 pp).
+- Ángulos. A favor de Coventry City: Coventry City domina más que Brentford en tiros o yardas (1.5 pp); Brentford viene con mejor conversión que Coventry City (0.8 pp); Brentford descansó más que Coventry City (0.6 pp); Coventry City trae más victorias de las que dice su diferencial que Brentford (0.0 pp).
+- Ángulos. Del total: descanso corto, 3 dias o menos (+0.02 goles); goles por tiro a puerta en sus juegos (+0.04 goles); volumen de tiros a puerta en sus juegos (+0.06 goles).
+- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
 
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 59.6 %; sus últimos 10 juegos promedian 3.0 en total; los ángulos del total suman +0.12.
@@ -126,7 +127,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 
 **Por qué Brentford gana**
 - A favor: nuestro modelo por su cuenta le da 52.1 %; últimos 10: 4 ganados contra 3 del rival; la línea se movió 4.8 puntos hacia este lado.
-- En contra: la suma de ángulos va en contra (-1.2 pp); al momio de hoy (1.71) el valor esperado es -3.3 %.
+- En contra: al momio de hoy (1.71) el valor esperado es -3.3 %; la suma de ángulos va en contra (-1.5 pp).
 
 _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 
@@ -150,9 +151,10 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Entre ellos: Newcastle United ganó 6 de 8.
 - Clima: 4 °C, viento 8 km/h, lluvia 0 %.
 - Mercado: Newcastle United pasó de 60.8 % a 64.6 % desde la apertura; total quieto en 2.5.
-- Ángulos. A favor de Newcastle United: dominio de tiros o yardas (1.6 pp); supera al modelo en sus ultimos 10 (0.1 pp).
-- Ángulos. A favor de Nottingham Forest: persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (1.4 pp); diferencia de descanso (0.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.6 pp); record en juegos cerrados (0.1 pp); perdio cerrado su ultimo juego (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
-- Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); volumen de tiros a puerta en sus juegos (-0.06 goles).
+- Ángulos. A favor de Newcastle United: Newcastle United domina más que Nottingham Forest en tiros o yardas (1.6 pp).
+- Ángulos. A favor de Nottingham Forest: Newcastle United descansó más que Nottingham Forest (0.6 pp); Newcastle United viene con mejor conversión que Nottingham Forest (0.6 pp); Nottingham Forest ha ganado más juegos cerrados que Newcastle United (0.1 pp); Newcastle United perdió cerrado su último juego (0.1 pp); Nottingham Forest trae más victorias de las que dice su diferencial que Newcastle United (0.0 pp).
+- Ángulos. Del total: descanso corto, 3 dias o menos (+0.02 goles); volumen de tiros a puerta en sus juegos (-0.06 goles).
+- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
 
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 51.9 %.
@@ -181,12 +183,13 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Entre ellos: Manchester United ganó 1 de 2.
 - Clima: 4 °C, viento 13 km/h, lluvia 96 %.
 - Mercado: Manchester United pasó de 73.4 % a 79.6 % desde la apertura; total quieto en 2.5.
-- Ángulos. A favor de Manchester United: dominio de tiros o yardas (2.5 pp); mirando adelante (0.7 pp); diferencia de descanso (0.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.5 pp).
-- Ángulos. A favor de Sunderland: record en juegos cerrados (0.3 pp); supera al modelo en sus ultimos 10 (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
-- Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); goles por tiro a puerta en sus juegos (-0.01 goles); volumen de tiros a puerta en sus juegos (+0.03 goles).
+- Ángulos. A favor de Manchester United: Manchester United domina más que Sunderland en tiros o yardas (2.5 pp); Sunderland descansó más que Manchester United (0.6 pp); Sunderland viene con mejor conversión que Manchester United (0.5 pp).
+- Ángulos. A favor de Sunderland: Sunderland ha ganado más juegos cerrados que Manchester United (0.3 pp); Sunderland trae más victorias de las que dice su diferencial que Manchester United (0.0 pp).
+- Ángulos. Del total: descanso corto, 3 dias o menos (+0.02 goles); goles por tiro a puerta en sus juegos (-0.01 goles); volumen de tiros a puerta en sus juegos (+0.03 goles).
+- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
 
 **Por qué Manchester United gana**
-- A favor: la suma de ángulos va a favor (+3.9 pp); la línea se movió 6.2 puntos hacia este lado.
+- A favor: la línea se movió 6.2 puntos hacia este lado; la suma de ángulos va a favor (+3.2 pp).
 - En contra: nuestro modelo por su cuenta le da 46.3 %; últimos 10: 2 ganados contra 3 del rival; al momio de hoy (1.54) el valor esperado es -2.7 %.
 
 **Por qué Over 2.5**
@@ -215,12 +218,13 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Entre ellos: Fulham ganó 1 de 8.
 - Clima: 7 °C, viento 13 km/h, lluvia 19 %.
 - Mercado: Fulham pasó de 24.1 % a 19.0 % desde la apertura; total quieto en 2.5.
-- Ángulos. A favor de Arsenal: dominio de tiros o yardas (5.3 pp); racha en dosis (el mas caliente) (1.5 pp); perdio su ultimo juego (0.9 pp); tras perder por 3 o mas (0.8 pp); sequia de anotacion (0.7 pp); diferencia de descanso (0.6 pp); record en juegos cerrados (0.4 pp); derbi (el no favorito) (0.3 pp); supera al modelo en sus ultimos 10 (0.3 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
-- Ángulos. A favor de Fulham: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp).
-- Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); derbi (misma ciudad) (-0.15 goles); tras paliza (cuenta) (-0.06 goles); sequia de anotacion (cuenta) (+0.02 goles); volumen de tiros a puerta en sus juegos (+0.03 goles).
+- Ángulos. A favor de Arsenal: Arsenal domina más que Fulham en tiros o yardas (5.3 pp); Arsenal llega con mejor racha que Fulham: sin racha (empató) contra 3 derrotas (1.5 pp); Fulham perdió su último juego y Arsenal no (0.9 pp); Fulham perdió su último partido por 3 o más (0.8 pp); Fulham trae sequía de anotación (0.7 pp); Fulham descansó más que Arsenal (0.6 pp); Arsenal ha ganado más juegos cerrados que Fulham (0.4 pp); Fulham es el no favorito del derbi (0.3 pp); Arsenal trae más victorias de las que dice su diferencial que Fulham (0.0 pp).
+- Ángulos. A favor de Fulham: Arsenal viene con mejor conversión que Fulham (0.8 pp).
+- Ángulos. Del total: descanso corto, 3 dias o menos (+0.02 goles); derbi (misma ciudad) (-0.15 goles); tras paliza (-0.06 goles); sequia de anotacion (+0.02 goles); volumen de tiros a puerta en sus juegos (+0.03 goles).
+- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
 
 **Por qué Arsenal gana**
-- A favor: nuestro modelo por su cuenta le da 57.4 %; últimos 10: 5 ganados contra 1 del rival; la suma de ángulos va a favor (+10.0 pp); la línea se movió 5.1 puntos hacia este lado.
+- A favor: nuestro modelo por su cuenta le da 57.4 %; últimos 10: 5 ganados contra 1 del rival; la línea se movió 5.1 puntos hacia este lado; la suma de ángulos va a favor (+8.8 pp).
 - En contra: al momio de hoy (1.53) el valor esperado es -3.0 %.
 
 _Lectura fija desde 2026-12-30 10:16: ya no cambia._
@@ -245,9 +249,10 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Entre ellos: Crystal Palace ganó 2 de 8.
 - Clima: 7 °C, viento 13 km/h, lluvia 19 %.
 - Mercado: Crystal Palace pasó de 39.4 % a 35.7 % desde la apertura; total quieto en 2.5.
-- Ángulos. A favor de AFC Bournemouth: dominio de tiros o yardas (5.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); mirando adelante (0.7 pp); supera al modelo en sus ultimos 10 (0.3 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
-- Ángulos. A favor de Crystal Palace: perdio su ultimo juego (0.9 pp); diferencia de descanso (0.6 pp); racha en dosis (el mas caliente) (0.5 pp); perdio cerrado su ultimo juego (0.1 pp).
-- Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); goles por tiro a puerta en sus juegos (+0.05 goles); volumen de tiros a puerta en sus juegos (+0.06 goles).
+- Ángulos. A favor de AFC Bournemouth: AFC Bournemouth domina más que Crystal Palace en tiros o yardas (5.6 pp); Crystal Palace viene con mejor conversión que AFC Bournemouth (0.8 pp); AFC Bournemouth ha ganado más juegos cerrados que Crystal Palace (0.1 pp); AFC Bournemouth trae más victorias de las que dice su diferencial que Crystal Palace (0.0 pp).
+- Ángulos. A favor de Crystal Palace: el modelo eligió a AFC Bournemouth, perdió y hoy lo vuelve a elegir (1.4 pp); AFC Bournemouth perdió su último juego y Crystal Palace no (0.9 pp); AFC Bournemouth descansó más que Crystal Palace (0.6 pp); Crystal Palace llega con mejor racha que AFC Bournemouth: sin racha (empató) contra 1 derrota (0.5 pp); AFC Bournemouth perdió cerrado su último juego (0.1 pp).
+- Ángulos. Del total: descanso corto, 3 dias o menos (+0.02 goles); goles por tiro a puerta en sus juegos (+0.05 goles); volumen de tiros a puerta en sus juegos (+0.06 goles).
+- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
 
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 52.5 %; sus últimos 10 juegos promedian 3.0 en total; los ángulos del total suman +0.13.
@@ -276,12 +281,13 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Entre ellos: Ipswich Town ganó 1 de 2.
 - Clima: 6 °C, viento 15 km/h, lluvia 1 %.
 - Mercado: Ipswich Town pasó de 27.9 % a 25.3 % desde la apertura; total de 3.5 a 2.5.
-- Ángulos. A favor de Chelsea: dominio de tiros o yardas (5.6 pp); sequia de anotacion (0.7 pp); diferencia de descanso (0.6 pp); racha en dosis (el mas caliente) (0.5 pp); supera al modelo en sus ultimos 10 (0.2 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
-- Ángulos. A favor de Ipswich Town: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp).
-- Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); sequia de anotacion (cuenta) (+0.02 goles); goles por tiro a puerta en sus juegos (-0.04 goles); volumen de tiros a puerta en sus juegos (-0.04 goles).
+- Ángulos. A favor de Chelsea: Chelsea domina más que Ipswich Town en tiros o yardas (5.6 pp); Ipswich Town trae sequía de anotación (0.7 pp); Ipswich Town descansó más que Chelsea (0.6 pp); Chelsea llega con mejor racha que Ipswich Town: 1 victoria contra sin racha (empató) (0.5 pp); Chelsea ha ganado más juegos cerrados que Ipswich Town (0.1 pp); Chelsea trae más victorias de las que dice su diferencial que Ipswich Town (0.0 pp).
+- Ángulos. A favor de Ipswich Town: Chelsea viene con mejor conversión que Ipswich Town (0.8 pp).
+- Ángulos. Del total: descanso corto, 3 dias o menos (+0.02 goles); sequia de anotacion (+0.02 goles); goles por tiro a puerta en sus juegos (-0.04 goles); volumen de tiros a puerta en sus juegos (-0.04 goles).
+- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
 
 **Por qué Chelsea gana**
-- A favor: nuestro modelo por su cuenta le da 56.2 %; últimos 10: 4 ganados contra 0 del rival; la suma de ángulos va a favor (+6.9 pp); la línea se movió 2.7 puntos hacia este lado.
+- A favor: nuestro modelo por su cuenta le da 56.2 %; últimos 10: 4 ganados contra 0 del rival; la línea se movió 2.7 puntos hacia este lado; la suma de ángulos va a favor (+6.7 pp).
 - En contra: al momio de hoy (1.69) el valor esperado es -3.0 %.
 
 **Por qué Over 2.5**
@@ -310,9 +316,10 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Entre ellos: Aston Villa ganó 1 de 10.
 - Clima: 4 °C, viento 16 km/h, lluvia 28 %.
 - Mercado: Aston Villa pasó de 45.5 % a 50.5 % desde la apertura; total quieto en 3.5.
-- Ángulos. A favor de Aston Villa: dominio de tiros o yardas (1.9 pp); racha en dosis (el mas caliente) (1.5 pp); supera al modelo en sus ultimos 10 (0.3 pp).
-- Ángulos. A favor de Liverpool: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
+- Ángulos. A favor de Aston Villa: Aston Villa domina más que Liverpool en tiros o yardas (1.9 pp); Aston Villa llega con mejor racha que Liverpool: 3 victorias contra sin racha (empató) (1.5 pp).
+- Ángulos. A favor de Liverpool: Aston Villa viene con mejor conversión que Liverpool (0.8 pp); Liverpool ha ganado más juegos cerrados que Aston Villa (0.1 pp); Liverpool trae más victorias de las que dice su diferencial que Aston Villa (0.0 pp).
 - Ángulos. Del total: goles por tiro a puerta en sus juegos (+0.01 goles); volumen de tiros a puerta en sus juegos (+0.04 goles).
+- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
 
 **Por qué Under 3.5**
 - A favor: nuestro modelo por su cuenta le da 65.4 %; sus últimos 10 juegos promedian 3.0 en total.
