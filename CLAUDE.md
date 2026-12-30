@@ -89,6 +89,9 @@ Las secciones de abajo explican como se construye y se mide; no son instruccione
   102 de 177 (57.6 %) los de 60 a 65 %; 2018-22: 47 de 62 y 111 de 177. Son unos 13 al ano y el modelo promete 68 %: no prometer 79 %. Mismo monto.
 - Local de LMP +1.5 pagando 1.75 o mas: SOLO seguimiento, sin dinero (`utilidades/local_mas15_lmp.py` -> `salida/local_mas15_lmp.json`). Historia 127 de
   198 (64.1 %), 2024+ 59.7 %. No se da como pick; con 100 juegos en vivo se le lleva a Alejandro. `trabajo/minar/2026-12-29_super_learner.md`.
+- Perro de LMP con +1.5 (30-dic-2026, Alejandro: "Seguirlos sin dinero"): SOLO seguimiento (`utilidades/perro_carreras_lmp.py` -> `salida/perro_carreras_lmp.json`).
+  Cuenta si va 0-2 en la serie (juego 3) o si es local con total de 9 o mas. Historia 405 de 595 (68.1 %, momio 1.72). No se da como pick; con 100
+  juegos en vivo se le lleva a Alejandro. `trabajo/minar/2026-12-30_angulos_beisbol.md`.
 - Spread de NCAAB: SOLO seguimiento, sin dinero (29-dic-2026, Alejandro: "Seguirlo sin dinero"; `utilidades/spread_ncaamb.py` -> `salida/spread_ncaamb.json`).
   Modelo congelado con jugada por jugada. Historia p >= 54 %: 3,090 de 5,685 (54.4 %); con lineas guardadas antes del juego en nov-dic 2026, 68 de 132.
   No se da como pick; con 300 en vivo se le lleva a Alejandro. Medicion: rama datos-externos, `utilidades/externos/`.
