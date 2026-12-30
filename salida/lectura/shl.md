@@ -31,7 +31,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 71.7 %; últimos 10: 8 ganados contra 5 del rival; la suma de ángulos va a favor (+1.8 pp).
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 11:19: ya no cambia._
 
 ---
 
@@ -63,7 +63,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 80.4 %; últimos 10: 6 ganados contra 2 del rival.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 11:19: ya no cambia._
 
 ---
 
@@ -95,7 +95,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 50.7 %; la suma de ángulos va a favor (+1.9 pp).
 - En contra: últimos 10: 3 ganados contra 6 del rival.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 11:19: ya no cambia._
 
 ---
 
@@ -126,7 +126,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: solo la probabilidad de la lectura.
 - En contra: nuestro modelo por su cuenta le da 39.1 %; últimos 10: 5 ganados contra 6 del rival.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 11:19: ya no cambia._
 
 ---
 
@@ -156,7 +156,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 62.9 %; últimos 10: 6 ganados contra 5 del rival; la suma de ángulos va a favor (+1.0 pp).
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 11:19: ya no cambia._
 
 ---
 
@@ -186,4 +186,4 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 66.3 %; últimos 10: 5 ganados contra 4 del rival.
 - En contra: la suma de ángulos va en contra (-1.4 pp).
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 11:19: ya no cambia._

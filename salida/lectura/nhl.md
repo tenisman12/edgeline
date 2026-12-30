@@ -585,8 +585,9 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 ### Pittsburgh Penguins @ Ottawa Senators
 2026-12-31, 13:00 h CDMX · Canadian Tire Centre
 
-- Pick 1: **Ottawa Senators gana**: 63.1 % de probabilidad, momio 1.52 (-192) en DraftKings, EV -4.0 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
-- Pick 2: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 1, moneyline: **Ottawa Senators gana**: 63.1 % de probabilidad, momio 1.52 (-192) en Draft Kings, EV -4.0 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
+- Pick 2, total: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- **El mejor de los dos: Ottawa Senators gana.** Es más probable: 63.1 % contra 53.2 %; valor esperado -4.0 % contra -4.2 %. A su momio de hoy no conviene: solo desde 1.59.
 
 **Predicciones**
 - Marcador esperado: Pittsburgh Penguins 2.9, Ottawa Senators 3.6 (total 6.5)
@@ -623,13 +624,15 @@ _Lectura preliminar: se fija el día del partido._
 ### Carolina Hurricanes @ Detroit Red Wings
 2026-12-31, 13:00 h CDMX · Little Caesars Arena
 
-- Pick 1: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 1, total: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 2, moneyline: **Carolina Hurricanes gana**: 70.5 % de probabilidad, momio 1.36 (-278) en Draft Kings, EV -4.1 %. Conviene desde 1.42 (-238). Monto: 1,000 MXN solo a 1.42 (-238) o mejor.
+- **El mejor de los dos: Under 6.5.** Aunque es menos probable: 53.2 % contra 70.5 %; el otro paga muy poco (1.36). A su momio de hoy no conviene: solo desde 1.88.
 
 **Predicciones**
-- Marcador esperado: Carolina Hurricanes 3.8, Detroit Red Wings 2.7 (total 6.5)
-- Ganador: Carolina Hurricanes, 70.0 % (línea de la casa sin comisión)
+- Marcador esperado: Carolina Hurricanes 3.8, Detroit Red Wings 2.6 (total 6.5)
+- Ganador: Carolina Hurricanes, 70.5 % (línea de la casa sin comisión)
 - Total: Under 6.5, 53.2 % (línea de la casa sin comisión)
-- Hándicap: Carolina Hurricanes -1.5, 51.1 % (línea de la casa sin comisión)
+- Hándicap: Detroit Red Wings +1.5, 51.1 % (línea de la casa sin comisión)
 - Goles por equipo: Detroit Red Wings: Under 3.5, 72.7 % (nuestro modelo)
 - Goles por equipo: Carolina Hurricanes: Over 3.5, 55.4 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Carolina Hurricanes 68.8 %, marcador 3.8 a 2.5 (visita, local). Es referencia, no otro pick.
@@ -640,7 +643,7 @@ _Lectura preliminar: se fija el día del partido._
 - Detroit Red Wings: récord 15-25, racha L1, últimos 10: 5-5 (anota 3.8, recibe 3.0). Osciladores: forma +0.20, ataque +0.48, defensa -0.14, diferencia últimos 5 +2.1, subiendo, RSI10 67.
 - Entre ellos: Detroit Red Wings ganó 11 de 29.
 - Bajas. Detroit Red Wings: Viktor Arvidsson (Injured Reserve), Sam Montembeault (Injured Reserve), Mason Appleton (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5.
+- Mercado: Detroit Red Wings pasó de 30.0 % a 29.5 % desde la apertura; total quieto en 6.5.
 - Ángulos. A favor de Carolina Hurricanes: Carolina Hurricanes domina más que Detroit Red Wings en tiros o yardas (4.4 pp); Carolina Hurricanes ha ganado más juegos cerrados que Detroit Red Wings (1.4 pp); Carolina Hurricanes trae más victorias de las que dice su diferencial que Detroit Red Wings (0.4 pp); Carolina Hurricanes juega su partido 2 seguido de visita (0.3 pp).
 - Ángulos. A favor de Detroit Red Wings: Carolina Hurricanes ha rendido más de lo que esperaba el modelo que Detroit Red Wings en sus últimos 10 (1.1 pp); Carolina Hurricanes llega con mejor racha que Detroit Red Wings: 3 victorias contra 1 derrota (0.8 pp); Detroit Red Wings perdió su último juego y Carolina Hurricanes no (0.8 pp); Carolina Hurricanes viene con mejor conversión que Detroit Red Wings (0.8 pp); Detroit Red Wings vuelve a casa tras una gira de 3 o más (0.5 pp); Detroit Red Wings trae más castigos que Carolina Hurricanes en su último partido (0.2 pp); Detroit Red Wings perdió cerrado su último juego (0.2 pp).
 - Ángulos. Del total: conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.12 goles).
@@ -649,6 +652,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 56.5 %; los ángulos del total suman -0.25.
 - En contra: sus últimos 10 juegos promedian 6.8 en total; al momio de hoy (1.80) el valor esperado es -4.2 %; es casi un volado: 53.2 %.
 
+**Por qué Carolina Hurricanes gana**
+- A favor: nuestro modelo por su cuenta le da 68.8 %; últimos 10: 8 ganados contra 5 del rival; la suma de ángulos va a favor (+2.4 pp).
+- En contra: al momio de hoy (1.36) el valor esperado es -4.1 %.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -656,8 +663,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Montreal Canadiens @ Tampa Bay Lightning
 2026-12-31, 13:00 h CDMX · Benchmark International Arena
 
-- Pick 1: **Tampa Bay Lightning gana**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
-- Pick 2: **Over 5.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 1, moneyline: **Tampa Bay Lightning gana**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+- Pick 2, total: **Over 5.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- **El mejor de los dos: Tampa Bay Lightning gana.** Es más probable: 55.1 % contra 53.2 %; valor esperado -4.0 % contra -4.2 %. A su momio de hoy no conviene: solo desde 1.82.
 
 **Predicciones**
 - Marcador esperado: Montreal Canadiens 2.8, Tampa Bay Lightning 3.1 (total 5.9)
@@ -694,7 +702,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Washington Capitals @ Columbus Blue Jackets
 2026-12-31, 13:00 h CDMX · Nationwide Arena
 
-- Pick 1: **Over 6.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1, moneyline: **Washington Capitals gana**: 51.7 % de probabilidad, momio 1.85 (-118) en Draft Kings, EV -4.4 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
+- Pick 2, total: **Over 6.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- **El mejor de los dos: Washington Capitals gana.** Es más probable: 51.7 % contra 50.0 %; valor esperado -4.4 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.94.
 
 **Predicciones**
 - Marcador esperado: Washington Capitals 3.4, Columbus Blue Jackets 3.3 (total 6.7)
@@ -716,6 +726,10 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. A favor de Washington Capitals: Washington Capitals domina más que Columbus Blue Jackets en tiros o yardas (4.3 pp); Washington Capitals juega su partido 2 seguido de visita (0.3 pp).
 - Ángulos. Del total: segunda noche (-0.02 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.14 goles).
 
+**Por qué Washington Capitals gana**
+- A favor: nuestro modelo por su cuenta le da 56.7 %; últimos 10: 8 ganados contra 5 del rival.
+- En contra: la suma de ángulos va en contra (-1.5 pp); al momio de hoy (1.85) el valor esperado es -4.4 %; es casi un volado: 51.7 %.
+
 **Por qué Over 6.5**
 - A favor: sus últimos 10 juegos promedian 7.0 en total.
 - En contra: nuestro modelo por su cuenta le da 44.5 %; los ángulos del total suman -0.29; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
@@ -727,13 +741,15 @@ _Lectura preliminar: se fija el día del partido._
 ### St. Louis Blues @ Vegas Golden Knights
 2026-12-31, 14:00 h CDMX · T-Mobile Arena
 
-- Pick 1: **Vegas Golden Knights gana**: 60.0 % de probabilidad, momio 1.60 (-166) en DraftKings, EV -3.9 %. Conviene desde 1.67 (-149). Monto: 1,000 MXN solo a 1.67 (-149) o mejor.
+- Pick 1, moneyline: **Vegas Golden Knights gana**: 60.0 % de probabilidad, momio 1.60 (-166) en Draft Kings, EV -3.9 %. Conviene desde 1.67 (-149). Monto: 1,000 MXN solo a 1.67 (-149) o mejor.
+- Pick 2, total: **Under 6.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- **El mejor de los dos: Vegas Golden Knights gana.** Es más probable: 60.0 % contra 51.1 %; valor esperado -3.9 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.67.
 
 **Predicciones**
 - Marcador esperado: St. Louis Blues 3.0, Vegas Golden Knights 3.6 (total 6.6)
 - Ganador: Vegas Golden Knights, 60.0 % (línea de la casa sin comisión)
 - Total: Under 6.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: St. Louis Blues +1.5, 61.6 % (línea de la casa sin comisión)
+- Hándicap: St. Louis Blues +1.5, 58.3 % (línea de la casa sin comisión)
 - Goles por equipo: Vegas Golden Knights: Under 3.5, 51.6 % (nuestro modelo)
 - Goles por equipo: St. Louis Blues: Under 3.5, 64.1 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Vegas Golden Knights 59.2 %, marcador 2.9 a 3.5 (visita, local). Es referencia, no otro pick.
@@ -743,7 +759,7 @@ _Lectura preliminar: se fija el día del partido._
 - St. Louis Blues: récord 21-20, racha L2, últimos 10: 4-6 (anota 3.2, recibe 4.0). Osciladores: forma -0.17, ataque -0.09, defensa +0.31, diferencia últimos 5 +0.2, bajando, RSI10 33.
 - Vegas Golden Knights: récord 21-20, racha W1, últimos 10: 3-7 (anota 3.1, recibe 3.3). Osciladores: forma -0.28, ataque -0.10, defensa +0.10, diferencia últimos 5 +0.2, bajando, RSI10 44.
 - Entre ellos: Vegas Golden Knights ganó 18 de 31.
-- Bajas. St. Louis Blues: Dillon Dube (Injured Reserve), Torey Krug (Injured Reserve). Vegas Golden Knights: Brett Howden (Injured Reserve).
+- Bajas. St. Louis Blues: Dillon Dube (Injured Reserve). Vegas Golden Knights: Brett Howden (Injured Reserve).
 - Mercado: la línea del ganador no se ha movido; total quieto en 6.5.
 - Ángulos. A favor de St. Louis Blues: tercer juego de Vegas Golden Knights en 4 noches (1.9 pp); cuarto juego de Vegas Golden Knights en 6 noches (1.6 pp); Vegas Golden Knights trae más juegos que St. Louis Blues en los últimos 7 días (1.3 pp); St. Louis Blues ha ganado más juegos cerrados que Vegas Golden Knights (0.9 pp); St. Louis Blues perdió su último juego y Vegas Golden Knights no (0.8 pp); Vegas Golden Knights llega con mejor racha que St. Louis Blues: 1 victoria contra 2 derrotas (0.6 pp); St. Louis Blues trae más victorias de las que dice su diferencial que Vegas Golden Knights (0.5 pp); St. Louis Blues juega su partido 2 seguido de visita (0.3 pp); Vegas Golden Knights viene con mejor conversión que St. Louis Blues (0.2 pp); St. Louis Blues trae más castigos que Vegas Golden Knights en su último partido (0.1 pp).
 - Ángulos. A favor de Vegas Golden Knights: Vegas Golden Knights domina más que St. Louis Blues en tiros o yardas (1.4 pp); St. Louis Blues ha rendido más de lo que esperaba el modelo que Vegas Golden Knights en sus últimos 10 (1.1 pp); Vegas Golden Knights vuelve a casa tras una gira de 3 o más (0.5 pp); Vegas Golden Knights perdió el último cruce contra St. Louis Blues (0.1 pp).
@@ -753,6 +769,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 59.2 %.
 - En contra: últimos 10: 3 ganados contra 4 del rival; la suma de ángulos va en contra (-2.2 pp); al momio de hoy (1.60) el valor esperado es -3.9 %.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 56.3 %; los ángulos del total suman -0.17.
+- En contra: sus últimos 10 juegos promedian 6.8 en total; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -760,13 +780,15 @@ _Lectura preliminar: se fija el día del partido._
 ### Colorado Avalanche @ Utah Mammoth
 2026-12-31, 17:00 h CDMX · Rice-Eccles Stadium
 
-- Pick 1: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+- Pick 1, moneyline: **Colorado Avalanche gana**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+- Pick 2, total: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+- **El mejor de los dos: Colorado Avalanche gana.** Valor esperado -4.0 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.85.
 
 **Predicciones**
 - Marcador esperado: Colorado Avalanche 3.3, Utah Mammoth 3.1 (total 6.4)
 - Ganador: Colorado Avalanche, 54.3 % (línea de la casa sin comisión)
 - Total: Under 6.5, 54.3 % (línea de la casa sin comisión)
-- Hándicap: Utah Mammoth +1.5, 66.4 % (línea de la casa sin comisión)
+- Hándicap: Utah Mammoth +1.5, 64.5 % (línea de la casa sin comisión)
 - Goles por equipo: Utah Mammoth: Under 3.5, 60.2 % (nuestro modelo)
 - Goles por equipo: Colorado Avalanche: Under 3.5, 54.9 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Colorado Avalanche 53.1 %, marcador 3.3 a 3.1 (visita, local). Es referencia, no otro pick.
@@ -782,6 +804,10 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. A favor de Utah Mammoth: Utah Mammoth ha ganado más juegos cerrados que Colorado Avalanche (1.4 pp); Utah Mammoth trae más victorias de las que dice su diferencial que Colorado Avalanche (0.7 pp); Utah Mammoth trae más castigos que Colorado Avalanche en su último partido (0.2 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); conversion de tiros en sus juegos (+0.08 goles); volumen de tiros en sus juegos (-0.04 goles).
 
+**Por qué Colorado Avalanche gana**
+- A favor: nuestro modelo por su cuenta le da 53.1 %; la suma de ángulos va a favor (+2.5 pp).
+- En contra: al momio de hoy (1.77) el valor esperado es -4.0 %; es casi un volado: 54.3 %.
+
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 56.0 %; sus últimos 10 juegos promedian 5.7 en total.
 - En contra: los ángulos del total suman +0.10; al momio de hoy (1.77) el valor esperado es -4.0 %; es casi un volado: 54.3 %.
@@ -793,14 +819,15 @@ _Lectura preliminar: se fija el día del partido._
 ### Winnipeg Jets @ Calgary Flames
 2026-12-31, 19:00 h CDMX · Scotiabank Saddledome
 
-- Pick 1: **Winnipeg Jets gana**: 56.4 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
-- Pick 2: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 1, moneyline: **Winnipeg Jets gana**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+- Pick 2, total: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- **El mejor de los dos: Winnipeg Jets gana.** Es más probable: 55.1 % contra 53.2 %; valor esperado -4.0 % contra -4.2 %. A su momio de hoy no conviene: solo desde 1.82.
 
 **Predicciones**
 - Marcador esperado: Winnipeg Jets 3.4, Calgary Flames 3.1 (total 6.5)
-- Ganador: Winnipeg Jets, 56.4 % (línea de la casa sin comisión)
+- Ganador: Winnipeg Jets, 55.1 % (línea de la casa sin comisión)
 - Total: Under 6.5, 53.2 % (línea de la casa sin comisión)
-- Hándicap: Calgary Flames +1.5, 65.8 % (línea de la casa sin comisión)
+- Hándicap: Calgary Flames +1.5, 66.9 % (línea de la casa sin comisión)
 - Goles por equipo: Calgary Flames: Under 3.5, 62.5 % (nuestro modelo)
 - Goles por equipo: Winnipeg Jets: Under 3.5, 52.3 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Winnipeg Jets 56.6 %, marcador 3.5 a 3.0 (visita, local). Es referencia, no otro pick.
@@ -810,15 +837,15 @@ _Lectura preliminar: se fija el día del partido._
 - Winnipeg Jets: récord 20-21, racha L1, últimos 10: 6-4 (anota 2.8, recibe 2.9). Osciladores: forma +0.15, ataque -0.05, defensa -0.15, diferencia últimos 5 -0.1, estable, RSI10 47.
 - Calgary Flames: récord 16-24, racha W2, últimos 10: 4-6 (anota 2.8, recibe 4.0). Osciladores: forma +0.00, ataque +0.09, defensa +0.17, diferencia últimos 5 +0.6, estable, RSI10 27.
 - Entre ellos: Calgary Flames ganó 14 de 32.
-- Bajas. Winnipeg Jets: Gabriel Vilardi (Injured Reserve), Nick Bjugstad (Injured Reserve). Calgary Flames: Kevin Bahl (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5.
+- Bajas. Winnipeg Jets: Gabriel Vilardi (Injured Reserve). Calgary Flames: Kevin Bahl (Injured Reserve).
+- Mercado: Calgary Flames pasó de 43.6 % a 44.9 % desde la apertura; total quieto en 6.5.
 - Ángulos. A favor de Calgary Flames: Winnipeg Jets ha rendido más de lo que esperaba el modelo que Calgary Flames en sus últimos 10 (0.9 pp); Winnipeg Jets viene con mejor conversión que Calgary Flames (0.8 pp); Calgary Flames ha ganado más juegos cerrados que Winnipeg Jets (0.6 pp); Calgary Flames trae más victorias de las que dice su diferencial que Winnipeg Jets (0.4 pp); Calgary Flames domina más que Winnipeg Jets en tiros o yardas (0.1 pp).
 - Ángulos. A favor de Winnipeg Jets: Winnipeg Jets descansó un día más que Calgary Flames (1.7 pp); Calgary Flames ganó su último juego por mucho (1.3 pp); Winnipeg Jets perdió su último juego por 4 o más (1.0 pp); Winnipeg Jets perdió su último juego y Calgary Flames no (0.8 pp); Calgary Flames llega con mejor racha que Winnipeg Jets: 2 victorias contra 1 derrota (0.6 pp); el modelo eligió a Winnipeg Jets, perdió y hoy lo vuelve a elegir (0.4 pp); Winnipeg Jets trae más castigos que Calgary Flames en su último partido (0.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); castigos del partido anterior contra lo normal (-0.03 goles); conversion de tiros en sus juegos (+0.04 goles); volumen de tiros en sus juegos (+0.12 goles).
 
 **Por qué Winnipeg Jets gana**
 - A favor: nuestro modelo por su cuenta le da 56.6 %; últimos 10: 6 ganados contra 4 del rival; la suma de ángulos va a favor (+1.5 pp).
-- En contra: al momio de hoy (1.70) el valor esperado es -4.0 %.
+- En contra: la línea se movió 1.2 puntos hacia el rival; al momio de hoy (1.74) el valor esperado es -4.0 %.
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 55.9 %; sus últimos 10 juegos promedian 6.2 en total.
@@ -831,13 +858,15 @@ _Lectura preliminar: se fija el día del partido._
 ### New York Rangers @ Dallas Stars
 2026-12-31, 20:00 h CDMX · American Airlines Center
 
-- Pick 1: **Dallas Stars gana**: 59.3 % de probabilidad, momio 1.62 (-162) en DraftKings, EV -4.0 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
+- Pick 1, moneyline: **Dallas Stars gana**: 59.3 % de probabilidad, momio 1.62 (-162) en Draft Kings, EV -4.0 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
+- Pick 2, total: **Over 5.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- **El mejor de los dos: Dallas Stars gana.** Es más probable: 59.3 % contra 51.1 %; valor esperado -4.0 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.69.
 
 **Predicciones**
 - Marcador esperado: New York Rangers 2.6, Dallas Stars 3.1 (total 5.7)
 - Ganador: Dallas Stars, 59.3 % (línea de la casa sin comisión)
 - Total: Over 5.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: New York Rangers +1.5, 63.1 % (línea de la casa sin comisión)
+- Hándicap: New York Rangers +1.5, 60.4 % (línea de la casa sin comisión)
 - Goles por equipo: Dallas Stars: Under 3.5, 56.6 % (nuestro modelo)
 - Goles por equipo: New York Rangers: Under 3.5, 64.0 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Dallas Stars 55.6 %, marcador 2.9 a 3.2 (visita, local). Es referencia, no otro pick.
@@ -847,7 +876,7 @@ _Lectura preliminar: se fija el día del partido._
 - New York Rangers: récord 21-19, racha W3, últimos 10: 6-4 (anota 2.8, recibe 3.4). Osciladores: forma +0.07, ataque -0.09, defensa +0.23, diferencia últimos 5 -0.1, estable, RSI10 35.
 - Dallas Stars: récord 22-16, racha L2, últimos 10: 5-5 (anota 3.4, recibe 3.1). Osciladores: forma -0.10, ataque +0.14, defensa +0.09, diferencia últimos 5 -0.3, estable, RSI10 56.
 - Entre ellos: Dallas Stars ganó 6 de 14.
-- Bajas. New York Rangers: Eeli Tolvanen (Injured Reserve), Oliver Bjorkstrand (Injured Reserve), Alberts Smits (Injured Reserve), Joe Veleno (Injured Reserve), Igor Shesterkin (Injured Reserve). Dallas Stars: Casey DeSmith (Out), Jason Robertson (Injured Reserve), Tyler Seguin (Injured Reserve), Mikko Rantanen (Injured Reserve), Radek Faksa (Injured Reserve).
+- Bajas. New York Rangers: Eeli Tolvanen (Injured Reserve), Alberts Smits (Injured Reserve), Aidan Thompson (Injured Reserve). Dallas Stars: Casey DeSmith (Out), Jason Robertson (Injured Reserve), Tyler Seguin (Injured Reserve), Mikko Rantanen (Injured Reserve), Radek Faksa (Injured Reserve).
 - Mercado: la línea del ganador no se ha movido; total quieto en 5.5.
 - Ángulos. A favor de Dallas Stars: Dallas Stars domina más que New York Rangers en tiros o yardas (4.6 pp); New York Rangers ha rendido más de lo que esperaba el modelo que Dallas Stars en sus últimos 10 (1.2 pp); New York Rangers llega con mejor racha que Dallas Stars: 3 victorias contra 2 derrotas (1.0 pp); Dallas Stars perdió su último juego y New York Rangers no (0.8 pp); New York Rangers viene con mejor conversión que Dallas Stars (0.1 pp); Dallas Stars ha ganado más juegos cerrados que New York Rangers (0.0 pp).
 - Ángulos. A favor de New York Rangers: New York Rangers trae más victorias de las que dice su diferencial que Dallas Stars (0.3 pp); New York Rangers trae más castigos que Dallas Stars en su último partido (0.2 pp).
@@ -856,5 +885,9 @@ _Lectura preliminar: se fija el día del partido._
 **Por qué Dallas Stars gana**
 - A favor: nuestro modelo por su cuenta le da 55.6 %; la suma de ángulos va a favor (+7.2 pp).
 - En contra: últimos 10: 5 ganados contra 6 del rival; al momio de hoy (1.62) el valor esperado es -4.0 %.
+
+**Por qué Over 5.5**
+- A favor: nuestro modelo por su cuenta le da 58.0 %; sus últimos 10 juegos promedian 6.3 en total.
+- En contra: los ángulos del total suman -0.23; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._

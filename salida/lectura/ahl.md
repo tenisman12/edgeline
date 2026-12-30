@@ -216,7 +216,9 @@ _Lectura fija desde 2026-12-29 19:20: ya no cambia._
 ### Providence Bruins @ Wilkes-Barre/Scranton Penguins
 2026-12-30, 17:35 h CDMX · Mohegan Arena at Casey Plaza
 
-- Pick 1: **Wilkes-Barre/Scranton Penguins gana**: 50.4 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1, moneyline: **Wilkes-Barre/Scranton Penguins gana**: 50.4 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Wilkes-Barre/Scranton Penguins gana.** Aunque es menos probable: 50.4 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
 
 **Predicciones**
 - Marcador esperado: Providence Bruins 3.0, Wilkes-Barre/Scranton Penguins 3.0 (total 6.1)
@@ -239,6 +241,10 @@ _Lectura fija desde 2026-12-29 19:20: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 50.4 %; últimos 10: 7 ganados contra 3 del rival.
 - En contra: la suma de ángulos va en contra (-9.2 pp); es casi un volado: 50.4 %.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 59.7 %; sus últimos 10 juegos promedian 6.0 en total; los ángulos del total suman -0.11.
+- En contra: nada medido.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -246,7 +252,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Henderson Silver Knights @ Calgary Wranglers
 2026-12-30, 18:00 h CDMX · Scotiabank Saddledome
 
-- Pick 1: **Henderson Silver Knights gana**: 53.2 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 1, moneyline: **Henderson Silver Knights gana**: 53.2 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Henderson Silver Knights gana.** Aunque es menos probable: 53.2 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Henderson Silver Knights 3.1, Calgary Wranglers 2.9 (total 5.9)
@@ -268,6 +276,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 53.2 %; la suma de ángulos va a favor (+5.8 pp).
 - En contra: últimos 10: 6 ganados contra 8 del rival; es casi un volado: 53.2 %.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 61.7 %; sus últimos 10 juegos promedian 5.6 en total.
+- En contra: nada medido.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -275,7 +287,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Syracuse Crunch @ Hamilton Hammers
 2026-12-30, 18:00 h CDMX · TD Coliseum
 
-- Pick 1: **Syracuse Crunch gana**: 53.6 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 1,000 MXN solo a 1.87 (-115) o mejor.
+- Pick 1, moneyline: **Syracuse Crunch gana**: 53.6 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 1,000 MXN solo a 1.87 (-115) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Syracuse Crunch gana.** Aunque es menos probable: 53.6 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Syracuse Crunch 3.0, Hamilton Hammers 2.8 (total 5.9)
@@ -298,6 +312,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 53.6 %; la suma de ángulos va a favor (+4.2 pp).
 - En contra: últimos 10: 3 ganados contra 6 del rival; es casi un volado: 53.6 %.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 62.5 %; sus últimos 10 juegos promedian 5.5 en total.
+- En contra: nada medido.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -305,7 +323,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Rochester Americans @ Hershey Bears
 2026-12-30, 18:00 h CDMX · Giant Center
 
-- Pick 1: **Rochester Americans gana**: 51.1 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1, moneyline: **Rochester Americans gana**: 51.1 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Rochester Americans gana.** Aunque es menos probable: 51.1 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
 
 **Predicciones**
 - Marcador esperado: Rochester Americans 3.1, Hershey Bears 3.1 (total 6.2)
@@ -328,6 +348,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 51.1 %; últimos 10: 8 ganados contra 6 del rival.
 - En contra: es casi un volado: 51.1 %.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 57.1 %.
+- En contra: nada medido.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -335,7 +359,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Belleville Senators @ Laval Rocket
 2026-12-30, 18:00 h CDMX · Place Bell
 
-- Pick 1: **Laval Rocket gana**: 60.3 % de probabilidad, sin momio todavía. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
+- Pick 1, moneyline: **Laval Rocket gana**: 60.3 % de probabilidad, sin momio todavía. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Laval Rocket gana.** Es más probable: 60.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Belleville Senators 2.8, Laval Rocket 3.3 (total 6.1)
@@ -358,6 +384,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 60.3 %.
 - En contra: últimos 10: 4 ganados contra 6 del rival; la suma de ángulos va en contra (-2.6 pp).
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 58.6 %; sus últimos 10 juegos promedian 6.1 en total; los ángulos del total suman -0.11.
+- En contra: nada medido.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -365,7 +395,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Hartford Wolf Pack @ Springfield Thunderbirds
 2026-12-30, 18:05 h CDMX · MassMutual Center
 
-- Pick 1: **Springfield Thunderbirds gana**: 53.9 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 1,000 MXN solo a 1.86 (-116) o mejor.
+- Pick 1, moneyline: **Springfield Thunderbirds gana**: 53.9 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 1,000 MXN solo a 1.86 (-116) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Springfield Thunderbirds gana.** Aunque es menos probable: 53.9 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Hartford Wolf Pack 2.9, Springfield Thunderbirds 3.1 (total 5.9)
@@ -387,6 +419,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 53.9 %; últimos 10: 7 ganados contra 4 del rival.
 - En contra: la suma de ángulos va en contra (-3.6 pp); es casi un volado: 53.9 %.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 61.5 %; sus últimos 10 juegos promedian 5.9 en total; los ángulos del total suman -0.12.
+- En contra: nada medido.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -394,7 +430,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Chicago Wolves @ Milwaukee Admirals
 2026-12-30, 18:30 h CDMX · UW-Milwaukee Panther Arena
 
-- Pick 1: **Milwaukee Admirals gana**: 56.6 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
+- Pick 1, moneyline: **Milwaukee Admirals gana**: 56.6 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Milwaukee Admirals gana.** Aunque es menos probable: 56.6 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Chicago Wolves 2.8, Milwaukee Admirals 3.1 (total 5.9)
@@ -417,6 +455,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 56.6 %; últimos 10: 8 ganados contra 5 del rival.
 - En contra: nada medido.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 61.6 %; sus últimos 10 juegos promedian 6.0 en total.
+- En contra: nada medido.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -424,7 +466,9 @@ _Lectura preliminar: se fija el día del partido._
 ### San Jose Barracuda @ San Diego Gulls
 2026-12-30, 21:00 h CDMX · Pechanga Arena San Diego
 
-- Pick 1: **San Diego Gulls gana**: 52.1 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
+- Pick 1, moneyline: **San Diego Gulls gana**: 52.1 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: San Diego Gulls gana.** Aunque es menos probable: 52.1 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: San Jose Barracuda 3.2, San Diego Gulls 3.3 (total 6.5)
@@ -447,6 +491,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 52.1 %.
 - En contra: últimos 10: 4 ganados contra 8 del rival; la suma de ángulos va en contra (-4.6 pp); es casi un volado: 52.1 %.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 52.8 %; los ángulos del total suman -0.15.
+- En contra: sus últimos 10 juegos promedian 7.5 en total.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -454,7 +502,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Abbotsford Canucks @ Manitoba Moose
 2026-12-31, 15:00 h CDMX · Canada Life Centre
 
-- Pick 1: **Manitoba Moose gana**: 52.3 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
+- Pick 1, moneyline: **Manitoba Moose gana**: 52.3 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Manitoba Moose gana.** Aunque es menos probable: 52.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Abbotsford Canucks 2.9, Manitoba Moose 3.0 (total 6.0)
@@ -476,6 +526,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 52.3 %.
 - En contra: últimos 10: 5 ganados contra 6 del rival; la suma de ángulos va en contra (-5.6 pp); es casi un volado: 52.3 %.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 61.5 %; sus últimos 10 juegos promedian 6.4 en total.
+- En contra: nada medido.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -483,7 +537,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Chicago Wolves @ Rockford IceHogs
 2026-12-31, 16:00 h CDMX · BMO Center
 
-- Pick 1: **Chicago Wolves gana**: 54.1 % de probabilidad, sin momio todavía. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+- Pick 1, moneyline: **Chicago Wolves gana**: 54.1 % de probabilidad, sin momio todavía. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Chicago Wolves gana.** Aunque es menos probable: 54.1 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Chicago Wolves 3.2, Rockford IceHogs 3.0 (total 6.1)
@@ -506,6 +562,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 54.1 %; la suma de ángulos va a favor (+2.6 pp).
 - En contra: últimos 10: 5 ganados contra 6 del rival; es casi un volado: 54.1 %.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 58.6 %.
+- En contra: sus últimos 10 juegos promedian 6.6 en total.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -513,7 +573,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Milwaukee Admirals @ Grand Rapids Griffins
 2026-12-31, 17:00 h CDMX · Van Andel Arena
 
-- Pick 1: **Grand Rapids Griffins gana**: 56.2 % de probabilidad, sin momio todavía. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
+- Pick 1, moneyline: **Grand Rapids Griffins gana**: 56.2 % de probabilidad, sin momio todavía. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Grand Rapids Griffins gana.** Aunque es menos probable: 56.2 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Milwaukee Admirals 2.8, Grand Rapids Griffins 3.1 (total 5.9)
@@ -536,6 +598,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 56.2 %; la suma de ángulos va a favor (+1.2 pp).
 - En contra: últimos 10: 6 ganados contra 8 del rival.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 62.0 %; sus últimos 10 juegos promedian 5.8 en total.
+- En contra: nada medido.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -543,7 +609,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Colorado Eagles @ Tucson Roadrunners
 2026-12-31, 17:00 h CDMX · Tucson Convention Center Arena
 
-- Pick 1: **Tucson Roadrunners gana**: 57.1 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
+- Pick 1, moneyline: **Tucson Roadrunners gana**: 57.1 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Tucson Roadrunners gana.** Es más probable: 57.1 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Colorado Eagles 2.9, Tucson Roadrunners 3.3 (total 6.1)
@@ -565,6 +633,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 57.1 %; últimos 10: 5 ganados contra 3 del rival.
 - En contra: la suma de ángulos va en contra (-3.3 pp).
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 58.6 %; sus últimos 10 juegos promedian 6.3 en total.
+- En contra: nada medido.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -572,7 +644,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Texas Stars @ Iowa Wild
 2026-12-31, 18:00 h CDMX · Casey’s Center
 
-- Pick 1: **Iowa Wild gana**: 52.9 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
+- Pick 1, moneyline: **Iowa Wild gana**: 52.9 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Iowa Wild gana.** Aunque es menos probable: 52.9 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Texas Stars 2.9, Iowa Wild 3.0 (total 5.9)
@@ -594,6 +668,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 52.9 %; últimos 10: 4 ganados contra 1 del rival.
 - En contra: la suma de ángulos va en contra (-3.9 pp); es casi un volado: 52.9 %.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 62.8 %; sus últimos 10 juegos promedian 5.3 en total; los ángulos del total suman -0.13.
+- En contra: nada medido.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -601,7 +679,9 @@ _Lectura preliminar: se fija el día del partido._
 ### San Diego Gulls @ Coachella Valley Firebirds
 2026-12-31, 19:00 h CDMX · Acrisure Arena
 
-- Pick 1: **Coachella Valley Firebirds gana**: 52.6 % de probabilidad, sin momio todavía. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
+- Pick 1, moneyline: **Coachella Valley Firebirds gana**: 52.6 % de probabilidad, sin momio todavía. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Coachella Valley Firebirds gana.** Aunque es menos probable: 52.6 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: San Diego Gulls 3.1, Coachella Valley Firebirds 3.2 (total 6.3)
@@ -624,6 +704,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 52.6 %.
 - En contra: últimos 10: 3 ganados contra 4 del rival; es casi un volado: 52.6 %.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 56.1 %.
+- En contra: sus últimos 10 juegos promedian 7.0 en total.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -631,7 +715,9 @@ _Lectura preliminar: se fija el día del partido._
 ### San Jose Barracuda @ Ontario Reign
 2026-12-31, 19:00 h CDMX · Toyota Arena
 
-- Pick 1: **Ontario Reign gana**: 54.0 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 1,000 MXN solo a 1.86 (-116) o mejor.
+- Pick 1, moneyline: **Ontario Reign gana**: 54.0 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 1,000 MXN solo a 1.86 (-116) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Ontario Reign gana.** Aunque es menos probable: 54.0 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: San Jose Barracuda 3.0, Ontario Reign 3.2 (total 6.2)
@@ -653,5 +739,9 @@ _Lectura preliminar: se fija el día del partido._
 **Por qué Ontario Reign gana**
 - A favor: nuestro modelo por su cuenta le da 54.0 %.
 - En contra: últimos 10: 5 ganados contra 8 del rival; la suma de ángulos va en contra (-4.7 pp); es casi un volado: 54.0 %.
+
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 57.3 %.
+- En contra: sus últimos 10 juegos promedian 6.6 en total.
 
 _Lectura preliminar: se fija el día del partido._

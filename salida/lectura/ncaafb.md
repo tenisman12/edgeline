@@ -171,7 +171,9 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 ### Florida Gators @ Nebraska Cornhuskers
 2026-12-31, 11:00 h CDMX · Raymond James Stadium
 
-- Pick 1: **Florida Gators gana**: 55.4 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -3.6 %. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor.
+- Pick 1, moneyline: **Florida Gators gana**: 55.4 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -3.6 %. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor.
+- Pick 2, total: **Under 47.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- **El mejor de los dos: Florida Gators gana.** Es más probable: 55.4 % contra 50.4 %; valor esperado -3.6 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.81.
 
 **Predicciones**
 - Marcador esperado: Florida Gators 25.0, Nebraska Cornhuskers 22.5 (total 47.5)
@@ -192,6 +194,10 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 51.5 %; últimos 10: 6 ganados contra 5 del rival; la suma de ángulos va a favor (+8.5 pp).
 - En contra: la línea se movió 1.2 puntos hacia el rival; al momio de hoy (1.74) el valor esperado es -3.6 %.
 
+**Por qué Under 47.5**
+- A favor: nuestro modelo por su cuenta le da 51.1 %; sus últimos 10 juegos promedian 47.3 en total.
+- En contra: los ángulos del total suman +1.21; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -199,7 +205,9 @@ _Lectura preliminar: se fija el día del partido._
 ### SMU Mustangs @ UCLA Bruins
 2026-12-31, 13:00 h CDMX · Sun Bowl
 
-- Pick 1: **Over 48.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1, total: **Over 48.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 2, moneyline: **UCLA Bruins gana**: 72.7 % de probabilidad, momio 1.34 (-298) en Draft Kings, EV -2.8 %. Conviene desde 1.38 (-263). Monto: 1,000 MXN solo a 1.38 (-263) o mejor.
+- **El mejor de los dos: Over 48.5.** Aunque es menos probable: 51.1 % contra 72.7 %; el otro paga muy poco (1.34); valor esperado -4.5 % contra -2.8 %. A su momio de hoy no conviene: solo desde 1.96.
 
 **Predicciones**
 - Marcador esperado: SMU Mustangs 20.0, UCLA Bruins 28.5 (total 48.5)
@@ -212,7 +220,7 @@ _Lectura preliminar: se fija el día del partido._
 - SMU Mustangs: récord 7-5, racha L3, últimos 10: 5-5 (anota 29.4, recibe 28.0). Osciladores: forma -0.15, ataque -0.08, defensa +0.28, diferencia últimos 5 -21.4, estable, RSI10 54.
 - UCLA Bruins: récord 10-3, racha L3, últimos 10: 7-3 (anota 24.6, recibe 16.3). Osciladores: forma +0.29, ataque +0.11, defensa -0.45, diferencia últimos 5 -7.5, subiendo, RSI10 73.
 - Clima: 16 °C, viento 5 km/h, lluvia 0 %.
-- Mercado: UCLA Bruins pasó de 62.3 % a 71.8 % desde la apertura; total de 49.5 a 48.5; 95 % de los boletos al ganador van con UCLA Bruins; 62 % de los boletos del total van al Over.
+- Mercado: UCLA Bruins pasó de 62.3 % a 71.8 % desde la apertura; total de 49.5 a 48.5; 95 % de los boletos al ganador van con UCLA Bruins; 63 % de los boletos del total van al Over.
 - Ángulos. A favor de SMU Mustangs: SMU Mustangs perdió cerrado su último juego (0.7 pp).
 - Ángulos. A favor de UCLA Bruins: UCLA Bruins ha rendido más de lo que esperaba el modelo que SMU Mustangs en sus últimos 10 (0.9 pp).
 - Ángulos. Del total: partido en jueves (+1.21 puntos).
@@ -221,6 +229,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 55.7 %; sus últimos 10 juegos promedian 49.2 en total; los ángulos del total suman +1.21.
 - En contra: la línea del total pasó de 49.5 a 48.5; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
+**Por qué UCLA Bruins gana**
+- A favor: nuestro modelo por su cuenta le da 56.0 %; últimos 10: 7 ganados contra 5 del rival; la línea se movió 9.6 puntos hacia este lado.
+- En contra: al momio de hoy (1.34) el valor esperado es -2.8 %.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -228,7 +240,9 @@ _Lectura preliminar: se fija el día del partido._
 ### USC Trojans @ Ole Miss Rebels
 2026-12-31, 14:45 h CDMX · Allegiant Stadium
 
-- Pick 1: **Ole Miss Rebels gana**: 61.4 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -3.5 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
+- Pick 1, moneyline: **Ole Miss Rebels gana**: 61.4 % de probabilidad, momio 1.57 (-175) en Draft Kings, EV -3.5 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
+- Pick 2, total: **Over 67.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- **El mejor de los dos: Ole Miss Rebels gana.** Es más probable: 61.4 % contra 51.1 %; valor esperado -3.5 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.63.
 
 **Predicciones**
 - Marcador esperado: USC Trojans 32.0, Ole Miss Rebels 35.5 (total 67.5)
@@ -240,13 +254,17 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - USC Trojans: récord 9-3, racha W2, últimos 10: 7-3 (anota 30.4, recibe 25.0). Osciladores: forma -0.01, ataque -0.16, defensa +0.05, diferencia últimos 5 -1.6, estable, RSI10 69.
 - Ole Miss Rebels: récord 8-4, racha W2, últimos 10: 6-4 (anota 33.9, recibe 24.5). Osciladores: forma -0.28, ataque -0.09, defensa +0.15, diferencia últimos 5 -1.2, bajando, RSI10 70.
-- Mercado: Ole Miss Rebels pasó de 48.9 % a 60.9 % desde la apertura; total de 58.5 a 67.5; 62 % de los boletos al ganador van con Ole Miss Rebels; 58 % de los boletos del total van al Under.
+- Mercado: Ole Miss Rebels pasó de 48.9 % a 60.9 % desde la apertura; total de 58.5 a 67.5; 63 % de los boletos al ganador van con Ole Miss Rebels; 58 % de los boletos del total van al Under.
 - Ángulos. A favor de USC Trojans: USC Trojans ha rendido más de lo que esperaba el modelo que Ole Miss Rebels en sus últimos 10 (0.5 pp).
 - Ángulos. Del total: partido en jueves (+1.21 puntos).
 
 **Por qué Ole Miss Rebels gana**
 - A favor: nuestro modelo por su cuenta le da 52.5 %; la línea se movió 12.0 puntos hacia este lado.
 - En contra: últimos 10: 6 ganados contra 7 del rival; al momio de hoy (1.57) el valor esperado es -3.5 %.
+
+**Por qué Over 67.5**
+- A favor: la línea del total pasó de 58.5 a 67.5; los ángulos del total suman +1.21.
+- En contra: nuestro modelo por su cuenta le da 30.9 %; sus últimos 10 juegos promedian 56.9 en total; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -255,7 +273,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Baylor Bears @ Missouri Tigers
 2026-12-31, 18:30 h CDMX · Reliant Stadium
 
-- Pick 1: **Missouri Tigers gana**: 56.6 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -3.5 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
+- Pick 1, moneyline: **Missouri Tigers gana**: 56.6 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -3.5 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
+- Pick 2, total: **Under 43.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- **El mejor de los dos: Missouri Tigers gana.** Es más probable: 56.6 % contra 51.1 %; valor esperado -3.5 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.77.
 
 **Predicciones**
 - Marcador esperado: Baylor Bears 20.5, Missouri Tigers 23.0 (total 43.5)
@@ -275,5 +295,9 @@ _Lectura preliminar: se fija el día del partido._
 **Por qué Missouri Tigers gana**
 - A favor: nuestro modelo por su cuenta le da 55.1 %.
 - En contra: la suma de ángulos va en contra (-1.1 pp); la línea se movió 14.2 puntos hacia el rival; al momio de hoy (1.70) el valor esperado es -3.5 %.
+
+**Por qué Under 43.5**
+- A favor: la línea del total pasó de 48.5 a 43.5.
+- En contra: nuestro modelo por su cuenta le da 25.7 %; sus últimos 10 juegos promedian 49.2 en total; los ángulos del total suman +1.21; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._

@@ -155,7 +155,9 @@ _Lectura fija desde 2026-12-29 11:38: ya no cambia._
 ### Iserlohn Roosters @ ERC Ingolstadt
 2026-12-30, 12:30 h CDMX
 
-- Pick 1: **ERC Ingolstadt gana**: 69.3 % de probabilidad, sin momio todavía. Conviene desde 1.45 (-222). Monto: 1,000 MXN solo a 1.45 (-222) o mejor.
+- Pick 1, moneyline: **ERC Ingolstadt gana**: 69.3 % de probabilidad, sin momio todavía. Conviene desde 1.45 (-222). Monto: 1,000 MXN solo a 1.45 (-222) o mejor.
+- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: ERC Ingolstadt gana.** Es más probable: 69.3 % contra 58.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Iserlohn Roosters 2.6, ERC Ingolstadt 3.6 (total 6.2)
@@ -178,6 +180,10 @@ _Lectura fija desde 2026-12-29 11:38: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 69.3 %.
 - En contra: nada medido.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 57.3 %; sus últimos 10 juegos promedian 5.8 en total.
+- En contra: los ángulos del total suman +0.26.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -185,7 +191,9 @@ _Lectura preliminar: se fija el día del partido._
 ### Pinguins Bremerhaven @ Kölner Haie
 2026-12-31, 06:00 h CDMX
 
-- Pick 1: **Kölner Haie gana**: 59.8 % de probabilidad, sin momio todavía. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
+- Pick 1, moneyline: **Kölner Haie gana**: 59.8 % de probabilidad, sin momio todavía. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
+- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Kölner Haie gana.** Es más probable: 59.8 % contra 58.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Pinguins Bremerhaven 2.7, Kölner Haie 3.2 (total 6.0)
@@ -205,6 +213,10 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Kölner Haie gana**
 - A favor: nuestro modelo por su cuenta le da 59.8 %.
+- En contra: nada medido.
+
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 61.3 %; sus últimos 10 juegos promedian 5.7 en total.
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._

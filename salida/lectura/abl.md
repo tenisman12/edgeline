@@ -7,7 +7,8 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 
 Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
 
-- Pick 1: **Brisbane Bandits gana**: 65.6 % de probabilidad, sin momio todavía. Conviene desde 1.53 (-189). Monto: 1,000 MXN solo a 1.53 (-189) o mejor.
+- Pick 1, moneyline: **Brisbane Bandits gana**: 65.6 % de probabilidad, sin momio todavía. Conviene desde 1.53 (-189). Monto: 1,000 MXN solo a 1.53 (-189) o mejor.
+- Total: todavía no hay línea; nuestro modelo espera 12.0: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: Brisbane Bandits 6.6, Sydney Blue Sox 5.4 (total 12.0)
@@ -37,7 +38,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
 
-- Pick 1: **Adelaide Giants gana**: 60.3 % de probabilidad, sin momio todavía. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
+- Pick 1, moneyline: **Adelaide Giants gana**: 60.3 % de probabilidad, sin momio todavía. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
+- Total: todavía no hay línea; nuestro modelo espera 10.5: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: Perth Heat 4.9, Adelaide Giants 5.6 (total 10.5)

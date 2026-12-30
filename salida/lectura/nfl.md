@@ -7,8 +7,9 @@ Acierto de estas lecturas en NFL: 2 de 2 (100 %).
 ### Baltimore Ravens @ Cincinnati Bengals
 2026-12-31, 19:15 h CDMX · Paycor Stadium
 
-- Pick 1: **Under 51.5**: 50.7 % de probabilidad, momio 1.96 (-104) en DraftKings, EV -0.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
-- Pick 2: **Cincinnati Bengals -10.5**: 50.1 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.3 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1, total: **Under 51.5**: 50.7 % de probabilidad, momio 1.96 (-104) en Draft Kings, EV -0.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 2, moneyline: **Cincinnati Bengals gana**: 80.8 % de probabilidad, momio 1.19 (-526) en Draft Kings, EV -3.9 %. Conviene desde 1.24 (-417). Monto: 1,000 MXN solo a 1.24 (-417) o mejor.
+- **El mejor de los dos: Under 51.5.** Aunque es menos probable: 50.7 % contra 80.8 %; el otro paga muy poco (1.19); valor esperado -0.5 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.98.
 
 **Predicciones**
 - Marcador esperado: Baltimore Ravens 20.1, Cincinnati Bengals 30.6 (total 50.7)
@@ -34,8 +35,8 @@ Acierto de estas lecturas en NFL: 2 de 2 (100 %).
 - A favor: nuestro modelo por su cuenta le da 55.8 %; sus últimos 10 juegos promedian 48.7 en total; los ángulos medidos le dan +1.9 puntos.
 - En contra: los ángulos del total suman +0.61; al momio de hoy (1.96) el valor esperado es -0.5 %; es casi un volado: 50.7 %.
 
-**Por qué Cincinnati Bengals -10.5**
-- A favor: últimos 10: 7 ganados contra 1 del rival; la suma de ángulos va a favor (+2.4 pp); la línea se movió 26.5 puntos hacia este lado.
-- En contra: nuestro modelo por su cuenta le da 36.2 %; al momio de hoy (1.91) el valor esperado es -4.3 %; es casi un volado: 50.1 %.
+**Por qué Cincinnati Bengals gana**
+- A favor: nuestro modelo por su cuenta le da 67.7 %; últimos 10: 7 ganados contra 1 del rival; la suma de ángulos va a favor (+2.4 pp); la línea se movió 26.5 puntos hacia este lado.
+- En contra: al momio de hoy (1.19) el valor esperado es -3.9 %.
 
 _Lectura preliminar: se fija el día del partido._

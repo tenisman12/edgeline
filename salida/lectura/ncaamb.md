@@ -494,7 +494,8 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 ### UConn Huskies @ Butler Bulldogs
 2026-12-31, 18:00 h CDMX · Hinkle Fieldhouse
 
-- Pick 1: **UConn Huskies gana**: 82.2 % de probabilidad, sin momio todavía. Conviene desde 1.22 (-455). Monto: 1,000 MXN solo a 1.22 (-455) o mejor.
+- Pick 1, moneyline: **UConn Huskies gana**: 82.2 % de probabilidad, sin momio todavía. Conviene desde 1.22 (-455). Monto: 1,000 MXN solo a 1.22 (-455) o mejor.
+- Total: todavía no hay línea; nuestro modelo espera 149.0: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: UConn Huskies 78.0, Butler Bulldogs 71.0 (total 149.0)

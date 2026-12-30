@@ -73,7 +73,8 @@ _Lectura fija desde 2026-12-29 17:02: ya no cambia._
 
 Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
 
-- Pick 1: **Aguilas Cibaenas gana**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
+- Pick 1, moneyline: **Aguilas Cibaenas gana**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
+- Total: todavía no hay línea; nuestro modelo espera 9.8: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: Leones del Escogido 4.8, Aguilas Cibaenas 5.1 (total 9.8)
@@ -105,7 +106,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
 
-- Pick 1: **Tigres del Licey gana**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
+- Pick 1, moneyline: **Tigres del Licey gana**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
+- Total: todavía no hay línea; nuestro modelo espera 10.0: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: Estrellas Orientales 4.8, Tigres del Licey 5.2 (total 10.0)

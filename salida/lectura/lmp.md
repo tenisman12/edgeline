@@ -239,11 +239,14 @@ _Lectura fija desde 2026-12-29 19:39: ya no cambia._
 ### Aguilas de Mexicali @ Charros de Jalisco
 2026-12-30, 19:30 h CDMX · Estadio Panamericano de los Charros
 
-- Pick 1: **Charros de Jalisco gana**: 53.4 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 1, total: **Over 12**: 54.2 % de probabilidad, sin momio todavía. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor. Línea del 2026-12-29, la última de la serie: si hoy sale otra, la probabilidad cambia.
+- Pick 2, moneyline: **Charros de Jalisco gana**: 53.4 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. En el juego del 2026-12-29 pagó 1.89.
+- **El mejor de los dos: Over 12.** Es más probable: 54.2 % contra 53.4 %.
 
 **Predicciones**
 - Marcador esperado: Aguilas de Mexicali 6.6, Charros de Jalisco 6.9 (total 13.5)
 - Ganador: Charros de Jalisco, 53.4 % (nuestro modelo)
+- Total: Over 12, 54.2 % (modelo bayesiano de LMP)
 - Hándicap: Aguilas de Mexicali +1.5, 63.9 % (promedio histórico de la liga)
 - Carreras por equipo: Charros de Jalisco: Over 4.5, 67.5 % (nuestro modelo recalibrado)
 - Carreras por equipo: Aguilas de Mexicali: Over 4.5, 68.0 % (promedio histórico de la liga)
@@ -258,6 +261,10 @@ _Lectura fija desde 2026-12-29 19:39: ya no cambia._
 - Ángulos. A favor de Charros de Jalisco: Charros de Jalisco trae más victorias de las que dice su diferencial que Aguilas de Mexicali (0.4 pp); Charros de Jalisco lleva más días seguidos jugando que Aguilas de Mexicali (0.1 pp); Charros de Jalisco trae mejor balance de ponches que Aguilas de Mexicali (0.1 pp); Aguilas de Mexicali juega su partido 3 seguido de visita (0.1 pp).
 - Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); relevo de los dos en 3 dias contra lo normal (-0.02 carreras).
 
+**Por qué Over 12**
+- A favor: solo la probabilidad de la lectura.
+- En contra: sus últimos 10 juegos promedian 11.3 en total; es casi un volado: 54.2 %.
+
 **Por qué Charros de Jalisco gana**
 - A favor: nuestro modelo por su cuenta le da 53.4 %; últimos 10: 8 ganados contra 4 del rival.
 - En contra: la suma de ángulos va en contra (-7.6 pp); es casi un volado: 53.4 %.
@@ -269,11 +276,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Mayos de Navojoa @ Tomateros de Culiacan
 2026-12-30, 20:05 h CDMX · Estadio Juan Ley Fong
 
-- Pick 1: **Tomateros de Culiacan gana**: 68.4 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor.
+- Pick 1, moneyline: **Tomateros de Culiacan gana**: 68.4 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor. En el juego del 2026-12-29 pagó 1.51.
+- Pick 2, total: **Under 10**: 55.1 % de probabilidad, sin momio todavía. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor. Línea del 2026-12-29, la última de la serie: si hoy sale otra, la probabilidad cambia.
+- **El mejor de los dos: Tomateros de Culiacan gana.** Es más probable: 68.4 % contra 55.1 %.
 
 **Predicciones**
 - Marcador esperado: Mayos de Navojoa 4.3, Tomateros de Culiacan 5.6 (total 9.9)
 - Ganador: Tomateros de Culiacan, 68.4 % (nuestro modelo)
+- Total: Under 10, 55.1 % (modelo bayesiano de LMP)
 - Hándicap: Tomateros de Culiacan -1.5, 54.0 % (promedio histórico de la liga)
 - Carreras por equipo: Tomateros de Culiacan: Over 4.5, 60.8 % (nuestro modelo recalibrado)
 - Carreras por equipo: Mayos de Navojoa: Under 4.5, 58.0 % (promedio histórico de la liga)
@@ -292,6 +302,10 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 68.4 %; últimos 10: 6 ganados contra 5 del rival.
 - En contra: la suma de ángulos va en contra (-3.3 pp).
 
+**Por qué Under 10**
+- A favor: sus últimos 10 juegos promedian 9.2 en total.
+- En contra: los ángulos del total suman +0.58.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -299,11 +313,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Venados de Mazatlan @ Yaquis de Obregon
 2026-12-30, 20:10 h CDMX · Estadio de los Yaquis
 
-- Pick 1: **Yaquis de Obregon gana**: 65.4 % de probabilidad, sin momio todavía. Conviene desde 1.53 (-189). Monto: 1,000 MXN solo a 1.53 (-189) o mejor.
+- Pick 1, total: **Under 8.5**: 51.0 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor. Línea del 2026-12-28, la última de la serie: si hoy sale otra, la probabilidad cambia.
+- Pick 2, moneyline: **Yaquis de Obregon gana**: 65.4 % de probabilidad, sin momio todavía. Conviene desde 1.53 (-189). Monto: 1,000 MXN solo a 1.53 (-189) o mejor. En el juego del 2026-12-28 pagó 1.46.
+- **El mejor de los dos: Under 8.5.** Aunque es menos probable: 51.0 % contra 65.4 %; el otro paga muy poco (1.46 el 2026-12-28). Es casi un volado.
 
 **Predicciones**
 - Marcador esperado: Venados de Mazatlan 3.9, Yaquis de Obregon 5.0 (total 8.9)
 - Ganador: Yaquis de Obregon, 65.4 % (nuestro modelo)
+- Total: Under 8.5, 51.0 % (modelo bayesiano de LMP)
 - Hándicap: Yaquis de Obregon -1.5, 52.8 % (promedio histórico de la liga)
 - Carreras por equipo: Yaquis de Obregon: Over 4.5, 61.2 % (nuestro modelo recalibrado)
 - Carreras por equipo: Venados de Mazatlan: Under 4.5, 62.6 % (promedio histórico de la liga)
@@ -318,6 +335,10 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. A favor de Yaquis de Obregon: Yaquis de Obregon trae mejor balance de ponches que Venados de Mazatlan (0.2 pp); Venados de Mazatlan ha rendido más de lo que esperaba el modelo que Yaquis de Obregon en sus últimos 10 (0.1 pp); Venados de Mazatlan juega su partido 4 seguido de visita (0.1 pp); Venados de Mazatlan ha ganado más juegos cerrados que Yaquis de Obregon (0.1 pp).
 - Ángulos. Del total: BABIP en sus juegos (-0.02 carreras); relevo de los dos en 3 dias contra lo normal (-0.33 carreras).
 
+**Por qué Under 8.5**
+- A favor: los ángulos del total suman -0.34.
+- En contra: sus últimos 10 juegos promedian 9.6 en total; es casi un volado: 51.0 %.
+
 **Por qué Yaquis de Obregon gana**
 - A favor: nuestro modelo por su cuenta le da 65.4 %; últimos 10: 7 ganados contra 5 del rival.
 - En contra: la suma de ángulos va en contra (-7.6 pp).
@@ -329,11 +350,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Jaguares de Nayarit @ Naranjeros de Hermosillo
 2026-12-30, 20:30 h CDMX · Estadio Fernando Valenzuela
 
-- Pick 1: **Naranjeros de Hermosillo gana**: 65.2 % de probabilidad, sin momio todavía. Conviene desde 1.54 (-185). Monto: 1,000 MXN solo a 1.54 (-185) o mejor.
+- Pick 1, total: **Under 10**: 59.0 % de probabilidad, sin momio todavía. Conviene desde 1.70 (-143). Monto: 1,000 MXN solo a 1.70 (-143) o mejor. Línea del 2026-12-28, la última de la serie: si hoy sale otra, la probabilidad cambia.
+- Pick 2, moneyline: **Naranjeros de Hermosillo gana**: 65.2 % de probabilidad, sin momio todavía. Conviene desde 1.54 (-185). Monto: 1,000 MXN solo a 1.54 (-185) o mejor. En el juego del 2026-12-28 pagó 1.45.
+- **El mejor de los dos: Under 10.** Aunque es menos probable: 59.0 % contra 65.2 %; el otro paga muy poco (1.45 el 2026-12-28).
 
 **Predicciones**
 - Marcador esperado: Jaguares de Nayarit 4.1, Naranjeros de Hermosillo 5.2 (total 9.3)
 - Ganador: Naranjeros de Hermosillo, 65.2 % (nuestro modelo)
+- Total: Under 10, 59.0 % (modelo bayesiano de LMP)
 - Hándicap: Naranjeros de Hermosillo -1.5, 53.4 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.0 % (nuestro modelo recalibrado)
 - Carreras por equipo: Jaguares de Nayarit: Under 4.5, 64.8 % (promedio histórico de la liga)
@@ -348,6 +372,10 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. A favor de Naranjeros de Hermosillo: Naranjeros de Hermosillo trae el bullpen más cargado que Jaguares de Nayarit (0.2 pp); Naranjeros de Hermosillo trae mejor balance de ponches que Jaguares de Nayarit (0.2 pp); Jaguares de Nayarit juega su partido 4 seguido de visita (0.1 pp).
 - Ángulos. Del total: relevo de los dos en 3 dias contra lo normal (+0.12 carreras).
 
+**Por qué Under 10**
+- A favor: sus últimos 10 juegos promedian 8.8 en total.
+- En contra: los ángulos del total suman +0.13.
+
 **Por qué Naranjeros de Hermosillo gana**
 - A favor: nuestro modelo por su cuenta le da 65.2 %; últimos 10: 7 ganados contra 1 del rival.
 - En contra: la suma de ángulos va en contra (-8.6 pp).
@@ -359,11 +387,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Caneros de los Mochis @ Algodoneros de Guasave
 2026-12-30, 20:30 h CDMX · Kuroda Park
 
-- Pick 1: **Algodoneros de Guasave gana**: 52.7 % de probabilidad, sin momio todavía. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
+- Pick 1, total: **Under 10**: 62.1 % de probabilidad, sin momio todavía. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor. Línea del 2026-12-29, la última de la serie: si hoy sale otra, la probabilidad cambia.
+- Pick 2, moneyline: **Algodoneros de Guasave gana**: 52.7 % de probabilidad, sin momio todavía. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor. En el juego del 2026-12-29 pagó 1.83.
+- **El mejor de los dos: Under 10.** Es más probable: 62.1 % contra 52.7 %.
 
 **Predicciones**
 - Marcador esperado: Caneros de los Mochis 4.4, Algodoneros de Guasave 4.5 (total 8.9)
 - Ganador: Algodoneros de Guasave, 52.7 % (nuestro modelo)
+- Total: Under 10, 62.1 % (modelo bayesiano de LMP)
 - Hándicap: Caneros de los Mochis +1.5, 67.4 % (promedio histórico de la liga)
 - Carreras por equipo: Algodoneros de Guasave: Over 4.5, 50.3 % (nuestro modelo recalibrado)
 - Carreras por equipo: Caneros de los Mochis: Under 4.5, 50.4 % (promedio histórico de la liga)
@@ -377,6 +408,10 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. A favor de Algodoneros de Guasave: Caneros de los Mochis ha rendido más de lo que esperaba el modelo que Algodoneros de Guasave en sus últimos 10 (0.2 pp); Algodoneros de Guasave trae más victorias de las que dice su diferencial que Caneros de los Mochis (0.1 pp); Algodoneros de Guasave trae el bullpen más cargado que Caneros de los Mochis (0.1 pp); Caneros de los Mochis viene con mejor conversión que Algodoneros de Guasave (0.1 pp); Caneros de los Mochis juega su partido 3 seguido de visita (0.1 pp).
 - Ángulos. A favor de Caneros de los Mochis: Caneros de los Mochis perdió el último cruce contra Algodoneros de Guasave (0.9 pp); Algodoneros de Guasave es local en el último juego de la serie (0.8 pp); Algodoneros de Guasave llega con mejor racha que Caneros de los Mochis: 1 victoria contra 1 derrota (0.2 pp); Caneros de los Mochis trae mejor balance de ponches que Algodoneros de Guasave (0.1 pp); Algodoneros de Guasave ha ganado más juegos cerrados que Caneros de los Mochis (0.1 pp).
 - Ángulos. Del total: BABIP en sus juegos (-0.02 carreras); ponches esperados del juego (-0.01 carreras); relevo de los dos en 3 dias contra lo normal (-0.08 carreras).
+
+**Por qué Under 10**
+- A favor: sus últimos 10 juegos promedian 9.2 en total; los ángulos del total suman -0.11.
+- En contra: nada medido.
 
 **Por qué Algodoneros de Guasave gana**
 - A favor: nuestro modelo por su cuenta le da 52.7 %.

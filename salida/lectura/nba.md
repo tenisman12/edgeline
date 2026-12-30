@@ -463,7 +463,8 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 ### San Antonio Spurs @ Charlotte Hornets
 2026-12-31, 12:00 h CDMX · Spectrum Center
 
-- Pick 1: **San Antonio Spurs gana**: 74.5 % de probabilidad, sin momio todavía. Conviene desde 1.35 (-286). Monto: 1,000 MXN solo a 1.35 (-286) o mejor.
+- Pick 1, moneyline: **San Antonio Spurs gana**: 74.5 % de probabilidad, sin momio todavía. Conviene desde 1.35 (-286). Monto: 1,000 MXN solo a 1.35 (-286) o mejor.
+- Total: todavía no hay línea; nuestro modelo espera 208.8: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: San Antonio Spurs 107.3, Charlotte Hornets 101.6 (total 208.8)
@@ -490,7 +491,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Milwaukee Bucks @ Atlanta Hawks
 2026-12-31, 14:00 h CDMX · State Farm Arena
 
-- Pick 1: **Atlanta Hawks gana**: 83.5 % de probabilidad, sin momio todavía. Conviene desde 1.20 (-500). Monto: 1,000 MXN solo a 1.20 (-500) o mejor.
+- Pick 1, moneyline: **Atlanta Hawks gana**: 83.5 % de probabilidad, sin momio todavía. Conviene desde 1.20 (-500). Monto: 1,000 MXN solo a 1.20 (-500) o mejor.
+- Total: todavía no hay línea; nuestro modelo espera 225.8: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: Milwaukee Bucks 106.5, Atlanta Hawks 119.3 (total 225.8)
@@ -517,7 +519,8 @@ _Lectura preliminar: se fija el día del partido._
 ### LA Clippers @ Cleveland Cavaliers
 2026-12-31, 14:00 h CDMX · Rocket Arena
 
-- Pick 1: **Cleveland Cavaliers gana**: 80.7 % de probabilidad, sin momio todavía. Conviene desde 1.24 (-417). Monto: 1,000 MXN solo a 1.24 (-417) o mejor.
+- Pick 1, moneyline: **Cleveland Cavaliers gana**: 80.7 % de probabilidad, sin momio todavía. Conviene desde 1.24 (-417). Monto: 1,000 MXN solo a 1.24 (-417) o mejor.
+- Total: todavía no hay línea; nuestro modelo espera 226.6: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: LA Clippers 108.5, Cleveland Cavaliers 118.1 (total 226.6)
@@ -544,7 +547,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Orlando Magic @ Indiana Pacers
 2026-12-31, 14:00 h CDMX · Gainbridge Fieldhouse
 
-- Pick 1: **Indiana Pacers gana**: 53.1 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
+- Pick 1, moneyline: **Indiana Pacers gana**: 53.1 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
+- Total: todavía no hay línea; nuestro modelo espera 215.8: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: Orlando Magic 107.0, Indiana Pacers 108.8 (total 215.8)
@@ -571,7 +575,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Denver Nuggets @ Minnesota Timberwolves
 2026-12-31, 15:00 h CDMX · Target Center
 
-- Pick 1: **Minnesota Timberwolves gana**: 60.7 % de probabilidad, sin momio todavía. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
+- Pick 1, moneyline: **Minnesota Timberwolves gana**: 60.7 % de probabilidad, sin momio todavía. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
+- Total: todavía no hay línea; nuestro modelo espera 227.4: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: Denver Nuggets 113.1, Minnesota Timberwolves 114.3 (total 227.4)
@@ -598,7 +603,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Brooklyn Nets @ Sacramento Kings
 2026-12-31, 17:00 h CDMX · Golden 1 Center
 
-- Pick 1: **Brooklyn Nets gana**: 63.5 % de probabilidad, sin momio todavía. Conviene desde 1.58 (-172). Monto: 1,000 MXN solo a 1.58 (-172) o mejor.
+- Pick 1, moneyline: **Brooklyn Nets gana**: 63.5 % de probabilidad, sin momio todavía. Conviene desde 1.58 (-172). Monto: 1,000 MXN solo a 1.58 (-172) o mejor.
+- Total: todavía no hay línea; nuestro modelo espera 220.6: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: Brooklyn Nets 111.8, Sacramento Kings 108.8 (total 220.6)
@@ -625,7 +631,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Los Angeles Lakers @ New Orleans Pelicans
 2026-12-31, 19:00 h CDMX · Smoothie King Center
 
-- Pick 1: **Los Angeles Lakers gana**: 82.3 % de probabilidad, sin momio todavía. Conviene desde 1.22 (-455). Monto: 1,000 MXN solo a 1.22 (-455) o mejor.
+- Pick 1, moneyline: **Los Angeles Lakers gana**: 82.3 % de probabilidad, sin momio todavía. Conviene desde 1.22 (-455). Monto: 1,000 MXN solo a 1.22 (-455) o mejor.
+- Total: todavía no hay línea; nuestro modelo espera 224.6: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: Los Angeles Lakers 119.1, New Orleans Pelicans 105.5 (total 224.6)
@@ -636,7 +643,7 @@ _Lectura preliminar: se fija el día del partido._
 - Los Angeles Lakers: récord 25-8, racha W2, últimos 10: 7-3 (anota 116.0, recibe 114.0). Osciladores: forma +0.05, ataque +0.03, defensa +0.03, diferencia últimos 5 -6.8, estable, RSI10 59.
 - New Orleans Pelicans: récord 8-26, racha L8, últimos 10: 1-9 (anota 105.5, recibe 111.9). Osciladores: forma -0.20, ataque -0.08, defensa -0.07, diferencia últimos 5 -3.3, bajando, RSI10 14.
 - Entre ellos: New Orleans Pelicans ganó 2 de 18.
-- Bajas. Los Angeles Lakers: Cameron Carr (Day-To-Day). New Orleans Pelicans: Michael Porter Jr. (Day-To-Day), Saddiq Bey (Out).
+- Bajas. Los Angeles Lakers: Cameron Carr (Day-To-Day). New Orleans Pelicans: Saddiq Bey (Out), Michael Porter Jr. (Day-To-Day).
 - Ángulos. A favor de Los Angeles Lakers: New Orleans Pelicans vuelve a casa tras una gira de 3 o más (5.3 pp); New Orleans Pelicans juega en noches seguidas y Los Angeles Lakers descansó (5.0 pp); New Orleans Pelicans trae más minutos fuera por lesión que Los Angeles Lakers (4.0 pp); Los Angeles Lakers descansó más que New Orleans Pelicans (3.2 pp); tercer juego de New Orleans Pelicans en 4 noches (3.1 pp); cuarto juego de New Orleans Pelicans en 6 noches (2.6 pp); New Orleans Pelicans viene con mejor conversión que Los Angeles Lakers (0.6 pp); New Orleans Pelicans perdió el último cruce contra Los Angeles Lakers (0.2 pp).
 - Ángulos. A favor de New Orleans Pelicans: Los Angeles Lakers ha ganado más juegos cerrados que New Orleans Pelicans (2.4 pp); Los Angeles Lakers trae más victorias de las que dice su diferencial que New Orleans Pelicans (2.4 pp); Los Angeles Lakers ha rendido más de lo que esperaba el modelo que New Orleans Pelicans en sus últimos 10 (1.9 pp).
 - Ángulos. Del total: segunda noche (+0.32 puntos); tercer juego en 4 noches (+0.45 puntos); triples en sus juegos contra su temporada (-0.04 puntos); posesiones en sus juegos (-2.64 puntos); choque de ritmos contra lo normal (-0.27 puntos).
@@ -652,7 +659,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Miami Heat @ Oklahoma City Thunder
 2026-12-31, 19:00 h CDMX · Paycom Center
 
-- Pick 1: **Oklahoma City Thunder gana**: 66.4 % de probabilidad, sin momio todavía. Conviene desde 1.51 (-196). Monto: 1,000 MXN solo a 1.51 (-196) o mejor.
+- Pick 1, moneyline: **Oklahoma City Thunder gana**: 66.4 % de probabilidad, sin momio todavía. Conviene desde 1.51 (-196). Monto: 1,000 MXN solo a 1.51 (-196) o mejor.
+- Total: todavía no hay línea; nuestro modelo espera 227.2: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: Miami Heat 110.1, Oklahoma City Thunder 117.1 (total 227.2)
@@ -679,7 +687,8 @@ _Lectura preliminar: se fija el día del partido._
 ### New York Knicks @ Phoenix Suns
 2026-12-31, 20:00 h CDMX · Mortgage Matchup Center
 
-- Pick 1: **New York Knicks gana**: 57.6 % de probabilidad, sin momio todavía. Conviene desde 1.74 (-135). Monto: 1,000 MXN solo a 1.74 (-135) o mejor.
+- Pick 1, moneyline: **New York Knicks gana**: 57.6 % de probabilidad, sin momio todavía. Conviene desde 1.74 (-135). Monto: 1,000 MXN solo a 1.74 (-135) o mejor.
+- Total: todavía no hay línea; nuestro modelo espera 213.1: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: New York Knicks 106.9, Phoenix Suns 106.1 (total 213.1)
@@ -690,7 +699,7 @@ _Lectura preliminar: se fija el día del partido._
 - New York Knicks: récord 16-16, racha W1, últimos 10: 4-6 (anota 107.6, recibe 108.3). Osciladores: forma -0.28, ataque -0.04, defensa +0.04, diferencia últimos 5 -9.7, bajando, RSI10 44.
 - Phoenix Suns: récord 16-16, racha W1, últimos 10: 6-4 (anota 111.1, recibe 112.5). Osciladores: forma +0.17, ataque -0.01, defensa -0.01, diferencia últimos 5 -1.1, subiendo, RSI10 44.
 - Entre ellos: Phoenix Suns ganó 4 de 8.
-- Bajas. New York Knicks: Landry Shamet (Day-To-Day), Miles McBride (Out), Tyler Nickel (Day-To-Day), Mohamed Diawara (Out). Phoenix Suns: Dillon Brooks (Out), Koa Peat (Out), Mark Williams (Out).
+- Bajas. New York Knicks: Miles McBride (Out), Tyler Nickel (Day-To-Day), Mohamed Diawara (Out). Phoenix Suns: Dillon Brooks (Out), Koa Peat (Out), Mark Williams (Out).
 - Ángulos. A favor de New York Knicks: tercer juego de Phoenix Suns en 4 noches (3.1 pp); cuarto juego de Phoenix Suns en 6 noches (2.6 pp); Phoenix Suns trae más victorias de las que dice su diferencial que New York Knicks (2.4 pp); Phoenix Suns ha ganado más juegos cerrados que New York Knicks (1.9 pp); Phoenix Suns ha rendido más de lo que esperaba el modelo que New York Knicks en sus últimos 10 (1.9 pp); New York Knicks juega su partido 2 seguido de visita (1.8 pp).
 - Ángulos. A favor de Phoenix Suns: New York Knicks viene con mejor conversión que Phoenix Suns (0.3 pp).
 - Ángulos. Del total: segunda noche (+0.64 puntos); tercer juego en 4 noches (+0.45 puntos); triples en sus juegos contra su temporada (-0.15 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.33 puntos); choque de ritmos contra lo normal (-0.26 puntos).
