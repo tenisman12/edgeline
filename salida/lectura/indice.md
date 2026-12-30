@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-29 19:39 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-29 20:35 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
@@ -145,11 +145,11 @@ Actualizado 2026-12-29 19:39 CDMX. El análisis completo de cada partido está e
   - Mercados: Charros de Jalisco gana 53.5 % a 1.89 · Over 12 52.0 % a 1.94 · Charros de Jalisco +1.5 57.4 % a 1.63 · Charros de Jalisco: Over 4.5 66.1 % · Aguilas de Mexicali: Over 4.5 68.4 %
 - LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Under 10.5 58.7 % + Tomateros de Culiacan gana 56.8 % (fija)
   - Mercados: Tomateros de Culiacan gana 56.8 % a 1.51 · Under 10.5 58.7 % a 1.81 · Mayos de Navojoa +1.5 52.6 % a 1.77 · Tomateros de Culiacan: Over 4.5 60.8 % · Mayos de Navojoa: Under 4.5 57.9 %
-- LMP 20:10, Venados de Mazatlan @ Yaquis de Obregon: Under 7.5 57.6 % (preliminar)
+- LMP 20:10, Venados de Mazatlan @ Yaquis de Obregon: Under 7.5 57.6 % (fija)
   - Mercados: Yaquis de Obregon gana 57.7 % a 1.49 · Under 7.5 57.6 % a 1.87 · Venados de Mazatlan +1.5 54.9 % a 1.70 · Yaquis de Obregon: Over 4.5 58.3 % · Venados de Mazatlan: Under 4.5 62.4 %
 - LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Under 8.5 63.2 % (fija)
   - Mercados: Naranjeros de Hermosillo gana 65.1 % a 1.42 · Under 8.5 63.2 % a 1.85 · Jaguares de Nayarit +1.5 50.4 % a 1.85 · Naranjeros de Hermosillo: Over 4.5 60.7 % · Jaguares de Nayarit: Under 4.5 64.3 %
-- LMP 20:30, Caneros de los Mochis @ Algodoneros de Guasave: Under 10 58.9 % (preliminar)
+- LMP 20:30, Caneros de los Mochis @ Algodoneros de Guasave: Under 10 58.9 % (fija)
   - Mercados: Algodoneros de Guasave gana 54.2 % a 1.83 · Under 10 58.9 % a 1.85 · Caneros de los Mochis +1.5 65.7 % a 1.41 · Algodoneros de Guasave: Over 4.5 50.6 % · Caneros de los Mochis: Over 4.5 50.8 %
 - LVBP 17:00, Navegantes del Magallanes @ Tiburones de La Guaira: Tiburones de La Guaira gana 55.5 % (fija)
   - Mercados: Tiburones de La Guaira gana 55.5 % · Navegantes del Magallanes +1.5 62.6 % · Tiburones de La Guaira: Over 5.5 55.6 % · Navegantes del Magallanes: Under 5.5 50.7 %

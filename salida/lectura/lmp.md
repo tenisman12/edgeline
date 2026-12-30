@@ -333,7 +333,7 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas; 
 - A favor: solo la probabilidad de la lectura.
 - En contra: sus últimos 10 juegos promedian 8.6 en total; los ángulos del total suman +1.16.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 19:39: ya no cambia._
 
 ---
 
@@ -397,7 +397,7 @@ _Lectura fija desde 2026-12-29 19:20: ya no cambia._
 - A favor: sus últimos 10 juegos promedian 9.5 en total.
 - En contra: los ángulos del total suman +1.26.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 19:39: ya no cambia._
 
 ---
 
@@ -437,7 +437,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Tomateros de Culiacan gana**: 68.1 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor.
 
 **Predicciones**
-- Marcador esperado: Mayos de Navojoa 4.3, Tomateros de Culiacan 5.6 (total 10.0)
+- Marcador esperado: Mayos de Navojoa 4.3, Tomateros de Culiacan 5.6 (total 9.9)
 - Ganador: Tomateros de Culiacan, 68.1 % (nuestro modelo)
 - Hándicap: Tomateros de Culiacan -1.5, 53.6 % (promedio histórico de la liga)
 - Carreras por equipo: Tomateros de Culiacan: Over 4.5, 60.8 % (nuestro modelo recalibrado)
