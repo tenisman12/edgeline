@@ -805,6 +805,23 @@ def _p_ml(p):
     return (p.get("modelo") or {}).get("p_home")
 
 
+def _serie_en_casa(Ph, ea, fecha):
+    """Juegos previos de esta serie: seguidos del local contra este rival en casa (dias consecutivos), del mas viejo al mas nuevo.
+    Una reposicion con el local cambiado, jugada el mismo dia que un juego normal de la serie (doble cartelera), pertenece a otra
+    serie: se salta. Antes cortaba la cuenta y el juego 3 salia como "primer juego de serie"."""
+    prev, pf = [], fecha
+    for i in range(len(Ph) - 1, -1, -1):
+        g = Ph[i]
+        if g["rival"] != ea or (pf - g["fecha"]).days > 1:
+            break
+        if not g["local"]:
+            if any(o["local"] and o["rival"] == ea and o["fecha"] == g["fecha"] for o in Ph[max(0, i - 2):i + 3]):
+                continue
+            break
+        prev.append(g); pf = g["fecha"]
+    return prev[::-1]
+
+
 def _rober_ml(p, Ph, Pa, ea, fecha):
     """M1-M7 (+1 apunta al local). Mismas definiciones que utilidades/minar_angulos_rober.py."""
     ph = _p_ml(p)
@@ -820,9 +837,7 @@ def _rober_ml(p, Ph, Pa, ea, fecha):
         return w, l, (ult["gf"] - ult["ga"]) if ult else None
     wh, lh, mh = racha(Ph); wa, la, ma = racha(Pa)
     # serie: juegos seguidos del local contra este rival en casa (dias consecutivos)
-    j = len(Ph); prev, pf = [], fecha
-    while j - 1 >= 0 and Ph[j - 1]["rival"] == ea and Ph[j - 1]["local"] and (pf - Ph[j - 1]["fecha"]).days <= 1:
-        j -= 1; prev.append(Ph[j]); pf = Ph[j]["fecha"]
+    prev = _serie_en_casa(Ph, ea, fecha)
     if len(prev) == 2:
         gh = sum(1 for g in prev if g["gf"] > g["ga"])
         x["M2"] = _ind(gh == 0) - _ind(gh == 2)
@@ -1212,10 +1227,7 @@ def calcular(p, todos=None):
         x["B2"] = _ind(rh >= 2) - _ind(ra >= 2)
         x["B5"] = (min(_dias_seguidos(Pa, fecha), 20) - min(_dias_seguidos(Ph, fecha), 20)) / 10.0
         # serie desde el calendario del local
-        j = len(Ph); num = 1; prev_f = fecha
-        while j - 1 >= 0 and Ph[j - 1]["rival"] == ea and Ph[j - 1]["local"] and (prev_f - Ph[j - 1]["fecha"]).days <= 1:
-            j -= 1; num += 1; prev_f = Ph[j]["fecha"]
-        previos = Ph[j:]
+        previos = _serie_en_casa(Ph, ea, fecha); num = len(previos) + 1
         sh = _siguiente(p, eh, todos or [])
         ultimo = not (sh is not None and sh[1] == ea and sh[2] and (_d(sh[0]) - fecha).days <= 1)
         x["B10"] = _ind(num == 1)
