@@ -1,6 +1,6 @@
 # Diagnóstico de la corrida
 
-2026-12-30 13:36 CDMX. Se hace antes de escribir la lectura.
+2026-12-30 14:42 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - ABL: 2 partidos, último resultado 2026-12-28. Al día.
@@ -9,19 +9,17 @@
 - LIDOM: 2 partidos, último resultado 2026-12-29. Al día.
 - LMP: 5 partidos, último resultado 2026-12-29. Al día.
 - NBA: 15 partidos, último resultado 2026-12-29. Al día.
-- NCAAFB: 6 partidos, último resultado 2026-12-29. Al día.
+- NCAAFB: 5 partidos, último resultado 2026-12-30. Al día.
 - NCAAMB: 4 partidos, último resultado 2026-12-30. Al día.
 - NFL: 1 partidos, último resultado 2026-12-28. Al día.
 - NHL: 13 partidos, último resultado 2026-12-29. Al día.
-- PREMIER: 7 partidos, último resultado 2026-12-29. Al día.
-- SHL: 6 partidos, último resultado 2026-12-28. Al día.
 
 **Partidos con algo por revisar**
 Ninguno.
 
 **Mercados donde no se le cree al modelo** (la probabilidad sale de la línea de la casa)
 - Total de NBA: el modelo promete 59 % y acierta 46 % en 491 casos
-- Total de NCAAFB: el modelo promete 59 % y acierta 49 % en 599 casos
+- Total de NCAAFB: el modelo promete 59 % y acierta 49 % en 600 casos
 
 **El modelo en los últimos 30 días** (lo que promete contra lo que acierta)
 - ABL Ganador: promete 59 %, acierta 63 % (30 casos)
@@ -51,8 +49,8 @@ Ninguno.
 - MLS Total: promete 60 %, acierta 30 % (10 casos)
 - NBA Ganador: promete 68 %, acierta 64 % (195 casos)
 - NBA Total: promete 56 %, acierta 45 % (195 casos)
-- NCAAFB Ganador: promete 65 %, acierta 76 % (41 casos)
-- NCAAFB Total: promete 60 %, acierta 66 % (41 casos)
+- NCAAFB Ganador: promete 65 %, acierta 74 % (42 casos)
+- NCAAFB Total: promete 60 %, acierta 67 % (42 casos)
 - NCAAMB Ganador: promete 85 %, acierta 85 % (177 casos)
 - NCAAMB Total: promete 59 %, acierta 56 % (165 casos)
 - NFL Ganador: promete 65 %, acierta 61 % (62 casos)
@@ -63,7 +61,7 @@ Ninguno.
 - PREMIER Total: promete 57 %, acierta 53 % (53 casos)
 - SERIEA Ganador: promete 50 %, acierta 41 % (32 casos)
 - SERIEA Total: promete 58 %, acierta 47 % (32 casos)
-- SHL Ganador: promete 59 %, acierta 62 % (40 casos)
-- SHL Total: promete 61 %, acierta 57 % (40 casos)
+- SHL Ganador: promete 59 %, acierta 65 % (43 casos)
+- SHL Total: promete 61 %, acierta 58 % (43 casos)
 - WTA Ganador: promete 61 %, acierta 53 % (19 casos)
 - WTA Total: promete 60 %, acierta 58 % (19 casos)

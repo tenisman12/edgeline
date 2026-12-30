@@ -519,7 +519,7 @@ _Lectura preliminar: se fija el día del partido._
 - Abbotsford Canucks: récord 15-16, racha L1, últimos 10: 6-4 (anota 3.3, recibe 2.8). Osciladores: forma +0.12, ataque +0.18, defensa -0.05, diferencia últimos 5 -0.2, estable, RSI10 62.
 - Manitoba Moose: récord 21-14, racha W1, últimos 10: 5-5 (anota 3.4, recibe 3.4). Osciladores: forma -0.05, ataque +0.14, defensa +0.14, diferencia últimos 5 -1.2, estable, RSI10 50.
 - Entre ellos: Manitoba Moose ganó 3 de 9.
-- Ángulos. A favor de Abbotsford Canucks: Abbotsford Canucks juega su partido 4 seguido de visita (5.3 pp); Abbotsford Canucks perdió el último cruce contra Manitoba Moose (0.3 pp).
+- Ángulos. A favor de Abbotsford Canucks: Abbotsford Canucks juega su partido 4 seguido de visita (5.3 pp); último juego de la gira de Abbotsford Canucks (1.9 pp); Abbotsford Canucks perdió el último cruce contra Manitoba Moose (0.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.02 goles); gira del visitante 3+ (-0.04 goles).
 
 **Por qué Manitoba Moose gana**
