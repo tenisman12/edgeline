@@ -38,6 +38,11 @@ Manda sobre TODO lo demas de este archivo cuando alguien pide picks, prediccione
 - Reglas de eleccion: `nucleo/lectura_unica.py`. Resultado: `salida/historial_lecturas_calificado.csv` y `track_record.json` -> `lecturas`.
 Las secciones de abajo explican como se construye y se mide; no son instrucciones para volver a decidir un partido.
 
+## Ficha visual por partido (30-dic-2026, Alejandro: "ese mismo resumen por partido que pida... pero propio")
+- `python utilidades/ficha_partido.py "<equipo>"` -> imagen PNG en `trabajo/fichas/` (`--corta` una sola vista, `--liga`, `--fecha`, `--salida`, `--html`).
+- Solo dibuja la lectura unica: no calcula ni elige. Negro = visita, rojo = local. Un angulo con nombre nuevo se traduce en `ANGULOS`.
+- Diseno propio de Edgeline: sin nombre, textos ni aspecto de otros servicios y sin escudos de equipos.
+
 ## Reglas que no se rompen
 1. **Ningún número se inventa.** Toda cifra sale de un archivo del repo o de una fuente de internet citada.
    Si falta, se escribe "sin dato" y se dice qué falta.
