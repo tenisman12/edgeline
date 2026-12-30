@@ -243,16 +243,16 @@ _Lectura fija desde 2026-12-29 18:31: ya no cambia._
 - Pick 1 (lista oficial): **Charros de Jalisco gana**: 53.5 % de probabilidad, momio 1.89 (-112) en pinnacle, EV +1.3 %. Conviene desde 1.87 (-115). Monto: 1,000 MXN.
 
 **Predicciones**
-- Marcador esperado: Aguilas de Mexicali 6.5, Charros de Jalisco 6.8 (total 13.2)
+- Marcador esperado: Aguilas de Mexicali 6.5, Charros de Jalisco 6.8 (total 13.3)
 - Ganador: Charros de Jalisco, 53.5 % (línea de la casa sin comisión más los ángulos medidos)
-- Total: Over 12, 51.6 % (modelo bayesiano de LMP)
+- Total: Over 12, 52.0 % (modelo bayesiano de LMP)
 - Hándicap: Charros de Jalisco +1.5, 57.4 % (línea de la casa sin comisión)
 - Carreras por equipo: Charros de Jalisco: Over 4.5, 66.1 % (nuestro modelo recalibrado)
 - Carreras por equipo: Aguilas de Mexicali: Over 4.5, 68.4 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Charros de Jalisco 52.4 %, marcador 6.9 a 6.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Abridores: sin anunciar (Aguilas de Mexicali) y sin anunciar (Charros de Jalisco).
+- Abridores: Fernando Lozano (Aguilas de Mexicali) y Manny Banuelos (Charros de Jalisco).
 - Aguilas de Mexicali: récord 38-28, racha L1, últimos 10: 5-5 (anota 3.5, recibe 3.9). Osciladores: forma -0.07, ataque -0.36, defensa -0.10, diferencia últimos 5 -2.0, estable, RSI10 44.
 - Charros de Jalisco: récord 34-32, racha W6, últimos 10: 7-3 (anota 7.5, recibe 5.0). Osciladores: forma +0.18, ataque +0.36, defensa -0.18, diferencia últimos 5 +7.9, subiendo, RSI10 73.
 - Entre ellos: Charros de Jalisco ganó 69 de 136.
@@ -264,7 +264,7 @@ _Lectura fija desde 2026-12-29 18:31: ya no cambia._
 - A favor: últimos 10: 7 ganados contra 5 del rival.
 - En contra: la suma de ángulos va en contra (-6.7 pp); es casi un volado: 53.5 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 18:39: ya no cambia._
 
 ---
 
