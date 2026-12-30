@@ -332,7 +332,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Naranjeros de Hermosillo gana**: 65.2 % de probabilidad, sin momio todavía. Conviene desde 1.54 (-185). Monto: 1,000 MXN solo a 1.54 (-185) o mejor.
 
 **Predicciones**
-- Marcador esperado: Jaguares de Nayarit 4.1, Naranjeros de Hermosillo 5.1 (total 9.2)
+- Marcador esperado: Jaguares de Nayarit 4.1, Naranjeros de Hermosillo 5.2 (total 9.3)
 - Ganador: Naranjeros de Hermosillo, 65.2 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 53.4 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.0 % (nuestro modelo recalibrado)

@@ -102,11 +102,11 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 2026-12-30, 13:30 h CDMX · Coventry Building Society Arena
 
 - Pick 1: **Over 2.5**: 58.9 % de probabilidad, momio 1.61 (-165) en DraftKings, EV -5.4 %. Conviene desde 1.70 (-143). Monto: 1,000 MXN solo a 1.70 (-143) o mejor.
-- Pick 2: **Brentford gana**: 55.7 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -3.1 %. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
+- Pick 2: **Brentford gana**: 56.4 % de probabilidad, momio 1.71 (-140) en DraftKings, EV -3.3 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
 
 **Predicciones**
-- Marcador esperado: Brentford 1.9, Coventry City 1.1 (total 3.1)
-- Ganador: Brentford, 55.7 % (línea de la casa sin comisión)
+- Marcador esperado: Brentford 2.0, Coventry City 1.1 (total 3.1)
+- Ganador: Brentford, 56.4 % (línea de la casa sin comisión)
 - Total: Over 2.5, 58.9 % (línea de la casa sin comisión)
 - Hándicap: Brentford -0.5, 55.2 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Brentford 52.1 %, marcador 1.9 a 1.2 (visita, local). Es referencia, no otro pick.
@@ -114,8 +114,8 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 **Análisis**
 - Brentford: récord 6-8-3, racha D1, últimos 10: 4-2, 4 empates (anota 1.6, recibe 0.9). Osciladores: forma +0.10, ataque +0.10, defensa -0.31, diferencia últimos 5 -0.8, estable, RSI10 71.
 - Coventry City: récord 5-1-11, racha L1, últimos 10: 3-6, 1 empate (anota 1.2, recibe 2.3). Osciladores: forma +0.06, ataque +0.40, defensa +0.15, diferencia últimos 5 -0.7, estable, RSI10 24.
-- Clima: 5 °C, viento 12 km/h, lluvia 14 %.
-- Mercado: Coventry City pasó de 32.4 % a 28.3 % desde la apertura; total quieto en 2.5.
+- Clima: 6 °C, viento 12 km/h, lluvia 14 %.
+- Mercado: Coventry City pasó de 32.4 % a 27.6 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Brentford: perdio su ultimo juego (0.9 pp); racha en dosis (el mas caliente) (0.5 pp); supera al modelo en sus ultimos 10 (0.3 pp).
 - Ángulos. A favor de Coventry City: dominio de tiros o yardas (1.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); diferencia de descanso (0.6 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); goles por tiro a puerta en sus juegos (+0.04 goles); volumen de tiros a puerta en sus juegos (+0.06 goles).
@@ -125,8 +125,8 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - En contra: al momio de hoy (1.61) el valor esperado es -5.4 %.
 
 **Por qué Brentford gana**
-- A favor: nuestro modelo por su cuenta le da 52.1 %; últimos 10: 4 ganados contra 3 del rival; la línea se movió 4.1 puntos hacia este lado.
-- En contra: la suma de ángulos va en contra (-1.2 pp); al momio de hoy (1.74) el valor esperado es -3.1 %.
+- A favor: nuestro modelo por su cuenta le da 52.1 %; últimos 10: 4 ganados contra 3 del rival; la línea se movió 4.8 puntos hacia este lado.
+- En contra: la suma de ángulos va en contra (-1.2 pp); al momio de hoy (1.71) el valor esperado es -3.3 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -139,17 +139,17 @@ _Lectura preliminar: se fija el día del partido._
 
 **Predicciones**
 - Marcador esperado: Nottingham Forest 1.1, Newcastle United 1.7 (total 2.8)
-- Ganador: Newcastle United, 48.1 % (línea de la casa sin comisión)
+- Ganador: Newcastle United, 48.4 % (línea de la casa sin comisión)
 - Total: Over 2.5, 52.6 % (línea de la casa sin comisión)
-- Hándicap: Nottingham Forest +0.5, 51.9 % (línea de la casa sin comisión)
+- Hándicap: Nottingham Forest +0.5, 51.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Newcastle United 48.0 %, marcador 1.1 a 1.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Nottingham Forest: récord 4-6-7, racha L1, últimos 10: 3-3, 4 empates (anota 1.2, recibe 1.4). Osciladores: forma +0.05, ataque -0.14, defensa +0.27, diferencia últimos 5 -0.6, estable, RSI10 40.
 - Newcastle United: récord 7-4-6, racha L1, últimos 10: 5-3, 2 empates (anota 1.6, recibe 0.9). Osciladores: forma +0.17, ataque +0.14, defensa -0.46, diferencia últimos 5 +1.2, estable, RSI10 77.
 - Entre ellos: Newcastle United ganó 6 de 8.
-- Clima: 3 °C, viento 11 km/h, lluvia 1 %.
-- Mercado: Newcastle United pasó de 60.8 % a 64.9 % desde la apertura; total quieto en 2.5.
+- Clima: 4 °C, viento 9 km/h, lluvia 1 %.
+- Mercado: Newcastle United pasó de 60.8 % a 65.2 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Newcastle United: dominio de tiros o yardas (1.6 pp); supera al modelo en sus ultimos 10 (0.1 pp).
 - Ángulos. A favor de Nottingham Forest: persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (1.4 pp); diferencia de descanso (0.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.6 pp); record en juegos cerrados (0.1 pp); perdio cerrado su ultimo juego (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); volumen de tiros a puerta en sus juegos (-0.06 goles).
@@ -172,21 +172,21 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Sunderland 0.9, Manchester United 2.0 (total 2.9)
 - Ganador: Manchester United, 62.5 % (línea de la casa sin comisión)
 - Total: Over 2.5, 54.7 % (línea de la casa sin comisión)
-- Hándicap: Manchester United -0.5, 61.5 % (línea de la casa sin comisión)
+- Hándicap: Manchester United -0.5, 61.3 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Manchester United 46.3 %, marcador 1.1 a 1.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Sunderland: récord 4-5-8, racha W1, últimos 10: 3-3, 4 empates (anota 1.0, recibe 1.1). Osciladores: forma +0.10, ataque -0.05, defensa -0.33, diferencia últimos 5 +1.0, estable, RSI10 44.
 - Manchester United: récord 3-5-9, racha W1, últimos 10: 2-7, 1 empate (anota 1.3, recibe 2.5). Osciladores: forma -0.38, ataque -0.21, defensa +1.08, diferencia últimos 5 +0.6, bajando, RSI10 20.
 - Entre ellos: Manchester United ganó 1 de 2.
-- Clima: 4 °C, viento 13 km/h, lluvia 93 %.
+- Clima: 4 °C, viento 10 km/h, lluvia 93 %.
 - Mercado: Manchester United pasó de 73.4 % a 78.7 % desde la apertura; total quieto en 2.5.
-- Ángulos. A favor de Manchester United: dominio de tiros o yardas (2.5 pp); mirando adelante (0.7 pp); diferencia de descanso (0.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.5 pp).
+- Ángulos. A favor de Manchester United: dominio de tiros o yardas (2.5 pp); diferencia de descanso (0.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.5 pp).
 - Ángulos. A favor de Sunderland: record en juegos cerrados (0.3 pp); supera al modelo en sus ultimos 10 (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); goles por tiro a puerta en sus juegos (-0.01 goles); volumen de tiros a puerta en sus juegos (+0.03 goles).
 
 **Por qué Manchester United gana**
-- A favor: la suma de ángulos va a favor (+3.9 pp); la línea se movió 5.3 puntos hacia este lado.
+- A favor: la suma de ángulos va a favor (+3.2 pp); la línea se movió 5.3 puntos hacia este lado.
 - En contra: nuestro modelo por su cuenta le da 46.3 %; últimos 10: 2 ganados contra 3 del rival; al momio de hoy (1.56) el valor esperado es -2.8 %.
 
 **Por qué Over 2.5**
@@ -213,7 +213,7 @@ _Lectura preliminar: se fija el día del partido._
 - Arsenal: récord 11-5-1, racha D1, últimos 10: 5-0, 5 empates (anota 1.8, recibe 1.0). Osciladores: forma -0.05, ataque +0.09, defensa +0.33, diferencia últimos 5 -0.1, estable, RSI10 100.
 - Fulham: récord 2-7-8, racha L3, últimos 10: 1-4, 5 empates (anota 0.8, recibe 1.7). Osciladores: forma -0.07, ataque -0.16, defensa +0.42, diferencia últimos 5 -1.6, estable, RSI10 9.
 - Entre ellos: Fulham ganó 1 de 8.
-- Clima: 7 °C, viento 13 km/h, lluvia 7 %.
+- Clima: 7 °C, viento 12 km/h, lluvia 7 %.
 - Mercado: Fulham pasó de 24.1 % a 19.0 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Arsenal: dominio de tiros o yardas (5.3 pp); racha en dosis (el mas caliente) (1.5 pp); perdio su ultimo juego (0.9 pp); tras perder por 3 o mas (0.8 pp); sequia de anotacion (0.7 pp); diferencia de descanso (0.6 pp); record en juegos cerrados (0.4 pp); derbi (el no favorito) (0.3 pp); supera al modelo en sus ultimos 10 (0.3 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Fulham: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp).
@@ -243,9 +243,9 @@ _Lectura preliminar: se fija el día del partido._
 - AFC Bournemouth: récord 6-5-6, racha L1, últimos 10: 5-3, 2 empates (anota 1.3, recibe 1.0). Osciladores: forma +0.03, ataque +0.00, defensa -0.13, diferencia últimos 5 -1.8, estable, RSI10 60.
 - Crystal Palace: récord 3-4-10, racha D2, últimos 10: 1-6, 3 empates (anota 1.4, recibe 2.2). Osciladores: forma -0.12, ataque +0.17, defensa +0.13, diferencia últimos 5 +1.2, estable, RSI10 10.
 - Entre ellos: Crystal Palace ganó 2 de 8.
-- Clima: 7 °C, viento 13 km/h, lluvia 7 %.
+- Clima: 7 °C, viento 12 km/h, lluvia 7 %.
 - Mercado: Crystal Palace pasó de 39.4 % a 35.7 % desde la apertura; total quieto en 2.5.
-- Ángulos. A favor de AFC Bournemouth: dominio de tiros o yardas (5.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); mirando adelante (0.7 pp); supera al modelo en sus ultimos 10 (0.3 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
+- Ángulos. A favor de AFC Bournemouth: dominio de tiros o yardas (5.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); supera al modelo en sus ultimos 10 (0.3 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Crystal Palace: perdio su ultimo juego (0.9 pp); diferencia de descanso (0.6 pp); racha en dosis (el mas caliente) (0.5 pp); perdio cerrado su ultimo juego (0.1 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); goles por tiro a puerta en sus juegos (+0.05 goles); volumen de tiros a puerta en sus juegos (+0.06 goles).
 
@@ -274,7 +274,7 @@ _Lectura preliminar: se fija el día del partido._
 - Chelsea: récord 8-2-7, racha W1, últimos 10: 4-5, 1 empate (anota 1.6, recibe 1.7). Osciladores: forma +0.05, ataque +0.07, defensa -0.08, diferencia últimos 5 +1.4, estable, RSI10 47.
 - Ipswich Town: récord 3-4-10, racha D1, últimos 10: 0-6, 4 empates (anota 0.7, recibe 2.0). Osciladores: forma -0.05, ataque -0.42, defensa -0.15, diferencia últimos 5 -1.0, estable, RSI10 0.
 - Entre ellos: Ipswich Town ganó 1 de 2.
-- Clima: 6 °C, viento 12 km/h, lluvia 2 %.
+- Clima: 6 °C, viento 13 km/h, lluvia 2 %.
 - Mercado: Ipswich Town pasó de 27.9 % a 25.3 % desde la apertura; total de 3.5 a 2.5.
 - Ángulos. A favor de Chelsea: dominio de tiros o yardas (5.6 pp); sequia de anotacion (0.7 pp); diferencia de descanso (0.6 pp); racha en dosis (el mas caliente) (0.5 pp); supera al modelo en sus ultimos 10 (0.2 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Ipswich Town: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp).
@@ -308,7 +308,7 @@ _Lectura preliminar: se fija el día del partido._
 - Liverpool: récord 8-6-3, racha D1, últimos 10: 5-2, 3 empates (anota 1.5, recibe 0.9). Osciladores: forma +0.05, ataque -0.06, defensa -0.31, diferencia últimos 5 -0.7, estable, RSI10 71.
 - Aston Villa: récord 7-7-3, racha W3, últimos 10: 5-0, 5 empates (anota 2.4, recibe 1.2). Osciladores: forma +0.28, ataque +0.78, defensa -0.27, diferencia últimos 5 +2.1, subiendo, RSI10 100.
 - Entre ellos: Aston Villa ganó 1 de 10.
-- Clima: 4 °C, viento 15 km/h, lluvia 12 %.
+- Clima: 4 °C, viento 17 km/h, lluvia 12 %.
 - Mercado: Aston Villa pasó de 45.5 % a 50.5 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Aston Villa: dominio de tiros o yardas (1.9 pp); racha en dosis (el mas caliente) (1.5 pp); supera al modelo en sus ultimos 10 (0.3 pp).
 - Ángulos. A favor de Liverpool: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
