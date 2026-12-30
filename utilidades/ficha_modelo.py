@@ -8,13 +8,14 @@
 Todo sale de la lectura unica (salida/lectura.json) y de la curva de carreras del modelo LMP (modelo.total_bayes en proximos.json). No calcula
 probabilidades. nov.json: {"<id>": {"visita": "abridor", "local": "abridor", "nota": "...", "omitir": ["angulo tal como viene en la lectura"]}}.
 """
-import argparse, datetime as dt, json, re, sys
+import argparse, json, math, re, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ficha_partido as F
 from ficha_partido import e, pct
 
+BEISBOL = {"mlb", "lmp", "kbo", "npb", "lvbp", "lidom", "abl"}
 NOMBRES = {"Caneros": "Cañeros", "Culiacan": "Culiacán", "Aguilas": "Águilas", "Obregon": "Obregón", "Mazatlan": "Mazatlán"}
 # el mismo hecho contado con varios nombres: se ensena una vez
 MISMO = [{"BARRIDA: el que va 2-0 en la serie, en el juego 3", "ANTI-BARRIDA: el que va 0-2 en la serie, en el juego 3", "evitar la barrida"},
@@ -36,14 +37,38 @@ def ganador(L):
     return next(o for o in L["predicciones"] if o["mercado"] == "Ganador")
 
 
-def balanza(L, g, chica=False):
-    """De 50 (parejo) hacia cada equipo. La marca va del lado al que apunta."""
-    x = min(1.0, (g["p"] - 0.5) / 0.3)                       # el extremo es 80 %
-    izq = 50 - 50 * x if g["lado"] == "away" else 50
-    c = g["lado"][0]
-    return ('<div class="bal%s"><div class="via"><i class="%s" style="left:%.1f%%;width:%.1f%%"></i><u style="left:%.1f%%" class="%s"></u></div>%s</div>' % (
-        " ch" if chica else "", c, izq, 50 * x, 50 - 50 * x if c == "a" else 50 + 50 * x, c,
-        "" if chica else '<div class="ext"><span>%s</span><span>Parejo</span><span>%s</span></div>' % (e(corto(L["away"])), e(corto(L["home"])))))
+def estadio(L, g, ancho=484, chico=False):
+    """100 asientos alrededor del campo: cada uno es una de 100 noches iguales; el color dice quien gana. Visita a la izquierda, local a la derecha."""
+    n = {g["lado"]: round(100 * g["p"])}
+    n["home" if g["lado"] == "away" else "away"] = 100 - n[g["lado"]]
+    X, Y, radios = 242.0, 352.0, [244, 266, 288, 310, 332]            # home en (X, Y); se dibuja a 484 de ancho y se escala
+    tot, puestos = float(sum(radios)), []
+    cupos = [round(100 * r / tot) for r in radios]
+    cupos[-1] += 100 - sum(cupos)
+    for r, k in zip(radios, cupos):
+        for q in range(k):
+            t = math.radians(135 - 90 * (q + .5) / k)
+            puestos.append((t, r))
+    puestos.sort(key=lambda z: (-z[0], z[1]))
+    pt = lambda r, gr: "%.1f %.1f" % (X + r * math.cos(math.radians(gr)), Y - r * math.sin(math.radians(gr)))
+    sec = lambda r, c: '<path d="M%s %s L%s A%d %d 0 0 1 %s Z" fill="%s"/>' % (X, Y, pt(r, 135), r, r, pt(r, 45), c)
+    o = []
+    if L["liga"] in BEISBOL:
+        o.append(sec(224, "#1f6b46"))
+        o += ['<path d="M%s A%d %d 0 0 1 %s L%s A%d %d 0 0 0 %s Z" fill="#247a50"/>' % (pt(r, 135), r, r, pt(r, 45), pt(r - 21, 45), r - 21, r - 21, pt(r - 21, 135)) for r in (203, 161, 119)]
+        o.append(sec(98, "#c26a3a"))
+        d, b = 62, 62 * math.sqrt(2)
+        o.append('<path d="M%s %s L%s L%s %s L%s Z" fill="#247a50"/>' % (X, Y - 8, pt(d, 45), X, Y - b + 8, pt(d, 135)))
+        o += ['<path d="M%s %s L%s" stroke="#fff" stroke-width="2"/>' % (X, Y, pt(224, a)) for a in (45, 135)]
+        o += ['<rect x="-5" y="-5" width="10" height="10" fill="#fff" transform="translate(%s) rotate(45)"/>' % c for c in (pt(d, 45).replace(" ", ","), pt(d, 135).replace(" ", ","), "%s,%s" % (X, Y - b))]
+        o.append('<circle cx="%s" cy="%s" r="8" fill="#c26a3a"/><path d="M%s %s l7 -7 v-6 h-14 v6 Z" fill="#fff"/>' % (X, Y - b / 2, X, Y + 1))
+    for q, (t, r) in enumerate(puestos):
+        o.append('<circle cx="%.1f" cy="%.1f" r="8.4" class="%s"/>' % (X + r * math.cos(t), Y - r * math.sin(t), "sa" if q < n["away"] else "sh"))
+    if not chico:
+        for l, x, anc in (("away", 0, "start"), ("home", 484, "end")):
+            o.append('<text x="%d" y="296" text-anchor="%s" class="gn%s">%d</text><text x="%d" y="322" text-anchor="%s" class="gt">%s</text>' % (
+                x, anc, "" if l == g["lado"] else " pierde", n[l], x, anc, e(corto(L[l]))))
+    return '<svg class="est" viewBox="0 0 484 %d">%s</svg>' % (358, "".join(o))
 
 
 def curva(rec):
@@ -62,22 +87,53 @@ def frase_giro(c):
     return " y ".join(x for x in ("Over hasta %g" % o if o else "", "Under desde %g" % u if u else "") if x)
 
 
-def carreras(c):
-    o, u = giro(c)
-    i = next((n for n, (k, _) in enumerate(c) if k == u), len(c))
-    ini = max(0, min(i - 3, len(c) - 6))
+def pelotas(L, m):
+    """Carreras esperadas como pelotas: 5.6 son cinco y un pedazo."""
     f = []
-    for k, v in c[ini:ini + 6]:
-        over = v >= .5
-        p = v if over else 1 - v
-        al = max(3, 56 * (p - .5) / .3)
-        f.append('<div class="col"><div class="arr">%s</div><b>%g</b><div class="aba">%s</div></div>' % (
-            "<span>%.0f %%</span><i style='height:%.0fpx'></i>" % (100 * p, al) if over else "", k, "" if over else "<i style='height:%.0fpx'></i><span>%.0f %%</span>" % (al, 100 * p)))
-    return '<div class="cur"><div class="ej"><span>Over</span><span>Línea</span><span>Under</span></div>%s</div>' % "".join(f)
+    for l in ("away", "home"):
+        v, o = m[l], []
+        for i in range(max(1, math.ceil(v))):
+            parte = min(1.0, v - i)
+            o.append('<svg viewBox="0 0 32 32" class="pel"><circle cx="16" cy="16" r="14.5" fill="none" stroke="#ddd6d2"/><g style="clip-path:inset(0 %.0f%% 0 0)">'
+                     '<circle cx="16" cy="16" r="14.5" fill="#fff" stroke="#14110f" stroke-width="1.6"/>'
+                     '<path d="M8 4.2 C13 10 13 22 8 27.8 M24 4.2 C19 10 19 22 24 27.8" fill="none" stroke="#e63c0c" stroke-width="1.7" stroke-dasharray="2.6 1.5"/></g></svg>' % (100 * (1 - parte)))
+        f.append('<div class="fila"><span><i class="p %s"></i>%s</span><div class="pels">%s</div><b>%.1f</b></div>' % (l[0], e(corto(L[l])), "".join(o), v))
+    return "".join(f)
+
+
+def carreras(c):
+    """Una columna por linea de la casa: abajo lo que da el Over, arriba lo que da el Under. Se lee el color que manda."""
+    f = []
+    for k, v in c:
+        ov = v >= .5
+        f.append('<div class="ln"><div class="tubo"><i class="un" style="height:%.1f%%">%s</i><i class="ov" style="height:%.1f%%">%s</i></div><b>%g</b></div>' % (
+            100 * (1 - v), "" if ov else "%.0f" % (100 * (1 - v)), 100 * v, "%.0f" % (100 * v) if ov else "", k))
+    return ('<p class="ley2"><span><i class="q ov"></i>Over</span><span><i class="q un"></i>Under</span><span class="mitad">Mitad y mitad</span></p><div class="tubos">%s</div>'
+            '<p class="pieg">Línea de carreras de la casa</p>') % "".join(f)
+
+
+def racha(L, rec):
+    """Un circulo por juego: lleno gano, hueco perdio; el tamano es la diferencia de carreras."""
+    out, J = [], {}
+    for l in ("away", "home"):
+        J[l] = [x["gf"] - x["ga"] for x in reversed((((rec.get("forma") or {}).get(l) or {}).get("ultimos10")) or []) if x.get("gf") is not None and x.get("ga") is not None]
+    tope = max([1] + [abs(d) for l in J for d in J[l]])
+    for l in ("away", "home"):
+        if not J[l]:
+            continue
+        s = []
+        for i, d in enumerate(J[l]):
+            r, x = 5 + 17 * math.sqrt(abs(d) / tope), 24 + i * 48.4
+            s.append('<circle cx="%.1f" cy="26" r="%.1f" class="%s%s"/><text x="%.1f" y="66" text-anchor="middle">%s</text>' % (
+                x, r if d > 0 else r - 1.2, l[0], "" if d > 0 else " hueco", x, "%+d" % d if d else "0"))
+        v = (((rec["forma"][l].get("ventanas") or {}).get("L10")) or {})
+        out.append('<div class="rac"><p><i class="p %s"></i><b>%s</b> ganó %d de %d</p><svg viewBox="0 0 484 72">%s</svg></div>' % (l[0], e(corto(L[l])), v.get("w", 0), v.get("n", len(J[l])), "".join(s)))
+    return "".join(out)
 
 
 def empujes(L, P, omitir):
-    out = []
+    """Jalon de cuerda: cada tramo es un angulo y su largo son sus puntos; abajo, los tres mas fuertes de cada lado."""
+    X = {}
     for l in ("away", "home"):
         xs, vistos = [], set()
         for lado, n, v in sorted(P["ang"], key=lambda x: -x[2]):
@@ -88,22 +144,16 @@ def empujes(L, P, omitir):
                 continue
             vistos.add(i)
             xs.append((TITULO.get(i) or F.angulo(n), v))
-        li = "".join("<li><span>%s</span><b>+%.1f</b></li>" % (e(n), v) for n, v in xs[:3])
-        mas = len(xs) - 3
-        out.append('<div><h3><i class="p %s"></i>%s</h3><ul>%s</ul>%s</div>' % (l[0], e(corto(L[l])), li or "<li><span>Ninguno activo</span></li>",
-                                                                         "<small>y %d más, menores</small>" % mas if mas > 0 else ""))
-    return '<div class="dos emp">%s</div>' % "".join(out)
-
-
-def otras(L):
-    f = []
-    for o in L["predicciones"]:
-        t = o["mercado"].split()[0]
-        if t in ("Ganador",) or o["fuente"] == "tasa":
-            continue
-        f.append("<li><span>%s</span><b>%s</b></li>" % (e(o["texto"]), pct(o["p"], 0)))
-    liga = [o for o in L["predicciones"] if o["fuente"] == "tasa"]
-    return "".join(f), liga
+        X[l] = xs
+    tope = max([1] + [sum(v for _, v in X[l]) for l in X])
+    tramo = lambda l: "".join('<i class="%s" style="width:%.2f%%"></i>' % (l[0], 100 * v / tope) for _, v in X[l] if v > 0)
+    cu = '<div class="cuerda"><div class="iz">%s</div><div class="nudo"></div><div class="de">%s</div></div>' % (tramo("away"), tramo("home"))
+    col = []
+    for l in ("away", "home"):
+        li = "".join("<li><span>%s</span><b>%.1f</b></li>" % (e(n), v) for n, v in X[l][:3])
+        mas = len(X[l]) - 3
+        col.append('<div><h3><i class="p %s"></i>%s</h3><ul>%s</ul>%s</div>' % (l[0], e(corto(L[l])), li or "<li><span>Ninguno activo</span></li>", "<small>y %d más, menores</small>" % mas if mas > 0 else ""))
+    return cu + '<div class="dos emp">%s</div>' % "".join(col)
 
 
 def documento(titulo, cuerpo):
@@ -126,33 +176,25 @@ def pie(L, gen):
 def pagina(L, rec, nov, gen):
     P, g, c, m = F.partes(L), ganador(L), curva(rec), L.get("marcador")
     p, eq = g["p"], L[g["lado"]] if g["lado"] in ("home", "away") else "Empate"
-    filas, liga = otras(L)
     omitir = set(nov.get("omitir") or [])
     if "sin anunciar" in P["lineas"].get("Abridores", ""):        # esos angulos salen de un abridor proyectado, no del anunciado
         omitir |= {n for _, n, _ in P["ang"] if "abridor" in n}
     s = [cabeza(L, "%s, %s h CDMX" % (F.fecha_txt(L["fecha"]).capitalize(), e(L["hora"]))),
-         '<p class="juego">%s en %s</p>' % (e(L["away"]), e(L["home"])),
-         '<div class="hero"><div><small>El modelo apunta a</small><h1>%s</h1></div><b class="num">%.0f<em>%%</em></b><p>%s. Un juego así lo gana unas %.0f de cada 10 veces.</p>%s</div>' % (
-             e(eq), 100 * p, fuerza(p), 10 * p, balanza(L, g))]
+         '<div class="hero"><small>%s en %s</small><h1>El modelo apunta a <em>%s</em></h1><p>%s: ganaría %.0f de 100 noches como esta. Cada asiento es una noche.</p>%s</div>' % (
+             e(L["away"]), e(L["home"]), e(corto(eq)), fuerza(p), 100 * p, estadio(L, g))]
     if m:
-        s.append('<section class="marc"><h2>Marcador esperado</h2><div><span><i class="p a"></i>%s</span><b>%.1f</b><b>%.1f</b><span>%s<i class="p h"></i></span></div></section>' % (
-            e(corto(L["away"])), m["away"], m["home"], e(corto(L["home"]))))
+        s.append(F.seccion("Carreras que espera de cada uno", pelotas(L, m)) if max(m["home"], m["away"]) <= 11 else
+                 F.seccion("Marcador esperado", "<p class=gr2>%s <b>%.1f</b> · %s <b>%.1f</b></p>" % (e(corto(L["away"])), m["away"], e(corto(L["home"])), m["home"])))
     if c:
-        s.append(F.seccion("Carreras: %s" % frase_giro(c), carreras(c), "Espera %.1f en total. Busca la línea de tu casa y lee hacia qué lado apunta." % (m or {}).get("total", 0)))
-    if filas:
-        s.append(F.seccion("Por equipo", '<ul class="tot">%s</ul>' % filas))
-    s.append(F.seccion("Cómo llegan", F.forma(L, rec), "Últimos 10 juegos: arriba ganó, abajo perdió. El más nuevo está a la derecha."))
-    s.append(F.seccion("Qué empuja a cada lado", empujes(L, P, omitir), "Los tres ángulos más fuertes de cada equipo, en puntos porcentuales. " + (
+        s.append(F.seccion(frase_giro(c).replace(" y ", ", "), carreras(c), "Busca la línea de tu casa: el color que pasa de la mitad es el lado al que apunta, con su %%. El modelo espera %.1f carreras." % (m or {}).get("total", 0)))
+    s.append(F.seccion("Cómo llegan", racha(L, rec), "Últimos 10 juegos, el más nuevo a la derecha. Lleno ganó, hueco perdió; más grande, más diferencia."))
+    s.append(F.seccion("Ángulos a favor de cada uno", empujes(L, P, omitir), "Cada tramo es un ángulo, en puntos porcentuales. " + (
         "El de equipo frío contra caliente ya está dentro del %; los demás solo dan contexto." if any(n.startswith("frio contra caliente") for _, n, _ in P["ang"]) else "Dan contexto, no mueven el %.")))
     ab = [(l, nov.get(k)) for l, k in (("away", "visita"), ("home", "local"))]
     if any(x for _, x in ab):
-        cu = "".join('<div><small>%s</small><b>%s</b></div>' % (e(corto(L[l])), e(x or "Sin anunciar")) for l, x in ab)
-        s.append(F.seccion("Abridores anunciados en prensa", '<div class="dos abr">%s</div>' % cu, "El modelo todavía no los toma en cuenta." + (" " + e(nov["nota"]) if nov.get("nota") else "")))
-    else:
-        s.append(F.seccion("Abridores", "<p>Sin anunciar. %s</p>" % e(nov.get("nota") or "")))
-    if liga:
-        s.append('<p class="liga">%s: %s. Es el promedio de la liga, no distingue a estos equipos.</p>' % (
-            "Además" , "; ".join("%s, %s" % (e(o["texto"]), pct(o["p"], 0)) for o in liga)))
+        s.append(F.seccion("Duelo de abridores", '<div class="duelo">%s</div>' % '<em>contra</em>'.join(
+            '<div><b>%s</b><small><i class="p %s"></i>%s</small></div>' % (e(x or "Sin anunciar"), l[0], e(corto(L[l]))) for l, x in ab),
+            "Anunciados en prensa; el modelo todavía no los toma en cuenta." + (" " + e(nov["nota"]) if nov.get("nota") else "")))
     return documento("%s en %s" % (L["away"], L["home"]), "".join(s) + pie(L, gen))
 
 
@@ -161,31 +203,28 @@ def dia(xs, P, gen):
     f = []
     for L in xs:
         g, c, m = ganador(L), curva(P.get(L["id"]) or {}), L.get("marcador")
-        cl = lambda l: ' class="fv"' if g["lado"] == l else ""
-        f.append('<article><div class="lin"><div><p%s><i class="p a"></i>%s<b>%s</b></p><p%s><i class="p h"></i>%s<b>%s</b></p></div><strong>%.0f<em>%%</em></strong></div>%s'
-                 '<p class="det"><span>%s h</span><span>%s</span><span>%s</span></p></article>' % (
-                     cl("away"), e(L["away"]), "%.1f" % m["away"] if m else "", cl("home"), e(L["home"]), "%.1f" % m["home"] if m else "", 100 * g["p"], balanza(L, g, True),
-                     e(L["hora"]), "%s: %s" % (fuerza(g["p"]), e(corto(L[g["lado"]]))), frase_giro(c)))
-    s = cabeza(xs[0], F.fecha_txt(xs[0]["fecha"]).capitalize()) + ('<div class="tit"><h1>Hacia dónde apunta el modelo</h1><p class="nota">Del juego más cargado al más parejo. '
-        'Junto a cada equipo, sus carreras esperadas; la barra sale del centro (parejo) hacia el favorito del modelo.</p></div>') + "".join(f)
+        f.append('<article><h2>%s <b>%.0f</b></h2>%s<p>%s<br>%s</p></article>' % (
+            e(corto(L[g["lado"]])), 100 * g["p"], estadio(L, g, chico=True),
+            '<i class="p sa2"></i>%s %s<br><i class="p h"></i>%s %s' % (e(corto(L["away"])), "%.1f" % m["away"] if m else "", e(corto(L["home"])), "%.1f" % m["home"] if m else ""),
+            "%s h<br>%s" % (e(L["hora"]), frase_giro(c).replace(" y ", "<br>"))))
+    f.append('<article class="guia"><h2>Cómo se lee</h2><p>Cada estadio son 100 noches iguales. El color con más asientos es a quien apunta el modelo.</p><p><i class="p sa2"></i>Visita, <i class="p h"></i>local, con sus carreras esperadas.</p>'
+             '<p>Over y Under: hasta qué línea de carreras apunta a cada lado.</p></article>')
+    s = cabeza(xs[0], F.fecha_txt(xs[0]["fecha"]).capitalize()) + '<div class="noche"><h1>¿De quién es la noche?</h1><div class="malla">%s</div></div>' % "".join(f)
     return documento("Vista del día", s + pie(xs[0], gen))
 
 
 CSS = """
-.juego{padding:14px 28px 0;font-size:15px;color:var(--soft)}
-.hero{margin:12px 0 0;padding:20px 28px 20px;background:var(--ink);color:#fff;display:grid;grid-template-columns:1fr auto;column-gap:16px;align-items:end}.hero small{color:#cfc6c1;font-size:14px}.hero h1{font-size:44px;margin-top:4px}
-.num,.tit h1,article strong{font-family:T,Tx,"Arial Narrow",sans-serif;font-weight:800;line-height:.86;font-variant-numeric:normal}.num{font-size:104px}.num em,article strong em{font-style:normal;font-size:.5em;margin-left:3px}.hero p{grid-column:1/-1;margin:16px 0 14px;font-size:15px}
-.bal{grid-column:1/-1}.via{position:relative;height:12px;border-radius:6px;background:#4a423d}.via i{position:absolute;top:0;height:12px}.via::after{content:"";position:absolute;left:50%;top:-4px;height:20px;width:2px;margin-left:-1px;background:#fff}
-.hero .via i.a{background:#fff}.via u{position:absolute;top:50%;width:20px;height:20px;border-radius:50%;transform:translate(-50%,-50%);background:var(--l);border:3px solid #fff}.hero u.a{background:var(--ink)}
-.ext{display:grid;grid-template-columns:1fr auto 1fr;margin-top:10px;font-size:13px;color:#cfc6c1}.ext span:last-child{text-align:right}
-.marc div{display:grid;grid-template-columns:1fr auto auto 1fr;gap:18px;align-items:center;font-size:15px}.marc b{font:800 54px/1 T,Tx,sans-serif}.marc b+b{border-left:2px solid var(--line);padding-left:18px}.marc span:last-child{text-align:right}.marc span:last-child .p{margin:0 0 0 7px}
-.cur{display:grid;grid-template-columns:52px repeat(6,1fr);gap:6px;text-align:center}.ej{display:grid;grid-template-rows:80px 30px 80px;text-align:left;font-size:13px;color:var(--soft)}.ej span{align-self:center}.ej span:first-child{align-self:end}.ej span:last-child{align-self:start}
-.col{display:grid;grid-template-rows:80px 30px 80px}.col b{align-self:center;font-size:16px}.arr{display:flex;flex-direction:column;justify-content:flex-end;gap:3px}.aba{display:flex;flex-direction:column;gap:3px}.col i{background:var(--ink);border-radius:4px 4px 0 0}.aba i{background:var(--gris);border-radius:0 0 4px 4px}.col span{font-size:13px}
+:root{--sa:#ffe9c9;--ov:#f5ad14;--un:#154a72}
+.hero,.noche{background:#0f1a17;color:#fff;padding:22px 28px 24px}.hero small{color:#b9c6c0;font-size:14px}.hero h1{font-size:46px;margin:6px 0 10px;text-wrap:balance}.hero h1 em{font-style:normal;color:#ff6a3d}.hero>p{text-wrap:balance;font-size:15px;color:#dfe7e3;margin-bottom:18px}
+.est{margin:0;overflow:visible}.sa{fill:var(--sa)}.sh{fill:#ff5a2b}.gn,.gt{fill:#fff}.gn{font:800 78px T,Tx,sans-serif}.gn.pierde{font-size:46px;fill:#b9c6c0}.gt{font:600 16px I,Ix,sans-serif}
+.fila{display:grid;grid-template-columns:116px 1fr auto;align-items:center;gap:8px;padding:7px 0;font-size:15px}.pels{display:flex;gap:5px}.pel{width:36px;height:36px;margin:0;flex:none}.fila>b,.gr2 b{font:800 42px/1 T,Tx,sans-serif}
+.ley2{margin-bottom:10px}.q{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px}.ov{background:var(--ov);color:var(--ink)}.un{background:var(--un);color:#fff}.mitad{margin-left:auto;color:var(--soft)}.mitad::before{content:"";display:inline-block;width:20px;border-top:2px dashed var(--ink);vertical-align:middle;margin-right:7px}
+.tubos{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;position:relative}.tubos::after{content:"";position:absolute;left:-6px;right:-6px;top:100px;border-top:2px dashed var(--ink)}.tubo{height:200px;display:flex;flex-direction:column;gap:2px;border-radius:8px;overflow:hidden}.tubo i{display:flex;justify-content:center;font:800 25px/1 T,Tx,sans-serif;padding:9px 0}.tubo .ov{align-items:flex-end}.ln b{display:block;text-align:center;margin-top:7px;font-size:15px}.pieg{text-align:center;color:var(--soft);font-size:12.5px;margin-top:2px}
+.rac{margin-top:4px}.rac p{font-size:15px}.rac svg{margin:2px 0 8px;overflow:visible}.rac circle.a{fill:var(--ink);stroke:var(--ink)}.rac circle.h{fill:var(--red);stroke:var(--red)}.rac circle.hueco{fill:#fff;stroke-width:2.4}.rac text{font-size:13px;fill:var(--soft)}
+.cuerda{display:grid;grid-template-columns:1fr 14px 1fr;align-items:center;margin:4px 0 16px}.cuerda>div{display:flex;gap:2px}.cuerda i{height:26px;border-radius:4px;min-width:2px}.cuerda .iz{flex-direction:row-reverse}.nudo{width:4px;height:44px;background:var(--gris);border-radius:2px;justify-self:center}
 .emp ul{list-style:none}.emp li{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding:6px 0;font-size:13px;line-height:1.3}.emp{gap:24px}.emp small{display:block;border-top:1px solid var(--line);padding-top:6px}
-.abr{gap:24px}.abr b{display:block;font-size:17px}.liga{padding:18px 28px 0;font-size:12.5px;color:var(--soft)}
-.tit{padding:20px 28px 4px}.tit h1{font-size:44px;line-height:1;margin-bottom:8px}
-article{margin:0 28px;padding:14px 0 13px;border-top:1px solid var(--line)}.lin{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}.lin p{display:flex;align-items:baseline;font-size:16px;color:var(--soft);padding:2px 0}.lin p b{margin-left:auto;font-weight:400}.lin p.fv{color:var(--ink);font-weight:700}.lin p.fv b{font-weight:700}article strong{font-size:52px;min-width:84px;text-align:right}
-.ch{margin:12px 0 9px}.ch .via{height:8px;background:#ece7e4}.ch .via i{height:8px}.ch .via::after{background:var(--ink);height:16px}.ch u{display:none}.det{display:flex;justify-content:space-between;gap:12px;font-size:13px}
+.duelo{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center}.duelo b{display:block;font:800 29px/1.05 T,Tx,sans-serif}.duelo em{font-style:normal;color:var(--soft);font-size:13px}.duelo small{display:block;margin-top:5px}.duelo div:last-child{text-align:right}
+.noche h1{font-size:50px;margin-bottom:20px}.malla{display:grid;grid-template-columns:1fr 1fr;gap:28px 28px}article h2{display:flex;justify-content:space-between;align-items:baseline;font-size:29px;margin-bottom:8px}article h2 b{font-size:44px}article p{font-size:13.5px;margin-top:8px;color:#dfe7e3}.p.sa2{background:var(--sa)}.noche .p.h{background:#ff5a2b}.guia h2{display:block}.guia p{margin-top:10px}
 """
 
 
