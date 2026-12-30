@@ -581,11 +581,12 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 2026-12-31, 13:00 h CDMX · Canadian Tire Centre
 
 - Pick 1: **Ottawa Senators gana**: 63.1 % de probabilidad, momio 1.52 (-192) en Draft Kings, EV -4.0 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
+- Pick 2: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 
 **Predicciones**
-- Marcador esperado: Pittsburgh Penguins 2.9, Ottawa Senators 3.6 (total 6.6)
+- Marcador esperado: Pittsburgh Penguins 2.9, Ottawa Senators 3.6 (total 6.5)
 - Ganador: Ottawa Senators, 63.1 % (línea de la casa sin comisión)
-- Total: Under 6.5, 51.7 % (línea de la casa sin comisión)
+- Total: Under 6.5, 53.2 % (línea de la casa sin comisión)
 - Hándicap: Pittsburgh Penguins +1.5, 56.4 % (línea de la casa sin comisión)
 - Goles por equipo: Ottawa Senators: Over 3.5, 52.5 % (nuestro modelo)
 - Goles por equipo: Pittsburgh Penguins: Under 3.5, 70.2 % (nuestro modelo)
@@ -606,6 +607,10 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 66.0 %; últimos 10: 6 ganados contra 5 del rival.
 - En contra: la suma de ángulos va en contra (-1.1 pp); al momio de hoy (1.52) el valor esperado es -4.0 %.
 
+**Por qué Under 6.5**
+- A favor: nuestro modelo por su cuenta le da 56.8 %; sus últimos 10 juegos promedian 6.0 en total; los ángulos del total suman -0.39.
+- En contra: al momio de hoy (1.80) el valor esperado es -4.2 %; es casi un volado: 53.2 %.
+
 _Lectura preliminar: se fija el día del partido._
 
 ---
@@ -613,12 +618,12 @@ _Lectura preliminar: se fija el día del partido._
 ### Carolina Hurricanes @ Detroit Red Wings
 2026-12-31, 13:00 h CDMX · Little Caesars Arena
 
-- Pick 1: **Under 6.5**: 52.2 % de probabilidad, momio 1.83 (-120) en Draft Kings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
+- Pick 1: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 
 **Predicciones**
 - Marcador esperado: Carolina Hurricanes 3.8, Detroit Red Wings 2.7 (total 6.5)
 - Ganador: Carolina Hurricanes, 70.0 % (línea de la casa sin comisión)
-- Total: Under 6.5, 52.2 % (línea de la casa sin comisión)
+- Total: Under 6.5, 53.2 % (línea de la casa sin comisión)
 - Hándicap: Carolina Hurricanes -1.5, 51.1 % (línea de la casa sin comisión)
 - Goles por equipo: Detroit Red Wings: Under 3.5, 72.7 % (nuestro modelo)
 - Goles por equipo: Carolina Hurricanes: Over 3.5, 55.4 % (nuestro modelo)
@@ -637,7 +642,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 56.5 %; los ángulos del total suman -0.45.
-- En contra: sus últimos 10 juegos promedian 6.8 en total; al momio de hoy (1.83) el valor esperado es -4.4 %; es casi un volado: 52.2 %.
+- En contra: sus últimos 10 juegos promedian 6.8 en total; al momio de hoy (1.80) el valor esperado es -4.2 %; es casi un volado: 53.2 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -646,12 +651,12 @@ _Lectura preliminar: se fija el día del partido._
 ### Montreal Canadiens @ Tampa Bay Lightning
 2026-12-31, 13:00 h CDMX · Benchmark International Arena
 
-- Pick 1: **Tampa Bay Lightning gana**: 56.4 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
+- Pick 1: **Tampa Bay Lightning gana**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
 - Pick 2: **Over 5.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 
 **Predicciones**
 - Marcador esperado: Montreal Canadiens 2.8, Tampa Bay Lightning 3.1 (total 5.9)
-- Ganador: Tampa Bay Lightning, 56.4 % (línea de la casa sin comisión)
+- Ganador: Tampa Bay Lightning, 55.1 % (línea de la casa sin comisión)
 - Total: Over 5.5, 53.2 % (línea de la casa sin comisión)
 - Hándicap: Montreal Canadiens +1.5, 64.5 % (línea de la casa sin comisión)
 - Goles por equipo: Tampa Bay Lightning: Under 3.5, 55.1 % (nuestro modelo)
@@ -664,14 +669,14 @@ _Lectura preliminar: se fija el día del partido._
 - Tampa Bay Lightning: récord 20-20, racha L5, últimos 10: 3-7 (anota 2.8, recibe 3.5). Osciladores: forma -0.25, ataque -0.04, defensa +0.22, diferencia últimos 5 -2.6, bajando, RSI10 37.
 - Entre ellos: Tampa Bay Lightning ganó 27 de 39.
 - Bajas. Montreal Canadiens: Ivan Demidov (Injured Reserve), Dylan Larkin (Injured Reserve), Juraj Slafkovsky (Out), Kaiden Guhle (Injured Reserve). Tampa Bay Lightning: Brandon Hagel (Out), Sam O'Reilly (Injured Reserve), Yanni Gourde (Injured Reserve), Charle-Edouard D'Astous (Out), Jake Guentzel (Out).
-- Mercado: la línea del ganador no se ha movido; total quieto en 5.5.
+- Mercado: Tampa Bay Lightning pasó de 56.4 % a 55.1 % desde la apertura; total quieto en 5.5.
 - Ángulos. A favor de Montreal Canadiens: tercer juego en 4 noches (1.9 pp); racha de 5+ derrotas (1.6 pp); tras perder en prorroga/SO (1.1 pp); dominio de tiros o yardas (0.6 pp); revancha (perdio el ultimo cruce) (0.1 pp).
 - Ángulos. A favor de Tampa Bay Lightning: supera al modelo en sus ultimos 10 (1.6 pp); racha en dosis (el mas caliente) (0.8 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.4 pp); tras prorroga o shootout (0.3 pp); partido anterior fisico (castigos) (0.2 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.17 goles); castigos del anterior (suma/10) (-0.01 goles); conversion de tiros en sus juegos (-0.07 goles); volumen de tiros en sus juegos (-0.07 goles).
 
 **Por qué Tampa Bay Lightning gana**
 - A favor: nuestro modelo por su cuenta le da 55.2 %.
-- En contra: últimos 10: 3 ganados contra 5 del rival; al momio de hoy (1.70) el valor esperado es -4.0 %.
+- En contra: últimos 10: 3 ganados contra 5 del rival; la línea se movió 1.2 puntos hacia el rival; al momio de hoy (1.74) el valor esperado es -4.0 %.
 
 **Por qué Over 5.5**
 - A favor: nuestro modelo por su cuenta le da 59.3 %; sus últimos 10 juegos promedian 6.4 en total.
@@ -790,7 +795,7 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Winnipeg Jets 3.4, Calgary Flames 3.1 (total 6.5)
 - Ganador: Winnipeg Jets, 56.4 % (línea de la casa sin comisión)
 - Total: Under 6.5, 53.2 % (línea de la casa sin comisión)
-- Hándicap: Calgary Flames +1.5, 64.5 % (línea de la casa sin comisión)
+- Hándicap: Calgary Flames +1.5, 65.8 % (línea de la casa sin comisión)
 - Goles por equipo: Calgary Flames: Under 3.5, 62.5 % (nuestro modelo)
 - Goles por equipo: Winnipeg Jets: Under 3.5, 52.3 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Winnipeg Jets 56.6 %, marcador 3.5 a 3.0 (visita, local). Es referencia, no otro pick.

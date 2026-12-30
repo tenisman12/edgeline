@@ -496,13 +496,13 @@ _Lectura preliminar: se fija el día del partido._
 - Atlanta Hawks: récord 19-13, racha W1, últimos 10: 5-5 (anota 109.9, recibe 113.1). Osciladores: forma -0.10, ataque -0.04, defensa +0.00, diferencia últimos 5 -4.9, estable, RSI10 38.
 - Entre ellos: Atlanta Hawks ganó 9 de 16.
 - Bajas. Milwaukee Bucks: Ryan Rollins (Day-To-Day), Kyle Kuzma (Day-To-Day), Jaime Jaquez Jr. (Out), Myles Turner (Out). Atlanta Hawks: Mouhamed Gueye (Out), Aaron Wiggins (Out), Jalen Johnson (Out), Asa Newell (Out), Henri Veesaar (Out).
-- Ángulos. A favor de Atlanta Hawks: mirando adelante (1.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (1.0 pp); revancha (perdio el ultimo cruce) (0.2 pp).
+- Ángulos. A favor de Atlanta Hawks: conversion neta (PDO, BABIP, triples, perdidas) (1.0 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. A favor de Milwaukee Bucks: gira del visitante (2+ seguidos de visita) (3.6 pp); cuarto juego en 6 noches (2.6 pp); record en juegos cerrados (2.4 pp); Pitagoras (record arriba de su diferencial) (2.4 pp); racha en dosis (el mas caliente) (1.3 pp); supera al modelo en sus ultimos 10 (1.3 pp); perdio su ultimo juego (1.1 pp); racha de 5+ derrotas (0.2 pp).
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (-0.18 puntos); posesiones en sus juegos (-2.89 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos (+0.23 puntos).
 
 **Por qué Atlanta Hawks gana**
 - A favor: nuestro modelo por su cuenta le da 83.5 %; últimos 10: 5 ganados contra 0 del rival.
-- En contra: la suma de ángulos va en contra (-12.1 pp).
+- En contra: la suma de ángulos va en contra (-13.7 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
