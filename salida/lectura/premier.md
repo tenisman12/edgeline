@@ -135,12 +135,12 @@ _Lectura preliminar: se fija el día del partido._
 ### Nottingham Forest @ Newcastle United
 2026-12-30, 13:30 h CDMX · St. James' Park
 
-- Pick 1: **Over 2.5**: 52.2 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
+- Pick 1: **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 
 **Predicciones**
-- Marcador esperado: Nottingham Forest 1.1, Newcastle United 1.6 (total 2.8)
+- Marcador esperado: Nottingham Forest 1.1, Newcastle United 1.7 (total 2.8)
 - Ganador: Newcastle United, 48.1 % (línea de la casa sin comisión)
-- Total: Over 2.5, 52.2 % (línea de la casa sin comisión)
+- Total: Over 2.5, 52.6 % (línea de la casa sin comisión)
 - Hándicap: Nottingham Forest +0.5, 51.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Newcastle United 48.0 %, marcador 1.1 a 1.6 (visita, local). Es referencia, no otro pick.
 
@@ -156,7 +156,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 51.9 %.
-- En contra: al momio de hoy (1.83) el valor esperado es -4.4 %; es casi un volado: 52.2 %.
+- En contra: al momio de hoy (1.80) el valor esperado es -5.3 %; es casi un volado: 52.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -165,14 +165,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Sunderland @ Manchester United
 2026-12-30, 13:30 h CDMX · Old Trafford
 
-- Pick 1: **Manchester United gana**: 61.2 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -2.8 %. Conviene desde 1.64 (-156). Monto: 1,000 MXN solo a 1.64 (-156) o mejor.
+- Pick 1: **Manchester United gana**: 62.5 % de probabilidad, momio 1.56 (-180) en DraftKings, EV -2.8 %. Conviene desde 1.60 (-167). Monto: 1,000 MXN solo a 1.60 (-167) o mejor.
 - Pick 2: **Over 2.5**: 54.7 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.8 %. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
 
 **Predicciones**
 - Marcador esperado: Sunderland 0.9, Manchester United 2.0 (total 2.9)
-- Ganador: Manchester United, 61.2 % (línea de la casa sin comisión)
+- Ganador: Manchester United, 62.5 % (línea de la casa sin comisión)
 - Total: Over 2.5, 54.7 % (línea de la casa sin comisión)
-- Hándicap: Manchester United -0.5, 60.6 % (línea de la casa sin comisión)
+- Hándicap: Manchester United -0.5, 61.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Manchester United 46.3 %, marcador 1.1 a 1.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -180,14 +180,14 @@ _Lectura preliminar: se fija el día del partido._
 - Manchester United: récord 3-5-9, racha W1, últimos 10: 2-7, 1 empate (anota 1.3, recibe 2.5). Osciladores: forma -0.38, ataque -0.21, defensa +1.08, diferencia últimos 5 +0.6, bajando, RSI10 20.
 - Entre ellos: Manchester United ganó 1 de 2.
 - Clima: 4 °C, viento 13 km/h, lluvia 93 %.
-- Mercado: Manchester United pasó de 73.4 % a 77.6 % desde la apertura; total quieto en 2.5.
-- Ángulos. A favor de Manchester United: dominio de tiros o yardas (2.5 pp); diferencia de descanso (0.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.5 pp).
+- Mercado: Manchester United pasó de 73.4 % a 78.7 % desde la apertura; total quieto en 2.5.
+- Ángulos. A favor de Manchester United: dominio de tiros o yardas (2.5 pp); mirando adelante (0.7 pp); diferencia de descanso (0.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.5 pp).
 - Ángulos. A favor de Sunderland: record en juegos cerrados (0.3 pp); supera al modelo en sus ultimos 10 (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); goles por tiro a puerta en sus juegos (-0.01 goles); volumen de tiros a puerta en sus juegos (+0.03 goles).
 
 **Por qué Manchester United gana**
-- A favor: la suma de ángulos va a favor (+3.2 pp); la línea se movió 4.2 puntos hacia este lado.
-- En contra: nuestro modelo por su cuenta le da 46.3 %; últimos 10: 2 ganados contra 3 del rival; al momio de hoy (1.59) el valor esperado es -2.8 %.
+- A favor: la suma de ángulos va a favor (+3.9 pp); la línea se movió 5.3 puntos hacia este lado.
+- En contra: nuestro modelo por su cuenta le da 46.3 %; últimos 10: 2 ganados contra 3 del rival; al momio de hoy (1.56) el valor esperado es -2.8 %.
 
 **Por qué Over 2.5**
 - A favor: sus últimos 10 juegos promedian 3.0 en total.
@@ -230,13 +230,13 @@ _Lectura preliminar: se fija el día del partido._
 ### AFC Bournemouth @ Crystal Palace
 2026-12-30, 13:30 h CDMX · Selhurst Park
 
-- Pick 1: **Over 2.5**: 53.7 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -5.0 %. Conviene desde 1.87 (-115). Monto: 1,000 MXN solo a 1.87 (-115) o mejor.
+- Pick 1: **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 
 **Predicciones**
-- Marcador esperado: AFC Bournemouth 1.7, Crystal Palace 1.2 (total 2.8)
+- Marcador esperado: AFC Bournemouth 1.6, Crystal Palace 1.1 (total 2.8)
 - Ganador: AFC Bournemouth, 48.1 % (línea de la casa sin comisión)
-- Total: Over 2.5, 53.7 % (línea de la casa sin comisión)
-- Hándicap: Crystal Palace +0.5, 52.5 % (línea de la casa sin comisión)
+- Total: Over 2.5, 52.6 % (línea de la casa sin comisión)
+- Hándicap: Crystal Palace +0.5, 52.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: AFC Bournemouth 40.9 %, marcador 1.4 a 1.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -245,13 +245,13 @@ _Lectura preliminar: se fija el día del partido._
 - Entre ellos: Crystal Palace ganó 2 de 8.
 - Clima: 7 °C, viento 13 km/h, lluvia 7 %.
 - Mercado: Crystal Palace pasó de 39.4 % a 35.7 % desde la apertura; total quieto en 2.5.
-- Ángulos. A favor de AFC Bournemouth: dominio de tiros o yardas (5.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); supera al modelo en sus ultimos 10 (0.3 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
+- Ángulos. A favor de AFC Bournemouth: dominio de tiros o yardas (5.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); mirando adelante (0.7 pp); supera al modelo en sus ultimos 10 (0.3 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Crystal Palace: perdio su ultimo juego (0.9 pp); diferencia de descanso (0.6 pp); racha en dosis (el mas caliente) (0.5 pp); perdio cerrado su ultimo juego (0.1 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); goles por tiro a puerta en sus juegos (+0.05 goles); volumen de tiros a puerta en sus juegos (+0.06 goles).
 
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 52.5 %; sus últimos 10 juegos promedian 3.0 en total; los ángulos del total suman +0.13.
-- En contra: al momio de hoy (1.77) el valor esperado es -5.0 %; es casi un volado: 53.7 %.
+- En contra: al momio de hoy (1.80) el valor esperado es -5.3 %; es casi un volado: 52.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -260,14 +260,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Chelsea @ Ipswich Town
 2026-12-30, 14:15 h CDMX · Portman Road
 
-- Pick 1: **Chelsea gana**: 58.0 % de probabilidad, momio 1.67 (-150) en DraftKings, EV -3.3 %. Conviene desde 1.73 (-137). Monto: 1,000 MXN solo a 1.73 (-137) o mejor.
+- Pick 1: **Chelsea gana**: 57.4 % de probabilidad, momio 1.69 (-145) en DraftKings, EV -3.0 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
 - Pick 2: **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 
 **Predicciones**
 - Marcador esperado: Chelsea 1.8, Ipswich Town 0.9 (total 2.8)
-- Ganador: Chelsea, 58.0 % (línea de la casa sin comisión)
+- Ganador: Chelsea, 57.4 % (línea de la casa sin comisión)
 - Total: Over 2.5, 52.6 % (línea de la casa sin comisión)
-- Hándicap: Chelsea -0.5, 57.8 % (línea de la casa sin comisión)
+- Hándicap: Chelsea -0.5, 57.0 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Chelsea 56.2 %, marcador 2.1 a 1.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -275,14 +275,14 @@ _Lectura preliminar: se fija el día del partido._
 - Ipswich Town: récord 3-4-10, racha D1, últimos 10: 0-6, 4 empates (anota 0.7, recibe 2.0). Osciladores: forma -0.05, ataque -0.42, defensa -0.15, diferencia últimos 5 -1.0, estable, RSI10 0.
 - Entre ellos: Ipswich Town ganó 1 de 2.
 - Clima: 6 °C, viento 12 km/h, lluvia 2 %.
-- Mercado: Ipswich Town pasó de 27.9 % a 25.0 % desde la apertura; total de 3.5 a 2.5.
+- Mercado: Ipswich Town pasó de 27.9 % a 25.3 % desde la apertura; total de 3.5 a 2.5.
 - Ángulos. A favor de Chelsea: dominio de tiros o yardas (5.6 pp); sequia de anotacion (0.7 pp); diferencia de descanso (0.6 pp); racha en dosis (el mas caliente) (0.5 pp); supera al modelo en sus ultimos 10 (0.2 pp); record en juegos cerrados (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Ipswich Town: conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (cuenta) (+0.02 goles); sequia de anotacion (cuenta) (+0.02 goles); goles por tiro a puerta en sus juegos (-0.04 goles); volumen de tiros a puerta en sus juegos (-0.04 goles).
 
 **Por qué Chelsea gana**
-- A favor: nuestro modelo por su cuenta le da 56.2 %; últimos 10: 4 ganados contra 0 del rival; la suma de ángulos va a favor (+6.9 pp); la línea se movió 2.9 puntos hacia este lado.
-- En contra: al momio de hoy (1.67) el valor esperado es -3.3 %.
+- A favor: nuestro modelo por su cuenta le da 56.2 %; últimos 10: 4 ganados contra 0 del rival; la suma de ángulos va a favor (+6.9 pp); la línea se movió 2.7 puntos hacia este lado.
+- En contra: al momio de hoy (1.69) el valor esperado es -3.0 %.
 
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 62.8 %; sus últimos 10 juegos promedian 3.0 en total.

@@ -284,13 +284,13 @@ _Lectura preliminar: se fija el día del partido._
 - Mayos de Navojoa: récord 25-42, racha L1, últimos 10: 5-5 (anota 4.2, recibe 6.1). Osciladores: forma +0.15, ataque -0.10, defensa +0.06, diferencia últimos 5 -0.7, estable, RSI10 28.
 - Tomateros de Culiacan: récord 38-28, racha W1, últimos 10: 6-4 (anota 4.5, recibe 3.5). Osciladores: forma +0.07, ataque -0.26, defensa -0.30, diferencia últimos 5 -1.3, estable, RSI10 73.
 - Entre ellos: Tomateros de Culiacan ganó 61 de 113.
-- Ángulos. A favor de Mayos de Navojoa: revancha (perdio el ultimo cruce) (0.9 pp); ultimo juego de serie (getaway) (0.8 pp); fin de temporada: debil vs en contienda (0.7 pp); perdio su ultimo juego (0.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); bullpen cargado (entradas de relevo en 3 dias) (0.3 pp); racha en dosis (el mas caliente) (0.2 pp); record en juegos cerrados (0.2 pp); Pitagoras (record arriba de su diferencial) (0.2 pp); underdog con mejor abridor por FIP (0.1 pp); favorito con peor abridor por FIP (0.1 pp).
-- Ángulos. A favor de Tomateros de Culiacan: contra el abridor caliente (su equipo +3 o mas en sus aperturas) (0.5 pp); a favor del abridor caliente (su equipo +3 o mas en sus aperturas) (0.5 pp); FAV CORTO: favorito de -143 o mas corto (0.3 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp); supera al modelo en sus ultimos 10 (0.1 pp); gira del visitante (2+ seguidos de visita) (0.1 pp).
+- Ángulos. A favor de Mayos de Navojoa: revancha (perdio el ultimo cruce) (0.9 pp); ultimo juego de serie (getaway) (0.8 pp); fin de temporada: debil vs en contienda (0.7 pp); perdio su ultimo juego (0.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.4 pp); bullpen cargado (entradas de relevo en 3 dias) (0.3 pp); racha en dosis (el mas caliente) (0.2 pp); record en juegos cerrados (0.2 pp); Pitagoras (record arriba de su diferencial) (0.2 pp).
+- Ángulos. A favor de Tomateros de Culiacan: FAV CORTO: favorito de -143 o mas corto (0.3 pp); ventaja de ponches (pitcheo - bateo) (0.2 pp); supera al modelo en sus ultimos 10 (0.1 pp); gira del visitante (2+ seguidos de visita) (0.1 pp).
 - Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); BABIP en sus juegos (+0.02 carreras); ponches esperados del juego (-0.02 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+1.56 carreras).
 
 **Por qué Tomateros de Culiacan gana**
 - A favor: nuestro modelo por su cuenta le da 68.4 %; últimos 10: 6 ganados contra 5 del rival.
-- En contra: la suma de ángulos va en contra (-2.8 pp).
+- En contra: la suma de ángulos va en contra (-3.5 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -337,7 +337,7 @@ _Lectura preliminar: se fija el día del partido._
 - Hándicap: Naranjeros de Hermosillo -1.5, 53.4 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.0 % (nuestro modelo recalibrado)
 - Carreras por equipo: Jaguares de Nayarit: Under 4.5, 64.8 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 65.3 %, marcador 4.0 a 5.3 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 65.3 %, marcador 3.9 a 5.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Jaguares de Nayarit) y sin anunciar (Naranjeros de Hermosillo).
@@ -375,11 +375,11 @@ _Lectura preliminar: se fija el día del partido._
 - Algodoneros de Guasave: récord 36-28, racha W1, últimos 10: 3-7 (anota 4.7, recibe 5.3). Osciladores: forma -0.27, ataque -0.05, defensa +0.07, diferencia últimos 5 -1.5, bajando, RSI10 38.
 - Entre ellos: Algodoneros de Guasave ganó 47 de 87.
 - Ángulos. A favor de Algodoneros de Guasave: supera al modelo en sus ultimos 10 (0.2 pp); Pitagoras (record arriba de su diferencial) (0.1 pp); bullpen cargado (entradas de relevo en 3 dias) (0.1 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.1 pp); gira del visitante (2+ seguidos de visita) (0.1 pp).
-- Ángulos. A favor de Caneros de los Mochis: revancha (perdio el ultimo cruce) (0.9 pp); ultimo juego de serie (getaway) (0.8 pp); perdio su ultimo juego (0.5 pp); racha en dosis (el mas caliente) (0.2 pp); ventaja de ponches (pitcheo - bateo) (0.1 pp); record en juegos cerrados (0.1 pp).
+- Ángulos. A favor de Caneros de los Mochis: abridor con peor ERA pero mejor FIP que el rival (1.3 pp); revancha (perdio el ultimo cruce) (0.9 pp); ultimo juego de serie (getaway) (0.8 pp); perdio su ultimo juego (0.5 pp); racha en dosis (el mas caliente) (0.2 pp); ventaja de ponches (pitcheo - bateo) (0.1 pp); record en juegos cerrados (0.1 pp).
 - Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); BABIP en sus juegos (-0.02 carreras); ponches esperados del juego (-0.01 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+0.91 carreras).
 
 **Por qué Algodoneros de Guasave gana**
 - A favor: nuestro modelo por su cuenta le da 52.7 %.
-- En contra: últimos 10: 3 ganados contra 4 del rival; la suma de ángulos va en contra (-2.0 pp); es casi un volado: 52.7 %.
+- En contra: últimos 10: 3 ganados contra 4 del rival; la suma de ángulos va en contra (-3.3 pp); es casi un volado: 52.7 %.
 
 _Lectura preliminar: se fija el día del partido._

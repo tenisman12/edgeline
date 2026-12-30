@@ -88,26 +88,26 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 ### Louisville Cardinals @ Auburn Tigers
 2026-12-30, 10:30 h CDMX · EverBank Stadium
 
-- Pick 1: **Over 50.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Over 49.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
-- Marcador esperado: Louisville Cardinals 18.0, Auburn Tigers 32.5 (total 50.5)
-- Ganador: Auburn Tigers, 80.8 % (línea de la casa sin comisión)
-- Total: Over 50.5, 51.1 % (línea de la casa sin comisión)
+- Marcador esperado: Louisville Cardinals 17.5, Auburn Tigers 32.0 (total 49.5)
+- Ganador: Auburn Tigers, 81.2 % (línea de la casa sin comisión)
+- Total: Over 49.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: Auburn Tigers -14.5, 50.0 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Louisville Cardinals 57.0 %, marcador 27.1 a 29.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Louisville Cardinals: récord 8-4, racha L1, últimos 10: 7-3 (anota 34.9, recibe 22.7). Osciladores: forma -0.01, ataque +0.06, defensa +0.02, diferencia últimos 5 +10.0, estable, RSI10 94.
 - Auburn Tigers: récord 8-4, racha W4, últimos 10: 6-4 (anota 28.9, recibe 26.2). Osciladores: forma +0.07, ataque +0.01, defensa +0.26, diferencia últimos 5 +9.1, estable, RSI10 58.
-- Clima: 9 °C, viento 13 km/h, lluvia 0 %.
-- Mercado: Auburn Tigers pasó de 70.0 % a 79.6 % desde la apertura; total de 49.5 a 50.5; 95 % de los boletos al ganador van con Auburn Tigers; 63 % de los boletos del total van al Over.
+- Clima: 9 °C, viento 10 km/h, lluvia 0 %.
+- Mercado: Auburn Tigers pasó de 70.0 % a 80.0 % desde la apertura; total quieto en 49.5; 95 % de los boletos al ganador van con Auburn Tigers; 63 % de los boletos del total van al Over.
 - Ángulos. A favor de Auburn Tigers: racha en dosis (el mas caliente) (3.6 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp); perdio su ultimo juego (2.4 pp); segundo juego seguido de visita (2.1 pp); supera al modelo en sus ultimos 10 (0.7 pp).
 - Ángulos. A favor de Louisville Cardinals: perdio cerrado su ultimo juego (0.7 pp).
 
-**Por qué Over 50.5**
-- A favor: nuestro modelo por su cuenta le da 62.1 %; sus últimos 10 juegos promedian 56.3 en total; la línea del total pasó de 49.5 a 50.5.
-- En contra: al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
+**Por qué Over 49.5**
+- A favor: nuestro modelo por su cuenta le da 64.5 %; sus últimos 10 juegos promedian 56.3 en total.
+- En contra: al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -116,7 +116,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Penn State Nittany Lions @ Kentucky Wildcats
 2026-12-30, 14:00 h CDMX · Nissan Stadium
 
-- Pick 1: **Over 42.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Over 42.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Penn State Nittany Lions 20.5, Kentucky Wildcats 22.0 (total 42.5)
@@ -128,8 +128,8 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Penn State Nittany Lions: récord 7-5, racha W1, últimos 10: 5-5 (anota 28.1, recibe 23.0). Osciladores: forma -0.09, ataque -0.10, defensa +0.23, diferencia últimos 5 +3.7, estable, RSI10 70.
 - Kentucky Wildcats: récord 8-4, racha W1, últimos 10: 7-3 (anota 25.9, recibe 24.4). Osciladores: forma +0.29, ataque +0.06, defensa -0.08, diferencia últimos 5 -6.2, subiendo, RSI10 57.
-- Clima: 4 °C, viento 6 km/h, lluvia 0 %.
-- Mercado: Kentucky Wildcats pasó de 60.9 % a 53.2 % desde la apertura; total de 46.5 a 42.5; 86 % de los boletos al ganador van con Kentucky Wildcats; 70 % de los boletos del total van al Over.
+- Clima: 4 °C, viento 4 km/h, lluvia 0 %.
+- Mercado: Kentucky Wildcats pasó de 60.9 % a 53.2 % desde la apertura; total de 46.5 a 42.5; 85 % de los boletos al ganador van con Kentucky Wildcats; 70 % de los boletos del total van al Over.
 - Ángulos. A favor de Kentucky Wildcats: segundo juego seguido de visita (2.1 pp); supera al modelo en sus ultimos 10 (1.1 pp).
 
 **Por qué Over 42.5**
@@ -143,7 +143,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Miami Hurricanes @ Utah Utes
 2026-12-30, 18:30 h CDMX · State Farm Stadium
 
-- Pick 1: **Under 63.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1: **Under 63.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: Miami Hurricanes 31.0, Utah Utes 32.5 (total 63.5)
@@ -169,7 +169,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Florida Gators @ Nebraska Cornhuskers
 2026-12-31, 11:00 h CDMX · Raymond James Stadium
 
-- Pick 1: **Florida Gators gana**: 55.4 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -3.6 %. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor.
+- Pick 1: **Florida Gators gana**: 55.4 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -3.6 %. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor.
 
 **Predicciones**
 - Marcador esperado: Florida Gators 25.0, Nebraska Cornhuskers 22.5 (total 47.5)
@@ -198,7 +198,7 @@ _Lectura preliminar: se fija el día del partido._
 ### SMU Mustangs @ UCLA Bruins
 2026-12-31, 13:00 h CDMX · Sun Bowl
 
-- Pick 1: **Under 49.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Under 49.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: SMU Mustangs 21.0, UCLA Bruins 28.5 (total 49.5)
@@ -218,7 +218,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Under 49.5**
 - A favor: sus últimos 10 juegos promedian 49.2 en total.
-- En contra: nuestro modelo por su cuenta le da 46.9 %; los ángulos del total suman +1.21; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
+- En contra: nuestro modelo por su cuenta le da 47.3 %; los ángulos del total suman +1.21; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -227,7 +227,7 @@ _Lectura preliminar: se fija el día del partido._
 ### USC Trojans @ Ole Miss Rebels
 2026-12-31, 14:45 h CDMX · Allegiant Stadium
 
-- Pick 1: **Ole Miss Rebels gana**: 61.4 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -3.5 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
+- Pick 1: **Ole Miss Rebels gana**: 61.4 % de probabilidad, momio 1.57 (-175) en Draft Kings, EV -3.5 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
 
 **Predicciones**
 - Marcador esperado: USC Trojans 32.0, Ole Miss Rebels 35.5 (total 67.5)
@@ -255,12 +255,12 @@ _Lectura preliminar: se fija el día del partido._
 ### Baylor Bears @ Missouri Tigers
 2026-12-31, 18:30 h CDMX · Reliant Stadium
 
-- Pick 1: **Missouri Tigers gana**: 57.5 % de probabilidad, momio 1.68 (-148) en DraftKings, EV -3.6 %. Conviene desde 1.74 (-135). Monto: 1,000 MXN solo a 1.74 (-135) o mejor.
+- Pick 1: **Missouri Tigers gana**: 57.5 % de probabilidad, momio 1.68 (-148) en Draft Kings, EV -3.6 %. Conviene desde 1.74 (-135). Monto: 1,000 MXN solo a 1.74 (-135) o mejor.
 
 **Predicciones**
 - Marcador esperado: Baylor Bears 19.8, Missouri Tigers 22.8 (total 42.5)
 - Ganador: Missouri Tigers, 57.5 % (línea de la casa sin comisión)
-- Total: Over 42.5, 50.0 % (línea de la casa sin comisión)
+- Total: Over 42.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Baylor Bears +3, 51.7 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Missouri Tigers 55.1 %, marcador 23.2 a 31.3 (visita, local). Es referencia, no otro pick.
 
