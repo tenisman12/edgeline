@@ -499,8 +499,8 @@ def _estado5(P, fecha, dep):
 
 
 # S4 (beisbol) y T1 (ATP) entran en la probabilidad: corregir su fecha (KBO, NPB y ABL de dia) y los nombres de torneo cambia p, y eso lo
-# aprueba Alejandro. False = p como hasta hoy; en la lectura de angulos ya van corregidos.
-PESO_CORREGIDO = False
+# aprobo Alejandro el 30-dic-2026 (tarjeta "Corregirlos"). False regresa a lo anterior.
+PESO_CORREGIDO = True
 
 
 def x_frio_caliente(p, fecha):

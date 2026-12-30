@@ -11,9 +11,10 @@ Reglas:
   1. Una sola probabilidad por mercado: la `publicada` de proximos.json; si hay precio de la casa en hockey +-1.5, la de la casa.
      En LMP el total sale del modelo bayesiano de picks_selectos.json. Si la capa de angulos activa mueve el mercado (total de
      NFL: noche, lunes, viento), vale la p de decidir_v2 con esa capa. Aqui no se recalcula ninguna probabilidad.
-  2. Los picks nunca se contradicen: el handicap solo entra del lado del ganador previsto, y el segundo pick es del otro grupo.
-  3. Pick 1 = la opcion mas probable (p >= 50 %) que pague 1.50 o mas. Pick 2 = el otro grupo (margen o total) si llega a 52 % (NFL: 50 %).
-     Un SELECTO va primero; luego un pick oficial con p >= 50 %. Un perro con EV va como consideracion, nunca como pick.
+  2. Siempre dos picks por partido, moneyline y total, y se dice cual es el mejor y por que (30-dic-2026, Alejandro: "Recomienda siempre los 2
+     por partido y de ambos cual es el mejor y por que"). El handicap queda en las predicciones.
+  3. Pick 1 = el mejor de los dos: el SELECTO; luego un oficial con p >= 50 %; luego el mas probable que pague 1.50 o mas. Pick 2 = el otro.
+     Un perro con EV va como consideracion, nunca como pick. En LMP, sin linea de hoy, el total usa la ultima de la serie y lo dice.
   4. La lectura se FIJA una vez el dia del partido y ya no cambia (utilidades/lectura_unica.py). Antes dice "preliminar".
 Solo stdlib.
 """
@@ -22,9 +23,7 @@ import math
 CUOTA_PISO = 1.50        # mas barato que esto no es pick si hay otra opcion
 CUOTA_META = 1.80        # piso de los mejores del dia (29-dic-2026, Alejandro; antes 1.75)
 P_SIN_MOMIO = 0.75       # sin momio todavia: por arriba de esto la casa va a pagar muy poco
-P_CLARO = 0.55           # ganador directo: solo cuando es claro
-P_SEGUNDO = 0.52
-P_SEGUNDO_LIGA = {"nfl": 0.50}   # NFL lleva siempre dos (28-dic-2026, Alejandro: "al menos unas 2 apuestas")
+P_SEGUNDO = 0.52         # piso de probabilidad de los mejores del dia
 MONTO_MXN = 1000         # fijo por pick (28-dic-2026, Alejandro eligio "1,000 MXN fijos")
 MAX_DIA = 3              # tope de 3,000 MXN al dia
 PUNTOS = ("nfl", "ncaafb", "nba", "ncaamb")
@@ -97,6 +96,14 @@ def predicciones(rec, selecto=None, dec=None):
         real = (m if mk.startswith("Total") else (m.get("spread") or {}) if mk.startswith("Spread") else {}).get("linea_es_mercado") is not False
         out.append({"mercado": mk, "lado": lado, "texto": nombre_lado(rec, mk, lado), "p": round(p, 4), "fuente": f,
                     "p_modelo": pm, "linea_real": real})
+    ref = None if not selecto or selecto.get("pick") or any(o["mercado"].startswith("Total") for o in out) else selecto.get("referencia")
+    if ref:
+        lado, linea = ref["pick"].split()
+        out.insert(1, {"mercado": "Total %s" % linea, "lado": lado.lower(), "texto": ref["pick"], "p": ref["p"], "fuente": "modelo LMP",
+                       "p_modelo": ref["p"], "linea_real": True, "linea_de": ref["de"]})
+        for o in out:              # lo que pago ese lado en el ultimo juego de la serie: dice si el moneyline va a pagar muy poco
+            if o["mercado"] == "Ganador" and ref.get("ml_" + o["lado"]):
+                o["ref_ml"] = {"decimal": ref["ml_" + o["lado"]], "de": ref["de"]}
     if selecto and selecto.get("pick"):
         lado, linea = selecto["pick"].split()
         out.insert(1, {"mercado": "Total %s" % linea, "lado": lado.lower(), "texto": selecto["pick"], "p": selecto["p"], "fuente": "modelo LMP",
@@ -122,8 +129,9 @@ def _grupo(o):
 
 def _vale(o):
     """0 = pick con cuota; 1 = pick sin cuota todavia; 2 = solo si no queda otra cosa."""
-    barato = o["decimal"] < CUOTA_PISO if o["decimal"] else o["p"] > P_SIN_MOMIO
-    if o["p"] < 0.5 or barato or not o["linea_real"] or (o["mercado"] == "Ganador" and o["p"] < P_CLARO):
+    d = o["decimal"] or (o.get("ref_ml") or {}).get("decimal")
+    barato = d < CUOTA_PISO if d else o["p"] > P_SIN_MOMIO
+    if barato or not o["linea_real"]:
         return 2
     return 0 if o["decimal"] else 1
 
@@ -134,16 +142,14 @@ def _pick(o, nivel, n):
     ev = round(o["p"] * d - 1, 4) if d else None
     return {"n": n, "nivel": nivel, "mercado": o["mercado"], "lado": o["lado"], "pick": o["texto"] + (" gana" if o["mercado"] == "Ganador" else ""),
             "p": o["p"], "fuente": o["fuente"], "decimal": d, "cuota": am_de(d) if d else None, "casa": o["casa"], "ev": ev, "cuota_min": minima,
+            **({"ref_ml": o["ref_ml"]} if o.get("ref_ml") and not d else {}), **({"linea_de": o["linea_de"]} if o.get("linea_de") else {}), **({} if o["linea_real"] else {"linea_modelo": True}),
             "cuota_min_americana": am_de(minima),
             "monto_mxn": MONTO_MXN, "stake": "{:,} MXN".format(MONTO_MXN) + ("" if ev is not None and ev >= 0 else " solo a %.2f (%+d) o mejor" % (minima, am_de(minima)))}
 
 
 def elegir(rec, preds, selecto=None, oficiales=()):
-    """-> (picks, consideracion). Siempre al menos un pick si hay alguna probabilidad."""
-    ops = [o for o in preds if o["mercado"] == "Ganador" or o["mercado"].startswith(("Total", "Spread"))]
-    gan = next((o for o in ops if o["mercado"] == "Ganador"), None)
-    if gan:            # el handicap solo del lado que se espera que gane: nada de "gana A" y "B +1.5"
-        ops = [o for o in ops if not o["mercado"].startswith("Spread") or o["lado"] == gan["lado"]]
+    """-> (picks, consideracion). Moneyline y total, el mejor primero. Falta uno solo cuando ese mercado no tiene linea ni probabilidad."""
+    ops = [o for o in preds if o["mercado"] == "Ganador" or o["mercado"].startswith("Total")]
     nivel = {}
     if selecto and selecto.get("estado") == "SELECTO":
         for o in ops:
@@ -160,13 +166,13 @@ def elegir(rec, preds, selecto=None, oficiales=()):
         return [], considera
     rango = {"selecto": 0, "oficial": 1}
     def orden(o):
-        return (rango.get(nivel.get(id(o)), 2), _vale(o), not o["linea_real"], 1 if o["fuente"] == "tasa" else 0,
+        return (rango.get(nivel.get(id(o)), 2), _vale(o) == 2, not o["linea_real"], 1 if o["fuente"] == "tasa" else 0,
                 -round(o["p"], 2), 0 if (o["p_modelo"] or 0) >= 0.5 else 1, -o["p"])       # a igual p, donde el modelo tambien esta de ese lado
     uno = min(ops, key=orden)
     picks = [_pick(uno, nivel.get(id(uno), "modelo"), 1)]
     if picks[0]["nivel"] == "selecto" and selecto.get("fuerte"):
         picks[0]["fuerte"] = True          # total de LMP con p >= 0.65: solo una marca, el pick es el mismo
-    otros = [o for o in ops if _grupo(o) != _grupo(uno) and _vale(o) < 2 and o["p"] >= P_SEGUNDO_LIGA.get(rec["liga"], P_SEGUNDO)]
+    otros = [o for o in ops if _grupo(o) != _grupo(uno)]
     if otros:
         dos = min(otros, key=orden)
         picks.append(_pick(dos, nivel.get(id(dos), "modelo"), 2))
@@ -440,11 +446,50 @@ def linea_mercados(L):
                                       " a %.2f" % o["decimal"] if o.get("decimal") else "") for o in L["predicciones"])
 
 
+def mejor_de_los_dos(rec, picks):
+    """Una frase: cual de los dos y por que. Si falta uno, que falta."""
+    if len(picks) < 2:
+        m = rec.get("modelo") or {}
+        if picks and not picks[0]["mercado"].startswith("Total"):
+            t = m.get("total") or ((m.get("x_home") or 0) + (m.get("x_away") or 0))
+            return "Total: todavía no hay línea%s; el pick del total sale con ella." % ("; nuestro modelo espera %.1f: si la línea sale más alta va el Under y si sale más baja, el Over" % t if t else "")
+        return "Moneyline: todavía sin probabilidad para este partido." if picks else None
+    a, b = picks
+    por = []
+    if a["nivel"] == "selecto":
+        por.append("llega a 60 % y paga 1.80 o más")
+    elif a["nivel"] == "oficial" and b["nivel"] != "oficial":
+        por.append("es de la lista oficial")
+    if abs(a["p"] - b["p"]) >= 0.0005:
+        por.append("%s probable: %s contra %s" % ("es más" if a["p"] > b["p"] else "aunque es menos", pct(a["p"]), pct(b["p"])))
+    if b["decimal"] and b["decimal"] < CUOTA_PISO:
+        por.append("el otro paga muy poco (%.2f)" % b["decimal"])
+    elif b.get("ref_ml") and b["ref_ml"]["decimal"] < CUOTA_PISO:
+        por.append("el otro paga muy poco (%.2f el %s)" % (b["ref_ml"]["decimal"], b["ref_ml"]["de"]))
+    elif not b["decimal"] and b["p"] > P_SIN_MOMIO:
+        por.append("el otro va a pagar muy poco")
+    if b.get("linea_modelo") and not a.get("linea_modelo"):
+        por.append("la línea del otro todavía no la cotiza una casa")
+    if b["fuente"] == "tasa" and a["fuente"] != "tasa":
+        por.append("el otro solo tiene el promedio de la liga")
+    if a["ev"] is not None and b["ev"] is not None and (abs(a["ev"] - b["ev"]) >= 0.001 or not por):
+        por.append("valor esperado %+.1f %% contra %+.1f %%" % (100 * a["ev"], 100 * b["ev"]))
+    t = "**El mejor de los dos: %s.** %s." % (a["pick"], "; ".join(por)[:1].upper() + "; ".join(por)[1:])
+    if a["ev"] is not None and a["ev"] < 0:
+        t += " A su momio de hoy no conviene: solo desde %.2f." % a["cuota_min"]
+    elif a["p"] < P_SEGUNDO:
+        t += " Es casi un volado."
+    return t
+
+
 def texto_pick(k):
     precio = "sin momio todavía" if k["decimal"] is None else "momio %.2f (%+d)%s, EV %+.1f %%" % (
         k["decimal"], k["cuota"], " en %s" % k["casa"] if k.get("casa") else "", 100 * k["ev"])
     return "**%s**: %s de probabilidad, %s. Conviene desde %.2f (%+d). Monto: %s." % (
-        k["pick"], pct(k["p"]), precio, k["cuota_min"], k["cuota_min_americana"], k["stake"])
+        k["pick"], pct(k["p"]), precio, k["cuota_min"], k["cuota_min_americana"], k["stake"]) + (
+        " Línea del %s, la última de la serie: si hoy sale otra, la probabilidad cambia." % k["linea_de"] if k.get("linea_de") else
+        " En el juego del %s pagó %.2f." % (k["ref_ml"]["de"], k["ref_ml"]["decimal"]) if k.get("ref_ml") else
+        " La línea es la de nuestro modelo, todavía no la cotiza una casa." if k.get("linea_modelo") else "")
 
 
 def texto(rec, dec, preds, picks, marc, considera, selecto=None):
@@ -452,7 +497,10 @@ def texto(rec, dec, preds, picks, marc, considera, selecto=None):
     a, h, m = _nom(rec, "away"), _nom(rec, "home"), rec.get("modelo") or {}
     L = ["### %s @ %s" % (a, h), "%s, %s h CDMX%s" % (rec["fecha"], (rec.get("hora") or "sin hora")[:5], " · %s" % rec["estadio"] if rec.get("estadio") else ""), ""]
     for k in picks:
-        L.append("- Pick %d%s: %s%s" % (k["n"], " (lista oficial)" if k["nivel"] == "oficial" else "", estrella(k), texto_pick(k)))
+        L.append("- Pick %d, %s%s: %s%s" % (k["n"], "total" if k["mercado"].startswith("Total") else "moneyline", " (lista oficial)" if k["nivel"] == "oficial" else "", estrella(k), texto_pick(k)))
+    mj = mejor_de_los_dos(rec, picks)
+    if mj:
+        L.append("- " + mj)
     if not picks:
         L.append("- Pick: pendiente, todavía no hay modelo ni momio.")
     if considera:

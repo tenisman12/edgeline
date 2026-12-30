@@ -1,5 +1,5 @@
 ---
-description: Entrega la lectura única de los partidos de hoy (análisis completo y 1 o 2 picks por partido)
+description: Entrega la lectura única de los partidos de hoy (análisis completo y moneyline y total por partido)
 argument-hint: "[ligas separadas por coma]"
 ---
 

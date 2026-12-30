@@ -21,7 +21,7 @@ Osciladores, angulos y marcadores recientes no votan: medidos, no suben el acier
     python utilidades/picks_selectos.py --medir res.csv       # prueba historica; res.csv sale de minar_bayes_lmp.py --salida res.json
 Solo stdlib.
 """
-import argparse, csv, json, math, os, sys
+import argparse, csv, datetime as dt, json, math, os, re, sys
 
 BASE = os.path.abspath(os.environ.get("EDGELINE_BASE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 P_MIN, CUOTA_MIN = 0.60, 1.80
@@ -65,6 +65,39 @@ def entraria(dist, w):
     return "Over hasta %s | Under desde %s" % (max(o) if o else "-", min(u) if u else "-")
 
 
+def p_linea(dist, ln, o, u, w):
+    """p del Over en esa linea, modelo y mercado juntos. Linea entera: promedio de las .5 vecinas (el push se devuelve)."""
+    v = [dist.get(str(k)) for k in ((ln,) if ln % 1 else (ln - .5, ln + .5))]
+    if None in v:
+        return None
+    return mezcla(v[0] if len(v) == 1 else v[1] / (1 - (v[0] - v[1])), o, u, w)
+
+
+def _dec(am):
+    a = _f(am)
+    return None if not a else round(1 + (a / 100 if a > 0 else 100 / -a), 3)
+
+
+def referencia(r, w):
+    """Mientras no sale la linea de hoy: la ultima de Pinnacle a 9 entradas de esta misma serie, en este parque (5 dias o menos), con momios parejos.
+    Solo sirve para decir de que lado va el total; nunca hace SELECTO."""
+    f = os.path.join(BASE, "salida", "lmp_apertura_cierre.csv")
+    if r["entradas"] != 9 or not os.path.exists(f):
+        return None
+    clave = lambda t: re.sub("[^a-z]", "", t.lower())[:8]
+    hoy = dt.date.fromisoformat(r["fecha"]); L = []
+    for x in csv.DictReader(open(f, encoding="utf-8-sig")):
+        ln = _f(x.get("total_ci"))
+        if ln and "nning" not in x["local"] and (clave(x["local"]), clave(x["visita"])) == (clave(r["local"]), clave(r["visita"])) \
+                and 0 < (hoy - dt.date.fromisoformat(x["fecha_cdmx"])).days <= 5:
+            L.append((x["fecha_cdmx"], ln, _dec(x.get("ml_local_ci")), _dec(x.get("ml_visita_ci"))))
+    if not L:
+        return None
+    d, ln, ml, mv = max(L, key=lambda t: t[0]); p = p_linea(r["p_over_por_linea"], ln, 1.87, 1.87, w)
+    return None if p is None else {"pick": "%s %g" % ("Over" if p >= .5 else "Under", ln), "p": round(max(p, 1 - p), 4), "de": d,
+                                 "ml_home": ml, "ml_away": mv}
+
+
 def decidir(r, w, manual=None):
     dist = r["p_over_por_linea"]
     x = {"id": r["id"], "fecha": r["fecha"], "hora": r["hora"], "partido": "%s @ %s" % (r["visita"], r["local"]),
@@ -72,14 +105,9 @@ def decidir(r, w, manual=None):
     ln, o, u, p = _f(r["linea"]), _f(r["over"]), _f(r["under"]), _f(r["p_over_mezcla"])
     if manual:
         ln, o, u = manual
-        # linea entera: promedio de las .5 vecinas (el push se devuelve)
-        v = [dist.get(str(k)) for k in ((ln,) if ln % 1 else (ln - .5, ln + .5))]
-        p = None
-        if None not in v:
-            c = v[0] if len(v) == 1 else v[1] / (1 - (v[0] - v[1]))
-            p = mezcla(c, o, u, w)
+        p = p_linea(dist, ln, o, u, w)
     if None in (ln, o, u, p):
-        return dict(x, estado="EN ESPERA", razon="sin linea y momio de este juego")
+        return dict(x, estado="EN ESPERA", razon="sin linea y momio de este juego", referencia=referencia(r, w))
     l, pl, c = lado(p, o, u)
     x.update(pick="%s %g" % (l, ln), p=round(pl, 4), cuota=round(c, 3), ev=round(pl * c - 1, 4))
     if any(not a or "sin cruce" in a for a in x["abridores"]):

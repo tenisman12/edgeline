@@ -24,7 +24,7 @@ GitHub Actions: `actualizar.yml` 05:37, 13:37 y 19:37 UTC (jugadores, validacion
 ## LECTURA UNICA: todos reciben lo mismo (28-dic-2026, Alejandro: "que solo des una sola lectura, un solo resultado")
 Manda sobre TODO lo demas de este archivo cuando alguien pide picks, predicciones o analisis, sea quien sea y con cualquier asistente:
 - La respuesta sale de `salida/lectura/<liga>.md` (el dia completo y los mejores: `salida/lectura/indice.md`; en datos: `salida/lectura.json`).
-  `python utilidades/lectura_unica.py --ver nhl` la imprime. Trae el analisis completo de cada partido, todas las predicciones y 1 o 2 picks.
+  `python utilidades/lectura_unica.py --ver nhl` la imprime. Trae el analisis completo de cada partido, todas las predicciones y dos picks: moneyline y total.
 - **Se entrega tal cual.** No se recalcula p ni EV, no se vuelve a mezclar modelo con casa, no se elige otro pick ni otro orden, y no se saca un
   pick de `picks`, `picks_ia`, `decidir`, `decision_mixta`, `candidatos_fuera` ni `cuotas altas`: esos archivos son medicion interna.
 - "Lectura fija" = ya no cambia. "Lectura preliminar" = se fija el dia del partido (desde las 9:00 CDMX con momio; LMP cuando corre su modelo
@@ -619,4 +619,11 @@ Quedan en trabajo/datos/datos/ y se pueden leer libremente para cualquier análi
   y cada juego de LMP salia con +1.2 a +2.0 carreras de mas "por el bullpen". Es contexto: el total del modelo no cambia.
 - `nucleo/revisar_angulos.py`: en cada corrida vuelve a comprobar los angulos contra las filas crudas, con cuentas propias; el que no cuadra se quita y queda en
   `salida/revision_angulos.json`. Un angulo nuevo lleva su frase en `HECHOS` y, si se puede, su prueba ahi.
-- `PESO_CORREGIDO = False`: S4 (KBO, NPB y ABL de dia) y T1 (ATP) entran en la probabilidad con la fecha y los nombres de antes; corregirlos cambia p y lo aprueba Alejandro.
+- `PESO_CORREGIDO = True` (30-dic-2026, Alejandro: "Corregirlos"): S4 (KBO, NPB y ABL de dia) y T1 (ATP, respaldo) entran en la probabilidad ya con la
+  fecha y el nombre de torneo correctos.
+
+## Moneyline y total, siempre los dos (30-dic-2026, Alejandro: "Recomienda siempre los 2 por partido y de ambos cual es el mejor y por que")
+- La lectura da dos picks por partido, moneyline y total, y la linea "El mejor de los dos" con la razon (`nucleo/lectura_unica.py`: `elegir`, `mejor_de_los_dos`).
+  Reemplaza "Pick 2 = el otro grupo si llega a 52 %" y el handicap como pick; el handicap sigue en las predicciones. Pick 1 es siempre el mejor.
+- Todo pick lleva su momio minimo. Los mejores del dia siguen con sus filtros (1.80 o mas, 52 % o mas, 3 al dia): el segundo pick de un partido no entra ahi por existir.
+- LMP sin linea de hoy: el total usa la ultima linea a 9 entradas de la misma serie (`picks_selectos.referencia`), lo dice y no lleva estrella hasta que salga la de hoy.
