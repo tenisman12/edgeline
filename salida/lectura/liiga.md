@@ -148,7 +148,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 70.7 %; últimos 10: 5 ganados contra 4 del rival.
 - En contra: la suma de ángulos va en contra (-3.9 pp).
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 10:16: ya no cambia._
 
 ---
 
@@ -178,7 +178,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 55.7 %; la suma de ángulos va a favor (+1.7 pp).
 - En contra: últimos 10: 3 ganados contra 6 del rival.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 10:16: ya no cambia._
 
 ---
 
@@ -208,7 +208,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 57.5 %; últimos 10: 7 ganados contra 5 del rival.
 - En contra: la suma de ángulos va en contra (-3.4 pp).
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 10:16: ya no cambia._
 
 ---
 
@@ -238,7 +238,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 57.6 %; últimos 10: 7 ganados contra 5 del rival; la suma de ángulos va a favor (+3.0 pp).
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 10:16: ya no cambia._
 
 ---
 
@@ -267,4 +267,4 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 62.5 %; últimos 10: 6 ganados contra 5 del rival; la suma de ángulos va a favor (+4.1 pp).
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 10:16: ya no cambia._

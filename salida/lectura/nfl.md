@@ -7,8 +7,8 @@ Acierto de estas lecturas en NFL: 2 de 2 (100 %).
 ### Baltimore Ravens @ Cincinnati Bengals
 2026-12-31, 19:15 h CDMX · Paycor Stadium
 
-- Pick 1: **Under 51.5**: 50.7 % de probabilidad, momio 1.96 (-104) en DraftKings, EV -0.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
-- Pick 2: **Cincinnati Bengals -10.5**: 50.1 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.3 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1: **Under 51.5**: 50.7 % de probabilidad, momio 1.96 (-104) en Draft Kings, EV -0.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 2: **Cincinnati Bengals -10.5**: 50.1 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.3 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 
 **Predicciones**
 - Marcador esperado: Baltimore Ravens 20.1, Cincinnati Bengals 30.6 (total 50.7)
