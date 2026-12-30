@@ -342,19 +342,19 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas.
 
-- Pick 1: **Under 8.5**: 62.3 % de probabilidad, momio 1.85 (-118), EV +15.0 %. Conviene desde 1.61 (-164). Monto: 1,000 MXN.
+- Pick 1: **Under 8.5**: 63.2 % de probabilidad, momio 1.85 (-118), EV +16.7 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN.
 
 **Predicciones**
-- Marcador esperado: Jaguares de Nayarit 3.3, Naranjeros de Hermosillo 4.2 (total 7.5)
+- Marcador esperado: Jaguares de Nayarit 3.2, Naranjeros de Hermosillo 4.1 (total 7.4)
 - Ganador: Naranjeros de Hermosillo, 65.1 % (línea de la casa sin comisión)
-- Total: Under 8.5, 62.3 % (modelo bayesiano de LMP)
+- Total: Under 8.5, 63.2 % (modelo bayesiano de LMP)
 - Hándicap: Jaguares de Nayarit +1.5, 50.4 % (línea de la casa sin comisión)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.7 % (nuestro modelo recalibrado)
 - Carreras por equipo: Jaguares de Nayarit: Under 4.5, 64.3 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 68.4 %, marcador 3.0 a 4.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Abridores: sin anunciar (Jaguares de Nayarit) y sin anunciar (Naranjeros de Hermosillo).
+- Abridores: Alemao Hernandez (Jaguares de Nayarit) y Augusto Mendieta (Naranjeros de Hermosillo).
 - Jaguares de Nayarit: récord 22-42, racha L5, últimos 10: 2-8 (anota 2.4, recibe 6.9). Osciladores: forma -0.15, ataque -0.49, defensa +0.05, diferencia últimos 5 -6.3, estable, RSI10 9.
 - Naranjeros de Hermosillo: récord 37-28, racha W2, últimos 10: 7-3 (anota 5.1, recibe 2.2). Osciladores: forma +0.17, ataque -0.05, defensa -0.51, diferencia últimos 5 +3.5, estable, RSI10 82.
 - Entre ellos: Naranjeros de Hermosillo ganó 9 de 12.
@@ -366,26 +366,26 @@ Aviso de datos (no frena el pick): doble cartelera: puede jugarse a 7 entradas; 
 - A favor: sus últimos 10 juegos promedian 8.3 en total.
 - En contra: los ángulos del total suman +1.73.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 19:20: ya no cambia._
 
 ---
 
 ### Caneros de los Mochis @ Algodoneros de Guasave
 2026-12-29, 20:30 h CDMX · Kuroda Park
 
-- Pick 1: **Under 10**: 61.0 % de probabilidad, momio 1.85 (-118), EV +12.7 %. Conviene desde 1.64 (-156). Monto: 1,000 MXN.
+- Pick 1: **Under 10**: 58.9 % de probabilidad, momio 1.85 (-118), EV +8.7 %. Conviene desde 1.70 (-143). Monto: 1,000 MXN.
 
 **Predicciones**
-- Marcador esperado: Caneros de los Mochis 4.4, Algodoneros de Guasave 4.7 (total 9.1)
+- Marcador esperado: Caneros de los Mochis 4.6, Algodoneros de Guasave 4.8 (total 9.4)
 - Ganador: Algodoneros de Guasave, 54.2 % (línea de la casa sin comisión más los ángulos medidos)
-- Total: Under 10, 61.0 % (modelo bayesiano de LMP)
+- Total: Under 10, 58.9 % (modelo bayesiano de LMP)
 - Hándicap: Caneros de los Mochis +1.5, 65.7 % (línea de la casa sin comisión)
 - Carreras por equipo: Algodoneros de Guasave: Over 4.5, 50.6 % (nuestro modelo recalibrado)
 - Carreras por equipo: Caneros de los Mochis: Over 4.5, 50.8 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Algodoneros de Guasave 52.1 %, marcador 4.7 a 4.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Abridores: sin anunciar (Caneros de los Mochis) y sin anunciar (Algodoneros de Guasave).
+- Abridores: Brander Guevara (Caneros de los Mochis) y Brooks Hall (sin cruce en LMP) (Algodoneros de Guasave).
 - Caneros de los Mochis: récord 38-28, racha W1, últimos 10: 4-6 (anota 4.0, recibe 5.0). Osciladores: forma -0.18, ataque -0.29, defensa +0.02, diferencia últimos 5 -1.5, bajando, RSI10 34.
 - Algodoneros de Guasave: récord 35-28, racha L4, últimos 10: 2-8 (anota 4.5, recibe 5.5). Osciladores: forma -0.38, ataque -0.10, defensa +0.11, diferencia últimos 5 -1.9, bajando, RSI10 29.
 - Entre ellos: Algodoneros de Guasave ganó 46 de 86.
