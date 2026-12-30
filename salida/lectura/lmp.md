@@ -239,14 +239,14 @@ _Lectura fija desde 2026-12-29 19:39: ya no cambia._
 ### Aguilas de Mexicali @ Charros de Jalisco
 2026-12-30, 19:30 h CDMX · Estadio Panamericano de los Charros
 
-- Pick 1, total: **Over 12**: 56.6 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor. Línea del 2026-12-29, la última de la serie: si hoy sale otra, la probabilidad cambia.
-- Pick 2, moneyline: **Charros de Jalisco gana**: 53.4 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. En el juego del 2026-12-29 pagó 1.89.
-- **El mejor de los dos: Over 12.** Es más probable: 56.6 % contra 53.4 %.
+- Pick 1, total: **Over 11.5**: 59.1 % de probabilidad, momio 1.85 (-117), EV +9.7 %. Conviene desde 1.70 (-143). Monto: 1,000 MXN.
+- Pick 2, moneyline: **Charros de Jalisco gana**: 53.4 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- **El mejor de los dos: Over 11.5.** Es más probable: 59.1 % contra 53.4 %.
 
 **Predicciones**
 - Marcador esperado: Aguilas de Mexicali 6.8, Charros de Jalisco 7.1 (total 13.9)
 - Ganador: Charros de Jalisco, 53.4 % (nuestro modelo)
-- Total: Over 12, 56.6 % (modelo bayesiano de LMP)
+- Total: Over 11.5, 59.1 % (modelo bayesiano de LMP)
 - Hándicap: Aguilas de Mexicali +1.5, 63.9 % (promedio histórico de la liga)
 - Carreras por equipo: Charros de Jalisco: Over 4.5, 67.5 % (nuestro modelo recalibrado)
 - Carreras por equipo: Aguilas de Mexicali: Over 4.5, 68.0 % (promedio histórico de la liga)
@@ -261,7 +261,7 @@ _Lectura fija desde 2026-12-29 19:39: ya no cambia._
 - Ángulos. A favor de Charros de Jalisco: Charros de Jalisco trae más victorias de las que dice su diferencial que Aguilas de Mexicali (0.4 pp); Charros de Jalisco lleva más días seguidos jugando que Aguilas de Mexicali (0.1 pp); Charros de Jalisco trae mejor balance de ponches que Aguilas de Mexicali (0.1 pp); Aguilas de Mexicali juega su partido 3 seguido de visita (0.1 pp).
 - Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); relevo de los dos en 3 dias contra lo normal (+0.60 carreras).
 
-**Por qué Over 12**
+**Por qué Over 11.5**
 - A favor: los ángulos del total suman +0.54.
 - En contra: sus últimos 10 juegos promedian 11.3 en total.
 
@@ -276,14 +276,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Mayos de Navojoa @ Tomateros de Culiacan
 2026-12-30, 20:05 h CDMX · Estadio Juan Ley Fong
 
-- Pick 1, moneyline: **Tomateros de Culiacan gana**: 68.4 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor. En el juego del 2026-12-29 pagó 1.51.
-- Pick 2, total: **Under 10**: 53.4 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. Línea del 2026-12-29, la última de la serie: si hoy sale otra, la probabilidad cambia.
-- **El mejor de los dos: Tomateros de Culiacan gana.** Es más probable: 68.4 % contra 53.4 %.
+- Pick 1, moneyline: **Tomateros de Culiacan gana**: 68.4 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 1,000 MXN solo a 1.47 (-213) o mejor.
+- Pick 2, total: **Under 10.5**: 56.5 % de probabilidad, momio 1.87 (-115), EV +5.7 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN.
+- **El mejor de los dos: Tomateros de Culiacan gana.** Es más probable: 68.4 % contra 56.5 %.
 
 **Predicciones**
 - Marcador esperado: Mayos de Navojoa 4.4, Tomateros de Culiacan 5.7 (total 10.1)
 - Ganador: Tomateros de Culiacan, 68.4 % (nuestro modelo)
-- Total: Under 10, 53.4 % (modelo bayesiano de LMP)
+- Total: Under 10.5, 56.5 % (modelo bayesiano de LMP)
 - Hándicap: Tomateros de Culiacan -1.5, 54.0 % (promedio histórico de la liga)
 - Carreras por equipo: Tomateros de Culiacan: Over 4.5, 60.9 % (nuestro modelo recalibrado)
 - Carreras por equipo: Mayos de Navojoa: Under 4.5, 58.0 % (promedio histórico de la liga)
@@ -302,9 +302,9 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 68.4 %; últimos 10: 6 ganados contra 5 del rival.
 - En contra: la suma de ángulos va en contra (-2.9 pp).
 
-**Por qué Under 10**
+**Por qué Under 10.5**
 - A favor: sus últimos 10 juegos promedian 9.2 en total.
-- En contra: los ángulos del total suman +0.99; es casi un volado: 53.4 %.
+- En contra: los ángulos del total suman +0.99.
 
 _Lectura preliminar: se fija el día del partido._
 

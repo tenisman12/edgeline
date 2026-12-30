@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-30 14:42 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-30 15:12 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
@@ -183,10 +183,10 @@ Actualizado 2026-12-30 14:42 CDMX. El análisis completo de cada partido está e
   - Mercados: SaiPa gana 57.6 % · Under 6.5 68.6 % · Lukko +1.5 66.0 % · SaiPa: Over 2.5 57.1 % · Lukko: Under 2.5 50.6 %
 - LIIGA 10:30, HPK @ TPS: TPS gana 62.5 % (fija)
   - Mercados: TPS gana 62.5 % · Under 6.5 67.8 % · HPK +1.5 59.9 % · TPS: Over 2.5 61.1 % · HPK: Under 2.5 52.8 %
-- LMP 19:30, Aguilas de Mexicali @ Charros de Jalisco: Over 12 56.6 % + Charros de Jalisco gana 53.4 % (preliminar)
-  - Mercados: Charros de Jalisco gana 53.4 % · Over 12 56.6 % · Aguilas de Mexicali +1.5 63.9 % · Charros de Jalisco: Over 4.5 67.5 % · Aguilas de Mexicali: Over 4.5 68.0 %
-- LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Tomateros de Culiacan gana 68.4 % + Under 10 53.4 % (preliminar)
-  - Mercados: Tomateros de Culiacan gana 68.4 % · Under 10 53.4 % · Tomateros de Culiacan -1.5 54.0 % · Tomateros de Culiacan: Over 4.5 60.9 % · Mayos de Navojoa: Under 4.5 58.0 %
+- LMP 19:30, Aguilas de Mexicali @ Charros de Jalisco: Over 11.5 59.1 % + Charros de Jalisco gana 53.4 % (preliminar)
+  - Mercados: Charros de Jalisco gana 53.4 % · Over 11.5 59.1 % a 1.85 · Aguilas de Mexicali +1.5 63.9 % · Charros de Jalisco: Over 4.5 67.5 % · Aguilas de Mexicali: Over 4.5 68.0 %
+- LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Tomateros de Culiacan gana 68.4 % + Under 10.5 56.5 % (preliminar)
+  - Mercados: Tomateros de Culiacan gana 68.4 % · Under 10.5 56.5 % a 1.87 · Tomateros de Culiacan -1.5 54.0 % · Tomateros de Culiacan: Over 4.5 60.9 % · Mayos de Navojoa: Under 4.5 58.0 %
 - LMP 20:10, Venados de Mazatlan @ Yaquis de Obregon: Over 8.5 51.5 % + Yaquis de Obregon gana 65.4 % (preliminar)
   - Mercados: Yaquis de Obregon gana 65.4 % · Over 8.5 51.5 % · Yaquis de Obregon -1.5 52.8 % · Yaquis de Obregon: Over 4.5 61.3 % · Venados de Mazatlan: Under 4.5 62.6 %
 - LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Under 10 56.3 % + Naranjeros de Hermosillo gana 65.2 % (preliminar)
