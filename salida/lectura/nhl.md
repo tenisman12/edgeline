@@ -604,7 +604,7 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Ottawa Senators: récord 24-16, racha W1, últimos 10: 6-4 (anota 3.2, recibe 2.0). Osciladores: forma +0.03, ataque +0.01, defensa -0.27, diferencia últimos 5 -0.4, estable, RSI10 73.
 - Entre ellos: Ottawa Senators ganó 13 de 21.
 - Bajas. Pittsburgh Penguins: Samuel Girard (Injured Reserve), Rickard Rakell (Injured Reserve), Blake Lizotte (Injured Reserve), Owen Pickering (Out), Egor Chinakhov (Injured Reserve). Ottawa Senators: William Eklund (Injured Reserve), Warren Foegele (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 96 % de los boletos al ganador van con Ottawa Senators.
 - Ángulos. A favor de Ottawa Senators: Ottawa Senators domina más que Pittsburgh Penguins en tiros o yardas (0.8 pp); Ottawa Senators ha ganado más juegos cerrados que Pittsburgh Penguins (0.6 pp); Ottawa Senators trae más victorias de las que dice su diferencial que Pittsburgh Penguins (0.4 pp); Ottawa Senators trae más castigos que Pittsburgh Penguins en su último partido (0.1 pp).
 - Ángulos. A favor de Pittsburgh Penguins: Ottawa Senators viene con mejor conversión que Pittsburgh Penguins (1.3 pp); Ottawa Senators llega con mejor racha que Pittsburgh Penguins: 1 victoria contra 3 derrotas (0.8 pp); Pittsburgh Penguins perdió su último juego y Ottawa Senators no (0.8 pp); Pittsburgh Penguins perdió el último cruce contra Ottawa Senators (0.1 pp); Ottawa Senators ha rendido más de lo que esperaba el modelo que Pittsburgh Penguins en sus últimos 10 (0.1 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); castigos del partido anterior contra lo normal (+0.02 goles); conversion de tiros en sus juegos (-0.08 goles); volumen de tiros en sus juegos (-0.18 goles).
@@ -643,7 +643,7 @@ _Lectura preliminar: se fija el día del partido._
 - Detroit Red Wings: récord 15-25, racha L1, últimos 10: 5-5 (anota 3.8, recibe 3.0). Osciladores: forma +0.20, ataque +0.48, defensa -0.14, diferencia últimos 5 +2.1, subiendo, RSI10 67.
 - Entre ellos: Detroit Red Wings ganó 11 de 29.
 - Bajas. Detroit Red Wings: Viktor Arvidsson (Injured Reserve), Sam Montembeault (Injured Reserve), Mason Appleton (Injured Reserve).
-- Mercado: Detroit Red Wings pasó de 30.0 % a 29.5 % desde la apertura; total quieto en 6.5.
+- Mercado: Detroit Red Wings pasó de 30.0 % a 29.5 % desde la apertura; total quieto en 6.5; 96 % de los boletos al ganador van con Carolina Hurricanes.
 - Ángulos. A favor de Carolina Hurricanes: Carolina Hurricanes domina más que Detroit Red Wings en tiros o yardas (4.4 pp); Carolina Hurricanes ha ganado más juegos cerrados que Detroit Red Wings (1.4 pp); Carolina Hurricanes trae más victorias de las que dice su diferencial que Detroit Red Wings (0.4 pp); Carolina Hurricanes juega su partido 2 seguido de visita (0.3 pp).
 - Ángulos. A favor de Detroit Red Wings: Carolina Hurricanes ha rendido más de lo que esperaba el modelo que Detroit Red Wings en sus últimos 10 (1.1 pp); Carolina Hurricanes llega con mejor racha que Detroit Red Wings: 3 victorias contra 1 derrota (0.8 pp); Detroit Red Wings perdió su último juego y Carolina Hurricanes no (0.8 pp); Carolina Hurricanes viene con mejor conversión que Detroit Red Wings (0.8 pp); Detroit Red Wings vuelve a casa tras una gira de 3 o más (0.5 pp); Detroit Red Wings trae más castigos que Carolina Hurricanes en su último partido (0.2 pp); Detroit Red Wings perdió cerrado su último juego (0.2 pp).
 - Ángulos. Del total: conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.12 goles).
@@ -671,7 +671,7 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Montreal Canadiens 2.8, Tampa Bay Lightning 3.1 (total 5.9)
 - Ganador: Tampa Bay Lightning, 55.1 % (línea de la casa sin comisión)
 - Total: Over 5.5, 53.2 % (línea de la casa sin comisión)
-- Hándicap: Montreal Canadiens +1.5, 64.5 % (línea de la casa sin comisión)
+- Hándicap: Montreal Canadiens +1.5, 66.9 % (línea de la casa sin comisión)
 - Goles por equipo: Tampa Bay Lightning: Under 3.5, 55.1 % (nuestro modelo)
 - Goles por equipo: Montreal Canadiens: Under 3.5, 61.8 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Tampa Bay Lightning 55.2 %, marcador 3.0 a 3.3 (visita, local). Es referencia, no otro pick.
@@ -703,14 +703,14 @@ _Lectura preliminar: se fija el día del partido._
 2026-12-31, 13:00 h CDMX · Nationwide Arena
 
 - Pick 1, moneyline: **Washington Capitals gana**: 51.7 % de probabilidad, momio 1.85 (-118) en Draft Kings, EV -4.4 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
-- Pick 2, total: **Over 6.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
-- **El mejor de los dos: Washington Capitals gana.** Es más probable: 51.7 % contra 50.0 %; valor esperado -4.4 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.94.
+- Pick 2, total: **Over 6.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- **El mejor de los dos: Washington Capitals gana.** Es más probable: 51.7 % contra 51.1 %. A su momio de hoy no conviene: solo desde 1.94.
 
 **Predicciones**
 - Marcador esperado: Washington Capitals 3.4, Columbus Blue Jackets 3.3 (total 6.7)
 - Ganador: Washington Capitals, 51.7 % (línea de la casa sin comisión)
-- Total: Over 6.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Columbus Blue Jackets +1.5, 67.5 % (línea de la casa sin comisión)
+- Total: Over 6.5, 51.1 % (línea de la casa sin comisión)
+- Hándicap: Washington Capitals +1.5, 69.6 % (línea de la casa sin comisión)
 - Goles por equipo: Columbus Blue Jackets: Under 3.5, 62.1 % (nuestro modelo)
 - Goles por equipo: Washington Capitals: Under 3.5, 51.7 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Washington Capitals 56.7 %, marcador 3.5 a 3.0 (visita, local). Es referencia, no otro pick.
@@ -732,7 +732,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Over 6.5**
 - A favor: sus últimos 10 juegos promedian 7.0 en total.
-- En contra: nuestro modelo por su cuenta le da 44.5 %; los ángulos del total suman -0.29; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
+- En contra: nuestro modelo por su cuenta le da 44.5 %; los ángulos del total suman -0.29; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -780,15 +780,15 @@ _Lectura preliminar: se fija el día del partido._
 ### Colorado Avalanche @ Utah Mammoth
 2026-12-31, 17:00 h CDMX · Rice-Eccles Stadium
 
-- Pick 1, moneyline: **Colorado Avalanche gana**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+- Pick 1, moneyline: **Colorado Avalanche gana**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
 - Pick 2, total: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
-- **El mejor de los dos: Colorado Avalanche gana.** Valor esperado -4.0 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.85.
+- **El mejor de los dos: Colorado Avalanche gana.** Es más probable: 55.1 % contra 54.3 %. A su momio de hoy no conviene: solo desde 1.82.
 
 **Predicciones**
 - Marcador esperado: Colorado Avalanche 3.3, Utah Mammoth 3.1 (total 6.4)
-- Ganador: Colorado Avalanche, 54.3 % (línea de la casa sin comisión)
+- Ganador: Colorado Avalanche, 55.1 % (línea de la casa sin comisión)
 - Total: Under 6.5, 54.3 % (línea de la casa sin comisión)
-- Hándicap: Utah Mammoth +1.5, 64.5 % (línea de la casa sin comisión)
+- Hándicap: Utah Mammoth +1.5, 65.8 % (línea de la casa sin comisión)
 - Goles por equipo: Utah Mammoth: Under 3.5, 60.2 % (nuestro modelo)
 - Goles por equipo: Colorado Avalanche: Under 3.5, 54.9 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Colorado Avalanche 53.1 %, marcador 3.3 a 3.1 (visita, local). Es referencia, no otro pick.
@@ -799,14 +799,14 @@ _Lectura preliminar: se fija el día del partido._
 - Utah Mammoth: récord 21-20, racha W1, últimos 10: 5-5 (anota 2.5, recibe 2.5). Osciladores: forma +0.03, ataque -0.24, defensa -0.32, diferencia últimos 5 -0.8, estable, RSI10 50.
 - Entre ellos: Utah Mammoth ganó 4 de 9.
 - Bajas. Colorado Avalanche: Mackenzie Blackwood (Injured Reserve), Trent Miner (Out). Utah Mammoth: Michael Carcone (Injured Reserve), Maveric Lamoureux (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5.
+- Mercado: Utah Mammoth pasó de 45.7 % a 44.9 % desde la apertura; total quieto en 6.5.
 - Ángulos. A favor de Colorado Avalanche: Colorado Avalanche domina más que Utah Mammoth en tiros o yardas (3.3 pp); Utah Mammoth ha rendido más de lo que esperaba el modelo que Colorado Avalanche en sus últimos 10 (0.7 pp); Utah Mammoth viene con mejor conversión que Colorado Avalanche (0.7 pp); Colorado Avalanche perdió el último cruce contra Utah Mammoth (0.1 pp).
 - Ángulos. A favor de Utah Mammoth: Utah Mammoth ha ganado más juegos cerrados que Colorado Avalanche (1.4 pp); Utah Mammoth trae más victorias de las que dice su diferencial que Colorado Avalanche (0.7 pp); Utah Mammoth trae más castigos que Colorado Avalanche en su último partido (0.2 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); conversion de tiros en sus juegos (+0.08 goles); volumen de tiros en sus juegos (-0.04 goles).
 
 **Por qué Colorado Avalanche gana**
-- A favor: nuestro modelo por su cuenta le da 53.1 %; la suma de ángulos va a favor (+2.5 pp).
-- En contra: al momio de hoy (1.77) el valor esperado es -4.0 %; es casi un volado: 54.3 %.
+- A favor: nuestro modelo por su cuenta le da 53.1 %; la suma de ángulos va a favor (+2.5 pp); la línea se movió 0.9 puntos hacia este lado.
+- En contra: al momio de hoy (1.74) el valor esperado es -4.0 %.
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 56.0 %; sus últimos 10 juegos promedian 5.7 en total.
@@ -866,7 +866,7 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: New York Rangers 2.6, Dallas Stars 3.1 (total 5.7)
 - Ganador: Dallas Stars, 59.3 % (línea de la casa sin comisión)
 - Total: Over 5.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: New York Rangers +1.5, 60.4 % (línea de la casa sin comisión)
+- Hándicap: New York Rangers +1.5, 62.3 % (línea de la casa sin comisión)
 - Goles por equipo: Dallas Stars: Under 3.5, 56.6 % (nuestro modelo)
 - Goles por equipo: New York Rangers: Under 3.5, 64.0 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Dallas Stars 55.6 %, marcador 2.9 a 3.2 (visita, local). Es referencia, no otro pick.

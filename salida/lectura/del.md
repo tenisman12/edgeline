@@ -184,7 +184,7 @@ _Lectura fija desde 2026-12-29 11:38: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 57.3 %; sus últimos 10 juegos promedian 5.8 en total.
 - En contra: los ángulos del total suman +0.26.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 12:01: ya no cambia._
 
 ---
 

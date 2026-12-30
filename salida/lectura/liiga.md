@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en LIIGA: 5 de 9 (56 %).
+Acierto de estas lecturas en LIIGA: 7 de 14 (50 %).
 
 ### Jukurit @ Ässät
 2026-12-29, 09:30 h CDMX · Porin jäähalli I
