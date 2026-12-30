@@ -41,8 +41,9 @@ Las secciones de abajo explican como se construye y se mide; no son instruccione
 ## Ficha visual por partido (30-dic-2026, Alejandro: "ese mismo resumen por partido que pida... pero propio")
 - `python utilidades/ficha_partido.py "<equipo>"` -> imagen PNG en `trabajo/fichas/` (`--corta` una sola vista, `--liga`, `--fecha`, `--salida`, `--html`).
 - Solo dibuja la lectura unica: no calcula ni elige. Negro = visita, rojo = local. Un angulo con nombre nuevo se traduce en `ANGULOS`.
-- `python utilidades/ficha_modelo.py --liga lmp` (30-dic-2026, Alejandro: "sin dar un pick en si pero si de acuerdo con lo q apunte el modelo"): una vista por juego y la
-  del dia, sin pick, momio ni monto. `--novedades nov.json` agrega los abridores de prensa.
+- `python utilidades/ficha_modelo.py --liga lmp --novedades nov.json`: dashboard completo por juego y resumen del dia, sin pick ni monto (30-dic-2026, Alejandro: "serio",
+  "es un dashboard completo"; nada de estadios ni "100 noches"). Trae lineas, osciladores, angulos, equipos y radar de abridores (`ficha_abridores.py`, rama datos).
+- SOLO cuando Alejandro la pida (30-dic-2026: "solo hazlo si yo te lo pido, por lo regular me gusta nada mas texto"). Nada la genera sola.
 - Diseno propio de Edgeline: sin nombre, textos ni aspecto de otros servicios y sin escudos de equipos.
 
 ## Reglas que no se rompen

@@ -316,7 +316,7 @@ def navegador():
     return next((x for x in c if x and Path(x).exists()), None)
 
 
-def imagen(texto, destino):
+def imagen(texto, destino, ancho=540):
     nav = navegador()
     if not nav:
         raise SystemExit("No encontré Chrome ni Edge. Usa --html o define EDGELINE_CHROME.")
@@ -326,12 +326,12 @@ def imagen(texto, destino):
         base = [nav, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--user-data-dir=" + str(Path(t) / "perfil"), "--virtual-time-budget=3000"]
         if hasattr(os, "geteuid") and os.geteuid() == 0:
             base.append("--no-sandbox")
-        r = subprocess.run(base + ["--window-size=540,1000", "--dump-dom", f.as_uri()], capture_output=True, encoding="utf-8", timeout=90)
+        r = subprocess.run(base + ["--window-size=%d,1000" % ancho, "--dump-dom", f.as_uri()], capture_output=True, encoding="utf-8", timeout=90)
         m = re.search(r'data-alto="(\d+)"', r.stdout or "")
         if not m:
             raise SystemExit("El navegador no pudo abrir la ficha: " + (r.stderr or "")[-300:])
         destino.parent.mkdir(parents=True, exist_ok=True)
-        subprocess.run(base + ["--force-device-scale-factor=2", "--window-size=540,%s" % m[1], "--screenshot=" + str(destino.resolve()), f.as_uri()], capture_output=True, timeout=90, check=True)
+        subprocess.run(base + ["--force-device-scale-factor=2", "--window-size=%d,%s" % (ancho, m[1]), "--screenshot=" + str(destino.resolve()), f.as_uri()], capture_output=True, timeout=90, check=True)
     return destino
 
 
