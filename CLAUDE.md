@@ -608,3 +608,15 @@ Quedan en trabajo/datos/datos/ y se pueden leer libremente para cualquier análi
   LIDOM 20, LVBP 14, MLB 14). `io.cargar_juegos` los descarta en beisbol y `recolectar_boxscores.schedule` ya no los baja.
 - `lmp.yml` corre diario (11:17 UTC) con lanzadores de los ultimos 4 dias: lmp_lanzadores.csv tiene la temporada en curso.
 
+## Angulos corregidos y verificados (30-dic-2026, Alejandro: "Corrige todos los angulos, no quiero errores. Nunca.")
+- Un angulo solo se activa si su hecho se puede afirmar de ESE partido: con momio real los de favorito y no favorito (M1, M5-M7, R7, R8, N17, F15, F18); con los dos
+  abridores confirmados R3-R11 y S9 (ya no se proyecta la rotacion); sin un juego pendiente de por medio los que hablan del ultimo resultado o de la racha
+  (`DEL_ULTIMO`); fuera en sede neutral los de local y visita (`DE_SEDE`, campo `neutral` de proximos.json); fuera en playoffs de beisbol los de serie corta.
+  Fechas: KBO, NPB, ABL, Liga MX y MLS se comparan en el dia de sus datos (`_fecha`), no en el de CDMX. Extra innings y sede se toman de los dos equipos y del estadio.
+- Cada angulo trae `sujeto` (de quien habla), `detalle` (el hecho en una frase, lo que se muestra), `favorece` y `repite` (el mismo hecho ya cuenta con otro codigo:
+  se registra, no se muestra ni se suma). Las sumas cuentan cada familia una vez.
+- Totales de nivel (`NIVEL_T`, `NIVEL_E`: relevo de los dos, carga de 7 dias, castigos, dias seguidos, choque de ritmos) se cuentan contra el juego tipico; antes se contaban desde 0
+  y cada juego de LMP salia con +1.2 a +2.0 carreras de mas "por el bullpen". Es contexto: el total del modelo no cambia.
+- `nucleo/revisar_angulos.py`: en cada corrida vuelve a comprobar los angulos contra las filas crudas, con cuentas propias; el que no cuadra se quita y queda en
+  `salida/revision_angulos.json`. Un angulo nuevo lleva su frase en `HECHOS` y, si se puede, su prueba ahi.
+- `PESO_CORREGIDO = False`: S4 (KBO, NPB y ABL de dia) y T1 (ATP) entran en la probabilidad con la fecha y los nombres de antes; corregirlos cambia p y lo aprueba Alejandro.

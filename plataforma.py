@@ -1625,7 +1625,7 @@ def predecir_juegos(juegos, cache, umbral=UMBRAL_EDGE, eventos=None):
         loc = utc + dt.timedelta(hours=TZ)
         rec = {"id": g["id"], "liga": g["liga"], "liga_nombre": NOMBRE.get(g["liga"], g["liga"]),
                "deporte": DEPORTE.get(g["liga"]), "tipo": g["tipo"], "fecha": loc.strftime("%Y-%m-%d"),
-               "hora": loc.strftime("%H:%M"), "estado": g.get("estado"), "nota": g.get("nota"),
+               "hora": loc.strftime("%H:%M"), "estado": g.get("estado"), "nota": g.get("nota"), "neutral": g.get("neutral"),
                "serie": g.get("serie"), "estadio": g.get("estadio"), "clima": g.get("clima"),
                "home": {k: g["home"].get(k) for k in ("nombre", "abrev", "logo", "record", "probable", "probable_rol", "ranking")},
                "away": {k: g["away"].get(k) for k in ("nombre", "abrev", "logo", "record", "probable", "probable_rol", "ranking")},

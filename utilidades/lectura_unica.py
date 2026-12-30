@@ -6,7 +6,7 @@ utilidades/lectura_unica.py - escribe LA LECTURA UNICA de cada partido (nucleo/l
     python utilidades/lectura_unica.py --ver nhl  imprime la lectura guardada, sin recalcular nada
 
 Cuando se fija: el dia del partido desde las 9:00 CDMX (o 3 h antes, si es mas temprano) y con momio. LMP espera al modelo bayesiano
-(SELECTO, o 3 h antes con linea). Lo que haya al empezar el juego queda fijo. Una lectura fija NUNCA cambia: ni pick, ni probabilidad, ni texto.
+(SELECTO, o 3 h antes con linea). Lo que haya al empezar el juego queda fijo. Una lectura fija NUNCA cambia: ni pick, ni probabilidad, ni texto (salvo quitar un angulo que no aplicaba, 30-dic-2026).
 Los mejores del dia solo crecen (tope 4, un SELECTO siempre entra). El mismo pick se copia a picks_del_dia.json y salida/resumen/, para que
 ningun archivo diga otra cosa. Cada pick fijo se anota en salida/historial_lecturas.csv y calificar_picks.py lo califica.
 """
@@ -142,6 +142,8 @@ def construir(ahora=None):
     fijadas = []
     for d in pdd.get("partidos") or []:
         k = (d["liga"], str(d["id"])); rec = recs.get(k); vieja = lect.get(k)
+        if rec is not None and vieja and vieja["estado"] == "fija" and vieja.get("angulos_v") != LU.ANGULOS_V and _inicio(rec) > ahora:
+            LU.corregir_angulos(vieja, rec, d, sello)
         if rec is None or d.get("pretemporada") or (vieja and vieja["estado"] == "fija"):
             continue
         s = None

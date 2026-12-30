@@ -74,12 +74,18 @@ def sg(z):
     return 1 / (1 + math.exp(-max(-35.0, min(35.0, z))))
 
 
-def angulos_de(p):
+def angulos_de(p, todos=None, detalle=None):
     """{codigo: x} (+ apunta al local) con las definiciones de nucleo/angulos.py, menos FUERA."""
     guardado = ANG._rober_x, ANG._senal_modelo, ANG._deriva_modelo
     ANG._rober_x, ANG._senal_modelo, ANG._deriva_modelo = (lambda *a: {}), (lambda *a: None), (lambda *a: None)
     try:
-        return {a["codigo"]: float(a["x"]) for a in ANG.calcular(p) if a["codigo"] not in FUERA}
+        A = [a for a in ANG.calcular(p, todos) if a["codigo"] not in FUERA]
+        if todos is not None:
+            from nucleo import revisar_angulos as REV
+            A = REV.revisar(p, A, todos)[0]
+        if detalle is not None:
+            detalle.update({a["codigo"]: a.get("detalle") for a in A})
+        return {a["codigo"]: float(a["x"]) for a in A}
     finally:
         ANG._rober_x, ANG._senal_modelo, ANG._deriva_modelo = guardado
 
@@ -380,12 +386,12 @@ def hoy(ver=True):
             if x is None:
                 sin_datos.append(nom); continue
         mod = p.get("modelo") or {}; q = sin_vig_ganador([1 / dl, 1 / dv] + ([1 / de] if g == "FUTBOL" else []), p["liga"].lower())
-        A = angulos_de(dict(p, cuotas={"ml_home": am(dl), "ml_away": am(dv)})); sp = _kbb_lmp(p, local, visita) if g == "LMP" else None
+        det = {}; A = angulos_de(dict(p, cuotas={"ml_home": am(dl), "ml_away": am(dv)}), P, det); sp = _kbb_lmp(p, local, visita) if g == "LMP" else None
         for lado, cu, q_, pm in (("home", dl, q[0], mod.get("p_home")), ("away", dv, q[1], mod.get("p_away"))):
             if cu < CUOTA_MIN or (g != "FUTBOL" and cu != max(dl, dv)) or dl == dv:
                 continue
             e = evaluar(m, rasgos_lado(lado, q_, pm, x, sp, A), q_, cu)
-            tx = lambda s: [dict(codigo=k, nombre=ANG.NOMBRES.get(k, k) + ("" if suyo else ", del rival"), pp=round(b, 1)) for k, b, suyo in e["angulos"] if b * s >= 0.05]
+            tx = lambda s: [dict(codigo=k, nombre=det.get(k) or ANG.NOMBRES.get(k, k), pp=round(b, 1)) for k, b, suyo in e["angulos"] if b * s >= 0.05]
             lista.append(dict(id=str(p.get("id")), liga=p["liga"], fecha=p["fecha"], hora=p.get("hora"), local=local, visita=visita,
                               partido="%s @ %s" % (p["away"]["nombre"], p["home"]["nombre"]), equipo=p[lado]["nombre"], lado=lado, cuota=round(cu, 3), casa=casa,
                               p_casa=round(q_, 4), p_modelo=None if pm is None else round(pm, 4), p_detector=round(e["p"], 4), ev=round(e["ev"], 4),

@@ -26,6 +26,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import decidir_v2 as V2
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 try:
+    from nucleo import revisar_angulos as REV
     from nucleo import angulos as ANG     # capa cualitativa: angulos activos con su medicion, sin peso en p
 except Exception as _e:                   # sin la capa la lista sigue saliendo igual
     ANG = None; print("  capa de angulos no disponible: %s" % _e)
@@ -410,12 +411,20 @@ def _candidatos_resto(rec, dec_bb):
     return out
 
 
+REVISION = {"revisados": 0, "quitados": [], "fallas": []}        # salida/revision_angulos.json (nucleo/revisar_angulos.py)
+
+
 def _angulos(p, todos):
     if ANG is None:
         return []
     try:
-        return ANG.calcular(p, todos)
+        angs, malos = REV.revisar(p, ANG.calcular(p, todos), todos)       # cada angulo se comprueba con los datos crudos
+        REVISION["revisados"] += len(angs) + len(malos); REVISION["quitados"] += malos
+        for m in malos:
+            print("::warning::angulo quitado: %(liga)s %(partido)s %(fecha)s | %(detalle)s | %(motivo)s" % m)
+        return angs
     except Exception as e:
+        REVISION["fallas"].append("%s %s: %s" % (p.get("liga"), p.get("id"), e))
         print("  angulos fallo en %s %s: %s" % (p.get("liga"), p.get("id"), e))
         return []
 
@@ -587,7 +596,7 @@ def main():
             angs_t = []; print("  angulos de totales fallo en %s %s: %s" % (p.get("liga"), p.get("id"), _e))
         fila["angulos_total"] = angs_t
         try:
-            fila["marcador_angulos"] = ANG.calcular_equipos(p) if ANG is not None else None
+            fila["marcador_angulos"] = ANG.calcular_equipos(p, D["partidos"]) if ANG is not None else None
         except Exception as _e:
             fila["marcador_angulos"] = None; print("  marcador con angulos fallo en %s %s: %s" % (p.get("liga"), p.get("id"), _e))
         fila["angulos_conteo"] = ANG.conteo(angs) if angs else None
@@ -798,6 +807,9 @@ def main():
             w.writerow(dict(c, registrado=ahora, por_que_si=" | ".join(c.get("por_que_si") or []),
                             por_que_no=" | ".join(c.get("por_que_no") or []))); nuevos += 1
     n_ang = registrar_angulos(regs_ang, ahora) if regs_ang else 0
+    with io.open(os.path.join(BASE, "salida", "revision_angulos.json"), "w", encoding="utf-8") as f:
+        json.dump(dict(REVISION, generado=ahora), f, ensure_ascii=False, indent=1)
+    print("Angulos revisados con los datos crudos: %d, quitados: %d, partidos con falla: %d" % (REVISION["revisados"], len(REVISION["quitados"]), len(REVISION["fallas"])))
     if regs_t:
         registrar_angulos(regs_t, ahora, nombre="historial_angulos_total.csv", cols=COLS_ANG_T)
     print("\nEscrito: salida/picks_del_dia.json | historial_picks_dia.csv: %d picks nuevos | historial_angulos.csv: %d filas de partidos no empezados" % (nuevos, n_ang))

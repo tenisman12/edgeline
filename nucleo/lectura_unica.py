@@ -305,7 +305,8 @@ def _angulos(rec, dec):
     for l in ("home", "away"):
         ab[rec[l].get("abrev")] = ab[_nom(rec, l)] = _nom(rec, l)
     for x in dec.get("angulos") or []:
-        por.setdefault(ab.get(x.get("favorece"), x.get("favorece")), []).append((abs(x.get("mueve_pp") or 0), x["nombre"]))
+        if not x.get("repite"):                         # el mismo hecho con otro nombre va una sola vez
+            por.setdefault(ab.get(x.get("favorece"), x.get("favorece")), []).append((abs(x.get("mueve_pp") or 0), x.get("detalle") or x["nombre"]))
     out = []
     for eq, xs in sorted(por.items(), key=lambda kv: str(kv[0])):
         if eq:
@@ -342,6 +343,47 @@ def _mercado(rec, dec):
     return r
 
 
+def _neto(rec, dec, lado):
+    """suma de angulos hacia ese lado: cada familia cuenta una vez y lo que ya esta en la probabilidad, ninguna."""
+    ab = {rec["home"].get("abrev"): "home", rec["away"].get("abrev"): "away", _nom(rec, "home"): "home", _nom(rec, "away"): "away"}
+    fam = {}
+    for a in dec.get("angulos") or []:
+        ld = ab.get(a.get("favorece"))
+        if ld and not a.get("repite") and not a.get("con_peso"):
+            c = (ld, a.get("familia") or a["codigo"]); fam[c] = max(fam.get(c, 0), abs(a.get("mueve_pp") or 0))
+    return sum(v if c[0] == lado else -v for c, v in fam.items())
+
+
+def _txt_neto(neto):
+    return "la suma de ángulos va %s (%+.1f pp)" % ("a favor" if neto > 0 else "en contra", neto)
+
+
+def corregir_angulos(L, rec, dec, sello):
+    """Una lectura fija escrita con los angulos de antes del 30-dic-2026 (algunos no aplicaban) recibe los corregidos, una sola vez y solo antes
+    del inicio. El pick, la probabilidad, el momio y el monto no se tocan."""
+    T, puesto, k = [], False, None
+    pk = {"**Por qué %s**" % x["pick"]: x for x in L["picks"]}
+    for t in L["texto"].split("\n"):
+        k = pk.get(t, k)
+        if t.startswith("- Ángulos. "):
+            if not puesto:
+                T += ["- Ángulos. " + x for x in _angulos(rec, dec)] + ["- Ángulos corregidos a las %s h; el pick y su probabilidad son los mismos." % sello[11:16]]
+                puesto = True
+            continue
+        for ini, bien, vacio in (("- A favor: ", True, "solo la probabilidad de la lectura"), ("- En contra: ", False, "nada medido")):
+            if k and t.startswith(ini) and k["lado"] in ("home", "away"):
+                xs = [x for x in t[len(ini):].rstrip(".").split("; ") if not x.startswith("la suma de ángulos va") and x != vacio]
+                n = _neto(rec, dec, k["lado"])
+                if abs(n) >= 1 and (n > 0) == bien:
+                    xs.append(_txt_neto(n))
+                t = ini + ("; ".join(xs) or vacio) + "."
+        T.append(t)
+    L.update(texto="\n".join(T), angulos_v=ANGULOS_V)
+
+
+ANGULOS_V = 2
+
+
 def _razones(rec, dec, k, marc):
     """(a favor, en contra) del pick, con datos que ya estan en la lectura."""
     si, no, m = [], [], rec.get("modelo") or {}
@@ -357,11 +399,9 @@ def _razones(rec, dec, k, marc):
         L = [((F.get(l) or {}).get("ventanas") or {}).get("L10") or {} for l in (k["lado"], o)]
         if L[0].get("n") and L[1].get("n") and L[0]["w"] != L[1]["w"]:
             pone(L[0]["w"] > L[1]["w"], "últimos 10: %d ganados contra %d del rival" % (L[0]["w"], L[1]["w"]))
-        A = dec.get("angulos") or []
-        ab = {rec["home"].get("abrev"): "home", rec["away"].get("abrev"): "away", _nom(rec, "home"): "home", _nom(rec, "away"): "away"}
-        neto = sum(abs(a.get("mueve_pp") or 0) * (1 if ab.get(a.get("favorece")) == k["lado"] else -1) for a in A if ab.get(a.get("favorece")))
+        neto = _neto(rec, dec, k["lado"])
         if abs(neto) >= 1:
-            pone(neto > 0, "la suma de ángulos va %s (%+.1f pp)" % ("a favor" if neto > 0 else "en contra", neto))
+            pone(neto > 0, _txt_neto(neto))
         ml = (rec.get("movimiento") or {}).get("ml") or {}
         if ml.get("desplaza_pts") and abs(ml["desplaza_pts"]) >= 0.5:
             pone(ml.get("hacia") == k["lado"], "la línea se movió %.1f puntos %s" % (abs(ml["desplaza_pts"]), "hacia este lado" if ml.get("hacia") == k["lado"] else "hacia el rival"))
@@ -456,4 +496,4 @@ def leer(rec, dec, selecto=None, oficiales=()):
     marc = marcador(rec, preds, selecto)
     return {"liga": rec["liga"], "id": str(rec["id"]), "fecha": rec["fecha"], "hora": (rec.get("hora") or "")[:5], "home": _nom(rec, "home"),
             "away": _nom(rec, "away"), "marcador": marc, "predicciones": preds, "picks": picks, "consideracion": considera,
-            "selecto_estado": (selecto or {}).get("estado"), "texto": texto(rec, dec, preds, picks, marc, considera, selecto)}
+            "selecto_estado": (selecto or {}).get("estado"), "angulos_v": ANGULOS_V, "texto": texto(rec, dec, preds, picks, marc, considera, selecto)}

@@ -58,7 +58,7 @@ NOMBRES = {
     "H23": "cuarto juego en 6 noches", "H24": "altitud (Colorado, Utah)", "K12": "cuarto juego en 6 noches",
     "K13": "altitud (Denver, Utah)", "K14": "ausencias (minutos de los que faltan)",
     "P1": "rebote en playoffs (perdio el anterior)", "P2": "al borde de la eliminacion", "P3": "juego 7",
-    "N14": "jueves por la noche", "N15": "costa oeste a la 1 pm en el este", "N17": "perro divisional",
+    "N14": "partido en jueves", "N15": "costa oeste a la 1 pm en el este", "N17": "perro divisional",
     "B25": "altitud (Coors Field)", "F14": "altitud en Liga MX", "F15": "favorito tras fecha FIFA",
     "F16": "Champions entre semana", "F17": "pelea por no descender",
     "T1": "minutos del partido anterior", "T2": "partido anterior a la distancia", "T3": "carga de 14 dias",
@@ -313,7 +313,7 @@ def _calendario(liga):
         post = (r.get("tipo") == "POST") or (dep == "hockey" and len(gpk) == 10 and gpk[4:6] == "03")
         T.setdefault(r.get("team"), []).append(dict(fecha=f, gp=gpk, local=str(r.get("is_home")) in ("1", "1.0", "True"), gf=gf, ga=ga,
                                                     rival=r.get("opp"), ot=ot, ip=_f(r.get("pit_inningsPitched")),
-                                                    pim=_f(r.get("pim")), post=post,
+                                                    pim=_f(r.get("pim")), post=post, estadio=r.get("estadio"),
                                                     bx={k: v for k in BOX if (v := _f(r.get(k))) is not None}))
     if dep == "futbol":                                   # Champions solo para el descanso (como en el minado)
         ruta = io.ruta("datos", "equipos", "espn_champions_equipos.csv")
@@ -325,8 +325,64 @@ def _calendario(liga):
                                                  gf=None, ga=None, rival=r.get("opp"), ot=None, ip=None, champions=True))
     for L in T.values():
         L.sort(key=lambda g: (g["fecha"], g["gp"]))
+    if dep == "beisbol":
+        _completar_beisbol(T)
     _CAL[lg] = T
     return T
+
+
+def _completar_beisbol(T):
+    """Dos datos del JUEGO que la fila de un equipo no dice sola (30-dic-2026):
+    ip: entradas del que mas lanzo. Al que pierde de visita en extra innings le faltan outs (9.2) y salia como juego normal.
+    casa: si el equipo estuvo en su propio parque. En una reposicion con el local cambiado el "visitante" juega en casa."""
+    ip, parque = {}, {}
+    for e, L in T.items():
+        for g in L:
+            if g.get("ip") is not None:
+                ip[g["gp"]] = max(ip.get(g["gp"], 0.0), g["ip"])
+            if g["local"] and g.get("estadio"):
+                c = parque.setdefault((e, _anio_temporada(g["fecha"])), {}); c[g["estadio"]] = c.get(g["estadio"], 0) + 1
+    suyo = {k: max(c, key=c.get) for k, c in parque.items()}
+    for e, L in T.items():
+        for g in L:
+            if g.get("ip") is not None:
+                g["ip"] = ip[g["gp"]]
+            a = _anio_temporada(g["fecha"]); mio, otro = suyo.get((e, a)), suyo.get((g["rival"], a))
+            g["casa"] = g["local"]
+            if g.get("estadio") and mio and otro and mio != otro:
+                if g["local"] and g["estadio"] == otro: g["casa"] = False
+                elif not g["local"] and g["estadio"] == mio: g["casa"] = True
+
+
+def _anio_temporada(f):
+    """las ligas de invierno cruzan enero: enero-marzo cuenta con el ano anterior."""
+    return f.year if f.month >= 4 else f.year - 1
+
+
+def _en_casa(g):
+    return g.get("casa", g["local"])
+
+
+# Horas que hay que sumar a la hora de CDMX para tener el dia con que la fuente fecha el juego. Corea, Japon y Australia
+# van con su dia local; las fuentes de Liga MX y MLS fechan en UTC. Sin esto el descanso y "ayer" salian corridos un dia.
+_DESFASE_H = {"kbo": 15, "npb": 15, "abl": 16, "ligamx": 6, "mls": 6}
+
+
+def _fecha(p):
+    """dia del partido en el mismo calendario que datos/<deporte>.csv."""
+    f = _d(p.get("fecha")); h = _DESFASE_H.get((p.get("liga") or "").lower())
+    if h and p.get("fecha_utc"):                      # partido crudo del colector (plataforma.py): trae la hora en UTC
+        try:
+            return (dt.datetime.fromisoformat(p["fecha_utc"].replace("Z", "")[:19]) + dt.timedelta(hours=h - 6)).date()
+        except ValueError:
+            return f
+    if not f or not h:
+        return f
+    try:
+        hh, mm = str(p.get("hora") or "").split(":")[:2]
+        return (dt.datetime(f.year, f.month, f.day, int(hh), int(mm)) + dt.timedelta(hours=h)).date()
+    except ValueError:
+        return f
 
 
 def _previos(L, fecha):
@@ -370,8 +426,8 @@ def _visitas_seguidas(P, local_hoy, incluye_actual=True):
     if incluye_actual and local_hoy:
         return 0
     j = len(P) - 1
-    while j >= 0 and not P[j]["local"]:
-        c += 1; j -= 1
+    while j >= 0 and not _en_casa(P[j]) and ((P[j + 1]["fecha"] if j + 1 < len(P) else P[j]["fecha"]) - P[j]["fecha"]).days <= 60:
+        c += 1; j -= 1                       # una gira no cruza de una temporada a otra
     return c
 
 
@@ -384,6 +440,13 @@ def _dias_seguidos(P, fecha):
 
 def _ind(v):
     return 1 if v else 0
+
+
+def _nom(t):
+    """nombre de jugador sin acentos, puntos ni dobles espacios (la prensa escribe "Ivan" y el box "Iván")."""
+    import unicodedata
+    t = unicodedata.normalize("NFKD", t or "")
+    return " ".join("".join(c for c in t if not unicodedata.combining(c)).lower().replace(".", " ").split())
 
 
 # ------------------------------------------------------------------ tanda 5 (9-oct-2026): mismas definiciones del minado
@@ -435,9 +498,14 @@ def _estado5(P, fecha, dep):
     return d
 
 
+# S4 (beisbol) y T1 (ATP) entran en la probabilidad: corregir su fecha (KBO, NPB y ABL de dia) y los nombres de torneo cambia p, y eso lo
+# aprueba Alejandro. False = p como hasta hoy; en la lectura de angulos ya van corregidos.
+PESO_CORREGIDO = False
+
+
 def x_frio_caliente(p, fecha):
     """S4 para la capa con peso de beisbol: +1 local frio contra visita caliente, -1 al reves, 0 si no; None sin calendario."""
-    hoy = fecha if isinstance(fecha, dt.date) else _d(fecha)
+    hoy = (_fecha(p) if PESO_CORREGIDO and p.get("fecha_utc") else None) or (fecha if isinstance(fecha, dt.date) else _d(fecha))
     dep = _dep5(p.get("liga"))
     if not hoy or not dep:
         return None
@@ -464,10 +532,10 @@ def _vapuleado_lmp(nombre, fecha):
             with _io.open(ruta, encoding="utf-8-sig") as fh:
                 for r in csv.DictReader(fh):
                     if str(r.get("abridor")) in ("1", "1.0", "True"):
-                        _LMP_ABR.setdefault((r.get("jugador") or "").strip().lower(), []).append((_d(r.get("game_date")), _f(r.get("er"))))
+                        _LMP_ABR.setdefault(_nom(r.get("jugador")), []).append((_d(r.get("game_date")), _f(r.get("er"))))
             for L in _LMP_ABR.values():
                 L.sort(key=lambda t: t[0] or dt.date.min)
-    L = [t for t in _LMP_ABR.get(nombre.strip().lower(), []) if t[0] and t[0] < fecha]
+    L = [t for t in _LMP_ABR.get(_nom(nombre), []) if t[0] and t[0] < fecha]
     if not L or (fecha - L[-1][0]).days > 20 or L[-1][1] is None:
         return None
     return _ind(L[-1][1] >= 5)
@@ -654,7 +722,7 @@ def _lanzadores():
                         continue
                     if o == 1:
                         pit = _f(r.get("pitches")) or _f(r.get("pit_numberOfPitches"))
-                        abr.setdefault((r.get("jugador") or "").strip().lower(), []).append((f, pit))
+                        abr.setdefault(_nom(r.get("jugador")), []).append((f, pit))
                     elif _f(r.get("outs")) is not None:
                         k = (lg, r.get("team"), f); rel[k] = rel.get(k, 0.0) + _f(r["outs"])
         for L in abr.values():
@@ -676,7 +744,7 @@ def _pitcheos_previos(nombre, fecha):
     if not nombre:
         return None
     _, abr = _lanzadores()
-    L = [t for t in abr.get(nombre.strip().lower(), []) if t[0] < fecha]
+    L = [t for t in abr.get(_nom(nombre), []) if t[0] < fecha]
     if not L or (fecha - L[-1][0]).days > 20 or L[-1][1] is None:
         return None
     return _ind(L[-1][1] >= 105)
@@ -712,7 +780,7 @@ def _rober_datos():
                          "er": _f(r.get("er")) or 0.0, "hr": _f(r.get("hr")) or 0.0, "bb": (_f(r.get("bb")) or 0.0) + (_f(r.get("hbp")) or 0.0),
                          "k": _f(r.get("k")) or 0.0, "ab": (r.get("abridor") or "") in ("1", "1.0", "True"), "team": r.get("team"),
                          "gano": gano.get((r.get("game_id"), r.get("team")))}
-                    lin.setdefault((r.get("jugador") or "").strip().lower(), []).append(v)
+                    lin.setdefault(_nom(r.get("jugador")), []).append(v)
                     t = tot.setdefault((v["liga"], v["season"]), [0.0] * 5)
                     t[0] += v["ip"]; t[1] += v["er"]; t[2] += v["hr"]; t[3] += v["bb"]; t[4] += v["k"]
         const = {k: (9 * t[1] / t[0] - (13 * t[2] + 3 * t[3] - 2 * t[4]) / t[0]) for k, t in tot.items() if t[0] > 50}
@@ -726,7 +794,7 @@ def _rober_abridor(liga, nombre, fecha):
     if not nombre:
         return None
     lin, const = _rober_datos()
-    L = [v for v in lin.get(nombre.strip().lower(), []) if v["fecha"] < fecha]
+    L = [v for v in lin.get(_nom(nombre), []) if v["fecha"] < fecha]
     if not L:
         return None
     desc = (fecha - max(v["fecha"] for v in L)).days
@@ -743,34 +811,43 @@ def _rober_abridor(liga, nombre, fecha):
     return out
 
 
-def _abridor_proyectado(liga, equipo, fecha):
-    """Sin abridor anunciado (LMP/LVBP/LIDOM casi siempre): el de la rotacion de los ultimos 15 dias con la apertura mas vieja
-    y 4+ dias de descanso. Es una proyeccion; queda marcada en el angulo ("proyectado")."""
-    lin, _ = _rober_datos()
-    ult = {}
-    for nom, L in lin.items():
-        for v in L:
-            if v["ab"] and v["liga"] == liga and v.get("team") == equipo and 0 < (fecha - v["fecha"]).days <= 15:
-                if nom not in ult or v["fecha"] > ult[nom]:
-                    ult[nom] = v["fecha"]
-    # turno normal primero (5-7 dias); si nadie, el de 4+ dias con la apertura mas reciente (evita al que salio de la rotacion)
-    turno = [(f_, n_) for n_, f_ in ult.items() if 5 <= (fecha - f_).days <= 7]
-    if turno:
-        return min(turno)[1]
-    cand = [(f_, n_) for n_, f_ in ult.items() if (fecha - f_).days >= 4]
-    return max(cand)[1] if cand else None
+_CONF = None
+
+
+def _abridor_confirmado(p, lado):
+    """El abridor que ya se sabe: el anunciado del partido; en LMP tambien el de la pizarra oficial (vigia_lmp.py) o el capturado en
+    semillas/lmp_abridores_2026.csv. Nunca uno proyectado por turno: de nov-20 a dic-29 de 2026 la proyeccion acerto 65 % en LMP,
+    49 % en LIDOM y 42 % en LVBP, y con dos abridores el angulo salia mal mas de la mitad de las veces."""
+    global _CONF
+    n = (p.get(lado) or {}).get("probable")
+    if n or (p.get("liga") or "").lower() != "lmp":
+        return n or None
+    if _CONF is None:
+        import glob
+        _CONF = {}
+        for ruta in glob.glob(os.path.join(CODIGO, "semillas", "lmp_abridores_*.csv")):
+            with _io.open(ruta, encoding="utf-8-sig", newline="") as fh:
+                for r in csv.DictReader(fh):
+                    _CONF[(r.get("fecha"), io.norm(r.get("equipo") or ""))] = r.get("abridor")
+        filas = []
+        for ruta in glob.glob(os.path.join(CODIGO, "salida", "lmp_alineaciones_*.csv")):
+            with _io.open(ruta, encoding="utf-8-sig", newline="") as fh:
+                filas += [r for r in csv.DictReader(fh) if r.get("orden") == "0" and r["visto_utc"] <= r["inicio_utc"]]
+        for r in sorted(filas, key=lambda r: int(r["version"])):
+            _CONF[(r["game_id"], "home" if r["es_local"] == "1" else "away")] = r["jugador"]
+    return (_CONF.get((_id_juego(p), lado)) or _CONF.get((p.get("fecha"), io.norm(_equipo(p, lado))))) or None
+
+
+def _id_juego(p):
+    return str(p.get("id") or "").replace("mlbapi-", "")
 
 
 def _rober_x(p, liga, fecha):
     """x de R4-R11 (+1 apunta al local, -1 a la visita), mismas condiciones que el minado."""
-    nh, na = (p.get("home") or {}).get("probable"), (p.get("away") or {}).get("probable")
-    proy_h = proy_a = False
-    if not nh:
-        nh = _abridor_proyectado(liga, _equipo(p, "home"), fecha); proy_h = bool(nh)
-    if not na:
-        na = _abridor_proyectado(liga, _equipo(p, "away"), fecha); proy_a = bool(na)
-    proy = proy_h or proy_a
-    p["_abridores_angulos"] = {"home": nh, "away": na, "proyectado": proy}
+    nh, na = _abridor_confirmado(p, "home"), _abridor_confirmado(p, "away")
+    if not nh or not na:
+        return {}
+    p["_abridores_angulos"] = {"home": nh, "away": na, "proyectado": False}
     h = _rober_abridor(liga, nh, fecha)
     a = _rober_abridor(liga, na, fecha)
     if not h or not a:
@@ -782,27 +859,31 @@ def _rober_x(p, liga, fecha):
         x["R5"] = _ind(h["era"] > a["era"] and h["fip"] < a["fip"]) - _ind(a["era"] > h["era"] and a["fip"] < h["fip"])
     x["R6"] = _ind(a["wl"] >= 3) - _ind(h["wl"] >= 3)
     x["R11"] = _ind(h["wl"] >= 3) - _ind(a["wl"] >= 3)
-    # primera apertura y descanso solo con abridor anunciado (la proyeccion los inventaria)
-    x["R9"] = _ind(not proy_h and h["gs"] == 0) - _ind(not proy_a and a["gs"] == 0)
-    x["R10"] = _ind(not proy_h and 8 <= h["desc"] <= 14) - _ind(not proy_a and 8 <= a["desc"] <= 14)
-    ph = (p.get("modelo") or {}).get("p_home")
-    if ph is not None and ok(h) and ok(a):
+    x["R9"] = _ind(h["gs"] == 0) - _ind(a["gs"] == 0)
+    x["R10"] = _ind(8 <= h["desc"] <= 14) - _ind(8 <= a["desc"] <= 14)
+    q = _p_ml(p)
+    if q is not None and ok(h) and ok(a):
+        ph = q[0]
         x["R7"] = _ind(ph <= 0.47 and h["fip"] < a["fip"]) - _ind(1 - ph <= 0.47 and a["fip"] < h["fip"])
         x["R8"] = _ind(ph >= 0.53 and h["fip"] > a["fip"]) - _ind(1 - ph >= 0.53 and a["fip"] > h["fip"])
     return x
 
 
+def _momio(m):
+    """cuota decimal de un momio americano; None si no hay o no es valido."""
+    m = _f(m)
+    return None if m is None or abs(m) < 100 else (1 + m / 100.0 if m > 0 else 1 + 100.0 / -m)
+
+
 def _p_ml(p):
-    """Probabilidad del local para las etiquetas de ML: cuota sin margen si la hay; si no, la del modelo."""
+    """Probabilidad de la casa sin margen (local, visita) y cuotas decimales. None sin momio de los dos lados: decir "favorito",
+    "underdog" o "momio parejo" exige un momio de este partido (30-dic-2026; antes se usaba la del modelo)."""
     c = p.get("cuotas") or {}
-    a2d = lambda m: (1 + m / 100.0) if m > 0 else (1 + 100.0 / -m)
-    try:
-        if c.get("ml_home") and c.get("ml_away"):
-            ih, ia = 1 / a2d(float(c["ml_home"])), 1 / a2d(float(c["ml_away"]))
-            return ih / (ih + ia)
-    except Exception:
-        pass
-    return (p.get("modelo") or {}).get("p_home")
+    dh, da, dd = _momio(c.get("ml_home")), _momio(c.get("ml_away")), _momio(c.get("ml_draw"))
+    if not dh or not da:
+        return None
+    t = 1 / dh + 1 / da + (1 / dd if dd else 0.0)
+    return 1 / dh / t, 1 / da / t, dh, da
 
 
 def _serie_en_casa(Ph, ea, fecha):
@@ -824,16 +905,16 @@ def _serie_en_casa(Ph, ea, fecha):
 
 def _rober_ml(p, Ph, Pa, ea, fecha):
     """M1-M7 (+1 apunta al local). Mismas definiciones que utilidades/minar_angulos_rober.py."""
-    ph = _p_ml(p)
+    q = _p_ml(p)
     x = {}
     def racha(P):
-        temp = [g for g in P if (fecha - g["fecha"]).days <= 120]
+        temp = [g for g in P if (fecha - g["fecha"]).days <= 20]      # como en el minado: 20 dias o menos, misma temporada
         w = l = 0
         for g in reversed(temp):
             if g["gf"] > g["ga"] and l == 0: w += 1
             elif g["gf"] < g["ga"] and w == 0: l += 1
             else: break
-        ult = temp[-1] if temp and (fecha - temp[-1]["fecha"]).days <= 20 else None
+        ult = temp[-1] if temp else None
         return w, l, (ult["gf"] - ult["ga"]) if ult else None
     wh, lh, mh = racha(Ph); wa, la, ma = racha(Pa)
     # serie: juegos seguidos del local contra este rival en casa (dias consecutivos)
@@ -843,12 +924,13 @@ def _rober_ml(p, Ph, Pa, ea, fecha):
         x["M2"] = _ind(gh == 0) - _ind(gh == 2)
         x["M3"] = _ind(gh == 2) - _ind(gh == 0)
     x["M4"] = _ind(ma is not None and ma >= 7) - _ind(mh is not None and mh >= 7)
-    if ph is not None:
-        pa_ = 1 - ph
-        x["M1"] = _ind(ph <= 0.53 and lh >= 3) - _ind(pa_ <= 0.53 and la >= 3)
+    if q is not None:
+        ph, pa_, dh, da = q
+        x["M1"] = _ind(ph < 0.5 and lh >= 3) - _ind(pa_ < 0.5 and la >= 3)          # underdog = paga mas que el rival
         x["M5"] = _ind(ph >= 0.53 and wh >= 3) - _ind(pa_ >= 0.53 and wa >= 3)
-        x["M6"] = -_ind(0.49 <= pa_ <= 0.56)
-        x["M7"] = _ind(ph >= 0.59) - _ind(pa_ >= 0.59)
+        x["M6"] = -_ind(1.80 <= da <= 2.05)
+        corto = 1 + 100.0 / 143.0
+        x["M7"] = _ind(dh <= corto + 1e-9) - _ind(da <= corto + 1e-9)
     return x
 
 
@@ -863,13 +945,13 @@ def _equipo(p, lado):
 
 def _siguiente(p, equipo, todos):
     """siguiente juego del equipo en proximos.json despues de este: (fecha, rival, local) o None."""
-    f0 = p["fecha"]; mejor = None
+    mejor = None
     for q in todos:
-        if q is p or q.get("liga") != p.get("liga") or q["fecha"] <= f0:
+        if q is p or q.get("liga") != p.get("liga") or q.get("id") == p.get("id") or _hora(q) <= _hora(p):
             continue
         for lado, otro in (("home", "away"), ("away", "home")):
             if _equipo(q, lado) == equipo:
-                c = (q["fecha"], _equipo(q, otro), lado == "home")
+                c = (_fecha(q).isoformat(), _equipo(q, otro), lado == "home")
                 if mejor is None or c[0] < mejor[0]:
                     mejor = c
     return mejor
@@ -879,6 +961,22 @@ def _siguiente(p, equipo, todos):
 ALT_NHL = {"COL", "UTA"}
 ALT_NBA = {"DEN", "UTA"}
 ALT_MX = {"Toluca", "Club America", "Cruz Azul", "UNAM Pumas", "Pachuca", "Puebla"}
+# Ventanas FIFA de selecciones mayores. Hasta 2025 caian en las mismas quincenas (2022 cambio por el Mundial de Qatar); de 2026 en
+# adelante, las fechas aprobadas (en.wikipedia.org/wiki/FIFA_International_Match_Calendar). Despues de 2030 hay que agregarlas.
+_FIFA = {2022: ((1, 27, 2, 1), (3, 21, 3, 29), (9, 19, 9, 27)), 2026: ((3, 23, 3, 31), (9, 21, 10, 6), (11, 9, 11, 17)),
+         2027: ((3, 22, 3, 30), (6, 7, 6, 15), (9, 20, 10, 5), (11, 8, 11, 16)), 2028: ((3, 20, 3, 28), (5, 29, 6, 6), (9, 18, 10, 3), (11, 13, 11, 21)),
+         2029: ((3, 19, 3, 27), (6, 4, 6, 12), (9, 24, 10, 9), (11, 12, 11, 20)), 2030: ((3, 18, 3, 26), (6, 3, 6, 11), (9, 23, 10, 8), (11, 11, 11, 19))}
+
+
+def _hubo_fifa(desde, hasta):
+    """hubo una ventana FIFA completa entre el ultimo partido (desde) y hoy: un hueco de 12 dias en Navidad no es fecha FIFA."""
+    for a in {desde.year, hasta.year}:
+        for m1, d1, m2, d2 in _FIFA.get(a, ((3, 21, 3, 29), (6, 5, 6, 12), (9, 2, 9, 10), (10, 6, 10, 14), (11, 10, 11, 18)) if a < 2026 else ()):
+            if desde <= dt.date(a, m1, d1) + dt.timedelta(days=2) and dt.date(a, m2, d2) - dt.timedelta(days=2) <= hasta:
+                return True
+    return False
+
+
 DESCENSO = {"premier", "laliga", "seriea", "bundesliga", "ligue1"}
 PAC_NFL = {"SEA", "SF", "LA", "LAC", "LV"}
 ESTE_NFL = {"ATL", "BAL", "BUF", "CAR", "CIN", "CLE", "DET", "IND", "JAX", "MIA", "NE", "NYG", "NYJ", "PHI", "PIT", "TB", "WAS"}
@@ -1030,6 +1128,9 @@ _TEN = None
 _RONDA = {"Q1": 0, "Q2": 1, "Q3": 2, "Q4": 3, "ER": 3.5, "R128": 4, "R64": 5, "R32": 6, "RR": 6.5, "R16": 7, "QF": 8, "SF": 9, "BR": 9.5, "F": 10}
 
 
+_TEN_BRUTO = {}                  # sin quitar repetidos: lo usa T1 mientras PESO_CORREGIDO sea False
+
+
 def _tenis_hist():
     global _TEN
     if _TEN is not None:
@@ -1052,12 +1153,25 @@ def _tenis_hist():
             sets = sum(1 for t in sc.split() if "-" in t and t[:1].isdigit())
             m = {"fecha": f, "tid": r.get("tourney_id"), "torneo": (r.get("tourney_name") or "").lower(), "sup": r.get("surface"),
                  "nivel": r.get("tourney_level"), "min": _f(r.get("minutes")), "orden": (td, _RONDA.get(r.get("round"), 5)),
-                 "distancia": sets >= bo and "RET" not in sc and "W/O" not in sc}
+                 "distancia": sets >= bo and "RET" not in sc and "W/O" not in sc,
+                 "clave": (r.get("winner_name"), r.get("loser_name"), sc.strip()), "torneos": {(r.get("tourney_name") or "").lower()} - {""}}
             for n in (r.get("winner_name"), r.get("loser_name")):
                 if n:
-                    _TEN.setdefault(n, []).append(m)
-    for v in _TEN.values():
+                    _TEN.setdefault(n, []).append(dict(m))
+    for n, v in _TEN.items():
         v.sort(key=lambda m: m["orden"])
+        # el mismo partido viene de ESPN y de TML con otro nombre de torneo: cuenta una vez (se queda el que trae minutos)
+        _TEN_BRUTO[n] = [dict(m) for m in v]
+        ult, out = {}, []
+        for m in v:
+            i = ult.get(m["clave"]) if m["clave"][2] else None
+            if i is not None and (m["fecha"] - out[i]["fecha"]).days <= 14:
+                if out[i]["min"] is None and m["min"] is not None:
+                    out[i] = dict(out[i], min=m["min"])
+                out[i]["torneos"] = out[i]["torneos"] | m["torneos"]
+                continue
+            ult[m["clave"]] = len(out); out.append(m)
+        _TEN[n] = out
     return _TEN
 
 
@@ -1082,8 +1196,9 @@ def capas_aprobadas():
 def _min_previo(nombre, torneo, hoy):
     """minutos del ultimo partido del jugador en este torneo (mismo criterio que la tanda 3); None si no jugo o sin dato."""
     torneo = (torneo or "").lower()
-    L = [m for m in _tenis_hist().get(nombre, []) if m["fecha"] <= hoy and (hoy - m["fecha"]).days <= 14
-         and m["torneo"] and m["torneo"] in torneo]
+    H = _tenis_hist()
+    L = [m for m in (H if PESO_CORREGIDO else _TEN_BRUTO).get(nombre, []) if m["fecha"] <= hoy and (hoy - m["fecha"]).days <= 14
+         and (any(t in torneo for t in m["torneos"]) if PESO_CORREGIDO else m["torneo"] and m["torneo"] in torneo)]
     return L[-1]["min"] if L else None
 
 
@@ -1132,7 +1247,7 @@ def _tenis(p, liga):
         L = [m for m in H.get(n, []) if m["fecha"] <= hoy]
         if not L:
             return None
-        mismo = [m for m in L if (hoy - m["fecha"]).days <= 14 and m["torneo"] and m["torneo"] in torneo]
+        mismo = [m for m in L if (hoy - m["fecha"]).days <= 14 and any(t in torneo for t in m["torneos"])]
         ini = mismo[0]["fecha"] if mismo else hoy
         prev_t = mismo[-1] if mismo else None
         carga = len(mismo) + sum(1 for m in L if m not in mismo and 0 < (ini - m["fecha"]).days <= 14)
@@ -1160,7 +1275,141 @@ def _tenis(p, liga):
             lado = "home" if v > 0 else "away"
             out.append({"codigo": c, "nombre": NOMBRES.get(c, c), "lado": lado, "equipo": p[lado]["nombre"], "otro": p["away" if lado == "home" else "home"]["nombre"], "x": round(v, 3),
                         "medicion": medicion(liga, c), "con_peso": (liga, c) in CON_PESO})
+            out[-1].update(describir(p, out[-1]))
     return out
+
+
+# Angulos que hablan del ultimo resultado o de la racha: si el equipo tiene un juego pendiente antes de este (o ya jugado sin
+# marcador en los datos), no se sabe como llega y no se activan.
+DEL_ULTIMO = {"H16", "H17", "H18", "H21", "H22", "K10", "K11", "N12", "N13", "B12", "B15", "B21", "F13", "Q1", "Q2", "Q4", "Q6a", "Q6b", "P1", "P2",
+              "P3", "S1", "S2", "S3", "S4", "S7", "S11", "S12", "S13", "S15", "M1", "M2", "M3", "M4", "M5", "R2", "R3"}
+# Angulos de sede: en cancha neutral nadie es local ni visitante.
+DE_SEDE = {"H1", "H2", "H13", "H14", "H15", "H24", "K8a", "K8b", "K13", "N8", "N14", "N15", "Q5", "Q8", "B10", "B11", "B13", "B14", "B25", "F14", "M6",
+           "P3"}
+# Con un juego de los ultimos dias que se predijo y sigue sin marcador (jugado o pospuesto, no se sabe), tampoco se afirma el descanso.
+DEL_CALENDARIO = {"H1", "H2", "H4", "H6", "H7", "H8", "H13", "H14", "H15", "H23", "K1", "K2", "K3", "K4", "K8a", "K8b", "K12", "N4", "N5", "N8", "B2",
+                  "B5", "B10", "B11", "B13", "B14", "F1", "F15", "Q5"}
+SERIE = {"B10", "B11", "B12", "M2", "M3"}           # serie corta de temporada regular: en playoffs la serie cambia de sede y sigue
+
+
+def _neutral(p):
+    """sede neutral segun ESPN (proximos.json 'neutral'); en proximos.json viejos, los tazones de NCAAF."""
+    if p.get("neutral") is not None:
+        return bool(p["neutral"])
+    return (p.get("liga") or "").lower() == "ncaafb" and "bowl" in (p.get("nota") or "").lower()
+
+
+def _hora(q):
+    return (str(q.get("fecha") or "")[:10], str(q.get("hora") or "00:00")[:5])
+
+
+def _pendientes(p, equipo, T, todos):
+    """juegos de ese equipo antes de este que aun no tienen marcador en los datos: los programados en proximos.json y los que ya se
+    jugaron en los ultimos 3 dias (historial_predicciones.csv) sin resultado. Formato de juego del calendario, sin marcador."""
+    if not todos:
+        return []
+    out, duda = {}, set()
+    hoy = _fecha(p)
+    for q in todos:
+        if q is p or q.get("liga") != p.get("liga") or q.get("id") == p.get("id") or _hora(q) >= _hora(p):
+            continue
+        for lado, otro in (("home", "away"), ("away", "home")):
+            if _equipo(q, lado) == equipo:
+                out[(_fecha(q), _equipo(q, otro))] = lado == "home"
+    liga = (p.get("liga") or "").lower()
+    H = _hist_modelo(); L = T.get(equipo) or []
+    for k in range(1, 4):
+        f = hoy - dt.timedelta(days=k); corr = 1 if liga in _DESFASE_H else 0
+        for d in range(corr + 1):
+            for rival, _, _ in H.get((liga, (f - dt.timedelta(days=d)).isoformat(), equipo), {}).values():
+                if not any(g["rival"] == rival and abs((g["fecha"] - f).days) <= corr for g in L) and not any(kk[1] == rival for kk in out):
+                    out[(f, rival)] = _hist_local(liga, f - dt.timedelta(days=d), equipo); duda.add((f, rival))
+    ya = {(g["fecha"], g["rival"]) for g in L if g["fecha"] >= hoy - dt.timedelta(days=4)}
+    return [dict(fecha=f, gp="pend", local=loc, casa=loc, gf=None, ga=None, rival=riv, ot=None, ip=None, pim=None, post=False, bx={}, pend=True, duda=(f, riv) in duda)
+            for (f, riv), loc in out.items() if f <= hoy and (f, riv) not in ya]
+
+
+def _hist_local(liga, f, equipo):
+    return bool((_hist_modelo().get(("local", liga)) or {}).get((f.isoformat(), equipo)))
+
+
+def _hoy_mismo_dia(p, L, fecha, todos):
+    """doble cartelera de beisbol: el primer juego, ya con marcador, tambien es un juego anterior a este."""
+    if not todos or io.deporte_de((p.get("liga") or "").lower()) != "beisbol":
+        return []
+    return [g for g in L if g["fecha"] == fecha and g["gp"] != _id_juego(p) and g["gf"] is not None]
+
+
+# De quien habla cada angulo (30-dic-2026). x > 0 apunta al local, pero el hecho puede ser del rival ("segunda noche" apunta al que
+# descanso y habla del cansado). {S} = equipo del que habla, {R} = el otro.
+HABLA_RIVAL = {"H1", "H6", "H7", "H13", "H15", "H17", "H18", "H23", "K1", "K2", "K8a", "K11", "K12", "K14", "N4", "N8", "N13", "N15", "B5", "B13", "B15",
+               "F16", "T1", "T2", "T3", "T4", "T5", "R4", "R6", "M4"}
+HECHOS = {
+    "H1": "{S} juega en noches seguidas y {R} descansó", "H2": "{S} juega en noches seguidas en casa y {R} descansó",
+    "H4": "{S} descansó un día más que {R}", "H6": "tercer juego de {S} en 4 noches", "H7": "{S} trae más juegos que {R} en los últimos 7 días",
+    "H8": "{S} regresa de una pausa de 7 días o más", "H13": "{S} lleva 2 o más juegos seguidos de visita", "H14": "{S} vuelve a casa tras una gira de 3 o más",
+    "H15": "último juego de la gira de {S}", "H16": "{S} perdió contra {R} en el juego anterior de los dos", "H17": "{S} viene de tiempo extra o shootout",
+    "H18": "{S} trae más castigos que {R} en su último partido", "H21": "{S} perdió su último juego por 4 o más",
+    "H22": "{S} perdió su último juego en tiempo extra o shootout", "H23": "cuarto juego de {S} en 6 noches", "H24": "{S} juega en su altitud",
+    "K1": "{S} juega en noches seguidas y {R} descansó", "K2": "tercer juego de {S} en 4 noches", "K3": "{S} descansó más que {R}",
+    "K4": "{S} trae 4 días o más de descanso", "K8a": "{S} lleva 2 o más juegos seguidos de visita", "K8b": "{S} vuelve a casa tras una gira de 3 o más",
+    "K10": "{S} perdió su último juego por 20 o más", "K11": "{S} viene de tiempo extra", "K12": "cuarto juego de {S} en 6 noches",
+    "K13": "{S} juega en su altitud", "K14": "{S} trae más minutos fuera por lesión que {R}",
+    "N4": "{S} jugó el lunes", "N5": "{S} viene de semana libre y {R} de semana corta", "N8": "segundo juego seguido de visita de {S}",
+    "N12": "{S} perdió su último juego por 20 o más", "N13": "{S} ganó su último juego en tiempo extra", "N14": "{S} es local en jueves",
+    "N15": "{S} es de la costa oeste y juega a la 1 pm en el este", "N17": "{S} es el no favorito en partido divisional", "Q8": "{S} es local en partido divisional",
+    "Q9": "{S} estrena entrenador", "B2": "{S} viene de día libre", "B5": "{S} lleva más días seguidos jugando que {R}",
+    "B10": "{S} es local en el primer juego de la serie", "B11": "{S} es local en el último juego de la serie", "B12": "{S} perdió los juegos anteriores de la serie",
+    "B13": "{S} lleva 2 o más juegos seguidos de visita", "B14": "{S} vuelve a casa tras una gira de 6 o más", "B15": "{S} viene de extra innings",
+    "B21": "{S} perdió su último juego por 7 o más", "B25": "{S} juega en Coors Field", "F1": "{S} descansó más que {R}",
+    "F13": "{S} perdió su último partido por 3 o más", "F14": "{S} juega en su altitud", "F15": "{S} es favorito tras la fecha FIFA",
+    "F16": "{S} jugó Champions en los últimos 4 días", "F17": "{S} pelea por no descender y {R} ya no juega por nada", "F18": "{S} es el no favorito del derbi",
+    "Q1": "{S} perdió el último cruce contra {R}", "Q2": "{S} viene de ganarle a un fuerte y hoy enfrenta a un débil",
+    "Q3": "{S} enfrenta hoy a un débil y después a un fuerte", "Q4": "{S} enfrenta a un débil entre dos fuertes", "Q5": "primer juego en casa de {S} en la temporada",
+    "Q6a": "{S} trae 5 o más derrotas seguidas", "Q6b": "{S} trae 5 o más victorias seguidas", "Q7": "{S} es débil al final de la temporada y {R} sigue en contienda",
+    "P1": "{S} perdió el juego anterior de la serie", "P2": "{S} está al borde de la eliminación", "P3": "{S} es local en el juego 7",
+    "S1": "{S} ganó su último juego por mucho", "S2": "a {S} le acaban de cortar una racha de victorias", "S3": "{S} acaba de cortar una racha de derrotas",
+    "S4": "{S} viene frío y {R} caliente", "S7": "{S} trae sequía de anotación", "S9": "al abridor de {S} lo castigaron en su salida anterior",
+    "S11": "{S} perdió su último juego y {R} no", "S12": "{S} llega con mejor racha que {R}", "S13": "{S} perdió cerrado su último juego",
+    "S15": "el modelo eligió a {S}, perdió y hoy lo vuelve a elegir", "S16": "{S} ha rendido más de lo que esperaba el modelo que {R} en sus últimos 10",
+    "L1": "{S} trae más victorias de las que dice su diferencial que {R}", "L2": "{S} ha ganado más juegos cerrados que {R}",
+    "L3": "{S} domina más que {R} en tiros o yardas", "L4": "{S} viene con mejor conversión que {R}", "R1": "{S} trae mejor balance de ponches que {R}",
+    "R2": "{S} trae el bullpen más cargado que {R}", "R3": "el abridor de {S} hizo 105 o más pitcheos en su salida anterior",
+    "R4": "el abridor de {S} ha tenido suerte (FIP 1.5 o más arriba de su ERA)", "R5": "el abridor de {S} trae peor ERA y mejor FIP que el de {R}",
+    "R6": "{S} manda a un abridor caliente", "R7": "{S} es el no favorito y trae mejor abridor por FIP", "R8": "{S} es favorito y trae peor abridor por FIP",
+    "R9": "primera apertura de la temporada del abridor de {S}", "R10": "el abridor de {S} trae de 8 a 14 días de descanso",
+    "R11": "{S} manda a un abridor caliente", "M1": "{S} es el no favorito y trae 3 o más derrotas seguidas", "M2": "{S} va 0-2 en la serie y hoy es el juego 3",
+    "M3": "{S} va 2-0 en la serie y hoy es el juego 3", "M4": "{S} ganó su último juego por 7 o más", "M5": "{S} es favorito y trae 3 o más victorias seguidas",
+    "M6": "{S} es visitante con momio de 1.80 a 2.05", "M7": "{S} es favorito de -143 o más corto",
+    "T1": "{S} jugó más minutos que {R} en su partido anterior", "T2": "{S} viene de un partido a la distancia", "T3": "{S} trae más partidos que {R} en 14 días",
+    "T4": "{S} cambia de superficie", "T5": "{S} juega su primer torneo tras un Grand Slam", "T6": "{S} es jugador local"}
+
+
+def describir(p, a, hecho=None):
+    """{'sujeto': equipo del que habla el angulo, 'detalle': el hecho en una frase}. El lado que favorece lo da favorece()."""
+    otro = "away" if a["lado"] == "home" else "home"
+    ls, lr = (otro, a["lado"]) if a["codigo"] in HABLA_RIVAL else (a["lado"], otro)
+    S, R = p[ls]["nombre"], p[lr]["nombre"]
+    t = HECHOS.get(a["codigo"])
+    d = None if t is None else t.format(S=S, R=R)
+    if hecho and a["codigo"] in ("H13", "K8a", "B13"):
+        d = "%s juega su partido %d seguido de visita" % (S, _visitas_seguidas(hecho["CH" if ls == "home" else "CA"], False))
+    if hecho and a["codigo"] == "S12":
+        e = [_estado11(hecho["H" if l == "home" else "A"], hecho["fecha"], _dep5((p.get("liga") or "").lower())) for l in (ls, lr)]
+        f = lambda k: "sin racha (empató)" if k == 0 else "%d%s %s" % (abs(k), " o más" if abs(k) == 5 else "", ("victoria" if k > 0 else "derrota") + ("s" if abs(k) != 1 else ""))
+        d += ": %s contra %s" % (f(e[0]["racha"]), f(e[1]["racha"]))
+    return {"sujeto": S, "lado_sujeto": ls, "detalle": d}
+
+
+def marcar_repetidos(angs, ultimo_entre_ellos):
+    """el mismo hecho con dos nombres cuenta una vez: 'repite' = codigo con el que ya cuenta. Se sigue midiendo aparte."""
+    por = {a["codigo"]: a for a in angs}
+    pares = [("B12", "M2"), ("M3", "M2"), ("R6", "R11"), ("R8", "R7"), ("S1", "M4")]
+    if ultimo_entre_ellos:                              # el ultimo juego de los dos fue entre ellos: perderlo es un solo hecho
+        pares += [("S11", "P1"), ("H16", "P1"), ("Q1", "P1"), ("S11", "Q1"), ("H16", "Q1")]
+    for c, base in pares:
+        if c in por and base in por and not por[base].get("repite") and (c != "S1" or por[c]["lado_sujeto"] == por[base]["lado_sujeto"]):
+            por[c].setdefault("repite", base)
 
 
 def calcular(p, todos=None):
@@ -1172,31 +1421,35 @@ def calcular(p, todos=None):
         return []
     if "T" in G:
         return _tenis(p, liga)
-    fecha = _d(p.get("fecha"))
+    fecha = _fecha(p)
     T = _calendario(liga)
     eh, ea = _equipo(p, "home"), _equipo(p, "away")
     if not fecha or eh not in T or ea not in T:
         return []
-    Ph, Pa = _previos(T[eh], fecha), _previos(T[ea], fecha)
+    Ph, Pa = _previos(T[eh], fecha) + _hoy_mismo_dia(p, T[eh], fecha, todos), _previos(T[ea], fecha) + _hoy_mismo_dia(p, T[ea], fecha, todos)
     if not Ph or not Pa:
         return []
-    ph, pa = Ph[-1], Pa[-1]
-    rh, ra = (fecha - ph["fecha"]).days, (fecha - pa["fecha"]).days
+    ph, pa = Ph[-1], Pa[-1]                                 # ultimo juego con marcador (resultados y rachas)
+    zh, za = _pendientes(p, eh, T, todos), _pendientes(p, ea, T, todos)
+    orden = lambda L: sorted(L, key=lambda g: g["fecha"])
+    Ch, Ca = orden(Ph + zh), orden(Pa + za)                 # calendario completo, con lo pendiente (descanso, giras, serie)
+    ch_, ca_ = Ch[-1], Ca[-1]
+    rh, ra = (fecha - ch_["fecha"]).days, (fecha - ca_["fecha"]).days
     dep = io.deporte_de(liga)
     x = {}
-    if "H" in G:
+    if "H" in G and rh <= 60 and ra <= 60:                 # el primer juego de la temporada no trae descanso ni gira
         bh, ba = rh == 1, ra == 1
         x["H1"] = _ind(ba and not bh)
         x["H2"] = _ind(bh and not ba)
         dd = rh - ra
         x["H4"] = (1 if dd == 1 else -1) if abs(dd) == 1 else 0
-        x["H6"] = _ind(_en_ventana(Pa, fecha, 3) >= 2) - _ind(_en_ventana(Ph, fecha, 3) >= 2)
-        c7 = _en_ventana(Pa, fecha, 7) - _en_ventana(Ph, fecha, 7)
+        x["H6"] = _ind(_en_ventana(Ca, fecha, 3) >= 2) - _ind(_en_ventana(Ch, fecha, 3) >= 2)
+        c7 = _en_ventana(Ca, fecha, 7) - _en_ventana(Ch, fecha, 7)
         x["H7"] = c7
         x["H8"] = _ind(rh >= 7) - _ind(ra >= 7)
-        vs = _visitas_seguidas(Pa, False)
+        vs = _visitas_seguidas(Ca, False)
         x["H13"] = min(max(vs - 1, 0), 5)
-        x["H14"] = _ind(_visitas_seguidas(Ph, True, incluye_actual=False) >= 3)
+        x["H14"] = _ind(_visitas_seguidas(Ch, True, incluye_actual=False) >= 3)
         sa = _siguiente(p, ea, todos or [])
         x["H15"] = _ind(sa is not None and sa[2] and vs >= 3)
         x16 = 0
@@ -1209,32 +1462,34 @@ def calcular(p, todos=None):
         x["H21"] = _ind(ph["ga"] - ph["gf"] >= 4) - _ind(pa["ga"] - pa["gf"] >= 4)
     if "K" in G and rh <= 30 and ra <= 30:
         x["K1"] = _ind(ra == 1) - _ind(rh == 1)
-        x["K2"] = _ind(_en_ventana(Pa, fecha, 3) >= 2) - _ind(_en_ventana(Ph, fecha, 3) >= 2)
+        x["K2"] = _ind(_en_ventana(Ca, fecha, 3) >= 2) - _ind(_en_ventana(Ch, fecha, 3) >= 2)
         x["K3"] = max(-2, min(2, rh - ra))
         x["K4"] = _ind(rh >= 4) - _ind(ra >= 4)
-        x["K8a"] = min(max(_visitas_seguidas(Pa, False) - 1, 0), 5)
-        x["K8b"] = _ind(_visitas_seguidas(Ph, True, incluye_actual=False) >= 3)
+        x["K8a"] = min(max(_visitas_seguidas(Ca, False) - 1, 0), 5)
+        x["K8b"] = _ind(_visitas_seguidas(Ch, True, incluye_actual=False) >= 3)
         x["K10"] = _ind(ph["ga"] - ph["gf"] >= 20) - _ind(pa["ga"] - pa["gf"] >= 20)
         if liga == "nba":
             x["K11"] = _ind(pa["ot"]) - _ind(ph["ot"])
     if "N" in G and rh <= 40 and ra <= 40:
         if liga == "nfl":
-            x["N4"] = _ind(pa["fecha"].weekday() == 0) - _ind(ph["fecha"].weekday() == 0)
+            x["N4"] = _ind(ca_["fecha"].weekday() == 0) - _ind(ch_["fecha"].weekday() == 0)
         x["N5"] = 1 if (rh >= 13 and ra <= 5) else (-1 if (ra >= 13 and rh <= 5) else 0)
-        x["N8"] = _ind(not pa["local"])
+        x["N8"] = _ind(not ca_["local"])
         x["N12"] = _ind(ph["ga"] - ph["gf"] >= 20) - _ind(pa["ga"] - pa["gf"] >= 20)
     if "B" in G and rh <= 20 and ra <= 20:
         x["B2"] = _ind(rh >= 2) - _ind(ra >= 2)
-        x["B5"] = (min(_dias_seguidos(Pa, fecha), 20) - min(_dias_seguidos(Ph, fecha), 20)) / 10.0
+        x["B5"] = (min(_dias_seguidos(Ca, fecha), 20) - min(_dias_seguidos(Ch, fecha), 20)) / 10.0
         # serie desde el calendario del local
-        previos = _serie_en_casa(Ph, ea, fecha); num = len(previos) + 1
+        previos = _serie_en_casa(Ch, ea, fecha); num = len(previos) + 1
         sh = _siguiente(p, eh, todos or [])
         ultimo = not (sh is not None and sh[1] == ea and sh[2] and (_d(sh[0]) - fecha).days <= 1)
+        if sh is None and not any(q.get("liga") == p.get("liga") and _hora(q) > _hora(p) and q["fecha"] > p["fecha"] for q in todos or []):
+            ultimo = False                       # el calendario bajado termina hoy: no se sabe si la serie sigue
         x["B10"] = _ind(num == 1)
         x["B11"] = _ind(ultimo and num >= 2) if todos is not None else 0
-        x["B12"] = (_ind(all(g["gf"] < g["ga"] for g in previos)) - _ind(all(g["gf"] > g["ga"] for g in previos))) if len(previos) >= 2 else 0
-        x["B13"] = min(max(_visitas_seguidas(Pa, False) - 1, 0), 12) / 10.0
-        x["B14"] = _ind(_visitas_seguidas(Ph, True, incluye_actual=False) >= 6)
+        x["B12"] = (_ind(all(g["gf"] < g["ga"] for g in previos)) - _ind(all(g["gf"] > g["ga"] for g in previos))) if len(previos) >= 2 and not any(g.get("pend") for g in previos) else 0
+        x["B13"] = min(max(_visitas_seguidas(Ca, False) - 1, 0), 12) / 10.0
+        x["B14"] = _ind(_visitas_seguidas(Ch, True, incluye_actual=False) >= 6)
         ext = lambda g: bool(g["ip"] is not None and g["ip"] >= 9.95)
         x["B15"] = _ind(ext(pa)) - _ind(ext(ph))
         x["B21"] = _ind(ph["ga"] - ph["gf"] >= 7) - _ind(pa["ga"] - pa["gf"] >= 7)
@@ -1244,7 +1499,7 @@ def calcular(p, todos=None):
         x["F13"] = _ind(perdio3(ph)) - _ind(perdio3(pa))
     if "Q" in G:
         info = {}
-        for lado, e, opp, P, loc in (("H", eh, ea, Ph, True), ("A", ea, eh, Pa, False)):
+        for lado, e, opp, P, C, loc in (("H", eh, ea, Ph, Ch, True), ("A", ea, eh, Pa, Ca, False)):
             Pl = [g for g in P if g["gf"] is not None]          # solo liga (sin Champions)
             S = _temporada(Pl, fecha)
             opp_w = _wpct(T[opp], fecha)
@@ -1272,7 +1527,7 @@ def calcular(p, todos=None):
                 Q2=bool(prev and prev["gf"] > prev["ga"] and pw is not None and pw >= FUERTE and hoy_debil),
                 Q3=bool(hoy_debil and nw is not None and nw >= FUERTE),
                 Q4=bool(hoy_debil and pw is not None and pw >= FUERTE and nw is not None and nw >= FUERTE),
-                Q5=bool(loc and S is not None and not any(g["local"] for g in S)),
+                Q5=bool(loc and not any(_en_casa(g) for g in _temporada([g for g in C if g.get("gf") is not None or g.get("pend")], fecha))),
                 Q6a=rl >= 5, Q6b=rw >= 5,
                 Q7=bool(tot >= 20 and k > 0.85 * tot and my_w is not None and my_w <= DEBIL and opp_w is not None and opp_w >= 0.55))
         for c in ("Q1", "Q2", "Q3", "Q4", "Q5", "Q6a", "Q6b", "Q7"):
@@ -1282,10 +1537,10 @@ def calcular(p, todos=None):
     if "H" in G:
         if ph.get("pim") is not None and pa.get("pim") is not None:
             x["H18"] = (pa["pim"] - ph["pim"]) / 10.0
-        x["H23"] = _ind(_en_ventana(Pa, fecha, 5) >= 3) - _ind(_en_ventana(Ph, fecha, 5) >= 3)
+        x["H23"] = _ind(_en_ventana(Ca, fecha, 5) >= 3) - _ind(_en_ventana(Ch, fecha, 5) >= 3)
         x["H24"] = 1 if (eh in ALT_NHL and ea not in ALT_NHL) else 0
     if "K" in G and liga == "nba":
-        x["K12"] = _ind(_en_ventana(Pa, fecha, 5) >= 3) - _ind(_en_ventana(Ph, fecha, 5) >= 3)
+        x["K12"] = _ind(_en_ventana(Ca, fecha, 5) >= 3) - _ind(_en_ventana(Ch, fecha, 5) >= 3)
         x["K13"] = 1 if (eh in ALT_NBA and ea not in ALT_NBA) else 0
         k14 = _ausencias_nba(p, fecha)
         if k14 is not None:
@@ -1300,8 +1555,8 @@ def calcular(p, todos=None):
         x["N15"] = 1 if (ak in PAC_NFL and hk in ESTE_NFL and et is not None and et < "14:00") else 0
         div = frozenset((hk, ak)) in L["div"]
         x["Q8"] = 1 if div else 0
-        ph_p = (p.get("modelo") or {}).get("p_home")
-        x["N17"] = ((1 if ph_p < 0.5 else -1) if (div and ph_p is not None and ph_p != 0.5) else 0)
+        q17 = _p_ml(p)
+        x["N17"] = ((1 if q17[0] < q17[1] else -1) if (div and q17 and q17[0] != q17[1]) else 0)
         x["N13"] = _ind(L["ot_gano"].get((ak, pa["fecha"].isoformat()))) - _ind(L["ot_gano"].get((hk, ph["fecha"].isoformat())))
         x["Q9"] = _ind(_coach_nuevo(L, hk, fecha)) - _ind(_coach_nuevo(L, ak, fecha))
         if abs(x["Q9"]) != 1:
@@ -1316,9 +1571,9 @@ def calcular(p, todos=None):
         lh = next((g for g in reversed(Ph) if g["gf"] is not None), None); la = next((g for g in reversed(Pa) if g["gf"] is not None), None)
         if lh and la:
             dh, da = (fecha - lh["fecha"]).days, (fecha - la["fecha"]).days
-            m_ = p.get("modelo") or {}
-            if 12 <= dh <= 30 and 12 <= da <= 30 and m_.get("p_home") is not None and m_.get("p_away") is not None:
-                x["F15"] = 1 if m_["p_home"] >= m_["p_away"] else -1
+            q15 = _p_ml(p)
+            if 12 <= dh <= 30 and 12 <= da <= 30 and _hubo_fifa(lh["fecha"], fecha) and _hubo_fifa(la["fecha"], fecha) and q15 and q15[0] != q15[1]:
+                x["F15"] = 1 if q15[0] > q15[1] else -1
         ch = lambda P: any(str(g["gp"]).startswith("ch") and 0 < (fecha - g["fecha"]).days <= 4 for g in P[-3:])
         x["F16"] = _ind(ch(Pa)) - _ind(ch(Ph))
         if liga in DESCENSO:
@@ -1334,7 +1589,7 @@ def calcular(p, todos=None):
         if h5["S7"] is not None and a5["S7"] is not None:
             x["S7"] = _ind(h5["S7"]) - _ind(a5["S7"])
         if liga == "lmp":
-            vh, va = _vapuleado_lmp(p["home"].get("probable"), fecha), _vapuleado_lmp(p["away"].get("probable"), fecha)
+            vh, va = _vapuleado_lmp(_abridor_confirmado(p, "home"), fecha), _vapuleado_lmp(_abridor_confirmado(p, "away"), fecha)
             if vh is not None and va is not None:
                 x["S9"] = vh - va
     # ---------------- tanda 11 (13-oct-2026): secuencia y senal del modelo (mismas definiciones que minar_angulos_tanda11.py)
@@ -1346,11 +1601,12 @@ def calcular(p, todos=None):
             x["S13"] = sh11["cerrado"] - sa11["cerrado"]
             m_ = p.get("modelo") or {}
             if m_.get("p_home") is not None and m_.get("p_away") is not None:
-                hh, ha = _senal_modelo(liga, p["home"]["nombre"], ph["fecha"]), _senal_modelo(liga, p["away"]["nombre"], pa["fecha"])
+                hh, ha = _senal_modelo(liga, eh, ph), _senal_modelo(liga, ea, pa)
                 if hh is not None and ha is not None:
                     hoy_h = m_["p_home"] > m_["p_away"]
                     x["S15"] = _ind(hoy_h and hh == 1 and ph["gf"] < ph["ga"]) - _ind((not hoy_h) and ha == 1 and pa["gf"] < pa["ga"])
-                rh16, ra16 = _deriva_modelo(liga, p["home"]["nombre"], T[eh], fecha), _deriva_modelo(liga, p["away"]["nombre"], T[ea], fecha)
+                # futbol fuera: con empate, "gano menos la p de ganar" se midio mal (al visitante se le sumaba el empate)
+                rh16, ra16 = (None, None) if liga in _FUT else (_deriva_modelo(liga, eh, T[eh], fecha), _deriva_modelo(liga, ea, T[ea], fecha))
                 if rh16 is not None and ra16 is not None:
                     x["S16"] = round(rh16 - ra16, 4)
     # ---------------- tandas 7 y 8 (10-oct-2026): suerte contra rendimiento, ponches, bullpen
@@ -1363,7 +1619,7 @@ def calcular(p, todos=None):
             bh, ba = _bullpen(liga, eh, fecha), _bullpen(liga, ea, fecha)
             if bh is not None and ba is not None:
                 x["R2"] = round(bh - ba, 3)
-            qh, qa = _pitcheos_previos(p["home"].get("probable"), fecha), _pitcheos_previos(p["away"].get("probable"), fecha)
+            qh, qa = _pitcheos_previos(_abridor_confirmado(p, "home"), fecha), _pitcheos_previos(_abridor_confirmado(p, "away"), fecha)
             if qh is not None and qa is not None:
                 x["R3"] = qh - qa
     if liga in _BEIS:
@@ -1377,14 +1633,25 @@ def calcular(p, todos=None):
         except Exception:
             pass
     if "F" in G:
-        dz = _derbi(p, eh, ea)
-        m_ = p.get("modelo") or {}
-        if dz and m_.get("p_home") is not None and m_.get("p_away") is not None:
-            x["F18"] = 1 if m_["p_home"] < m_["p_away"] else -1
+        q18 = _p_ml(p)
+        if _derbi(p, eh, ea) and q18 and q18[0] != q18[1]:
+            x["F18"] = 1 if q18[0] < q18[1] else -1
+    # ---------------- lo que no se puede afirmar de este partido no se activa (30-dic-2026)
+    quita = set()
+    if zh or za:
+        quita |= DEL_ULTIMO
+        if not any(g["rival"] in (eh, ea) for g in zh + za):
+            quita.discard("Q1")                              # el ultimo cruce entre ellos si se conoce
+    if any(g.get("duda") for g in zh + za):
+        quita |= DEL_CALENDARIO
+    if _neutral(p):
+        quita |= DE_SEDE
+    if dep == "beisbol" and (p.get("nota") or "Regular Season") != "Regular Season":
+        quita |= SERIE
     # x con el MISMO signo que en el minado: + apunta al local, - a la visita. El efecto medido es para ese lado.
     out = []
     for c, v in x.items():
-        if not v:
+        if not v or c in quita:
             continue
         lado = "home" if v > 0 else "away"
         out.append({"codigo": c, "nombre": NOMBRES.get(c, c), "lado": lado, "equipo": p[lado].get("abrev") or p[lado]["nombre"],
@@ -1392,6 +1659,10 @@ def calcular(p, todos=None):
                     "x": v, "medicion": medicion(liga, c), "con_peso": (liga, c) in CON_PESO,
                     **({"abridores": p.get("_abridores_angulos")} if c in ROBER_R and p.get("_abridores_angulos") else {})})
     p.pop("_abridores_angulos", None)
+    hecho = {"H": Ph, "A": Pa, "CH": Ch, "CA": Ca, "fecha": fecha, "previos": _serie_en_casa(Ph, ea, fecha) if dep == "beisbol" else []}
+    for a in out:
+        a.update(describir(p, a, hecho))
+    marcar_repetidos(out, ph["rival"] == ea and pa["rival"] == eh and ph["fecha"] == pa["fecha"])
     return out
 
 
@@ -1424,52 +1695,60 @@ _HP = None
 
 
 def _hist_modelo():
-    """(liga, fecha, equipo) -> p del modelo para ese equipo, de salida/historial_predicciones.csv (mercado Ganador)."""
+    """(liga, fecha, equipo) -> [(rival, p del modelo para ese equipo o None, el modelo lo eligio)], de salida/historial_predicciones.csv.
+    Los nombres se pasan a los del calendario con los pares que guarda salida/historial_angulos.csv."""
     global _HP
     if _HP is None:
-        _HP = {}
-        ruta = os.path.join(CODIGO, "salida", "historial_predicciones.csv")
-        if not os.path.exists(ruta):
-            ruta = io.ruta("salida", "historial_predicciones.csv")
-        if os.path.exists(ruta):
+        _HP = {}; clave = {}
+        def filas(nombre):
+            ruta = os.path.join(CODIGO, "salida", nombre)
+            ruta = ruta if os.path.exists(ruta) else io.ruta("salida", nombre)
+            if not os.path.exists(ruta):
+                return []
             with _io.open(ruta, encoding="utf-8-sig") as fh:
-                for r in csv.DictReader(fh):
-                    if (r.get("mercado") or "").lower() != "ganador":
-                        continue
-                    pm = _f(r.get("p_modelo"))
-                    if pm is None or r.get("lado") not in ("home", "away"):
-                        continue
-                    ph = pm if r["lado"] == "home" else 1 - pm
-                    lg = (r.get("liga") or "").lower()
-                    _HP[(lg, r["fecha"][:10], r.get("home"))] = ph
-                    _HP[(lg, r["fecha"][:10], r.get("away"))] = 1 - ph
+                return list(csv.DictReader(fh))
+        for r in filas("historial_angulos.csv"):
+            for l in ("home", "away"):
+                clave[(r["liga"], r[l])] = r.get(l + "_key") or r[l]
+        for r in filas("historial_predicciones.csv"):
+            pm = _f(r.get("p_modelo"))
+            if (r.get("mercado") or "").lower() != "ganador" or pm is None or r.get("lado") not in ("home", "away"):
+                continue
+            lg = (r.get("liga") or "").lower()
+            h, a = (clave.get((lg, r[l]), r[l]) for l in ("home", "away"))
+            eleg_h = r["lado"] == "home"
+            _HP.setdefault(("local", lg), {})[(r["fecha"][:10], h)] = True
+            otro = None if lg in _FUT else 1 - pm                    # en futbol 1 - p incluye el empate: no es la p del otro
+            _HP.setdefault((lg, r["fecha"][:10], h), {})[r.get("id")] = (a, pm if eleg_h else otro, eleg_h)
+            _HP.setdefault((lg, r["fecha"][:10], a), {})[r.get("id")] = (h, otro if eleg_h else pm, not eleg_h)
     return _HP
 
 
-def _p_modelo_previo(liga, nombre, fecha):
+def _modelo_previo(liga, equipo, g):
+    """(p, elegido) del modelo en el juego g ya jugado de ese equipo, contra ESE rival; None sin registro o con doble cartelera."""
     H = _hist_modelo()
-    for d in (0, -1, 1):        # el historial guarda la fecha de CDMX; el calendario puede venir en UTC
-        v = H.get((liga, (fecha + dt.timedelta(days=d)).isoformat(), nombre))
-        if v is not None:
-            return v
+    for d in ((0, -1) if liga in _DESFASE_H else (0,)):         # el historial va en dia de CDMX; esas ligas fechan un dia despues
+        v = [t for t in H.get((liga, (g["fecha"] + dt.timedelta(days=d)).isoformat(), equipo), {}).values() if t[0] == g["rival"]]
+        if v:
+            return v[0][1:] if len(v) == 1 else None
     return None
 
 
-def _senal_modelo(liga, nombre, fecha_prev):
-    """1 si el modelo eligio a ese equipo en su juego anterior, 0 si no, None sin registro."""
-    v = _p_modelo_previo(liga, nombre, fecha_prev)
-    return None if v is None else _ind(v > 0.5)
+def _senal_modelo(liga, equipo, g):
+    """1 si el modelo eligio a ese equipo en el juego g, 0 si no, None sin registro."""
+    v = _modelo_previo(liga, equipo, g)
+    return None if v is None else _ind(v[1])
 
 
-def _deriva_modelo(liga, nombre, L, fecha):
+def _deriva_modelo(liga, equipo, L, fecha):
     """resultado - p del modelo en sus ultimos 10 juegos con registro (minimo 6, sin empates)."""
     rr = []
     for g in reversed(_previos(L, fecha)):
         if g.get("gf") is None or g["gf"] == g["ga"]:
             continue
-        v = _p_modelo_previo(liga, nombre, g["fecha"])
-        if v is not None:
-            rr.append((1 if g["gf"] > g["ga"] else 0) - v)
+        v = _modelo_previo(liga, equipo, g)
+        if v is not None and v[0] is not None:
+            rr.append((1 if g["gf"] > g["ga"] else 0) - v[0])
         if len(rr) >= 10:
             break
     return sum(rr) / len(rr) if len(rr) >= 6 else None
@@ -1479,8 +1758,10 @@ def _deriva_modelo(liga, nombre, L, fecha):
 # Familias: angulos que miden lo mismo (p. ej. tres formas de la racha). Dentro de una familia solo cuenta el que mas mueve,
 # para no sumar la misma situacion dos o tres veces.
 FAMILIA = {}
-for _fam, _cods in (("racha", ("S2", "S3", "S4", "S12", "Q6a", "Q6b")),
-                    ("ultimo juego", ("S1", "S11", "S13", "H21", "H22", "K10", "N12", "B21", "F13", "S9")),
+for _fam, _cods in (("racha", ("S2", "S3", "S4", "S12", "Q6a", "Q6b", "M1", "M5")),
+                    ("serie", ("B12", "M2", "M3")), ("abridor", ("R4", "R5", "R7", "R8")), ("abridor caliente", ("R6", "R11")),
+                    ("precio", ("M6", "M7")),
+                    ("ultimo juego", ("S1", "S11", "S13", "H21", "H22", "K10", "N12", "B21", "F13", "S9", "M4", "H16", "P1")),
                     ("descanso", ("H1", "H2", "H4", "H6", "H7", "H8", "H23", "K1", "K2", "K3", "K4", "K12", "B2", "B5", "F1",
                                   "N4", "N5", "F16", "T1", "T3")),
                     ("gira", ("H13", "H14", "H15", "K8a", "K8b", "B13", "B14", "N8", "Q5")),
@@ -1510,7 +1791,7 @@ def ajustar(p, angs):
     pdraw = max(0.0, 1.0 - ph - pa)
     mejor = {}
     for a in angs:
-        if a.get("con_peso"):
+        if a.get("con_peso") or a.get("repite"):
             continue
         e = mueve(a)
         if e is None or e == 0:
@@ -1549,7 +1830,7 @@ def balance(p, angs):
         out[lado] = {"equipo": p[lado]["nombre"], "angulos": [], "n": 0, "suma_pp": 0.0}
     for a in angs:
         e = mueve(a)
-        if e is None or e == 0:
+        if e is None or e == 0 or a.get("repite"):
             continue
         ld = a["lado"] if e > 0 else ("away" if a["lado"] == "home" else "home")
         out[ld]["angulos"].append({"codigo": a["codigo"], "nombre": a["nombre"], "pp": round(abs(e), 2),
@@ -1561,6 +1842,8 @@ def balance(p, angs):
         out[lado]["n"] = sum(1 for r in L if r["pp"] >= NEUTRO_PP)
         mx = {}                                  # la suma cuenta una vez cada familia (el que mas mueve), como el ajuste
         for r in L:
+            if r["ya_en_modelo"]:
+                continue
             k = r["familia"] or r["codigo"]
             mx[k] = max(mx.get(k, 0.0), r["pp"])
         out[lado]["suma_pp"] = round(sum(mx.values()), 2)
@@ -1606,6 +1889,8 @@ def efecto(a):
     e = mueve(a)
     if e is None:
         return None, 0
+    if a.get("repite"):
+        return e, 0                      # el mismo hecho ya cuenta con otro nombre
     if a.get("con_peso"):
         return e, 0                      # ya esta dentro de la probabilidad: contarlo otra vez seria doble
     return e, (0 if abs(e) < NEUTRO_PP else (1 if e > 0 else -1))
@@ -1625,7 +1910,7 @@ def favorece(a):
 def texto(a):
     """una linea: que angulo, a quien favorece hoy, cuanto moveria y con cuanta muestra se midio."""
     m = a.get("medicion")
-    base = "%s %s" % (a["codigo"], a["nombre"])
+    base = "%s %s%s" % (a["codigo"], a["nombre"], " [%s]" % a["detalle"] if a.get("detalle") else "")
     e = mueve(a)
     if not m or e is None:
         return base + ": sin medicion"
@@ -1650,6 +1935,7 @@ def conteo(angs):
 def resumen_json(a):
     m = a.get("medicion") or {}
     return {"codigo": a["codigo"], "nombre": a["nombre"], "lado": a["lado"], "equipo": a["equipo"], "x": a["x"], "con_peso": bool(a.get("con_peso")),
+            "sujeto": a.get("sujeto"), "detalle": a.get("detalle"), "familia": FAMILIA.get(a["codigo"]), "repite": a.get("repite"),
             "efecto_pp": m.get("efecto_pp"), "mueve_pp": mueve(a), "favorece": favorece(a), "otro": a.get("otro"),
             "n_medido": m.get("n_activos_toda") or m.get("n_activo_prueba"), "z": m.get("z"), "veredicto": m.get("veredicto"),
             "tmle_pp": m.get("tmle_pp"), "tmle_ic95": m.get("tmle_ic95"), "texto": texto(a)}
@@ -1673,21 +1959,24 @@ def para_pick(angs, lado_pick):
 
 # ------------------------------------------------------------------ angulos de TOTALES (tandas 4 y 5): lo que moverian en goles,
 # carreras o puntos. Efecto de toda la muestra contra el total esperado as-of (tasas de anotacion), con su IC 95 %.
-NOMBRES_T = {"TH1": "segunda noche (cuenta)", "TH2": "carga de 7 dias (suma)", "TH3": "prorroga en el anterior (cuenta)",
-             "TH4": "castigos del anterior (suma/10)", "TH5": "altitud (Colorado, Utah)", "TH6": "gira del visitante 3+",
-             "TH8": "descanso largo de los dos (3+ dias)", "TK1": "segunda noche (cuenta)", "TK2": "tercer juego en 4 noches (cuenta)",
-             "TK3": "altitud (Denver, Utah)", "TK4": "prorroga en el anterior (cuenta)", "TK5": "descanso largo de los dos (3+ dias)",
-             "TK6": "gira del visitante 3+", "TB1": "Coors Field", "TB2": "extra innings en el anterior (cuenta)",
-             "TB3": "dias seguidos jugando (suma/10)", "TB4": "los dos vienen de dia libre", "TB5": "gira del visitante 6+",
-             "TF1": "Champions entre semana (cuenta)", "TF2": "descanso corto, 3 dias o menos (cuenta)", "TF3": "regreso de fecha FIFA",
-             "TF4": "altitud en Liga MX", "TF6": "pelea por no descender", "TF7": "derbi (misma ciudad)", "TN1": "jueves por la noche",
-             "TN2": "viene de semana libre (cuenta)", "TN3": "semana corta (cuenta)", "TN5": "partido divisional",
-             "TS1": "tras paliza (cuenta)", "TS5": "los dos frios", "TS6": "los dos calientes", "TS7": "sequia de anotacion (cuenta)",
+NOMBRES_T = {"TH1": "segunda noche", "TH2": "juegos de los dos en 7 dias contra lo normal", "TH3": "prorroga en el anterior",
+             "TH4": "castigos del partido anterior contra lo normal", "TH5": "altitud (Colorado, Utah)", "TH6": "gira del visitante 3+",
+             "TH8": "descanso largo de los dos (3+ dias)", "TK1": "segunda noche", "TK2": "tercer juego en 4 noches",
+             "TK3": "altitud (Denver, Utah)", "TK4": "prorroga en el anterior", "TK5": "descanso largo de los dos (3+ dias)",
+             "TK6": "gira del visitante 3+", "TB1": "Coors Field", "TB2": "extra innings en el anterior",
+             "TB3": "dias seguidos jugando contra lo normal", "TB4": "los dos vienen de dia libre", "TB5": "gira del visitante 6+",
+             "TF1": "Champions entre semana", "TF2": "descanso corto, 3 dias o menos", "TF3": "regreso de fecha FIFA",
+             "TF4": "altitud en Liga MX", "TF6": "pelea por no descender", "TF7": "derbi (misma ciudad)", "TN1": "partido en jueves",
+             "TN2": "viene de semana libre", "TN3": "semana corta", "TN5": "partido divisional",
+             "TS1": "tras paliza", "TS5": "los dos frios", "TS6": "los dos calientes", "TS7": "sequia de anotacion",
              # tandas 7 y 8 (10-oct-2026)
              "TL1": "conversion de tiros en sus juegos", "TL2": "triples en sus juegos contra su temporada",
              "TL3": "BABIP en sus juegos", "TL4": "goles por tiro a puerta en sus juegos", "TL5": "volumen de tiros en sus juegos",
              "TL6": "volumen de tiros a puerta en sus juegos", "TL7": "posesiones en sus juegos", "TR1": "ponches esperados del juego",
-             "TR2": "bullpen de los dos (entradas de relevo en 3 dias)", "TR3": "tasa de triples de los dos", "TR4": "choque de ritmos"}
+             "TR2": "relevo de los dos en 3 dias contra lo normal", "TR3": "tasa de triples de los dos", "TR4": "choque de ritmos contra lo normal"}
+# Medidas de nivel: casi nunca valen 0 (los dos equipos siempre traen relevo encima), asi que su efecto se cuenta contra el juego tipico.
+# Hasta el 30-dic-2026 se contaba desde 0 y todos los juegos de LMP salian con +1.2 a +2.0 carreras "del bullpen".
+NIVEL_T, NIVEL_E = {"TR2", "TR4", "TH2", "TH4", "TB3"}, {"carga7", "pim", "dseg"}
 _TOT = None
 
 
@@ -1722,20 +2011,23 @@ def calcular_totales(p, todos=None):
     """angulos de totales activos: codigo, nombre, x, moveria (unidades del deporte), ic95, z, n, unidad."""
     liga = (p.get("liga") or "").lower()
     dep5 = _dep5(liga)
-    fecha = _d(p.get("fecha"))
+    fecha = _fecha(p)
     if not dep5 or not fecha or p.get("pretemporada"):
         return []
     T = _calendario(liga)
     eh, ea = _equipo(p, "home"), _equipo(p, "away")
     if eh not in T or ea not in T:
         return []
-    Ph, Pa = _previos(T[eh], fecha), _previos(T[ea], fecha)
+    Ph, Pa = _previos(T[eh], fecha) + _hoy_mismo_dia(p, T[eh], fecha, todos), _previos(T[ea], fecha) + _hoy_mismo_dia(p, T[ea], fecha, todos)
     if not Ph or not Pa:
         return []
     Lh = [g for g in Ph if g["gf"] is not None]; La = [g for g in Pa if g["gf"] is not None]
     if not Lh or not La:
         return []
     ph, pa = Lh[-1], La[-1]
+    zh, za = _pendientes(p, eh, T, todos), _pendientes(p, ea, T, todos)
+    Rh, Ra = Ph, Pa                                         # solo con marcador
+    Ph, Pa = (sorted(L, key=lambda g: g["fecha"]) for L in (Ph + zh, Pa + za))
     rh, ra = (fecha - Ph[-1]["fecha"]).days, (fecha - Pa[-1]["fecha"]).days
     x = {}
     if liga == "nhl" or liga in _HOCKEY_NUEVAS:
@@ -1771,7 +2063,7 @@ def calcular_totales(p, todos=None):
         x["TF1"] = _ind(ch(Ph)) + _ind(ch(Pa))
         x["TF2"] = _ind(rh <= 3) + _ind(ra <= 3)
         dh, da = (fecha - ph["fecha"]).days, (fecha - pa["fecha"]).days
-        x["TF3"] = _ind(12 <= dh <= 30 and 12 <= da <= 30)
+        x["TF3"] = _ind(12 <= dh <= 30 and 12 <= da <= 30 and _hubo_fifa(ph["fecha"], fecha) and _hubo_fifa(pa["fecha"], fecha))
         if liga == "ligamx":
             x["TF4"] = 1 if (eh in ALT_MX and ea not in ALT_MX) else 0
         if liga in DESCENSO:
@@ -1790,14 +2082,16 @@ def calcular_totales(p, todos=None):
                 x["TN5"] = 1 if frozenset((_alias_nfl(eh), _alias_nfl(ea))) in _nfl_lineas()["div"] else 0
             except Exception:
                 pass
-    h5, a5 = _estado5(Ph, fecha, dep5), _estado5(Pa, fecha, dep5)
+    if rh > 60 or ra > 60:                                  # primer juego de la temporada: solo valen sede, derbi y division
+        x = {c: v for c, v in x.items() if c in ("TH5", "TK3", "TB1", "TF4", "TF7", "TN1", "TN5")}
+    h5, a5 = _estado5(Rh, fecha, dep5), _estado5(Ra, fecha, dep5)
     x["TS1"] = h5["paliza"] + a5["paliza"]
     x["TS5"] = _ind(h5["frio"] and a5["frio"]); x["TS6"] = _ind(h5["cal"] and a5["cal"])
     if h5["S7"] is not None and a5["S7"] is not None:
         x["TS7"] = _ind(h5["S7"]) + _ind(a5["S7"])
     # tandas 7 y 8 (10-oct-2026): suma de los dos equipos (TR4 = choque de ritmos, TR1 = ponches esperados)
     if dep5 in REND:
-        rh7, ra7 = _rend(dep5, liga, Ph, fecha), _rend(dep5, liga, Pa, fecha)
+        rh7, ra7 = _rend(dep5, liga, Rh, fecha), _rend(dep5, liga, Ra, fecha)
         for c in ("TL1", "TL2", "TL3", "TL4", "TL5", "TL6", "TL7"):
             if c in rh7 and c in ra7:
                 x[c] = round(rh7[c] + ra7[c], 5)
@@ -1813,11 +2107,17 @@ def calcular_totales(p, todos=None):
             bh, ba = _bullpen(liga, eh, fecha), _bullpen(liga, ea, fecha)
             if bh is not None and ba is not None:
                 x["TR2"] = round(bh + ba, 3)
+    if any(g.get("duda") for g in zh + za):
+        x = {c: v for c, v in x.items() if c not in ("TH1", "TH2", "TH6", "TH8", "TK1", "TK2", "TK5", "TK6", "TB3", "TB4", "TB5", "TF2", "TF3", "TN2", "TN3")}
+    if zh or za:
+        x = {c: v for c, v in x.items() if c not in ("TH3", "TH4", "TK4", "TB2", "TS1", "TS5", "TS6", "TS7", "TR2")}
+    if _neutral(p):
+        x = {c: v for c, v in x.items() if c not in ("TH5", "TH6", "TK3", "TK6", "TB1", "TB5", "TF4")}
     cat = catalogo_totales()
     unidad = ("goles" if dep5 in HOCKEY5 else {"BEISBOL": "carreras", "FUTBOL": "goles"}.get(dep5, "puntos"))
     out = []
     for c, v in x.items():
-        if not v:
+        if v is None or (not v and c not in NIVEL_T):
             continue
         m = next((cat["%s|%s" % (g, c)] for g in _grupo_total(liga) if "%s|%s" % (g, c) in cat), None)
         if not m:
@@ -1827,8 +2127,11 @@ def calcular_totales(p, todos=None):
         ic = m.get("ic95_toda_muestra")
         if abs(v) > 2 * xt:                      # sin extrapolar: tope de 2 veces el x tipico de los casos medidos
             v = math.copysign(2 * xt, v)
+        x0, v = v, v - (xt if c in NIVEL_T else 0)
+        if not v:
+            continue
         icv = None if not ic else sorted([ic[0] / xt * v, ic[1] / xt * v])      # con x negativo los extremos se invierten
-        out.append({"codigo": c, "nombre": NOMBRES_T.get(c, m.get("angulo") or c), "x": round(v, 4), "unidad": unidad,
+        out.append({"codigo": c, "nombre": NOMBRES_T.get(c, m.get("angulo") or c), "x": round(x0, 4), "unidad": unidad,
                     "moveria": round(por_u * v, 3), "ic95": None if not icv else [round(icv[0], 3), round(icv[1], 3)],
                     "z": m.get("z"), "n": m.get("n_activo_total"),
                     "texto": "%s %s: moveria %+.2f %s al total (IC %s; %s partidos con el angulo; z fuera de muestra %s)" % (
@@ -1889,12 +2192,14 @@ def catalogo_equipos():
     return _EQ
 
 
-def _situacion_equipo(dep, liga, P, fecha, local, rival, probable=None):
+def _situacion_equipo(dep, liga, P, fecha, local, rival, probable=None, pend=(), neutral=False):
     """mismas definiciones que utilidades/minar_angulos_tanda6.situacion, con el partido de hoy."""
     s = {}
+    R = P                                                  # con marcador
+    P = sorted(list(P) + list(pend), key=lambda g: g["fecha"])
     Pl = [g for g in P if g.get("gf") is not None]
     rest = (fecha - P[-1]["fecha"]).days if P else None
-    e5 = _estado5(P, fecha, dep)
+    e5 = _estado5(R, fecha, dep)
     if Pl:
         u = next((g for g in reversed(P) if g.get("gf") is not None), None)
         k = PARAM5[dep]
@@ -1932,20 +2237,29 @@ def _situacion_equipo(dep, liga, P, fecha, local, rival, probable=None):
             s["corto"] = _ind(rest <= 3)
             s["champ"] = _ind(any(str(g["gp"]).startswith("ch") and 0 < (fecha - g["fecha"]).days <= 4 for g in P[-3:]))
         if pv is not None and (fecha - pv["fecha"]).days <= 30:
-            s["fifa"] = _ind((fecha - pv["fecha"]).days >= 12)
+            s["fifa"] = _ind((fecha - pv["fecha"]).days >= 12 and _hubo_fifa(pv["fecha"], fecha))
         if not local and liga == "ligamx": s["alt"] = _ind(rival in ALT_MX)
     elif dep in ("NFL", "NCAAFB"):
         if rest is not None and rest <= 21:
             s["corta"] = _ind(rest <= 5); s["bye"] = _ind(13 <= rest <= 20)
         s["jueves"] = _ind(fecha.weekday() == 3)
+    if any(g.get("duda") for g in pend):
+        for c in ("b2b", "carga7", "c4en6", "c3en4", "desc3", "gira", "dlibre", "dseg", "corto", "corta", "bye", "fifa"): s.pop(c, None)
+    if pend:
+        for c in ("ot", "pim", "perdio", "gano", "frio", "cal", "seq"): s.pop(c, None)
+    if neutral:
+        for c in ("gira", "alt"): s.pop(c, None)
+    if rest is not None and rest > 60:
+        for c in ("gira", "desc3"): s.pop(c, None)
     return s
 
 
-def calcular_equipos(p):
+
+def calcular_equipos(p, todos=None):
     """marcador con angulos: por equipo, lo que mueve cada situacion (ataque propio y defensa del rival). None sin calendario."""
     liga = (p.get("liga") or "").lower()
     dep = _dep5(liga)
-    fecha = _d(p.get("fecha"))
+    fecha = _fecha(p)
     m = p.get("modelo") or {}
     if not dep or not fecha or p.get("pretemporada") or m.get("x_home") is None or m.get("x_away") is None:
         return None
@@ -1953,8 +2267,8 @@ def calcular_equipos(p):
     eh, ea = _equipo(p, "home"), _equipo(p, "away")
     if eh not in T or ea not in T:
         return None
-    Sh = _situacion_equipo(dep, liga, _previos(T[eh], fecha), fecha, True, ea, p["home"].get("probable"))
-    Sa = _situacion_equipo(dep, liga, _previos(T[ea], fecha), fecha, False, eh, p["away"].get("probable"))
+    Sh = _situacion_equipo(dep, liga, _previos(T[eh], fecha) + _hoy_mismo_dia(p, T[eh], fecha, todos), fecha, True, ea, _abridor_confirmado(p, "home"), _pendientes(p, eh, T, todos), _neutral(p))
+    Sa = _situacion_equipo(dep, liga, _previos(T[ea], fecha) + _hoy_mismo_dia(p, T[ea], fecha, todos), fecha, False, eh, _abridor_confirmado(p, "away"), _pendientes(p, ea, T, todos), _neutral(p))
     cat = catalogo_equipos()
     unidad = ("goles" if dep in HOCKEY5 else {"BEISBOL": "carreras", "FUTBOL": "goles"}.get(dep, "puntos"))
     out = {"unidad": unidad}
@@ -1962,14 +2276,14 @@ def calcular_equipos(p):
         lst = []; suma = 0.0
         for c, v in S_prop.items():
             r = cat.get((dep, c, "ataque"))
-            if v and r:
-                mv = r["por_u_encogido"] * v; suma += mv
+            if r and (v or c in NIVEL_E):
+                mv = r["por_u_encogido"] * (v - ((r.get("x_tipico") or 0) if c in NIVEL_E else 0)); suma += mv
                 lst.append({"codigo": c, "nombre": NOMBRES_E.get(c, c), "lectura": "ataque", "x": v, "moveria": round(mv, 3),
                             "sin_encoger": round(r["por_u"] * v, 3), "z": r.get("z"), "veredicto": r.get("veredicto")})
         for c, v in S_riv.items():
             r = cat.get((dep, c, "defensa"))
-            if v and r:
-                mv = r["por_u_encogido"] * v; suma += mv
+            if r and (v or c in NIVEL_E):
+                mv = r["por_u_encogido"] * (v - ((r.get("x_tipico") or 0) if c in NIVEL_E else 0)); suma += mv
                 lst.append({"codigo": c, "nombre": "rival: " + NOMBRES_E.get(c, c), "lectura": "defensa del rival", "x": v,
                             "moveria": round(mv, 3), "sin_encoger": round(r["por_u"] * v, 3), "z": r.get("z"), "veredicto": r.get("veredicto")})
         base = m["x_" + lado]

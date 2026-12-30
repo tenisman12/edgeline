@@ -74,6 +74,8 @@ def serie(J, f, h, v):
         dia = dt.date.fromisoformat(d)
         if (tope - dia).days > 2 or (sede != h and por_dia[d] < 2):
             break
+        if sede != h:                                   # reposicion con local cambiado, el mismo dia: es de otra serie
+            continue
         W[gana] += 1; tope = dia
     return W[h], W[v]
 
