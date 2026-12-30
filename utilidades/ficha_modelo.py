@@ -183,7 +183,7 @@ def pagina(L, rec, nov, gen):
          '<div class="hero"><small>%s en %s</small><h1>El modelo apunta a <em>%s</em></h1><p>%s: ganaría %.0f de 100 noches como esta. Cada asiento es una noche.</p>%s</div>' % (
              e(L["away"]), e(L["home"]), e(corto(eq)), fuerza(p), 100 * p, estadio(L, g))]
     if m:
-        s.append(F.seccion("Carreras que espera de cada uno", pelotas(L, m)) if max(m["home"], m["away"]) <= 11 else
+        s.append(F.seccion("Carreras que espera de cada uno", pelotas(L, m)) if L["liga"] in BEISBOL and max(m["home"], m["away"]) <= 11 else
                  F.seccion("Marcador esperado", "<p class=gr2>%s <b>%.1f</b> · %s <b>%.1f</b></p>" % (e(corto(L["away"])), m["away"], e(corto(L["home"])), m["home"])))
     if c:
         s.append(F.seccion(frase_giro(c).replace(" y ", ", "), carreras(c), "Busca la línea de tu casa: el color que pasa de la mitad es el lado al que apunta, con su %%. El modelo espera %.1f carreras." % (m or {}).get("total", 0)))
