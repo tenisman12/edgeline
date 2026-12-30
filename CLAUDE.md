@@ -289,6 +289,15 @@ Las secciones de abajo explican como se construye y se mide; no son instruccione
   APLICADO en plataforma: p_60 empate = tasa de la liga (`motor_goles.tasa_empate60`, ultimos 1,500 juegos), local y visita
   con la proporcion del modelo (la AHL solo se cotiza a 3 vias).
 
+## NHL: ganador con los jugadores de esa noche (30-dic-2026, Alejandro: "Necesito mejorar la NHL")
+- `utilidades/nhl_jugadores.py` (numpy, scipy, lightgbm; antes de plataforma.py en actualizar.yml) -> `salida/nhl_jugadores.json`: valor de cada patinador y portero con
+  quien esta en el hielo (NHL_DB). `nucleo/nhl_jugadores.py` da el ganador; el hándicap y los goles por equipo se mueven con el; el total no cambia.
+  Contra el modelo anterior, 2018-19 a 2026-27, n 10,719: ganador z 5.98, 59.3 contra 58.8 %. `trabajo/minar/2026-12-30_nhl_jugadores.md`.
+- Alineacion: la del ultimo juego sin los que ESPN da fuera. Se ve en `modelo.jugadores_nhl`. `EDGELINE_NHL_JUGADORES=0` regresa al anterior.
+- Con linea de la casa sigue mandando la casa. Casa y modelo juntos (`p_con_casa`) mejoran a la casa apenas (z 2.00) y no en 2024-25 ni 2025-26: SOLO seguimiento sin
+  dinero (`salida/historial_nhl_jugadores.csv`). p 55 %+ a 1.80+: 283 de 488 (58.0 %). No prometer 60 %. Con 100 juegos de esos se le lleva a Alejandro.
+- Reentrenar una vez al ano, al cerrar la temporada: utilidades/externos_nhl/ (LEEME.md).
+
 ## Totales por fuerzas de equipo (29-dic-2026, Alejandro: "que dejes el mejor")
 - `nucleo/totales_fuerza.py` + `utilidades/totales_fuerza.py` (numpy, antes de plataforma.py) -> `salida/totales_fuerza.json`: en NCAAMB, NBA, NCAAF y NFL el
   total sale de la capa mezclada con fuerzas de ataque y defensa por rendimiento. Error medio: NCAAMB 13.71 -> 13.43 (z 11.9), NBA 14.97 -> 14.75 (6.6),

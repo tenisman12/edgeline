@@ -1106,6 +1106,20 @@ def _pred_base(g, c, fecha, eventos=None):
         if not r:
             return None, "equipo sin historial"
         d = r.get("descanso") or {}
+        # NHL: ganador con los jugadores de esa noche (nucleo/nhl_jugadores.py, 30-dic-2026). El total no cambia. Sin datos frescos queda el de siempre.
+        jug = None
+        if g["liga"] == "nhl":
+            try:
+                from nucleo import nhl_jugadores as _NJ
+                les = (g.get("contexto") or {}).get("lesiones") or {}
+                jug = _NJ.predecir(h, a, fecha, por_h and por_h["portero"], por_a and por_a["portero"], les.get("home"), les.get("away"),
+                                   (d.get("home_b2b"), d.get("away_b2b")), [getattr(c["st"]["eq"].get(x), "fecha_ult", None) for x in (h, a)])
+                if jug and jug.get("aplicado"):
+                    pc = mercado.prob_justa_2(q["ml_home"], q["ml_away"]) if q.get("ml_home") and q.get("ml_away") else None
+                    jug.update({"p_home_anterior": r["p_home"], "p_casa": round(pc, 4) if pc else None, "p_con_casa": _NJ.con_casa(jug["p_home"], pc)})
+                    r = _NJ.mover_goles(r, jug["p_home"])
+            except Exception as _e:
+                jug = {"aplicado": False, "motivo": "error: %s" % str(_e)[:120]}
         if sv_h is not None or sv_a is not None:
             nota = "Portero titular (Daily Faceoff / ESPN): %s." % "; ".join(
                 "%s %s (%s, sv %.3f en 10 juegos%s)" % (n, p["portero"], p.get("estado"), p["sv_ventana"],
@@ -1166,7 +1180,7 @@ def _pred_base(g, c, fecha, eventos=None):
                           ("1X2 60 min: local", r["p_60"]["home"]), ("1X2 60 min: empate", r["p_60"]["empate"]),
                           ("1X2 60 min: visita", r["p_60"]["away"])],
                 "spread": _spread_mercado(q, r["p_home"], r["xg_home"], r["xg_away"], lambda k, mu: hockey._pois(mu, k)),
-                "descanso": d, "porteros": {"home": por_h, "away": por_a, "sv_home": sv_h, "sv_away": sv_a}, "nota": nota}, None
+                "descanso": d, "jugadores_nhl": jug, "porteros": {"home": por_h, "away": por_a, "sv_home": sv_h, "sv_away": sv_a}, "nota": nota}, None
 
     if dep in ("americano", "nba"):
         sp = q.get("spread_home")
