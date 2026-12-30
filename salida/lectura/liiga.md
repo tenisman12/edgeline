@@ -320,11 +320,11 @@ _Lectura preliminar: se fija el día del partido._
 - KooKoo: récord 8-28, racha L2, últimos 10: 3-7 (anota 2.1, recibe 2.9). Osciladores: forma -0.07, ataque -0.26, defensa -0.21, diferencia últimos 5 +2.1, estable, RSI10 30.
 - Entre ellos: KooKoo ganó 1 de 2.
 - Ángulos. A favor de Jokerit: tras perder en prorroga/SO (1.6 pp); visita en segunda noche, local descansado (0.3 pp); tras prorroga o shootout (0.1 pp).
-- Ángulos. A favor de KooKoo: revancha (perdio el ultimo cruce) (3.0 pp); un dia de diferencia de descanso (0.5 pp).
+- Ángulos. A favor de KooKoo: revancha (perdio el ultimo cruce) (3.0 pp); un dia de diferencia de descanso (0.5 pp); mirando adelante (0.2 pp).
 - Ángulos. Del total: segunda noche (cuenta) (-0.01 goles); carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.12 goles).
 
 **Por qué KooKoo gana**
-- A favor: nuestro modelo por su cuenta le da 55.7 %; la suma de ángulos va a favor (+1.5 pp).
+- A favor: nuestro modelo por su cuenta le da 55.7 %; la suma de ángulos va a favor (+1.7 pp).
 - En contra: últimos 10: 3 ganados contra 6 del rival.
 
 _Lectura preliminar: se fija el día del partido._

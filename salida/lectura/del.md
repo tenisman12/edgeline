@@ -2,6 +2,8 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
+Acierto de estas lecturas en DEL: 2 de 5 (40 %).
+
 ### Augsburger Panther @ Eisbären Berlin
 2026-12-29, 12:30 h CDMX
 
@@ -153,16 +155,16 @@ _Lectura fija desde 2026-12-29 11:38: ya no cambia._
 ### Iserlohn Roosters @ ERC Ingolstadt
 2026-12-30, 12:30 h CDMX
 
-- Pick 1: **ERC Ingolstadt gana**: 69.4 % de probabilidad, sin momio todavía. Conviene desde 1.45 (-222). Monto: 1,000 MXN solo a 1.45 (-222) o mejor.
+- Pick 1: **ERC Ingolstadt gana**: 69.3 % de probabilidad, sin momio todavía. Conviene desde 1.45 (-222). Monto: 1,000 MXN solo a 1.45 (-222) o mejor.
 
 **Predicciones**
 - Marcador esperado: Iserlohn Roosters 2.6, ERC Ingolstadt 3.6 (total 6.2)
-- Ganador: ERC Ingolstadt, 69.4 % (nuestro modelo)
+- Ganador: ERC Ingolstadt, 69.3 % (nuestro modelo)
 - Total: Under 6.5, 58.3 % (promedio histórico de la liga)
 - Hándicap: Iserlohn Roosters +1.5, 53.6 % (promedio histórico de la liga)
 - Goles por equipo: ERC Ingolstadt: Over 3.5, 51.0 % (promedio histórico de la liga)
 - Goles por equipo: Iserlohn Roosters: Over 2.5, 53.3 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: ERC Ingolstadt 69.4 %, marcador 2.7 a 3.6 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: ERC Ingolstadt 69.3 %, marcador 2.7 a 3.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Iserlohn Roosters: récord 12-18, racha L3, últimos 10: 5-5 (anota 2.9, recibe 2.8). Osciladores: forma +0.07, ataque +0.10, defensa -0.18, diferencia últimos 5 +0.1, estable, RSI10 53.
@@ -173,7 +175,7 @@ _Lectura fija desde 2026-12-29 11:38: ya no cambia._
 - Ángulos. Del total: carga de 7 dias (suma) (-0.11 goles); prorroga en el anterior (cuenta) (+0.03 goles); descanso largo de los dos (3+ dias) (+0.24 goles).
 
 **Por qué ERC Ingolstadt gana**
-- A favor: nuestro modelo por su cuenta le da 69.4 %.
+- A favor: nuestro modelo por su cuenta le da 69.3 %.
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._

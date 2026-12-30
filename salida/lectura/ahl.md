@@ -150,7 +150,7 @@ _Lectura fija desde 2026-12-29 17:02: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 56.3 %.
 - En contra: últimos 10: 5 ganados contra 6 del rival.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 17:37: ya no cambia._
 
 ---
 
@@ -180,7 +180,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 52.3 %; últimos 10: 3 ganados contra 1 del rival.
 - En contra: es casi un volado: 52.3 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 17:37: ya no cambia._
 
 ---
 
@@ -209,7 +209,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 51.7 %.
 - En contra: últimos 10: 4 ganados contra 6 del rival; la suma de ángulos va en contra (-5.5 pp); es casi un volado: 51.7 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 17:37: ya no cambia._
 
 ---
 
@@ -239,7 +239,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 50.9 %.
 - En contra: la suma de ángulos va en contra (-4.2 pp); es casi un volado: 50.9 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 17:37: ya no cambia._
 
 ---
 
@@ -269,7 +269,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 61.3 %; últimos 10: 8 ganados contra 4 del rival.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-29 17:37: ya no cambia._
 
 ---
 
@@ -381,11 +381,11 @@ _Lectura preliminar: se fija el día del partido._
 - Hamilton Hammers: récord 13-19, racha W1, últimos 10: 6-4 (anota 2.5, recibe 2.6). Osciladores: forma +0.28, ataque -0.04, defensa -0.28, diferencia últimos 5 -0.8, subiendo, RSI10 48.
 - Entre ellos: Hamilton Hammers ganó 1 de 4.
 - Ángulos. A favor de Hamilton Hammers: carga de 7 dias (0.3 pp); regreso de pausa de 7+ dias (0.2 pp).
-- Ángulos. A favor de Syracuse Crunch: gira del visitante (2+ seguidos de visita) (5.3 pp); revancha (perdio el ultimo cruce) (0.3 pp).
+- Ángulos. A favor de Syracuse Crunch: gira del visitante (2+ seguidos de visita) (5.3 pp); ultimo juego de gira del visitante (1.9 pp); revancha (perdio el ultimo cruce) (0.3 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (+0.01 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
 
 **Por qué Syracuse Crunch gana**
-- A favor: nuestro modelo por su cuenta le da 56.3 %; la suma de ángulos va a favor (+5.1 pp).
+- A favor: nuestro modelo por su cuenta le da 56.3 %; la suma de ángulos va a favor (+7.0 pp).
 - En contra: últimos 10: 4 ganados contra 6 del rival.
 
 _Lectura preliminar: se fija el día del partido._

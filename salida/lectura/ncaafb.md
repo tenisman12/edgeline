@@ -143,7 +143,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 ### Louisville Cardinals @ Auburn Tigers
 2026-12-30, 10:30 h CDMX · EverBank Stadium
 
-- Pick 1: **Over 50.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Over 50.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Louisville Cardinals 18.2, Auburn Tigers 32.2 (total 50.5)
@@ -155,8 +155,8 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 **Análisis**
 - Louisville Cardinals: récord 8-4, racha L1, últimos 10: 7-3 (anota 34.9, recibe 22.7). Osciladores: forma -0.01, ataque +0.06, defensa +0.02, diferencia últimos 5 +10.0, estable, RSI10 94.
 - Auburn Tigers: récord 8-4, racha W4, últimos 10: 6-4 (anota 28.9, recibe 26.2). Osciladores: forma +0.07, ataque +0.01, defensa +0.26, diferencia últimos 5 +9.1, estable, RSI10 58.
-- Clima: 8 °C, viento 9 km/h, lluvia 0 %.
-- Mercado: Auburn Tigers pasó de 70.0 % a 79.6 % desde la apertura; total de 49.5 a 50.5; 96 % de los boletos al ganador van con Auburn Tigers; 62 % de los boletos del total van al Over.
+- Clima: 8 °C, viento 10 km/h, lluvia 0 %.
+- Mercado: Auburn Tigers pasó de 70.0 % a 79.6 % desde la apertura; total de 49.5 a 50.5; 96 % de los boletos al ganador van con Auburn Tigers; 63 % de los boletos del total van al Over.
 - Ángulos. A favor de Auburn Tigers: racha en dosis (el mas caliente) (3.6 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp); perdio su ultimo juego (2.4 pp); segundo juego seguido de visita (2.1 pp); supera al modelo en sus ultimos 10 (0.7 pp).
 - Ángulos. A favor de Louisville Cardinals: perdio cerrado su ultimo juego (0.7 pp).
 
@@ -171,11 +171,11 @@ _Lectura preliminar: se fija el día del partido._
 ### Penn State Nittany Lions @ Kentucky Wildcats
 2026-12-30, 14:00 h CDMX · Nissan Stadium
 
-- Pick 1: **Over 42.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Over 42.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Penn State Nittany Lions 20.5, Kentucky Wildcats 22.0 (total 42.5)
-- Ganador: Kentucky Wildcats, 54.4 % (línea de la casa sin comisión)
+- Ganador: Kentucky Wildcats, 53.4 % (línea de la casa sin comisión)
 - Total: Over 42.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Kentucky Wildcats -1.5, 51.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Penn State Nittany Lions 52.7 %, marcador 23.3 a 26.0 (visita, local). Es referencia, no otro pick.
@@ -184,7 +184,7 @@ _Lectura preliminar: se fija el día del partido._
 - Penn State Nittany Lions: récord 7-5, racha W1, últimos 10: 5-5 (anota 28.1, recibe 23.0). Osciladores: forma -0.09, ataque -0.10, defensa +0.23, diferencia últimos 5 +3.7, estable, RSI10 70.
 - Kentucky Wildcats: récord 8-4, racha W1, últimos 10: 7-3 (anota 25.9, recibe 24.4). Osciladores: forma +0.29, ataque +0.06, defensa -0.08, diferencia últimos 5 -6.2, subiendo, RSI10 57.
 - Clima: 4 °C, viento 4 km/h, lluvia 0 %.
-- Mercado: Kentucky Wildcats pasó de 60.9 % a 54.3 % desde la apertura; total de 46.5 a 42.5; 89 % de los boletos al ganador van con Kentucky Wildcats; 67 % de los boletos del total van al Over.
+- Mercado: Kentucky Wildcats pasó de 60.9 % a 53.2 % desde la apertura; total de 46.5 a 42.5; 89 % de los boletos al ganador van con Kentucky Wildcats; 67 % de los boletos del total van al Over.
 - Ángulos. A favor de Kentucky Wildcats: segundo juego seguido de visita (2.1 pp); supera al modelo en sus ultimos 10 (1.1 pp).
 
 **Por qué Over 42.5**
@@ -198,23 +198,23 @@ _Lectura preliminar: se fija el día del partido._
 ### Miami Hurricanes @ Utah Utes
 2026-12-30, 18:30 h CDMX · State Farm Stadium
 
-- Pick 1: **Under 63.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1: **Utah Utes +1.5**: 52.2 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
 
 **Predicciones**
-- Marcador esperado: Miami Hurricanes 31.0, Utah Utes 32.5 (total 63.5)
+- Marcador esperado: Miami Hurricanes 32.5, Utah Utes 31.0 (total 63.5)
 - Ganador: Utah Utes, 50.0 % (línea de la casa sin comisión)
 - Total: Under 63.5, 50.4 % (línea de la casa sin comisión)
-- Hándicap: Miami Hurricanes +1.5, 52.2 % (línea de la casa sin comisión)
+- Hándicap: Utah Utes +1.5, 52.2 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Utah Utes 51.4 %, marcador 27.2 a 33.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Miami Hurricanes: récord 12-2, racha W1, últimos 10: 8-2 (anota 37.3, recibe 26.0). Osciladores: forma -0.02, ataque +0.09, defensa +0.89, diferencia últimos 5 -10.6, estable, RSI10 92.
 - Utah Utes: récord 13-0, racha W13, últimos 10: 10-0 (anota 36.1, recibe 24.0). Osciladores: forma +0.12, ataque -0.13, defensa +0.44, diferencia últimos 5 -11.8, estable, RSI10 100.
-- Mercado: Utah Utes pasó de 46.8 % a 50.0 % desde la apertura; total de 59.5 a 63.5; 58 % de los boletos al ganador van con Miami Hurricanes; 54 % de los boletos del total van al Under.
+- Mercado: Utah Utes pasó de 46.8 % a 50.0 % desde la apertura; total de 59.5 a 63.5; 57 % de los boletos al ganador van con Miami Hurricanes; 54 % de los boletos del total van al Under.
 - Ángulos. A favor de Utah Utes: racha en dosis (el mas caliente) (2.9 pp); supera al modelo en sus ultimos 10 (0.9 pp).
 
-**Por qué Under 63.5**
-- A favor: nuestro modelo por su cuenta le da 59.7 %; sus últimos 10 juegos promedian 61.7 en total.
-- En contra: la línea del total pasó de 59.5 a 63.5; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
+**Por qué Utah Utes +1.5**
+- A favor: nuestro modelo por su cuenta le da 64.3 %; últimos 10: 10 ganados contra 8 del rival; la suma de ángulos va a favor (+3.8 pp); la línea se movió 3.2 puntos hacia este lado.
+- En contra: al momio de hoy (1.83) el valor esperado es -4.4 %; es casi un volado: 52.2 %.
 
 _Lectura preliminar: se fija el día del partido._
