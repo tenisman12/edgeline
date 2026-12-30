@@ -374,13 +374,12 @@ _Lectura preliminar: se fija el día del partido._
 2026-12-29, 20:30 h CDMX · Kuroda Park
 
 - Pick 1: **Under 10**: 61.0 % de probabilidad, momio 1.85 (-118), EV +12.7 %. Conviene desde 1.64 (-156). Monto: 1,000 MXN.
-- Pick 2: **Algodoneros de Guasave +1.5**: 59.7 % de probabilidad, momio 1.56 (-178) en pinnacle, EV -6.8 %. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
 
 **Predicciones**
 - Marcador esperado: Caneros de los Mochis 4.4, Algodoneros de Guasave 4.7 (total 9.1)
-- Ganador: Algodoneros de Guasave, 53.4 % (línea de la casa sin comisión más los ángulos medidos)
+- Ganador: Algodoneros de Guasave, 54.2 % (línea de la casa sin comisión más los ángulos medidos)
 - Total: Under 10, 61.0 % (modelo bayesiano de LMP)
-- Hándicap: Algodoneros de Guasave +1.5, 59.7 % (línea de la casa sin comisión)
+- Hándicap: Caneros de los Mochis +1.5, 65.7 % (línea de la casa sin comisión)
 - Carreras por equipo: Algodoneros de Guasave: Over 4.5, 50.6 % (nuestro modelo recalibrado)
 - Carreras por equipo: Caneros de los Mochis: Over 4.5, 50.8 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Algodoneros de Guasave 52.1 %, marcador 4.7 a 4.5 (visita, local). Es referencia, no otro pick.
@@ -391,16 +390,12 @@ _Lectura preliminar: se fija el día del partido._
 - Algodoneros de Guasave: récord 35-28, racha L4, últimos 10: 2-8 (anota 4.5, recibe 5.5). Osciladores: forma -0.38, ataque -0.10, defensa +0.11, diferencia últimos 5 -1.9, bajando, RSI10 29.
 - Entre ellos: Algodoneros de Guasave ganó 46 de 86.
 - Ángulos. A favor de Algodoneros de Guasave: REBOTE: underdog que viene de 3+ derrotas (1.4 pp); revancha (perdio el ultimo cruce) (0.9 pp); racha en dosis (el mas caliente) (0.6 pp); perdio su ultimo juego (0.5 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.3 pp); supera al modelo en sus ultimos 10 (0.3 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp); bullpen cargado (entradas de relevo en 3 dias) (0.1 pp); Pitagoras (record arriba de su diferencial) (0.1 pp); gira del visitante (2+ seguidos de visita) (0.0 pp).
-- Ángulos. A favor de Caneros de los Mochis: PAREJO: visitante con momios parejos (1.80-2.05) (0.5 pp); perdio cerrado su ultimo juego (0.3 pp); record en juegos cerrados (0.1 pp); ventaja de ponches (pitcheo - bateo) (0.1 pp).
+- Ángulos. A favor de Caneros de los Mochis: perdio cerrado su ultimo juego (0.3 pp); record en juegos cerrados (0.1 pp); ventaja de ponches (pitcheo - bateo) (0.1 pp).
 - Ángulos. Del total: dias seguidos jugando (suma/10) (+0.01 carreras); BABIP en sus juegos (-0.03 carreras); ponches esperados del juego (-0.01 carreras); bullpen de los dos (entradas de relevo en 3 dias) (+1.30 carreras).
 
 **Por qué Under 10**
 - A favor: sus últimos 10 juegos promedian 9.5 en total.
 - En contra: los ángulos del total suman +1.26.
-
-**Por qué Algodoneros de Guasave +1.5**
-- A favor: nuestro modelo por su cuenta le da 61.9 %; la suma de ángulos va a favor (+3.6 pp).
-- En contra: últimos 10: 2 ganados contra 4 del rival; al momio de hoy (1.56) el valor esperado es -6.8 %.
 
 _Lectura preliminar: se fija el día del partido._
 

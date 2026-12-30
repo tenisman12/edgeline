@@ -397,13 +397,13 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 ### New Orleans Pelicans @ Detroit Pistons
 2026-12-30, 18:00 h CDMX · Little Caesars Arena
 
-- Pick 1: **Over 220.5**: 50.6 % de probabilidad, momio 1.89 (-113) en DraftKings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 1: **Over 220.5**: 50.9 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
 
 **Predicciones**
 - Marcador esperado: New Orleans Pelicans 105.5, Detroit Pistons 115.0 (total 220.5)
-- Ganador: Detroit Pistons, 75.7 % (línea de la casa sin comisión)
-- Total: Over 220.5, 50.6 % (línea de la casa sin comisión)
-- Hándicap: Detroit Pistons -9.5, 50.0 % (línea de la casa sin comisión)
+- Ganador: Detroit Pistons, 75.6 % (línea de la casa sin comisión)
+- Total: Over 220.5, 50.9 % (línea de la casa sin comisión)
+- Hándicap: New Orleans Pelicans +9.5, 51.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Detroit Pistons 83.0 %, marcador 103.4 a 115.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -411,14 +411,14 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - Detroit Pistons: récord 19-13, racha W2, últimos 10: 5-5 (anota 111.3, recibe 111.9). Osciladores: forma -0.10, ataque +0.01, defensa +0.06, diferencia últimos 5 -4.3, estable, RSI10 47.
 - Entre ellos: Detroit Pistons ganó 5 de 9.
 - Bajas. New Orleans Pelicans: Saddiq Bey (Day-To-Day). Detroit Pistons: Tolu Smith (Day-To-Day), Jalen Duren (Out), John Collins (Out), Taurean Prince (Out), Cade Cunningham (Out).
-- Mercado: la línea del ganador no se ha movido; total quieto en 220.5.
+- Mercado: Detroit Pistons pasó de 75.7 % a 75.6 % desde la apertura; total quieto en 220.5; 94 % de los boletos al ganador van con Detroit Pistons.
 - Ángulos. A favor de Detroit Pistons: diferencia de descanso (3.2 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.8 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. A favor de New Orleans Pelicans: gira del visitante (2+ seguidos de visita) (3.6 pp); ausencias (minutos de los que faltan) (3.4 pp); Pitagoras (record arriba de su diferencial) (1.9 pp); supera al modelo en sus ultimos 10 (1.5 pp); racha en dosis (el mas caliente) (1.3 pp); perdio su ultimo juego (1.1 pp); record en juegos cerrados (0.5 pp); racha de 5+ derrotas (0.2 pp).
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (-0.04 puntos); posesiones en sus juegos (-2.84 puntos); tasa de triples de los dos (-0.08 puntos).
 
 **Por qué Over 220.5**
 - A favor: solo la probabilidad de la lectura.
-- En contra: nuestro modelo por su cuenta le da 47.3 %; sus últimos 10 juegos promedian 220.3 en total; los ángulos del total suman -1.97; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
+- En contra: nuestro modelo por su cuenta le da 47.3 %; sus últimos 10 juegos promedian 220.3 en total; los ángulos del total suman -1.97; al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -535,24 +535,24 @@ _Lectura preliminar: se fija el día del partido._
 ### Houston Rockets @ Golden State Warriors
 2026-12-30, 21:00 h CDMX · Chase Center
 
-- Pick 1: **Houston Rockets gana**: 67.6 % de probabilidad, sin momio todavía. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
+- Pick 1: **Houston Rockets gana**: 69.1 % de probabilidad, sin momio todavía. Conviene desde 1.45 (-222). Monto: 1,000 MXN solo a 1.45 (-222) o mejor.
 
 **Predicciones**
-- Marcador esperado: Houston Rockets 114.9, Golden State Warriors 109.1 (total 224.1)
-- Ganador: Houston Rockets, 67.6 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Houston Rockets 67.6 %, marcador 114.9 a 109.1 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Houston Rockets 115.9, Golden State Warriors 108.1 (total 224.1)
+- Ganador: Houston Rockets, 69.1 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Houston Rockets 69.1 %, marcador 115.9 a 108.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Houston Rockets: récord 22-9, racha L1, últimos 10: 6-4 (anota 116.6, recibe 110.4). Osciladores: forma -0.10, ataque +0.00, defensa +0.02, diferencia últimos 5 +1.5, estable, RSI10 74.
 - Golden State Warriors: récord 16-17, racha L1, últimos 10: 3-7 (anota 112.6, recibe 115.8). Osciladores: forma -0.17, ataque +0.00, defensa +0.01, diferencia últimos 5 -3.3, estable, RSI10 31.
 - Entre ellos: Golden State Warriors ganó 15 de 23.
-- Bajas. Houston Rockets: Tari Eason (Day-To-Day). Golden State Warriors: Anthony Davis (Out), Al Horford (Day-To-Day), Stephen Curry (Day-To-Day), Will Richard (Day-To-Day), De'Anthony Melton (Out).
+- Bajas. Houston Rockets: Tari Eason (Day-To-Day). Golden State Warriors: Will Richard (Day-To-Day), De'Anthony Melton (Out), Stephen Curry (Out), Anthony Davis (Out), Jimmy Butler III (Out).
 - Ángulos. A favor de Golden State Warriors: conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp); supera al modelo en sus ultimos 10 (0.3 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (0.1 pp); perdio cerrado su ultimo juego (0.1 pp).
-- Ángulos. A favor de Houston Rockets: diferencia de descanso (3.2 pp); tercer juego en 4 noches (3.1 pp); cuarto juego en 6 noches (2.6 pp); record en juegos cerrados (2.4 pp); Pitagoras (record arriba de su diferencial) (0.9 pp); revancha (perdio el ultimo cruce) (0.2 pp).
+- Ángulos. A favor de Houston Rockets: ausencias (minutos de los que faltan) (5.0 pp); diferencia de descanso (3.2 pp); tercer juego en 4 noches (3.1 pp); cuarto juego en 6 noches (2.6 pp); record en juegos cerrados (2.4 pp); Pitagoras (record arriba de su diferencial) (0.9 pp); revancha (perdio el ultimo cruce) (0.2 pp).
 - Ángulos. Del total: tercer juego en 4 noches (cuenta) (+0.45 puntos); posesiones en sus juegos (-1.35 puntos); tasa de triples de los dos (+0.26 puntos); choque de ritmos (+0.03 puntos).
 
 **Por qué Houston Rockets gana**
-- A favor: nuestro modelo por su cuenta le da 67.6 %; últimos 10: 6 ganados contra 3 del rival; la suma de ángulos va a favor (+11.5 pp).
+- A favor: nuestro modelo por su cuenta le da 69.1 %; últimos 10: 6 ganados contra 3 del rival; la suma de ángulos va a favor (+16.6 pp).
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._

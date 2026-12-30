@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-29 19:03 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-29 19:16 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
@@ -149,8 +149,8 @@ Actualizado 2026-12-29 19:03 CDMX. El análisis completo de cada partido está e
   - Mercados: Yaquis de Obregon gana 57.7 % a 1.49 · Under 7.5 57.6 % a 1.87 · Venados de Mazatlan +1.5 54.9 % a 1.70 · Yaquis de Obregon: Over 4.5 58.3 % · Venados de Mazatlan: Under 4.5 62.4 %
 - LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Under 8.5 62.3 % (preliminar)
   - Mercados: Naranjeros de Hermosillo gana 65.1 % a 1.42 · Under 8.5 62.3 % a 1.85 · Jaguares de Nayarit +1.5 50.4 % a 1.85 · Naranjeros de Hermosillo: Over 4.5 60.7 % · Jaguares de Nayarit: Under 4.5 64.3 %
-- LMP 20:30, Caneros de los Mochis @ Algodoneros de Guasave: Under 10 61.0 % + Algodoneros de Guasave +1.5 59.7 % (preliminar)
-  - Mercados: Algodoneros de Guasave gana 53.4 % a 1.86 · Under 10 61.0 % a 1.85 · Algodoneros de Guasave +1.5 59.7 % a 1.56 · Algodoneros de Guasave: Over 4.5 50.6 % · Caneros de los Mochis: Over 4.5 50.8 %
+- LMP 20:30, Caneros de los Mochis @ Algodoneros de Guasave: Under 10 61.0 % (preliminar)
+  - Mercados: Algodoneros de Guasave gana 54.2 % a 1.83 · Under 10 61.0 % a 1.85 · Caneros de los Mochis +1.5 65.7 % a 1.41 · Algodoneros de Guasave: Over 4.5 50.6 % · Caneros de los Mochis: Over 4.5 50.8 %
 - LVBP 17:00, Navegantes del Magallanes @ Tiburones de La Guaira: Tiburones de La Guaira gana 55.5 % (fija)
   - Mercados: Tiburones de La Guaira gana 55.5 % · Navegantes del Magallanes +1.5 62.6 % · Tiburones de La Guaira: Over 5.5 55.6 % · Navegantes del Magallanes: Under 5.5 50.7 %
 - NBA 18:00, Chicago Bulls @ Atlanta Hawks: Under 233.5 50.6 % (fija)
@@ -237,7 +237,7 @@ Actualizado 2026-12-29 19:03 CDMX. El análisis completo de cada partido está e
 **Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)
 1. PREMIER, 13:30 h, Nottingham Forest @ Newcastle United. **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor. _(preliminar)_
 2. PREMIER, 13:30 h, Arsenal @ Fulham. **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor. _(preliminar)_
-3. NCAAFB, 18:30 h, Miami Hurricanes @ Utah Utes. **Utah Utes +1.5**: 52.2 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor. _(preliminar)_
+3. NCAAFB, 18:30 h, Miami Hurricanes @ Utah Utes. **Utah Utes +1.5**: 52.2 % de probabilidad, momio 1.83 (-120) en Draft Kings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor. _(preliminar)_
 
 **Todos los partidos, con todos sus mercados**
 - AHL 17:35, Providence Bruins @ Wilkes-Barre/Scranton Penguins: Wilkes-Barre/Scranton Penguins gana 50.4 % (preliminar)
@@ -284,8 +284,8 @@ Actualizado 2026-12-29 19:03 CDMX. El análisis completo de cada partido está e
   - Mercados: Algodoneros de Guasave gana 52.1 % · Caneros de los Mochis +1.5 67.9 % · Algodoneros de Guasave: Over 4.5 50.6 % · Caneros de los Mochis: Over 4.5 50.8 %
 - LVBP 17:00, Navegantes del Magallanes @ Tiburones de La Guaira: Tiburones de La Guaira gana 55.5 % (preliminar)
   - Mercados: Tiburones de La Guaira gana 55.5 % · Navegantes del Magallanes +1.5 62.6 % · Tiburones de La Guaira: Over 5.5 55.6 % · Navegantes del Magallanes: Under 5.5 50.7 %
-- NBA 18:00, New Orleans Pelicans @ Detroit Pistons: Over 220.5 50.6 % (preliminar)
-  - Mercados: Detroit Pistons gana 75.7 % a 1.27 · Over 220.5 50.6 % a 1.89 · Detroit Pistons -9.5 50.0 % a 1.91
+- NBA 18:00, New Orleans Pelicans @ Detroit Pistons: Over 220.5 50.9 % (preliminar)
+  - Mercados: Detroit Pistons gana 75.6 % a 1.27 · Over 220.5 50.9 % a 1.88 · New Orleans Pelicans +9.5 51.1 % a 1.87
 - NBA 18:30, Washington Wizards @ Toronto Raptors: Toronto Raptors gana 62.8 % (preliminar)
   - Mercados: Toronto Raptors gana 62.8 %
 - NBA 19:00, Boston Celtics @ Chicago Bulls: Boston Celtics gana 82.4 % (preliminar)
@@ -294,8 +294,8 @@ Actualizado 2026-12-29 19:03 CDMX. El análisis completo de cada partido está e
   - Mercados: Phoenix Suns gana 60.7 %
 - NBA 20:00, New York Knicks @ Utah Jazz: New York Knicks gana 68.7 % (preliminar)
   - Mercados: New York Knicks gana 68.7 %
-- NBA 21:00, Houston Rockets @ Golden State Warriors: Houston Rockets gana 67.6 % (preliminar)
-  - Mercados: Houston Rockets gana 67.6 %
+- NBA 21:00, Houston Rockets @ Golden State Warriors: Houston Rockets gana 69.1 % (preliminar)
+  - Mercados: Houston Rockets gana 69.1 %
 - NCAAFB 10:30, Louisville Cardinals @ Auburn Tigers: Over 50.5 51.1 % (preliminar)
   - Mercados: Auburn Tigers gana 80.8 % a 1.21 · Over 50.5 51.1 % a 1.87 · Auburn Tigers -14 50.0 % a 1.91
 - NCAAFB 14:00, Penn State Nittany Lions @ Kentucky Wildcats: Over 42.5 51.1 % (preliminar)
@@ -309,7 +309,7 @@ Actualizado 2026-12-29 19:03 CDMX. El análisis completo de cada partido está e
 - NCAAMB 17:00, USC Trojans @ Purdue Boilermakers: Over 144.5 50.0 % (preliminar)
   - Mercados: Purdue Boilermakers gana 54.7 % a 1.75 · Over 144.5 50.0 % a 1.91 · USC Trojans +2.5 50.2 % a 1.90
 - NCAAMB 18:30, Duke Blue Devils @ Georgia Tech Yellow Jackets: Under 155.5 50.9 % (preliminar)
-  - Mercados: Duke Blue Devils gana 97.0 % · Under 155.5 50.9 % a 1.88 · Georgia Tech Yellow Jackets +19.5 50.2 % a 1.90
+  - Mercados: Duke Blue Devils gana 95.2 % a 1.04 · Under 155.5 50.9 % a 1.88 · Georgia Tech Yellow Jackets +19.5 50.2 % a 1.90
 - NHL 15:00, Washington Capitals @ New York Islanders: Washington Capitals gana 55.1 % + Over 5.5 55.1 % (preliminar)
   - Mercados: Washington Capitals gana 55.1 % a 1.74 · Over 5.5 55.1 % a 1.74 · New York Islanders +1.5 65.8 % a 1.46 · New York Islanders: Under 3.5 58.9 % · Washington Capitals: Under 3.5 54.9 %
 - NHL 18:00, Buffalo Sabres @ Florida Panthers: Florida Panthers gana 60.4 % (preliminar)
