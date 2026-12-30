@@ -95,6 +95,10 @@ Las secciones de abajo explican como se construye y se mide; no son instruccione
 - Spread de NCAAB: SOLO seguimiento, sin dinero (29-dic-2026, Alejandro: "Seguirlo sin dinero"; `utilidades/spread_ncaamb.py` -> `salida/spread_ncaamb.json`).
   Modelo congelado con jugada por jugada. Historia p >= 54 %: 3,090 de 5,685 (54.4 %); con lineas guardadas antes del juego en nov-dic 2026, 68 de 132.
   No se da como pick; con 300 en vivo se le lleva a Alejandro. Medicion: rama datos-externos, `utilidades/externos/`.
+- Angulos de spread de NBA, NCAAB y NFL (30-dic-2026, Alejandro: "Seguirlos sin dinero"): SOLO seguimiento (`utilidades/angulos_spread_vivo.py` ->
+  `salida/angulos_spread.json`). NBA con linea de 10+: el que no cubrio el enfrentamiento anterior de la temporada, 1,140 de 2,075 (54.9 %). NCAAB: perro de
+  10+ al que la linea le da 4+ puntos mas que las lineas pasadas, 600 de 1,068 (56.2 %). NFL: perro de +1.5 a +2.5 como pata de teaser de 6 puntos, 420 de
+  539 (77.9 %; equilibrio 73.9 %). No se dan como pick; con 100 juegos de cada uno se le llevan a Alejandro. `trabajo/minar/2026-12-30_angulos_otros_deportes.md`.
 - Alto automatico: con 30+ picks en vivo y acierto por debajo del equilibrio de sus momios, deja de dar selectos.
 - Abridor de LMP (29-dic-2026, aprobado por Alejandro): `vigia_lmp.py` lo ve en la pizarra (unos 40 min antes), lanza pinnacle.yml y `bayes_lmp_sombra.py`
   lo usa sin captura a mano. `proximos_beisbol.py` usa la fecha de CDMX: con la UTC, desde las 18:00 se borraban los juegos de esa noche.
