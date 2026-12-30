@@ -397,7 +397,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 ### New Orleans Pelicans @ Detroit Pistons
 2026-12-30, 18:00 h CDMX · Little Caesars Arena
 
-- Pick 1: **Over 220.5**: 50.9 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 1: **Over 220.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
 
 **Predicciones**
 - Marcador esperado: New Orleans Pelicans 105.5, Detroit Pistons 115.0 (total 220.5)

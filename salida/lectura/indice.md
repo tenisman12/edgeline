@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-29 19:20 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-29 19:39 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
@@ -113,7 +113,7 @@ Actualizado 2026-12-29 19:20 CDMX. El análisis completo de cada partido está e
   - Mercados: Toronto Marlies gana 50.9 % · Under 6.5 56.9 % · Syracuse Crunch +1.5 69.9 % · Toronto Marlies: Under 3.5 61.7 % · Syracuse Crunch: Under 3.5 61.4 %
 - AHL 18:05, Rochester Americans @ Lehigh Valley Phantoms: Rochester Americans gana 61.3 % (fija)
   - Mercados: Rochester Americans gana 61.3 % · Under 6.5 56.9 % · Lehigh Valley Phantoms +1.5 62.4 % · Lehigh Valley Phantoms: Under 3.5 66.1 % · Rochester Americans: Under 3.5 50.2 %
-- AHL 19:30, Colorado Eagles @ Tucson Roadrunners: Tucson Roadrunners gana 56.1 % (preliminar)
+- AHL 19:30, Colorado Eagles @ Tucson Roadrunners: Tucson Roadrunners gana 56.1 % (fija)
   - Mercados: Tucson Roadrunners gana 56.1 % · Under 6.5 56.9 % · Colorado Eagles +1.5 67.9 % · Tucson Roadrunners: Under 3.5 59.8 % · Colorado Eagles: Under 3.5 65.7 %
 - DEL 12:30, Augsburger Panther @ Eisbären Berlin: Eisbären Berlin gana 72.3 % (fija)
   - Mercados: Eisbären Berlin gana 72.3 % · Under 6.5 58.3 % · Augsburger Panther +1.5 50.8 % · Eisbären Berlin: Over 3.5 52.8 % · Augsburger Panther: Over 2.5 52.9 %
@@ -237,7 +237,7 @@ Actualizado 2026-12-29 19:20 CDMX. El análisis completo de cada partido está e
 **Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)
 1. PREMIER, 13:30 h, Nottingham Forest @ Newcastle United. **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor. _(preliminar)_
 2. PREMIER, 13:30 h, Arsenal @ Fulham. **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor. _(preliminar)_
-3. NCAAFB, 18:30 h, Miami Hurricanes @ Utah Utes. **Utah Utes +1.5**: 52.2 % de probabilidad, momio 1.83 (-120) en Draft Kings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor. _(preliminar)_
+3. NHL, 18:30 h, Edmonton Oilers @ Boston Bruins. **Under 6.5**: 52.2 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor. _(preliminar)_
 
 **Todos los partidos, con todos sus mercados**
 - AHL 17:35, Providence Bruins @ Wilkes-Barre/Scranton Penguins: Wilkes-Barre/Scranton Penguins gana 50.4 % (preliminar)
@@ -300,8 +300,8 @@ Actualizado 2026-12-29 19:20 CDMX. El análisis completo de cada partido está e
   - Mercados: Auburn Tigers gana 80.8 % a 1.21 · Over 50.5 51.1 % a 1.87 · Auburn Tigers -14 50.0 % a 1.91
 - NCAAFB 14:00, Penn State Nittany Lions @ Kentucky Wildcats: Over 42.5 51.1 % (preliminar)
   - Mercados: Kentucky Wildcats gana 53.4 % a 1.80 · Over 42.5 51.1 % a 1.87 · Kentucky Wildcats -1.5 51.1 % a 1.87
-- NCAAFB 18:30, Miami Hurricanes @ Utah Utes: Utah Utes +1.5 52.2 % (preliminar)
-  - Mercados: Utah Utes gana 50.0 % a 1.91 · Under 63.5 50.4 % a 1.89 · Utah Utes +1.5 52.2 % a 1.83
+- NCAAFB 18:30, Miami Hurricanes @ Utah Utes: Under 63.5 50.4 % (preliminar)
+  - Mercados: Utah Utes gana 50.0 % a 1.91 · Under 63.5 50.4 % a 1.89 · Miami Hurricanes +1.5 52.2 % a 1.83
 - NCAAMB 13:00, New Haven Chargers @ Nebraska Cornhuskers: Over 140.5 51.2 % (preliminar)
   - Mercados: Nebraska Cornhuskers gana 99.5 % · Over 140.5 51.2 % a 1.86 · New Haven Chargers +38.5 50.9 % a 1.88
 - NCAAMB 17:00, St. John's Red Storm @ Providence Friars: St. John's Red Storm gana 61.3 % (preliminar)
@@ -309,7 +309,7 @@ Actualizado 2026-12-29 19:20 CDMX. El análisis completo de cada partido está e
 - NCAAMB 17:00, USC Trojans @ Purdue Boilermakers: Over 144.5 50.0 % (preliminar)
   - Mercados: Purdue Boilermakers gana 54.7 % a 1.75 · Over 144.5 50.0 % a 1.91 · USC Trojans +2.5 50.2 % a 1.90
 - NCAAMB 18:30, Duke Blue Devils @ Georgia Tech Yellow Jackets: Under 155.5 50.9 % (preliminar)
-  - Mercados: Duke Blue Devils gana 95.2 % a 1.04 · Under 155.5 50.9 % a 1.88 · Georgia Tech Yellow Jackets +19.5 50.2 % a 1.90
+  - Mercados: Duke Blue Devils gana 96.1 % a 1.03 · Under 155.5 50.9 % a 1.88 · Georgia Tech Yellow Jackets +19.5 50.2 % a 1.90
 - NHL 15:00, Washington Capitals @ New York Islanders: Washington Capitals gana 55.1 % + Over 5.5 55.1 % (preliminar)
   - Mercados: Washington Capitals gana 55.1 % a 1.74 · Over 5.5 55.1 % a 1.74 · New York Islanders +1.5 65.8 % a 1.46 · New York Islanders: Under 3.5 58.9 % · Washington Capitals: Under 3.5 54.9 %
 - NHL 18:00, Buffalo Sabres @ Florida Panthers: Florida Panthers gana 60.4 % (preliminar)

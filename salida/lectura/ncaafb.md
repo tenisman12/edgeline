@@ -143,7 +143,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 ### Louisville Cardinals @ Auburn Tigers
 2026-12-30, 10:30 h CDMX · EverBank Stadium
 
-- Pick 1: **Over 50.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Over 50.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Louisville Cardinals 18.2, Auburn Tigers 32.2 (total 50.5)
@@ -171,7 +171,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Penn State Nittany Lions @ Kentucky Wildcats
 2026-12-30, 14:00 h CDMX · Nissan Stadium
 
-- Pick 1: **Over 42.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1: **Over 42.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Penn State Nittany Lions 20.5, Kentucky Wildcats 22.0 (total 42.5)
@@ -198,13 +198,13 @@ _Lectura preliminar: se fija el día del partido._
 ### Miami Hurricanes @ Utah Utes
 2026-12-30, 18:30 h CDMX · State Farm Stadium
 
-- Pick 1: **Utah Utes +1.5**: 52.2 % de probabilidad, momio 1.83 (-120) en Draft Kings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
+- Pick 1: **Under 63.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
-- Marcador esperado: Miami Hurricanes 32.5, Utah Utes 31.0 (total 63.5)
+- Marcador esperado: Miami Hurricanes 31.0, Utah Utes 32.5 (total 63.5)
 - Ganador: Utah Utes, 50.0 % (línea de la casa sin comisión)
 - Total: Under 63.5, 50.4 % (línea de la casa sin comisión)
-- Hándicap: Utah Utes +1.5, 52.2 % (línea de la casa sin comisión)
+- Hándicap: Miami Hurricanes +1.5, 52.2 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Utah Utes 51.4 %, marcador 27.2 a 33.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -213,8 +213,8 @@ _Lectura preliminar: se fija el día del partido._
 - Mercado: Utah Utes pasó de 46.8 % a 50.0 % desde la apertura; total de 59.5 a 63.5; 56 % de los boletos al ganador van con Miami Hurricanes; 54 % de los boletos del total van al Under.
 - Ángulos. A favor de Utah Utes: racha en dosis (el mas caliente) (2.9 pp); supera al modelo en sus ultimos 10 (0.9 pp).
 
-**Por qué Utah Utes +1.5**
-- A favor: nuestro modelo por su cuenta le da 64.3 %; últimos 10: 10 ganados contra 8 del rival; la suma de ángulos va a favor (+3.8 pp); la línea se movió 3.2 puntos hacia este lado.
-- En contra: al momio de hoy (1.83) el valor esperado es -4.4 %; es casi un volado: 52.2 %.
+**Por qué Under 63.5**
+- A favor: nuestro modelo por su cuenta le da 59.7 %; sus últimos 10 juegos promedian 61.7 en total.
+- En contra: la línea del total pasó de 59.5 a 63.5; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
 _Lectura preliminar: se fija el día del partido._
