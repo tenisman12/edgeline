@@ -247,7 +247,7 @@ _Lectura fija desde 2026-12-29 19:39: ya no cambia._
 - Hándicap: Aguilas de Mexicali +1.5, 63.9 % (promedio histórico de la liga)
 - Carreras por equipo: Charros de Jalisco: Over 4.5, 67.5 % (nuestro modelo recalibrado)
 - Carreras por equipo: Aguilas de Mexicali: Over 4.5, 68.0 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Charros de Jalisco 53.4 %, marcador 6.8 a 6.4 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Charros de Jalisco 53.4 %, marcador 7.2 a 6.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Aguilas de Mexicali) y sin anunciar (Charros de Jalisco).
@@ -307,7 +307,7 @@ _Lectura preliminar: se fija el día del partido._
 - Hándicap: Yaquis de Obregon -1.5, 52.8 % (promedio histórico de la liga)
 - Carreras por equipo: Yaquis de Obregon: Over 4.5, 61.2 % (nuestro modelo recalibrado)
 - Carreras por equipo: Venados de Mazatlan: Under 4.5, 62.6 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Yaquis de Obregon 65.4 %, marcador 3.6 a 5.2 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Yaquis de Obregon 65.4 %, marcador 3.8 a 5.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Venados de Mazatlan) y sin anunciar (Yaquis de Obregon).
@@ -332,12 +332,12 @@ _Lectura preliminar: se fija el día del partido._
 - Pick 1: **Naranjeros de Hermosillo gana**: 65.2 % de probabilidad, sin momio todavía. Conviene desde 1.54 (-185). Monto: 1,000 MXN solo a 1.54 (-185) o mejor.
 
 **Predicciones**
-- Marcador esperado: Jaguares de Nayarit 4.1, Naranjeros de Hermosillo 5.2 (total 9.3)
+- Marcador esperado: Jaguares de Nayarit 4.1, Naranjeros de Hermosillo 5.1 (total 9.2)
 - Ganador: Naranjeros de Hermosillo, 65.2 % (nuestro modelo)
 - Hándicap: Naranjeros de Hermosillo -1.5, 53.4 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.0 % (nuestro modelo recalibrado)
 - Carreras por equipo: Jaguares de Nayarit: Under 4.5, 64.8 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 65.3 %, marcador 3.9 a 5.7 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 65.3 %, marcador 4.0 a 5.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Jaguares de Nayarit) y sin anunciar (Naranjeros de Hermosillo).
