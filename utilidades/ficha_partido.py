@@ -231,6 +231,11 @@ def mercados(L):
     return "<table><tr><th>Mercado<th>Lectura<th class=n>Prob.<th class=n>Momio</tr>%s</table>" % "".join(f)
 
 
+def tipografia():
+    return "".join("@font-face{font-family:%s;font-weight:%s;src:url(data:font/woff2;base64,%s)}" % (n, w, base64.b64encode((FUENTES / a).read_bytes()).decode())
+                   for n, w, a in (("T", "800", "titulos.woff2"), ("Tx", "800", "titulos-ext.woff2"), ("I", "400 700", "texto.woff2"), ("Ix", "400 700", "texto-ext.woff2")))
+
+
 def pagina(L, rec, dec, corta=False):
     P, m = partes(L), rec.get("modelo") or {}
     marc, gan = L.get("marcador"), next((o for o in L["predicciones"] if o["mercado"] == "Ganador"), None)
@@ -254,9 +259,6 @@ def pagina(L, rec, dec, corta=False):
     uni = next((u for _, _, u in P["tot"] if u), "puntos")
     datos = "".join("<dt>%s</dt><dd>%s</dd>" % (k, e(lin[k][0].upper() + lin[k][1:])) for k in ("Quarterbacks", "Porteros", "Abridores", "Bajas", "Entre ellos", "Clima", "Mercado") if k in lin)
     estado = "Lectura fija desde las %s" % L["escrita"][11:16] if L.get("estado") == "fija" and L.get("escrita") else "Lectura fija" if L.get("estado") == "fija" else "Lectura preliminar: se fija el día del partido, cuando haya momio"
-    car = "".join("@font-face{font-family:%s;font-weight:%s;src:url(data:font/woff2;base64,%s)%s}" % (
-        n, w, base64.b64encode((FUENTES / a).read_bytes()).decode(), r) for n, w, a, r in (
-        ("T", "800", "titulos.woff2", ""), ("Tx", "800", "titulos-ext.woff2", ""), ("I", "400 700", "texto.woff2", ""), ("Ix", "400 700", "texto-ext.woff2", "")))
     cuerpo = [
         '<header><b class="marca">Edgeline</b><span>%s</span><span>%s, %s h CDMX</span></header>' % (
             e(LIGAS.get(L["liga"], L["liga"].upper())), fecha_txt(L["fecha"]).capitalize(), e(L.get("hora") or "sin hora")),
@@ -276,7 +278,7 @@ def pagina(L, rec, dec, corta=False):
     if corta:       # encabezado, picks, quien cree en quien, ultimos 10 y pie
         cuerpo = cuerpo[:5] + cuerpo[6:8] + cuerpo[-1:]
     return "<!DOCTYPE html><html lang=es-MX><meta charset=utf-8><title>%s</title><style>%s%s</style><body><main>%s</main></body></html>" % (
-        e("%s @ %s" % (L["away"], L["home"])), car, CSS, "".join(cuerpo))
+        e("%s @ %s" % (L["away"], L["home"])), tipografia(), CSS, "".join(cuerpo))
 
 
 CSS = """
@@ -333,6 +335,19 @@ def imagen(texto, destino):
     return destino
 
 
+def buscar(lec, equipo, liga, fecha):
+    """Partidos de la lectura que casan; sin fecha, los de la fecha mas cercana."""
+    hoy = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=6)).date().isoformat()
+    xs = [x for x in lec.get("partidos") or [] if (not liga or x["liga"] == liga.lower()) and (x["fecha"] == fecha if fecha else x["fecha"] >= hoy)
+          and (not equipo or plano(equipo) in plano(x["home"] + " | " + x["away"]))]
+    if xs and not fecha:
+        f = min(x["fecha"] for x in xs)
+        xs = [x for x in xs if x["fecha"] == f]
+    if not xs:
+        raise SystemExit("Ese partido no está en la lectura (salida/lectura.json trae ayer, hoy y mañana).")
+    return xs
+
+
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     a.add_argument("equipo", nargs="?", help="parte del nombre de un equipo")
@@ -343,14 +358,7 @@ def main():
     if not (o.equipo or o.liga):
         a.error("di un equipo o una --liga")
     lec, prox = leer("lectura.json"), leer("proximos.json")
-    hoy = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=6)).date().isoformat()
-    xs = [x for x in lec.get("partidos") or [] if (not o.liga or x["liga"] == o.liga.lower()) and (x["fecha"] == o.fecha if o.fecha else x["fecha"] >= hoy)
-          and (not o.equipo or plano(o.equipo) in plano(x["home"] + " | " + x["away"]))]
-    if xs and not o.fecha:
-        f = min(x["fecha"] for x in xs)
-        xs = [x for x in xs if x["fecha"] == f]
-    if not xs:
-        raise SystemExit("Ese partido no está en la lectura (salida/lectura.json trae ayer, hoy y mañana).")
+    xs = buscar(lec, o.equipo, o.liga, o.fecha)
     P = {str(x["id"]): x for x in prox.get("partidos") or []}
     D = {str(x["id"]): x for x in leer("picks_del_dia.json").get("partidos") or []}
     for L in xs:
