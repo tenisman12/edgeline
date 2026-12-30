@@ -1,8 +1,8 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-30 03:48 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-30 03:49 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
-**Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
+**Diagnóstico de datos** (detalle en `diagnostico.md`): no corrió en esta actualización; tomar los picks con reserva.
 
 ## 2026-12-29
 

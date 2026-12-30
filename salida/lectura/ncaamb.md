@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NCAAMB: 11 de 18 (61 %).
+Acierto de estas lecturas en NCAAMB: 4 de 10 (40 %).
 
 ### Virginia Cavaliers @ Clemson Tigers
 2026-12-29, 11:00 h CDMX · Littlejohn Coliseum
@@ -482,6 +482,32 @@ _Lectura preliminar: se fija el día del partido._
 **Por qué Over 154.5**
 - A favor: los ángulos del total suman +1.48.
 - En contra: nuestro modelo por su cuenta le da 42.9 %; sus últimos 10 juegos promedian 153.0 en total; la línea del total pasó de 155.5 a 154.5; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### UConn Huskies @ Butler Bulldogs
+2026-12-31, 18:00 h CDMX · Hinkle Fieldhouse
+
+- Pick 1: **UConn Huskies gana**: 82.2 % de probabilidad, sin momio todavía. Conviene desde 1.22 (-455). Monto: 1,000 MXN solo a 1.22 (-455) o mejor.
+
+**Predicciones**
+- Marcador esperado: UConn Huskies 78.1, Butler Bulldogs 71.0 (total 149.1)
+- Ganador: UConn Huskies, 82.2 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: UConn Huskies 82.2 %, marcador 78.1 a 71.1 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- UConn Huskies: récord 9-4, racha W1, últimos 10: 6-4 (anota 81.0, recibe 68.3). Osciladores: forma -0.25, ataque +0.07, defensa +0.05, diferencia últimos 5 +9.3, bajando, RSI10 77.
+- Butler Bulldogs: récord 8-6, racha L1, últimos 10: 6-4 (anota 80.1, recibe 72.0). Osciladores: forma +0.10, ataque +0.00, defensa -0.07, diferencia últimos 5 -1.2, estable, RSI10 76.
+- Entre ellos: Butler Bulldogs ganó 0 de 6.
+- Ángulos. A favor de Butler Bulldogs: perdio cerrado su ultimo juego (1.3 pp); record en juegos cerrados (0.3 pp).
+- Ángulos. A favor de UConn Huskies: tras ganar por mucho (3.8 pp); perdio su ultimo juego (2.3 pp); racha en dosis (el mas caliente) (1.3 pp); Pitagoras (record arriba de su diferencial) (0.8 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp).
+- Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (cuenta) (+1.03 puntos); triples en sus juegos contra su temporada (+0.04 puntos); posesiones en sus juegos (-0.01 puntos); tasa de triples de los dos (+0.28 puntos); choque de ritmos (+0.41 puntos).
+
+**Por qué UConn Huskies gana**
+- A favor: nuestro modelo por su cuenta le da 82.2 %; la suma de ángulos va a favor (+6.8 pp).
+- En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
 

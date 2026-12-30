@@ -481,6 +481,33 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
+### San Antonio Spurs @ Charlotte Hornets
+2026-12-31, 12:00 h CDMX · Spectrum Center
+
+- Pick 1: **San Antonio Spurs gana**: 75.7 % de probabilidad, sin momio todavía. Conviene desde 1.33 (-303). Monto: 1,000 MXN solo a 1.33 (-303) o mejor.
+
+**Predicciones**
+- Marcador esperado: San Antonio Spurs 108.8, Charlotte Hornets 101.4 (total 210.2)
+- Ganador: San Antonio Spurs, 75.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: San Antonio Spurs 75.7 %, marcador 108.8 a 101.4 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- San Antonio Spurs: récord 28-7, racha W5, últimos 10: 8-2 (anota 107.1, recibe 99.3). Osciladores: forma +0.12, ataque -0.07, defensa -0.07, diferencia últimos 5 +6.7, estable, RSI10 87.
+- Charlotte Hornets: récord 13-18, racha W4, últimos 10: 8-2 (anota 112.3, recibe 105.7). Osciladores: forma +0.35, ataque +0.03, defensa -0.03, diferencia últimos 5 +5.7, subiendo, RSI10 80.
+- Entre ellos: Charlotte Hornets ganó 6 de 8.
+- Bajas. San Antonio Spurs: Maliq Brown (Day-To-Day), Jayden Quaintance (Out), De'Aaron Fox (Out), Keldon Johnson (Out). Charlotte Hornets: Kon Knueppel (Out), Coby White (Out).
+- Ángulos. A favor de Charlotte Hornets: record en juegos cerrados (2.4 pp); racha de 5+ victorias (0.7 pp); racha en dosis (el mas caliente) (0.2 pp).
+- Ángulos. A favor de San Antonio Spurs: regreso a casa tras gira 3+ (5.3 pp); ausencias (minutos de los que faltan) (4.0 pp); supera al modelo en sus ultimos 10 (1.9 pp); tras ganar por mucho (1.4 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.2 pp); Pitagoras (record arriba de su diferencial) (0.1 pp).
+- Ángulos. Del total: descanso largo de los dos (3+ dias) (-0.98 puntos); tras paliza (cuenta) (-0.46 puntos); los dos calientes (+2.10 puntos); triples en sus juegos contra su temporada (-0.03 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos (+0.22 puntos).
+
+**Por qué San Antonio Spurs gana**
+- A favor: nuestro modelo por su cuenta le da 75.7 %; la suma de ángulos va a favor (+9.5 pp).
+- En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
 ### Milwaukee Bucks @ Atlanta Hawks
 2026-12-31, 14:00 h CDMX · State Farm Arena
 

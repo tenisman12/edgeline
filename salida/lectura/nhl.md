@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NHL: 13 de 26 (50 %).
+Acierto de estas lecturas en NHL: 7 de 14 (50 %).
 
 ### Columbus Blue Jackets @ Montreal Canadiens
 2026-12-29, 18:00 h CDMX · Bell Centre

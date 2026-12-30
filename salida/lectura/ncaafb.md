@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NCAAFB: 3 de 5 (60 %).
+Acierto de estas lecturas en NCAAFB: 2 de 4 (50 %).
 
 ### East Carolina Pirates @ South Carolina Gamecocks
 2026-12-29, 13:00 h CDMX · Protective Stadium

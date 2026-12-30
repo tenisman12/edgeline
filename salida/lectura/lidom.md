@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en LIDOM: 3 de 4 (75 %).
+Acierto de estas lecturas en LIDOM: 2 de 3 (67 %).
 
 ### Aguilas Cibaenas @ Leones del Escogido
 2026-12-29, 17:15 h CDMX · Estadio Quisqueya Juan Marichal
