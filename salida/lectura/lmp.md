@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en LMP: 4 de 8 (50 %).
+Acierto de estas lecturas en LMP: 10 de 15 (67 %).
 
 ### Naranjeros de Hermosillo @ Jaguares de Nayarit
 2026-12-29, 18:00 h CDMX · Estadio Fernando Valenzuela
@@ -242,12 +242,12 @@ _Lectura fija desde 2026-12-29 19:39: ya no cambia._
 - Pick 1: **Charros de Jalisco gana**: 53.4 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 
 **Predicciones**
-- Marcador esperado: Aguilas de Mexicali 6.5, Charros de Jalisco 6.7 (total 13.3)
-- Ganador: Charros de Jalisco, 52.4 % (nuestro modelo)
-- Hándicap: Aguilas de Mexicali +1.5, 65.0 % (promedio histórico de la liga)
-- Carreras por equipo: Charros de Jalisco: Over 4.5, 66.0 % (nuestro modelo recalibrado)
-- Carreras por equipo: Aguilas de Mexicali: Over 4.5, 68.3 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Charros de Jalisco 52.4 %, marcador 6.8 a 6.4 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Aguilas de Mexicali 6.6, Charros de Jalisco 6.9 (total 13.5)
+- Ganador: Charros de Jalisco, 53.4 % (nuestro modelo)
+- Hándicap: Aguilas de Mexicali +1.5, 63.9 % (promedio histórico de la liga)
+- Carreras por equipo: Charros de Jalisco: Over 4.5, 67.5 % (nuestro modelo recalibrado)
+- Carreras por equipo: Aguilas de Mexicali: Over 4.5, 68.0 % (promedio histórico de la liga)
+- Nuestro modelo sin mirar a la casa: Charros de Jalisco 53.4 %, marcador 6.8 a 6.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Aguilas de Mexicali) y sin anunciar (Charros de Jalisco).
@@ -277,7 +277,7 @@ _Lectura preliminar: se fija el día del partido._
 - Hándicap: Tomateros de Culiacan -1.5, 54.0 % (promedio histórico de la liga)
 - Carreras por equipo: Tomateros de Culiacan: Over 4.5, 60.8 % (nuestro modelo recalibrado)
 - Carreras por equipo: Mayos de Navojoa: Under 4.5, 58.0 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Tomateros de Culiacan 68.4 %, marcador 4.0 a 5.9 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Tomateros de Culiacan 68.4 %, marcador 4.0 a 5.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Mayos de Navojoa) y sin anunciar (Tomateros de Culiacan).
@@ -337,7 +337,7 @@ _Lectura preliminar: se fija el día del partido._
 - Hándicap: Naranjeros de Hermosillo -1.5, 53.4 % (promedio histórico de la liga)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.0 % (nuestro modelo recalibrado)
 - Carreras por equipo: Jaguares de Nayarit: Under 4.5, 64.8 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 65.3 %, marcador 3.8 a 5.7 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 65.3 %, marcador 3.9 a 5.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Jaguares de Nayarit) y sin anunciar (Naranjeros de Hermosillo).
@@ -367,7 +367,7 @@ _Lectura preliminar: se fija el día del partido._
 - Hándicap: Caneros de los Mochis +1.5, 67.4 % (promedio histórico de la liga)
 - Carreras por equipo: Algodoneros de Guasave: Over 4.5, 50.3 % (nuestro modelo recalibrado)
 - Carreras por equipo: Caneros de los Mochis: Under 4.5, 50.4 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Algodoneros de Guasave 52.7 %, marcador 4.6 a 4.4 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Algodoneros de Guasave 52.7 %, marcador 4.6 a 4.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: sin anunciar (Caneros de los Mochis) y sin anunciar (Algodoneros de Guasave).

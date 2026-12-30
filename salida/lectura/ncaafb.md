@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NCAAFB: 2 de 4 (50 %).
+Acierto de estas lecturas en NCAAFB: 3 de 5 (60 %).
 
 ### East Carolina Pirates @ South Carolina Gamecocks
 2026-12-29, 13:00 h CDMX · Protective Stadium
@@ -100,7 +100,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 **Análisis**
 - Louisville Cardinals: récord 8-4, racha L1, últimos 10: 7-3 (anota 34.9, recibe 22.7). Osciladores: forma -0.01, ataque +0.06, defensa +0.02, diferencia últimos 5 +10.0, estable, RSI10 94.
 - Auburn Tigers: récord 8-4, racha W4, últimos 10: 6-4 (anota 28.9, recibe 26.2). Osciladores: forma +0.07, ataque +0.01, defensa +0.26, diferencia últimos 5 +9.1, estable, RSI10 58.
-- Clima: 8 °C, viento 13 km/h, lluvia 0 %.
+- Clima: 9 °C, viento 14 km/h, lluvia 0 %.
 - Mercado: Auburn Tigers pasó de 70.0 % a 79.6 % desde la apertura; total de 49.5 a 50.5; 95 % de los boletos al ganador van con Auburn Tigers; 63 % de los boletos del total van al Over.
 - Ángulos. A favor de Auburn Tigers: racha en dosis (el mas caliente) (3.6 pp); persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp); perdio su ultimo juego (2.4 pp); segundo juego seguido de visita (2.1 pp); supera al modelo en sus ultimos 10 (0.7 pp).
 - Ángulos. A favor de Louisville Cardinals: perdio cerrado su ultimo juego (0.7 pp).
@@ -128,7 +128,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Penn State Nittany Lions: récord 7-5, racha W1, últimos 10: 5-5 (anota 28.1, recibe 23.0). Osciladores: forma -0.09, ataque -0.10, defensa +0.23, diferencia últimos 5 +3.7, estable, RSI10 70.
 - Kentucky Wildcats: récord 8-4, racha W1, últimos 10: 7-3 (anota 25.9, recibe 24.4). Osciladores: forma +0.29, ataque +0.06, defensa -0.08, diferencia últimos 5 -6.2, subiendo, RSI10 57.
-- Clima: 4 °C, viento 3 km/h, lluvia 0 %.
+- Clima: 3 °C, viento 3 km/h, lluvia 0 %.
 - Mercado: Kentucky Wildcats pasó de 60.9 % a 53.2 % desde la apertura; total de 46.5 a 42.5; 86 % de los boletos al ganador van con Kentucky Wildcats; 70 % de los boletos del total van al Over.
 - Ángulos. A favor de Kentucky Wildcats: segundo juego seguido de visita (2.1 pp); supera al modelo en sus ultimos 10 (1.1 pp).
 

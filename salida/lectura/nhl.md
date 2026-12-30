@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NHL: 7 de 14 (50 %).
+Acierto de estas lecturas en NHL: 13 de 26 (50 %).
 
 ### Columbus Blue Jackets @ Montreal Canadiens
 2026-12-29, 18:00 h CDMX · Bell Centre
@@ -418,7 +418,7 @@ _Lectura fija desde 2026-12-29 09:51: ya no cambia._
 - New York Islanders: récord 19-20, racha W1, últimos 10: 5-5 (anota 2.7, recibe 2.8). Osciladores: forma +0.07, ataque -0.05, defensa -0.09, diferencia últimos 5 +0.8, estable, RSI10 47.
 - Entre ellos: New York Islanders ganó 17 de 40.
 - Bajas. Washington Capitals: Jordan Kyrou (Day-To-Day), Boone Jenner (Injured Reserve). New York Islanders: Bo Horvat (Injured Reserve), Mitchell Chaffee (Out), Anthony Duclair (Injured Reserve), Kyle Palmieri (Injured Reserve).
-- Mercado: New York Islanders pasó de 44.9 % a 43.6 % desde la apertura; total de 6.5 a 5.5; 84 % de los boletos al ganador van con Washington Capitals; 78 % de los boletos del total van al Over.
+- Mercado: New York Islanders pasó de 44.9 % a 43.6 % desde la apertura; total de 6.5 a 5.5; 83 % de los boletos al ganador van con Washington Capitals; 78 % de los boletos del total van al Over.
 - Ángulos. A favor de New York Islanders: un dia de diferencia de descanso (1.7 pp); supera al modelo en sus ultimos 10 (1.5 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.9 pp); racha en dosis (el mas caliente) (0.4 pp).
 - Ángulos. A favor de Washington Capitals: dominio de tiros o yardas (3.8 pp); Pitagoras (record arriba de su diferencial) (0.5 pp); record en juegos cerrados (0.2 pp); partido anterior fisico (castigos) (0.1 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.02 goles); volumen de tiros en sus juegos (-0.05 goles).
@@ -455,7 +455,7 @@ _Lectura preliminar: se fija el día del partido._
 - Florida Panthers: récord 23-16, racha W2, últimos 10: 6-4 (anota 3.8, recibe 3.0). Osciladores: forma +0.05, ataque +0.16, defensa -0.02, diferencia últimos 5 +0.3, estable, RSI10 70.
 - Entre ellos: Florida Panthers ganó 18 de 28.
 - Bajas. Buffalo Sabres: Josh Norris (Out), Mattias Samuelsson (Injured Reserve), Jason Zucker (Injured Reserve), Noah Ostlund (Injured Reserve).
-- Mercado: Florida Panthers pasó de 59.3 % a 60.4 % desde la apertura; total quieto en 6.5; 91 % de los boletos al ganador van con Florida Panthers; 83 % de los boletos del total van al Over.
+- Mercado: Florida Panthers pasó de 59.3 % a 60.4 % desde la apertura; total quieto en 6.5; 91 % de los boletos al ganador van con Florida Panthers; 84 % de los boletos del total van al Over.
 - Ángulos. A favor de Buffalo Sabres: tras perder por 4 o mas (1.0 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.1 pp); revancha (perdio el ultimo cruce) (0.1 pp); Pitagoras (record arriba de su diferencial) (0.0 pp).
 - Ángulos. A favor de Florida Panthers: dominio de tiros o yardas (1.1 pp); supera al modelo en sus ultimos 10 (0.5 pp); racha de victorias cortada (0.5 pp); tras prorroga o shootout (0.3 pp); partido anterior fisico (castigos) (0.2 pp); record en juegos cerrados (0.2 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.03 goles); conversion de tiros en sus juegos (-0.07 goles); volumen de tiros en sus juegos (+0.03 goles).
@@ -489,7 +489,7 @@ _Lectura preliminar: se fija el día del partido._
 - Boston Bruins: récord 21-18, racha W2, últimos 10: 4-6 (anota 3.0, recibe 3.5). Osciladores: forma -0.12, ataque -0.06, defensa +0.18, diferencia últimos 5 -0.7, estable, RSI10 41.
 - Entre ellos: Boston Bruins ganó 6 de 14.
 - Bajas. Edmonton Oilers: Shakir Mukhamadullin (Day-To-Day), Trent Frederic (Injured Reserve), Frederik Andersen (Injured Reserve), Zach Hyman (Injured Reserve), Filip Hallander (Injured Reserve). Boston Bruins: Will Borgen (Injured Reserve), Hampus Lindholm (Injured Reserve), Nikita Zadorov (Injured Reserve), Elias Lindholm (Injured Reserve).
-- Mercado: Boston Bruins pasó de 45.7 % a 44.9 % desde la apertura; total quieto en 6.5; 86 % de los boletos al ganador van con Edmonton Oilers; 76 % de los boletos del total van al Over.
+- Mercado: Boston Bruins pasó de 45.7 % a 44.9 % desde la apertura; total quieto en 6.5; 86 % de los boletos al ganador van con Edmonton Oilers; 77 % de los boletos del total van al Over.
 - Ángulos. A favor de Boston Bruins: supera al modelo en sus ultimos 10 (2.0 pp); tercer juego en 4 noches (1.9 pp); un dia de diferencia de descanso (1.7 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.7 pp); partido anterior fisico (castigos) (0.3 pp).
 - Ángulos. A favor de Edmonton Oilers: dominio de tiros o yardas (4.2 pp); perdio su ultimo juego (0.8 pp); racha en dosis (el mas caliente) (0.6 pp); gira del visitante (2+ seguidos de visita) (0.6 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); record en juegos cerrados (0.3 pp).
 - Ángulos. Del total: carga de 7 dias (suma) (-0.12 goles); castigos del anterior (suma/10) (-0.05 goles); volumen de tiros en sus juegos (-0.16 goles).

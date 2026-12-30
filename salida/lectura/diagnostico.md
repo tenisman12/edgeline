@@ -1,6 +1,6 @@
 # Diagnóstico de la corrida
 
-2026-12-30 03:48 CDMX. Se hace antes de escribir la lectura.
+2026-12-30 05:05 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - ABL: 2 partidos, último resultado 2026-12-28. Al día.
@@ -9,7 +9,7 @@
 - LIDOM: 2 partidos, último resultado 2026-12-29. Al día.
 - LIIGA: 5 partidos, último resultado 2026-12-29. Al día.
 - LMP: 5 partidos, último resultado 2026-12-29. Al día.
-- NBA: 15 partidos, último resultado 2026-12-28. Al día.
+- NBA: 15 partidos, último resultado 2026-12-28. Al día, con 10 partidos por revisar.
 - NCAAFB: 7 partidos, último resultado 2026-12-29. Al día.
 - NCAAMB: 5 partidos, último resultado 2026-12-29. Al día.
 - NFL: 1 partidos, último resultado 2026-12-28. Al día.
@@ -18,7 +18,16 @@
 - SHL: 6 partidos, último resultado 2026-12-28. Al día.
 
 **Partidos con algo por revisar**
-Ninguno.
+- NBA, Boston Celtics @ Chicago Bulls: falta el resultado de Chicago Bulls contra Atlanta Hawks del 2026-12-29
+- NBA, Philadelphia 76ers @ Phoenix Suns: falta el resultado de Philadelphia 76ers contra Sacramento Kings del 2026-12-29
+- NBA, Houston Rockets @ Golden State Warriors: falta el resultado de Houston Rockets contra Los Angeles Lakers del 2026-12-29
+- NBA, San Antonio Spurs @ Charlotte Hornets: falta el resultado de Charlotte Hornets contra Orlando Magic del 2026-12-29; falta el resultado de San Antonio Spurs contra Memphis Grizzlies del 2026-12-29
+- NBA, Milwaukee Bucks @ Atlanta Hawks: falta el resultado de Atlanta Hawks contra Chicago Bulls del 2026-12-29; falta el resultado de Milwaukee Bucks contra Oklahoma City Thunder del 2026-12-29
+- NBA, LA Clippers @ Cleveland Cavaliers: falta el resultado de LA Clippers contra Indiana Pacers del 2026-12-29
+- NBA, Orlando Magic @ Indiana Pacers: falta el resultado de Indiana Pacers contra LA Clippers del 2026-12-29; falta el resultado de Orlando Magic contra Charlotte Hornets del 2026-12-29
+- NBA, Brooklyn Nets @ Sacramento Kings: falta el resultado de Sacramento Kings contra Philadelphia 76ers del 2026-12-29; falta el resultado de Brooklyn Nets contra Portland Trail Blazers del 2026-12-29
+- NBA, Los Angeles Lakers @ New Orleans Pelicans: falta el resultado de Los Angeles Lakers contra Houston Rockets del 2026-12-29
+- NBA, Miami Heat @ Oklahoma City Thunder: falta el resultado de Oklahoma City Thunder contra Milwaukee Bucks del 2026-12-29; falta el resultado de Miami Heat contra Dallas Mavericks del 2026-12-29
 
 **Mercados donde no se le cree al modelo** (la probabilidad sale de la línea de la casa)
 - Total de NBA: el modelo promete 59 % y acierta 46 % en 482 casos
