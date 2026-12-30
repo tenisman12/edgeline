@@ -213,6 +213,13 @@ jobs:
         timeout-minutes: 5
         run: python utilidades/angulos_spread_vivo.py
 
+      # Consideracion aparte (30-dic-2026): cuotas de 2.10 o mas donde se juntan probabilidad, edge y angulos. No toca la lectura ni los picks.
+      - name: Detector de cuotas altas (probabilidad, edge y angulos)
+        id: cuotas_altas
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python utilidades/detector_cuotas_altas.py --hoy --calificar
+
       # Diagnostico ANTES de la lectura (28-dic-2026): frena el pick que salga con un dato que falta o un momio de otro juego.
       - name: Diagnostico de datos y modelo
         id: diagnostico
@@ -230,7 +237,7 @@ jobs:
           python utilidades/lectura_unica.py
 
       - name: Subir a main
-        run: bash utilidades/subir_a_main.sh "cuotas" "salida/historial_nhl_jugadores.csv modelos/totales_fuerza.json salida/totales_fuerza.json modelos/seguimiento_mls_k20.json salida/odds_snapshots_*.csv salida/cuotas_casas.json salida/cuotas_sharp_*.csv salida/odds_creditos.json salida/sgo_creditos.json salida/pinnacle_beisbol_*.csv salida/mercado_libros.json salida/mercado_publico.json salida/proximos.json salida/historial_capa_sombra.csv salida/capa_angulos.json salida/historial_picks.csv salida/historial_calificado.csv salida/track_record.json salida/historial_predicciones.csv salida/historial_predicciones_calificado.csv salida/decidir.json salida/historial_decidir.csv salida/historial_decidir_calificado.csv salida/picks_del_dia.json salida/historial_picks_dia.csv salida/historial_picks_dia_calificado.csv salida/publico.json salida/publico_*.csv salida/historial_breaks_calificado.csv salida/resumen/*.json salida/resumen/LEEME.md salida/totales_vs_linea.json salida/cobertura_datos.json salida/clv.json salida/clv_detalle.csv salida/pesos_dinamicos.json salida/historial_angulos.csv salida/historial_angulos_total.csv salida/angulos_vivo.json salida/espn_predictor_vivo.csv salida/cuotas_lmp_analisis.json salida/bayes_lmp.json salida/bayes_lmp_resumen.json salida/historial_bayes_lmp.csv salida/picks_selectos.json salida/historial_local_mas15_lmp.csv salida/local_mas15_lmp.json salida/historial_perro_carreras_lmp.csv salida/perro_carreras_lmp.json salida/spread_ncaamb_equipos.json salida/historial_spread_ncaamb.csv salida/spread_ncaamb.json salida/historial_angulos_spread.csv salida/angulos_spread.json salida/lectura.json salida/lectura/*.md salida/diagnostico_lectura.json salida/historial_lecturas.csv salida/historial_lecturas_calificado.csv"
+        run: bash utilidades/subir_a_main.sh "cuotas" "salida/historial_nhl_jugadores.csv modelos/totales_fuerza.json salida/totales_fuerza.json modelos/seguimiento_mls_k20.json salida/odds_snapshots_*.csv salida/cuotas_casas.json salida/cuotas_sharp_*.csv salida/odds_creditos.json salida/sgo_creditos.json salida/pinnacle_beisbol_*.csv salida/mercado_libros.json salida/mercado_publico.json salida/proximos.json salida/historial_capa_sombra.csv salida/capa_angulos.json salida/historial_picks.csv salida/historial_calificado.csv salida/track_record.json salida/historial_predicciones.csv salida/historial_predicciones_calificado.csv salida/decidir.json salida/historial_decidir.csv salida/historial_decidir_calificado.csv salida/picks_del_dia.json salida/historial_picks_dia.csv salida/historial_picks_dia_calificado.csv salida/publico.json salida/publico_*.csv salida/historial_breaks_calificado.csv salida/resumen/*.json salida/resumen/LEEME.md salida/totales_vs_linea.json salida/cobertura_datos.json salida/clv.json salida/clv_detalle.csv salida/pesos_dinamicos.json salida/historial_angulos.csv salida/historial_angulos_total.csv salida/angulos_vivo.json salida/espn_predictor_vivo.csv salida/cuotas_lmp_analisis.json salida/bayes_lmp.json salida/bayes_lmp_resumen.json salida/historial_bayes_lmp.csv salida/picks_selectos.json salida/historial_local_mas15_lmp.csv salida/local_mas15_lmp.json salida/historial_perro_carreras_lmp.csv salida/perro_carreras_lmp.json salida/spread_ncaamb_equipos.json salida/historial_spread_ncaamb.csv salida/spread_ncaamb.json salida/historial_angulos_spread.csv salida/angulos_spread.json salida/detector_cuotas_altas.json salida/detector_cuotas_altas_vivo.json salida/historial_detector_cuotas_altas.csv salida/lectura.json salida/lectura/*.md salida/diagnostico_lectura.json salida/historial_lecturas.csv salida/historial_lecturas_calificado.csv"
 
       - name: Publicar datos en la rama datos (una sola version, sin historial)
         run: |

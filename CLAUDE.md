@@ -99,6 +99,11 @@ Las secciones de abajo explican como se construye y se mide; no son instruccione
   `salida/angulos_spread.json`). NBA con linea de 10+: el que no cubrio el enfrentamiento anterior de la temporada, 1,140 de 2,075 (54.9 %). NCAAB: perro de
   10+ al que la linea le da 4+ puntos mas que las lineas pasadas, 600 de 1,068 (56.2 %). NFL: perro de +1.5 a +2.5 como pata de teaser de 6 puntos, 420 de
   539 (77.9 %; equilibrio 73.9 %). No se dan como pick; con 100 juegos de cada uno se le llevan a Alejandro. `trabajo/minar/2026-12-30_angulos_otros_deportes.md`.
+- Detector de cuotas altas (30-dic-2026, Alejandro: "donde se junten la probabilidad, el edge, el conjunto de angulos"): `utilidades/detector_cuotas_altas.py` ->
+  `salida/detector_cuotas_altas.json` (`--hoy` lo imprime). Ganador a 2.10 o mas en LMP, MLB, NHL, NFL, NBA, NCAAMB, NCAAF y futbol. Marca "3 de 3" cuando p >= 40 %,
+  EV >= 5 % con P(EV>0) >= 75 % y los angulos suman 1 pp o mas a favor. Fuera de muestra 454 de 1,006 (45.1 %, equilibrio 41.6 %, ROI +6.7 %, z 1.79: no llega a 2);
+  LMP 96 de 189 (+19.5 %); NFL y NBA pierden. CONSIDERACION aparte: no es pick y no entra a la lectura. Cuota 3.00 o mas: ROI -18 %.
+  Con 100 de "3 de 3" en vivo se le lleva a Alejandro. `trabajo/minar/2026-12-30_detector_cuotas_altas.md`.
 - Alto automatico: con 30+ picks en vivo y acierto por debajo del equilibrio de sus momios, deja de dar selectos.
 - Abridor de LMP (29-dic-2026, aprobado por Alejandro): `vigia_lmp.py` lo ve en la pizarra (unos 40 min antes), lanza pinnacle.yml y `bayes_lmp_sombra.py`
   lo usa sin captura a mano. `proximos_beisbol.py` usa la fecha de CDMX: con la UTC, desde las 18:00 se borraban los juegos de esa noche.
