@@ -179,3 +179,33 @@ _Lectura fija desde 2026-12-29 11:38: ya no cambia._
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
+
+---
+
+### Pinguins Bremerhaven @ Kölner Haie
+2026-12-31, 06:00 h CDMX
+
+- Pick 1: **Kölner Haie gana**: 59.8 % de probabilidad, sin momio todavía. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
+
+**Predicciones**
+- Marcador esperado: Pinguins Bremerhaven 2.7, Kölner Haie 3.2 (total 6.0)
+- Ganador: Kölner Haie, 59.8 % (nuestro modelo)
+- Total: Under 6.5, 58.3 % (promedio histórico de la liga)
+- Hándicap: Pinguins Bremerhaven +1.5, 62.3 % (promedio histórico de la liga)
+- Goles por equipo: Kölner Haie: Under 3.5, 54.5 % (promedio histórico de la liga)
+- Goles por equipo: Pinguins Bremerhaven: Over 2.5, 54.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Kölner Haie 59.8 %, marcador 2.8 a 3.1 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Pinguins Bremerhaven: récord 14-17, racha L1, últimos 10: 4-6 (anota 2.7, recibe 3.1). Osciladores: forma -0.10, ataque -0.03, defensa +0.18, diferencia últimos 5 -0.6, estable, RSI10 38.
+- Kölner Haie: récord 14-18, racha L3, últimos 10: 4-6 (anota 2.5, recibe 3.1). Osciladores: forma -0.20, ataque -0.31, defensa +0.02, diferencia últimos 5 -2.5, bajando, RSI10 40.
+- Entre ellos: Kölner Haie ganó 7 de 10.
+- Ángulos. A favor de Kölner Haie: gira del visitante (2+ seguidos de visita) (0.3 pp); sequia de anotacion (0.1 pp).
+- Ángulos. A favor de Pinguins Bremerhaven: revancha (perdio el ultimo cruce) (1.4 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (-0.11 goles).
+
+**Por qué Kölner Haie gana**
+- A favor: nuestro modelo por su cuenta le da 59.8 %.
+- En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._

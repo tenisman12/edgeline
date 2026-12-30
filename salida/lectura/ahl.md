@@ -2,97 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en AHL: 3 de 4 (75 %).
-
-### Charlotte Checkers @ Cleveland Monsters
-2026-12-28, 17:30 h CDMX · Rocket Arena
-
-- Pick 1: **Charlotte Checkers gana**: 55.2 % de probabilidad, sin momio todavía. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
-
-**Predicciones**
-- Marcador esperado: Charlotte Checkers 3.1, Cleveland Monsters 2.9 (total 6.0)
-- Ganador: Charlotte Checkers, 55.2 % (nuestro modelo)
-- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
-- Hándicap: Cleveland Monsters +1.5, 70.3 % (nuestro modelo)
-- Goles por equipo: Cleveland Monsters: Under 3.5, 65.6 % (nuestro modelo recalibrado)
-- Goles por equipo: Charlotte Checkers: Under 3.5, 60.2 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Charlotte Checkers 55.2 %, marcador 3.1 a 2.9 (visita, local). Es referencia, no otro pick.
-
-**Análisis**
-- Charlotte Checkers: récord 16-16, racha L1, últimos 10: 4-6 (anota 2.2, recibe 3.0). Osciladores: forma -0.23, ataque -0.28, defensa +0.22, diferencia últimos 5 -2.1, bajando, RSI10 35.
-- Cleveland Monsters: récord 12-16, racha W1, últimos 10: 3-7 (anota 2.5, recibe 4.2). Osciladores: forma -0.17, ataque -0.21, defensa +0.21, diferencia últimos 5 -1.3, estable, RSI10 16.
-- Entre ellos: Cleveland Monsters ganó 5 de 8.
-- Ángulos. A favor de Charlotte Checkers: tras perder por 4 o mas (2.9 pp); un dia de diferencia de descanso (0.2 pp).
-- Ángulos. A favor de Cleveland Monsters: tras prorroga o shootout (0.2 pp).
-- Ángulos. Del total: prorroga en el anterior (cuenta) (-0.06 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
-
-**Por qué Charlotte Checkers gana**
-- A favor: nuestro modelo por su cuenta le da 55.2 %; últimos 10: 4 ganados contra 3 del rival; la suma de ángulos va a favor (+2.8 pp).
-- En contra: nada medido.
-
-_Lectura fija desde 2026-12-28 14:25: ya no cambia._
-
----
-
-### Henderson Silver Knights @ Calgary Wranglers
-2026-12-28, 18:00 h CDMX · Scotiabank Saddledome
-
-- Pick 1: **Henderson Silver Knights gana**: 55.7 % de probabilidad, sin momio todavía. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
-
-**Predicciones**
-- Marcador esperado: Henderson Silver Knights 3.1, Calgary Wranglers 2.8 (total 6.0)
-- Ganador: Henderson Silver Knights, 55.7 % (nuestro modelo)
-- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
-- Hándicap: Calgary Wranglers +1.5, 69.9 % (nuestro modelo)
-- Goles por equipo: Calgary Wranglers: Under 3.5, 66.2 % (nuestro modelo recalibrado)
-- Goles por equipo: Henderson Silver Knights: Under 3.5, 60.7 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Henderson Silver Knights 55.7 %, marcador 3.1 a 2.8 (visita, local). Es referencia, no otro pick.
-
-**Análisis**
-- Henderson Silver Knights: récord 19-10, racha L1, últimos 10: 6-4 (anota 3.0, recibe 2.2). Osciladores: forma -0.10, ataque -0.16, defensa -0.11, diferencia últimos 5 -0.2, estable, RSI10 72.
-- Calgary Wranglers: récord 20-12, racha L1, últimos 10: 8-2 (anota 3.7, recibe 2.2). Osciladores: forma +0.40, ataque +0.20, defensa -0.35, diferencia últimos 5 +2.4, subiendo, RSI10 86.
-- Entre ellos: Calgary Wranglers ganó 6 de 14.
-- Ángulos. A favor de Calgary Wranglers: revancha (perdio el ultimo cruce) (0.3 pp); tras perder en prorroga/SO (0.2 pp); tras prorroga o shootout (0.2 pp).
-- Ángulos. A favor de Henderson Silver Knights: racha de victorias cortada (1.4 pp).
-- Ángulos. Del total: prorroga en el anterior (cuenta) (-0.06 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
-
-**Por qué Henderson Silver Knights gana**
-- A favor: nuestro modelo por su cuenta le da 55.7 %.
-- En contra: últimos 10: 6 ganados contra 8 del rival.
-
-_Lectura fija desde 2026-12-28 14:25: ya no cambia._
-
----
-
-### Rockford IceHogs @ Milwaukee Admirals
-2026-12-28, 18:30 h CDMX · UW-Milwaukee Panther Arena
-
-- Pick 1: **Milwaukee Admirals gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
-
-**Predicciones**
-- Marcador esperado: Rockford IceHogs 2.7, Milwaukee Admirals 3.2 (total 6.0)
-- Ganador: Milwaukee Admirals, 58.8 % (nuestro modelo)
-- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
-- Hándicap: Rockford IceHogs +1.5, 67.2 % (promedio histórico de la liga)
-- Goles por equipo: Milwaukee Admirals: Under 3.5, 61.4 % (nuestro modelo recalibrado)
-- Goles por equipo: Rockford IceHogs: Under 3.5, 73.6 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Milwaukee Admirals 58.8 %, marcador 2.5 a 3.3 (visita, local). Es referencia, no otro pick.
-
-**Análisis**
-- Rockford IceHogs: récord 13-18, racha W6, últimos 10: 6-4 (anota 3.6, recibe 3.5). Osciladores: forma +0.20, ataque +0.43, defensa +0.04, diferencia últimos 5 +3.4, subiendo, RSI10 52.
-- Milwaukee Admirals: récord 20-10, racha L1, últimos 10: 8-2 (anota 3.5, recibe 2.4). Osciladores: forma +0.25, ataque +0.32, defensa -0.12, diferencia últimos 5 +0.3, subiendo, RSI10 87.
-- Entre ellos: Milwaukee Admirals ganó 18 de 28.
-- Ángulos. A favor de Milwaukee Admirals: racha de 5+ victorias (0.6 pp); visita en segunda noche, local descansado (0.4 pp); carga de 7 dias (0.3 pp); revancha (perdio el ultimo cruce) (0.3 pp); tras perder en prorroga/SO (0.2 pp); regreso de pausa de 7+ dias (0.2 pp).
-- Ángulos. A favor de Rockford IceHogs: regreso a casa tras gira de 3+ (2.4 pp).
-- Ángulos. Del total: segunda noche (cuenta) (+0.08 goles); carga de 7 dias (suma) (+0.01 goles); prorroga en el anterior (cuenta) (-0.11 goles).
-
-**Por qué Milwaukee Admirals gana**
-- A favor: nuestro modelo por su cuenta le da 58.8 %; últimos 10: 8 ganados contra 6 del rival.
-- En contra: nada medido.
-
-_Lectura fija desde 2026-12-28 18:23: ya no cambia._
-
----
+Acierto de estas lecturas en AHL: 8 de 10 (80 %).
 
 ### Charlotte Checkers @ Cleveland Monsters
 2026-12-29, 17:30 h CDMX · Rocket Arena
@@ -306,16 +216,16 @@ _Lectura fija desde 2026-12-29 19:20: ya no cambia._
 ### Providence Bruins @ Wilkes-Barre/Scranton Penguins
 2026-12-30, 17:35 h CDMX · Mohegan Arena at Casey Plaza
 
-- Pick 1: **Wilkes-Barre/Scranton Penguins gana**: 50.3 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1: **Wilkes-Barre/Scranton Penguins gana**: 50.4 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 
 **Predicciones**
 - Marcador esperado: Providence Bruins 3.0, Wilkes-Barre/Scranton Penguins 3.0 (total 6.1)
-- Ganador: Wilkes-Barre/Scranton Penguins, 50.3 % (nuestro modelo)
+- Ganador: Wilkes-Barre/Scranton Penguins, 50.4 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: Providence Bruins +1.5, 70.3 % (promedio histórico de la liga)
 - Goles por equipo: Wilkes-Barre/Scranton Penguins: Under 3.5, 63.3 % (nuestro modelo recalibrado)
-- Goles por equipo: Providence Bruins: Under 3.5, 64.0 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Wilkes-Barre/Scranton Penguins 50.3 %, marcador 2.9 a 3.1 (visita, local). Es referencia, no otro pick.
+- Goles por equipo: Providence Bruins: Over 2.5, 58.3 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Wilkes-Barre/Scranton Penguins 50.4 %, marcador 2.9 a 3.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Providence Bruins: récord 16-15, racha L4, últimos 10: 3-7 (anota 2.4, recibe 3.1). Osciladores: forma -0.33, ataque -0.30, defensa +0.14, diferencia últimos 5 -2.4, bajando, RSI10 35.
@@ -326,8 +236,8 @@ _Lectura fija desde 2026-12-29 19:20: ya no cambia._
 - Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
 
 **Por qué Wilkes-Barre/Scranton Penguins gana**
-- A favor: nuestro modelo por su cuenta le da 50.3 %; últimos 10: 7 ganados contra 3 del rival.
-- En contra: la suma de ángulos va en contra (-9.8 pp); es casi un volado: 50.3 %.
+- A favor: nuestro modelo por su cuenta le da 50.4 %; últimos 10: 7 ganados contra 3 del rival.
+- En contra: la suma de ángulos va en contra (-9.8 pp); es casi un volado: 50.4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -336,16 +246,16 @@ _Lectura preliminar: se fija el día del partido._
 ### Henderson Silver Knights @ Calgary Wranglers
 2026-12-30, 18:00 h CDMX · Scotiabank Saddledome
 
-- Pick 1: **Henderson Silver Knights gana**: 53.3 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 1: **Henderson Silver Knights gana**: 53.2 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 
 **Predicciones**
 - Marcador esperado: Henderson Silver Knights 3.1, Calgary Wranglers 2.9 (total 5.9)
-- Ganador: Henderson Silver Knights, 53.3 % (nuestro modelo)
+- Ganador: Henderson Silver Knights, 53.2 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
-- Hándicap: Calgary Wranglers +1.5, 72.7 % (nuestro modelo)
-- Goles por equipo: Calgary Wranglers: Under 3.5, 65.7 % (nuestro modelo recalibrado)
-- Goles por equipo: Henderson Silver Knights: Under 3.5, 63.8 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Henderson Silver Knights 53.3 %, marcador 2.9 a 2.9 (visita, local). Es referencia, no otro pick.
+- Hándicap: Calgary Wranglers +1.5, 72.8 % (nuestro modelo)
+- Goles por equipo: Calgary Wranglers: Under 3.5, 65.6 % (nuestro modelo recalibrado)
+- Goles por equipo: Henderson Silver Knights: Over 2.5, 58.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Henderson Silver Knights 53.2 %, marcador 2.9 a 2.9 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Henderson Silver Knights: récord 19-11, racha L2, últimos 10: 6-4 (anota 2.9, recibe 2.3). Osciladores: forma -0.10, ataque -0.18, defensa -0.06, diferencia últimos 5 -1.6, estable, RSI10 65.
@@ -355,8 +265,8 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); tras paliza (cuenta) (-0.02 goles).
 
 **Por qué Henderson Silver Knights gana**
-- A favor: nuestro modelo por su cuenta le da 53.3 %; la suma de ángulos va a favor (+7.0 pp).
-- En contra: últimos 10: 6 ganados contra 8 del rival; es casi un volado: 53.3 %.
+- A favor: nuestro modelo por su cuenta le da 53.2 %; la suma de ángulos va a favor (+7.0 pp).
+- En contra: últimos 10: 6 ganados contra 8 del rival; es casi un volado: 53.2 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -365,28 +275,28 @@ _Lectura preliminar: se fija el día del partido._
 ### Syracuse Crunch @ Hamilton Hammers
 2026-12-30, 18:00 h CDMX · TD Coliseum
 
-- Pick 1: **Syracuse Crunch gana**: 56.3 % de probabilidad, sin momio todavía. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
+- Pick 1: **Syracuse Crunch gana**: 53.6 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 1,000 MXN solo a 1.87 (-115) o mejor.
 
 **Predicciones**
-- Marcador esperado: Syracuse Crunch 3.1, Hamilton Hammers 2.8 (total 5.9)
-- Ganador: Syracuse Crunch, 56.3 % (nuestro modelo)
+- Marcador esperado: Syracuse Crunch 3.0, Hamilton Hammers 2.8 (total 5.9)
+- Ganador: Syracuse Crunch, 53.6 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
-- Hándicap: Hamilton Hammers +1.5, 69.6 % (nuestro modelo)
-- Goles por equipo: Hamilton Hammers: Under 3.5, 67.4 % (nuestro modelo recalibrado)
-- Goles por equipo: Syracuse Crunch: Under 3.5, 62.5 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Syracuse Crunch 56.3 %, marcador 3.0 a 2.7 (visita, local). Es referencia, no otro pick.
+- Hándicap: Hamilton Hammers +1.5, 72.6 % (nuestro modelo)
+- Goles por equipo: Hamilton Hammers: Under 3.5, 66.3 % (nuestro modelo recalibrado)
+- Goles por equipo: Syracuse Crunch: Over 2.5, 57.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Syracuse Crunch 53.6 %, marcador 2.9 a 2.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Syracuse Crunch: récord 12-17, racha L2, últimos 10: 4-6 (anota 3.2, recibe 2.9). Osciladores: forma -0.07, ataque +0.06, defensa -0.03, diferencia últimos 5 +1.2, estable, RSI10 57.
-- Hamilton Hammers: récord 13-19, racha W1, últimos 10: 6-4 (anota 2.5, recibe 2.6). Osciladores: forma +0.28, ataque -0.04, defensa -0.28, diferencia últimos 5 -0.8, subiendo, RSI10 48.
+- Syracuse Crunch: récord 12-18, racha L3, últimos 10: 3-7 (anota 3.0, recibe 3.1). Osciladores: forma -0.17, ataque +0.03, defensa +0.07, diferencia últimos 5 -0.6, estable, RSI10 48.
+- Hamilton Hammers: récord 14-19, racha W2, últimos 10: 6-4 (anota 2.5, recibe 2.5). Osciladores: forma +0.25, ataque -0.07, defensa -0.30, diferencia últimos 5 +1.2, subiendo, RSI10 50.
 - Entre ellos: Hamilton Hammers ganó 1 de 4.
-- Ángulos. A favor de Hamilton Hammers: carga de 7 dias (0.3 pp); regreso de pausa de 7+ dias (0.2 pp).
-- Ángulos. A favor de Syracuse Crunch: gira del visitante (2+ seguidos de visita) (5.3 pp); ultimo juego de gira del visitante (1.9 pp); revancha (perdio el ultimo cruce) (0.3 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.01 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
+- Ángulos. A favor de Hamilton Hammers: tercer juego en 4 noches (1.5 pp); carga de 7 dias (0.3 pp); bajon tras ganarle a un fuerte (0.3 pp).
+- Ángulos. A favor de Syracuse Crunch: gira del visitante (2+ seguidos de visita) (5.3 pp); ultimo juego de gira del visitante (1.9 pp); tras ganar por mucho (0.5 pp); revancha (perdio el ultimo cruce) (0.3 pp).
+- Ángulos. Del total: segunda noche (cuenta) (+0.16 goles); carga de 7 dias (suma) (+0.02 goles); gira del visitante 3+ (-0.04 goles); tras paliza (cuenta) (-0.01 goles).
 
 **Por qué Syracuse Crunch gana**
-- A favor: nuestro modelo por su cuenta le da 56.3 %; la suma de ángulos va a favor (+7.0 pp).
-- En contra: últimos 10: 4 ganados contra 6 del rival.
+- A favor: nuestro modelo por su cuenta le da 53.6 %; la suma de ángulos va a favor (+5.8 pp).
+- En contra: últimos 10: 3 ganados contra 6 del rival; es casi un volado: 53.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -395,27 +305,28 @@ _Lectura preliminar: se fija el día del partido._
 ### Rochester Americans @ Hershey Bears
 2026-12-30, 18:00 h CDMX · Giant Center
 
-- Pick 1: **Rochester Americans gana**: 51.5 % de probabilidad, sin momio todavía. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
+- Pick 1: **Rochester Americans gana**: 51.1 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 
 **Predicciones**
 - Marcador esperado: Rochester Americans 3.1, Hershey Bears 3.1 (total 6.2)
-- Ganador: Rochester Americans, 51.5 % (nuestro modelo)
+- Ganador: Rochester Americans, 51.1 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
-- Hándicap: Hershey Bears +1.5, 73.7 % (nuestro modelo)
-- Goles por equipo: Hershey Bears: Under 3.5, 62.5 % (nuestro modelo recalibrado)
-- Goles por equipo: Rochester Americans: Under 3.5, 59.1 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Rochester Americans 51.5 %, marcador 3.1 a 3.2 (visita, local). Es referencia, no otro pick.
+- Hándicap: Hershey Bears +1.5, 74.0 % (nuestro modelo)
+- Goles por equipo: Hershey Bears: Under 3.5, 62.4 % (nuestro modelo recalibrado)
+- Goles por equipo: Rochester Americans: Over 2.5, 62.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Rochester Americans 51.1 %, marcador 3.1 a 3.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Rochester Americans: récord 21-10, racha W5, últimos 10: 8-2 (anota 4.1, recibe 2.6). Osciladores: forma +0.30, ataque +0.34, defensa -0.17, diferencia últimos 5 +2.0, subiendo, RSI10 90.
+- Rochester Americans: récord 22-10, racha W6, últimos 10: 8-2 (anota 4.0, recibe 2.6). Osciladores: forma +0.28, ataque +0.30, defensa -0.16, diferencia últimos 5 +1.6, subiendo, RSI10 89.
 - Hershey Bears: récord 18-12, racha L3, últimos 10: 6-4 (anota 3.5, recibe 2.9). Osciladores: forma +0.10, ataque +0.11, defensa -0.09, diferencia últimos 5 -0.6, estable, RSI10 65.
 - Entre ellos: Hershey Bears ganó 6 de 8.
-- Ángulos. A favor de Hershey Bears: frio contra caliente (hacia el frio) (1.4 pp); racha de 5+ victorias (0.6 pp); revancha (perdio el ultimo cruce) (0.3 pp).
-- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
+- Ángulos. A favor de Hershey Bears: tercer juego en 4 noches (1.5 pp); frio contra caliente (hacia el frio) (1.4 pp); racha de 5+ victorias (0.6 pp); visita en segunda noche, local descansado (0.4 pp); carga de 7 dias (0.3 pp); revancha (perdio el ultimo cruce) (0.3 pp).
+- Ángulos. A favor de Rochester Americans: gira del visitante (2+ seguidos de visita) (2.7 pp).
+- Ángulos. Del total: segunda noche (cuenta) (+0.08 goles); carga de 7 dias (suma) (+0.02 goles).
 
 **Por qué Rochester Americans gana**
-- A favor: nuestro modelo por su cuenta le da 51.5 %; últimos 10: 8 ganados contra 6 del rival.
-- En contra: la suma de ángulos va en contra (-2.2 pp); es casi un volado: 51.5 %.
+- A favor: nuestro modelo por su cuenta le da 51.1 %; últimos 10: 8 ganados contra 6 del rival.
+- En contra: la suma de ángulos va en contra (-1.8 pp); es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -424,16 +335,16 @@ _Lectura preliminar: se fija el día del partido._
 ### Belleville Senators @ Laval Rocket
 2026-12-30, 18:00 h CDMX · Place Bell
 
-- Pick 1: **Laval Rocket gana**: 60.2 % de probabilidad, sin momio todavía. Conviene desde 1.67 (-149). Monto: 1,000 MXN solo a 1.67 (-149) o mejor.
+- Pick 1: **Laval Rocket gana**: 60.3 % de probabilidad, sin momio todavía. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
 
 **Predicciones**
 - Marcador esperado: Belleville Senators 2.8, Laval Rocket 3.3 (total 6.1)
-- Ganador: Laval Rocket, 60.2 % (nuestro modelo)
+- Ganador: Laval Rocket, 60.3 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: Belleville Senators +1.5, 66.4 % (promedio histórico de la liga)
-- Goles por equipo: Laval Rocket: Under 3.5, 59.4 % (nuestro modelo recalibrado)
-- Goles por equipo: Belleville Senators: Under 3.5, 71.3 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Laval Rocket 60.2 %, marcador 2.6 a 3.6 (visita, local). Es referencia, no otro pick.
+- Goles por equipo: Laval Rocket: Under 3.5, 59.3 % (nuestro modelo recalibrado)
+- Goles por equipo: Belleville Senators: Over 2.5, 50.4 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Laval Rocket 60.3 %, marcador 2.6 a 3.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Belleville Senators: récord 15-16, racha W2, últimos 10: 6-4 (anota 3.2, recibe 3.1). Osciladores: forma +0.20, ataque +0.12, defensa -0.10, diferencia últimos 5 -0.1, subiendo, RSI10 52.
@@ -444,7 +355,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.06 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
 
 **Por qué Laval Rocket gana**
-- A favor: nuestro modelo por su cuenta le da 60.2 %.
+- A favor: nuestro modelo por su cuenta le da 60.3 %.
 - En contra: últimos 10: 4 ganados contra 6 del rival; la suma de ángulos va en contra (-4.9 pp).
 
 _Lectura preliminar: se fija el día del partido._
@@ -454,16 +365,16 @@ _Lectura preliminar: se fija el día del partido._
 ### Hartford Wolf Pack @ Springfield Thunderbirds
 2026-12-30, 18:05 h CDMX · MassMutual Center
 
-- Pick 1: **Springfield Thunderbirds gana**: 53.8 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 1,000 MXN solo a 1.86 (-116) o mejor.
+- Pick 1: **Springfield Thunderbirds gana**: 53.9 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 1,000 MXN solo a 1.86 (-116) o mejor.
 
 **Predicciones**
-- Marcador esperado: Hartford Wolf Pack 2.9, Springfield Thunderbirds 3.1 (total 6.0)
-- Ganador: Springfield Thunderbirds, 53.8 % (nuestro modelo)
+- Marcador esperado: Hartford Wolf Pack 2.9, Springfield Thunderbirds 3.1 (total 5.9)
+- Ganador: Springfield Thunderbirds, 53.9 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: Hartford Wolf Pack +1.5, 69.2 % (promedio histórico de la liga)
 - Goles por equipo: Springfield Thunderbirds: Under 3.5, 63.2 % (nuestro modelo recalibrado)
-- Goles por equipo: Hartford Wolf Pack: Under 3.5, 69.6 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Springfield Thunderbirds 53.8 %, marcador 2.7 a 3.1 (visita, local). Es referencia, no otro pick.
+- Goles por equipo: Hartford Wolf Pack: Over 2.5, 52.5 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Springfield Thunderbirds 53.9 %, marcador 2.7 a 3.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Hartford Wolf Pack: récord 16-16, racha L1, últimos 10: 4-6 (anota 2.7, recibe 3.1). Osciladores: forma -0.03, ataque +0.01, defensa -0.02, diferencia últimos 5 +0.5, estable, RSI10 41.
@@ -473,8 +384,8 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.06 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
 
 **Por qué Springfield Thunderbirds gana**
-- A favor: nuestro modelo por su cuenta le da 53.8 %; últimos 10: 7 ganados contra 4 del rival.
-- En contra: la suma de ángulos va en contra (-3.9 pp); es casi un volado: 53.8 %.
+- A favor: nuestro modelo por su cuenta le da 53.9 %; últimos 10: 7 ganados contra 4 del rival.
+- En contra: la suma de ángulos va en contra (-3.9 pp); es casi un volado: 53.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -483,16 +394,16 @@ _Lectura preliminar: se fija el día del partido._
 ### Chicago Wolves @ Milwaukee Admirals
 2026-12-30, 18:30 h CDMX · UW-Milwaukee Panther Arena
 
-- Pick 1: **Milwaukee Admirals gana**: 56.5 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
+- Pick 1: **Milwaukee Admirals gana**: 56.6 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
 
 **Predicciones**
 - Marcador esperado: Chicago Wolves 2.8, Milwaukee Admirals 3.1 (total 5.9)
-- Ganador: Milwaukee Admirals, 56.5 % (nuestro modelo)
+- Ganador: Milwaukee Admirals, 56.6 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: Chicago Wolves +1.5, 68.1 % (promedio histórico de la liga)
 - Goles por equipo: Milwaukee Admirals: Under 3.5, 62.3 % (nuestro modelo recalibrado)
-- Goles por equipo: Chicago Wolves: Under 3.5, 71.9 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Milwaukee Admirals 56.5 %, marcador 2.6 a 3.2 (visita, local). Es referencia, no otro pick.
+- Goles por equipo: Chicago Wolves: Over 2.5, 50.0 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Milwaukee Admirals 56.6 %, marcador 2.6 a 3.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Chicago Wolves: récord 14-16, racha L1, últimos 10: 5-5 (anota 3.0, recibe 3.0). Osciladores: forma +0.07, ataque +0.05, defensa -0.07, diferencia últimos 5 -0.2, estable, RSI10 50.
@@ -503,7 +414,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); tras paliza (cuenta) (-0.01 goles).
 
 **Por qué Milwaukee Admirals gana**
-- A favor: nuestro modelo por su cuenta le da 56.5 %; últimos 10: 8 ganados contra 5 del rival.
+- A favor: nuestro modelo por su cuenta le da 56.6 %; últimos 10: 8 ganados contra 5 del rival.
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -513,7 +424,7 @@ _Lectura preliminar: se fija el día del partido._
 ### San Jose Barracuda @ San Diego Gulls
 2026-12-30, 21:00 h CDMX · Pechanga Arena San Diego
 
-- Pick 1: **San Diego Gulls gana**: 52.1 % de probabilidad, sin momio todavía. Conviene desde 1.93 (-108). Monto: 1,000 MXN solo a 1.93 (-108) o mejor.
+- Pick 1: **San Diego Gulls gana**: 52.1 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
 
 **Predicciones**
 - Marcador esperado: San Jose Barracuda 3.2, San Diego Gulls 3.3 (total 6.5)
@@ -521,7 +432,7 @@ _Lectura preliminar: se fija el día del partido._
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: San Jose Barracuda +1.5, 69.1 % (promedio histórico de la liga)
 - Goles por equipo: San Diego Gulls: Under 3.5, 58.8 % (nuestro modelo recalibrado)
-- Goles por equipo: San Jose Barracuda: Under 3.5, 56.4 % (nuestro modelo)
+- Goles por equipo: San Jose Barracuda: Over 2.5, 65.2 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: San Diego Gulls 52.1 %, marcador 3.3 a 3.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -535,5 +446,211 @@ _Lectura preliminar: se fija el día del partido._
 **Por qué San Diego Gulls gana**
 - A favor: nuestro modelo por su cuenta le da 52.1 %.
 - En contra: últimos 10: 4 ganados contra 8 del rival; la suma de ángulos va en contra (-4.6 pp); es casi un volado: 52.1 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Abbotsford Canucks @ Manitoba Moose
+2026-12-31, 15:00 h CDMX · Canada Life Centre
+
+- Pick 1: **Manitoba Moose gana**: 52.3 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
+
+**Predicciones**
+- Marcador esperado: Abbotsford Canucks 2.9, Manitoba Moose 3.0 (total 6.0)
+- Ganador: Manitoba Moose, 52.3 % (nuestro modelo)
+- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
+- Hándicap: Abbotsford Canucks +1.5, 69.8 % (promedio histórico de la liga)
+- Goles por equipo: Manitoba Moose: Under 3.5, 63.7 % (nuestro modelo recalibrado)
+- Goles por equipo: Abbotsford Canucks: Over 2.5, 54.2 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Manitoba Moose 52.3 %, marcador 2.8 a 3.1 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Abbotsford Canucks: récord 15-16, racha L1, últimos 10: 6-4 (anota 3.3, recibe 2.8). Osciladores: forma +0.12, ataque +0.18, defensa -0.05, diferencia últimos 5 -0.2, estable, RSI10 62.
+- Manitoba Moose: récord 21-14, racha W1, últimos 10: 5-5 (anota 3.4, recibe 3.4). Osciladores: forma -0.05, ataque +0.14, defensa +0.14, diferencia últimos 5 -1.2, estable, RSI10 50.
+- Entre ellos: Manitoba Moose ganó 3 de 9.
+- Ángulos. A favor de Abbotsford Canucks: gira del visitante (2+ seguidos de visita) (5.3 pp); ida y vuelta: revancha inmediata (0.7 pp); revancha (perdio el ultimo cruce) (0.3 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); gira del visitante 3+ (-0.04 goles).
+
+**Por qué Manitoba Moose gana**
+- A favor: nuestro modelo por su cuenta le da 52.3 %.
+- En contra: últimos 10: 5 ganados contra 6 del rival; la suma de ángulos va en contra (-6.3 pp); es casi un volado: 52.3 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Chicago Wolves @ Rockford IceHogs
+2026-12-31, 16:00 h CDMX · BMO Center
+
+- Pick 1: **Chicago Wolves gana**: 54.1 % de probabilidad, sin momio todavía. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+
+**Predicciones**
+- Marcador esperado: Chicago Wolves 3.2, Rockford IceHogs 3.0 (total 6.1)
+- Ganador: Chicago Wolves, 54.1 % (nuestro modelo)
+- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
+- Hándicap: Rockford IceHogs +1.5, 71.1 % (nuestro modelo)
+- Goles por equipo: Rockford IceHogs: Under 3.5, 64.3 % (nuestro modelo recalibrado)
+- Goles por equipo: Chicago Wolves: Over 2.5, 63.5 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Chicago Wolves 54.1 %, marcador 3.2 a 3.0 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Chicago Wolves: récord 14-16, racha L1, últimos 10: 5-5 (anota 3.0, recibe 3.0). Osciladores: forma +0.07, ataque +0.05, defensa -0.07, diferencia últimos 5 -0.2, estable, RSI10 50.
+- Rockford IceHogs: récord 13-19, racha L1, últimos 10: 6-4 (anota 3.5, recibe 3.7). Osciladores: forma +0.20, ataque +0.40, defensa +0.12, diferencia últimos 5 +1.4, subiendo, RSI10 46.
+- Entre ellos: Rockford IceHogs ganó 9 de 26.
+- Ángulos. A favor de Chicago Wolves: racha de victorias cortada (1.4 pp); carga de 7 dias (0.3 pp); revancha (perdio el ultimo cruce) (0.3 pp).
+- Ángulos. A favor de Rockford IceHogs: tras perder por 4 o mas (2.9 pp); un dia de diferencia de descanso (0.2 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
+
+**Por qué Chicago Wolves gana**
+- A favor: nuestro modelo por su cuenta le da 54.1 %.
+- En contra: últimos 10: 5 ganados contra 6 del rival; la suma de ángulos va en contra (-1.0 pp); es casi un volado: 54.1 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Milwaukee Admirals @ Grand Rapids Griffins
+2026-12-31, 17:00 h CDMX · Van Andel Arena
+
+- Pick 1: **Grand Rapids Griffins gana**: 56.2 % de probabilidad, sin momio todavía. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
+
+**Predicciones**
+- Marcador esperado: Milwaukee Admirals 2.8, Grand Rapids Griffins 3.1 (total 5.9)
+- Ganador: Grand Rapids Griffins, 56.2 % (nuestro modelo)
+- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
+- Hándicap: Milwaukee Admirals +1.5, 68.3 % (promedio histórico de la liga)
+- Goles por equipo: Grand Rapids Griffins: Under 3.5, 62.7 % (nuestro modelo recalibrado)
+- Goles por equipo: Milwaukee Admirals: Under 2.5, 50.2 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Grand Rapids Griffins 56.2 %, marcador 2.6 a 3.2 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Milwaukee Admirals: récord 21-10, racha W1, últimos 10: 8-2 (anota 3.7, recibe 2.3). Osciladores: forma +0.23, ataque +0.34, defensa -0.14, diferencia últimos 5 +1.7, subiendo, RSI10 89.
+- Grand Rapids Griffins: récord 23-10, racha W1, últimos 10: 6-4 (anota 3.1, recibe 2.6). Osciladores: forma -0.05, ataque -0.18, defensa -0.04, diferencia últimos 5 -0.6, estable, RSI10 61.
+- Entre ellos: Grand Rapids Griffins ganó 13 de 24.
+- Ángulos. A favor de Grand Rapids Griffins: tras ganar por mucho (0.5 pp).
+- Ángulos. A favor de Milwaukee Admirals: revancha (perdio el ultimo cruce) (0.3 pp); un dia de diferencia de descanso (0.2 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
+
+**Por qué Grand Rapids Griffins gana**
+- A favor: nuestro modelo por su cuenta le da 56.2 %.
+- En contra: últimos 10: 6 ganados contra 8 del rival.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Colorado Eagles @ Tucson Roadrunners
+2026-12-31, 17:00 h CDMX · Tucson Convention Center Arena
+
+- Pick 1: **Tucson Roadrunners gana**: 57.1 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
+
+**Predicciones**
+- Marcador esperado: Colorado Eagles 2.9, Tucson Roadrunners 3.3 (total 6.1)
+- Ganador: Tucson Roadrunners, 57.1 % (nuestro modelo)
+- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
+- Hándicap: Colorado Eagles +1.5, 67.6 % (promedio histórico de la liga)
+- Goles por equipo: Tucson Roadrunners: Under 3.5, 60.4 % (nuestro modelo recalibrado)
+- Goles por equipo: Colorado Eagles: Over 2.5, 53.4 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Tucson Roadrunners 57.1 %, marcador 2.7 a 3.5 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Colorado Eagles: récord 12-20, racha L2, últimos 10: 3-7 (anota 3.3, recibe 3.9). Osciladores: forma -0.12, ataque +0.07, defensa +0.22, diferencia últimos 5 +0.0, estable, RSI10 35.
+- Tucson Roadrunners: récord 21-11, racha W3, últimos 10: 5-5 (anota 2.7, recibe 2.8). Osciladores: forma -0.12, ataque -0.19, defensa +0.08, diferencia últimos 5 -0.6, estable, RSI10 47.
+- Entre ellos: Tucson Roadrunners ganó 7 de 21.
+- Ángulos. A favor de Colorado Eagles: gira del visitante (2+ seguidos de visita) (2.7 pp); ida y vuelta: revancha inmediata (0.7 pp); carga de 7 dias (0.3 pp); revancha (perdio el ultimo cruce) (0.3 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles).
+
+**Por qué Tucson Roadrunners gana**
+- A favor: nuestro modelo por su cuenta le da 57.1 %; últimos 10: 5 ganados contra 3 del rival.
+- En contra: la suma de ángulos va en contra (-4.0 pp).
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Texas Stars @ Iowa Wild
+2026-12-31, 18:00 h CDMX · Casey’s Center
+
+- Pick 1: **Iowa Wild gana**: 52.9 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
+
+**Predicciones**
+- Marcador esperado: Texas Stars 2.9, Iowa Wild 3.0 (total 5.9)
+- Ganador: Iowa Wild, 52.9 % (nuestro modelo)
+- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
+- Hándicap: Texas Stars +1.5, 69.6 % (promedio histórico de la liga)
+- Goles por equipo: Iowa Wild: Under 3.5, 64.2 % (nuestro modelo recalibrado)
+- Goles por equipo: Texas Stars: Over 2.5, 51.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Iowa Wild 52.9 %, marcador 2.6 a 3.0 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Texas Stars: récord 8-23, racha L9, últimos 10: 1-9 (anota 1.6, recibe 3.0). Osciladores: forma -0.35, ataque -0.47, defensa -0.14, diferencia últimos 5 -1.1, bajando, RSI10 15.
+- Iowa Wild: récord 12-20, racha W1, últimos 10: 4-6 (anota 2.9, recibe 3.2). Osciladores: forma +0.00, ataque +0.07, defensa +0.04, diferencia últimos 5 +0.3, estable, RSI10 41.
+- Entre ellos: Iowa Wild ganó 11 de 19.
+- Ángulos. A favor de Texas Stars: gira del visitante (2+ seguidos de visita) (2.7 pp); ida y vuelta: revancha inmediata (0.7 pp); racha de 5+ derrotas (0.4 pp); carga de 7 dias (0.3 pp); revancha (perdio el ultimo cruce) (0.3 pp); tras perder en prorroga/SO (0.2 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.11 goles).
+
+**Por qué Iowa Wild gana**
+- A favor: nuestro modelo por su cuenta le da 52.9 %; últimos 10: 4 ganados contra 1 del rival.
+- En contra: la suma de ángulos va en contra (-4.6 pp); es casi un volado: 52.9 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### San Diego Gulls @ Coachella Valley Firebirds
+2026-12-31, 19:00 h CDMX · Acrisure Arena
+
+- Pick 1: **Coachella Valley Firebirds gana**: 52.6 % de probabilidad, sin momio todavía. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
+
+**Predicciones**
+- Marcador esperado: San Diego Gulls 3.1, Coachella Valley Firebirds 3.2 (total 6.3)
+- Ganador: Coachella Valley Firebirds, 52.6 % (nuestro modelo)
+- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
+- Hándicap: San Diego Gulls +1.5, 69.2 % (promedio histórico de la liga)
+- Goles por equipo: Coachella Valley Firebirds: Under 3.5, 60.5 % (nuestro modelo recalibrado)
+- Goles por equipo: San Diego Gulls: Over 2.5, 60.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Coachella Valley Firebirds 52.6 %, marcador 3.1 a 3.4 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- San Diego Gulls: récord 15-17, racha L2, últimos 10: 4-6 (anota 3.4, recibe 4.2). Osciladores: forma -0.10, ataque +0.02, defensa +0.35, diferencia últimos 5 -0.8, estable, RSI10 33.
+- Coachella Valley Firebirds: récord 16-17, racha W2, últimos 10: 3-7 (anota 3.0, recibe 3.4). Osciladores: forma -0.30, ataque -0.05, defensa +0.14, diferencia últimos 5 -0.0, bajando, RSI10 43.
+- Entre ellos: Coachella Valley Firebirds ganó 14 de 20.
+- Ángulos. A favor de San Diego Gulls: tras ganar por mucho (0.5 pp); revancha (perdio el ultimo cruce) (0.3 pp); tras perder en prorroga/SO (0.2 pp); tras prorroga o shootout (0.2 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); prorroga en el anterior (cuenta) (-0.06 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
+
+**Por qué Coachella Valley Firebirds gana**
+- A favor: nuestro modelo por su cuenta le da 52.6 %.
+- En contra: últimos 10: 3 ganados contra 4 del rival; la suma de ángulos va en contra (-1.2 pp); es casi un volado: 52.6 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### San Jose Barracuda @ Ontario Reign
+2026-12-31, 19:00 h CDMX · Toyota Arena
+
+- Pick 1: **Ontario Reign gana**: 54.0 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 1,000 MXN solo a 1.86 (-116) o mejor.
+
+**Predicciones**
+- Marcador esperado: San Jose Barracuda 3.0, Ontario Reign 3.2 (total 6.2)
+- Ganador: Ontario Reign, 54.0 % (nuestro modelo)
+- Total: Under 6.5, 56.9 % (promedio histórico de la liga)
+- Hándicap: San Jose Barracuda +1.5, 68.7 % (promedio histórico de la liga)
+- Goles por equipo: Ontario Reign: Under 3.5, 60.7 % (nuestro modelo recalibrado)
+- Goles por equipo: San Jose Barracuda: Over 2.5, 58.1 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Ontario Reign 54.0 %, marcador 2.9 a 3.4 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- San Jose Barracuda: récord 16-16, racha W2, últimos 10: 8-2 (anota 4.2, recibe 3.2). Osciladores: forma +0.45, ataque +0.46, defensa -0.14, diferencia últimos 5 +2.1, subiendo, RSI10 81.
+- Ontario Reign: récord 17-15, racha L1, últimos 10: 5-5 (anota 2.6, recibe 3.1). Osciladores: forma -0.07, ataque -0.13, defensa +0.17, diferencia últimos 5 -1.8, estable, RSI10 38.
+- Entre ellos: Ontario Reign ganó 8 de 18.
+- Ángulos. A favor de Ontario Reign: tras perder por 4 o mas (2.9 pp); revancha (perdio el ultimo cruce) (0.3 pp).
+- Ángulos. A favor de San Jose Barracuda: gira del visitante (2+ seguidos de visita) (5.3 pp); regreso a casa tras gira de 3+ (2.4 pp); ultimo juego de gira del visitante (1.9 pp).
+- Ángulos. Del total: carga de 7 dias (suma) (+0.02 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles); tras paliza (cuenta) (-0.01 goles).
+
+**Por qué Ontario Reign gana**
+- A favor: nuestro modelo por su cuenta le da 54.0 %.
+- En contra: últimos 10: 5 ganados contra 8 del rival; la suma de ángulos va en contra (-6.5 pp); es casi un volado: 54.0 %.
 
 _Lectura preliminar: se fija el día del partido._

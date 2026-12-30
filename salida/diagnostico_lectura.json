@@ -1,23 +1,30 @@
 {
- "generado": "2026-12-29T20:54",
+ "generado": "2026-12-30T03:48",
  "ligas": [
   {
+   "liga": "abl",
+   "partidos": 2,
+   "ultimo_resultado": "2026-12-28",
+   "atrasada": [],
+   "partidos_con_falla": 0
+  },
+  {
    "liga": "ahl",
-   "partidos": 8,
+   "partidos": 15,
    "ultimo_resultado": "2026-12-29",
    "atrasada": [],
    "partidos_con_falla": 0
   },
   {
    "liga": "del",
-   "partidos": 1,
+   "partidos": 2,
    "ultimo_resultado": "2026-12-29",
    "atrasada": [],
    "partidos_con_falla": 0
   },
   {
    "liga": "lidom",
-   "partidos": 3,
+   "partidos": 2,
    "ultimo_resultado": "2026-12-29",
    "atrasada": [],
    "partidos_con_falla": 0
@@ -31,21 +38,21 @@
   },
   {
    "liga": "lmp",
-   "partidos": 11,
+   "partidos": 5,
    "ultimo_resultado": "2026-12-29",
    "atrasada": [],
-   "partidos_con_falla": 2
+   "partidos_con_falla": 0
   },
   {
    "liga": "nba",
-   "partidos": 9,
+   "partidos": 15,
    "ultimo_resultado": "2026-12-28",
    "atrasada": [],
    "partidos_con_falla": 0
   },
   {
    "liga": "ncaafb",
-   "partidos": 3,
+   "partidos": 7,
    "ultimo_resultado": "2026-12-29",
    "atrasada": [],
    "partidos_con_falla": 0
@@ -58,8 +65,15 @@
    "partidos_con_falla": 0
   },
   {
+   "liga": "nfl",
+   "partidos": 1,
+   "ultimo_resultado": "2026-12-28",
+   "atrasada": [],
+   "partidos_con_falla": 0
+  },
+  {
    "liga": "nhl",
-   "partidos": 6,
+   "partidos": 13,
    "ultimo_resultado": "2026-12-29",
    "atrasada": [],
    "partidos_con_falla": 0
@@ -79,30 +93,7 @@
    "partidos_con_falla": 0
   }
  ],
- "partidos": [
-  {
-   "liga": "lmp",
-   "id": "mlbapi-850392",
-   "partido": "Yaquis de Obregon @ Venados de Mazatlan",
-   "fallas": [
-    {
-     "tipo": "total",
-     "motivo": "doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas"
-    }
-   ]
-  },
-  {
-   "liga": "lmp",
-   "id": "mlbapi-850248",
-   "partido": "Venados de Mazatlan @ Yaquis de Obregon",
-   "fallas": [
-    {
-     "tipo": "total",
-     "motivo": "doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas"
-    }
-   ]
-  }
- ],
+ "partidos": [],
  "mercados_frenados": [
   {
    "liga": "nba",
@@ -112,7 +103,7 @@
   {
    "liga": "ncaafb",
    "mercado": "Total",
-   "motivo": "total de NCAAFB: el modelo promete 59 % y acierta 49 % en 598 casos"
+   "motivo": "total de NCAAFB: el modelo promete 59 % y acierta 49 % en 599 casos"
   }
  ],
  "ultimos_30_dias": [
@@ -126,16 +117,16 @@
   {
    "liga": "ahl",
    "mercado": "Ganador",
-   "n": 158,
-   "promete": 0.559,
-   "acierta": 0.519
+   "n": 156,
+   "promete": 0.558,
+   "acierta": 0.526
   },
   {
    "liga": "ahl",
    "mercado": "Total",
-   "n": 158,
-   "promete": 0.575,
-   "acierta": 0.576
+   "n": 156,
+   "promete": 0.576,
+   "acierta": 0.596
   },
   {
    "liga": "atp",
@@ -154,16 +145,16 @@
   {
    "liga": "bundesliga",
    "mercado": "Ganador",
-   "n": 30,
-   "promete": 0.533,
-   "acierta": 0.467
+   "n": 27,
+   "promete": 0.54,
+   "acierta": 0.519
   },
   {
    "liga": "bundesliga",
    "mercado": "Total",
-   "n": 30,
-   "promete": 0.567,
-   "acierta": 0.533
+   "n": 27,
+   "promete": 0.566,
+   "acierta": 0.556
   },
   {
    "liga": "champions",
@@ -182,100 +173,100 @@
   {
    "liga": "del",
    "mercado": "Ganador",
-   "n": 74,
-   "promete": 0.621,
-   "acierta": 0.635
+   "n": 67,
+   "promete": 0.616,
+   "acierta": 0.657
   },
   {
    "liga": "del",
    "mercado": "Total",
-   "n": 74,
-   "promete": 0.601,
-   "acierta": 0.662
+   "n": 67,
+   "promete": 0.603,
+   "acierta": 0.627
   },
   {
    "liga": "laliga",
    "mercado": "Ganador",
-   "n": 37,
-   "promete": 0.528,
-   "acierta": 0.568
+   "n": 33,
+   "promete": 0.533,
+   "acierta": 0.606
   },
   {
    "liga": "laliga",
    "mercado": "Total",
-   "n": 37,
+   "n": 33,
    "promete": 0.565,
-   "acierta": 0.649
+   "acierta": 0.636
   },
   {
    "liga": "lidom",
    "mercado": "Ganador",
-   "n": 56,
+   "n": 54,
    "promete": 0.537,
-   "acierta": 0.571
+   "acierta": 0.556
   },
   {
    "liga": "ligamx",
    "mercado": "Ganador",
-   "n": 8,
-   "promete": 0.466,
-   "acierta": 0.625
+   "n": 6,
+   "promete": 0.436,
+   "acierta": 0.667
   },
   {
    "liga": "ligamx",
    "mercado": "Total",
-   "n": 8,
-   "promete": 0.557,
-   "acierta": 0.625
+   "n": 6,
+   "promete": 0.55,
+   "acierta": 0.667
   },
   {
    "liga": "ligue1",
    "mercado": "Ganador",
-   "n": 21,
-   "promete": 0.504,
-   "acierta": 0.476
+   "n": 18,
+   "promete": 0.515,
+   "acierta": 0.444
   },
   {
    "liga": "ligue1",
    "mercado": "Total",
-   "n": 21,
-   "promete": 0.592,
-   "acierta": 0.714
+   "n": 18,
+   "promete": 0.591,
+   "acierta": 0.722
   },
   {
    "liga": "liiga",
    "mercado": "Ganador",
-   "n": 84,
-   "promete": 0.581,
-   "acierta": 0.595
+   "n": 83,
+   "promete": 0.58,
+   "acierta": 0.59
   },
   {
    "liga": "liiga",
    "mercado": "Total",
-   "n": 84,
-   "promete": 0.624,
-   "acierta": 0.631
+   "n": 83,
+   "promete": 0.623,
+   "acierta": 0.627
   },
   {
    "liga": "lmp",
    "mercado": "Ganador",
    "n": 125,
-   "promete": 0.577,
-   "acierta": 0.552
+   "promete": 0.578,
+   "acierta": 0.568
   },
   {
    "liga": "lmp",
    "mercado": "Total",
-   "n": 95,
-   "promete": 0.565,
-   "acierta": 0.432
+   "n": 94,
+   "promete": 0.564,
+   "acierta": 0.447
   },
   {
    "liga": "lvbp",
    "mercado": "Ganador",
-   "n": 79,
-   "promete": 0.57,
-   "acierta": 0.646
+   "n": 75,
+   "promete": 0.571,
+   "acierta": 0.64
   },
   {
    "liga": "mls",
@@ -294,100 +285,100 @@
   {
    "liga": "nba",
    "mercado": "Ganador",
-   "n": 196,
+   "n": 186,
    "promete": 0.677,
-   "acierta": 0.622
+   "acierta": 0.629
   },
   {
    "liga": "nba",
    "mercado": "Total",
-   "n": 196,
-   "promete": 0.565,
-   "acierta": 0.439
+   "n": 186,
+   "promete": 0.564,
+   "acierta": 0.452
   },
   {
    "liga": "ncaafb",
    "mercado": "Ganador",
-   "n": 40,
+   "n": 41,
    "promete": 0.647,
-   "acierta": 0.75
+   "acierta": 0.756
   },
   {
    "liga": "ncaafb",
    "mercado": "Total",
-   "n": 40,
-   "promete": 0.599,
-   "acierta": 0.65
+   "n": 41,
+   "promete": 0.6,
+   "acierta": 0.659
   },
   {
    "liga": "ncaamb",
    "mercado": "Ganador",
-   "n": 171,
-   "promete": 0.849,
-   "acierta": 0.842
+   "n": 177,
+   "promete": 0.853,
+   "acierta": 0.853
   },
   {
    "liga": "ncaamb",
    "mercado": "Total",
-   "n": 159,
-   "promete": 0.592,
-   "acierta": 0.541
+   "n": 165,
+   "promete": 0.591,
+   "acierta": 0.558
   },
   {
    "liga": "nfl",
    "mercado": "Ganador",
-   "n": 72,
-   "promete": 0.651,
-   "acierta": 0.639
+   "n": 62,
+   "promete": 0.648,
+   "acierta": 0.613
   },
   {
    "liga": "nfl",
    "mercado": "Total",
-   "n": 72,
-   "promete": 0.589,
-   "acierta": 0.5
+   "n": 62,
+   "promete": 0.587,
+   "acierta": 0.516
   },
   {
    "liga": "nhl",
    "mercado": "Ganador",
-   "n": 201,
-   "promete": 0.569,
-   "acierta": 0.632
+   "n": 207,
+   "promete": 0.568,
+   "acierta": 0.628
   },
   {
    "liga": "nhl",
    "mercado": "Total",
-   "n": 201,
+   "n": 207,
    "promete": 0.57,
-   "acierta": 0.527
+   "acierta": 0.517
   },
   {
    "liga": "premier",
    "mercado": "Ganador",
-   "n": 59,
-   "promete": 0.485,
-   "acierta": 0.458
+   "n": 53,
+   "promete": 0.492,
+   "acierta": 0.472
   },
   {
    "liga": "premier",
    "mercado": "Total",
-   "n": 59,
-   "promete": 0.574,
-   "acierta": 0.525
+   "n": 53,
+   "promete": 0.575,
+   "acierta": 0.528
   },
   {
    "liga": "seriea",
    "mercado": "Ganador",
-   "n": 36,
-   "promete": 0.5,
-   "acierta": 0.417
+   "n": 32,
+   "promete": 0.496,
+   "acierta": 0.406
   },
   {
    "liga": "seriea",
    "mercado": "Total",
-   "n": 36,
-   "promete": 0.577,
-   "acierta": 0.417
+   "n": 32,
+   "promete": 0.579,
+   "acierta": 0.469
   },
   {
    "liga": "shl",
@@ -406,16 +397,16 @@
   {
    "liga": "wta",
    "mercado": "Ganador",
-   "n": 20,
-   "promete": 0.611,
-   "acierta": 0.55
+   "n": 19,
+   "promete": 0.613,
+   "acierta": 0.526
   },
   {
    "liga": "wta",
    "mercado": "Total",
-   "n": 20,
-   "promete": 0.594,
-   "acierta": 0.55
+   "n": 19,
+   "promete": 0.595,
+   "acierta": 0.579
   }
  ]
 }
