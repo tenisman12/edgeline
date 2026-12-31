@@ -387,21 +387,21 @@ _Lectura preliminar: se fija el día del partido._
 ### Caneros de los Mochis @ Algodoneros de Guasave
 2026-12-30, 20:30 h CDMX · Kuroda Park
 
-- Pick 1, total: **Under 10**: 60.0 % de probabilidad, momio 1.85 (-118), EV +10.8 %. Conviene desde 1.67 (-149). Monto: 1,000 MXN.
+- Pick 1, total: ★ **Under 10**: 60.2 % de probabilidad, momio 1.85 (-118), EV +11.2 %. Conviene desde 1.67 (-149). Monto: 1,000 MXN.
 - Pick 2, moneyline: **Algodoneros de Guasave gana**: 50.0 % de probabilidad, momio 1.87 (-115) en pinnacle, EV -6.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
-- **El mejor de los dos: Under 10.** Es más probable: 60.0 % contra 50.0 %; valor esperado +10.8 % contra -6.5 %.
+- **El mejor de los dos: Under 10.** Llega a 60 % y paga 1.80 o más; es más probable: 60.2 % contra 50.0 %; valor esperado +11.2 % contra -6.5 %.
 
 **Predicciones**
 - Marcador esperado: Caneros de los Mochis 4.6, Algodoneros de Guasave 4.6 (total 9.2)
 - Ganador: Algodoneros de Guasave, 50.0 % (línea de la casa sin comisión)
-- Total: Under 10, 60.0 % (modelo bayesiano de LMP)
+- Total: Under 10, 60.2 % (modelo bayesiano de LMP)
 - Hándicap: Caneros de los Mochis +1.5, 66.8 % (línea de la casa sin comisión)
 - Carreras por equipo: Algodoneros de Guasave: Over 4.5, 50.3 % (nuestro modelo recalibrado)
 - Carreras por equipo: Caneros de los Mochis: Under 4.5, 50.4 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Algodoneros de Guasave 52.7 %, marcador 4.8 a 4.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Abridores: sin anunciar (Caneros de los Mochis) y sin anunciar (Algodoneros de Guasave).
+- Abridores: Nico Tellache (Caneros de los Mochis) y Tadeo Sanchez (Algodoneros de Guasave).
 - Caneros de los Mochis: récord 38-29, racha L1, últimos 10: 4-6 (anota 3.6, recibe 4.7). Osciladores: forma -0.17, ataque -0.35, defensa -0.05, diferencia últimos 5 -1.2, estable, RSI10 33.
 - Algodoneros de Guasave: récord 36-28, racha W1, últimos 10: 3-7 (anota 4.7, recibe 5.3). Osciladores: forma -0.27, ataque -0.05, defensa +0.07, diferencia últimos 5 -1.5, bajando, RSI10 38.
 - Entre ellos: Algodoneros de Guasave ganó 47 de 87.
@@ -417,4 +417,4 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 52.7 %.
 - En contra: últimos 10: 3 ganados contra 4 del rival; la suma de ángulos va en contra (-1.9 pp); al momio de hoy (1.87) el valor esperado es -6.5 %; es casi un volado: 50.0 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 19:17: ya no cambia._
