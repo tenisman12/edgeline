@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-30 18:58 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-30 19:13 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
@@ -185,8 +185,8 @@ Actualizado 2026-12-30 18:58 CDMX. El análisis completo de cada partido está e
   - Mercados: TPS gana 62.5 % · Under 6.5 67.8 % · HPK +1.5 59.9 % · TPS: Over 2.5 61.1 % · HPK: Under 2.5 52.8 %
 - LMP 19:30, Aguilas de Mexicali @ Charros de Jalisco: Over 12 56.5 % + Charros de Jalisco gana 50.8 % (fija)
   - Mercados: Charros de Jalisco gana 50.8 % a 1.84 · Over 12 56.5 % a 1.88 · Aguilas de Mexicali +1.5 62.8 % a 1.48 · Charros de Jalisco: Over 4.5 67.5 % · Aguilas de Mexicali: Over 4.5 68.0 %
-- LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Under 10.5 56.5 % + Tomateros de Culiacan gana 66.8 % (preliminar)
-  - Mercados: Tomateros de Culiacan gana 66.8 % a 1.39 · Under 10.5 56.5 % a 1.87 · Tomateros de Culiacan -1.5 53.6 % a 1.74 · Tomateros de Culiacan: Over 4.5 60.9 % · Mayos de Navojoa: Under 4.5 58.0 %
+- LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Under 10.5 54.3 % + Tomateros de Culiacan gana 66.8 % (fija)
+  - Mercados: Tomateros de Culiacan gana 66.8 % a 1.39 · Under 10.5 54.3 % a 1.87 · Tomateros de Culiacan -1.5 53.6 % a 1.74 · Tomateros de Culiacan: Over 4.5 60.9 % · Mayos de Navojoa: Under 4.5 58.0 %
 - LMP 20:10, Venados de Mazatlan @ Yaquis de Obregon: Under 10 59.4 % + Yaquis de Obregon gana 51.0 % (preliminar)
   - Mercados: Yaquis de Obregon gana 51.0 % a 1.83 · Under 10 59.4 % a 1.85 · Venados de Mazatlan +1.5 64.0 % a 1.45 · Yaquis de Obregon: Over 4.5 61.3 % · Venados de Mazatlan: Under 4.5 62.6 %
 - LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Under 9.5 53.1 % + Naranjeros de Hermosillo gana 59.4 % (preliminar)

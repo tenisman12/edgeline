@@ -276,21 +276,21 @@ _Lectura fija desde 2026-12-30 18:42: ya no cambia._
 ### Mayos de Navojoa @ Tomateros de Culiacan
 2026-12-30, 20:05 h CDMX · Estadio Juan Ley Fong
 
-- Pick 1, total: **Under 10.5**: 56.5 % de probabilidad, momio 1.87 (-115), EV +5.7 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN.
+- Pick 1, total: **Under 10.5**: 54.3 % de probabilidad, momio 1.87 (-115), EV +1.6 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN.
 - Pick 2, moneyline: **Tomateros de Culiacan gana**: 66.8 % de probabilidad, momio 1.39 (-259) en pinnacle, EV -7.4 %. Conviene desde 1.50 (-200). Monto: 1,000 MXN solo a 1.50 (-200) o mejor.
-- **El mejor de los dos: Under 10.5.** Aunque es menos probable: 56.5 % contra 66.8 %; el otro paga muy poco (1.39); valor esperado +5.7 % contra -7.4 %.
+- **El mejor de los dos: Under 10.5.** Aunque es menos probable: 54.3 % contra 66.8 %; el otro paga muy poco (1.39); valor esperado +1.6 % contra -7.4 %.
 
 **Predicciones**
-- Marcador esperado: Mayos de Navojoa 4.4, Tomateros de Culiacan 5.7 (total 10.1)
+- Marcador esperado: Mayos de Navojoa 4.6, Tomateros de Culiacan 5.8 (total 10.4)
 - Ganador: Tomateros de Culiacan, 66.8 % (línea de la casa sin comisión)
-- Total: Under 10.5, 56.5 % (modelo bayesiano de LMP)
+- Total: Under 10.5, 54.3 % (modelo bayesiano de LMP)
 - Hándicap: Tomateros de Culiacan -1.5, 53.6 % (línea de la casa sin comisión)
 - Carreras por equipo: Tomateros de Culiacan: Over 4.5, 60.9 % (nuestro modelo recalibrado)
 - Carreras por equipo: Mayos de Navojoa: Under 4.5, 58.0 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Tomateros de Culiacan 68.4 %, marcador 4.1 a 6.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Abridores: sin anunciar (Mayos de Navojoa) y sin anunciar (Tomateros de Culiacan).
+- Abridores: Elian Leyva (Mayos de Navojoa) y Luis Cessa (Tomateros de Culiacan).
 - Mayos de Navojoa: récord 25-42, racha L1, últimos 10: 5-5 (anota 4.2, recibe 6.1). Osciladores: forma +0.15, ataque -0.10, defensa +0.06, diferencia últimos 5 -0.7, estable, RSI10 28.
 - Tomateros de Culiacan: récord 38-28, racha W1, últimos 10: 6-4 (anota 4.5, recibe 3.5). Osciladores: forma +0.07, ataque -0.26, defensa -0.30, diferencia últimos 5 -1.3, estable, RSI10 73.
 - Entre ellos: Tomateros de Culiacan ganó 61 de 113.
@@ -300,13 +300,13 @@ _Lectura fija desde 2026-12-30 18:42: ya no cambia._
 
 **Por qué Under 10.5**
 - A favor: sus últimos 10 juegos promedian 9.2 en total.
-- En contra: los ángulos del total suman +0.99.
+- En contra: los ángulos del total suman +0.99; es casi un volado: 54.3 %.
 
 **Por qué Tomateros de Culiacan gana**
 - A favor: nuestro modelo por su cuenta le da 68.4 %; últimos 10: 6 ganados contra 5 del rival.
 - En contra: la suma de ángulos va en contra (-2.6 pp); al momio de hoy (1.39) el valor esperado es -7.4 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 19:13: ya no cambia._
 
 ---
 
