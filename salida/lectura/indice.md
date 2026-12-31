@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-30 18:00 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-30 18:42 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
@@ -161,9 +161,9 @@ Actualizado 2026-12-30 18:00 CDMX. El análisis completo de cada partido está e
   - Mercados: Rochester Americans gana 51.1 % · Under 6.5 56.9 % · Hershey Bears +1.5 74.0 % · Hershey Bears: Under 3.5 62.4 % · Rochester Americans: Over 2.5 62.7 %
 - AHL 18:00, Belleville Senators @ Laval Rocket: Laval Rocket gana 60.3 % + Under 6.5 56.9 % (fija)
   - Mercados: Laval Rocket gana 60.3 % · Under 6.5 56.9 % · Belleville Senators +1.5 66.4 % · Laval Rocket: Under 3.5 59.3 % · Belleville Senators: Over 2.5 50.4 %
-- AHL 18:05, Hartford Wolf Pack @ Springfield Thunderbirds: Springfield Thunderbirds gana 53.9 % + Under 6.5 56.9 % (preliminar)
+- AHL 18:05, Hartford Wolf Pack @ Springfield Thunderbirds: Springfield Thunderbirds gana 53.9 % + Under 6.5 56.9 % (fija)
   - Mercados: Springfield Thunderbirds gana 53.9 % · Under 6.5 56.9 % · Hartford Wolf Pack +1.5 69.2 % · Springfield Thunderbirds: Under 3.5 63.2 % · Hartford Wolf Pack: Over 2.5 52.5 %
-- AHL 18:30, Chicago Wolves @ Milwaukee Admirals: Milwaukee Admirals gana 56.6 % + Under 6.5 56.9 % (preliminar)
+- AHL 18:30, Chicago Wolves @ Milwaukee Admirals: Milwaukee Admirals gana 56.6 % + Under 6.5 56.9 % (fija)
   - Mercados: Milwaukee Admirals gana 56.6 % · Under 6.5 56.9 % · Chicago Wolves +1.5 68.1 % · Milwaukee Admirals: Under 3.5 62.3 % · Chicago Wolves: Over 2.5 50.0 %
 - AHL 21:00, San Jose Barracuda @ San Diego Gulls: San Diego Gulls gana 52.1 % + Under 6.5 56.9 % (preliminar)
   - Mercados: San Diego Gulls gana 52.1 % · Under 6.5 56.9 % · San Jose Barracuda +1.5 69.1 % · San Diego Gulls: Under 3.5 58.8 % · San Jose Barracuda: Over 2.5 65.2 %
@@ -183,8 +183,8 @@ Actualizado 2026-12-30 18:00 CDMX. El análisis completo de cada partido está e
   - Mercados: SaiPa gana 57.6 % · Under 6.5 68.6 % · Lukko +1.5 66.0 % · SaiPa: Over 2.5 57.1 % · Lukko: Under 2.5 50.6 %
 - LIIGA 10:30, HPK @ TPS: TPS gana 62.5 % (fija)
   - Mercados: TPS gana 62.5 % · Under 6.5 67.8 % · HPK +1.5 59.9 % · TPS: Over 2.5 61.1 % · HPK: Under 2.5 52.8 %
-- LMP 19:30, Aguilas de Mexicali @ Charros de Jalisco: Over 12 56.4 % + Charros de Jalisco gana 50.8 % (preliminar)
-  - Mercados: Charros de Jalisco gana 50.8 % a 1.84 · Over 12 56.4 % a 1.88 · Aguilas de Mexicali +1.5 62.8 % a 1.48 · Charros de Jalisco: Over 4.5 67.5 % · Aguilas de Mexicali: Over 4.5 68.0 %
+- LMP 19:30, Aguilas de Mexicali @ Charros de Jalisco: Over 12 56.5 % + Charros de Jalisco gana 50.8 % (fija)
+  - Mercados: Charros de Jalisco gana 50.8 % a 1.84 · Over 12 56.5 % a 1.88 · Aguilas de Mexicali +1.5 62.8 % a 1.48 · Charros de Jalisco: Over 4.5 67.5 % · Aguilas de Mexicali: Over 4.5 68.0 %
 - LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Under 10.5 56.5 % + Tomateros de Culiacan gana 66.8 % (preliminar)
   - Mercados: Tomateros de Culiacan gana 66.8 % a 1.39 · Under 10.5 56.5 % a 1.87 · Tomateros de Culiacan -1.5 53.6 % a 1.74 · Tomateros de Culiacan: Over 4.5 60.9 % · Mayos de Navojoa: Under 4.5 58.0 %
 - LMP 20:10, Venados de Mazatlan @ Yaquis de Obregon: Under 10 59.6 % + Yaquis de Obregon gana 51.0 % (preliminar)

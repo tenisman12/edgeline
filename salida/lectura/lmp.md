@@ -239,21 +239,21 @@ _Lectura fija desde 2026-12-29 19:39: ya no cambia._
 ### Aguilas de Mexicali @ Charros de Jalisco
 2026-12-30, 19:30 h CDMX · Estadio Panamericano de los Charros
 
-- Pick 1, total: **Over 12**: 56.4 % de probabilidad, momio 1.88 (-114), EV +5.9 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN.
+- Pick 1, total: **Over 12**: 56.5 % de probabilidad, momio 1.88 (-114), EV +6.1 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN.
 - Pick 2, moneyline: **Charros de Jalisco gana**: 50.8 % de probabilidad, momio 1.84 (-119) en pinnacle, EV -6.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
-- **El mejor de los dos: Over 12.** Es más probable: 56.4 % contra 50.8 %; valor esperado +5.9 % contra -6.5 %.
+- **El mejor de los dos: Over 12.** Es más probable: 56.5 % contra 50.8 %; valor esperado +6.1 % contra -6.5 %.
 
 **Predicciones**
 - Marcador esperado: Aguilas de Mexicali 6.9, Charros de Jalisco 7.0 (total 13.9)
 - Ganador: Charros de Jalisco, 50.8 % (línea de la casa sin comisión)
-- Total: Over 12, 56.4 % (modelo bayesiano de LMP)
+- Total: Over 12, 56.5 % (modelo bayesiano de LMP)
 - Hándicap: Aguilas de Mexicali +1.5, 62.8 % (línea de la casa sin comisión)
 - Carreras por equipo: Charros de Jalisco: Over 4.5, 67.5 % (nuestro modelo recalibrado)
 - Carreras por equipo: Aguilas de Mexicali: Over 4.5, 68.0 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Charros de Jalisco 53.4 %, marcador 7.3 a 6.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Abridores: sin anunciar (Aguilas de Mexicali) y sin anunciar (Charros de Jalisco).
+- Abridores: Valente Bellozo (Aguilas de Mexicali) y Luis Ivan Rodriguez (Charros de Jalisco).
 - Aguilas de Mexicali: récord 38-29, racha L2, últimos 10: 4-6 (anota 3.8, recibe 4.9). Osciladores: forma -0.18, ataque -0.31, defensa +0.18, diferencia últimos 5 -2.4, bajando, RSI10 36.
 - Charros de Jalisco: récord 35-32, racha W7, últimos 10: 8-2 (anota 8.6, recibe 5.4). Osciladores: forma +0.30, ataque +0.59, defensa -0.12, diferencia últimos 5 +8.9, subiendo, RSI10 77.
 - Entre ellos: Charros de Jalisco ganó 70 de 137.
@@ -269,7 +269,7 @@ _Lectura fija desde 2026-12-29 19:39: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 53.4 %; últimos 10: 8 ganados contra 4 del rival.
 - En contra: la suma de ángulos va en contra (-8.3 pp); al momio de hoy (1.84) el valor esperado es -6.5 %; es casi un volado: 50.8 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 18:42: ya no cambia._
 
 ---
 
