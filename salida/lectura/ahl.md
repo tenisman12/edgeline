@@ -245,7 +245,7 @@ _Lectura fija desde 2026-12-29 19:20: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 59.7 %; sus últimos 10 juegos promedian 6.0 en total; los ángulos del total suman -0.11.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 17:24: ya no cambia._
 
 ---
 
@@ -280,7 +280,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 61.7 %; sus últimos 10 juegos promedian 5.6 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 17:24: ya no cambia._
 
 ---
 
@@ -316,7 +316,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 62.5 %; sus últimos 10 juegos promedian 5.5 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 17:24: ya no cambia._
 
 ---
 
@@ -352,7 +352,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 57.1 %.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 17:24: ya no cambia._
 
 ---
 
@@ -388,7 +388,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 58.6 %; sus últimos 10 juegos promedian 6.1 en total; los ángulos del total suman -0.11.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 17:24: ya no cambia._
 
 ---
 

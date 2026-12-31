@@ -503,7 +503,7 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Ganador: UConn Huskies, 76.0 % (línea de la casa sin comisión)
 - Total: Over 147.5, 50.0 % (línea de la casa sin comisión)
 - Hándicap: UConn Huskies -8.5, 51.5 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: UConn Huskies 82.2 %, marcador 78.0 a 71.0 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: UConn Huskies 82.2 %, marcador 77.9 a 71.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - UConn Huskies: récord 9-4, racha W1, últimos 10: 6-4 (anota 81.0, recibe 68.3). Osciladores: forma -0.25, ataque +0.07, defensa +0.05, diferencia últimos 5 +9.3, bajando, RSI10 77.

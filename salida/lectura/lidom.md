@@ -97,7 +97,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 54.0 %.
 - En contra: últimos 10: 5 ganados contra 6 del rival; es casi un volado: 54.7 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 17:24: ya no cambia._
 
 ---
 
@@ -130,4 +130,4 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 52.2 %; la suma de ángulos va a favor (+2.0 pp).
 - En contra: es casi un volado: 54.7 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 17:24: ya no cambia._

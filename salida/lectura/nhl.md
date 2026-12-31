@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NHL: 13 de 26 (50 %).
+Acierto de estas lecturas en NHL: 15 de 28 (54 %).
 
 ### Columbus Blue Jackets @ Montreal Canadiens
 2026-12-29, 18:00 h CDMX · Bell Centre
@@ -604,7 +604,7 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Ottawa Senators: récord 24-16, racha W1, últimos 10: 6-4 (anota 3.2, recibe 2.0). Osciladores: forma +0.03, ataque +0.01, defensa -0.27, diferencia últimos 5 -0.4, estable, RSI10 73.
 - Entre ellos: Ottawa Senators ganó 13 de 21.
 - Bajas. Pittsburgh Penguins: Samuel Girard (Injured Reserve), Rickard Rakell (Injured Reserve), Blake Lizotte (Injured Reserve), Owen Pickering (Out), Egor Chinakhov (Injured Reserve). Ottawa Senators: William Eklund (Injured Reserve), Warren Foegele (Injured Reserve).
-- Mercado: Ottawa Senators pasó de 63.1 % a 64.5 % desde la apertura; total quieto en 6.5; 94 % de los boletos al ganador van con Ottawa Senators; 81 % de los boletos del total van al Over.
+- Mercado: Ottawa Senators pasó de 63.1 % a 64.5 % desde la apertura; total quieto en 6.5; 94 % de los boletos al ganador van con Ottawa Senators; 78 % de los boletos del total van al Over.
 - Ángulos. A favor de Ottawa Senators: Ottawa Senators domina más que Pittsburgh Penguins en tiros o yardas (0.8 pp); Ottawa Senators ha ganado más juegos cerrados que Pittsburgh Penguins (0.6 pp); Ottawa Senators trae más victorias de las que dice su diferencial que Pittsburgh Penguins (0.4 pp); Ottawa Senators trae más castigos que Pittsburgh Penguins en su último partido (0.1 pp).
 - Ángulos. A favor de Pittsburgh Penguins: Ottawa Senators viene con mejor conversión que Pittsburgh Penguins (1.3 pp); Ottawa Senators llega con mejor racha que Pittsburgh Penguins: 1 victoria contra 3 derrotas (0.8 pp); Pittsburgh Penguins perdió su último juego y Ottawa Senators no (0.8 pp); Pittsburgh Penguins perdió el último cruce contra Ottawa Senators (0.1 pp); Ottawa Senators ha rendido más de lo que esperaba el modelo que Pittsburgh Penguins en sus últimos 10 (0.1 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); castigos del partido anterior contra lo normal (+0.02 goles); conversion de tiros en sus juegos (-0.08 goles); volumen de tiros en sus juegos (-0.18 goles).
@@ -682,7 +682,7 @@ _Lectura preliminar: se fija el día del partido._
 - Tampa Bay Lightning: récord 20-20, racha L5, últimos 10: 3-7 (anota 2.8, recibe 3.5). Osciladores: forma -0.25, ataque -0.04, defensa +0.22, diferencia últimos 5 -2.6, bajando, RSI10 37.
 - Entre ellos: Tampa Bay Lightning ganó 27 de 39.
 - Bajas. Montreal Canadiens: Ivan Demidov (Injured Reserve), Dylan Larkin (Injured Reserve), Juraj Slafkovsky (Out), Kaiden Guhle (Injured Reserve). Tampa Bay Lightning: Jake Guentzel (Day-To-Day), Brandon Hagel (Day-To-Day), Charle-Edouard D'Astous (Day-To-Day), Nikita Kucherov (Suspension), Sam O'Reilly (Injured Reserve).
-- Mercado: Tampa Bay Lightning pasó de 56.4 % a 51.7 % desde la apertura; total quieto en 5.5; 64 % de los boletos al ganador van con Tampa Bay Lightning; 74 % de los boletos del total van al Over.
+- Mercado: Tampa Bay Lightning pasó de 56.4 % a 51.7 % desde la apertura; total quieto en 5.5; 63 % de los boletos al ganador van con Tampa Bay Lightning; 72 % de los boletos del total van al Over.
 - Ángulos. A favor de Montreal Canadiens: tercer juego de Tampa Bay Lightning en 4 noches (1.9 pp); Tampa Bay Lightning trae 5 o más derrotas seguidas (1.6 pp); Tampa Bay Lightning perdió su último juego en tiempo extra o shootout (1.1 pp); Montreal Canadiens domina más que Tampa Bay Lightning en tiros o yardas (0.6 pp); Montreal Canadiens perdió el último cruce contra Tampa Bay Lightning (0.1 pp).
 - Ángulos. A favor de Tampa Bay Lightning: Montreal Canadiens ha rendido más de lo que esperaba el modelo que Tampa Bay Lightning en sus últimos 10 (1.6 pp); Montreal Canadiens llega con mejor racha que Tampa Bay Lightning: 1 derrota contra 5 o más derrotas (0.8 pp); Montreal Canadiens viene con mejor conversión que Tampa Bay Lightning (0.8 pp); el modelo eligió a Tampa Bay Lightning, perdió y hoy lo vuelve a elegir (0.4 pp); Tampa Bay Lightning viene de tiempo extra o shootout (0.3 pp); Tampa Bay Lightning trae más castigos que Montreal Canadiens en su último partido (0.2 pp); Tampa Bay Lightning ha ganado más juegos cerrados que Montreal Canadiens (0.1 pp); Tampa Bay Lightning trae más victorias de las que dice su diferencial que Montreal Canadiens (0.1 pp).
 - Ángulos. Del total: castigos del partido anterior contra lo normal (+0.01 goles); conversion de tiros en sus juegos (-0.07 goles); volumen de tiros en sus juegos (-0.07 goles).
@@ -712,27 +712,27 @@ _Lectura preliminar: se fija el día del partido._
 - Total: Over 6.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Columbus Blue Jackets +1.5, 68.1 % (línea de la casa sin comisión)
 - Goles por equipo: Columbus Blue Jackets: Under 3.5, 62.1 % (nuestro modelo)
-- Goles por equipo: Washington Capitals: Under 3.5, 51.7 % (nuestro modelo)
+- Goles por equipo: Washington Capitals: Under 3.5, 51.9 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Washington Capitals 56.7 %, marcador 3.5 a 3.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Porteros: Charlie Lindgren (Washington Capitals, confirmado, -0.19 goles evitados por juego) y Jet Greaves (Columbus Blue Jackets, sin confirmar, -0.07 goles evitados por juego).
-- Washington Capitals: récord 21-15, racha W3, últimos 10: 8-2 (anota 4.1, recibe 2.4). Osciladores: forma +0.23, ataque +0.16, defensa -0.29, diferencia últimos 5 -0.3, subiendo, RSI10 79.
+- Washington Capitals: récord 22-15, racha W4, últimos 10: 8-2 (anota 3.5, recibe 2.3). Osciladores: forma +0.23, ataque -0.05, defensa -0.33, diferencia últimos 5 +0.8, subiendo, RSI10 75.
 - Columbus Blue Jackets: récord 19-20, racha W1, últimos 10: 5-5 (anota 3.4, recibe 4.2). Osciladores: forma +0.10, ataque +0.36, defensa +0.35, diferencia últimos 5 +0.6, estable, RSI10 28.
 - Entre ellos: Columbus Blue Jackets ganó 9 de 27.
 - Bajas. Washington Capitals: Boone Jenner (Injured Reserve). Columbus Blue Jackets: Dmitri Voronkov (Out).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 62 % de los boletos al ganador van con Washington Capitals; 74 % de los boletos del total van al Over.
-- Ángulos. A favor de Columbus Blue Jackets: Washington Capitals ha rendido más de lo que esperaba el modelo que Columbus Blue Jackets en sus últimos 10 (1.7 pp); Washington Capitals viene con mejor conversión que Columbus Blue Jackets (1.4 pp); Columbus Blue Jackets ha ganado más juegos cerrados que Washington Capitals (0.6 pp); Columbus Blue Jackets trae más victorias de las que dice su diferencial que Washington Capitals (0.3 pp); Columbus Blue Jackets perdió el último cruce contra Washington Capitals (0.1 pp).
-- Ángulos. A favor de Washington Capitals: Washington Capitals domina más que Columbus Blue Jackets en tiros o yardas (4.3 pp).
-- Ángulos. Del total: conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.14 goles).
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 63 % de los boletos al ganador van con Washington Capitals; 73 % de los boletos del total van al Over.
+- Ángulos. A favor de Columbus Blue Jackets: Washington Capitals juega en noches seguidas y Columbus Blue Jackets descansó (1.9 pp); tercer juego de Washington Capitals en 4 noches (1.9 pp); Columbus Blue Jackets descansó un día más que Washington Capitals (1.7 pp); Washington Capitals ha rendido más de lo que esperaba el modelo que Columbus Blue Jackets en sus últimos 10 (1.7 pp); Washington Capitals viene con mejor conversión que Columbus Blue Jackets (0.9 pp); Columbus Blue Jackets ha ganado más juegos cerrados que Washington Capitals (0.6 pp); Washington Capitals llega con mejor racha que Columbus Blue Jackets: 4 victorias contra 1 victoria (0.6 pp); Columbus Blue Jackets trae más victorias de las que dice su diferencial que Washington Capitals (0.2 pp); Columbus Blue Jackets perdió el último cruce contra Washington Capitals (0.1 pp).
+- Ángulos. A favor de Washington Capitals: Washington Capitals domina más que Columbus Blue Jackets en tiros o yardas (4.5 pp); Washington Capitals juega su partido 2 seguido de visita (0.3 pp).
+- Ángulos. Del total: segunda noche (-0.02 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.15 goles).
 
 **Por qué Washington Capitals gana**
 - A favor: nuestro modelo por su cuenta le da 56.7 %; últimos 10: 8 ganados contra 5 del rival.
-- En contra: al momio de hoy (1.85) el valor esperado es -4.4 %; es casi un volado: 51.7 %.
+- En contra: la suma de ángulos va en contra (-1.3 pp); al momio de hoy (1.85) el valor esperado es -4.4 %; es casi un volado: 51.7 %.
 
 **Por qué Over 6.5**
-- A favor: sus últimos 10 juegos promedian 7.0 en total.
-- En contra: nuestro modelo por su cuenta le da 44.5 %; los ángulos del total suman -0.28; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
+- A favor: sus últimos 10 juegos promedian 6.7 en total.
+- En contra: nuestro modelo por su cuenta le da 44.4 %; los ángulos del total suman -0.30; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -760,7 +760,7 @@ _Lectura preliminar: se fija el día del partido._
 - Vegas Golden Knights: récord 21-20, racha W1, últimos 10: 3-7 (anota 3.1, recibe 3.3). Osciladores: forma -0.28, ataque -0.10, defensa +0.10, diferencia últimos 5 +0.2, bajando, RSI10 44.
 - Entre ellos: Vegas Golden Knights ganó 18 de 31.
 - Bajas. St. Louis Blues: Dillon Dube (Injured Reserve). Vegas Golden Knights: Rasmus Andersson (Day-To-Day), Victor Olofsson (Day-To-Day), Brett Howden (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 89 % de los boletos al ganador van con Vegas Golden Knights; 76 % de los boletos del total van al Over.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 91 % de los boletos al ganador van con Vegas Golden Knights; 76 % de los boletos del total van al Over.
 - Ángulos. A favor de St. Louis Blues: tercer juego de Vegas Golden Knights en 4 noches (1.9 pp); cuarto juego de Vegas Golden Knights en 6 noches (1.6 pp); Vegas Golden Knights trae más juegos que St. Louis Blues en los últimos 7 días (1.3 pp); St. Louis Blues ha ganado más juegos cerrados que Vegas Golden Knights (0.9 pp); St. Louis Blues perdió su último juego y Vegas Golden Knights no (0.8 pp); Vegas Golden Knights llega con mejor racha que St. Louis Blues: 1 victoria contra 2 derrotas (0.6 pp); St. Louis Blues trae más victorias de las que dice su diferencial que Vegas Golden Knights (0.5 pp); St. Louis Blues juega su partido 2 seguido de visita (0.3 pp); Vegas Golden Knights viene con mejor conversión que St. Louis Blues (0.2 pp); St. Louis Blues trae más castigos que Vegas Golden Knights en su último partido (0.1 pp).
 - Ángulos. A favor de Vegas Golden Knights: Vegas Golden Knights domina más que St. Louis Blues en tiros o yardas (1.4 pp); St. Louis Blues ha rendido más de lo que esperaba el modelo que Vegas Golden Knights en sus últimos 10 (1.1 pp); Vegas Golden Knights vuelve a casa tras una gira de 3 o más (0.5 pp); Vegas Golden Knights perdió el último cruce contra St. Louis Blues (0.1 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.07 goles).
@@ -799,7 +799,7 @@ _Lectura preliminar: se fija el día del partido._
 - Utah Mammoth: récord 21-20, racha W1, últimos 10: 5-5 (anota 2.5, recibe 2.5). Osciladores: forma +0.03, ataque -0.24, defensa -0.32, diferencia últimos 5 -0.8, estable, RSI10 50.
 - Entre ellos: Utah Mammoth ganó 4 de 9.
 - Bajas. Colorado Avalanche: Mackenzie Blackwood (Injured Reserve), Trent Miner (Out). Utah Mammoth: Michael Carcone (Injured Reserve), Maveric Lamoureux (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 88 % de los boletos al ganador van con Colorado Avalanche.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 86 % de los boletos al ganador van con Colorado Avalanche.
 - Ángulos. A favor de Colorado Avalanche: Colorado Avalanche domina más que Utah Mammoth en tiros o yardas (3.3 pp); Utah Mammoth ha rendido más de lo que esperaba el modelo que Colorado Avalanche en sus últimos 10 (0.7 pp); Utah Mammoth viene con mejor conversión que Colorado Avalanche (0.7 pp); Colorado Avalanche perdió el último cruce contra Utah Mammoth (0.1 pp).
 - Ángulos. A favor de Utah Mammoth: Utah Mammoth ha ganado más juegos cerrados que Colorado Avalanche (1.4 pp); Utah Mammoth trae más victorias de las que dice su diferencial que Colorado Avalanche (0.7 pp); Utah Mammoth trae más castigos que Colorado Avalanche en su último partido (0.2 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); conversion de tiros en sus juegos (+0.08 goles); volumen de tiros en sus juegos (-0.04 goles).
@@ -838,7 +838,7 @@ _Lectura preliminar: se fija el día del partido._
 - Calgary Flames: récord 16-24, racha W2, últimos 10: 4-6 (anota 2.8, recibe 4.0). Osciladores: forma +0.00, ataque +0.09, defensa +0.17, diferencia últimos 5 +0.6, estable, RSI10 27.
 - Entre ellos: Calgary Flames ganó 14 de 32.
 - Bajas. Winnipeg Jets: Gabriel Vilardi (Injured Reserve). Calgary Flames: Kevin Bahl (Injured Reserve).
-- Mercado: Calgary Flames pasó de 43.6 % a 44.9 % desde la apertura; total quieto en 6.5; 81 % de los boletos al ganador van con Winnipeg Jets.
+- Mercado: Calgary Flames pasó de 43.6 % a 44.9 % desde la apertura; total quieto en 6.5; 82 % de los boletos al ganador van con Winnipeg Jets.
 - Ángulos. A favor de Calgary Flames: Winnipeg Jets ha rendido más de lo que esperaba el modelo que Calgary Flames en sus últimos 10 (0.9 pp); Winnipeg Jets viene con mejor conversión que Calgary Flames (0.8 pp); Calgary Flames ha ganado más juegos cerrados que Winnipeg Jets (0.6 pp); Calgary Flames trae más victorias de las que dice su diferencial que Winnipeg Jets (0.4 pp); Calgary Flames domina más que Winnipeg Jets en tiros o yardas (0.1 pp).
 - Ángulos. A favor de Winnipeg Jets: Winnipeg Jets descansó un día más que Calgary Flames (1.7 pp); Calgary Flames ganó su último juego por mucho (1.3 pp); Winnipeg Jets perdió su último juego por 4 o más (1.0 pp); Winnipeg Jets perdió su último juego y Calgary Flames no (0.8 pp); Calgary Flames llega con mejor racha que Winnipeg Jets: 2 victorias contra 1 derrota (0.6 pp); el modelo eligió a Winnipeg Jets, perdió y hoy lo vuelve a elegir (0.4 pp); Winnipeg Jets trae más castigos que Calgary Flames en su último partido (0.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); castigos del partido anterior contra lo normal (-0.03 goles); conversion de tiros en sus juegos (+0.04 goles); volumen de tiros en sus juegos (+0.12 goles).
@@ -877,7 +877,7 @@ _Lectura preliminar: se fija el día del partido._
 - Dallas Stars: récord 22-16, racha L2, últimos 10: 5-5 (anota 3.4, recibe 3.1). Osciladores: forma -0.10, ataque +0.14, defensa +0.09, diferencia últimos 5 -0.3, estable, RSI10 56.
 - Entre ellos: Dallas Stars ganó 6 de 14.
 - Bajas. New York Rangers: Eeli Tolvanen (Injured Reserve), Alberts Smits (Injured Reserve), Aidan Thompson (Injured Reserve). Dallas Stars: Casey DeSmith (Day-To-Day), Jason Robertson (Injured Reserve), Tyler Seguin (Injured Reserve), Mikko Rantanen (Injured Reserve), Radek Faksa (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 5.5; 88 % de los boletos al ganador van con Dallas Stars.
+- Mercado: la línea del ganador no se ha movido; total quieto en 5.5; 87 % de los boletos al ganador van con Dallas Stars.
 - Ángulos. A favor de Dallas Stars: Dallas Stars domina más que New York Rangers en tiros o yardas (4.6 pp); New York Rangers ha rendido más de lo que esperaba el modelo que Dallas Stars en sus últimos 10 (1.2 pp); New York Rangers llega con mejor racha que Dallas Stars: 3 victorias contra 2 derrotas (1.0 pp); Dallas Stars perdió su último juego y New York Rangers no (0.8 pp); New York Rangers viene con mejor conversión que Dallas Stars (0.1 pp); Dallas Stars ha ganado más juegos cerrados que New York Rangers (0.0 pp).
 - Ángulos. A favor de New York Rangers: New York Rangers trae más victorias de las que dice su diferencial que Dallas Stars (0.3 pp); New York Rangers trae más castigos que Dallas Stars en su último partido (0.2 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); castigos del partido anterior contra lo normal (+0.01 goles); conversion de tiros en sus juegos (-0.12 goles); volumen de tiros en sus juegos (-0.18 goles).

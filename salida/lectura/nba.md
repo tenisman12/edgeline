@@ -475,7 +475,7 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - San Antonio Spurs: récord 29-7, racha W6, últimos 10: 9-1 (anota 111.0, recibe 100.3). Osciladores: forma +0.23, ataque -0.03, defensa -0.06, diferencia últimos 5 +7.2, subiendo, RSI10 96.
 - Charlotte Hornets: récord 14-18, racha W5, últimos 10: 9-1 (anota 112.2, recibe 102.2). Osciladores: forma +0.47, ataque +0.03, defensa -0.07, diferencia últimos 5 +13.3, subiendo, RSI10 91.
 - Entre ellos: Charlotte Hornets ganó 6 de 8.
-- Bajas. San Antonio Spurs: Maliq Brown (Day-To-Day), Jayden Quaintance (Out), De'Aaron Fox (Out), Keldon Johnson (Out). Charlotte Hornets: Kon Knueppel (Out), Coby White (Out).
+- Bajas. San Antonio Spurs: Jayden Quaintance (Out), Keldon Johnson (Out), Maliq Brown (Day-To-Day), De'Aaron Fox (Out). Charlotte Hornets: Kon Knueppel (Out), Coby White (Out).
 - Ángulos. A favor de Charlotte Hornets: San Antonio Spurs ha ganado más juegos cerrados que Charlotte Hornets (2.4 pp); Charlotte Hornets ganó su último juego por mucho (1.4 pp); San Antonio Spurs trae más victorias de las que dice su diferencial que Charlotte Hornets (0.1 pp).
 - Ángulos. A favor de San Antonio Spurs: cuarto juego de Charlotte Hornets en 6 noches (2.6 pp); Charlotte Hornets ha rendido más de lo que esperaba el modelo que San Antonio Spurs en sus últimos 10 (1.9 pp); San Antonio Spurs juega su partido 2 seguido de visita (1.8 pp); Charlotte Hornets viene con mejor conversión que San Antonio Spurs (1.0 pp).
 - Ángulos. Del total: tras paliza (-0.46 puntos); los dos calientes (+2.10 puntos); triples en sus juegos contra su temporada (-0.11 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.35 puntos).
@@ -671,7 +671,7 @@ _Lectura preliminar: se fija el día del partido._
 - Miami Heat: récord 20-13, racha L4, últimos 10: 5-5 (anota 111.6, recibe 118.4). Osciladores: forma -0.03, ataque -0.07, defensa -0.02, diferencia últimos 5 -20.2, estable, RSI10 27.
 - Oklahoma City Thunder: récord 19-14, racha W4, últimos 10: 8-2 (anota 115.5, recibe 108.5). Osciladores: forma +0.25, ataque +0.02, defensa -0.02, diferencia últimos 5 +4.2, subiendo, RSI10 81.
 - Entre ellos: Oklahoma City Thunder ganó 5 de 9.
-- Bajas. Oklahoma City Thunder: Ajay Mitchell (Out), Jalen Williams (Out), Thomas Sorber (Out), Cason Wallace (Out), Chet Holmgren (Out).
+- Bajas. Oklahoma City Thunder: Chet Holmgren (Out), Ajay Mitchell (Out), Jalen Williams (Out), Thomas Sorber (Out), Cason Wallace (Out).
 - Ángulos. A favor de Miami Heat: Oklahoma City Thunder viene con mejor conversión que Miami Heat (2.2 pp); Oklahoma City Thunder ha rendido más de lo que esperaba el modelo que Miami Heat en sus últimos 10 (1.9 pp); Miami Heat juega su partido 2 seguido de visita (1.8 pp); Oklahoma City Thunder llega con mejor racha que Miami Heat: 4 victorias contra 4 derrotas (1.3 pp); Miami Heat perdió su último juego y Oklahoma City Thunder no (1.1 pp); Miami Heat viene frío y Oklahoma City Thunder caliente (0.7 pp); Oklahoma City Thunder perdió el último cruce contra Miami Heat (0.2 pp).
 - Ángulos. A favor de Oklahoma City Thunder: Miami Heat trae más victorias de las que dice su diferencial que Oklahoma City Thunder (2.4 pp); Miami Heat ha ganado más juegos cerrados que Oklahoma City Thunder (1.8 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.38 puntos); posesiones en sus juegos (-2.92 puntos); tasa de triples de los dos (+0.24 puntos); choque de ritmos contra lo normal (+0.28 puntos).
@@ -699,7 +699,7 @@ _Lectura preliminar: se fija el día del partido._
 - New York Knicks: récord 16-16, racha W1, últimos 10: 4-6 (anota 107.6, recibe 108.3). Osciladores: forma -0.28, ataque -0.04, defensa +0.04, diferencia últimos 5 -9.7, bajando, RSI10 44.
 - Phoenix Suns: récord 16-16, racha W1, últimos 10: 6-4 (anota 111.1, recibe 112.5). Osciladores: forma +0.17, ataque -0.01, defensa -0.01, diferencia últimos 5 -1.1, subiendo, RSI10 44.
 - Entre ellos: Phoenix Suns ganó 4 de 8.
-- Bajas. New York Knicks: Miles McBride (Out), Tyler Nickel (Day-To-Day), Mohamed Diawara (Out). Phoenix Suns: Dillon Brooks (Out), Koa Peat (Out), Mark Williams (Out).
+- Bajas. New York Knicks: Mohamed Diawara (Out), Miles McBride (Out), Tyler Nickel (Day-To-Day). Phoenix Suns: Koa Peat (Out), Dillon Brooks (Out), Mark Williams (Out).
 - Ángulos. A favor de New York Knicks: tercer juego de Phoenix Suns en 4 noches (3.1 pp); cuarto juego de Phoenix Suns en 6 noches (2.6 pp); Phoenix Suns trae más victorias de las que dice su diferencial que New York Knicks (2.4 pp); Phoenix Suns ha ganado más juegos cerrados que New York Knicks (1.9 pp); Phoenix Suns ha rendido más de lo que esperaba el modelo que New York Knicks en sus últimos 10 (1.9 pp); New York Knicks juega su partido 2 seguido de visita (1.8 pp).
 - Ángulos. A favor de Phoenix Suns: New York Knicks viene con mejor conversión que Phoenix Suns (0.3 pp).
 - Ángulos. Del total: segunda noche (+0.64 puntos); tercer juego en 4 noches (+0.45 puntos); triples en sus juegos contra su temporada (-0.15 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.33 puntos); choque de ritmos contra lo normal (-0.26 puntos).

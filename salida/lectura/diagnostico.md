@@ -1,10 +1,10 @@
 # Diagnóstico de la corrida
 
-2026-12-30 17:24 CDMX. Se hace antes de escribir la lectura.
+2026-12-30 18:00 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - ABL: 2 partidos, último resultado 2026-12-28. Al día.
-- AHL: 15 partidos, último resultado 2026-12-29. Al día.
+- AHL: 14 partidos, último resultado 2026-12-29. Al día.
 - DEL: 1 partidos, último resultado 2026-12-29. Al día.
 - LIDOM: 2 partidos, último resultado 2026-12-29. Al día.
 - LMP: 5 partidos, último resultado 2026-12-29. Al día.
@@ -12,14 +12,14 @@
 - NCAAFB: 5 partidos, último resultado 2026-12-30. Al día.
 - NCAAMB: 2 partidos, último resultado 2026-12-30. Al día.
 - NFL: 1 partidos, último resultado 2026-12-28. Al día.
-- NHL: 12 partidos, último resultado 2026-12-29. Al día.
+- NHL: 12 partidos, último resultado 2026-12-30. Al día.
 
 **Partidos con algo por revisar**
 Ninguno.
 
 **Mercados donde no se le cree al modelo** (la probabilidad sale de la línea de la casa)
 - Total de NBA: el modelo promete 59 % y acierta 46 % en 491 casos
-- Total de NCAAFB: el modelo promete 59 % y acierta 49 % en 600 casos
+- Total de NCAAFB: el modelo promete 59 % y acierta 49 % en 601 casos
 
 **El modelo en los últimos 30 días** (lo que promete contra lo que acierta)
 - ABL Ganador: promete 59 %, acierta 63 % (30 casos)
@@ -49,14 +49,14 @@ Ninguno.
 - MLS Total: promete 60 %, acierta 30 % (10 casos)
 - NBA Ganador: promete 68 %, acierta 64 % (195 casos)
 - NBA Total: promete 56 %, acierta 45 % (195 casos)
-- NCAAFB Ganador: promete 65 %, acierta 74 % (42 casos)
-- NCAAFB Total: promete 60 %, acierta 67 % (42 casos)
+- NCAAFB Ganador: promete 64 %, acierta 74 % (43 casos)
+- NCAAFB Total: promete 60 %, acierta 67 % (43 casos)
 - NCAAMB Ganador: promete 85 %, acierta 85 % (178 casos)
 - NCAAMB Total: promete 59 %, acierta 55 % (166 casos)
 - NFL Ganador: promete 65 %, acierta 61 % (62 casos)
 - NFL Total: promete 59 %, acierta 52 % (62 casos)
-- NHL Ganador: promete 57 %, acierta 63 % (207 casos)
-- NHL Total: promete 57 %, acierta 52 % (207 casos)
+- NHL Ganador: promete 57 %, acierta 63 % (208 casos)
+- NHL Total: promete 57 %, acierta 52 % (208 casos)
 - PREMIER Ganador: promete 49 %, acierta 47 % (53 casos)
 - PREMIER Total: promete 57 %, acierta 53 % (53 casos)
 - SERIEA Ganador: promete 50 %, acierta 41 % (32 casos)

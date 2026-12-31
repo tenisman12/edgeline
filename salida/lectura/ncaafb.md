@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NCAAFB: 3 de 6 (50 %).
+Acierto de estas lecturas en NCAAFB: 3 de 7 (43 %).
 
 ### East Carolina Pirates @ South Carolina Gamecocks
 2026-12-29, 13:00 h CDMX · Protective Stadium
@@ -205,29 +205,29 @@ _Lectura preliminar: se fija el día del partido._
 ### SMU Mustangs @ UCLA Bruins
 2026-12-31, 13:00 h CDMX · Sun Bowl
 
-- Pick 1, total: **Under 49.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1, total: **Over 48.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 - Pick 2, moneyline: **UCLA Bruins gana**: 72.7 % de probabilidad, momio 1.34 (-298) en Draft Kings, EV -2.8 %. Conviene desde 1.38 (-263). Monto: 1,000 MXN solo a 1.38 (-263) o mejor.
-- **El mejor de los dos: Under 49.5.** Aunque es menos probable: 51.1 % contra 72.7 %; el otro paga muy poco (1.34); valor esperado -4.5 % contra -2.8 %. A su momio de hoy no conviene: solo desde 1.96.
+- **El mejor de los dos: Over 48.5.** Aunque es menos probable: 51.1 % contra 72.7 %; el otro paga muy poco (1.34); valor esperado -4.5 % contra -2.8 %. A su momio de hoy no conviene: solo desde 1.96.
 
 **Predicciones**
-- Marcador esperado: SMU Mustangs 20.5, UCLA Bruins 29.0 (total 49.5)
+- Marcador esperado: SMU Mustangs 20.0, UCLA Bruins 28.5 (total 48.5)
 - Ganador: UCLA Bruins, 72.7 % (línea de la casa sin comisión)
-- Total: Under 49.5, 51.1 % (línea de la casa sin comisión)
+- Total: Over 48.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: SMU Mustangs +8.5, 51.1 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: UCLA Bruins 56.0 %, marcador 24.2 a 27.2 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: UCLA Bruins 56.0 %, marcador 24.3 a 27.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - SMU Mustangs: récord 7-5, racha L3, últimos 10: 5-5 (anota 29.4, recibe 28.0). Osciladores: forma -0.15, ataque -0.08, defensa +0.28, diferencia últimos 5 -21.4, estable, RSI10 54.
 - UCLA Bruins: récord 10-3, racha L3, últimos 10: 7-3 (anota 24.6, recibe 16.3). Osciladores: forma +0.29, ataque +0.11, defensa -0.45, diferencia últimos 5 -7.5, subiendo, RSI10 73.
 - Clima: 16 °C, viento 4 km/h, lluvia 0 %.
-- Mercado: UCLA Bruins pasó de 62.3 % a 71.8 % desde la apertura; total quieto en 49.5; 95 % de los boletos al ganador van con UCLA Bruins; 63 % de los boletos del total van al Over.
+- Mercado: UCLA Bruins pasó de 62.3 % a 71.8 % desde la apertura; total de 49.5 a 48.5; 95 % de los boletos al ganador van con UCLA Bruins; 63 % de los boletos del total van al Over.
 - Ángulos. A favor de SMU Mustangs: SMU Mustangs perdió cerrado su último juego (0.7 pp).
 - Ángulos. A favor de UCLA Bruins: UCLA Bruins ha rendido más de lo que esperaba el modelo que SMU Mustangs en sus últimos 10 (0.9 pp).
 - Ángulos. Del total: partido en jueves (+1.21 puntos).
 
-**Por qué Under 49.5**
-- A favor: sus últimos 10 juegos promedian 49.2 en total.
-- En contra: nuestro modelo por su cuenta le da 47.3 %; los ángulos del total suman +1.21; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
+**Por qué Over 48.5**
+- A favor: nuestro modelo por su cuenta le da 55.7 %; sus últimos 10 juegos promedian 49.2 en total; los ángulos del total suman +1.21.
+- En contra: la línea del total pasó de 49.5 a 48.5; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 **Por qué UCLA Bruins gana**
 - A favor: nuestro modelo por su cuenta le da 56.0 %; últimos 10: 7 ganados contra 5 del rival; la línea se movió 9.6 puntos hacia este lado.
@@ -249,12 +249,12 @@ _Lectura preliminar: se fija el día del partido._
 - Ganador: Ole Miss Rebels, 61.4 % (línea de la casa sin comisión)
 - Total: Over 68.5, 50.0 % (línea de la casa sin comisión)
 - Hándicap: USC Trojans +3.5, 51.1 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Ole Miss Rebels 52.5 %, marcador 27.2 a 32.5 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Ole Miss Rebels 52.5 %, marcador 27.1 a 32.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - USC Trojans: récord 9-3, racha W2, últimos 10: 7-3 (anota 30.4, recibe 25.0). Osciladores: forma -0.01, ataque -0.16, defensa +0.05, diferencia últimos 5 -1.6, estable, RSI10 69.
 - Ole Miss Rebels: récord 8-4, racha W2, últimos 10: 6-4 (anota 33.9, recibe 24.5). Osciladores: forma -0.28, ataque -0.09, defensa +0.15, diferencia últimos 5 -1.2, bajando, RSI10 70.
-- Mercado: Ole Miss Rebels pasó de 48.9 % a 60.9 % desde la apertura; total de 58.5 a 68.5; 65 % de los boletos al ganador van con Ole Miss Rebels; 57 % de los boletos del total van al Under.
+- Mercado: Ole Miss Rebels pasó de 48.9 % a 60.9 % desde la apertura; total de 58.5 a 68.5; 66 % de los boletos al ganador van con Ole Miss Rebels; 57 % de los boletos del total van al Under.
 - Ángulos. A favor de USC Trojans: USC Trojans ha rendido más de lo que esperaba el modelo que Ole Miss Rebels en sus últimos 10 (0.5 pp).
 - Ángulos. Del total: partido en jueves (+1.21 puntos).
 
@@ -282,12 +282,12 @@ _Lectura preliminar: se fija el día del partido._
 - Ganador: Missouri Tigers, 56.6 % (línea de la casa sin comisión)
 - Total: Under 43.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Missouri Tigers -2.5, 51.1 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Missouri Tigers 55.1 %, marcador 23.1 a 31.3 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Missouri Tigers 55.1 %, marcador 23.2 a 31.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Baylor Bears: récord 6-6, racha L3, últimos 10: 5-5 (anota 27.1, recibe 21.1). Osciladores: forma +0.03, ataque -0.13, defensa -0.26, diferencia últimos 5 -3.1, estable, RSI10 70.
 - Missouri Tigers: récord 7-5, racha L1, últimos 10: 5-5 (anota 26.0, recibe 24.2). Osciladores: forma -0.21, ataque -0.18, defensa +0.26, diferencia últimos 5 -8.3, bajando, RSI10 55.
-- Mercado: Missouri Tigers pasó de 70.5 % a 56.4 % desde la apertura; total de 48.5 a 43.5; 92 % de los boletos al ganador van con Missouri Tigers; 77 % de los boletos del total van al Over.
+- Mercado: Missouri Tigers pasó de 70.5 % a 56.4 % desde la apertura; total de 48.5 a 43.5; 93 % de los boletos al ganador van con Missouri Tigers; 77 % de los boletos del total van al Over.
 - Ángulos. A favor de Baylor Bears: el modelo eligió a Missouri Tigers, perdió y hoy lo vuelve a elegir (3.0 pp).
 - Ángulos. A favor de Missouri Tigers: Missouri Tigers llega con mejor racha que Baylor Bears: 1 derrota contra 3 derrotas (1.4 pp); Missouri Tigers ha rendido más de lo que esperaba el modelo que Baylor Bears en sus últimos 10 (0.4 pp).
 - Ángulos. Del total: partido en jueves (+1.21 puntos).
