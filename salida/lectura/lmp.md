@@ -313,14 +313,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Venados de Mazatlan @ Yaquis de Obregon
 2026-12-30, 20:10 h CDMX · Estadio de los Yaquis
 
-- Pick 1, total: **Under 10**: 59.6 % de probabilidad, momio 1.85 (-117), EV +10.6 %. Conviene desde 1.68 (-147). Monto: 1,000 MXN.
+- Pick 1, total: **Under 10**: 59.4 % de probabilidad, momio 1.85 (-117), EV +10.1 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN.
 - Pick 2, moneyline: **Yaquis de Obregon gana**: 51.0 % de probabilidad, momio 1.83 (-120) en pinnacle, EV -6.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
-- **El mejor de los dos: Under 10.** Es más probable: 59.6 % contra 51.0 %; valor esperado +10.6 % contra -6.5 %.
+- **El mejor de los dos: Under 10.** Es más probable: 59.4 % contra 51.0 %; valor esperado +10.1 % contra -6.5 %.
 
 **Predicciones**
 - Marcador esperado: Venados de Mazatlan 4.6, Yaquis de Obregon 4.7 (total 9.3)
 - Ganador: Yaquis de Obregon, 51.0 % (línea de la casa sin comisión)
-- Total: Under 10, 59.6 % (modelo bayesiano de LMP)
+- Total: Under 10, 59.4 % (modelo bayesiano de LMP)
 - Hándicap: Venados de Mazatlan +1.5, 64.0 % (línea de la casa sin comisión)
 - Carreras por equipo: Yaquis de Obregon: Over 4.5, 61.3 % (nuestro modelo recalibrado)
 - Carreras por equipo: Venados de Mazatlan: Under 4.5, 62.6 % (promedio histórico de la liga)
