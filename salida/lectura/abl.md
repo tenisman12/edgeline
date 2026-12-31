@@ -29,7 +29,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 - A favor: nuestro modelo por su cuenta le da 60.8 %; últimos 10: 7 ganados contra 3 del rival.
 - En contra: la suma de ángulos va en contra (-2.9 pp).
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 01:09: ya no cambia._
 
 ---
 
@@ -60,7 +60,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 66.4 %; últimos 10: 9 ganados contra 1 del rival.
 - En contra: la suma de ángulos va en contra (-2.1 pp).
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 01:09: ya no cambia._
 
 ---
 

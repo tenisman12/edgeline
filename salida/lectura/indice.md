@@ -1,8 +1,8 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-31 01:09 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-31 03:13 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
-**Diagnóstico de datos** (detalle en `diagnostico.md`): 32 partidos en revisión, no jugarlos todavía.
+**Diagnóstico de datos** (detalle en `diagnostico.md`): 30 partidos en revisión, no jugarlos todavía.
 
 ## 2026-12-30
 
