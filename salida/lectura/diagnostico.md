@@ -1,30 +1,19 @@
 # Diagnóstico de la corrida
 
-2026-12-31 09:42 CDMX. Se hace antes de escribir la lectura.
+2026-12-31 14:58 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - ABL: 2 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - AHL: 10 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NBA: 15 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NCAAFB: 7 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NCAAMB: 2 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- NBA: 11 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- NCAAFB: 5 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- NCAAMB: 2 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NFL: 1 partidos, último resultado 2026-12-28. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NHL: 13 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- NHL: 8 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - PREMIER: 1 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - WTA: 18 partidos, último resultado sin dato. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 
 **Partidos con algo por revisar**
-- NCAAFB, Florida Gators @ Nebraska Cornhuskers: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NBA, San Antonio Spurs @ Charlotte Hornets: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NCAAFB, SMU Mustangs @ UCLA Bruins: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NHL, Pittsburgh Penguins @ Ottawa Senators: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NHL, Carolina Hurricanes @ Detroit Red Wings: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NHL, Montreal Canadiens @ Tampa Bay Lightning: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NHL, Washington Capitals @ Columbus Blue Jackets: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NBA, Milwaukee Bucks @ Atlanta Hawks: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NBA, LA Clippers @ Cleveland Cavaliers: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NBA, Orlando Magic @ Indiana Pacers: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NHL, St. Louis Blues @ Vegas Golden Knights: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NCAAFB, USC Trojans @ Ole Miss Rebels: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - AHL, Abbotsford Canucks @ Manitoba Moose: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NBA, Denver Nuggets @ Minnesota Timberwolves: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
@@ -85,11 +74,11 @@
 - WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 
 **Mercados donde no se le cree al modelo** (la probabilidad sale de la línea de la casa)
-- Total de NBA: el modelo promete 59 % y acierta 46 % en 497 casos
-- Total de NCAAFB: el modelo promete 59 % y acierta 49 % en 602 casos
+- Total de NBA: el modelo promete 59 % y acierta 46 % en 498 casos
+- Total de NCAAFB: el modelo promete 59 % y acierta 49 % en 603 casos
 
 **El modelo en los últimos 30 días** (lo que promete contra lo que acierta)
-- ABL Ganador: promete 59 %, acierta 64 % (31 casos)
+- ABL Ganador: promete 59 %, acierta 62 % (32 casos)
 - AHL Ganador: promete 56 %, acierta 54 % (164 casos)
 - AHL Total: promete 58 %, acierta 60 % (164 casos)
 - ATP Ganador: promete 58 %, acierta 50 % (4 casos)
@@ -114,10 +103,10 @@
 - LVBP Ganador: promete 57 %, acierta 64 % (75 casos)
 - MLS Ganador: promete 49 %, acierta 90 % (10 casos)
 - MLS Total: promete 60 %, acierta 30 % (10 casos)
-- NBA Ganador: promete 68 %, acierta 63 % (194 casos)
-- NBA Total: promete 56 %, acierta 45 % (194 casos)
-- NCAAFB Ganador: promete 64 %, acierta 75 % (44 casos)
-- NCAAFB Total: promete 60 %, acierta 68 % (44 casos)
+- NBA Ganador: promete 68 %, acierta 64 % (195 casos)
+- NBA Total: promete 56 %, acierta 45 % (195 casos)
+- NCAAFB Ganador: promete 64 %, acierta 73 % (45 casos)
+- NCAAFB Total: promete 60 %, acierta 69 % (45 casos)
 - NCAAMB Ganador: promete 85 %, acierta 85 % (180 casos)
 - NCAAMB Total: promete 59 %, acierta 56 % (168 casos)
 - NFL Ganador: promete 65 %, acierta 62 % (61 casos)

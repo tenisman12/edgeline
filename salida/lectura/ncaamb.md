@@ -169,9 +169,9 @@ _Lectura fija desde 2026-12-31 09:43: ya no cambia._
 - Total: todavía no hay línea; nuestro modelo espera 157.4: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: Westminster (UT) Griffins 67.2, Utah State Aggies 90.2 (total 157.4)
+- Marcador esperado: Westminster (UT) Griffins 67.2, Utah State Aggies 90.3 (total 157.4)
 - Ganador: Utah State Aggies, 100.0 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Utah State Aggies 100.0 %, marcador 67.2 a 90.2 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Utah State Aggies 100.0 %, marcador 67.1 a 90.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Westminster (UT) Griffins: récord 0-1, racha L1, últimos 1: 0-1 (anota 62.0, recibe 88.0). Osciladores: sin señal.

@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en ABL: 1 de 1 (100 %).
+Acierto de estas lecturas en ABL: 1 de 2 (50 %).
 
 ### Brisbane Bandits @ Sydney Blue Sox
 2026-12-31, 02:00 h CDMX · Blacktown International Sportspark
@@ -77,12 +77,12 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 
 **Análisis**
 - Abridores: sin anunciar (Brisbane Bandits) y sin anunciar (Sydney Blue Sox).
-- Brisbane Bandits: récord 13-10, racha W2, últimos 10: 7-3 (anota 8.0, recibe 4.7). Osciladores: forma +0.29, ataque +0.78, defensa -0.26, diferencia últimos 5 +4.5, subiendo, RSI10 80.
-- Sydney Blue Sox: récord 6-15, racha L2, últimos 10: 3-7 (anota 4.1, recibe 7.6). Osciladores: forma -0.17, ataque -0.16, defensa +0.54, diferencia últimos 5 -3.4, bajando, RSI10 16.
-- Entre ellos: Sydney Blue Sox ganó 21 de 46.
-- Ángulos. A favor de Brisbane Bandits: Brisbane Bandits trae mejor balance de ponches que Sydney Blue Sox (0.3 pp).
-- Ángulos. A favor de Sydney Blue Sox: Brisbane Bandits viene con mejor conversión que Sydney Blue Sox (0.4 pp); Sydney Blue Sox trae más victorias de las que dice su diferencial que Brisbane Bandits (0.4 pp).
-- Ángulos. Del total: BABIP en sus juegos (-0.06 carreras).
+- Brisbane Bandits: récord 13-11, racha L1, últimos 10: 7-3 (anota 7.8, recibe 4.5). Osciladores: forma +0.31, ataque +0.74, defensa -0.29, diferencia últimos 5 +3.1, subiendo, RSI10 80.
+- Sydney Blue Sox: récord 7-15, racha W1, últimos 10: 3-7 (anota 3.9, recibe 7.4). Osciladores: forma -0.19, ataque -0.22, defensa +0.51, diferencia últimos 5 -3.3, bajando, RSI10 16.
+- Entre ellos: Sydney Blue Sox ganó 22 de 47.
+- Ángulos. A favor de Brisbane Bandits: Brisbane Bandits perdió el último cruce contra Sydney Blue Sox (0.9 pp); Brisbane Bandits trae mejor balance de ponches que Sydney Blue Sox (0.3 pp); Sydney Blue Sox llega con mejor racha que Brisbane Bandits: 1 victoria contra 1 derrota (0.2 pp).
+- Ángulos. A favor de Sydney Blue Sox: Brisbane Bandits viene con mejor conversión que Sydney Blue Sox (1.1 pp); Sydney Blue Sox trae más victorias de las que dice su diferencial que Brisbane Bandits (0.4 pp); Brisbane Bandits juega su partido 2 seguido de visita (0.0 pp).
+- Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (+0.01 carreras).
 
 _Lectura preliminar: se fija el día del partido._
 

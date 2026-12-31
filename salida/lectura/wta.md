@@ -20,7 +20,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 **Análisis**
 - Maddison Inglis: récord sin dato, racha L2. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Aliaksandra Sasnovich: récord sin dato, racha L1. Osciladores: forma +0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 30 °C, viento 7 km/h, lluvia 0 %.
+- Clima: 29 °C, viento 12 km/h, lluvia 0 %.
 
 **Por qué Aliaksandra Sasnovich gana**
 - A favor: nuestro modelo por su cuenta le da 67.7 %.
@@ -46,7 +46,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Kristina Liutova: récord sin dato, racha L1. Osciladores: sin señal.
 - Lizette Cabrera: récord sin dato, racha L7. Osciladores: forma +0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 30 °C, viento 7 km/h, lluvia 0 %.
+- Clima: 29 °C, viento 12 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -64,7 +64,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Irina-Camelia Begu-Crivoi: sin dato de forma.
 - Anastasia Zakharova: récord sin dato, racha L1. Osciladores: sin señal.
-- Clima: 30 °C, viento 7 km/h, lluvia 0 %.
+- Clima: 29 °C, viento 12 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -88,7 +88,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Kayla Day: récord sin dato, racha L1. Osciladores: forma -0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Jodie Burrage: récord sin dato, racha L3. Osciladores: forma +0.20, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
-- Clima: 30 °C, viento 7 km/h, lluvia 0 %.
+- Clima: 29 °C, viento 12 km/h, lluvia 0 %.
 
 **Por qué Kayla Day gana**
 - A favor: nuestro modelo por su cuenta le da 62.9 %.
@@ -120,7 +120,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Rebecca Sramkova: récord sin dato, racha L1. Osciladores: forma +0.20, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Polina Kudermetova: récord sin dato, racha L1. Osciladores: forma +0.17, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
-- Clima: 32 °C, viento 5 km/h, lluvia 5 %.
+- Clima: 30 °C, viento 12 km/h, lluvia 5 %.
 
 **Por qué Polina Kudermetova gana**
 - A favor: nuestro modelo por su cuenta le da 55.9 %.
@@ -146,7 +146,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Lucia Bronzetti: récord sin dato, racha L2. Osciladores: forma +0.19, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Tahlia Kokkinis: sin dato de forma.
-- Clima: 32 °C, viento 5 km/h, lluvia 5 %.
+- Clima: 30 °C, viento 12 km/h, lluvia 5 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -164,7 +164,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Noma Noha Akugue: récord sin dato, racha L1. Osciladores: forma +0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Anastasiia Sobolieva: sin dato de forma.
-- Clima: 32 °C, viento 5 km/h, lluvia 5 %.
+- Clima: 30 °C, viento 12 km/h, lluvia 5 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -188,7 +188,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Olivia Gadecki: récord sin dato, racha L1. Osciladores: forma -0.30, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
 - Oleksandra Oliynykova: récord sin dato, racha L5. Osciladores: forma -0.19, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 32 °C, viento 5 km/h, lluvia 5 %.
+- Clima: 30 °C, viento 12 km/h, lluvia 5 %.
 
 **Por qué Olivia Gadecki gana**
 - A favor: nuestro modelo por su cuenta le da 50.9 %.
@@ -220,7 +220,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Storm Hunter: récord sin dato, racha W1. Osciladores: sin señal.
 - Zhang Shuai: récord sin dato, racha L2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 32 °C, viento 10 km/h, lluvia 22 %.
+- Clima: 31 °C, viento 9 km/h, lluvia 22 %.
 
 **Por qué Zhang Shuai gana**
 - A favor: nuestro modelo por su cuenta le da 54.2 %.
@@ -246,7 +246,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Elizara Yaneva: sin dato de forma.
 - Mia Wan: sin dato de forma.
-- Clima: 32 °C, viento 10 km/h, lluvia 22 %.
+- Clima: 31 °C, viento 9 km/h, lluvia 22 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -271,7 +271,7 @@ _Lectura preliminar: se fija el día del partido._
 - Katarzyna Kawa: récord sin dato, racha L2. Osciladores: forma -0.12, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Jil Teichmann: récord sin dato, racha L4. Osciladores: forma -0.11, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Jil Teichmann ganó 0 de 1.
-- Clima: 32 °C, viento 10 km/h, lluvia 22 %.
+- Clima: 31 °C, viento 9 km/h, lluvia 22 %.
 
 **Por qué Jil Teichmann gana**
 - A favor: nuestro modelo por su cuenta le da 53.5 %.
@@ -304,7 +304,7 @@ _Lectura preliminar: se fija el día del partido._
 - Teodora Kostovic: récord sin dato, racha L1. Osciladores: sin señal.
 - Maria Timofeeva: récord sin dato, racha L3. Osciladores: forma +0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Maria Timofeeva ganó 1 de 1.
-- Clima: 32 °C, viento 10 km/h, lluvia 22 %.
+- Clima: 31 °C, viento 9 km/h, lluvia 22 %.
 
 **Por qué Maria Timofeeva gana**
 - A favor: nuestro modelo por su cuenta le da 71.6 %.
@@ -330,7 +330,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 11 km/h, lluvia 6 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -348,7 +348,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 11 km/h, lluvia 6 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -366,7 +366,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 11 km/h, lluvia 6 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -384,7 +384,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 11 km/h, lluvia 6 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -402,7 +402,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 11 km/h, lluvia 6 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -420,6 +420,6 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 11 km/h, lluvia 6 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 6 %.
 
 _Lectura preliminar: se fija el día del partido._

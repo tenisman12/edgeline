@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NCAAFB: 4 de 8 (50 %).
+Acierto de estas lecturas en NCAAFB: 5 de 10 (50 %).
 
 ### Louisville Cardinals @ Auburn Tigers
 2026-12-30, 10:30 h CDMX · EverBank Stadium
@@ -245,7 +245,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ganador: Notre Dame Fighting Irish, 77.7 % (línea de la casa sin comisión)
 - Total: Over 43.5, 51.7 % (línea de la casa sin comisión)
 - Hándicap: Iowa Hawkeyes +10.5, 51.1 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Notre Dame Fighting Irish 74.0 %, marcador 18.7 a 28.2 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Notre Dame Fighting Irish 74.0 %, marcador 18.7 a 28.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Iowa Hawkeyes: récord 11-2, racha W6, últimos 10: 8-2 (anota 25.7, recibe 15.2). Osciladores: forma +0.09, ataque -0.15, defensa +0.04, diferencia últimos 5 +2.2, estable, RSI10 86.
@@ -255,7 +255,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ángulos. Del total: viene de semana libre (-0.53 puntos).
 
 **Por qué Over 43.5**
-- A favor: nuestro modelo por su cuenta le da 56.4 %; sus últimos 10 juegos promedian 46.6 en total.
+- A favor: nuestro modelo por su cuenta le da 56.8 %; sus últimos 10 juegos promedian 46.6 en total.
 - En contra: la línea del total pasó de 44.5 a 43.5; los ángulos del total suman -0.53; al momio de hoy (1.85) el valor esperado es -4.4 %; es casi un volado: 51.7 %.
 
 **Por qué Notre Dame Fighting Irish gana**
@@ -280,12 +280,12 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ganador: Georgia Bulldogs, 87.9 % (línea de la casa sin comisión)
 - Total: Over 49.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: BYU Cougars +17.5, 51.1 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Georgia Bulldogs 81.7 %, marcador 19.8 a 28.6 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Georgia Bulldogs 81.7 %, marcador 19.8 a 28.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - BYU Cougars: récord 11-2, racha W4, últimos 10: 8-2 (anota 27.9, recibe 19.8). Osciladores: forma -0.08, ataque -0.17, defensa +0.07, diferencia últimos 5 +2.6, estable, RSI10 86.
 - Georgia Bulldogs: récord 12-1, racha W6, últimos 10: 9-1 (anota 37.1, recibe 13.0). Osciladores: forma +0.02, ataque +0.01, defensa -0.23, diferencia últimos 5 +14.5, estable, RSI10 99.
-- Mercado: Georgia Bulldogs pasó de 85.8 % a 86.3 % desde la apertura; total de 47.5 a 49.5; 96 % de los boletos al ganador van con Georgia Bulldogs; 64 % de los boletos del total van al Over.
+- Mercado: Georgia Bulldogs pasó de 85.8 % a 86.3 % desde la apertura; total de 47.5 a 49.5; 96 % de los boletos al ganador van con Georgia Bulldogs; 65 % de los boletos del total van al Over.
 - Ángulos. A favor de BYU Cougars: BYU Cougars ha rendido más de lo que esperaba el modelo que Georgia Bulldogs en sus últimos 10 (0.2 pp).
 - Ángulos. A favor de Georgia Bulldogs: Georgia Bulldogs llega con mejor racha que BYU Cougars: 5 o más victorias contra 4 victorias (0.7 pp).
 - Ángulos. Del total: viene de semana libre (-0.53 puntos).
@@ -321,8 +321,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Texas Longhorns: récord 11-3, racha W1, últimos 10: 7-3 (anota 29.1, recibe 18.6). Osciladores: forma -0.12, ataque -0.07, defensa -0.00, diferencia últimos 5 +2.6, estable, RSI10 85.
 - Wake Forest Demon Deacons: récord 12-1, racha W10, últimos 10: 10-0 (anota 45.8, recibe 13.2). Osciladores: forma +0.35, ataque +0.63, defensa -0.43, diferencia últimos 5 +20.1, subiendo, RSI10 100.
-- Clima: 18 °C, viento 9 km/h, lluvia 0 %.
-- Mercado: Wake Forest Demon Deacons pasó de 40.0 % a 39.1 % desde la apertura; total de 51.5 a 43.5; 82 % de los boletos al ganador van con Texas Longhorns; 60 % de los boletos del total van al Over.
+- Clima: 20 °C, viento 12 km/h, lluvia 0 %.
+- Mercado: Wake Forest Demon Deacons pasó de 40.0 % a 39.1 % desde la apertura; total de 51.5 a 43.5; 82 % de los boletos al ganador van con Texas Longhorns; 62 % de los boletos del total van al Over.
 - Ángulos. A favor de Texas Longhorns: Texas Longhorns ganó su último juego por mucho (5.0 pp).
 - Ángulos. A favor de Wake Forest Demon Deacons: Wake Forest Demon Deacons llega con mejor racha que Texas Longhorns: 5 o más victorias contra 1 victoria (2.9 pp); Wake Forest Demon Deacons ha rendido más de lo que esperaba el modelo que Texas Longhorns en sus últimos 10 (1.1 pp).
 - Ángulos. Del total: viene de semana libre (-0.53 puntos); tras paliza (+0.44 puntos).

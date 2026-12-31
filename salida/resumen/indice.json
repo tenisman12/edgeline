@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-31T15:38:46",
- "escrito": "2026-12-31T15:41:03Z",
+ "generado": "2026-12-31T20:55:19",
+ "escrito": "2026-12-31T20:57:14Z",
  "fechas": [
   "2026-12-31",
   "2027-01-01"
@@ -205,6 +205,54 @@
   ],
   "2027-01-01": [
    {
+    "liga": "nhl",
+    "id": "401893042",
+    "fecha": "2027-01-01",
+    "hora": "13:00",
+    "home": "Nashville Predators",
+    "away": "Florida Panthers",
+    "n": 2,
+    "nivel": "modelo",
+    "mercado": "Ganador",
+    "lado": "away",
+    "pick": "Florida Panthers gana",
+    "p": 0.5325,
+    "fuente": "casa",
+    "decimal": 1.8,
+    "cuota": -125,
+    "casa": "DraftKings",
+    "ev": -0.0415,
+    "cuota_min": 1.88,
+    "cuota_min_americana": -114,
+    "monto_mxn": 1000,
+    "stake": "1,000 MXN solo a 1.88 (-114) o mejor",
+    "fija": false
+   },
+   {
+    "liga": "nhl",
+    "id": "401893045",
+    "fecha": "2027-01-01",
+    "hora": "15:00",
+    "home": "San Jose Sharks",
+    "away": "Philadelphia Flyers",
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Total 6.5",
+    "lado": "under",
+    "pick": "Under 6.5",
+    "p": 0.5325,
+    "fuente": "casa",
+    "decimal": 1.8,
+    "cuota": -125,
+    "casa": "DraftKings",
+    "ev": -0.0415,
+    "cuota_min": 1.88,
+    "cuota_min_americana": -114,
+    "monto_mxn": 1000,
+    "stake": "1,000 MXN solo a 1.88 (-114) o mejor",
+    "fija": false
+   },
+   {
     "liga": "premier",
     "id": "401879182",
     "fecha": "2027-01-01",
@@ -234,7 +282,7 @@
   "abl": {
    "partidos": 2,
    "con_modelo": 0,
-   "kb": 56,
+   "kb": 59,
    "archivo": "abl.json"
   },
   "ahl": {
@@ -244,27 +292,15 @@
    "archivo": "ahl.json"
   },
   "nba": {
-   "partidos": 15,
-   "con_modelo": 15,
-   "kb": 650,
-   "archivo": "nba.json",
-   "por_dia": {
-    "2026-12-31": {
-     "archivo": "nba_2026-12-31.json",
-     "partidos": 9,
-     "kb": 405
-    },
-    "2027-01-01": {
-     "archivo": "nba_2027-01-01.json",
-     "partidos": 6,
-     "kb": 246
-    }
-   }
+   "partidos": 11,
+   "con_modelo": 11,
+   "kb": 466,
+   "archivo": "nba.json"
   },
   "ncaafb": {
-   "partidos": 7,
-   "con_modelo": 7,
-   "kb": 210,
+   "partidos": 5,
+   "con_modelo": 5,
+   "kb": 150,
    "archivo": "ncaafb.json"
   },
   "ncaamb": {
@@ -280,9 +316,9 @@
    "archivo": "nfl.json"
   },
   "nhl": {
-   "partidos": 13,
-   "con_modelo": 13,
-   "kb": 518,
+   "partidos": 8,
+   "con_modelo": 8,
+   "kb": 316,
    "archivo": "nhl.json"
   },
   "premier": {
