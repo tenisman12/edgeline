@@ -255,7 +255,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Everton: récord 4-7-7, racha D1, últimos 10: 2-5, 3 empates (anota 1.0, recibe 1.6). Osciladores: forma -0.07, ataque -0.23, defensa +0.10, diferencia últimos 5 -0.4, estable, RSI10 25.
 - Leeds United: récord 8-6-4, racha W1, últimos 10: 6-3, 1 empate (anota 1.8, recibe 0.8). Osciladores: forma +0.10, ataque +0.64, defensa -0.06, diferencia últimos 5 +0.9, estable, RSI10 73.
 - Entre ellos: Leeds United ganó 1 de 6.
-- Clima: 2 °C, viento 15 km/h, lluvia 0 %.
+- Clima: 2 °C, viento 9 km/h, lluvia 0 %.
 - Mercado: Leeds United pasó de 69.2 % a 71.5 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Everton: Leeds United viene con mejor conversión que Everton (0.8 pp); Everton trae más victorias de las que dice su diferencial que Leeds United (0.0 pp).
 - Ángulos. A favor de Leeds United: Leeds United domina más que Everton en tiros o yardas (3.0 pp); Leeds United ganó su último juego por mucho (2.1 pp); Everton trae sequía de anotación (0.7 pp); Leeds United llega con mejor racha que Everton: 1 victoria contra sin racha (empató) (0.5 pp); Leeds United ha ganado más juegos cerrados que Everton (0.2 pp).

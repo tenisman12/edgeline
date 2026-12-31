@@ -92,8 +92,8 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Florida Gators gana**: 55.4 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -3.6 %. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor.
-- Pick 2, total: **Under 47.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 1, moneyline: **Florida Gators gana**: 55.4 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -3.6 %. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor.
+- Pick 2, total: **Under 47.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 - **El mejor de los dos: Florida Gators gana.** Es más probable: 55.4 % contra 50.4 %; valor esperado -3.6 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.81.
 
 **Predicciones**
@@ -106,7 +106,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Florida Gators: récord 8-4, racha W3, últimos 10: 6-4 (anota 25.5, recibe 27.5). Osciladores: forma +0.07, ataque -0.07, defensa +0.34, diferencia últimos 5 -0.8, estable, RSI10 43.
 - Nebraska Cornhuskers: récord 7-5, racha L1, últimos 10: 5-5 (anota 23.6, recibe 18.0). Osciladores: forma -0.09, ataque -0.21, defensa -0.19, diferencia últimos 5 -5.8, estable, RSI10 68.
-- Clima: 15 °C, viento 17 km/h, lluvia 0 %.
+- Clima: 16 °C, viento 16 km/h, lluvia 0 %.
 - Mercado: Nebraska Cornhuskers pasó de 43.6 % a 44.9 % desde la apertura; total quieto en 47.5; 87 % de los boletos al ganador van con Florida Gators; 64 % de los boletos del total van al Over.
 - Ángulos. A favor de Florida Gators: Nebraska Cornhuskers perdió su último juego por 20 o más (4.9 pp); Florida Gators llega con mejor racha que Nebraska Cornhuskers: 3 victorias contra 1 derrota (2.9 pp); Nebraska Cornhuskers perdió su último juego y Florida Gators no (2.4 pp); Florida Gators ha rendido más de lo que esperaba el modelo que Nebraska Cornhuskers en sus últimos 10 (0.7 pp).
 - Ángulos. Del total: partido en jueves (+1.21 puntos).
@@ -128,8 +128,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 48.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
-- Pick 2, moneyline: **UCLA Bruins gana**: 75.8 % de probabilidad, momio 1.28 (-355) en Draft Kings, EV -2.8 %. Conviene desde 1.32 (-312). Monto: 1,000 MXN solo a 1.32 (-312) o mejor.
+- Pick 1, total: **Over 48.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 2, moneyline: **UCLA Bruins gana**: 75.8 % de probabilidad, momio 1.28 (-355) en DraftKings, EV -2.8 %. Conviene desde 1.32 (-312). Monto: 1,000 MXN solo a 1.32 (-312) o mejor.
 - **El mejor de los dos: Over 48.5.** Aunque es menos probable: 51.1 % contra 75.8 %; el otro paga muy poco (1.28); valor esperado -4.5 % contra -2.8 %. A su momio de hoy no conviene: solo desde 1.96.
 
 **Predicciones**
@@ -165,8 +165,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Ole Miss Rebels gana**: 62.1 % de probabilidad, momio 1.56 (-180) en Draft Kings, EV -3.3 %. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor.
-- Pick 2, total: **Over 68.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1, moneyline: **Ole Miss Rebels gana**: 62.1 % de probabilidad, momio 1.56 (-180) en DraftKings, EV -3.3 %. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor.
+- Pick 2, total: **Over 68.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 - **El mejor de los dos: Ole Miss Rebels gana.** Es más probable: 62.1 % contra 51.1 %; valor esperado -3.3 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.61.
 
 **Predicciones**
@@ -179,7 +179,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - USC Trojans: récord 9-3, racha W2, últimos 10: 7-3 (anota 30.4, recibe 25.0). Osciladores: forma -0.01, ataque -0.16, defensa +0.05, diferencia últimos 5 -1.6, estable, RSI10 69.
 - Ole Miss Rebels: récord 8-4, racha W2, últimos 10: 6-4 (anota 33.9, recibe 24.5). Osciladores: forma -0.28, ataque -0.09, defensa +0.15, diferencia últimos 5 -1.2, bajando, RSI10 70.
-- Mercado: Ole Miss Rebels pasó de 48.9 % a 61.6 % desde la apertura; total de 58.5 a 68.5; 70 % de los boletos al ganador van con Ole Miss Rebels; 57 % de los boletos del total van al Under.
+- Mercado: Ole Miss Rebels pasó de 48.9 % a 61.6 % desde la apertura; total de 58.5 a 68.5; 71 % de los boletos al ganador van con Ole Miss Rebels; 57 % de los boletos del total van al Under.
 - Ángulos. A favor de USC Trojans: USC Trojans ha rendido más de lo que esperaba el modelo que Ole Miss Rebels en sus últimos 10 (0.5 pp).
 - Ángulos. Del total: partido en jueves (+1.21 puntos).
 
@@ -200,8 +200,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Missouri Tigers gana**: 56.6 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -3.5 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
-- Pick 2, total: **Over 42.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1, moneyline: **Missouri Tigers gana**: 56.6 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -3.5 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
+- Pick 2, total: **Over 42.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 - **El mejor de los dos: Missouri Tigers gana.** Es más probable: 56.6 % contra 51.1 %; valor esperado -3.5 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.77.
 
 **Predicciones**
@@ -236,8 +236,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 43.5**: 51.7 % de probabilidad, momio 1.85 (-118) en Draft Kings, EV -4.4 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
-- Pick 2, moneyline: **Notre Dame Fighting Irish gana**: 77.7 % de probabilidad, momio 1.25 (-395) en Draft Kings, EV -2.6 %. Conviene desde 1.29 (-345). Monto: 1,000 MXN solo a 1.29 (-345) o mejor.
+- Pick 1, total: **Over 43.5**: 51.7 % de probabilidad, momio 1.85 (-118) en DraftKings, EV -4.4 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
+- Pick 2, moneyline: **Notre Dame Fighting Irish gana**: 77.7 % de probabilidad, momio 1.25 (-395) en DraftKings, EV -2.6 %. Conviene desde 1.29 (-345). Monto: 1,000 MXN solo a 1.29 (-345) o mejor.
 - **El mejor de los dos: Over 43.5.** Aunque es menos probable: 51.7 % contra 77.7 %; el otro paga muy poco (1.25); valor esperado -4.4 % contra -2.6 %. A su momio de hoy no conviene: solo desde 1.94.
 
 **Predicciones**
@@ -250,7 +250,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Iowa Hawkeyes: récord 11-2, racha W6, últimos 10: 8-2 (anota 25.7, recibe 15.2). Osciladores: forma +0.09, ataque -0.15, defensa +0.04, diferencia últimos 5 +2.2, estable, RSI10 86.
 - Notre Dame Fighting Irish: récord 11-1, racha W5, últimos 10: 9-1 (anota 37.8, recibe 14.5). Osciladores: forma +0.08, ataque -0.04, defensa -0.16, diferencia últimos 5 -5.1, estable, RSI10 98.
-- Mercado: Notre Dame Fighting Irish pasó de 76.0 % a 76.6 % desde la apertura; total de 44.5 a 43.5; 94 % de los boletos al ganador van con Notre Dame Fighting Irish; 71 % de los boletos del total van al Over.
+- Mercado: Notre Dame Fighting Irish pasó de 76.0 % a 76.6 % desde la apertura; total de 44.5 a 43.5; 94 % de los boletos al ganador van con Notre Dame Fighting Irish; 72 % de los boletos del total van al Over.
 - Ángulos. A favor de Iowa Hawkeyes: Iowa Hawkeyes ha rendido más de lo que esperaba el modelo que Notre Dame Fighting Irish en sus últimos 10 (0.7 pp).
 - Ángulos. Del total: viene de semana libre (-0.53 puntos).
 
@@ -271,8 +271,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 49.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
-- Pick 2, moneyline: **Georgia Bulldogs gana**: 87.9 % de probabilidad, momio 1.11 (-901) en Draft Kings, EV -2.4 %. Conviene desde 1.14 (-714). Monto: 1,000 MXN solo a 1.14 (-714) o mejor.
+- Pick 1, total: **Over 49.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 2, moneyline: **Georgia Bulldogs gana**: 87.9 % de probabilidad, momio 1.11 (-901) en DraftKings, EV -2.4 %. Conviene desde 1.14 (-714). Monto: 1,000 MXN solo a 1.14 (-714) o mejor.
 - **El mejor de los dos: Over 49.5.** Aunque es menos probable: 50.4 % contra 87.9 %; el otro paga muy poco (1.11); valor esperado -4.5 % contra -2.4 %. A su momio de hoy no conviene: solo desde 1.99.
 
 **Predicciones**
@@ -307,8 +307,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Texas Longhorns gana**: 61.4 % de probabilidad, momio 1.57 (-175) en Draft Kings, EV -3.5 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
-- Pick 2, total: **Over 43.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1, moneyline: **Texas Longhorns gana**: 61.4 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -3.5 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
+- Pick 2, total: **Over 43.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 - **El mejor de los dos: Texas Longhorns gana.** Es más probable: 61.4 % contra 51.1 %; valor esperado -3.5 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.63.
 
 **Predicciones**
@@ -321,7 +321,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Texas Longhorns: récord 11-3, racha W1, últimos 10: 7-3 (anota 29.1, recibe 18.6). Osciladores: forma -0.12, ataque -0.07, defensa -0.00, diferencia últimos 5 +2.6, estable, RSI10 85.
 - Wake Forest Demon Deacons: récord 12-1, racha W10, últimos 10: 10-0 (anota 45.8, recibe 13.2). Osciladores: forma +0.35, ataque +0.63, defensa -0.43, diferencia últimos 5 +20.1, subiendo, RSI10 100.
-- Clima: 20 °C, viento 14 km/h, lluvia 0 %.
+- Clima: 19 °C, viento 7 km/h, lluvia 7 %.
 - Mercado: Wake Forest Demon Deacons pasó de 40.0 % a 39.1 % desde la apertura; total de 51.5 a 43.5; 84 % de los boletos al ganador van con Texas Longhorns; 59 % de los boletos del total van al Over.
 - Ángulos. A favor de Texas Longhorns: Texas Longhorns ganó su último juego por mucho (5.0 pp).
 - Ángulos. A favor de Wake Forest Demon Deacons: Wake Forest Demon Deacons llega con mejor racha que Texas Longhorns: 5 o más victorias contra 1 victoria (2.9 pp); Wake Forest Demon Deacons ha rendido más de lo que esperaba el modelo que Texas Longhorns en sus últimos 10 (1.1 pp).

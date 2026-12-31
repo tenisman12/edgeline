@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en AHL: 17 de 24 (71 %).
+Acierto de estas lecturas en AHL: 19 de 26 (73 %).
 
 ### Providence Bruins @ Wilkes-Barre/Scranton Penguins
 2026-12-30, 17:35 h CDMX · Mohegan Arena at Casey Plaza

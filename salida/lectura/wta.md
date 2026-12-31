@@ -315,3 +315,111 @@ _Lectura preliminar: se fija el día del partido._
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
+
+---
+
+### TBD @ TBD
+2027-01-01, 23:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- TBD: sin dato de forma.
+- TBD: sin dato de forma.
+- Clima: 28 °C, viento 12 km/h, lluvia 30 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### TBD @ TBD
+2027-01-01, 23:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- TBD: sin dato de forma.
+- TBD: sin dato de forma.
+- Clima: 28 °C, viento 12 km/h, lluvia 30 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### TBD @ TBD
+2027-01-01, 23:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- TBD: sin dato de forma.
+- TBD: sin dato de forma.
+- Clima: 28 °C, viento 12 km/h, lluvia 30 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### TBD @ TBD
+2027-01-01, 23:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- TBD: sin dato de forma.
+- TBD: sin dato de forma.
+- Clima: 28 °C, viento 12 km/h, lluvia 30 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### TBD @ TBD
+2027-01-01, 23:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- TBD: sin dato de forma.
+- TBD: sin dato de forma.
+- Clima: 28 °C, viento 12 km/h, lluvia 30 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### TBD @ TBD
+2027-01-01, 23:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- TBD: sin dato de forma.
+- TBD: sin dato de forma.
+- Clima: 28 °C, viento 12 km/h, lluvia 30 %.
+
+_Lectura preliminar: se fija el día del partido._

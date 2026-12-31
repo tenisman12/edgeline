@@ -1,6 +1,6 @@
 # Diagnóstico de la corrida
 
-2026-12-31 01:08 CDMX. Se hace antes de escribir la lectura.
+2026-12-31 03:28 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - ABL: 4 partidos, último resultado 2026-12-28. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
@@ -12,7 +12,7 @@
 - NFL: 1 partidos, último resultado 2026-12-28. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NHL: 13 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - PREMIER: 1 partidos, último resultado 2026-12-29. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- WTA: 12 partidos, último resultado sin dato. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- WTA: 18 partidos, último resultado sin dato. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 
 **Partidos con algo por revisar**
 - ABL, Brisbane Bandits @ Sydney Blue Sox: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
@@ -81,6 +81,12 @@
 - NCAAFB, Texas Longhorns @ Wake Forest Demon Deacons: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NBA, Dallas Mavericks @ Houston Rockets: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NBA, Boston Celtics @ Utah Jazz: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 
 **Mercados donde no se le cree al modelo** (la probabilidad sale de la línea de la casa)
 - Total de NBA: el modelo promete 59 % y acierta 46 % en 491 casos
