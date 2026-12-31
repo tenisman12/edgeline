@@ -313,21 +313,21 @@ _Lectura fija desde 2026-12-30 19:13: ya no cambia._
 ### Venados de Mazatlan @ Yaquis de Obregon
 2026-12-30, 20:10 h CDMX · Estadio de los Yaquis
 
-- Pick 1, total: **Under 10**: 59.4 % de probabilidad, momio 1.85 (-117), EV +10.1 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN.
+- Pick 1, total: ★ **Under 10**: 63.2 % de probabilidad, momio 1.84 (-119), EV +16.3 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN.
 - Pick 2, moneyline: **Yaquis de Obregon gana**: 51.0 % de probabilidad, momio 1.83 (-120) en pinnacle, EV -6.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
-- **El mejor de los dos: Under 10.** Es más probable: 59.4 % contra 51.0 %; valor esperado +10.1 % contra -6.5 %.
+- **El mejor de los dos: Under 10.** Llega a 60 % y paga 1.80 o más; es más probable: 63.2 % contra 51.0 %; valor esperado +16.3 % contra -6.5 %.
 
 **Predicciones**
-- Marcador esperado: Venados de Mazatlan 4.6, Yaquis de Obregon 4.7 (total 9.3)
+- Marcador esperado: Venados de Mazatlan 4.4, Yaquis de Obregon 4.5 (total 8.8)
 - Ganador: Yaquis de Obregon, 51.0 % (línea de la casa sin comisión)
-- Total: Under 10, 59.4 % (modelo bayesiano de LMP)
+- Total: Under 10, 63.2 % (modelo bayesiano de LMP)
 - Hándicap: Venados de Mazatlan +1.5, 64.0 % (línea de la casa sin comisión)
 - Carreras por equipo: Yaquis de Obregon: Over 4.5, 61.3 % (nuestro modelo recalibrado)
 - Carreras por equipo: Venados de Mazatlan: Under 4.5, 62.6 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Yaquis de Obregon 65.4 %, marcador 3.9 a 5.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Abridores: sin anunciar (Venados de Mazatlan) y sin anunciar (Yaquis de Obregon).
+- Abridores: Jacob Nix (Venados de Mazatlan) y Samuel Zazueta (Yaquis de Obregon).
 - Venados de Mazatlan: récord 24-39, racha L3, últimos 10: 5-5 (anota 5.7, recibe 5.5). Osciladores: forma +0.17, ataque +0.49, defensa -0.09, diferencia últimos 5 -0.5, subiendo, RSI10 52.
 - Yaquis de Obregon: récord 35-31, racha W3, últimos 10: 7-3 (anota 5.3, recibe 2.7). Osciladores: forma +0.23, ataque +0.04, defensa -0.39, diferencia últimos 5 -0.1, subiendo, RSI10 76.
 - Entre ellos: Yaquis de Obregon ganó 64 de 122.
@@ -343,7 +343,7 @@ _Lectura fija desde 2026-12-30 19:13: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 65.4 %; últimos 10: 7 ganados contra 5 del rival.
 - En contra: la suma de ángulos va en contra (-9.1 pp); al momio de hoy (1.83) el valor esperado es -6.5 %; es casi un volado: 51.0 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 19:26: ya no cambia._
 
 ---
 

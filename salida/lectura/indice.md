@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-30 19:22 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-30 19:26 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
@@ -147,9 +147,10 @@ Actualizado 2026-12-30 19:22 CDMX. El análisis completo de cada partido está e
 
 **Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3) ★ = 60 % o más pagando 1.80 o más; ★★ = 65 % o más.
 1. ★ LMP, 20:30 h, Caneros de los Mochis @ Algodoneros de Guasave. **Under 10**: 60.2 % de probabilidad, momio 1.85 (-118), EV +11.2 %. Conviene desde 1.67 (-149). Monto: 1,000 MXN.
-2. NHL, 21:00 h, Toronto Maple Leafs @ Los Angeles Kings. **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
-3. PREMIER, 14:15 h, Chelsea @ Ipswich Town. **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
-4. PREMIER, 13:30 h, AFC Bournemouth @ Crystal Palace. **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
+2. ★ LMP, 20:10 h, Venados de Mazatlan @ Yaquis de Obregon. **Under 10**: 63.2 % de probabilidad, momio 1.84 (-119), EV +16.3 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN.
+3. NHL, 21:00 h, Toronto Maple Leafs @ Los Angeles Kings. **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+4. PREMIER, 14:15 h, Chelsea @ Ipswich Town. **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
+5. PREMIER, 13:30 h, AFC Bournemouth @ Crystal Palace. **Over 2.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 
 **Todos los partidos, con todos sus mercados**
 - AHL 17:35, Providence Bruins @ Wilkes-Barre/Scranton Penguins: Wilkes-Barre/Scranton Penguins gana 50.4 % + Under 6.5 56.9 % (fija)
@@ -188,8 +189,8 @@ Actualizado 2026-12-30 19:22 CDMX. El análisis completo de cada partido está e
   - Mercados: Charros de Jalisco gana 50.8 % a 1.84 · Over 12 56.5 % a 1.88 · Aguilas de Mexicali +1.5 62.8 % a 1.48 · Charros de Jalisco: Over 4.5 67.5 % · Aguilas de Mexicali: Over 4.5 68.0 %
 - LMP 20:05, Mayos de Navojoa @ Tomateros de Culiacan: Under 10.5 54.3 % + Tomateros de Culiacan gana 66.8 % (fija)
   - Mercados: Tomateros de Culiacan gana 66.8 % a 1.39 · Under 10.5 54.3 % a 1.87 · Tomateros de Culiacan -1.5 53.6 % a 1.74 · Tomateros de Culiacan: Over 4.5 60.9 % · Mayos de Navojoa: Under 4.5 58.0 %
-- LMP 20:10, Venados de Mazatlan @ Yaquis de Obregon: Under 10 59.4 % + Yaquis de Obregon gana 51.0 % (preliminar)
-  - Mercados: Yaquis de Obregon gana 51.0 % a 1.83 · Under 10 59.4 % a 1.85 · Venados de Mazatlan +1.5 64.0 % a 1.45 · Yaquis de Obregon: Over 4.5 61.3 % · Venados de Mazatlan: Under 4.5 62.6 %
+- LMP 20:10, Venados de Mazatlan @ Yaquis de Obregon: ★ Under 10 63.2 % + Yaquis de Obregon gana 51.0 % (fija)
+  - Mercados: Yaquis de Obregon gana 51.0 % a 1.83 · ★ Under 10 63.2 % a 1.84 · Venados de Mazatlan +1.5 64.0 % a 1.45 · Yaquis de Obregon: Over 4.5 61.3 % · Venados de Mazatlan: Under 4.5 62.6 %
 - LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Under 9.5 53.1 % + Naranjeros de Hermosillo gana 59.4 % (preliminar)
   - Mercados: Naranjeros de Hermosillo gana 59.4 % a 1.45 · Under 9.5 53.1 % a 1.85 · Jaguares de Nayarit +1.5 50.2 % a 1.86 · Naranjeros de Hermosillo: Over 4.5 60.1 % · Jaguares de Nayarit: Under 4.5 64.9 %
 - LMP 20:30, Caneros de los Mochis @ Algodoneros de Guasave: ★ Under 10 60.2 % + Algodoneros de Guasave gana 50.0 % (fija)
