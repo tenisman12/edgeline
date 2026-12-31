@@ -1,6 +1,6 @@
 # Diagnóstico de la corrida
 
-2026-12-31 07:44 CDMX. Se hace antes de escribir la lectura.
+2026-12-31 09:42 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - ABL: 2 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)

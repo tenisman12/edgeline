@@ -1,5 +1,5 @@
 {
- "generado_cdmx": "2026-12-31T03:27",
+ "generado_cdmx": "2026-12-31T09:42",
  "nota": "Consideracion aparte: no es pick ni cambia p, EV ni la lectura.",
  "cortes": {
   "cuota": 2.1,
@@ -138,60 +138,65 @@
  },
  "equipos": [
   {
-   "id": "401910229",
-   "liga": "nba",
-   "fecha": "2026-12-31",
-   "hora": "14:00",
-   "local": "IND",
-   "visita": "ORL",
-   "partido": "Orlando Magic @ Indiana Pacers",
-   "equipo": "Orlando Magic",
+   "id": "401878728",
+   "liga": "premier",
+   "fecha": "2027-01-02",
+   "hora": "06:30",
+   "local": "Brighton",
+   "visita": "Man United",
+   "partido": "Manchester United @ Brighton & Hove Albion",
+   "equipo": "Manchester United",
    "lado": "away",
-   "cuota": 2.19,
+   "cuota": 3.9,
    "casa": "DraftKings",
-   "p_casa": 0.4376,
-   "p_modelo": 0.4422,
-   "p_detector": 0.4629,
-   "ev": 0.0138,
-   "p_ev_pos": 0.587,
-   "cuota_min": 2.27,
-   "angulos_pp": 1.9,
+   "p_casa": 0.2409,
+   "p_modelo": 0.2205,
+   "p_detector": 0.2748,
+   "ev": 0.0716,
+   "p_ev_pos": 0.799,
+   "cuota_min": 3.82,
+   "angulos_pp": 3.4,
    "a_favor": [
     {
-     "codigo": "K10",
-     "nombre": "Orlando Magic perdió su último juego por 20 o más",
-     "pp": 1.1
+     "codigo": "S2",
+     "nombre": "a Brighton & Hove Albion le acaban de cortar una racha de victorias",
+     "pp": 3.3
     },
     {
-     "codigo": "S11",
-     "nombre": "Orlando Magic perdió su último juego y Indiana Pacers no",
-     "pp": 0.9
+     "codigo": "F1",
+     "nombre": "Brighton & Hove Albion descansó más que Manchester United",
+     "pp": 0.6
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Manchester United trae más victorias de las que dice su diferencial que Brighton & Hove Albion",
+     "pp": 0.6
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Brighton & Hove Albion ha ganado más juegos cerrados que Manchester United",
+     "pp": 0.3
+    },
+    {
+     "codigo": "L3",
+     "nombre": "Brighton & Hove Albion domina más que Manchester United en tiros o yardas",
+     "pp": 0.1
     },
     {
      "codigo": "L4",
-     "nombre": "Indiana Pacers viene con mejor conversión que Orlando Magic",
-     "pp": 0.7
-    },
-    {
-     "codigo": "S12",
-     "nombre": "Indiana Pacers llega con mejor racha que Orlando Magic: 1 victoria contra 1 derrota",
-     "pp": 0.2
+     "nombre": "Brighton & Hove Albion viene con mejor conversión que Manchester United",
+     "pp": 0.1
     }
    ],
    "en_contra": [
     {
-     "codigo": "L2",
-     "nombre": "Orlando Magic ha ganado más juegos cerrados que Indiana Pacers",
-     "pp": -0.7
-    },
-    {
-     "codigo": "L1",
-     "nombre": "Orlando Magic trae más victorias de las que dice su diferencial que Indiana Pacers",
-     "pp": -0.2
+     "codigo": "S12",
+     "nombre": "Manchester United llega con mejor racha que Brighton & Hove Albion: 2 victorias contra sin racha (empató)",
+     "pp": -1.5
     }
    ],
-   "ok_prob": true,
-   "ok_edge": false,
+   "ok_prob": false,
+   "ok_edge": true,
    "ok_angulos": true,
    "piezas": 2,
    "junta": false
@@ -209,7 +214,7 @@
    "cuota": 2.13,
    "casa": "DraftKings",
    "p_casa": 0.4505,
-   "p_modelo": 0.3169,
+   "p_modelo": 0.3168,
    "p_detector": 0.4472,
    "ev": -0.0475,
    "p_ev_pos": 0.298,
@@ -261,6 +266,129 @@
    "junta": false
   },
   {
+   "id": "401878729",
+   "liga": "premier",
+   "fecha": "2027-01-02",
+   "hora": "11:30",
+   "local": "Bournemouth",
+   "visita": "Aston Villa",
+   "partido": "Aston Villa @ AFC Bournemouth",
+   "equipo": "AFC Bournemouth",
+   "lado": "home",
+   "cuota": 2.3,
+   "casa": "DraftKings",
+   "p_casa": 0.4171,
+   "p_modelo": 0.4011,
+   "p_detector": 0.4416,
+   "ev": 0.0156,
+   "p_ev_pos": 0.603,
+   "cuota_min": 2.38,
+   "angulos_pp": 3.4,
+   "a_favor": [
+    {
+     "codigo": "S2",
+     "nombre": "a Aston Villa le acaban de cortar una racha de victorias",
+     "pp": 4.1
+    },
+    {
+     "codigo": "S11",
+     "nombre": "Aston Villa perdió su último juego y AFC Bournemouth no",
+     "pp": 1.5
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Aston Villa ha ganado más juegos cerrados que AFC Bournemouth",
+     "pp": 0.2
+    },
+    {
+     "codigo": "L4",
+     "nombre": "Aston Villa viene con mejor conversión que AFC Bournemouth",
+     "pp": 0.1
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "S12",
+     "nombre": "AFC Bournemouth llega con mejor racha que Aston Villa: 1 victoria contra 1 derrota",
+     "pp": -1.9
+    },
+    {
+     "codigo": "F13",
+     "nombre": "Aston Villa perdió su último partido por 3 o más",
+     "pp": -0.7
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Aston Villa trae más victorias de las que dice su diferencial que AFC Bournemouth",
+     "pp": -0.1
+    }
+   ],
+   "ok_prob": true,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 1,
+   "junta": false
+  },
+  {
+   "id": "401879179",
+   "liga": "premier",
+   "fecha": "2027-01-02",
+   "hora": "09:00",
+   "local": "Nott'm Forest",
+   "visita": "Fulham",
+   "partido": "Fulham @ Nottingham Forest",
+   "equipo": "Fulham",
+   "lado": "away",
+   "cuota": 4.2,
+   "casa": "DraftKings",
+   "p_casa": 0.2235,
+   "p_modelo": 0.2527,
+   "p_detector": 0.2381,
+   "ev": -0.0001,
+   "p_ev_pos": 0.499,
+   "cuota_min": 4.41,
+   "angulos_pp": 2.2,
+   "a_favor": [
+    {
+     "codigo": "S12",
+     "nombre": "Nottingham Forest llega con mejor racha que Fulham: sin racha (empató) contra 4 derrotas",
+     "pp": 2.6
+    },
+    {
+     "codigo": "L3",
+     "nombre": "Nottingham Forest domina más que Fulham en tiros o yardas",
+     "pp": 0.4
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Nottingham Forest ha ganado más juegos cerrados que Fulham",
+     "pp": 0.2
+    },
+    {
+     "codigo": "S13",
+     "nombre": "Fulham perdió cerrado su último juego",
+     "pp": 0.1
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "S11",
+     "nombre": "Fulham perdió su último juego y Nottingham Forest no",
+     "pp": -1.1
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Nottingham Forest trae más victorias de las que dice su diferencial que Fulham",
+     "pp": -0.1
+    }
+   ],
+   "ok_prob": false,
+   "ok_edge": false,
+   "ok_angulos": true,
+   "piezas": 1,
+   "junta": false
+  },
+  {
    "id": "401879182",
    "liga": "premier",
    "fecha": "2027-01-01",
@@ -273,10 +401,10 @@
    "cuota": 4.6,
    "casa": "DraftKings",
    "p_casa": 0.204,
-   "p_modelo": 0.229,
-   "p_detector": 0.2174,
-   "ev": -0.0,
-   "p_ev_pos": 0.5,
+   "p_modelo": 0.2296,
+   "p_detector": 0.2173,
+   "ev": -0.0004,
+   "p_ev_pos": 0.498,
    "cuota_min": 4.83,
    "angulos_pp": 2.2,
    "a_favor": [
@@ -337,7 +465,7 @@
    "cuota": 4.41,
    "casa": "DraftKings",
    "p_casa": 0.2179,
-   "p_modelo": 0.1552,
+   "p_modelo": 0.1551,
    "p_detector": 0.2265,
    "ev": -0.0013,
    "p_ev_pos": 0.495,
@@ -406,7 +534,7 @@
    "cuota": 4.2,
    "casa": "DraftKings",
    "p_casa": 0.2171,
-   "p_modelo": 0.452,
+   "p_modelo": 0.453,
    "p_detector": 0.2368,
    "ev": -0.0056,
    "p_ev_pos": 0.475,
@@ -436,14 +564,14 @@
    "partido": "Marseille @ Brest",
    "equipo": "Marseille",
    "lado": "away",
-   "cuota": 2.55,
+   "cuota": 2.5,
    "casa": "DraftKings",
-   "p_casa": 0.3784,
+   "p_casa": 0.3833,
    "p_modelo": 0.437,
-   "p_detector": 0.3899,
-   "ev": -0.0057,
-   "p_ev_pos": 0.466,
-   "cuota_min": 2.69,
+   "p_detector": 0.3959,
+   "ev": -0.0102,
+   "p_ev_pos": 0.439,
+   "cuota_min": 2.65,
    "angulos_pp": 1.3,
    "a_favor": [
     {
@@ -476,7 +604,7 @@
     {
      "codigo": "S12",
      "nombre": "Marseille llega con mejor racha que Brest: 3 victorias contra 2 derrotas",
-     "pp": -4.5
+     "pp": -4.6
     },
     {
      "codigo": "L2",
@@ -496,54 +624,6 @@
    "junta": false
   },
   {
-   "id": "401878728",
-   "liga": "premier",
-   "fecha": "2027-01-02",
-   "hora": "06:30",
-   "local": "Brighton",
-   "visita": "Man United",
-   "partido": "Manchester United @ Brighton & Hove Albion",
-   "equipo": "Manchester United",
-   "lado": "away",
-   "cuota": 3.85,
-   "casa": "DraftKings",
-   "p_casa": 0.2444,
-   "p_modelo": 0.211,
-   "p_detector": 0.257,
-   "ev": -0.0105,
-   "p_ev_pos": 0.427,
-   "cuota_min": 4.09,
-   "angulos_pp": 1.0,
-   "a_favor": [
-    {
-     "codigo": "L1",
-     "nombre": "Manchester United trae más victorias de las que dice su diferencial que Brighton & Hove Albion",
-     "pp": 0.5
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Brighton & Hove Albion ha ganado más juegos cerrados que Manchester United",
-     "pp": 0.3
-    },
-    {
-     "codigo": "L3",
-     "nombre": "Brighton & Hove Albion domina más que Manchester United en tiros o yardas",
-     "pp": 0.2
-    },
-    {
-     "codigo": "L4",
-     "nombre": "Brighton & Hove Albion viene con mejor conversión que Manchester United",
-     "pp": 0.1
-    }
-   ],
-   "en_contra": [],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": true,
-   "piezas": 1,
-   "junta": false
-  },
-  {
    "id": "401910231",
    "liga": "nba",
    "fecha": "2026-12-31",
@@ -556,9 +636,9 @@
    "cuota": 2.64,
    "casa": "DraftKings",
    "p_casa": 0.3635,
-   "p_modelo": 0.3676,
+   "p_modelo": 0.3677,
    "p_detector": 0.3681,
-   "ev": -0.0282,
+   "ev": -0.0283,
    "p_ev_pos": 0.372,
    "cuota_min": 2.85,
    "angulos_pp": 1.1,
@@ -608,49 +688,6 @@
    "junta": false
   },
   {
-   "id": "401878729",
-   "liga": "premier",
-   "fecha": "2027-01-02",
-   "hora": "11:30",
-   "local": "Bournemouth",
-   "visita": "Aston Villa",
-   "partido": "Aston Villa @ AFC Bournemouth",
-   "equipo": "AFC Bournemouth",
-   "lado": "home",
-   "cuota": 2.3,
-   "casa": "DraftKings",
-   "p_casa": 0.4171,
-   "p_modelo": 0.3697,
-   "p_detector": 0.4182,
-   "ev": -0.0381,
-   "p_ev_pos": 0.175,
-   "cuota_min": 2.51,
-   "angulos_pp": 0.6,
-   "a_favor": [
-    {
-     "codigo": "L2",
-     "nombre": "Aston Villa ha ganado más juegos cerrados que AFC Bournemouth",
-     "pp": 0.3
-    },
-    {
-     "codigo": "L3",
-     "nombre": "Aston Villa domina más que AFC Bournemouth en tiros o yardas",
-     "pp": 0.2
-    },
-    {
-     "codigo": "L4",
-     "nombre": "Aston Villa viene con mejor conversión que AFC Bournemouth",
-     "pp": 0.2
-    }
-   ],
-   "en_contra": [],
-   "ok_prob": true,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 1,
-   "junta": false
-  },
-  {
    "id": "401910230",
    "liga": "nba",
    "fecha": "2026-12-31",
@@ -660,14 +697,14 @@
    "partido": "Denver Nuggets @ Minnesota Timberwolves",
    "equipo": "Minnesota Timberwolves",
    "lado": "home",
-   "cuota": 2.14,
+   "cuota": 2.1,
    "casa": "DraftKings",
-   "p_casa": 0.4486,
-   "p_modelo": 0.6126,
-   "p_detector": 0.4454,
-   "ev": -0.0469,
-   "p_ev_pos": 0.226,
-   "cuota_min": 2.36,
+   "p_casa": 0.4573,
+   "p_modelo": 0.6127,
+   "p_detector": 0.4545,
+   "ev": -0.0456,
+   "p_ev_pos": 0.229,
+   "cuota_min": 2.31,
    "angulos_pp": 0.3,
    "a_favor": [
     {
@@ -695,7 +732,7 @@
     {
      "codigo": "S11",
      "nombre": "Denver Nuggets perdió su último juego y Minnesota Timberwolves no",
-     "pp": -0.8
+     "pp": -0.9
     },
     {
      "codigo": "S12",
@@ -722,10 +759,10 @@
    "cuota": 2.3,
    "casa": "DraftKings",
    "p_casa": 0.417,
-   "p_modelo": 0.4082,
-   "p_detector": 0.413,
-   "ev": -0.05,
-   "p_ev_pos": 0.221,
+   "p_modelo": 0.423,
+   "p_detector": 0.4133,
+   "ev": -0.0495,
+   "p_ev_pos": 0.222,
    "cuota_min": 2.54,
    "angulos_pp": -6.9,
    "a_favor": [
@@ -799,41 +836,50 @@
    "junta": false
   },
   {
-   "id": "401874429",
-   "liga": "ncaafb",
+   "id": "401910234",
+   "liga": "nba",
    "fecha": "2026-12-31",
-   "hora": "11:00",
-   "local": "Nebraska Cornhuskers",
-   "visita": "Florida Gators",
-   "partido": "Florida Gators @ Nebraska Cornhuskers",
-   "equipo": "Nebraska Cornhuskers",
+   "hora": "20:00",
+   "local": "PHX",
+   "visita": "NYK",
+   "partido": "New York Knicks @ Phoenix Suns",
+   "equipo": "Phoenix Suns",
    "lado": "home",
    "cuota": 2.14,
    "casa": "DraftKings",
-   "p_casa": 0.4464,
-   "p_modelo": 0.4849,
-   "p_detector": 0.4418,
-   "ev": -0.0546,
-   "p_ev_pos": 0.257,
-   "cuota_min": 2.38,
-   "angulos_pp": 0.0,
-   "a_favor": [
-    {
-     "codigo": "N12",
-     "nombre": "Nebraska Cornhuskers perdió su último juego por 20 o más",
-     "pp": 1.6
-    }
-   ],
+   "p_casa": 0.4486,
+   "p_modelo": 0.4326,
+   "p_detector": 0.4358,
+   "ev": -0.0675,
+   "p_ev_pos": 0.122,
+   "cuota_min": 2.41,
+   "angulos_pp": -2.2,
+   "a_favor": [],
    "en_contra": [
     {
-     "codigo": "S12",
-     "nombre": "Florida Gators llega con mejor racha que Nebraska Cornhuskers: 3 victorias contra 1 derrota",
+     "codigo": "L2",
+     "nombre": "Phoenix Suns ha ganado más juegos cerrados que New York Knicks",
      "pp": -1.0
     },
     {
-     "codigo": "S11",
-     "nombre": "Nebraska Cornhuskers perdió su último juego y Florida Gators no",
-     "pp": -0.5
+     "codigo": "K2",
+     "nombre": "tercer juego de Phoenix Suns en 4 noches",
+     "pp": -0.4
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Phoenix Suns trae más victorias de las que dice su diferencial que New York Knicks",
+     "pp": -0.3
+    },
+    {
+     "codigo": "K12",
+     "nombre": "cuarto juego de Phoenix Suns en 6 noches",
+     "pp": -0.2
+    },
+    {
+     "codigo": "L4",
+     "nombre": "Phoenix Suns viene con mejor conversión que New York Knicks",
+     "pp": -0.2
     }
    ],
    "ok_prob": true,
@@ -855,9 +901,9 @@
    "cuota": 2.2,
    "casa": "DraftKings",
    "p_casa": 0.4339,
-   "p_modelo": 0.4149,
-   "p_detector": 0.4199,
-   "ev": -0.0762,
+   "p_modelo": 0.4141,
+   "p_detector": 0.4198,
+   "ev": -0.0764,
    "p_ev_pos": 0.216,
    "cuota_min": 2.5,
    "angulos_pp": -0.5,
@@ -888,10 +934,10 @@
    "cuota": 2.14,
    "casa": "DraftKings",
    "p_casa": 0.4486,
-   "p_modelo": 0.4344,
-   "p_detector": 0.4306,
-   "ev": -0.0784,
-   "p_ev_pos": 0.142,
+   "p_modelo": 0.4493,
+   "p_detector": 0.4309,
+   "ev": -0.078,
+   "p_ev_pos": 0.138,
    "cuota_min": 2.44,
    "angulos_pp": 0.9,
    "a_favor": [
@@ -962,10 +1008,10 @@
    "cuota": 2.45,
    "casa": "DraftKings",
    "p_casa": 0.3859,
-   "p_modelo": 0.4206,
-   "p_detector": 0.3727,
-   "ev": -0.0868,
-   "p_ev_pos": 0.295,
+   "p_modelo": 0.4086,
+   "p_detector": 0.3717,
+   "ev": -0.0892,
+   "p_ev_pos": 0.29,
    "cuota_min": 2.82,
    "angulos_pp": 1.2,
    "a_favor": [
@@ -1000,10 +1046,10 @@
    "cuota": 2.2,
    "casa": "DraftKings",
    "p_casa": 0.4339,
-   "p_modelo": 0.4489,
-   "p_detector": 0.4098,
-   "ev": -0.0984,
-   "p_ev_pos": 0.034,
+   "p_modelo": 0.4528,
+   "p_detector": 0.4102,
+   "ev": -0.0976,
+   "p_ev_pos": 0.035,
    "cuota_min": 2.56,
    "angulos_pp": -0.5,
    "a_favor": [],
@@ -1033,11 +1079,11 @@
    "cuota": 3.87,
    "casa": "DraftKings",
    "p_casa": 0.2483,
-   "p_modelo": 0.2557,
-   "p_detector": 0.2672,
-   "ev": 0.0342,
-   "p_ev_pos": 0.627,
-   "cuota_min": 3.93,
+   "p_modelo": 0.246,
+   "p_detector": 0.2678,
+   "ev": 0.0363,
+   "p_ev_pos": 0.634,
+   "cuota_min": 3.92,
    "angulos_pp": 1.4,
    "a_favor": [
     {
@@ -1082,11 +1128,11 @@
    "cuota": 2.7,
    "casa": "DraftKings",
    "p_casa": 0.3553,
-   "p_modelo": 0.3397,
-   "p_detector": 0.3794,
-   "ev": 0.0245,
-   "p_ev_pos": 0.657,
-   "cuota_min": 2.77,
+   "p_modelo": 0.3687,
+   "p_detector": 0.3799,
+   "ev": 0.0257,
+   "p_ev_pos": 0.673,
+   "cuota_min": 2.76,
    "angulos_pp": 0.4,
    "a_favor": [
     {
@@ -1129,55 +1175,6 @@
     {
      "codigo": "H18",
      "nombre": "Ottawa Senators trae más castigos que Pittsburgh Penguins en su último partido",
-     "pp": -0.1
-    }
-   ],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
-   "id": "401910232",
-   "liga": "nba",
-   "fecha": "2026-12-31",
-   "hora": "19:00",
-   "local": "NOP",
-   "visita": "LAL",
-   "partido": "Los Angeles Lakers @ New Orleans Pelicans",
-   "equipo": "New Orleans Pelicans",
-   "lado": "home",
-   "cuota": 5.79,
-   "casa": "DraftKings",
-   "p_casa": 0.1659,
-   "p_modelo": 0.1652,
-   "p_detector": 0.1744,
-   "ev": 0.0096,
-   "p_ev_pos": 0.53,
-   "cuota_min": 6.02,
-   "angulos_pp": 1.1,
-   "a_favor": [
-    {
-     "codigo": "L2",
-     "nombre": "Los Angeles Lakers ha ganado más juegos cerrados que New Orleans Pelicans",
-     "pp": 0.9
-    },
-    {
-     "codigo": "L1",
-     "nombre": "Los Angeles Lakers trae más victorias de las que dice su diferencial que New Orleans Pelicans",
-     "pp": 0.4
-    }
-   ],
-   "en_contra": [
-    {
-     "codigo": "L4",
-     "nombre": "New Orleans Pelicans viene con mejor conversión que Los Angeles Lakers",
-     "pp": -0.1
-    },
-    {
-     "codigo": "Q1",
-     "nombre": "New Orleans Pelicans perdió el último cruce contra Los Angeles Lakers",
      "pp": -0.1
     }
    ],
@@ -1256,14 +1253,14 @@
    "partido": "Kansas City Chiefs @ Los Angeles Chargers",
    "equipo": "Los Angeles Chargers",
    "lado": "home",
-   "cuota": 4.16,
+   "cuota": 4.15,
    "casa": "DraftKings",
-   "p_casa": 0.2311,
+   "p_casa": 0.2316,
    "p_modelo": 0.2549,
-   "p_detector": 0.2345,
-   "ev": -0.0245,
-   "p_ev_pos": 0.445,
-   "cuota_min": 4.48,
+   "p_detector": 0.235,
+   "ev": -0.0248,
+   "p_ev_pos": 0.444,
+   "cuota_min": 4.47,
    "angulos_pp": 0.1,
    "a_favor": [
     {
@@ -1325,14 +1322,14 @@
    "partido": "Valencia @ Levante",
    "equipo": "Valencia",
    "lado": "away",
-   "cuota": 2.75,
+   "cuota": 2.7,
    "casa": "DraftKings",
-   "p_casa": 0.3479,
+   "p_casa": 0.3532,
    "p_modelo": 0.3369,
-   "p_detector": 0.3542,
-   "ev": -0.0259,
-   "p_ev_pos": 0.37,
-   "cuota_min": 2.96,
+   "p_detector": 0.3607,
+   "ev": -0.0261,
+   "p_ev_pos": 0.368,
+   "cuota_min": 2.91,
    "angulos_pp": 0.0,
    "a_favor": [
     {
@@ -1343,7 +1340,7 @@
     {
      "codigo": "F18",
      "nombre": "Valencia es el no favorito del derbi",
-     "pp": 0.4
+     "pp": 0.5
     }
    ],
    "en_contra": [
@@ -1387,9 +1384,9 @@
    "cuota": 3.25,
    "casa": "DraftKings",
    "p_casa": 0.295,
-   "p_modelo": 0.3125,
-   "p_detector": 0.2967,
-   "ev": -0.0356,
+   "p_modelo": 0.3186,
+   "p_detector": 0.2968,
+   "ev": -0.0353,
    "p_ev_pos": 0.358,
    "cuota_min": 3.54,
    "angulos_pp": 0.1,
@@ -1463,14 +1460,14 @@
    "partido": "USC Trojans @ Ole Miss Rebels",
    "equipo": "USC Trojans",
    "lado": "away",
-   "cuota": 2.5,
+   "cuota": 2.54,
    "casa": "DraftKings",
-   "p_casa": 0.3786,
-   "p_modelo": 0.475,
-   "p_detector": 0.3856,
+   "p_casa": 0.3723,
+   "p_modelo": 0.4758,
+   "p_detector": 0.3796,
    "ev": -0.0359,
-   "p_ev_pos": 0.251,
-   "cuota_min": 2.72,
+   "p_ev_pos": 0.253,
+   "cuota_min": 2.77,
    "angulos_pp": 0.0,
    "a_favor": [],
    "en_contra": [],
@@ -1594,30 +1591,56 @@
    "junta": false
   },
   {
-   "id": "401874396",
-   "liga": "ncaafb",
-   "fecha": "2026-12-31",
-   "hora": "13:00",
-   "local": "UCLA Bruins",
-   "visita": "SMU Mustangs",
-   "partido": "SMU Mustangs @ UCLA Bruins",
-   "equipo": "SMU Mustangs",
+   "id": "401879184",
+   "liga": "premier",
+   "fecha": "2027-01-02",
+   "hora": "09:00",
+   "local": "Brentford",
+   "visita": "Crystal Palace",
+   "partido": "Crystal Palace @ Brentford",
+   "equipo": "Crystal Palace",
    "lado": "away",
-   "cuota": 3.8,
+   "cuota": 4.9,
    "casa": "DraftKings",
-   "p_casa": 0.2415,
-   "p_modelo": 0.4401,
-   "p_detector": 0.2457,
-   "ev": -0.0663,
-   "p_ev_pos": 0.24,
-   "cuota_min": 4.27,
-   "angulos_pp": -0.3,
-   "a_favor": [],
+   "p_casa": 0.1886,
+   "p_modelo": 0.1759,
+   "p_detector": 0.1927,
+   "ev": -0.0557,
+   "p_ev_pos": 0.264,
+   "cuota_min": 5.45,
+   "angulos_pp": 0.8,
+   "a_favor": [
+    {
+     "codigo": "S12",
+     "nombre": "Brentford llega con mejor racha que Crystal Palace: 1 victoria contra 1 derrota",
+     "pp": 1.1
+    },
+    {
+     "codigo": "F18",
+     "nombre": "Crystal Palace es el no favorito del derbi",
+     "pp": 0.3
+    },
+    {
+     "codigo": "L3",
+     "nombre": "Brentford domina más que Crystal Palace en tiros o yardas",
+     "pp": 0.2
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Crystal Palace trae más victorias de las que dice su diferencial que Brentford",
+     "pp": 0.1
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Brentford ha ganado más juegos cerrados que Crystal Palace",
+     "pp": 0.1
+    }
+   ],
    "en_contra": [
     {
-     "codigo": "S13",
-     "nombre": "SMU Mustangs perdió cerrado su último juego",
-     "pp": -0.3
+     "codigo": "S11",
+     "nombre": "Crystal Palace perdió su último juego y Brentford no",
+     "pp": -1.0
     }
    ],
    "ok_prob": false,
@@ -1627,40 +1650,30 @@
    "junta": false
   },
   {
-   "id": "401878729",
-   "liga": "premier",
-   "fecha": "2027-01-02",
-   "hora": "11:30",
-   "local": "Bournemouth",
-   "visita": "Aston Villa",
-   "partido": "Aston Villa @ AFC Bournemouth",
-   "equipo": "Aston Villa",
+   "id": "401874396",
+   "liga": "ncaafb",
+   "fecha": "2026-12-31",
+   "hora": "13:00",
+   "local": "UCLA Bruins",
+   "visita": "SMU Mustangs",
+   "partido": "SMU Mustangs @ UCLA Bruins",
+   "equipo": "SMU Mustangs",
    "lado": "away",
-   "cuota": 2.9,
+   "cuota": 3.95,
    "casa": "DraftKings",
-   "p_casa": 0.3283,
-   "p_modelo": 0.3611,
-   "p_detector": 0.3211,
-   "ev": -0.0688,
-   "p_ev_pos": 0.068,
-   "cuota_min": 3.27,
-   "angulos_pp": -0.6,
+   "p_casa": 0.2318,
+   "p_modelo": 0.4315,
+   "p_detector": 0.2357,
+   "ev": -0.0689,
+   "p_ev_pos": 0.235,
+   "cuota_min": 4.45,
+   "angulos_pp": -0.3,
    "a_favor": [],
    "en_contra": [
     {
-     "codigo": "L2",
-     "nombre": "Aston Villa ha ganado más juegos cerrados que AFC Bournemouth",
-     "pp": -0.2
-    },
-    {
-     "codigo": "L3",
-     "nombre": "Aston Villa domina más que AFC Bournemouth en tiros o yardas",
-     "pp": -0.2
-    },
-    {
-     "codigo": "L4",
-     "nombre": "Aston Villa viene con mejor conversión que AFC Bournemouth",
-     "pp": -0.2
+     "codigo": "S13",
+     "nombre": "SMU Mustangs perdió cerrado su último juego",
+     "pp": -0.3
     }
    ],
    "ok_prob": false,
@@ -1679,14 +1692,14 @@
    "partido": "Washington Commanders @ Jacksonville Jaguars",
    "equipo": "Washington Commanders",
    "lado": "away",
-   "cuota": 3.51,
+   "cuota": 3.52,
    "casa": "DraftKings",
-   "p_casa": 0.2737,
+   "p_casa": 0.2731,
    "p_modelo": 0.2466,
-   "p_detector": 0.2632,
-   "ev": -0.0762,
-   "p_ev_pos": 0.203,
-   "cuota_min": 3.99,
+   "p_detector": 0.2626,
+   "ev": -0.0757,
+   "p_ev_pos": 0.205,
+   "cuota_min": 4.0,
    "angulos_pp": -1.1,
    "a_favor": [
     {
@@ -1736,10 +1749,10 @@
    "cuota": 2.36,
    "casa": "DraftKings",
    "p_casa": 0.4066,
-   "p_modelo": 0.4435,
-   "p_detector": 0.3914,
-   "ev": -0.0763,
-   "p_ev_pos": 0.097,
+   "p_modelo": 0.4298,
+   "p_detector": 0.3912,
+   "ev": -0.0767,
+   "p_ev_pos": 0.092,
    "cuota_min": 2.68,
    "angulos_pp": -1.2,
    "a_favor": [
@@ -1769,368 +1782,6 @@
      "codigo": "L1",
      "nombre": "New York Rangers trae más victorias de las que dice su diferencial que Dallas Stars",
      "pp": -0.9
-    }
-   ],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
-   "id": "401879184",
-   "liga": "premier",
-   "fecha": "2027-01-02",
-   "hora": "09:00",
-   "local": "Brentford",
-   "visita": "Crystal Palace",
-   "partido": "Crystal Palace @ Brentford",
-   "equipo": "Crystal Palace",
-   "lado": "away",
-   "cuota": 4.9,
-   "casa": "DraftKings",
-   "p_casa": 0.1886,
-   "p_modelo": 0.1899,
-   "p_detector": 0.1881,
-   "ev": -0.0782,
-   "p_ev_pos": 0.164,
-   "cuota_min": 5.58,
-   "angulos_pp": 0.5,
-   "a_favor": [
-    {
-     "codigo": "F18",
-     "nombre": "Crystal Palace es el no favorito del derbi",
-     "pp": 0.3
-    },
-    {
-     "codigo": "L1",
-     "nombre": "Crystal Palace trae más victorias de las que dice su diferencial que Brentford",
-     "pp": 0.1
-    },
-    {
-     "codigo": "L3",
-     "nombre": "Brentford domina más que Crystal Palace en tiros o yardas",
-     "pp": 0.1
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Brentford ha ganado más juegos cerrados que Crystal Palace",
-     "pp": 0.1
-    }
-   ],
-   "en_contra": [],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
-   "id": "401879179",
-   "liga": "premier",
-   "fecha": "2027-01-02",
-   "hora": "09:00",
-   "local": "Nott'm Forest",
-   "visita": "Fulham",
-   "partido": "Fulham @ Nottingham Forest",
-   "equipo": "Fulham",
-   "lado": "away",
-   "cuota": 4.2,
-   "casa": "DraftKings",
-   "p_casa": 0.2235,
-   "p_modelo": 0.2583,
-   "p_detector": 0.2193,
-   "ev": -0.0789,
-   "p_ev_pos": 0.013,
-   "cuota_min": 4.79,
-   "angulos_pp": 0.4,
-   "a_favor": [
-    {
-     "codigo": "L3",
-     "nombre": "Nottingham Forest domina más que Fulham en tiros o yardas",
-     "pp": 0.2
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Nottingham Forest ha ganado más juegos cerrados que Fulham",
-     "pp": 0.2
-    }
-   ],
-   "en_contra": [],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
-   "id": "401875014",
-   "liga": "seriea",
-   "fecha": "2027-01-02",
-   "hora": "08:00",
-   "local": "Fiorentina",
-   "visita": "Lazio",
-   "partido": "Lazio @ Fiorentina",
-   "equipo": "Fiorentina",
-   "lado": "home",
-   "cuota": 3.25,
-   "casa": "DraftKings",
-   "p_casa": 0.2827,
-   "p_modelo": 0.2216,
-   "p_detector": 0.2824,
-   "ev": -0.0823,
-   "p_ev_pos": 0.245,
-   "cuota_min": 3.72,
-   "angulos_pp": 0.9,
-   "a_favor": [
-    {
-     "codigo": "S12",
-     "nombre": "Lazio llega con mejor racha que Fiorentina: 2 victorias contra 2 derrotas",
-     "pp": 2.9
-    },
-    {
-     "codigo": "S1",
-     "nombre": "Lazio ganó su último juego por mucho",
-     "pp": 1.5
-    },
-    {
-     "codigo": "F1",
-     "nombre": "Lazio descansó más que Fiorentina",
-     "pp": 1.3
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Lazio ha ganado más juegos cerrados que Fiorentina",
-     "pp": 0.9
-    },
-    {
-     "codigo": "L4",
-     "nombre": "Lazio viene con mejor conversión que Fiorentina",
-     "pp": 0.2
-    }
-   ],
-   "en_contra": [
-    {
-     "codigo": "S4",
-     "nombre": "Fiorentina viene frío y Lazio caliente",
-     "pp": -3.0
-    },
-    {
-     "codigo": "S11",
-     "nombre": "Fiorentina perdió su último juego y Lazio no",
-     "pp": -1.3
-    },
-    {
-     "codigo": "L1",
-     "nombre": "Lazio trae más victorias de las que dice su diferencial que Fiorentina",
-     "pp": -1.0
-    },
-    {
-     "codigo": "Q2",
-     "nombre": "Lazio viene de ganarle a un fuerte y hoy enfrenta a un débil",
-     "pp": -0.7
-    },
-    {
-     "codigo": "L3",
-     "nombre": "Fiorentina domina más que Lazio en tiros o yardas",
-     "pp": -0.2
-    }
-   ],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
-   "id": "401873156",
-   "liga": "nfl",
-   "fecha": "2026-12-31",
-   "hora": "19:15",
-   "local": "CIN",
-   "visita": "BAL",
-   "partido": "Baltimore Ravens @ Cincinnati Bengals",
-   "equipo": "Baltimore Ravens",
-   "lado": "away",
-   "cuota": 5.37,
-   "casa": "DraftKings",
-   "p_casa": 0.1791,
-   "p_modelo": 0.3235,
-   "p_detector": 0.1701,
-   "ev": -0.0863,
-   "p_ev_pos": 0.349,
-   "cuota_min": 6.17,
-   "angulos_pp": -2.4,
-   "a_favor": [
-    {
-     "codigo": "L4",
-     "nombre": "Cincinnati Bengals viene con mejor conversión que Baltimore Ravens",
-     "pp": 0.5
-    },
-    {
-     "codigo": "Q8",
-     "nombre": "Cincinnati Bengals es local en partido divisional",
-     "pp": 0.5
-    },
-    {
-     "codigo": "N17",
-     "nombre": "Baltimore Ravens es el no favorito en partido divisional",
-     "pp": 0.3
-    },
-    {
-     "codigo": "Q1",
-     "nombre": "Baltimore Ravens perdió el último cruce contra Cincinnati Bengals",
-     "pp": 0.1
-    }
-   ],
-   "en_contra": [
-    {
-     "codigo": "N13",
-     "nombre": "Baltimore Ravens ganó su último juego en tiempo extra",
-     "pp": -3.3
-    },
-    {
-     "codigo": "L1",
-     "nombre": "Cincinnati Bengals trae más victorias de las que dice su diferencial que Baltimore Ravens",
-     "pp": -0.3
-    },
-    {
-     "codigo": "N14",
-     "nombre": "Cincinnati Bengals es local en jueves",
-     "pp": -0.3
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Cincinnati Bengals ha ganado más juegos cerrados que Baltimore Ravens",
-     "pp": -0.1
-    }
-   ],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
-   "id": "401876367",
-   "liga": "ligue1",
-   "fecha": "2027-01-02",
-   "hora": "10:00",
-   "local": "Brest",
-   "visita": "Marseille",
-   "partido": "Marseille @ Brest",
-   "equipo": "Brest",
-   "lado": "home",
-   "cuota": 2.65,
-   "casa": "DraftKings",
-   "p_casa": 0.3638,
-   "p_modelo": 0.3139,
-   "p_detector": 0.3439,
-   "ev": -0.0887,
-   "p_ev_pos": 0.095,
-   "cuota_min": 3.05,
-   "angulos_pp": -1.2,
-   "a_favor": [
-    {
-     "codigo": "S12",
-     "nombre": "Marseille llega con mejor racha que Brest: 3 victorias contra 2 derrotas",
-     "pp": 4.1
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Marseille ha ganado más juegos cerrados que Brest",
-     "pp": 0.2
-    },
-    {
-     "codigo": "S13",
-     "nombre": "Brest perdió cerrado su último juego",
-     "pp": 0.1
-    }
-   ],
-   "en_contra": [
-    {
-     "codigo": "S4",
-     "nombre": "Brest viene frío y Marseille caliente",
-     "pp": -3.3
-    },
-    {
-     "codigo": "S11",
-     "nombre": "Brest perdió su último juego y Marseille no",
-     "pp": -1.4
-    },
-    {
-     "codigo": "F1",
-     "nombre": "Brest descansó más que Marseille",
-     "pp": -0.7
-    },
-    {
-     "codigo": "L1",
-     "nombre": "Marseille trae más victorias de las que dice su diferencial que Brest",
-     "pp": -0.3
-    },
-    {
-     "codigo": "L3",
-     "nombre": "Brest domina más que Marseille en tiros o yardas",
-     "pp": -0.1
-    }
-   ],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
-   "id": "401882753",
-   "liga": "laliga",
-   "fecha": "2027-01-02",
-   "hora": "09:15",
-   "local": "Levante",
-   "visita": "Valencia",
-   "partido": "Valencia @ Levante",
-   "equipo": "Levante",
-   "lado": "home",
-   "cuota": 2.6,
-   "casa": "DraftKings",
-   "p_casa": 0.3686,
-   "p_modelo": 0.3961,
-   "p_detector": 0.35,
-   "ev": -0.0899,
-   "p_ev_pos": 0.114,
-   "cuota_min": 3.0,
-   "angulos_pp": -0.0,
-   "a_favor": [
-    {
-     "codigo": "F1",
-     "nombre": "Valencia descansó más que Levante",
-     "pp": 0.7
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Valencia ha ganado más juegos cerrados que Levante",
-     "pp": 0.2
-    },
-    {
-     "codigo": "L4",
-     "nombre": "Valencia viene con mejor conversión que Levante",
-     "pp": 0.1
-    },
-    {
-     "codigo": "S13",
-     "nombre": "Levante perdió cerrado su último juego",
-     "pp": 0.1
-    }
-   ],
-   "en_contra": [
-    {
-     "codigo": "L1",
-     "nombre": "Valencia trae más victorias de las que dice su diferencial que Levante",
-     "pp": -0.6
-    },
-    {
-     "codigo": "F18",
-     "nombre": "Valencia es el no favorito del derbi",
-     "pp": -0.4
     }
    ],
    "ok_prob": false,
@@ -2199,6 +1850,75 @@
    "junta": false
   },
   {
+   "id": "401873156",
+   "liga": "nfl",
+   "fecha": "2026-12-31",
+   "hora": "19:15",
+   "local": "CIN",
+   "visita": "BAL",
+   "partido": "Baltimore Ravens @ Cincinnati Bengals",
+   "equipo": "Baltimore Ravens",
+   "lado": "away",
+   "cuota": 5.6,
+   "casa": "DraftKings",
+   "p_casa": 0.1718,
+   "p_modelo": 0.3235,
+   "p_detector": 0.1623,
+   "ev": -0.0913,
+   "p_ev_pos": 0.343,
+   "cuota_min": 6.47,
+   "angulos_pp": -2.3,
+   "a_favor": [
+    {
+     "codigo": "L4",
+     "nombre": "Cincinnati Bengals viene con mejor conversión que Baltimore Ravens",
+     "pp": 0.5
+    },
+    {
+     "codigo": "Q8",
+     "nombre": "Cincinnati Bengals es local en partido divisional",
+     "pp": 0.5
+    },
+    {
+     "codigo": "N17",
+     "nombre": "Baltimore Ravens es el no favorito en partido divisional",
+     "pp": 0.3
+    },
+    {
+     "codigo": "Q1",
+     "nombre": "Baltimore Ravens perdió el último cruce contra Cincinnati Bengals",
+     "pp": 0.1
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "N13",
+     "nombre": "Baltimore Ravens ganó su último juego en tiempo extra",
+     "pp": -3.2
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Cincinnati Bengals trae más victorias de las que dice su diferencial que Baltimore Ravens",
+     "pp": -0.3
+    },
+    {
+     "codigo": "N14",
+     "nombre": "Cincinnati Bengals es local en jueves",
+     "pp": -0.3
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Cincinnati Bengals ha ganado más juegos cerrados que Baltimore Ravens",
+     "pp": -0.1
+    }
+   ],
+   "ok_prob": false,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 0,
+   "junta": false
+  },
+  {
    "id": "401910228",
    "liga": "nba",
    "fecha": "2026-12-31",
@@ -2208,14 +1928,14 @@
    "partido": "LA Clippers @ Cleveland Cavaliers",
    "equipo": "LA Clippers",
    "lado": "away",
-   "cuota": 5.07,
+   "cuota": 4.95,
    "casa": "DraftKings",
-   "p_casa": 0.1895,
-   "p_modelo": 0.1935,
-   "p_detector": 0.1788,
-   "ev": -0.0937,
-   "p_ev_pos": 0.188,
-   "cuota_min": 5.87,
+   "p_casa": 0.1941,
+   "p_modelo": 0.1934,
+   "p_detector": 0.1834,
+   "ev": -0.0923,
+   "p_ev_pos": 0.189,
+   "cuota_min": 5.73,
    "angulos_pp": 0.4,
    "a_favor": [
     {
@@ -2254,6 +1974,85 @@
      "codigo": "K12",
      "nombre": "cuarto juego de LA Clippers en 6 noches",
      "pp": -0.1
+    }
+   ],
+   "ok_prob": false,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 0,
+   "junta": false
+  },
+  {
+   "id": "401875014",
+   "liga": "seriea",
+   "fecha": "2027-01-02",
+   "hora": "08:00",
+   "local": "Fiorentina",
+   "visita": "Lazio",
+   "partido": "Lazio @ Fiorentina",
+   "equipo": "Fiorentina",
+   "lado": "home",
+   "cuota": 3.35,
+   "casa": "DraftKings",
+   "p_casa": 0.2727,
+   "p_modelo": 0.2216,
+   "p_detector": 0.2704,
+   "ev": -0.0942,
+   "p_ev_pos": 0.217,
+   "cuota_min": 3.88,
+   "angulos_pp": 0.8,
+   "a_favor": [
+    {
+     "codigo": "S12",
+     "nombre": "Lazio llega con mejor racha que Fiorentina: 2 victorias contra 2 derrotas",
+     "pp": 2.9
+    },
+    {
+     "codigo": "S1",
+     "nombre": "Lazio ganó su último juego por mucho",
+     "pp": 1.4
+    },
+    {
+     "codigo": "F1",
+     "nombre": "Lazio descansó más que Fiorentina",
+     "pp": 1.2
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Lazio ha ganado más juegos cerrados que Fiorentina",
+     "pp": 0.9
+    },
+    {
+     "codigo": "L4",
+     "nombre": "Lazio viene con mejor conversión que Fiorentina",
+     "pp": 0.2
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "S4",
+     "nombre": "Fiorentina viene frío y Lazio caliente",
+     "pp": -3.0
+    },
+    {
+     "codigo": "S11",
+     "nombre": "Fiorentina perdió su último juego y Lazio no",
+     "pp": -1.2
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Lazio trae más victorias de las que dice su diferencial que Fiorentina",
+     "pp": -1.0
+    },
+    {
+     "codigo": "Q2",
+     "nombre": "Lazio viene de ganarle a un fuerte y hoy enfrenta a un débil",
+     "pp": -0.6
+    },
+    {
+     "codigo": "L3",
+     "nombre": "Fiorentina domina más que Lazio en tiros o yardas",
+     "pp": -0.2
     }
    ],
    "ok_prob": false,
@@ -2327,6 +2126,134 @@
    "junta": false
   },
   {
+   "id": "401882753",
+   "liga": "laliga",
+   "fecha": "2027-01-02",
+   "hora": "09:15",
+   "local": "Levante",
+   "visita": "Valencia",
+   "partido": "Valencia @ Levante",
+   "equipo": "Levante",
+   "lado": "home",
+   "cuota": 2.65,
+   "casa": "DraftKings",
+   "p_casa": 0.3601,
+   "p_modelo": 0.3961,
+   "p_detector": 0.34,
+   "ev": -0.099,
+   "p_ev_pos": 0.095,
+   "cuota_min": 3.09,
+   "angulos_pp": -0.0,
+   "a_favor": [
+    {
+     "codigo": "F1",
+     "nombre": "Valencia descansó más que Levante",
+     "pp": 0.7
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Valencia ha ganado más juegos cerrados que Levante",
+     "pp": 0.2
+    },
+    {
+     "codigo": "L4",
+     "nombre": "Valencia viene con mejor conversión que Levante",
+     "pp": 0.1
+    },
+    {
+     "codigo": "S13",
+     "nombre": "Levante perdió cerrado su último juego",
+     "pp": 0.1
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "L1",
+     "nombre": "Valencia trae más victorias de las que dice su diferencial que Levante",
+     "pp": -0.6
+    },
+    {
+     "codigo": "F18",
+     "nombre": "Valencia es el no favorito del derbi",
+     "pp": -0.4
+    }
+   ],
+   "ok_prob": false,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 0,
+   "junta": false
+  },
+  {
+   "id": "401876367",
+   "liga": "ligue1",
+   "fecha": "2027-01-02",
+   "hora": "10:00",
+   "local": "Brest",
+   "visita": "Marseille",
+   "partido": "Marseille @ Brest",
+   "equipo": "Brest",
+   "lado": "home",
+   "cuota": 2.7,
+   "casa": "DraftKings",
+   "p_casa": 0.3541,
+   "p_modelo": 0.3139,
+   "p_detector": 0.3325,
+   "ev": -0.1024,
+   "p_ev_pos": 0.066,
+   "cuota_min": 3.16,
+   "angulos_pp": -1.2,
+   "a_favor": [
+    {
+     "codigo": "S12",
+     "nombre": "Marseille llega con mejor racha que Brest: 3 victorias contra 2 derrotas",
+     "pp": 4.0
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Marseille ha ganado más juegos cerrados que Brest",
+     "pp": 0.2
+    },
+    {
+     "codigo": "S13",
+     "nombre": "Brest perdió cerrado su último juego",
+     "pp": 0.1
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "S4",
+     "nombre": "Brest viene frío y Marseille caliente",
+     "pp": -3.3
+    },
+    {
+     "codigo": "S11",
+     "nombre": "Brest perdió su último juego y Marseille no",
+     "pp": -1.4
+    },
+    {
+     "codigo": "F1",
+     "nombre": "Brest descansó más que Marseille",
+     "pp": -0.7
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Marseille trae más victorias de las que dice su diferencial que Brest",
+     "pp": -0.3
+    },
+    {
+     "codigo": "L3",
+     "nombre": "Brest domina más que Marseille en tiros o yardas",
+     "pp": -0.1
+    }
+   ],
+   "ok_prob": false,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 0,
+   "junta": false
+  },
+  {
    "id": "401879178",
    "liga": "premier",
    "fecha": "2027-01-02",
@@ -2339,25 +2266,41 @@
    "cuota": 3.95,
    "casa": "DraftKings",
    "p_casa": 0.2395,
-   "p_modelo": 0.3373,
-   "p_detector": 0.2278,
-   "ev": -0.1,
-   "p_ev_pos": 0.003,
-   "cuota_min": 4.61,
-   "angulos_pp": 0.3,
+   "p_modelo": 0.3499,
+   "p_detector": 0.2254,
+   "ev": -0.1095,
+   "p_ev_pos": 0.03,
+   "cuota_min": 4.66,
+   "angulos_pp": 0.2,
    "a_favor": [
     {
-     "codigo": "L2",
-     "nombre": "Sunderland ha ganado más juegos cerrados que Hull City",
-     "pp": 0.2
+     "codigo": "F13",
+     "nombre": "Hull City perdió su último partido por 3 o más",
+     "pp": 0.5
     },
     {
      "codigo": "L3",
      "nombre": "Sunderland domina más que Hull City en tiros o yardas",
      "pp": 0.2
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Sunderland ha ganado más juegos cerrados que Hull City",
+     "pp": 0.2
     }
    ],
-   "en_contra": [],
+   "en_contra": [
+    {
+     "codigo": "F1",
+     "nombre": "Hull City descansó más que Sunderland",
+     "pp": -0.6
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Sunderland trae más victorias de las que dice su diferencial que Hull City",
+     "pp": -0.1
+    }
+   ],
    "ok_prob": false,
    "ok_edge": false,
    "ok_angulos": false,
@@ -2421,14 +2364,78 @@
    "cuota": 3.25,
    "casa": "DraftKings",
    "p_casa": 0.2861,
-   "p_modelo": 0.1733,
-   "p_detector": 0.2697,
-   "ev": -0.1236,
+   "p_modelo": 0.1731,
+   "p_detector": 0.2696,
+   "ev": -0.1237,
    "p_ev_pos": 0.103,
    "cuota_min": 3.89,
    "angulos_pp": 0.0,
    "a_favor": [],
    "en_contra": [],
+   "ok_prob": false,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 0,
+   "junta": false
+  },
+  {
+   "id": "401878729",
+   "liga": "premier",
+   "fecha": "2027-01-02",
+   "hora": "11:30",
+   "local": "Bournemouth",
+   "visita": "Aston Villa",
+   "partido": "Aston Villa @ AFC Bournemouth",
+   "equipo": "Aston Villa",
+   "lado": "away",
+   "cuota": 2.9,
+   "casa": "DraftKings",
+   "p_casa": 0.3283,
+   "p_modelo": 0.3335,
+   "p_detector": 0.3004,
+   "ev": -0.1289,
+   "p_ev_pos": 0.026,
+   "cuota_min": 3.5,
+   "angulos_pp": -3.0,
+   "a_favor": [
+    {
+     "codigo": "S12",
+     "nombre": "AFC Bournemouth llega con mejor racha que Aston Villa: 1 victoria contra 1 derrota",
+     "pp": 1.5
+    },
+    {
+     "codigo": "F13",
+     "nombre": "Aston Villa perdió su último partido por 3 o más",
+     "pp": 0.6
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Aston Villa trae más victorias de las que dice su diferencial que AFC Bournemouth",
+     "pp": 0.1
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "S2",
+     "nombre": "a Aston Villa le acaban de cortar una racha de victorias",
+     "pp": -3.7
+    },
+    {
+     "codigo": "S11",
+     "nombre": "Aston Villa perdió su último juego y AFC Bournemouth no",
+     "pp": -1.3
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Aston Villa ha ganado más juegos cerrados que AFC Bournemouth",
+     "pp": -0.2
+    },
+    {
+     "codigo": "L4",
+     "nombre": "Aston Villa viene con mejor conversión que AFC Bournemouth",
+     "pp": -0.1
+    }
+   ],
    "ok_prob": false,
    "ok_edge": false,
    "ok_angulos": false,
@@ -2549,6 +2556,65 @@
    "junta": false
   },
   {
+   "id": "401879181",
+   "liga": "premier",
+   "fecha": "2027-01-02",
+   "hora": "09:00",
+   "local": "Liverpool",
+   "visita": "Coventry",
+   "partido": "Coventry City @ Liverpool",
+   "equipo": "Coventry City",
+   "lado": "away",
+   "cuota": 10.5,
+   "casa": "DraftKings",
+   "p_casa": 0.0824,
+   "p_modelo": 0.1087,
+   "p_detector": 0.0814,
+   "ev": -0.1451,
+   "p_ev_pos": 0.088,
+   "cuota_min": 12.9,
+   "angulos_pp": 0.9,
+   "a_favor": [
+    {
+     "codigo": "S12",
+     "nombre": "Liverpool llega con mejor racha que Coventry City: 1 victoria contra 2 derrotas",
+     "pp": 0.8
+    },
+    {
+     "codigo": "S1",
+     "nombre": "Liverpool ganó su último juego por mucho",
+     "pp": 0.5
+    },
+    {
+     "codigo": "L3",
+     "nombre": "Liverpool domina más que Coventry City en tiros o yardas",
+     "pp": 0.2
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Liverpool ha ganado más juegos cerrados que Coventry City",
+     "pp": 0.1
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "S11",
+     "nombre": "Coventry City perdió su último juego y Liverpool no",
+     "pp": -0.5
+    },
+    {
+     "codigo": "Q2",
+     "nombre": "Liverpool viene de ganarle a un fuerte y hoy enfrenta a un débil",
+     "pp": -0.2
+    }
+   ],
+   "ok_prob": false,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 0,
+   "junta": false
+  },
+  {
    "id": "401875057",
    "liga": "seriea",
    "fecha": "2027-01-02",
@@ -2615,9 +2681,9 @@
    "cuota": 2.1,
    "casa": "DraftKings",
    "p_casa": 0.4573,
-   "p_modelo": 0.4693,
+   "p_modelo": 0.4649,
    "p_detector": 0.3937,
-   "ev": -0.1732,
+   "ev": -0.1733,
    "p_ev_pos": 0.001,
    "cuota_min": 2.67,
    "angulos_pp": -2.4,
@@ -2674,10 +2740,10 @@
    "cuota": 4.1,
    "casa": "DraftKings",
    "p_casa": 0.223,
-   "p_modelo": 0.2566,
-   "p_detector": 0.201,
-   "ev": -0.176,
-   "p_ev_pos": 0.084,
+   "p_modelo": 0.2597,
+   "p_detector": 0.2012,
+   "ev": -0.1751,
+   "p_ev_pos": 0.085,
    "cuota_min": 5.22,
    "angulos_pp": 0.0,
    "a_favor": [],
@@ -2733,56 +2799,61 @@
    "junta": false
   },
   {
-   "id": "401876361",
-   "liga": "ligue1",
+   "id": "401879185",
+   "liga": "premier",
    "fecha": "2027-01-02",
-   "hora": "14:00",
-   "local": "Toulouse",
-   "visita": "Angers",
-   "partido": "Angers @ Toulouse",
-   "equipo": "Angers",
+   "hora": "09:00",
+   "local": "Arsenal",
+   "visita": "Ipswich",
+   "partido": "Ipswich Town @ Arsenal",
+   "equipo": "Ipswich Town",
    "lado": "away",
-   "cuota": 6.0,
+   "cuota": 14.0,
    "casa": "DraftKings",
-   "p_casa": 0.1537,
-   "p_modelo": 0.1643,
-   "p_detector": 0.1336,
-   "ev": -0.1984,
-   "p_ev_pos": 0.016,
-   "cuota_min": 7.86,
-   "angulos_pp": -1.2,
+   "p_casa": 0.0588,
+   "p_modelo": 0.0468,
+   "p_detector": 0.0572,
+   "ev": -0.1999,
+   "p_ev_pos": 0.026,
+   "cuota_min": 18.37,
+   "angulos_pp": 0.3,
    "a_favor": [
     {
-     "codigo": "F1",
-     "nombre": "Toulouse descansó más que Angers",
+     "codigo": "S12",
+     "nombre": "Arsenal llega con mejor racha que Ipswich Town: 1 victoria contra 1 derrota",
      "pp": 0.4
     },
     {
      "codigo": "L3",
-     "nombre": "Toulouse domina más que Angers en tiros o yardas",
+     "nombre": "Arsenal domina más que Ipswich Town en tiros o yardas",
      "pp": 0.2
     },
     {
      "codigo": "L2",
-     "nombre": "Toulouse ha ganado más juegos cerrados que Angers",
-     "pp": 0.1
+     "nombre": "Arsenal ha ganado más juegos cerrados que Ipswich Town",
+     "pp": 0.2
     },
     {
-     "codigo": "L1",
-     "nombre": "Angers trae más victorias de las que dice su diferencial que Toulouse",
+     "codigo": "F13",
+     "nombre": "Ipswich Town perdió su último partido por 3 o más",
      "pp": 0.1
     }
    ],
    "en_contra": [
     {
-     "codigo": "S3",
-     "nombre": "Angers acaba de cortar una racha de derrotas",
-     "pp": -1.5
+     "codigo": "S11",
+     "nombre": "Ipswich Town perdió su último juego y Arsenal no",
+     "pp": -0.3
     },
     {
-     "codigo": "S12",
-     "nombre": "Angers llega con mejor racha que Toulouse: 1 victoria contra sin racha (empató)",
-     "pp": -0.4
+     "codigo": "S7",
+     "nombre": "Ipswich Town trae sequía de anotación",
+     "pp": -0.2
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Arsenal trae más victorias de las que dice su diferencial que Ipswich Town",
+     "pp": -0.1
     }
    ],
    "ok_prob": false,
@@ -2890,6 +2961,65 @@
    "junta": false
   },
   {
+   "id": "401876361",
+   "liga": "ligue1",
+   "fecha": "2027-01-02",
+   "hora": "14:00",
+   "local": "Toulouse",
+   "visita": "Angers",
+   "partido": "Angers @ Toulouse",
+   "equipo": "Angers",
+   "lado": "away",
+   "cuota": 6.0,
+   "casa": "DraftKings",
+   "p_casa": 0.1521,
+   "p_modelo": 0.1643,
+   "p_detector": 0.1319,
+   "ev": -0.2088,
+   "p_ev_pos": 0.011,
+   "cuota_min": 7.96,
+   "angulos_pp": -1.2,
+   "a_favor": [
+    {
+     "codigo": "F1",
+     "nombre": "Toulouse descansó más que Angers",
+     "pp": 0.4
+    },
+    {
+     "codigo": "L3",
+     "nombre": "Toulouse domina más que Angers en tiros o yardas",
+     "pp": 0.2
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Toulouse ha ganado más juegos cerrados que Angers",
+     "pp": 0.1
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Angers trae más victorias de las que dice su diferencial que Toulouse",
+     "pp": 0.1
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "S3",
+     "nombre": "Angers acaba de cortar una racha de derrotas",
+     "pp": -1.5
+    },
+    {
+     "codigo": "S12",
+     "nombre": "Angers llega con mejor racha que Toulouse: 1 victoria contra sin racha (empató)",
+     "pp": -0.4
+    }
+   ],
+   "ok_prob": false,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 0,
+   "junta": false
+  },
+  {
    "id": "401923399",
    "liga": "ncaafb",
    "fecha": "2027-01-02",
@@ -2902,7 +3032,7 @@
    "cuota": 4.1,
    "casa": "DraftKings",
    "p_casa": 0.223,
-   "p_modelo": 0.2493,
+   "p_modelo": 0.2492,
    "p_detector": 0.1928,
    "ev": -0.2096,
    "p_ev_pos": 0.04,
@@ -2917,81 +3047,88 @@
    "junta": false
   },
   {
-   "id": "401879185",
-   "liga": "premier",
-   "fecha": "2027-01-02",
-   "hora": "09:00",
-   "local": "Arsenal",
-   "visita": "Ipswich",
-   "partido": "Ipswich Town @ Arsenal",
-   "equipo": "Ipswich Town",
-   "lado": "away",
-   "cuota": 14.0,
+   "id": "401910232",
+   "liga": "nba",
+   "fecha": "2026-12-31",
+   "hora": "19:00",
+   "local": "NOP",
+   "visita": "LAL",
+   "partido": "Los Angeles Lakers @ New Orleans Pelicans",
+   "equipo": "New Orleans Pelicans",
+   "lado": "home",
+   "cuota": 5.23,
    "casa": "DraftKings",
-   "p_casa": 0.0588,
-   "p_modelo": 0.051,
-   "p_detector": 0.0555,
-   "ev": -0.2228,
-   "p_ev_pos": 0.004,
-   "cuota_min": 18.91,
-   "angulos_pp": 0.2,
+   "p_casa": 0.1837,
+   "p_modelo": 0.1629,
+   "p_detector": 0.1465,
+   "ev": -0.234,
+   "p_ev_pos": 0.062,
+   "cuota_min": 7.17,
+   "angulos_pp": -3.3,
    "a_favor": [
     {
-     "codigo": "L3",
-     "nombre": "Arsenal domina más que Ipswich Town en tiros o yardas",
-     "pp": 0.2
+     "codigo": "L2",
+     "nombre": "Los Angeles Lakers ha ganado más juegos cerrados que New Orleans Pelicans",
+     "pp": 0.8
     },
     {
-     "codigo": "L2",
-     "nombre": "Arsenal ha ganado más juegos cerrados que Ipswich Town",
-     "pp": 0.1
+     "codigo": "S11",
+     "nombre": "New Orleans Pelicans perdió su último juego y Los Angeles Lakers no",
+     "pp": 0.4
+    },
+    {
+     "codigo": "S12",
+     "nombre": "Los Angeles Lakers llega con mejor racha que New Orleans Pelicans: 2 victorias contra 5 o más derrotas",
+     "pp": 0.4
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Los Angeles Lakers trae más victorias de las que dice su diferencial que New Orleans Pelicans",
+     "pp": 0.3
     }
    ],
    "en_contra": [
     {
-     "codigo": "L1",
-     "nombre": "Arsenal trae más victorias de las que dice su diferencial que Ipswich Town",
+     "codigo": "Q2",
+     "nombre": "Los Angeles Lakers viene de ganarle a un fuerte y hoy enfrenta a un débil",
+     "pp": -2.8
+    },
+    {
+     "codigo": "K8b",
+     "nombre": "New Orleans Pelicans vuelve a casa tras una gira de 3 o más",
+     "pp": -1.3
+    },
+    {
+     "codigo": "Q6a",
+     "nombre": "New Orleans Pelicans trae 5 o más derrotas seguidas",
+     "pp": -0.5
+    },
+    {
+     "codigo": "K2",
+     "nombre": "tercer juego de New Orleans Pelicans en 4 noches",
+     "pp": -0.2
+    },
+    {
+     "codigo": "K3",
+     "nombre": "Los Angeles Lakers descansó más que New Orleans Pelicans",
+     "pp": -0.1
+    },
+    {
+     "codigo": "K12",
+     "nombre": "cuarto juego de New Orleans Pelicans en 6 noches",
+     "pp": -0.1
+    },
+    {
+     "codigo": "K1",
+     "nombre": "New Orleans Pelicans juega en noches seguidas y Los Angeles Lakers descansó",
+     "pp": -0.1
+    },
+    {
+     "codigo": "Q1",
+     "nombre": "New Orleans Pelicans perdió el último cruce contra Los Angeles Lakers",
      "pp": -0.1
     }
    ],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
-   "id": "401879181",
-   "liga": "premier",
-   "fecha": "2027-01-02",
-   "hora": "09:00",
-   "local": "Liverpool",
-   "visita": "Coventry",
-   "partido": "Coventry City @ Liverpool",
-   "equipo": "Coventry City",
-   "lado": "away",
-   "cuota": 10.0,
-   "casa": "DraftKings",
-   "p_casa": 0.0866,
-   "p_modelo": 0.1233,
-   "p_detector": 0.0776,
-   "ev": -0.2241,
-   "p_ev_pos": 0.0,
-   "cuota_min": 13.53,
-   "angulos_pp": 0.2,
-   "a_favor": [
-    {
-     "codigo": "L3",
-     "nombre": "Liverpool domina más que Coventry City en tiros o yardas",
-     "pp": 0.1
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Liverpool ha ganado más juegos cerrados que Coventry City",
-     "pp": 0.1
-    }
-   ],
-   "en_contra": [],
    "ok_prob": false,
    "ok_edge": false,
    "ok_angulos": false,
@@ -3011,9 +3148,9 @@
    "cuota": 7.0,
    "casa": "DraftKings",
    "p_casa": 0.1214,
-   "p_modelo": 0.1846,
+   "p_modelo": 0.1833,
    "p_detector": 0.1066,
-   "ev": -0.2535,
+   "ev": -0.254,
    "p_ev_pos": 0.003,
    "cuota_min": 9.85,
    "angulos_pp": -0.1,
