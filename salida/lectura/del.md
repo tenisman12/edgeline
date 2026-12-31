@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en DEL: 2 de 5 (40 %).
+Acierto de estas lecturas en DEL: 3 de 7 (43 %).
 
 ### Augsburger Panther @ Eisbären Berlin
 2026-12-29, 12:30 h CDMX

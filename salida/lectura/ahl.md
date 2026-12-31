@@ -519,7 +519,7 @@ _Lectura preliminar: se fija el día del partido._
 - Abbotsford Canucks: récord 15-16, racha L1, últimos 10: 6-4 (anota 3.3, recibe 2.8). Osciladores: forma +0.12, ataque +0.18, defensa -0.05, diferencia últimos 5 -0.2, estable, RSI10 62.
 - Manitoba Moose: récord 21-14, racha W1, últimos 10: 5-5 (anota 3.4, recibe 3.4). Osciladores: forma -0.05, ataque +0.14, defensa +0.14, diferencia últimos 5 -1.2, estable, RSI10 50.
 - Entre ellos: Manitoba Moose ganó 3 de 9.
-- Ángulos. A favor de Abbotsford Canucks: Abbotsford Canucks juega su partido 4 seguido de visita (5.3 pp); Abbotsford Canucks perdió el último cruce contra Manitoba Moose (0.3 pp).
+- Ángulos. A favor de Abbotsford Canucks: Abbotsford Canucks juega su partido 4 seguido de visita (5.3 pp); último juego de la gira de Abbotsford Canucks (1.9 pp); Abbotsford Canucks perdió el último cruce contra Manitoba Moose (0.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.02 goles); gira del visitante 3+ (-0.04 goles).
 
 **Por qué Manitoba Moose gana**
@@ -554,12 +554,10 @@ _Lectura preliminar: se fija el día del partido._
 - Chicago Wolves: récord 14-16, racha L1, últimos 10: 5-5 (anota 3.0, recibe 3.0). Osciladores: forma +0.07, ataque +0.05, defensa -0.07, diferencia últimos 5 -0.2, estable, RSI10 50.
 - Rockford IceHogs: récord 13-19, racha L1, últimos 10: 6-4 (anota 3.5, recibe 3.7). Osciladores: forma +0.20, ataque +0.40, defensa +0.12, diferencia últimos 5 +1.4, subiendo, RSI10 46.
 - Entre ellos: Rockford IceHogs ganó 9 de 26.
-- Ángulos. A favor de Chicago Wolves: Chicago Wolves juega su partido 2 seguido de visita (2.7 pp); Chicago Wolves perdió el último cruce contra Rockford IceHogs (0.3 pp).
-- Ángulos. A favor de Rockford IceHogs: Chicago Wolves juega en noches seguidas y Rockford IceHogs descansó (0.4 pp).
-- Ángulos. Del total: segunda noche (+0.08 goles); juegos de los dos en 7 dias contra lo normal (-0.01 goles).
+- Ángulos. A favor de Chicago Wolves: Chicago Wolves perdió el último cruce contra Rockford IceHogs (0.3 pp).
 
 **Por qué Chicago Wolves gana**
-- A favor: nuestro modelo por su cuenta le da 54.1 %; la suma de ángulos va a favor (+2.6 pp).
+- A favor: nuestro modelo por su cuenta le da 54.1 %.
 - En contra: últimos 10: 5 ganados contra 6 del rival; es casi un volado: 54.1 %.
 
 **Por qué Under 6.5**
@@ -590,12 +588,10 @@ _Lectura preliminar: se fija el día del partido._
 - Milwaukee Admirals: récord 21-10, racha W1, últimos 10: 8-2 (anota 3.7, recibe 2.3). Osciladores: forma +0.23, ataque +0.34, defensa -0.14, diferencia últimos 5 +1.7, subiendo, RSI10 89.
 - Grand Rapids Griffins: récord 23-10, racha W1, últimos 10: 6-4 (anota 3.1, recibe 2.6). Osciladores: forma -0.05, ataque -0.18, defensa -0.04, diferencia últimos 5 -0.6, estable, RSI10 61.
 - Entre ellos: Grand Rapids Griffins ganó 13 de 24.
-- Ángulos. A favor de Grand Rapids Griffins: tercer juego de Milwaukee Admirals en 4 noches (1.5 pp); Milwaukee Admirals juega en noches seguidas y Grand Rapids Griffins descansó (0.4 pp); Milwaukee Admirals trae más juegos que Grand Rapids Griffins en los últimos 7 días (0.3 pp).
 - Ángulos. A favor de Milwaukee Admirals: Milwaukee Admirals perdió el último cruce contra Grand Rapids Griffins (0.3 pp).
-- Ángulos. Del total: segunda noche (+0.08 goles); juegos de los dos en 7 dias contra lo normal (-0.02 goles).
 
 **Por qué Grand Rapids Griffins gana**
-- A favor: nuestro modelo por su cuenta le da 56.2 %; la suma de ángulos va a favor (+1.2 pp).
+- A favor: nuestro modelo por su cuenta le da 56.2 %.
 - En contra: últimos 10: 6 ganados contra 8 del rival.
 
 **Por qué Under 6.5**
