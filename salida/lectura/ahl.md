@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en AHL: 8 de 10 (80 %).
+Acierto de estas lecturas en AHL: 10 de 12 (83 %).
 
 ### Charlotte Checkers @ Cleveland Monsters
 2026-12-29, 17:30 h CDMX · Rocket Arena
@@ -466,18 +466,18 @@ _Lectura fija desde 2026-12-30 18:00: ya no cambia._
 ### San Jose Barracuda @ San Diego Gulls
 2026-12-30, 21:00 h CDMX · Pechanga Arena San Diego
 
-- Pick 1, moneyline: **San Diego Gulls gana**: 52.1 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
+- Pick 1, moneyline: **San Diego Gulls gana**: 52.2 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
 - Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
-- **El mejor de los dos: San Diego Gulls gana.** Aunque es menos probable: 52.1 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
+- **El mejor de los dos: San Diego Gulls gana.** Aunque es menos probable: 52.2 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: San Jose Barracuda 3.2, San Diego Gulls 3.3 (total 6.5)
-- Ganador: San Diego Gulls, 52.1 % (nuestro modelo)
+- Ganador: San Diego Gulls, 52.2 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: San Jose Barracuda +1.5, 69.1 % (promedio histórico de la liga)
 - Goles por equipo: San Diego Gulls: Under 3.5, 58.8 % (nuestro modelo recalibrado)
 - Goles por equipo: San Jose Barracuda: Over 2.5, 65.2 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: San Diego Gulls 52.1 %, marcador 3.3 a 3.6 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: San Diego Gulls 52.2 %, marcador 3.3 a 3.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - San Jose Barracuda: récord 16-16, racha W2, últimos 10: 8-2 (anota 4.2, recibe 3.2). Osciladores: forma +0.45, ataque +0.46, defensa -0.14, diferencia últimos 5 +2.1, subiendo, RSI10 81.
@@ -488,8 +488,8 @@ _Lectura fija desde 2026-12-30 18:00: ya no cambia._
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.02 goles); prorroga en el anterior (-0.06 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
 
 **Por qué San Diego Gulls gana**
-- A favor: nuestro modelo por su cuenta le da 52.1 %.
-- En contra: últimos 10: 4 ganados contra 8 del rival; la suma de ángulos va en contra (-4.6 pp); es casi un volado: 52.1 %.
+- A favor: nuestro modelo por su cuenta le da 52.2 %.
+- En contra: últimos 10: 4 ganados contra 8 del rival; la suma de ángulos va en contra (-4.6 pp); es casi un volado: 52.2 %.
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 52.8 %; los ángulos del total suman -0.15.
@@ -571,18 +571,18 @@ _Lectura preliminar: se fija el día del partido._
 ### Milwaukee Admirals @ Grand Rapids Griffins
 2026-12-31, 17:00 h CDMX · Van Andel Arena
 
-- Pick 1, moneyline: **Grand Rapids Griffins gana**: 56.2 % de probabilidad, sin momio todavía. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
+- Pick 1, moneyline: **Grand Rapids Griffins gana**: 56.3 % de probabilidad, sin momio todavía. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
 - Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
-- **El mejor de los dos: Grand Rapids Griffins gana.** Aunque es menos probable: 56.2 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
+- **El mejor de los dos: Grand Rapids Griffins gana.** Aunque es menos probable: 56.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Milwaukee Admirals 2.8, Grand Rapids Griffins 3.1 (total 5.9)
-- Ganador: Grand Rapids Griffins, 56.2 % (nuestro modelo)
+- Ganador: Grand Rapids Griffins, 56.3 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: Milwaukee Admirals +1.5, 68.3 % (promedio histórico de la liga)
 - Goles por equipo: Grand Rapids Griffins: Under 3.5, 62.7 % (nuestro modelo recalibrado)
 - Goles por equipo: Milwaukee Admirals: Under 2.5, 50.2 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Grand Rapids Griffins 56.2 %, marcador 2.6 a 3.2 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Grand Rapids Griffins 56.3 %, marcador 2.6 a 3.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Milwaukee Admirals: récord 21-10, racha W1, últimos 10: 8-2 (anota 3.7, recibe 2.3). Osciladores: forma +0.23, ataque +0.34, defensa -0.14, diferencia últimos 5 +1.7, subiendo, RSI10 89.
@@ -591,7 +591,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. A favor de Milwaukee Admirals: Milwaukee Admirals perdió el último cruce contra Grand Rapids Griffins (0.3 pp).
 
 **Por qué Grand Rapids Griffins gana**
-- A favor: nuestro modelo por su cuenta le da 56.2 %.
+- A favor: nuestro modelo por su cuenta le da 56.3 %.
 - En contra: últimos 10: 6 ganados contra 8 del rival.
 
 **Por qué Under 6.5**
@@ -675,7 +675,7 @@ _Lectura preliminar: se fija el día del partido._
 ### San Diego Gulls @ Coachella Valley Firebirds
 2026-12-31, 19:00 h CDMX · Acrisure Arena
 
-- Pick 1, moneyline: **Coachella Valley Firebirds gana**: 52.6 % de probabilidad, sin momio todavía. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
+- Pick 1, moneyline: **Coachella Valley Firebirds gana**: 52.6 % de probabilidad, sin momio todavía. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
 - Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Coachella Valley Firebirds gana.** Aunque es menos probable: 52.6 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 

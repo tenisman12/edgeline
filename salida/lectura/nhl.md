@@ -741,15 +741,15 @@ _Lectura preliminar: se fija el día del partido._
 ### St. Louis Blues @ Vegas Golden Knights
 2026-12-31, 14:00 h CDMX · T-Mobile Arena
 
-- Pick 1, moneyline: **Vegas Golden Knights gana**: 60.0 % de probabilidad, momio 1.60 (-166) en DraftKings, EV -3.9 %. Conviene desde 1.67 (-149). Monto: 1,000 MXN solo a 1.67 (-149) o mejor.
+- Pick 1, moneyline: **Vegas Golden Knights gana**: 58.3 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -4.1 %. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor.
 - Pick 2, total: **Under 6.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
-- **El mejor de los dos: Vegas Golden Knights gana.** Es más probable: 60.0 % contra 51.1 %; valor esperado -3.9 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.67.
+- **El mejor de los dos: Vegas Golden Knights gana.** Es más probable: 58.3 % contra 51.1 %; valor esperado -4.1 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.72.
 
 **Predicciones**
-- Marcador esperado: St. Louis Blues 3.0, Vegas Golden Knights 3.6 (total 6.6)
-- Ganador: Vegas Golden Knights, 60.0 % (línea de la casa sin comisión)
+- Marcador esperado: St. Louis Blues 3.1, Vegas Golden Knights 3.5 (total 6.6)
+- Ganador: Vegas Golden Knights, 58.3 % (línea de la casa sin comisión)
 - Total: Under 6.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: St. Louis Blues +1.5, 60.9 % (línea de la casa sin comisión)
+- Hándicap: St. Louis Blues +1.5, 62.3 % (línea de la casa sin comisión)
 - Goles por equipo: Vegas Golden Knights: Under 3.5, 51.6 % (nuestro modelo)
 - Goles por equipo: St. Louis Blues: Under 3.5, 64.1 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Vegas Golden Knights 59.2 %, marcador 2.9 a 3.5 (visita, local). Es referencia, no otro pick.
@@ -760,14 +760,14 @@ _Lectura preliminar: se fija el día del partido._
 - Vegas Golden Knights: récord 21-20, racha W1, últimos 10: 3-7 (anota 3.1, recibe 3.3). Osciladores: forma -0.28, ataque -0.10, defensa +0.10, diferencia últimos 5 +0.2, bajando, RSI10 44.
 - Entre ellos: Vegas Golden Knights ganó 18 de 31.
 - Bajas. St. Louis Blues: Dillon Dube (Injured Reserve), Torey Krug (Injured Reserve). Vegas Golden Knights: Rasmus Andersson (Day-To-Day), Victor Olofsson (Day-To-Day), Brett Howden (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 92 % de los boletos al ganador van con Vegas Golden Knights; 76 % de los boletos del total van al Over.
+- Mercado: Vegas Golden Knights pasó de 60.0 % a 58.3 % desde la apertura; total quieto en 6.5; 92 % de los boletos al ganador van con Vegas Golden Knights; 75 % de los boletos del total van al Over.
 - Ángulos. A favor de St. Louis Blues: tercer juego de Vegas Golden Knights en 4 noches (1.9 pp); cuarto juego de Vegas Golden Knights en 6 noches (1.6 pp); Vegas Golden Knights trae más juegos que St. Louis Blues en los últimos 7 días (1.3 pp); St. Louis Blues ha ganado más juegos cerrados que Vegas Golden Knights (0.9 pp); St. Louis Blues perdió su último juego y Vegas Golden Knights no (0.8 pp); Vegas Golden Knights llega con mejor racha que St. Louis Blues: 1 victoria contra 2 derrotas (0.6 pp); St. Louis Blues trae más victorias de las que dice su diferencial que Vegas Golden Knights (0.5 pp); St. Louis Blues juega su partido 2 seguido de visita (0.3 pp); Vegas Golden Knights viene con mejor conversión que St. Louis Blues (0.2 pp); St. Louis Blues trae más castigos que Vegas Golden Knights en su último partido (0.1 pp).
 - Ángulos. A favor de Vegas Golden Knights: Vegas Golden Knights domina más que St. Louis Blues en tiros o yardas (1.4 pp); St. Louis Blues ha rendido más de lo que esperaba el modelo que Vegas Golden Knights en sus últimos 10 (1.1 pp); Vegas Golden Knights vuelve a casa tras una gira de 3 o más (0.5 pp); Vegas Golden Knights perdió el último cruce contra St. Louis Blues (0.1 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.07 goles).
 
 **Por qué Vegas Golden Knights gana**
 - A favor: nuestro modelo por su cuenta le da 59.2 %.
-- En contra: últimos 10: 3 ganados contra 4 del rival; la suma de ángulos va en contra (-2.2 pp); al momio de hoy (1.60) el valor esperado es -3.9 %.
+- En contra: últimos 10: 3 ganados contra 4 del rival; la suma de ángulos va en contra (-2.2 pp); la línea se movió 1.7 puntos hacia el rival; al momio de hoy (1.65) el valor esperado es -4.1 %.
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 56.3 %; los ángulos del total suman -0.17.
@@ -799,7 +799,7 @@ _Lectura preliminar: se fija el día del partido._
 - Utah Mammoth: récord 21-20, racha W1, últimos 10: 5-5 (anota 2.5, recibe 2.5). Osciladores: forma +0.03, ataque -0.24, defensa -0.32, diferencia últimos 5 -0.8, estable, RSI10 50.
 - Entre ellos: Utah Mammoth ganó 4 de 9.
 - Bajas. Colorado Avalanche: Mackenzie Blackwood (Injured Reserve), Trent Miner (Out). Utah Mammoth: Michael Carcone (Injured Reserve), Maveric Lamoureux (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 89 % de los boletos al ganador van con Colorado Avalanche; 78 % de los boletos del total van al Over.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 89 % de los boletos al ganador van con Colorado Avalanche; 76 % de los boletos del total van al Over.
 - Ángulos. A favor de Colorado Avalanche: Colorado Avalanche domina más que Utah Mammoth en tiros o yardas (3.3 pp); Utah Mammoth ha rendido más de lo que esperaba el modelo que Colorado Avalanche en sus últimos 10 (0.7 pp); Utah Mammoth viene con mejor conversión que Colorado Avalanche (0.7 pp); Colorado Avalanche perdió el último cruce contra Utah Mammoth (0.1 pp).
 - Ángulos. A favor de Utah Mammoth: Utah Mammoth ha ganado más juegos cerrados que Colorado Avalanche (1.4 pp); Utah Mammoth trae más victorias de las que dice su diferencial que Colorado Avalanche (0.7 pp); Utah Mammoth trae más castigos que Colorado Avalanche en su último partido (0.2 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); conversion de tiros en sus juegos (+0.08 goles); volumen de tiros en sus juegos (-0.04 goles).
@@ -838,7 +838,7 @@ _Lectura preliminar: se fija el día del partido._
 - Calgary Flames: récord 16-24, racha W2, últimos 10: 4-6 (anota 2.8, recibe 4.0). Osciladores: forma +0.00, ataque +0.09, defensa +0.17, diferencia últimos 5 +0.6, estable, RSI10 27.
 - Entre ellos: Calgary Flames ganó 14 de 32.
 - Bajas. Winnipeg Jets: Gabriel Vilardi (Injured Reserve), Nick Bjugstad (Injured Reserve). Calgary Flames: Kevin Bahl (Injured Reserve).
-- Mercado: Calgary Flames pasó de 43.6 % a 44.9 % desde la apertura; total quieto en 6.5; 83 % de los boletos al ganador van con Winnipeg Jets.
+- Mercado: Calgary Flames pasó de 43.6 % a 44.9 % desde la apertura; total quieto en 6.5; 83 % de los boletos al ganador van con Winnipeg Jets; 82 % de los boletos del total van al Over.
 - Ángulos. A favor de Calgary Flames: Winnipeg Jets ha rendido más de lo que esperaba el modelo que Calgary Flames en sus últimos 10 (0.9 pp); Winnipeg Jets viene con mejor conversión que Calgary Flames (0.8 pp); Calgary Flames ha ganado más juegos cerrados que Winnipeg Jets (0.6 pp); Calgary Flames trae más victorias de las que dice su diferencial que Winnipeg Jets (0.4 pp); Calgary Flames domina más que Winnipeg Jets en tiros o yardas (0.1 pp).
 - Ángulos. A favor de Winnipeg Jets: Winnipeg Jets descansó un día más que Calgary Flames (1.7 pp); Calgary Flames ganó su último juego por mucho (1.3 pp); Winnipeg Jets perdió su último juego por 4 o más (1.0 pp); Winnipeg Jets perdió su último juego y Calgary Flames no (0.8 pp); Calgary Flames llega con mejor racha que Winnipeg Jets: 2 victorias contra 1 derrota (0.6 pp); el modelo eligió a Winnipeg Jets, perdió y hoy lo vuelve a elegir (0.4 pp); Winnipeg Jets trae más castigos que Calgary Flames en su último partido (0.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); castigos del partido anterior contra lo normal (-0.03 goles); conversion de tiros en sus juegos (+0.04 goles); volumen de tiros en sus juegos (+0.12 goles).

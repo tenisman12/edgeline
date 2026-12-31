@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NCAAMB: 11 de 20 (55 %).
+Acierto de estas lecturas en NCAAMB: 12 de 21 (57 %).
 
 ### Virginia Cavaliers @ Clemson Tigers
 2026-12-29, 11:00 h CDMX · Littlejohn Coliseum

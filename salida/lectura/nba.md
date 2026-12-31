@@ -515,7 +515,7 @@ _Lectura preliminar: se fija el día del partido._
 - Atlanta Hawks: récord 19-13, racha W1, últimos 10: 5-5 (anota 109.9, recibe 113.1). Osciladores: forma -0.10, ataque -0.04, defensa +0.00, diferencia últimos 5 -4.9, estable, RSI10 38.
 - Entre ellos: Atlanta Hawks ganó 9 de 16.
 - Bajas. Milwaukee Bucks: Ryan Rollins (Out), Kyle Kuzma (Out), Jaime Jaquez Jr. (Out), Myles Turner (Out). Atlanta Hawks: Mouhamed Gueye (Out), Aaron Wiggins (Out), Jalen Johnson (Out), Asa Newell (Out), Henri Veesaar (Out).
-- Mercado: la línea del ganador no se ha movido; total quieto en 228.5; 96 % de los boletos al ganador van con Atlanta Hawks.
+- Mercado: la línea del ganador no se ha movido; total quieto en 228.5; 96 % de los boletos al ganador van con Atlanta Hawks; 52 % de los boletos del total van al Under.
 - Ángulos. A favor de Atlanta Hawks: Milwaukee Bucks trae más minutos fuera por lesión que Atlanta Hawks (5.0 pp); Milwaukee Bucks viene con mejor conversión que Atlanta Hawks (1.0 pp); Milwaukee Bucks perdió el último cruce contra Atlanta Hawks (0.2 pp).
 - Ángulos. A favor de Milwaukee Bucks: Milwaukee Bucks juega su partido 3 seguido de visita (3.6 pp); cuarto juego de Atlanta Hawks en 6 noches (2.6 pp); Atlanta Hawks ha ganado más juegos cerrados que Milwaukee Bucks (2.4 pp); Atlanta Hawks trae más victorias de las que dice su diferencial que Milwaukee Bucks (2.4 pp); Atlanta Hawks llega con mejor racha que Milwaukee Bucks: 1 victoria contra 5 o más derrotas (1.3 pp); Atlanta Hawks ha rendido más de lo que esperaba el modelo que Milwaukee Bucks en sus últimos 10 (1.3 pp); Milwaukee Bucks perdió su último juego y Atlanta Hawks no (1.1 pp); Milwaukee Bucks trae 5 o más derrotas seguidas (0.2 pp).
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (-0.18 puntos); posesiones en sus juegos (-2.89 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos contra lo normal (-0.08 puntos).
@@ -551,7 +551,7 @@ _Lectura preliminar: se fija el día del partido._
 - Cleveland Cavaliers: récord 15-18, racha L1, últimos 10: 5-5 (anota 114.1, recibe 116.7). Osciladores: forma +0.07, ataque +0.02, defensa +0.02, diferencia últimos 5 +8.9, estable, RSI10 41.
 - Entre ellos: Cleveland Cavaliers ganó 5 de 8.
 - Bajas. LA Clippers: Baba Miller (Day-To-Day), Keaton Wagler (Day-To-Day), Darius Garland (Out), Bradley Beal (Out), Jordan Miller (Out). Cleveland Cavaliers: Jaylon Tyson (Out), Nae'Qwan Tomlin (Out).
-- Mercado: la línea del ganador no se ha movido; total quieto en 229.5; 95 % de los boletos al ganador van con Cleveland Cavaliers.
+- Mercado: la línea del ganador no se ha movido; total quieto en 229.5; 95 % de los boletos al ganador van con Cleveland Cavaliers; 59 % de los boletos del total van al Over.
 - Ángulos. A favor de Cleveland Cavaliers: Cleveland Cavaliers descansó más que LA Clippers (3.2 pp); cuarto juego de LA Clippers en 6 noches (2.6 pp).
 - Ángulos. A favor de LA Clippers: Cleveland Cavaliers ha ganado más juegos cerrados que LA Clippers (2.4 pp); Cleveland Cavaliers trae más victorias de las que dice su diferencial que LA Clippers (2.3 pp); LA Clippers juega su partido 2 seguido de visita (1.8 pp); Cleveland Cavaliers ha rendido más de lo que esperaba el modelo que LA Clippers en sus últimos 10 (1.4 pp); Cleveland Cavaliers viene con mejor conversión que LA Clippers (0.6 pp); Cleveland Cavaliers llega con mejor racha que LA Clippers: 1 derrota contra 3 derrotas (0.4 pp); LA Clippers perdió cerrado su último juego (0.1 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.03 puntos); posesiones en sus juegos (-0.54 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos contra lo normal (-0.08 puntos).
@@ -572,14 +572,14 @@ _Lectura preliminar: se fija el día del partido._
 2026-12-31, 14:00 h CDMX · Gainbridge Fieldhouse
 
 - Pick 1, moneyline: **Indiana Pacers gana**: 55.8 % de probabilidad, momio 1.72 (-139) en DraftKings, EV -4.1 %. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
-- Pick 2, total: **Over 219.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 2, total: **Under 218.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
 - **El mejor de los dos: Indiana Pacers gana.** Es más probable: 55.8 % contra 50.9 %; valor esperado -4.1 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.80.
 
 **Predicciones**
-- Marcador esperado: Orlando Magic 108.5, Indiana Pacers 111.0 (total 219.5)
+- Marcador esperado: Orlando Magic 108.0, Indiana Pacers 110.5 (total 218.5)
 - Ganador: Indiana Pacers, 55.8 % (línea de la casa sin comisión)
-- Total: Over 219.5, 50.9 % (línea de la casa sin comisión)
-- Hándicap: Indiana Pacers -2.5, 50.6 % (línea de la casa sin comisión)
+- Total: Under 218.5, 50.9 % (línea de la casa sin comisión)
+- Hándicap: Indiana Pacers -2.5, 50.2 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Indiana Pacers 55.8 %, marcador 107.1 a 108.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -587,7 +587,7 @@ _Lectura preliminar: se fija el día del partido._
 - Indiana Pacers: récord 15-18, racha W1, últimos 10: 6-4 (anota 114.7, recibe 110.0). Osciladores: forma +0.28, ataque +0.00, defensa -0.07, diferencia últimos 5 +2.8, subiendo, RSI10 71.
 - Entre ellos: Indiana Pacers ganó 6 de 14.
 - Bajas. Orlando Magic: Franz Wagner (Out), Noah Penda (Out), Jonathan Isaac (Out), Paolo Banchero (Out), Goga Bitadze (Out). Indiana Pacers: Tyrese Haliburton (Out), Quenton Jackson (Out), Ben Sheppard (Out).
-- Mercado: la línea del ganador no se ha movido; total quieto en 219.5.
+- Mercado: la línea del ganador no se ha movido; total de 219.5 a 218.5; 77 % de los boletos al ganador van con Indiana Pacers; 68 % de los boletos del total van al Over.
 - Ángulos. A favor de Indiana Pacers: Orlando Magic trae más victorias de las que dice su diferencial que Indiana Pacers (1.9 pp); Orlando Magic ha ganado más juegos cerrados que Indiana Pacers (1.2 pp).
 - Ángulos. A favor de Orlando Magic: Indiana Pacers viene con mejor conversión que Orlando Magic (2.2 pp); Orlando Magic juega su partido 2 seguido de visita (1.8 pp); Orlando Magic perdió su último juego y Indiana Pacers no (1.1 pp); Orlando Magic perdió su último juego por 20 o más (0.7 pp); Indiana Pacers ha rendido más de lo que esperaba el modelo que Orlando Magic en sus últimos 10 (0.5 pp); Indiana Pacers llega con mejor racha que Orlando Magic: 1 victoria contra 1 derrota (0.4 pp).
 - Ángulos. Del total: tras paliza (-0.46 puntos); triples en sus juegos contra su temporada (-0.23 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.24 puntos); choque de ritmos contra lo normal (-0.12 puntos).
@@ -596,9 +596,9 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 55.8 %.
 - En contra: la suma de ángulos va en contra (-2.9 pp); al momio de hoy (1.72) el valor esperado es -4.1 %.
 
-**Por qué Over 219.5**
-- A favor: solo la probabilidad de la lectura.
-- En contra: nuestro modelo por su cuenta le da 40.8 %; sus últimos 10 juegos promedian 218.8 en total; los ángulos del total suman -3.74; al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
+**Por qué Under 218.5**
+- A favor: nuestro modelo por su cuenta le da 56.1 %; la línea del total pasó de 219.5 a 218.5; los ángulos del total suman -3.74.
+- En contra: sus últimos 10 juegos promedian 218.8 en total; al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -623,7 +623,7 @@ _Lectura preliminar: se fija el día del partido._
 - Minnesota Timberwolves: récord 22-12, racha W1, últimos 10: 4-6 (anota 113.1, recibe 113.0). Osciladores: forma -0.28, ataque -0.01, defensa +0.02, diferencia últimos 5 -2.8, bajando, RSI10 51.
 - Entre ellos: Minnesota Timberwolves ganó 19 de 35.
 - Bajas. Denver Nuggets: Rui Hachimura (Out), Derrick Jones Jr. (Out), Trevon Brazile (Out), Spencer Jones (Out). Minnesota Timberwolves: Jaylen Clark (Out), Bones Hyland (Out), Jonathan Kuminga (Out), Joan Beringer (Out), Terrence Shannon Jr. (Out).
-- Mercado: Minnesota Timberwolves pasó de 47.3 % a 49.0 % desde la apertura; total de 228.5 a 229.5.
+- Mercado: Minnesota Timberwolves pasó de 47.3 % a 49.0 % desde la apertura; total de 228.5 a 229.5; 54 % de los boletos al ganador van con Minnesota Timberwolves; 53 % de los boletos del total van al Under.
 - Ángulos. A favor de Denver Nuggets: Minnesota Timberwolves trae más minutos fuera por lesión que Denver Nuggets (1.0 pp); Minnesota Timberwolves llega con mejor racha que Denver Nuggets: 1 victoria contra 1 derrota (0.4 pp).
 - Ángulos. A favor de Minnesota Timberwolves: Denver Nuggets trae más victorias de las que dice su diferencial que Minnesota Timberwolves (2.0 pp); Denver Nuggets ha rendido más de lo que esperaba el modelo que Minnesota Timberwolves en sus últimos 10 (1.9 pp); Denver Nuggets ha ganado más juegos cerrados que Minnesota Timberwolves (1.2 pp); Denver Nuggets viene con mejor conversión que Minnesota Timberwolves (1.1 pp); Denver Nuggets perdió el último cruce contra Minnesota Timberwolves (0.2 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (-0.98 puntos); triples en sus juegos contra su temporada (-0.26 puntos); posesiones en sus juegos (+0.84 puntos); tasa de triples de los dos (+0.07 puntos); choque de ritmos contra lo normal (-0.20 puntos).
@@ -643,26 +643,34 @@ _Lectura preliminar: se fija el día del partido._
 ### Brooklyn Nets @ Sacramento Kings
 2026-12-31, 17:00 h CDMX · Golden 1 Center
 
-- Pick 1, moneyline: **Brooklyn Nets gana**: 63.1 % de probabilidad, sin momio todavía. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
-- Total: todavía no hay línea; nuestro modelo espera 220.6: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
+- Pick 1, moneyline: **Brooklyn Nets gana**: 61.3 % de probabilidad, momio 1.57 (-176) en DraftKings, EV -3.9 %. Conviene desde 1.64 (-156). Monto: 1,000 MXN solo a 1.64 (-156) o mejor.
+- Pick 2, total: **Over 225.5**: 50.2 % de probabilidad, momio 1.90 (-111) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- **El mejor de los dos: Brooklyn Nets gana.** Es más probable: 61.3 % contra 50.2 %; valor esperado -3.9 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.64.
 
 **Predicciones**
-- Marcador esperado: Brooklyn Nets 111.8, Sacramento Kings 108.8 (total 220.6)
-- Ganador: Brooklyn Nets, 63.1 % (nuestro modelo)
+- Marcador esperado: Brooklyn Nets 115.0, Sacramento Kings 110.5 (total 225.5)
+- Ganador: Brooklyn Nets, 61.3 % (línea de la casa sin comisión)
+- Total: Over 225.5, 50.2 % (línea de la casa sin comisión)
+- Hándicap: Sacramento Kings +4.5, 51.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Brooklyn Nets 63.1 %, marcador 111.8 a 108.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Brooklyn Nets: récord 12-21, racha L2, últimos 10: 4-6 (anota 107.2, recibe 109.4). Osciladores: forma +0.12, ataque +0.00, defensa -0.06, diferencia últimos 5 +6.6, estable, RSI10 35.
 - Sacramento Kings: récord 4-27, racha L5, últimos 10: 2-8 (anota 106.9, recibe 119.0). Osciladores: forma -0.05, ataque -0.03, defensa -0.01, diferencia últimos 5 -8.8, estable, RSI10 9.
 - Entre ellos: Sacramento Kings ganó 6 de 8.
-- Bajas. Brooklyn Nets: Nolan Traore (Out). Sacramento Kings: Gabe Vincent (Out), De'Andre Hunter (Day-To-Day), Keegan Murray (Out), Leaky Black (Out), Ben Simmons (Out).
+- Bajas. Brooklyn Nets: Nolan Traore (Out). Sacramento Kings: Leaky Black (Out), Gabe Vincent (Out), De'Andre Hunter (Day-To-Day), Keegan Murray (Out), Ben Simmons (Out).
+- Mercado: Sacramento Kings pasó de 37.0 % a 38.7 % desde la apertura; total quieto en 225.5.
 - Ángulos. A favor de Brooklyn Nets: Brooklyn Nets juega su partido 3 seguido de visita (3.6 pp); Sacramento Kings ha ganado más juegos cerrados que Brooklyn Nets (0.0 pp).
 - Ángulos. A favor de Sacramento Kings: cuarto juego de Brooklyn Nets en 6 noches (2.6 pp); Brooklyn Nets viene con mejor conversión que Sacramento Kings (1.8 pp); Brooklyn Nets trae más victorias de las que dice su diferencial que Sacramento Kings (1.2 pp); Sacramento Kings perdió su último juego por 20 o más (0.7 pp); Brooklyn Nets llega con mejor racha que Sacramento Kings: 2 derrotas contra 5 o más derrotas (0.7 pp); Brooklyn Nets ha rendido más de lo que esperaba el modelo que Sacramento Kings en sus últimos 10 (0.7 pp); Sacramento Kings trae 5 o más derrotas seguidas (0.2 pp).
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); tras paliza (-0.46 puntos); triples en sus juegos contra su temporada (-0.13 puntos); posesiones en sus juegos (-1.49 puntos); tasa de triples de los dos (+0.26 puntos); choque de ritmos contra lo normal (+0.23 puntos).
 
 **Por qué Brooklyn Nets gana**
 - A favor: nuestro modelo por su cuenta le da 63.1 %; últimos 10: 4 ganados contra 2 del rival.
-- En contra: la suma de ángulos va en contra (-4.0 pp).
+- En contra: la suma de ángulos va en contra (-4.0 pp); la línea se movió 1.7 puntos hacia el rival; al momio de hoy (1.57) el valor esperado es -3.9 %.
+
+**Por qué Over 225.5**
+- A favor: solo la probabilidad de la lectura.
+- En contra: nuestro modelo por su cuenta le da 37.7 %; sus últimos 10 juegos promedian 221.2 en total; los ángulos del total suman -0.60; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -671,15 +679,15 @@ _Lectura preliminar: se fija el día del partido._
 ### Los Angeles Lakers @ New Orleans Pelicans
 2026-12-31, 19:00 h CDMX · Smoothie King Center
 
-- Pick 1, total: **Under 227.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
-- Pick 2, moneyline: **Los Angeles Lakers gana**: 82.5 % de probabilidad, momio 1.16 (-610) en DraftKings, EV -4.0 %. Conviene desde 1.22 (-455). Monto: 1,000 MXN solo a 1.22 (-455) o mejor.
-- **El mejor de los dos: Under 227.5.** Aunque es menos probable: 50.9 % contra 82.5 %; el otro paga muy poco (1.16); valor esperado -4.5 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.97.
+- Pick 1, total: **Over 226.5**: 50.6 % de probabilidad, momio 1.89 (-113) en DraftKings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 2, moneyline: **Los Angeles Lakers gana**: 82.4 % de probabilidad, momio 1.17 (-599) en DraftKings, EV -3.9 %. Conviene desde 1.22 (-455). Monto: 1,000 MXN solo a 1.22 (-455) o mejor.
+- **El mejor de los dos: Over 226.5.** Aunque es menos probable: 50.6 % contra 82.4 %; el otro paga muy poco (1.17); valor esperado -4.5 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.98.
 
 **Predicciones**
-- Marcador esperado: Los Angeles Lakers 120.0, New Orleans Pelicans 107.5 (total 227.5)
-- Ganador: Los Angeles Lakers, 82.5 % (línea de la casa sin comisión)
-- Total: Under 227.5, 50.9 % (línea de la casa sin comisión)
-- Hándicap: New Orleans Pelicans +12.5, 50.0 % (línea de la casa sin comisión)
+- Marcador esperado: Los Angeles Lakers 119.5, New Orleans Pelicans 107.0 (total 226.5)
+- Ganador: Los Angeles Lakers, 82.4 % (línea de la casa sin comisión)
+- Total: Over 226.5, 50.6 % (línea de la casa sin comisión)
+- Hándicap: New Orleans Pelicans +12.5, 50.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Los Angeles Lakers 84.9 %, marcador 120.0 a 104.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -687,18 +695,18 @@ _Lectura preliminar: se fija el día del partido._
 - New Orleans Pelicans: récord 8-26, racha L8, últimos 10: 1-9 (anota 105.5, recibe 111.9). Osciladores: forma -0.20, ataque -0.08, defensa -0.07, diferencia últimos 5 -3.3, bajando, RSI10 14.
 - Entre ellos: New Orleans Pelicans ganó 2 de 18.
 - Bajas. Los Angeles Lakers: Cameron Carr (Day-To-Day). New Orleans Pelicans: Michael Porter Jr. (Out), Saddiq Bey (Out).
-- Mercado: la línea del ganador no se ha movido; total quieto en 227.5.
+- Mercado: New Orleans Pelicans pasó de 17.5 % a 17.6 % desde la apertura; total de 227.5 a 226.5; 98 % de los boletos al ganador van con Los Angeles Lakers.
 - Ángulos. A favor de Los Angeles Lakers: New Orleans Pelicans trae más minutos fuera por lesión que Los Angeles Lakers (8.6 pp); New Orleans Pelicans viene con mejor conversión que Los Angeles Lakers (0.6 pp); New Orleans Pelicans perdió el último cruce contra Los Angeles Lakers (0.2 pp).
 - Ángulos. A favor de New Orleans Pelicans: Los Angeles Lakers ha ganado más juegos cerrados que New Orleans Pelicans (2.4 pp); Los Angeles Lakers trae más victorias de las que dice su diferencial que New Orleans Pelicans (2.4 pp); Los Angeles Lakers ha rendido más de lo que esperaba el modelo que New Orleans Pelicans en sus últimos 10 (1.9 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (-0.04 puntos); posesiones en sus juegos (-2.64 puntos); choque de ritmos contra lo normal (-0.27 puntos).
 
-**Por qué Under 227.5**
-- A favor: nuestro modelo por su cuenta le da 56.9 %; sus últimos 10 juegos promedian 223.7 en total; los ángulos del total suman -2.95.
-- En contra: al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
+**Por qué Over 226.5**
+- A favor: solo la probabilidad de la lectura.
+- En contra: nuestro modelo por su cuenta le da 45.4 %; sus últimos 10 juegos promedian 223.7 en total; la línea del total pasó de 227.5 a 226.5; los ángulos del total suman -2.95; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
 
 **Por qué Los Angeles Lakers gana**
 - A favor: nuestro modelo por su cuenta le da 84.9 %; últimos 10: 7 ganados contra 1 del rival.
-- En contra: la suma de ángulos va en contra (-5.9 pp); al momio de hoy (1.16) el valor esperado es -4.0 %.
+- En contra: la suma de ángulos va en contra (-5.9 pp); al momio de hoy (1.17) el valor esperado es -3.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -723,7 +731,7 @@ _Lectura preliminar: se fija el día del partido._
 - Oklahoma City Thunder: récord 19-14, racha W4, últimos 10: 8-2 (anota 115.5, recibe 108.5). Osciladores: forma +0.25, ataque +0.02, defensa -0.02, diferencia últimos 5 +4.2, subiendo, RSI10 81.
 - Entre ellos: Oklahoma City Thunder ganó 5 de 9.
 - Bajas. Oklahoma City Thunder: Chet Holmgren (Out), Ajay Mitchell (Out), Jalen Williams (Out), Thomas Sorber (Out), Cason Wallace (Out).
-- Mercado: Oklahoma City Thunder pasó de 53.5 % a 55.5 % desde la apertura; total quieto en 230.5.
+- Mercado: Oklahoma City Thunder pasó de 53.5 % a 55.5 % desde la apertura; total quieto en 230.5; 72 % de los boletos al ganador van con Oklahoma City Thunder.
 - Ángulos. A favor de Miami Heat: Oklahoma City Thunder viene con mejor conversión que Miami Heat (2.2 pp); Oklahoma City Thunder ha rendido más de lo que esperaba el modelo que Miami Heat en sus últimos 10 (1.9 pp); Miami Heat juega su partido 2 seguido de visita (1.8 pp); Oklahoma City Thunder llega con mejor racha que Miami Heat: 4 victorias contra 4 derrotas (1.3 pp); Miami Heat perdió su último juego y Oklahoma City Thunder no (1.1 pp); Miami Heat viene frío y Oklahoma City Thunder caliente (0.7 pp); Oklahoma City Thunder perdió el último cruce contra Miami Heat (0.2 pp).
 - Ángulos. A favor de Oklahoma City Thunder: Miami Heat trae más victorias de las que dice su diferencial que Oklahoma City Thunder (2.4 pp); Miami Heat ha ganado más juegos cerrados que Oklahoma City Thunder (1.8 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.38 puntos); posesiones en sus juegos (-2.92 puntos); tasa de triples de los dos (+0.24 puntos); choque de ritmos contra lo normal (+0.28 puntos).
@@ -755,13 +763,13 @@ _Lectura preliminar: se fija el día del partido._
 - New York Knicks: récord 16-16, racha W1, últimos 10: 4-6 (anota 107.6, recibe 108.3). Osciladores: forma -0.28, ataque -0.04, defensa +0.04, diferencia últimos 5 -9.7, bajando, RSI10 44.
 - Phoenix Suns: récord 16-16, racha W1, últimos 10: 6-4 (anota 111.1, recibe 112.5). Osciladores: forma +0.17, ataque -0.01, defensa -0.01, diferencia últimos 5 -1.1, subiendo, RSI10 44.
 - Entre ellos: Phoenix Suns ganó 4 de 8.
-- Bajas. New York Knicks: Mohamed Diawara (Out), Miles McBride (Out), Tyler Nickel (Day-To-Day). Phoenix Suns: Koa Peat (Out), Dillon Brooks (Out), Mark Williams (Out).
-- Ángulos. A favor de New York Knicks: tercer juego de Phoenix Suns en 4 noches (3.1 pp); cuarto juego de Phoenix Suns en 6 noches (2.6 pp); Phoenix Suns trae más victorias de las que dice su diferencial que New York Knicks (2.4 pp); Phoenix Suns ha ganado más juegos cerrados que New York Knicks (1.9 pp); Phoenix Suns ha rendido más de lo que esperaba el modelo que New York Knicks en sus últimos 10 (1.9 pp); New York Knicks juega su partido 2 seguido de visita (1.8 pp).
+- Bajas. New York Knicks: Miles McBride (Out), Mohamed Diawara (Out), Tyler Nickel (Day-To-Day). Phoenix Suns: Koa Peat (Out), Dillon Brooks (Out), Mark Williams (Out).
+- Ángulos. A favor de New York Knicks: Phoenix Suns trae más victorias de las que dice su diferencial que New York Knicks (2.4 pp); Phoenix Suns ha ganado más juegos cerrados que New York Knicks (1.9 pp); Phoenix Suns ha rendido más de lo que esperaba el modelo que New York Knicks en sus últimos 10 (1.9 pp).
 - Ángulos. A favor de Phoenix Suns: New York Knicks viene con mejor conversión que Phoenix Suns (0.3 pp).
-- Ángulos. Del total: segunda noche (+0.64 puntos); tercer juego en 4 noches (+0.45 puntos); triples en sus juegos contra su temporada (-0.15 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.33 puntos); choque de ritmos contra lo normal (-0.26 puntos).
+- Ángulos. Del total: triples en sus juegos contra su temporada (-0.15 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.33 puntos); choque de ritmos contra lo normal (-0.26 puntos).
 
 **Por qué New York Knicks gana**
-- A favor: nuestro modelo por su cuenta le da 57.9 %; la suma de ángulos va a favor (+10.7 pp).
+- A favor: nuestro modelo por su cuenta le da 57.9 %; la suma de ángulos va a favor (+5.8 pp).
 - En contra: últimos 10: 4 ganados contra 6 del rival.
 
 _Lectura preliminar: se fija el día del partido._

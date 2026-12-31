@@ -23,9 +23,9 @@ Acierto de estas lecturas en NFL: 2 de 2 (100 %).
 - Baltimore Ravens: récord 5-9, racha W1, últimos 10: 1-8, 1 empate (anota 18.7, recibe 26.7). Osciladores: forma -0.50, ataque -0.26, defensa +0.34, diferencia últimos 5 +0.9, bajando, RSI10 4.
 - Cincinnati Bengals: récord 10-5, racha W1, últimos 10: 7-3 (anota 29.0, recibe 23.0). Osciladores: forma +0.29, ataque +0.08, defensa -0.12, diferencia últimos 5 -7.3, subiendo, RSI10 70.
 - Entre ellos: Cincinnati Bengals ganó 11 de 24.
-- Bajas. Baltimore Ravens: Ronnie Stanley (Out), Kyle Hamilton (Out), Marlon Humphrey (Out), Chidobe Awuzie (Out), Mike Green (Injured Reserve). Cincinnati Bengals: Dalton Risner (Out), Cedric Johnson (Out), Shemar Stewart (Out), Swayze Bozeman (Out), Dax Hill (Out).
-- Clima: 0 °C, viento 6 km/h, lluvia 0 %.
-- Mercado: Cincinnati Bengals pasó de 54.3 % a 81.9 % desde la apertura; total quieto en 51.5; 95 % de los boletos al ganador van con Cincinnati Bengals; 73 % de los boletos del total van al Under.
+- Bajas. Baltimore Ravens: Chidobe Awuzie (Out), Ronnie Stanley (Out), Kyle Hamilton (Out), Marlon Humphrey (Out), Mike Green (Injured Reserve). Cincinnati Bengals: Dalton Risner (Out), Cedric Johnson (Out), Shemar Stewart (Out), Swayze Bozeman (Out), Dax Hill (Out).
+- Clima: -0 °C, viento 6 km/h, lluvia 0 %.
+- Mercado: Cincinnati Bengals pasó de 54.3 % a 81.9 % desde la apertura; total quieto en 51.5; 95 % de los boletos al ganador van con Cincinnati Bengals; 72 % de los boletos del total van al Under.
 - Ángulos. A favor de Baltimore Ravens: Baltimore Ravens domina más que Cincinnati Bengals en tiros o yardas (2.4 pp); Cincinnati Bengals es local en partido divisional (1.3 pp); Cincinnati Bengals viene con mejor conversión que Baltimore Ravens (1.0 pp); Baltimore Ravens es el no favorito en partido divisional (0.5 pp); Cincinnati Bengals trae más victorias de las que dice su diferencial que Baltimore Ravens (0.1 pp).
 - Ángulos. A favor de Cincinnati Bengals: Cincinnati Bengals ha rendido más de lo que esperaba el modelo que Baltimore Ravens en sus últimos 10 (5.6 pp); Baltimore Ravens ganó su último juego en tiempo extra (1.1 pp); Baltimore Ravens perdió el último cruce contra Cincinnati Bengals (0.5 pp); Cincinnati Bengals es local en jueves (0.3 pp); Cincinnati Bengals ha ganado más juegos cerrados que Baltimore Ravens (0.1 pp).
 - Ángulos. Del total, ya sumados a su probabilidad: juego de noche; juntos dan +1.9 puntos al Under.
