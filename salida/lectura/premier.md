@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en PREMIER: 0 de 4 (0 %).
+Acierto de estas lecturas en PREMIER: 7 de 14 (50 %).
 
 ### Brentford @ Coventry City
 2026-12-30, 13:30 h CDMX · Coventry Building Society Arena
@@ -249,13 +249,13 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ganador: Leeds United, 52.8 % (línea de la casa sin comisión)
 - Total: Under 2.5, 54.1 % (línea de la casa sin comisión)
 - Hándicap: Leeds United -0.5, 52.9 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Leeds United 48.0 %, marcador 1.0 a 1.4 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Leeds United 47.9 %, marcador 1.0 a 1.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Everton: récord 4-7-7, racha D1, últimos 10: 2-5, 3 empates (anota 1.0, recibe 1.6). Osciladores: forma -0.07, ataque -0.23, defensa +0.10, diferencia últimos 5 -0.4, estable, RSI10 25.
 - Leeds United: récord 8-6-4, racha W1, últimos 10: 6-3, 1 empate (anota 1.8, recibe 0.8). Osciladores: forma +0.10, ataque +0.64, defensa -0.06, diferencia últimos 5 +0.9, estable, RSI10 73.
 - Entre ellos: Leeds United ganó 1 de 6.
-- Clima: 2 °C, viento 9 km/h, lluvia 0 %.
+- Clima: 2 °C, viento 14 km/h, lluvia 0 %.
 - Mercado: Leeds United pasó de 69.2 % a 71.5 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Everton: Leeds United viene con mejor conversión que Everton (0.8 pp); Everton trae más victorias de las que dice su diferencial que Leeds United (0.0 pp).
 - Ángulos. A favor de Leeds United: Leeds United domina más que Everton en tiros o yardas (3.0 pp); Leeds United ganó su último juego por mucho (2.1 pp); Everton trae sequía de anotación (0.7 pp); Leeds United llega con mejor racha que Everton: 1 victoria contra sin racha (empató) (0.5 pp); Leeds United ha ganado más juegos cerrados que Everton (0.2 pp).
@@ -267,6 +267,6 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Leeds United gana**
 - A favor: últimos 10: 6 ganados contra 2 del rival; la suma de ángulos va a favor (+5.7 pp); la línea se movió 2.3 puntos hacia este lado.
-- En contra: nuestro modelo por su cuenta le da 48.0 %; al momio de hoy (1.83) el valor esperado es -3.1 %; es casi un volado: 52.8 %.
+- En contra: nuestro modelo por su cuenta le da 47.9 %; al momio de hoy (1.83) el valor esperado es -3.1 %; es casi un volado: 52.8 %.
 
 _Lectura preliminar: se fija el día del partido._

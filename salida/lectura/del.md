@@ -73,4 +73,4 @@ _Lectura fija desde 2026-12-30 12:01: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 61.3 %; sus últimos 10 juegos promedian 5.7 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 03:28: ya no cambia._

@@ -1,23 +1,19 @@
 # Diagnóstico de la corrida
 
-2026-12-31 03:28 CDMX. Se hace antes de escribir la lectura.
+2026-12-31 07:44 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
-- ABL: 4 partidos, último resultado 2026-12-28. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- ABL: 2 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - AHL: 10 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- DEL: 1 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NBA: 15 partidos, último resultado 2026-12-29. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- NBA: 15 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NCAAFB: 7 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NCAAMB: 2 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NFL: 1 partidos, último resultado 2026-12-28. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NHL: 13 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- PREMIER: 1 partidos, último resultado 2026-12-29. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- PREMIER: 1 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - WTA: 18 partidos, último resultado sin dato. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 
 **Partidos con algo por revisar**
-- ABL, Brisbane Bandits @ Sydney Blue Sox: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- ABL, Perth Heat @ Adelaide Giants: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- DEL, Pinguins Bremerhaven @ Kölner Haie: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NCAAFB, Florida Gators @ Nebraska Cornhuskers: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NBA, San Antonio Spurs @ Charlotte Hornets: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NCAAFB, SMU Mustangs @ UCLA Bruins: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
@@ -89,11 +85,11 @@
 - WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 
 **Mercados donde no se le cree al modelo** (la probabilidad sale de la línea de la casa)
-- Total de NBA: el modelo promete 59 % y acierta 46 % en 491 casos
+- Total de NBA: el modelo promete 59 % y acierta 46 % en 497 casos
 - Total de NCAAFB: el modelo promete 59 % y acierta 49 % en 602 casos
 
 **El modelo en los últimos 30 días** (lo que promete contra lo que acierta)
-- ABL Ganador: promete 59 %, acierta 63 % (30 casos)
+- ABL Ganador: promete 59 %, acierta 64 % (31 casos)
 - AHL Ganador: promete 56 %, acierta 54 % (164 casos)
 - AHL Total: promete 58 %, acierta 60 % (164 casos)
 - ATP Ganador: promete 58 %, acierta 50 % (4 casos)
@@ -118,8 +114,8 @@
 - LVBP Ganador: promete 57 %, acierta 64 % (75 casos)
 - MLS Ganador: promete 49 %, acierta 90 % (10 casos)
 - MLS Total: promete 60 %, acierta 30 % (10 casos)
-- NBA Ganador: promete 68 %, acierta 63 % (188 casos)
-- NBA Total: promete 56 %, acierta 45 % (188 casos)
+- NBA Ganador: promete 68 %, acierta 63 % (194 casos)
+- NBA Total: promete 56 %, acierta 45 % (194 casos)
 - NCAAFB Ganador: promete 64 %, acierta 75 % (44 casos)
 - NCAAFB Total: promete 60 %, acierta 68 % (44 casos)
 - NCAAMB Ganador: promete 85 %, acierta 85 % (180 casos)
@@ -128,8 +124,8 @@
 - NFL Total: promete 59 %, acierta 51 % (61 casos)
 - NHL Ganador: promete 57 %, acierta 64 % (206 casos)
 - NHL Total: promete 57 %, acierta 52 % (206 casos)
-- PREMIER Ganador: promete 49 %, acierta 47 % (53 casos)
-- PREMIER Total: promete 57 %, acierta 53 % (53 casos)
+- PREMIER Ganador: promete 49 %, acierta 50 % (60 casos)
+- PREMIER Total: promete 57 %, acierta 53 % (60 casos)
 - SERIEA Ganador: promete 50 %, acierta 37 % (30 casos)
 - SERIEA Total: promete 58 %, acierta 47 % (30 casos)
 - SHL Ganador: promete 60 %, acierta 65 % (46 casos)
