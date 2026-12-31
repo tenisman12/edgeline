@@ -2,88 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NCAAFB: 3 de 7 (43 %).
-
-### East Carolina Pirates @ South Carolina Gamecocks
-2026-12-29, 13:00 h CDMX · Protective Stadium
-
-- Pick 1: **Over 46.5**: 51.7 % de probabilidad, momio 1.85 (-118) en Draft Kings, EV -4.4 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
-
-**Predicciones**
-- Marcador esperado: East Carolina Pirates 16.2, South Carolina Gamecocks 30.2 (total 46.5)
-- Ganador: South Carolina Gamecocks, 83.6 % (línea de la casa sin comisión)
-- Total: Over 46.5, 51.7 % (línea de la casa sin comisión)
-- Hándicap: South Carolina Gamecocks -14, 50.0 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: South Carolina Gamecocks 80.2 %, marcador 21.4 a 26.6 (visita, local). Es referencia, no otro pick.
-
-**Análisis**
-- East Carolina Pirates: récord 7-5, racha L1, últimos 10: 7-3 (anota 22.1, recibe 19.9). Osciladores: forma +0.11, ataque -0.26, defensa -0.14, diferencia últimos 5 -6.2, estable, RSI10 60.
-- South Carolina Gamecocks: récord 6-6, racha L3, últimos 10: 4-6 (anota 23.9, recibe 29.1). Osciladores: forma -0.07, ataque -0.12, defensa +0.54, diferencia últimos 5 -9.5, estable, RSI10 32.
-- Clima: 10 °C, viento 20 km/h, lluvia 51 %.
-- Mercado: South Carolina Gamecocks pasó de 81.2 % a 82.2 % desde la apertura; total de 45.5 a 46.5; 98 % de los boletos al ganador van con South Carolina Gamecocks; 60 % de los boletos del total van al Over.
-- Ángulos. A favor de East Carolina Pirates: persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp); racha en dosis (el mas caliente) (1.4 pp).
-- Ángulos. A favor de South Carolina Gamecocks: tras perder por 20 o mas (4.9 pp); supera al modelo en sus ultimos 10 (0.2 pp).
-
-**Por qué Over 46.5**
-- A favor: nuestro modelo por su cuenta le da 52.4 %; sus últimos 10 juegos promedian 47.5 en total; la línea del total pasó de 45.5 a 46.5.
-- En contra: al momio de hoy (1.85) el valor esperado es -4.4 %; es casi un volado: 51.7 %.
-
-_Lectura fija desde 2026-12-29 09:51: ya no cambia._
-
----
-
-### Oklahoma State Cowboys @ Clemson Tigers
-2026-12-29, 16:30 h CDMX · Camping World Stadium
-
-- Pick 1: **Clemson Tigers gana**: 59.7 % de probabilidad, momio 1.62 (-162) en Draft Kings, EV -3.4 %. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
-
-**Predicciones**
-- Marcador esperado: Oklahoma State Cowboys 23.8, Clemson Tigers 26.8 (total 50.5)
-- Ganador: Clemson Tigers, 59.7 % (línea de la casa sin comisión)
-- Total: Under 50.5, 50.4 % (línea de la casa sin comisión)
-- Hándicap: Clemson Tigers -3, 51.1 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Oklahoma State Cowboys 57.0 %, marcador 22.3 a 31.2 (visita, local). Es referencia, no otro pick.
-
-**Análisis**
-- Oklahoma State Cowboys: récord 8-4, racha W2, últimos 10: 7-3 (anota 45.2, recibe 31.6). Osciladores: forma +0.58, ataque +1.74, defensa -0.11, diferencia últimos 5 +7.3, subiendo, RSI10 85.
-- Clemson Tigers: récord 8-4, racha W2, últimos 10: 7-3 (anota 21.9, recibe 17.5). Osciladores: forma +0.17, ataque -0.16, defensa -0.24, diferencia últimos 5 -1.7, estable, RSI10 66.
-- Clima: 14 °C, viento 12 km/h, lluvia 0 %.
-- Mercado: Clemson Tigers pasó de 43.6 % a 59.3 % desde la apertura; total de 52.5 a 50.5; 79 % de los boletos al ganador van con Clemson Tigers; 52 % de los boletos del total van al Over.
-- Ángulos. A favor de Clemson Tigers: supera al modelo en sus ultimos 10 (0.1 pp).
-
-**Por qué Clemson Tigers gana**
-- A favor: la línea se movió 15.7 puntos hacia este lado.
-- En contra: nuestro modelo por su cuenta le da 43.0 %; al momio de hoy (1.62) el valor esperado es -3.4 %.
-
-_Lectura fija desde 2026-12-29 09:51: ya no cambia._
-
----
-
-### Houston Cougars @ Oregon Ducks
-2026-12-29, 20:00 h CDMX · Alamodome
-
-- Pick 1: **Oregon Ducks gana**: 63.6 % de probabilidad, momio 1.52 (-192) en Draft Kings, EV -3.2 %. Conviene desde 1.58 (-172). Monto: 1,000 MXN solo a 1.58 (-172) o mejor.
-
-**Predicciones**
-- Marcador esperado: Houston Cougars 28.0, Oregon Ducks 32.5 (total 60.5)
-- Ganador: Oregon Ducks, 63.6 % (línea de la casa sin comisión)
-- Total: Over 60.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Houston Cougars +4.5, 50.4 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Oregon Ducks 65.9 %, marcador 21.8 a 30.5 (visita, local). Es referencia, no otro pick.
-
-**Análisis**
-- Houston Cougars: récord 9-3, racha W2, últimos 10: 7-3 (anota 30.5, recibe 26.6). Osciladores: forma -0.01, ataque +0.01, defensa +0.21, diferencia últimos 5 -9.2, estable, RSI10 75.
-- Oregon Ducks: récord 8-4, racha L1, últimos 10: 7-3 (anota 34.5, recibe 18.0). Osciladores: forma -0.12, ataque -0.05, defensa -0.08, diferencia últimos 5 +3.6, estable, RSI10 91.
-- Mercado: Oregon Ducks pasó de 62.3 % a 63.1 % desde la apertura; total de 55.5 a 60.5; 90 % de los boletos al ganador van con Oregon Ducks; 55 % de los boletos del total van al Under.
-- Ángulos. A favor de Houston Cougars: persecucion: el modelo lo eligio, perdio y hoy lo vuelve a elegir (3.0 pp); perdio su ultimo juego (2.4 pp); racha en dosis (el mas caliente) (2.2 pp); supera al modelo en sus ultimos 10 (0.7 pp).
-
-**Por qué Oregon Ducks gana**
-- A favor: nuestro modelo por su cuenta le da 65.9 %; la línea se movió 0.8 puntos hacia este lado.
-- En contra: la suma de ángulos va en contra (-8.2 pp); al momio de hoy (1.52) el valor esperado es -3.2 %.
-
-_Lectura fija desde 2026-12-29 09:51: ya no cambia._
-
----
+Acierto de estas lecturas en NCAAFB: 4 de 8 (50 %).
 
 ### Louisville Cardinals @ Auburn Tigers
 2026-12-30, 10:30 h CDMX · EverBank Stadium
@@ -171,8 +90,10 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 ### Florida Gators @ Nebraska Cornhuskers
 2026-12-31, 11:00 h CDMX · Raymond James Stadium
 
-- Pick 1, moneyline: **Florida Gators gana**: 55.4 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -3.6 %. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor.
-- Pick 2, total: **Under 47.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Florida Gators gana**: 55.4 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -3.6 %. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor.
+- Pick 2, total: **Under 47.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 - **El mejor de los dos: Florida Gators gana.** Es más probable: 55.4 % contra 50.4 %; valor esperado -3.6 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.81.
 
 **Predicciones**
@@ -180,13 +101,13 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 - Ganador: Florida Gators, 55.4 % (línea de la casa sin comisión)
 - Total: Under 47.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: Nebraska Cornhuskers +2.5, 50.0 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Florida Gators 51.5 %, marcador 22.2 a 25.6 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Florida Gators 51.5 %, marcador 22.1 a 25.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Florida Gators: récord 8-4, racha W3, últimos 10: 6-4 (anota 25.5, recibe 27.5). Osciladores: forma +0.07, ataque -0.07, defensa +0.34, diferencia últimos 5 -0.8, estable, RSI10 43.
 - Nebraska Cornhuskers: récord 7-5, racha L1, últimos 10: 5-5 (anota 23.6, recibe 18.0). Osciladores: forma -0.09, ataque -0.21, defensa -0.19, diferencia últimos 5 -5.8, estable, RSI10 68.
-- Clima: 15 °C, viento 16 km/h, lluvia 0 %.
-- Mercado: Nebraska Cornhuskers pasó de 43.6 % a 44.9 % desde la apertura; total quieto en 47.5; 88 % de los boletos al ganador van con Florida Gators; 63 % de los boletos del total van al Over.
+- Clima: 15 °C, viento 17 km/h, lluvia 0 %.
+- Mercado: Nebraska Cornhuskers pasó de 43.6 % a 44.9 % desde la apertura; total quieto en 47.5; 87 % de los boletos al ganador van con Florida Gators; 64 % de los boletos del total van al Over.
 - Ángulos. A favor de Florida Gators: Nebraska Cornhuskers perdió su último juego por 20 o más (4.9 pp); Florida Gators llega con mejor racha que Nebraska Cornhuskers: 3 victorias contra 1 derrota (2.9 pp); Nebraska Cornhuskers perdió su último juego y Florida Gators no (2.4 pp); Florida Gators ha rendido más de lo que esperaba el modelo que Nebraska Cornhuskers en sus últimos 10 (0.7 pp).
 - Ángulos. Del total: partido en jueves (+1.21 puntos).
 
@@ -205,22 +126,24 @@ _Lectura preliminar: se fija el día del partido._
 ### SMU Mustangs @ UCLA Bruins
 2026-12-31, 13:00 h CDMX · Sun Bowl
 
-- Pick 1, total: **Over 48.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
-- Pick 2, moneyline: **UCLA Bruins gana**: 75.1 % de probabilidad, momio 1.29 (-340) en DraftKings, EV -2.8 %. Conviene desde 1.34 (-294). Monto: 1,000 MXN solo a 1.34 (-294) o mejor.
-- **El mejor de los dos: Over 48.5.** Aunque es menos probable: 51.1 % contra 75.1 %; el otro paga muy poco (1.29); valor esperado -4.5 % contra -2.8 %. A su momio de hoy no conviene: solo desde 1.96.
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, total: **Over 48.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 2, moneyline: **UCLA Bruins gana**: 75.8 % de probabilidad, momio 1.28 (-355) en Draft Kings, EV -2.8 %. Conviene desde 1.32 (-312). Monto: 1,000 MXN solo a 1.32 (-312) o mejor.
+- **El mejor de los dos: Over 48.5.** Aunque es menos probable: 51.1 % contra 75.8 %; el otro paga muy poco (1.28); valor esperado -4.5 % contra -2.8 %. A su momio de hoy no conviene: solo desde 1.96.
 
 **Predicciones**
-- Marcador esperado: SMU Mustangs 19.5, UCLA Bruins 29.0 (total 48.5)
-- Ganador: UCLA Bruins, 75.1 % (línea de la casa sin comisión)
+- Marcador esperado: SMU Mustangs 19.2, UCLA Bruins 29.2 (total 48.5)
+- Ganador: UCLA Bruins, 75.8 % (línea de la casa sin comisión)
 - Total: Over 48.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: SMU Mustangs +9.5, 50.4 % (línea de la casa sin comisión)
+- Hándicap: UCLA Bruins -10, 51.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: UCLA Bruins 56.0 %, marcador 24.3 a 27.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - SMU Mustangs: récord 7-5, racha L3, últimos 10: 5-5 (anota 29.4, recibe 28.0). Osciladores: forma -0.15, ataque -0.08, defensa +0.28, diferencia últimos 5 -21.4, estable, RSI10 54.
 - UCLA Bruins: récord 10-3, racha L3, últimos 10: 7-3 (anota 24.6, recibe 16.3). Osciladores: forma +0.29, ataque +0.11, defensa -0.45, diferencia últimos 5 -7.5, subiendo, RSI10 73.
-- Clima: 17 °C, viento 3 km/h, lluvia 0 %.
-- Mercado: UCLA Bruins pasó de 62.3 % a 74.1 % desde la apertura; total de 49.5 a 48.5; 95 % de los boletos al ganador van con UCLA Bruins; 64 % de los boletos del total van al Over.
+- Clima: 16 °C, viento 2 km/h, lluvia 0 %.
+- Mercado: UCLA Bruins pasó de 62.3 % a 74.8 % desde la apertura; total de 49.5 a 48.5; 95 % de los boletos al ganador van con UCLA Bruins; 63 % de los boletos del total van al Over.
 - Ángulos. A favor de SMU Mustangs: SMU Mustangs perdió cerrado su último juego (0.7 pp).
 - Ángulos. A favor de UCLA Bruins: UCLA Bruins ha rendido más de lo que esperaba el modelo que SMU Mustangs en sus últimos 10 (0.9 pp).
 - Ángulos. Del total: partido en jueves (+1.21 puntos).
@@ -230,8 +153,8 @@ _Lectura preliminar: se fija el día del partido._
 - En contra: la línea del total pasó de 49.5 a 48.5; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 **Por qué UCLA Bruins gana**
-- A favor: nuestro modelo por su cuenta le da 56.0 %; últimos 10: 7 ganados contra 5 del rival; la línea se movió 11.8 puntos hacia este lado.
-- En contra: al momio de hoy (1.29) el valor esperado es -2.8 %.
+- A favor: nuestro modelo por su cuenta le da 56.0 %; últimos 10: 7 ganados contra 5 del rival; la línea se movió 12.5 puntos hacia este lado.
+- En contra: al momio de hoy (1.28) el valor esperado es -2.8 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -240,27 +163,29 @@ _Lectura preliminar: se fija el día del partido._
 ### USC Trojans @ Ole Miss Rebels
 2026-12-31, 14:45 h CDMX · Allegiant Stadium
 
-- Pick 1, moneyline: **Ole Miss Rebels gana**: 61.4 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -3.5 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
-- Pick 2, total: **Over 68.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
-- **El mejor de los dos: Ole Miss Rebels gana.** Es más probable: 61.4 % contra 51.1 %; valor esperado -3.5 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.63.
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Ole Miss Rebels gana**: 62.1 % de probabilidad, momio 1.56 (-180) en Draft Kings, EV -3.3 %. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor.
+- Pick 2, total: **Over 68.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- **El mejor de los dos: Ole Miss Rebels gana.** Es más probable: 62.1 % contra 51.1 %; valor esperado -3.3 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.61.
 
 **Predicciones**
 - Marcador esperado: USC Trojans 32.5, Ole Miss Rebels 36.0 (total 68.5)
-- Ganador: Ole Miss Rebels, 61.4 % (línea de la casa sin comisión)
+- Ganador: Ole Miss Rebels, 62.1 % (línea de la casa sin comisión)
 - Total: Over 68.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: USC Trojans +3.5, 51.1 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Ole Miss Rebels 52.5 %, marcador 27.1 a 32.5 (visita, local). Es referencia, no otro pick.
+- Hándicap: Ole Miss Rebels -3.5, 50.0 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: Ole Miss Rebels 52.5 %, marcador 27.2 a 32.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - USC Trojans: récord 9-3, racha W2, últimos 10: 7-3 (anota 30.4, recibe 25.0). Osciladores: forma -0.01, ataque -0.16, defensa +0.05, diferencia últimos 5 -1.6, estable, RSI10 69.
 - Ole Miss Rebels: récord 8-4, racha W2, últimos 10: 6-4 (anota 33.9, recibe 24.5). Osciladores: forma -0.28, ataque -0.09, defensa +0.15, diferencia últimos 5 -1.2, bajando, RSI10 70.
-- Mercado: Ole Miss Rebels pasó de 48.9 % a 60.9 % desde la apertura; total de 58.5 a 68.5; 67 % de los boletos al ganador van con Ole Miss Rebels; 57 % de los boletos del total van al Under.
+- Mercado: Ole Miss Rebels pasó de 48.9 % a 61.6 % desde la apertura; total de 58.5 a 68.5; 70 % de los boletos al ganador van con Ole Miss Rebels; 57 % de los boletos del total van al Under.
 - Ángulos. A favor de USC Trojans: USC Trojans ha rendido más de lo que esperaba el modelo que Ole Miss Rebels en sus últimos 10 (0.5 pp).
 - Ángulos. Del total: partido en jueves (+1.21 puntos).
 
 **Por qué Ole Miss Rebels gana**
-- A favor: nuestro modelo por su cuenta le da 52.5 %; la línea se movió 12.0 puntos hacia este lado.
-- En contra: últimos 10: 6 ganados contra 7 del rival; al momio de hoy (1.57) el valor esperado es -3.5 %.
+- A favor: nuestro modelo por su cuenta le da 52.5 %; la línea se movió 12.7 puntos hacia este lado.
+- En contra: últimos 10: 6 ganados contra 7 del rival; al momio de hoy (1.56) el valor esperado es -3.3 %.
 
 **Por qué Over 68.5**
 - A favor: la línea del total pasó de 58.5 a 68.5; los ángulos del total suman +1.21.
@@ -273,8 +198,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Baylor Bears @ Missouri Tigers
 2026-12-31, 18:30 h CDMX · Reliant Stadium
 
-- Pick 1, moneyline: **Missouri Tigers gana**: 56.6 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -3.5 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
-- Pick 2, total: **Over 42.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Missouri Tigers gana**: 56.6 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -3.5 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
+- Pick 2, total: **Over 42.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 - **El mejor de los dos: Missouri Tigers gana.** Es más probable: 56.6 % contra 51.1 %; valor esperado -3.5 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.77.
 
 **Predicciones**
@@ -282,7 +209,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ganador: Missouri Tigers, 56.6 % (línea de la casa sin comisión)
 - Total: Over 42.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Missouri Tigers -2.5, 51.1 % (línea de la casa sin comisión)
-- Nuestro modelo sin mirar a la casa: Missouri Tigers 55.1 %, marcador 23.2 a 31.2 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Missouri Tigers 55.1 %, marcador 23.1 a 31.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Baylor Bears: récord 6-6, racha L3, últimos 10: 5-5 (anota 27.1, recibe 21.1). Osciladores: forma +0.03, ataque -0.13, defensa -0.26, diferencia últimos 5 -3.1, estable, RSI10 70.
@@ -299,5 +226,113 @@ _Lectura preliminar: se fija el día del partido._
 **Por qué Over 42.5**
 - A favor: nuestro modelo por su cuenta le da 76.8 %; sus últimos 10 juegos promedian 49.2 en total; los ángulos del total suman +1.21.
 - En contra: la línea del total pasó de 48.5 a 42.5; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Iowa Hawkeyes @ Notre Dame Fighting Irish
+2027-01-01, 11:00 h CDMX · AT&T Stadium
+
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, total: **Over 43.5**: 51.7 % de probabilidad, momio 1.85 (-118) en Draft Kings, EV -4.4 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
+- Pick 2, moneyline: **Notre Dame Fighting Irish gana**: 77.7 % de probabilidad, momio 1.25 (-395) en Draft Kings, EV -2.6 %. Conviene desde 1.29 (-345). Monto: 1,000 MXN solo a 1.29 (-345) o mejor.
+- **El mejor de los dos: Over 43.5.** Aunque es menos probable: 51.7 % contra 77.7 %; el otro paga muy poco (1.25); valor esperado -4.4 % contra -2.6 %. A su momio de hoy no conviene: solo desde 1.94.
+
+**Predicciones**
+- Marcador esperado: Iowa Hawkeyes 16.8, Notre Dame Fighting Irish 26.8 (total 43.5)
+- Ganador: Notre Dame Fighting Irish, 77.7 % (línea de la casa sin comisión)
+- Total: Over 43.5, 51.7 % (línea de la casa sin comisión)
+- Hándicap: Notre Dame Fighting Irish -10, 51.1 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: Notre Dame Fighting Irish 74.3 %, marcador 18.7 a 28.2 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Iowa Hawkeyes: récord 11-2, racha W6, últimos 10: 8-2 (anota 25.7, recibe 15.2). Osciladores: forma +0.09, ataque -0.15, defensa +0.04, diferencia últimos 5 +2.2, estable, RSI10 86.
+- Notre Dame Fighting Irish: récord 11-1, racha W5, últimos 10: 9-1 (anota 37.8, recibe 14.5). Osciladores: forma +0.08, ataque -0.04, defensa -0.16, diferencia últimos 5 -5.1, estable, RSI10 98.
+- Mercado: Notre Dame Fighting Irish pasó de 76.0 % a 76.6 % desde la apertura; total de 44.5 a 43.5; 94 % de los boletos al ganador van con Notre Dame Fighting Irish; 71 % de los boletos del total van al Over.
+- Ángulos. A favor de Iowa Hawkeyes: Iowa Hawkeyes ha rendido más de lo que esperaba el modelo que Notre Dame Fighting Irish en sus últimos 10 (0.7 pp).
+- Ángulos. Del total: viene de semana libre (-0.53 puntos).
+
+**Por qué Over 43.5**
+- A favor: nuestro modelo por su cuenta le da 56.4 %; sus últimos 10 juegos promedian 46.6 en total.
+- En contra: la línea del total pasó de 44.5 a 43.5; los ángulos del total suman -0.53; al momio de hoy (1.85) el valor esperado es -4.4 %; es casi un volado: 51.7 %.
+
+**Por qué Notre Dame Fighting Irish gana**
+- A favor: nuestro modelo por su cuenta le da 74.3 %; últimos 10: 9 ganados contra 8 del rival; la línea se movió 0.6 puntos hacia este lado.
+- En contra: al momio de hoy (1.25) el valor esperado es -2.6 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### BYU Cougars @ Georgia Bulldogs
+2027-01-01, 15:00 h CDMX · Mercedes-Benz Stadium
+
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, total: **Over 49.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 2, moneyline: **Georgia Bulldogs gana**: 87.9 % de probabilidad, momio 1.11 (-901) en Draft Kings, EV -2.4 %. Conviene desde 1.14 (-714). Monto: 1,000 MXN solo a 1.14 (-714) o mejor.
+- **El mejor de los dos: Over 49.5.** Aunque es menos probable: 50.4 % contra 87.9 %; el otro paga muy poco (1.11); valor esperado -4.5 % contra -2.4 %. A su momio de hoy no conviene: solo desde 1.99.
+
+**Predicciones**
+- Marcador esperado: BYU Cougars 16.0, Georgia Bulldogs 33.5 (total 49.5)
+- Ganador: Georgia Bulldogs, 87.9 % (línea de la casa sin comisión)
+- Total: Over 49.5, 50.4 % (línea de la casa sin comisión)
+- Hándicap: BYU Cougars +17.5, 51.1 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: Georgia Bulldogs 81.5 %, marcador 19.8 a 28.6 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- BYU Cougars: récord 11-2, racha W4, últimos 10: 8-2 (anota 27.9, recibe 19.8). Osciladores: forma -0.08, ataque -0.17, defensa +0.07, diferencia últimos 5 +2.6, estable, RSI10 86.
+- Georgia Bulldogs: récord 12-1, racha W6, últimos 10: 9-1 (anota 37.1, recibe 13.0). Osciladores: forma +0.02, ataque +0.01, defensa -0.23, diferencia últimos 5 +14.5, estable, RSI10 99.
+- Mercado: Georgia Bulldogs pasó de 85.8 % a 86.3 % desde la apertura; total de 47.5 a 49.5; 96 % de los boletos al ganador van con Georgia Bulldogs; 63 % de los boletos del total van al Over.
+- Ángulos. A favor de BYU Cougars: BYU Cougars ha rendido más de lo que esperaba el modelo que Georgia Bulldogs en sus últimos 10 (0.2 pp).
+- Ángulos. A favor de Georgia Bulldogs: Georgia Bulldogs llega con mejor racha que BYU Cougars: 5 o más victorias contra 4 victorias (0.7 pp).
+- Ángulos. Del total: viene de semana libre (-0.53 puntos).
+
+**Por qué Over 49.5**
+- A favor: la línea del total pasó de 47.5 a 49.5.
+- En contra: nuestro modelo por su cuenta le da 45.2 %; sus últimos 10 juegos promedian 48.9 en total; los ángulos del total suman -0.53; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
+
+**Por qué Georgia Bulldogs gana**
+- A favor: nuestro modelo por su cuenta le da 81.5 %; últimos 10: 9 ganados contra 8 del rival; la línea se movió 0.5 puntos hacia este lado.
+- En contra: al momio de hoy (1.11) el valor esperado es -2.4 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Texas Longhorns @ Wake Forest Demon Deacons
+2027-01-01, 19:00 h CDMX · Rose Bowl
+
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Texas Longhorns gana**: 61.4 % de probabilidad, momio 1.57 (-175) en Draft Kings, EV -3.5 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
+- Pick 2, total: **Over 43.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- **El mejor de los dos: Texas Longhorns gana.** Es más probable: 61.4 % contra 51.1 %; valor esperado -3.5 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.63.
+
+**Predicciones**
+- Marcador esperado: Texas Longhorns 23.5, Wake Forest Demon Deacons 20.0 (total 43.5)
+- Ganador: Texas Longhorns, 61.4 % (línea de la casa sin comisión)
+- Total: Over 43.5, 51.1 % (línea de la casa sin comisión)
+- Hándicap: Wake Forest Demon Deacons +3.5, 51.1 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: Texas Longhorns 57.9 %, marcador 23.5 a 27.5 (visita, local). Es referencia, no otro pick.
+
+**Análisis**
+- Texas Longhorns: récord 11-3, racha W1, últimos 10: 7-3 (anota 29.1, recibe 18.6). Osciladores: forma -0.12, ataque -0.07, defensa -0.00, diferencia últimos 5 +2.6, estable, RSI10 85.
+- Wake Forest Demon Deacons: récord 12-1, racha W10, últimos 10: 10-0 (anota 45.8, recibe 13.2). Osciladores: forma +0.35, ataque +0.63, defensa -0.43, diferencia últimos 5 +20.1, subiendo, RSI10 100.
+- Clima: 20 °C, viento 14 km/h, lluvia 0 %.
+- Mercado: Wake Forest Demon Deacons pasó de 40.0 % a 39.1 % desde la apertura; total de 51.5 a 43.5; 84 % de los boletos al ganador van con Texas Longhorns; 59 % de los boletos del total van al Over.
+- Ángulos. A favor de Texas Longhorns: Texas Longhorns ganó su último juego por mucho (5.0 pp).
+- Ángulos. A favor de Wake Forest Demon Deacons: Wake Forest Demon Deacons llega con mejor racha que Texas Longhorns: 5 o más victorias contra 1 victoria (2.9 pp); Wake Forest Demon Deacons ha rendido más de lo que esperaba el modelo que Texas Longhorns en sus últimos 10 (1.1 pp).
+- Ángulos. Del total: viene de semana libre (-0.53 puntos); tras paliza (+0.44 puntos).
+
+**Por qué Texas Longhorns gana**
+- A favor: nuestro modelo por su cuenta le da 57.9 %; la suma de ángulos va a favor (+1.1 pp); la línea se movió 1.0 puntos hacia este lado.
+- En contra: últimos 10: 7 ganados contra 10 del rival; al momio de hoy (1.57) el valor esperado es -3.5 %.
+
+**Por qué Over 43.5**
+- A favor: nuestro modelo por su cuenta le da 66.6 %; sus últimos 10 juegos promedian 53.4 en total.
+- En contra: la línea del total pasó de 51.5 a 43.5; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._

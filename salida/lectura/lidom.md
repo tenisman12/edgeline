@@ -2,71 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en LIDOM: 3 de 4 (75 %).
-
-### Aguilas Cibaenas @ Leones del Escogido
-2026-12-29, 17:15 h CDMX · Estadio Quisqueya Juan Marichal
-
-Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
-
-- Pick 1: **Leones del Escogido gana**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
-
-**Predicciones**
-- Marcador esperado: Aguilas Cibaenas 4.8, Leones del Escogido 5.1 (total 10.0)
-- Ganador: Leones del Escogido, 54.7 % (promedio histórico de la liga)
-- Hándicap: Aguilas Cibaenas +1.5, 64.4 % (promedio histórico de la liga)
-- Carreras por equipo: Leones del Escogido: Over 4.5, 52.3 % (promedio histórico de la liga)
-- Carreras por equipo: Aguilas Cibaenas: Over 4.5, 52.5 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Leones del Escogido 53.6 %, marcador 4.8 a 5.2 (visita, local). Es referencia, no otro pick.
-
-**Análisis**
-- Abridores: sin anunciar (Aguilas Cibaenas) y sin anunciar (Leones del Escogido).
-- Aguilas Cibaenas: récord 25-27, racha W1, últimos 10: 5-5 (anota 5.2, recibe 4.6). Osciladores: forma +0.00, ataque +0.07, defensa -0.08, diferencia últimos 5 -0.3, estable, RSI10 58.
-- Leones del Escogido: récord 29-23, racha W2, últimos 10: 6-4 (anota 6.0, recibe 7.0). Osciladores: forma +0.03, ataque +0.23, defensa +0.57, diferencia últimos 5 -0.7, estable, RSI10 39.
-- Entre ellos: Leones del Escogido ganó 32 de 62.
-- Ángulos. A favor de Aguilas Cibaenas: revancha (perdio el ultimo cruce) (0.9 pp); conversion neta (PDO, BABIP, triples, perdidas) (0.3 pp); supera al modelo en sus ultimos 10 (0.2 pp); racha en dosis (el mas caliente) (0.1 pp); record en juegos cerrados (0.1 pp).
-- Ángulos. A favor de Leones del Escogido: primer juego de serie (0.5 pp); Pitagoras (record arriba de su diferencial) (0.4 pp); ventaja de ponches (pitcheo - bateo) (0.0 pp).
-- Ángulos. Del total: BABIP en sus juegos (-0.03 carreras).
-
-**Por qué Leones del Escogido gana**
-- A favor: nuestro modelo por su cuenta le da 53.6 %; últimos 10: 6 ganados contra 5 del rival.
-- En contra: es casi un volado: 54.7 %.
-
-_Lectura fija desde 2026-12-29 17:02: ya no cambia._
-
----
-
-### Tigres del Licey @ Estrellas Orientales
-2026-12-29, 17:30 h CDMX · Estadio Tetelo Vargas
-
-Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
-
-- Pick 1: **Estrellas Orientales gana**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
-
-**Predicciones**
-- Marcador esperado: Tigres del Licey 4.8, Estrellas Orientales 5.2 (total 10.0)
-- Ganador: Estrellas Orientales, 54.7 % (promedio histórico de la liga)
-- Hándicap: Tigres del Licey +1.5, 64.4 % (promedio histórico de la liga)
-- Carreras por equipo: Estrellas Orientales: Over 4.5, 54.2 % (promedio histórico de la liga)
-- Carreras por equipo: Tigres del Licey: Over 4.5, 52.4 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Estrellas Orientales 54.9 %, marcador 4.5 a 5.4 (visita, local). Es referencia, no otro pick.
-
-**Análisis**
-- Abridores: sin anunciar (Tigres del Licey) y sin anunciar (Estrellas Orientales).
-- Tigres del Licey: récord 27-25, racha L2, últimos 10: 5-5 (anota 7.0, recibe 5.7). Osciladores: forma +0.02, ataque +0.62, defensa +0.27, diferencia últimos 5 +1.9, estable, RSI10 66.
-- Estrellas Orientales: récord 31-21, racha L1, últimos 10: 5-5 (anota 5.1, recibe 5.8). Osciladores: forma -0.07, ataque -0.01, defensa +0.20, diferencia últimos 5 -2.2, estable, RSI10 41.
-- Entre ellos: Estrellas Orientales ganó 38 de 65.
-- Ángulos. A favor de Estrellas Orientales: revancha (perdio el ultimo cruce) (0.9 pp); primer juego de serie (0.5 pp); Pitagoras (record arriba de su diferencial) (0.3 pp); supera al modelo en sus ultimos 10 (0.1 pp); record en juegos cerrados (0.0 pp); gira del visitante (2+ seguidos de visita) (0.0 pp).
-- Ángulos. A favor de Tigres del Licey: conversion neta (PDO, BABIP, triples, perdidas) (0.7 pp); perdio cerrado su ultimo juego (0.3 pp); racha en dosis (el mas caliente) (0.1 pp); ventaja de ponches (pitcheo - bateo) (0.1 pp).
-- Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (-0.01 carreras).
-
-**Por qué Estrellas Orientales gana**
-- A favor: nuestro modelo por su cuenta le da 54.9 %.
-- En contra: es casi un volado: 54.7 %.
-
-_Lectura fija desde 2026-12-29 17:02: ya no cambia._
-
----
+Acierto de estas lecturas en LIDOM: 4 de 6 (67 %).
 
 ### Leones del Escogido @ Aguilas Cibaenas
 2026-12-30, 17:30 h CDMX · Estadio Cibao
