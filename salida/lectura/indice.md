@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-30 19:53 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-30 20:22 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): ningún pick frenado.
 
@@ -191,8 +191,8 @@ Actualizado 2026-12-30 19:53 CDMX. El análisis completo de cada partido está e
   - Mercados: Tomateros de Culiacan gana 66.8 % a 1.39 · Under 10.5 54.3 % a 1.87 · Tomateros de Culiacan -1.5 53.6 % a 1.74 · Tomateros de Culiacan: Over 4.5 60.9 % · Mayos de Navojoa: Under 4.5 58.0 %
 - LMP 20:10, Venados de Mazatlan @ Yaquis de Obregon: ★ Under 10 63.2 % + Yaquis de Obregon gana 51.0 % (fija)
   - Mercados: Yaquis de Obregon gana 51.0 % a 1.83 · ★ Under 10 63.2 % a 1.84 · Venados de Mazatlan +1.5 64.0 % a 1.45 · Yaquis de Obregon: Over 4.5 61.3 % · Venados de Mazatlan: Under 4.5 62.6 %
-- LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Under 9.5 53.1 % + Naranjeros de Hermosillo gana 59.4 % (preliminar)
-  - Mercados: Naranjeros de Hermosillo gana 59.4 % a 1.45 · Under 9.5 53.1 % a 1.85 · Jaguares de Nayarit +1.5 50.2 % a 1.86 · Naranjeros de Hermosillo: Over 4.5 60.1 % · Jaguares de Nayarit: Under 4.5 64.9 %
+- LMP 20:30, Jaguares de Nayarit @ Naranjeros de Hermosillo: Under 9.5 51.9 % + Naranjeros de Hermosillo gana 59.4 % (fija)
+  - Mercados: Naranjeros de Hermosillo gana 59.4 % a 1.45 · Under 9.5 51.9 % a 1.85 · Jaguares de Nayarit +1.5 50.2 % a 1.86 · Naranjeros de Hermosillo: Over 4.5 60.1 % · Jaguares de Nayarit: Under 4.5 64.9 %
 - LMP 20:30, Caneros de los Mochis @ Algodoneros de Guasave: ★ Under 10 60.2 % + Algodoneros de Guasave gana 50.0 % (fija)
   - Mercados: Algodoneros de Guasave gana 50.0 % a 1.87 · ★ Under 10 60.2 % a 1.85 · Caneros de los Mochis +1.5 66.8 % a 1.39 · Algodoneros de Guasave: Over 4.5 50.3 % · Caneros de los Mochis: Under 4.5 50.4 %
 - LVBP 17:00, Navegantes del Magallanes @ Tiburones de La Guaira: Tiburones de La Guaira gana 55.5 % (fija)

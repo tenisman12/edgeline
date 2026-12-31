@@ -350,21 +350,21 @@ _Lectura fija desde 2026-12-30 19:26: ya no cambia._
 ### Jaguares de Nayarit @ Naranjeros de Hermosillo
 2026-12-30, 20:30 h CDMX · Estadio Fernando Valenzuela
 
-- Pick 1, total: **Under 9.5**: 53.1 % de probabilidad, momio 1.85 (-118), EV -2.0 %. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
+- Pick 1, total: **Under 9.5**: 51.9 % de probabilidad, momio 1.85 (-118), EV -4.2 %. Conviene desde 1.93 (-108). Monto: 1,000 MXN solo a 1.93 (-108) o mejor.
 - Pick 2, moneyline: **Naranjeros de Hermosillo gana**: 59.4 % de probabilidad, momio 1.45 (-223) en pinnacle, EV -14.1 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
-- **El mejor de los dos: Under 9.5.** Aunque es menos probable: 53.1 % contra 59.4 %; el otro paga muy poco (1.45); valor esperado -2.0 % contra -14.1 %. A su momio de hoy no conviene: solo desde 1.89.
+- **El mejor de los dos: Under 9.5.** Aunque es menos probable: 51.9 % contra 59.4 %; el otro paga muy poco (1.45); valor esperado -4.2 % contra -14.1 %. A su momio de hoy no conviene: solo desde 1.93.
 
 **Predicciones**
-- Marcador esperado: Jaguares de Nayarit 4.5, Naranjeros de Hermosillo 5.2 (total 9.7)
+- Marcador esperado: Jaguares de Nayarit 4.6, Naranjeros de Hermosillo 5.3 (total 9.9)
 - Ganador: Naranjeros de Hermosillo, 59.4 % (línea de la casa sin comisión más los ángulos medidos)
-- Total: Under 9.5, 53.1 % (modelo bayesiano de LMP)
+- Total: Under 9.5, 51.9 % (modelo bayesiano de LMP)
 - Hándicap: Jaguares de Nayarit +1.5, 50.2 % (línea de la casa sin comisión)
 - Carreras por equipo: Naranjeros de Hermosillo: Over 4.5, 60.1 % (nuestro modelo recalibrado)
 - Carreras por equipo: Jaguares de Nayarit: Under 4.5, 64.9 % (promedio histórico de la liga)
 - Nuestro modelo sin mirar a la casa: Naranjeros de Hermosillo 65.3 %, marcador 4.2 a 5.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Abridores: sin anunciar (Jaguares de Nayarit) y sin anunciar (Naranjeros de Hermosillo).
+- Abridores: Robert Dugger (Jaguares de Nayarit) y Blake Cederlind (Naranjeros de Hermosillo).
 - Jaguares de Nayarit: récord 22-44, racha L7, últimos 10: 1-9 (anota 2.3, recibe 7.3). Osciladores: forma -0.27, ataque -0.51, defensa +0.16, diferencia últimos 5 -4.9, bajando, RSI10 4.
 - Naranjeros de Hermosillo: récord 39-28, racha W4, últimos 10: 7-3 (anota 5.4, recibe 2.5). Osciladores: forma +0.17, ataque +0.05, defensa -0.44, diferencia últimos 5 +3.7, estable, RSI10 82.
 - Entre ellos: Naranjeros de Hermosillo ganó 11 de 14.
@@ -374,13 +374,13 @@ _Lectura fija desde 2026-12-30 19:26: ya no cambia._
 
 **Por qué Under 9.5**
 - A favor: sus últimos 10 juegos promedian 8.8 en total.
-- En contra: los ángulos del total suman +1.00; al momio de hoy (1.85) el valor esperado es -2.0 %; es casi un volado: 53.1 %.
+- En contra: los ángulos del total suman +1.00; al momio de hoy (1.85) el valor esperado es -4.2 %; es casi un volado: 51.9 %.
 
 **Por qué Naranjeros de Hermosillo gana**
 - A favor: nuestro modelo por su cuenta le da 65.2 %; últimos 10: 7 ganados contra 1 del rival.
 - En contra: la suma de ángulos va en contra (-8.7 pp); al momio de hoy (1.45) el valor esperado es -14.1 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-30 20:22: ya no cambia._
 
 ---
 
