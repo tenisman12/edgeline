@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T20:57:06",
+ "generado": "2026-12-31T22:10:07",
  "fecha": "2026-12-31",
  "max_picks": 4,
  "tope_bank": 0.3,
@@ -10,10 +10,10 @@
   "nivel_1_lectura": "'partidos': la prediccion de TODOS los partidos y mercados, con es_lectura=true. Se registra y se califica para acumular muestra. El campo 'apostable' de cada mercado dice si entra a la lista oficial y, si no, por que.",
   "descalibrados": {
    "ncaafb Total": {
-    "n": 602,
+    "n": 603,
     "p_media": 0.594,
-    "acierto": 0.493,
-    "z": 5.1
+    "acierto": 0.494,
+    "z": 5.05
    },
    "seriea Total": {
     "n": 110,
@@ -22,10 +22,10 @@
     "z": 2.64
    },
    "nba Total": {
-    "n": 497,
+    "n": 498,
     "p_media": 0.586,
-    "acierto": 0.463,
-    "z": 5.63
+    "acierto": 0.464,
+    "z": 5.58
    },
    "lidom Equipo": {
     "n": 124,
@@ -312,1916 +312,6 @@
  "picks": [],
  "candidatos_fuera": [],
  "partidos": [
-  {
-   "liga": "ncaafb",
-   "id": "401874430",
-   "fecha": "2026-12-31",
-   "hora": "14:45",
-   "home": "Ole Miss Rebels",
-   "away": "USC Trojans",
-   "pretemporada": false,
-   "ganador": {
-    "lado": "home",
-    "nombre": "Ole Miss Rebels",
-    "p": 0.7225,
-    "cuota": -290.0,
-    "fuente": "decidir_v2 (una_casa, peso modelo 0.00)",
-    "cuota_min": 1.8,
-    "ev": -0.0282,
-    "confianza": "minima",
-    "unidades": 0,
-    "conteo": {
-     "a_favor": 0,
-     "en_contra": 1
-    }
-   },
-   "total": {
-    "lado": "under",
-    "linea": "71.5",
-    "p": 0.4957,
-    "cuota": -108.0,
-    "fuente": "decidir_v2 (una_casa, peso modelo 0.00)",
-    "ev": -0.0453,
-    "confianza": "minima",
-    "unidades": 0,
-    "conteo": {
-     "a_favor": 1,
-     "en_contra": 0
-    }
-   },
-   "sin_modelo": false,
-   "mov_ganador": null,
-   "mov_total": null,
-   "senales_mercado": "",
-   "publico": {
-    "splits": {
-     "ml": {
-      "tickets_home": 80.0,
-      "money_home": 79.0
-     },
-     "spread": {
-      "tickets_home": 58.0,
-      "money_home": 80.0
-     },
-     "total": {
-      "tickets_over": 44.0,
-      "money_over": 87.0
-     },
-     "casas": 6,
-     "ml_home": -294,
-     "ml_away": 235,
-     "spread_home": -7.5,
-     "total_linea": 71.5,
-     "over_odds": -112,
-     "under_odds": -108,
-     "spread_publico": -7.5,
-     "total_publico": 71.5,
-     "fuente": "action_network"
-    },
-    "atencion": {
-     "home": 67,
-     "away": 92,
-     "fuente": "google_news_48h"
-    }
-   },
-   "nivel": 1,
-   "es_lectura": true,
-   "apostable": {
-    "ganador": {
-     "apostable": false,
-     "motivo": "cuota 1.34 por debajo del minimo 1.80",
-     "confianza": "minima",
-     "ev": -0.0282,
-     "cuota": 1.345,
-     "cuota_min": 1.8
-    },
-    "total": {
-     "apostable": false,
-     "motivo": "mercado total de NCAAFB descalibrado en vivo: prometio 59% y acerto 49% en 602 casos",
-     "confianza": "minima",
-     "ev": -0.0453,
-     "cuota": 1.926,
-     "cuota_min": 2.02
-    }
-   },
-   "decision_v2": {
-    "ganador": {
-     "mercado": "Ganador",
-     "lado": "home",
-     "pick": "Ole Miss Rebels",
-     "p_final": 0.7225,
-     "p_modelo": 0.5242,
-     "p_sharp": 0.7225,
-     "peso_modelo": 0.0,
-     "p_desde": "mezcla",
-     "p_mezcla": 0.7225,
-     "ev_mezcla": -0.0282,
-     "cuota": -290.0,
-     "decimal": 1.345,
-     "casa": "DraftKings",
-     "fuente": "una_casa",
-     "ev": -0.0282,
-     "cuota_min": 1.8,
-     "confianza": "minima",
-     "unidades": 0,
-     "brecha_modelo_mercado": -0.1983,
-     "mov_linea": null,
-     "conteo": {
-      "a_favor": 0,
-      "en_contra": 1
-     },
-     "por_que_si": [
-      "modelo 72.2% (cuota justa 1.38) contra 1.34 en DraftKings; Pinnacle 72.2% (+0.0 pp)",
-      "EV -2.8%"
-     ],
-     "por_que_no": [
-      "cuota 1.34 menor a 1.80",
-      "modelo vs mercado en contra (-19.8 pp)"
-     ],
-     "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
-     "senales": [
-      {
-       "capa": "modelo vs mercado",
-       "dir": -1,
-       "valor": "-19.8 pp",
-       "peso": "modelo 0 % + Pinnacle 100 %"
-      }
-     ],
-     "dudas": [
-      {
-       "duda": "una sola casa (no Pinnacle)",
-       "efecto": "la probabilidad de mercado puede estar 1-2 pp desviada"
-      }
-     ],
-     "lados": [
-      {
-       "lado": "home",
-       "mercado": "Ganador",
-       "p_modelo": 0.5242,
-       "p_sharp": 0.7225,
-       "p_final": 0.7225,
-       "peso_modelo": 0.0,
-       "p_mezcla": 0.7225,
-       "ev_mezcla": -0.0282,
-       "cuota": -290.0,
-       "decimal": 1.345,
-       "casa": "DraftKings",
-       "fuente": "una_casa",
-       "ev": -0.0282,
-       "brecha_modelo_mercado": -0.1983,
-       "mov_linea": null,
-       "senales": [
-        {
-         "capa": "modelo vs mercado",
-         "dir": -1,
-         "valor": "-19.8 pp",
-         "peso": "modelo 0 % + Pinnacle 100 %"
-        }
-       ],
-       "p_sin_angulos": 0.7225,
-       "angulos_capa": [],
-       "angulos_pp": 0.0,
-       "p_capa_sombra": null,
-       "ev_capa_sombra": null
-      },
-      {
-       "lado": "away",
-       "mercado": "Ganador",
-       "p_modelo": 0.4758,
-       "p_sharp": 0.2775,
-       "p_final": 0.2775,
-       "peso_modelo": 0.0,
-       "p_mezcla": 0.2775,
-       "ev_mezcla": -0.0704,
-       "cuota": 235.0,
-       "decimal": 3.35,
-       "casa": "DraftKings",
-       "fuente": "una_casa",
-       "ev": -0.0704,
-       "brecha_modelo_mercado": 0.1983,
-       "mov_linea": null,
-       "senales": [
-        {
-         "capa": "modelo vs mercado",
-         "dir": 1,
-         "valor": "+19.8 pp",
-         "peso": "modelo 0 % + Pinnacle 100 %"
-        }
-       ],
-       "p_sin_angulos": 0.2775,
-       "angulos_capa": [],
-       "angulos_pp": 0.0,
-       "p_capa_sombra": null,
-       "ev_capa_sombra": null
-      }
-     ],
-     "compra_linea": null,
-     "linea_referencia": null
-    },
-    "total": {
-     "mercado": "Total 71.5",
-     "lado": "under",
-     "pick": "Under 71.5",
-     "p_final": 0.4957,
-     "p_modelo": 0.7727,
-     "p_sharp": 0.4957,
-     "peso_modelo": 0.0,
-     "p_desde": "mezcla",
-     "p_mezcla": 0.4957,
-     "ev_mezcla": -0.0453,
-     "cuota": -108.0,
-     "decimal": 1.926,
-     "casa": "DraftKings",
-     "fuente": "una_casa",
-     "ev": -0.0453,
-     "cuota_min": 2.02,
-     "confianza": "minima",
-     "unidades": 0,
-     "brecha_modelo_mercado": 0.277,
-     "mov_linea": null,
-     "conteo": {
-      "a_favor": 1,
-      "en_contra": 0
-     },
-     "por_que_si": [
-      "modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp)",
-      "modelo vs mercado a favor (+27.7 pp; modelo 0 % + Pinnacle 100 %)",
-      "EV -4.5%"
-     ],
-     "por_que_no": [
-      "modelo 28 pp arriba del mercado: buscar la causa (lesion, alineacion, portero) antes de apostar"
-     ],
-     "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
-     "senales": [
-      {
-       "capa": "modelo vs mercado",
-       "dir": 1,
-       "valor": "+27.7 pp",
-       "peso": "modelo 0 % + Pinnacle 100 %"
-      }
-     ],
-     "dudas": [
-      {
-       "duda": "una sola casa (no Pinnacle)",
-       "efecto": "la probabilidad de mercado puede estar 1-2 pp desviada"
-      }
-     ],
-     "lados": [
-      {
-       "lado": "over",
-       "mercado": "Total 71.5",
-       "p_modelo": 0.2273,
-       "p_sharp": 0.5043,
-       "p_final": 0.5043,
-       "peso_modelo": 0.0,
-       "p_mezcla": 0.5043,
-       "ev_mezcla": -0.0454,
-       "cuota": -112.0,
-       "decimal": 1.893,
-       "casa": "DraftKings",
-       "fuente": "una_casa",
-       "ev": -0.0454,
-       "brecha_modelo_mercado": -0.277,
-       "mov_linea": null,
-       "senales": [
-        {
-         "capa": "modelo vs mercado",
-         "dir": -1,
-         "valor": "-27.7 pp",
-         "peso": "modelo 0 % + Pinnacle 100 %"
-        }
-       ],
-       "p_sin_angulos": 0.5043,
-       "angulos_capa": [],
-       "angulos_pp": 0.0,
-       "p_capa_sombra": null,
-       "ev_capa_sombra": null
-      },
-      {
-       "lado": "under",
-       "mercado": "Total 71.5",
-       "p_modelo": 0.7727,
-       "p_sharp": 0.4957,
-       "p_final": 0.4957,
-       "peso_modelo": 0.0,
-       "p_mezcla": 0.4957,
-       "ev_mezcla": -0.0453,
-       "cuota": -108.0,
-       "decimal": 1.926,
-       "casa": "DraftKings",
-       "fuente": "una_casa",
-       "ev": -0.0453,
-       "brecha_modelo_mercado": 0.277,
-       "mov_linea": null,
-       "senales": [
-        {
-         "capa": "modelo vs mercado",
-         "dir": 1,
-         "valor": "+27.7 pp",
-         "peso": "modelo 0 % + Pinnacle 100 %"
-        }
-       ],
-       "p_sin_angulos": 0.4957,
-       "angulos_capa": [],
-       "angulos_pp": 0.0,
-       "p_capa_sombra": null,
-       "ev_capa_sombra": null
-      }
-     ],
-     "compra_linea": null,
-     "linea_referencia": null
-    },
-    "razonamiento": "Modelo: Ole Miss Rebels 32.5 - USC Trojans 27.1 (total 59.7 vs linea 71.5); gana Ole Miss Rebels 52%. ESPN 51% al local: -9.2 pp. Ganador: Ole Miss Rebels, modelo 52.4% (Pinnacle de referencia 72.2%), cuota 1.34 EV -2.8% -> minima, 0 u. A favor 0 / en contra 1. Si: modelo 72.2% (cuota justa 1.38) contra 1.34 en DraftKings; Pinnacle 72.2% (+0.0 pp); EV -2.8%. No: cuota 1.34 menor a 1.80; modelo vs mercado en contra (-19.8 pp). Dudas: una sola casa (no Pinnacle). Total: Under 71.5, modelo 77.3% (Pinnacle de referencia 49.6%), cuota 1.93 EV -4.5% -> minima, 0 u. A favor 1 / en contra 0. Si: modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp); modelo vs mercado a favor (+27.7 pp; modelo 0 % + Pinnacle 100 %); EV -4.5%. No: modelo 28 pp arriba del mercado: buscar la causa (lesion, alineacion, portero) antes de apostar. Dudas: una sola casa (no Pinnacle)."
-   },
-   "angulos": [
-    {
-     "codigo": "S16",
-     "nombre": "supera al modelo en sus ultimos 10",
-     "lado": "away",
-     "equipo": "USC",
-     "x": -0.1562,
-     "con_peso": false,
-     "sujeto": "USC Trojans",
-     "detalle": "USC Trojans ha rendido más de lo que esperaba el modelo que Ole Miss Rebels en sus últimos 10",
-     "familia": "senal del modelo",
-     "repite": null,
-     "efecto_pp": 3.66,
-     "mueve_pp": 0.54,
-     "favorece": "USC",
-     "otro": "MISS",
-     "n_medido": 1041,
-     "z": -1.01,
-     "veredicto": "no pasa",
-     "tmle_pp": null,
-     "tmle_ic95": null,
-     "texto": "S16 supera al modelo en sus ultimos 10 [USC Trojans ha rendido más de lo que esperaba el modelo que Ole Miss Rebels en sus últimos 10]: favorece a USC, moveria +0.5 pp (1,041 partidos con el angulo; z fuera de muestra -1.01)"
-    }
-   ],
-   "angulos_total": [
-    {
-     "codigo": "TN1",
-     "nombre": "partido en jueves",
-     "x": 1,
-     "unidad": "puntos",
-     "moveria": 1.207,
-     "ic95": [
-      -2.203,
-      4.616
-     ],
-     "z": 1.1,
-     "n": 88,
-     "texto": "TN1 partido en jueves: moveria +1.21 puntos al total (IC -2.20 a +4.62; 88 partidos con el angulo; z fuera de muestra 1.1)"
-    }
-   ],
-   "marcador_angulos": {
-    "unidad": "puntos",
-    "home": {
-     "equipo": "Ole Miss Rebels",
-     "modelo": 32.55,
-     "angulos": [
-      {
-       "codigo": "jueves",
-       "nombre": "jueves por la noche",
-       "lectura": "ataque",
-       "x": 1,
-       "moveria": 0.0,
-       "sin_encoger": 0.488,
-       "z": 0.74,
-       "veredicto": "muestra insuficiente"
-      }
-     ],
-     "suma": 0.0,
-     "con_angulos": 32.55
-    },
-    "away": {
-     "equipo": "USC Trojans",
-     "modelo": 27.13,
-     "angulos": [
-      {
-       "codigo": "jueves",
-       "nombre": "jueves por la noche",
-       "lectura": "ataque",
-       "x": 1,
-       "moveria": 0.0,
-       "sin_encoger": 0.488,
-       "z": 0.74,
-       "veredicto": "muestra insuficiente"
-      }
-     ],
-     "suma": 0.0,
-     "con_angulos": 27.13
-    },
-    "total_modelo": 59.68,
-    "total_con_angulos": 59.68
-   },
-   "angulos_conteo": {
-    "home": 0,
-    "away": 0
-   },
-   "prob_ajustada": {
-    "p_home_modelo": 0.5242,
-    "p_away_modelo": 0.4758,
-    "p_home_ajustada": 0.5188,
-    "ajuste_pp": -0.54,
-    "usados": [
-     "S16"
-    ],
-    "tope": false,
-    "p_away_ajustada": 0.4812,
-    "ganador_modelo": "Ole Miss Rebels",
-    "ganador_ajustado": "Ole Miss Rebels",
-    "cambia_ganador": false
-   },
-   "balance_angulos": {
-    "home": {
-     "equipo": "Ole Miss Rebels",
-     "angulos": [],
-     "n": 0,
-     "suma_pp": 0
-    },
-    "away": {
-     "equipo": "USC Trojans",
-     "angulos": [
-      {
-       "codigo": "S16",
-       "nombre": "supera al modelo en sus ultimos 10",
-       "pp": 0.54,
-       "familia": "senal del modelo",
-       "ya_en_modelo": false,
-       "veredicto": "no pasa"
-      }
-     ],
-     "n": 0,
-     "suma_pp": 0.54
-    },
-    "ventaja": null,
-    "ventaja_equipo": null,
-    "diferencia_pp": 0.54
-   },
-   "empezado": true,
-   "pick_partido": {
-    "n": 1,
-    "nivel": "modelo",
-    "mercado": "Ganador",
-    "lado": "home",
-    "pick": "Ole Miss Rebels gana",
-    "p": 0.6277,
-    "fuente": "casa",
-    "decimal": 1.541,
-    "cuota": -185,
-    "casa": "DraftKings",
-    "ev": -0.0327,
-    "cuota_min": 1.6,
-    "cuota_min_americana": -167,
-    "monto_mxn": 1000,
-    "stake": "1,000 MXN solo a 1.60 (-167) o mejor"
-   },
-   "pick_2": {
-    "n": 2,
-    "nivel": "modelo",
-    "mercado": "Total 69.5",
-    "lado": "over",
-    "pick": "Over 69.5",
-    "p": 0.5,
-    "fuente": "casa",
-    "decimal": 1.909,
-    "cuota": -110,
-    "casa": "DraftKings",
-    "ev": -0.0455,
-    "cuota_min": 2.0,
-    "cuota_min_americana": 100,
-    "monto_mxn": 1000,
-    "stake": "1,000 MXN solo a 2.00 (+100) o mejor"
-   },
-   "lectura_estado": "fija"
-  },
-  {
-   "liga": "ahl",
-   "id": "ahl-1029586",
-   "fecha": "2026-12-31",
-   "hora": "15:00",
-   "home": "Manitoba Moose",
-   "away": "Abbotsford Canucks",
-   "pretemporada": false,
-   "ganador": {
-    "lado": "home",
-    "nombre": "Manitoba Moose",
-    "p": 0.5231,
-    "cuota": null,
-    "fuente": "decidir_v2 (sin_cuota, peso modelo 0.35)",
-    "cuota_min": 1.91,
-    "ev": null,
-    "confianza": "sin_cuota",
-    "unidades": 0,
-    "conteo": {
-     "a_favor": 1,
-     "en_contra": 0
-    }
-   },
-   "total": {
-    "lado": "under",
-    "linea": "6.5",
-    "p": 0.6145,
-    "cuota": null,
-    "fuente": "decidir_v2 (sin_cuota, peso modelo 0.00)",
-    "ev": null,
-    "confianza": "solo_mercado",
-    "unidades": 0,
-    "conteo": {
-     "a_favor": 1,
-     "en_contra": 0
-    }
-   },
-   "sin_modelo": false,
-   "mov_ganador": null,
-   "mov_total": null,
-   "senales_mercado": "",
-   "publico": {
-    "splits": null,
-    "atencion": {
-     "home": 17,
-     "away": 8,
-     "fuente": "google_news_48h"
-    }
-   },
-   "nivel": 1,
-   "es_lectura": true,
-   "apostable": {
-    "ganador": {
-     "apostable": false,
-     "motivo": "sin cuota de mercado",
-     "confianza": "sin_cuota",
-     "ev": null,
-     "cuota": null,
-     "cuota_min": 1.91
-    },
-    "total": {
-     "apostable": false,
-     "motivo": "mercado total de AHL: el modelo todavia no le gana a la tasa historica, p final = mercado",
-     "confianza": "solo_mercado",
-     "ev": null,
-     "cuota": null,
-     "cuota_min": 1.8
-    }
-   },
-   "decision_v2": {
-    "ganador": {
-     "mercado": "Ganador",
-     "lado": "home",
-     "pick": "Manitoba Moose",
-     "p_final": 0.5231,
-     "p_modelo": 0.5231,
-     "p_sharp": null,
-     "peso_modelo": 0.35,
-     "p_desde": "mezcla",
-     "p_mezcla": 0.5231,
-     "ev_mezcla": null,
-     "cuota": null,
-     "decimal": null,
-     "casa": "",
-     "fuente": "sin_cuota",
-     "ev": null,
-     "cuota_min": 1.91,
-     "confianza": "sin_cuota",
-     "unidades": 0,
-     "brecha_modelo_mercado": null,
-     "mov_linea": null,
-     "conteo": {
-      "a_favor": 1,
-      "en_contra": 0
-     },
-     "por_que_si": [
-      "modelo a favor (0.523; sin cuota: el modelo es la unica probabilidad)"
-     ],
-     "por_que_no": [],
-     "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
-     "senales": [
-      {
-       "capa": "modelo",
-       "dir": 1,
-       "valor": 0.523,
-       "peso": "sin cuota: el modelo es la unica probabilidad"
-      }
-     ],
-     "dudas": [
-      {
-       "duda": "sin cuota de mercado",
-       "efecto": "p_final = modelo; el pick vale solo si pagan la cuota minima"
-      },
-      {
-       "duda": "sin movimiento (sin cuotas de apertura y actuales para este partido)",
-       "efecto": "contexto incompleto; no cambia p_final"
-      },
-      {
-       "duda": "sin jugadores_clave (tus archivos de jugadores no traen ahl todavia)",
-       "efecto": "contexto incompleto; no cambia p_final"
-      },
-      {
-       "duda": "capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales)",
-       "efecto": "faltan hasta +-6 pp de ajuste"
-      }
-     ],
-     "lados": [
-      {
-       "lado": "home",
-       "mercado": "Ganador",
-       "p_modelo": 0.5231,
-       "p_sharp": null,
-       "p_final": 0.5231,
-       "peso_modelo": 0.35,
-       "p_mezcla": 0.5231,
-       "ev_mezcla": null,
-       "cuota": null,
-       "decimal": null,
-       "casa": "",
-       "fuente": "sin_cuota",
-       "ev": null,
-       "brecha_modelo_mercado": null,
-       "mov_linea": null,
-       "senales": [
-        {
-         "capa": "modelo",
-         "dir": 1,
-         "valor": 0.523,
-         "peso": "sin cuota: el modelo es la unica probabilidad"
-        }
-       ],
-       "p_sin_angulos": 0.5231,
-       "angulos_capa": [],
-       "angulos_pp": 0.0,
-       "p_capa_sombra": null,
-       "ev_capa_sombra": null
-      },
-      {
-       "lado": "away",
-       "mercado": "Ganador",
-       "p_modelo": 0.4769,
-       "p_sharp": null,
-       "p_final": 0.4769,
-       "peso_modelo": 0.35,
-       "p_mezcla": 0.4769,
-       "ev_mezcla": null,
-       "cuota": null,
-       "decimal": null,
-       "casa": "",
-       "fuente": "sin_cuota",
-       "ev": null,
-       "brecha_modelo_mercado": null,
-       "mov_linea": null,
-       "senales": [
-        {
-         "capa": "modelo",
-         "dir": -1,
-         "valor": 0.477,
-         "peso": "sin cuota: el modelo es la unica probabilidad"
-        }
-       ],
-       "p_sin_angulos": 0.4769,
-       "angulos_capa": [],
-       "angulos_pp": 0.0,
-       "p_capa_sombra": null,
-       "ev_capa_sombra": null
-      }
-     ],
-     "compra_linea": null,
-     "linea_referencia": null
-    },
-    "total": {
-     "mercado": "Total 6.5",
-     "lado": "under",
-     "pick": "Under 6.5",
-     "p_final": 0.6145,
-     "p_modelo": 0.6145,
-     "p_sharp": null,
-     "peso_modelo": 0.0,
-     "p_desde": "mezcla",
-     "p_mezcla": 0.6145,
-     "ev_mezcla": null,
-     "cuota": null,
-     "decimal": null,
-     "casa": null,
-     "fuente": "sin_cuota",
-     "ev": null,
-     "cuota_min": 1.8,
-     "confianza": "solo_mercado",
-     "unidades": 0,
-     "brecha_modelo_mercado": null,
-     "mov_linea": null,
-     "conteo": {
-      "a_favor": 1,
-      "en_contra": 0
-     },
-     "por_que_si": [
-      "modelo a favor (0.615; sin cuota: el modelo es la unica probabilidad)"
-     ],
-     "por_que_no": [
-      "mercado Total de AHL: el modelo todavia no le gana a la tasa historica (walk-forward), lectura, no pick"
-     ],
-     "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
-     "senales": [
-      {
-       "capa": "modelo",
-       "dir": 1,
-       "valor": 0.615,
-       "peso": "sin cuota: el modelo es la unica probabilidad"
-      }
-     ],
-     "dudas": [
-      {
-       "duda": "mercado Total: el modelo todavia no le gana a la tasa historica en esta liga",
-       "efecto": "el modelo no vota: p_final = mercado; no se apuesta"
-      },
-      {
-       "duda": "sin cuota de mercado",
-       "efecto": "p_final = modelo; el pick vale solo si pagan la cuota minima"
-      },
-      {
-       "duda": "sin movimiento (sin cuotas de apertura y actuales para este partido)",
-       "efecto": "contexto incompleto; no cambia p_final"
-      },
-      {
-       "duda": "sin jugadores_clave (tus archivos de jugadores no traen ahl todavia)",
-       "efecto": "contexto incompleto; no cambia p_final"
-      },
-      {
-       "duda": "capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales)",
-       "efecto": "faltan hasta +-6 pp de ajuste"
-      }
-     ],
-     "lados": [
-      {
-       "lado": "over",
-       "mercado": "Total 6.5",
-       "p_modelo": 0.3855,
-       "p_sharp": null,
-       "p_final": 0.3855,
-       "peso_modelo": 0.0,
-       "p_mezcla": 0.3855,
-       "ev_mezcla": null,
-       "cuota": null,
-       "decimal": null,
-       "casa": null,
-       "fuente": "sin_cuota",
-       "ev": null,
-       "brecha_modelo_mercado": null,
-       "mov_linea": null,
-       "senales": [
-        {
-         "capa": "modelo",
-         "dir": -1,
-         "valor": 0.386,
-         "peso": "sin cuota: el modelo es la unica probabilidad"
-        }
-       ],
-       "p_sin_angulos": 0.3855,
-       "angulos_capa": [],
-       "angulos_pp": 0.0,
-       "p_capa_sombra": null,
-       "ev_capa_sombra": null
-      },
-      {
-       "lado": "under",
-       "mercado": "Total 6.5",
-       "p_modelo": 0.6145,
-       "p_sharp": null,
-       "p_final": 0.6145,
-       "peso_modelo": 0.0,
-       "p_mezcla": 0.6145,
-       "ev_mezcla": null,
-       "cuota": null,
-       "decimal": null,
-       "casa": null,
-       "fuente": "sin_cuota",
-       "ev": null,
-       "brecha_modelo_mercado": null,
-       "mov_linea": null,
-       "senales": [
-        {
-         "capa": "modelo",
-         "dir": 1,
-         "valor": 0.615,
-         "peso": "sin cuota: el modelo es la unica probabilidad"
-        }
-       ],
-       "p_sin_angulos": 0.6145,
-       "angulos_capa": [],
-       "angulos_pp": 0.0,
-       "p_capa_sombra": null,
-       "ev_capa_sombra": null
-      }
-     ],
-     "compra_linea": null,
-     "linea_referencia": null
-    },
-    "razonamiento": "Modelo: Manitoba Moose 3.1 - Abbotsford Canucks 2.8 (total 6.0 vs linea 6.5); gana Manitoba Moose 52%. Sin ajuste por portero titular (sin trabajo/porteros_<fecha>.json; corre colectores/recolectar_porteros.py). 1X2 60 min: empate a 60 min = tasa de la liga (22.5 %, 1500 juegos); modelo 16.8 %. Ganador: Manitoba Moose, modelo 52.3% (Pinnacle de referencia sin cuota), cuota minima 1.91 -> sin_cuota, 0 u. A favor 1 / en contra 0. Si: modelo a favor (0.523; sin cuota: el modelo es la unica probabilidad). No: -. Dudas: sin cuota de mercado; sin movimiento (sin cuotas de apertura y actuales para este partido); sin jugadores_clave (tus archivos de jugadores no traen ahl todavia); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales). Total: Under 6.5, modelo 61.5% (Pinnacle de referencia sin cuota), cuota minima 1.80 -> solo_mercado, 0 u. A favor 1 / en contra 0. Si: modelo a favor (0.615; sin cuota: el modelo es la unica probabilidad). No: mercado Total de AHL: el modelo todavia no le gana a la tasa historica (walk-forward), lectura, no pick. Dudas: mercado Total: el modelo todavia no le gana a la tasa historica en esta liga; sin cuota de mercado; sin movimiento (sin cuotas de apertura y actuales para este partido); sin jugadores_clave (tus archivos de jugadores no traen ahl todavia); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales)."
-   },
-   "angulos": [
-    {
-     "codigo": "H13",
-     "nombre": "gira del visitante (2+ seguidos de visita)",
-     "lado": "home",
-     "equipo": "Manitoba Moose",
-     "x": 3,
-     "con_peso": false,
-     "sujeto": "Abbotsford Canucks",
-     "detalle": "Abbotsford Canucks juega su partido 4 seguido de visita",
-     "familia": "gira",
-     "repite": null,
-     "efecto_pp": 0.31,
-     "mueve_pp": -5.32,
-     "favorece": "Abbotsford Canucks",
-     "otro": "Abbotsford Canucks",
-     "n_medido": 1333,
-     "z": 1.48,
-     "veredicto": "no pasa",
-     "tmle_pp": null,
-     "tmle_ic95": null,
-     "texto": "H13 gira del visitante (2+ seguidos de visita) [Abbotsford Canucks juega su partido 4 seguido de visita]: favorece a Abbotsford Canucks, moveria +5.3 pp (1,333 partidos con el angulo; z fuera de muestra 1.48)"
-    },
-    {
-     "codigo": "H15",
-     "nombre": "ultimo juego de gira del visitante",
-     "lado": "home",
-     "equipo": "Manitoba Moose",
-     "x": 1,
-     "con_peso": false,
-     "sujeto": "Abbotsford Canucks",
-     "detalle": "último juego de la gira de Abbotsford Canucks",
-     "familia": "gira",
-     "repite": null,
-     "efecto_pp": -1.39,
-     "mueve_pp": -1.94,
-     "favorece": "Abbotsford Canucks",
-     "otro": "Abbotsford Canucks",
-     "n_medido": 341,
-     "z": 0.48,
-     "veredicto": "muestra insuficiente",
-     "tmle_pp": null,
-     "tmle_ic95": null,
-     "texto": "H15 ultimo juego de gira del visitante [último juego de la gira de Abbotsford Canucks]: favorece a Abbotsford Canucks, moveria +1.9 pp (341 partidos con el angulo; z fuera de muestra 0.48)"
-    },
-    {
-     "codigo": "H16",
-     "nombre": "ida y vuelta: revancha inmediata",
-     "lado": "away",
-     "equipo": "Abbotsford Canucks",
-     "x": -1,
-     "con_peso": false,
-     "sujeto": "Abbotsford Canucks",
-     "detalle": "Abbotsford Canucks perdió contra Manitoba Moose en el juego anterior de los dos",
-     "familia": "ultimo juego",
-     "repite": "Q1",
-     "efecto_pp": -2.02,
-     "mueve_pp": 0.67,
-     "favorece": "Abbotsford Canucks",
-     "otro": "Manitoba Moose",
-     "n_medido": 613,
-     "z": -1.0,
-     "veredicto": "muestra insuficiente",
-     "tmle_pp": null,
-     "tmle_ic95": null,
-     "texto": "H16 ida y vuelta: revancha inmediata [Abbotsford Canucks perdió contra Manitoba Moose en el juego anterior de los dos]: favorece a Abbotsford Canucks, moveria +0.7 pp (613 partidos con el angulo; z fuera de muestra -1.0)"
-    },
-    {
-     "codigo": "Q1",
-     "nombre": "revancha (perdio el ultimo cruce)",
-     "lado": "away",
-     "equipo": "Abbotsford Canucks",
-     "x": -1,
-     "con_peso": false,
-     "sujeto": "Abbotsford Canucks",
-     "detalle": "Abbotsford Canucks perdió el último cruce contra Manitoba Moose",
-     "familia": null,
-     "repite": null,
-     "efecto_pp": 0.48,
-     "mueve_pp": 0.28,
-     "favorece": "Abbotsford Canucks",
-     "otro": "Manitoba Moose",
-     "n_medido": 631,
-     "z": -0.13,
-     "veredicto": "no pasa",
-     "tmle_pp": 0.15,
-     "tmle_ic95": [
-      -5.63,
-      5.93
-     ],
-     "texto": "Q1 revancha (perdio el ultimo cruce) [Abbotsford Canucks perdió el último cruce contra Manitoba Moose]: favorece a Abbotsford Canucks, moveria +0.3 pp (631 partidos con el angulo; z fuera de muestra -0.13)"
-    }
-   ],
-   "angulos_total": [
-    {
-     "codigo": "TH2",
-     "nombre": "juegos de los dos en 7 dias contra lo normal",
-     "x": 2,
-     "unidad": "goles",
-     "moveria": -0.023,
-     "ic95": [
-      -0.229,
-      0.182
-     ],
-     "z": -0.86,
-     "n": 2213,
-     "texto": "TH2 juegos de los dos en 7 dias contra lo normal: moveria -0.02 goles al total (IC -0.23 a +0.18; 2213 partidos con el angulo; z fuera de muestra -0.86)"
-    },
-    {
-     "codigo": "TH6",
-     "nombre": "gira del visitante 3+",
-     "x": 1,
-     "unidad": "goles",
-     "moveria": -0.041,
-     "ic95": [
-      -0.242,
-      0.16
-     ],
-     "z": 0.13,
-     "n": 725,
-     "texto": "TH6 gira del visitante 3+: moveria -0.04 goles al total (IC -0.24 a +0.16; 725 partidos con el angulo; z fuera de muestra 0.13)"
-    }
-   ],
-   "marcador_angulos": {
-    "unidad": "goles",
-    "home": {
-     "equipo": "Manitoba Moose",
-     "modelo": 3.07,
-     "angulos": [
-      {
-       "codigo": "carga7",
-       "nombre": "carga de 7 dias (juegos)",
-       "lectura": "ataque",
-       "x": 1,
-       "moveria": 0.0,
-       "sin_encoger": -0.029,
-       "z": 0.44,
-       "veredicto": "no pasa"
-      },
-      {
-       "codigo": "carga7",
-       "nombre": "rival: carga de 7 dias (juegos)",
-       "lectura": "defensa del rival",
-       "x": 1,
-       "moveria": -0.0,
-       "sin_encoger": 0.019,
-       "z": 0.77,
-       "veredicto": "no pasa"
-      },
-      {
-       "codigo": "gira",
-       "nombre": "rival: gira del visitante",
-       "lectura": "defensa del rival",
-       "x": 1,
-       "moveria": -0.117,
-       "sin_encoger": -0.156,
-       "z": 0.87,
-       "veredicto": "muestra insuficiente"
-      }
-     ],
-     "suma": -0.117,
-     "con_angulos": 2.95
-    },
-    "away": {
-     "equipo": "Abbotsford Canucks",
-     "modelo": 2.75,
-     "angulos": [
-      {
-       "codigo": "carga7",
-       "nombre": "carga de 7 dias (juegos)",
-       "lectura": "ataque",
-       "x": 1,
-       "moveria": 0.0,
-       "sin_encoger": -0.029,
-       "z": 0.44,
-       "veredicto": "no pasa"
-      },
-      {
-       "codigo": "gira",
-       "nombre": "gira del visitante",
-       "lectura": "ataque",
-       "x": 1,
-       "moveria": 0.048,
-       "sin_encoger": 0.105,
-       "z": 0.67,
-       "veredicto": "muestra insuficiente"
-      },
-      {
-       "codigo": "carga7",
-       "nombre": "rival: carga de 7 dias (juegos)",
-       "lectura": "defensa del rival",
-       "x": 1,
-       "moveria": -0.0,
-       "sin_encoger": 0.019,
-       "z": 0.77,
-       "veredicto": "no pasa"
-      }
-     ],
-     "suma": 0.048,
-     "con_angulos": 2.8
-    },
-    "total_modelo": 5.82,
-    "total_con_angulos": 5.75
-   },
-   "angulos_conteo": {
-    "home": 0,
-    "away": 2
-   },
-   "prob_ajustada": {
-    "p_home_modelo": 0.5231,
-    "p_away_modelo": 0.4769,
-    "p_home_ajustada": 0.4731,
-    "ajuste_pp": -5.0,
-    "usados": [
-     "H13",
-     "Q1"
-    ],
-    "tope": true,
-    "p_away_ajustada": 0.5269,
-    "ganador_modelo": "Manitoba Moose",
-    "ganador_ajustado": "Abbotsford Canucks",
-    "cambia_ganador": true
-   },
-   "balance_angulos": {
-    "home": {
-     "equipo": "Manitoba Moose",
-     "angulos": [],
-     "n": 0,
-     "suma_pp": 0
-    },
-    "away": {
-     "equipo": "Abbotsford Canucks",
-     "angulos": [
-      {
-       "codigo": "H13",
-       "nombre": "gira del visitante (2+ seguidos de visita)",
-       "pp": 5.32,
-       "familia": "gira",
-       "ya_en_modelo": false,
-       "veredicto": "no pasa"
-      },
-      {
-       "codigo": "H15",
-       "nombre": "ultimo juego de gira del visitante",
-       "pp": 1.94,
-       "familia": "gira",
-       "ya_en_modelo": false,
-       "veredicto": "muestra insuficiente"
-      },
-      {
-       "codigo": "Q1",
-       "nombre": "revancha (perdio el ultimo cruce)",
-       "pp": 0.28,
-       "familia": null,
-       "ya_en_modelo": false,
-       "veredicto": "no pasa"
-      }
-     ],
-     "n": 2,
-     "suma_pp": 5.6
-    },
-    "ventaja": "away",
-    "ventaja_equipo": "Abbotsford Canucks",
-    "diferencia_pp": 5.6
-   },
-   "empezado": false,
-   "pick_partido": {
-    "n": 1,
-    "nivel": "modelo",
-    "mercado": "Ganador",
-    "lado": "home",
-    "pick": "Manitoba Moose gana",
-    "p": 0.5231,
-    "fuente": "modelo",
-    "decimal": null,
-    "cuota": null,
-    "casa": null,
-    "ev": null,
-    "cuota_min": 1.92,
-    "cuota_min_americana": -109,
-    "monto_mxn": 1000,
-    "stake": "0 MXN hasta que se corrija el dato",
-    "en_revision": [
-     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
-    ]
-   },
-   "pick_2": {
-    "n": 2,
-    "nivel": "modelo",
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.5687,
-    "fuente": "tasa",
-    "decimal": null,
-    "cuota": null,
-    "casa": null,
-    "ev": null,
-    "cuota_min": 1.76,
-    "linea_modelo": true,
-    "cuota_min_americana": -132,
-    "monto_mxn": 1000,
-    "stake": "0 MXN hasta que se corrija el dato",
-    "en_revision": [
-     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
-    ]
-   },
-   "lectura_estado": "fija"
-  },
-  {
-   "liga": "nba",
-   "id": "401910230",
-   "fecha": "2026-12-31",
-   "hora": "15:00",
-   "home": "Minnesota Timberwolves",
-   "away": "Denver Nuggets",
-   "pretemporada": false,
-   "ganador": {
-    "lado": "away",
-    "nombre": "Denver Nuggets",
-    "p": 0.5407,
-    "cuota": -129.0,
-    "fuente": "decidir_v2 (una_casa, peso modelo 0.00)",
-    "cuota_min": null,
-    "ev": -0.0403,
-    "confianza": null,
-    "unidades": 0,
-    "conteo": null,
-    "valor": {
-     "lado": "home",
-     "nombre": "Minnesota Timberwolves",
-     "p": 0.4593,
-     "cuota": 109.0,
-     "ev": -0.0401,
-     "confianza": "minima",
-     "unidades": 0,
-     "conteo": {
-      "a_favor": 1,
-      "en_contra": 1
-     }
-    }
-   },
-   "total": {
-    "lado": "over",
-    "linea": "229.5",
-    "p": 0.5055,
-    "cuota": -112.0,
-    "fuente": "decidir_v2 (una_casa, peso modelo 0.00)",
-    "ev": -0.0431,
-    "confianza": "minima",
-    "unidades": 0,
-    "conteo": {
-     "a_favor": 0,
-     "en_contra": 1
-    }
-   },
-   "sin_modelo": false,
-   "mov_ganador": null,
-   "mov_total": null,
-   "senales_mercado": "",
-   "publico": {
-    "splits": {
-     "ml": {
-      "tickets_home": 40.0,
-      "money_home": 53.0
-     },
-     "spread": {
-      "tickets_home": 49.0,
-      "money_home": 50.0
-     },
-     "total": {
-      "tickets_over": 45.0,
-      "money_over": 57.0
-     },
-     "casas": 6,
-     "ml_home": 108,
-     "ml_away": -125,
-     "spread_home": 2.5,
-     "total_linea": 229.5,
-     "under_odds": -108,
-     "over_odds": -112,
-     "spread_publico": 2.5,
-     "total_publico": 229.5,
-     "fuente": "action_network"
-    },
-    "atencion": {
-     "home": 70,
-     "away": 53,
-     "fuente": "google_news_48h"
-    }
-   },
-   "nivel": 1,
-   "es_lectura": true,
-   "apostable": {
-    "ganador": {
-     "apostable": false,
-     "motivo": "EV -4.0% por debajo del minimo +1.0%",
-     "confianza": "minima",
-     "ev": -0.0401,
-     "cuota": 2.09,
-     "cuota_min": 2.18
-    },
-    "total": {
-     "apostable": false,
-     "motivo": "mercado total de NBA descalibrado en vivo: prometio 59% y acerto 46% en 497 casos",
-     "confianza": "minima",
-     "ev": -0.0431,
-     "cuota": 1.893,
-     "cuota_min": 1.98
-    }
-   },
-   "decision_v2": {
-    "ganador": {
-     "mercado": "Ganador",
-     "lado": "home",
-     "pick": "Minnesota Timberwolves",
-     "p_final": 0.4593,
-     "p_modelo": 0.6127,
-     "p_sharp": 0.4593,
-     "peso_modelo": 0.0,
-     "p_desde": "mezcla",
-     "p_mezcla": 0.4593,
-     "ev_mezcla": -0.0401,
-     "cuota": 109.0,
-     "decimal": 2.09,
-     "casa": "DraftKings",
-     "fuente": "una_casa",
-     "ev": -0.0401,
-     "cuota_min": 2.18,
-     "confianza": "minima",
-     "unidades": 0,
-     "brecha_modelo_mercado": 0.1534,
-     "mov_linea": null,
-     "conteo": {
-      "a_favor": 1,
-      "en_contra": 1
-     },
-     "por_que_si": [
-      "modelo 45.9% (cuota justa 2.18) contra 2.09 en DraftKings; Pinnacle 45.9% (+0.0 pp)",
-      "modelo vs mercado a favor (+15.3 pp; modelo 0 % + Pinnacle 100 %)",
-      "EV -4.0%"
-     ],
-     "por_que_no": [
-      "modelo 15 pp arriba del mercado: buscar la causa (lesion, alineacion, portero) antes de apostar",
-      "capas medidas (L5 y diferencial) en contra (3.1)"
-     ],
-     "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
-     "senales": [
-      {
-       "capa": "modelo vs mercado",
-       "dir": 1,
-       "valor": "+15.3 pp",
-       "peso": "modelo 0 % + Pinnacle 100 %"
-      },
-      {
-       "capa": "capas medidas (L5 y diferencial)",
-       "dir": -1,
-       "valor": 3.1,
-       "peso": "ya dentro del modelo: -3.1 pp"
-      }
-     ],
-     "dudas": [
-      {
-       "duda": "una sola casa (no Pinnacle)",
-       "efecto": "la probabilidad de mercado puede estar 1-2 pp desviada"
-      }
-     ],
-     "lados": [
-      {
-       "lado": "home",
-       "mercado": "Ganador",
-       "p_modelo": 0.6127,
-       "p_sharp": 0.4593,
-       "p_final": 0.4593,
-       "peso_modelo": 0.0,
-       "p_mezcla": 0.4593,
-       "ev_mezcla": -0.0401,
-       "cuota": 109.0,
-       "decimal": 2.09,
-       "casa": "DraftKings",
-       "fuente": "una_casa",
-       "ev": -0.0401,
-       "brecha_modelo_mercado": 0.1534,
-       "mov_linea": null,
-       "senales": [
-        {
-         "capa": "modelo vs mercado",
-         "dir": 1,
-         "valor": "+15.3 pp",
-         "peso": "modelo 0 % + Pinnacle 100 %"
-        },
-        {
-         "capa": "capas medidas (L5 y diferencial)",
-         "dir": -1,
-         "valor": 3.1,
-         "peso": "ya dentro del modelo: -3.1 pp"
-        }
-       ],
-       "p_sin_angulos": 0.4593,
-       "angulos_capa": [],
-       "angulos_pp": 0.0,
-       "p_capa_sombra": null,
-       "ev_capa_sombra": null
-      },
-      {
-       "lado": "away",
-       "mercado": "Ganador",
-       "p_modelo": 0.3873,
-       "p_sharp": 0.5407,
-       "p_final": 0.5407,
-       "peso_modelo": 0.0,
-       "p_mezcla": 0.5407,
-       "ev_mezcla": -0.0403,
-       "cuota": -129.0,
-       "decimal": 1.775,
-       "casa": "DraftKings",
-       "fuente": "una_casa",
-       "ev": -0.0403,
-       "brecha_modelo_mercado": -0.1534,
-       "mov_linea": null,
-       "senales": [
-        {
-         "capa": "modelo vs mercado",
-         "dir": -1,
-         "valor": "-15.3 pp",
-         "peso": "modelo 0 % + Pinnacle 100 %"
-        },
-        {
-         "capa": "capas medidas (L5 y diferencial)",
-         "dir": 1,
-         "valor": 3.1,
-         "peso": "ya dentro del modelo: -3.1 pp"
-        }
-       ],
-       "p_sin_angulos": 0.5407,
-       "angulos_capa": [],
-       "angulos_pp": 0.0,
-       "p_capa_sombra": null,
-       "ev_capa_sombra": null
-      }
-     ],
-     "compra_linea": null,
-     "linea_referencia": null
-    },
-    "total": {
-     "mercado": "Total 229.5",
-     "lado": "over",
-     "pick": "Over 229.5",
-     "p_final": 0.5055,
-     "p_modelo": 0.4487,
-     "p_sharp": 0.5055,
-     "peso_modelo": 0.0,
-     "p_desde": "mezcla",
-     "p_mezcla": 0.5055,
-     "ev_mezcla": -0.0431,
-     "cuota": -112.0,
-     "decimal": 1.893,
-     "casa": "DraftKings",
-     "fuente": "una_casa",
-     "ev": -0.0431,
-     "cuota_min": 1.98,
-     "confianza": "minima",
-     "unidades": 0,
-     "brecha_modelo_mercado": -0.0568,
-     "mov_linea": null,
-     "conteo": {
-      "a_favor": 0,
-      "en_contra": 1
-     },
-     "por_que_si": [
-      "modelo 50.5% (cuota justa 1.98) contra 1.89 en DraftKings; Pinnacle 50.5% (+0.0 pp)",
-      "EV -4.3%"
-     ],
-     "por_que_no": [
-      "modelo vs mercado en contra (-5.7 pp)"
-     ],
-     "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
-     "senales": [
-      {
-       "capa": "modelo vs mercado",
-       "dir": -1,
-       "valor": "-5.7 pp",
-       "peso": "modelo 0 % + Pinnacle 100 %"
-      }
-     ],
-     "dudas": [
-      {
-       "duda": "una sola casa (no Pinnacle)",
-       "efecto": "la probabilidad de mercado puede estar 1-2 pp desviada"
-      }
-     ],
-     "lados": [
-      {
-       "lado": "over",
-       "mercado": "Total 229.5",
-       "p_modelo": 0.4487,
-       "p_sharp": 0.5055,
-       "p_final": 0.5055,
-       "peso_modelo": 0.0,
-       "p_mezcla": 0.5055,
-       "ev_mezcla": -0.0431,
-       "cuota": -112.0,
-       "decimal": 1.893,
-       "casa": "DraftKings",
-       "fuente": "una_casa",
-       "ev": -0.0431,
-       "brecha_modelo_mercado": -0.0568,
-       "mov_linea": null,
-       "senales": [
-        {
-         "capa": "modelo vs mercado",
-         "dir": -1,
-         "valor": "-5.7 pp",
-         "peso": "modelo 0 % + Pinnacle 100 %"
-        }
-       ],
-       "p_sin_angulos": 0.5055,
-       "angulos_capa": [],
-       "angulos_pp": 0.0,
-       "p_capa_sombra": null,
-       "ev_capa_sombra": null
-      },
-      {
-       "lado": "under",
-       "mercado": "Total 229.5",
-       "p_modelo": 0.5513,
-       "p_sharp": 0.4945,
-       "p_final": 0.4945,
-       "peso_modelo": 0.0,
-       "p_mezcla": 0.4945,
-       "ev_mezcla": -0.0431,
-       "cuota": -107.0,
-       "decimal": 1.935,
-       "casa": "DraftKings",
-       "fuente": "una_casa",
-       "ev": -0.0431,
-       "brecha_modelo_mercado": 0.0568,
-       "mov_linea": null,
-       "senales": [
-        {
-         "capa": "modelo vs mercado",
-         "dir": 1,
-         "valor": "+5.7 pp",
-         "peso": "modelo 0 % + Pinnacle 100 %"
-        }
-       ],
-       "p_sin_angulos": 0.4945,
-       "angulos_capa": [],
-       "angulos_pp": 0.0,
-       "p_capa_sombra": null,
-       "ev_capa_sombra": null
-      }
-     ],
-     "compra_linea": null,
-     "linea_referencia": null
-    },
-    "razonamiento": "Modelo: Minnesota Timberwolves 114.9 - Denver Nuggets 112.3 (total 227.3 vs linea 229.5); gana Minnesota Timberwolves 61%. Capas medidas (descanso +0 dias, b2b +0, net rating L10 -7.5): -3.1 pp al local. Ausencias (K14): -0.9 pp al local. Ganador: Minnesota Timberwolves, modelo 61.3% (Pinnacle de referencia 45.9%), cuota 2.09 EV -4.0% -> minima, 0 u. A favor 1 / en contra 1. Si: modelo 45.9% (cuota justa 2.18) contra 2.09 en DraftKings; Pinnacle 45.9% (+0.0 pp); modelo vs mercado a favor (+15.3 pp; modelo 0 % + Pinnacle 100 %); EV -4.0%. No: modelo 15 pp arriba del mercado: buscar la causa (lesion, alineacion, portero) antes de apostar; capas medidas (L5 y diferencial) en contra (3.1). Dudas: una sola casa (no Pinnacle). Total: Over 229.5, modelo 44.9% (Pinnacle de referencia 50.5%), cuota 1.89 EV -4.3% -> minima, 0 u. A favor 0 / en contra 1. Si: modelo 50.5% (cuota justa 1.98) contra 1.89 en DraftKings; Pinnacle 50.5% (+0.0 pp); EV -4.3%. No: modelo vs mercado en contra (-5.7 pp). Dudas: una sola casa (no Pinnacle)."
-   },
-   "angulos": [
-    {
-     "codigo": "Q1",
-     "nombre": "revancha (perdio el ultimo cruce)",
-     "lado": "away",
-     "equipo": "DEN",
-     "x": -1,
-     "con_peso": false,
-     "sujeto": "Denver Nuggets",
-     "detalle": "Denver Nuggets perdió el último cruce contra Minnesota Timberwolves",
-     "familia": null,
-     "repite": null,
-     "efecto_pp": -1.18,
-     "mueve_pp": -0.16,
-     "favorece": "MIN",
-     "otro": "MIN",
-     "n_medido": 3524,
-     "z": -0.01,
-     "veredicto": "no pasa",
-     "tmle_pp": -1.07,
-     "tmle_ic95": [
-      -3.88,
-      1.75
-     ],
-     "texto": "Q1 revancha (perdio el ultimo cruce) [Denver Nuggets perdió el último cruce contra Minnesota Timberwolves]: favorece a MIN, moveria +0.2 pp (3,524 partidos con el angulo; z fuera de muestra -0.01)"
-    },
-    {
-     "codigo": "K14",
-     "nombre": "ausencias (minutos de los que faltan)",
-     "lado": "away",
-     "equipo": "DEN",
-     "x": -0.12222222222222223,
-     "con_peso": true,
-     "sujeto": "Minnesota Timberwolves",
-     "detalle": "Minnesota Timberwolves trae más minutos fuera por lesión que Denver Nuggets",
-     "familia": null,
-     "repite": null,
-     "efecto_pp": 6.58,
-     "mueve_pp": 0.96,
-     "favorece": "DEN",
-     "otro": "MIN",
-     "n_medido": 3843,
-     "z": 3.97,
-     "veredicto": "pasa",
-     "tmle_pp": null,
-     "tmle_ic95": null,
-     "texto": "K14 ausencias (minutos de los que faltan) [Minnesota Timberwolves trae más minutos fuera por lesión que Denver Nuggets]: favorece a DEN; ya esta dentro de la probabilidad del modelo (3,843 partidos, z fuera de muestra 3.97)"
-    },
-    {
-     "codigo": "S11",
-     "nombre": "perdio su ultimo juego",
-     "lado": "away",
-     "equipo": "DEN",
-     "x": -1,
-     "con_peso": false,
-     "sujeto": "Denver Nuggets",
-     "detalle": "Denver Nuggets perdió su último juego y Minnesota Timberwolves no",
-     "familia": "ultimo juego",
-     "repite": "Q1",
-     "efecto_pp": 0.45,
-     "mueve_pp": 1.09,
-     "favorece": "DEN",
-     "otro": "MIN",
-     "n_medido": 2858,
-     "z": 0.77,
-     "veredicto": "no pasa",
-     "tmle_pp": null,
-     "tmle_ic95": null,
-     "texto": "S11 perdio su ultimo juego [Denver Nuggets perdió su último juego y Minnesota Timberwolves no]: favorece a DEN, moveria +1.1 pp (2,858 partidos con el angulo; z fuera de muestra 0.77)"
-    },
-    {
-     "codigo": "S12",
-     "nombre": "racha en dosis (el mas caliente)",
-     "lado": "home",
-     "equipo": "MIN",
-     "x": 0.4,
-     "con_peso": false,
-     "sujeto": "Minnesota Timberwolves",
-     "detalle": "Minnesota Timberwolves llega con mejor racha que Denver Nuggets: 1 victoria contra 1 derrota",
-     "familia": "racha",
-     "repite": null,
-     "efecto_pp": -0.83,
-     "mueve_pp": -0.44,
-     "favorece": "DEN",
-     "otro": "DEN",
-     "n_medido": 4434,
-     "z": 0.41,
-     "veredicto": "no pasa",
-     "tmle_pp": null,
-     "tmle_ic95": null,
-     "texto": "S12 racha en dosis (el mas caliente) [Minnesota Timberwolves llega con mejor racha que Denver Nuggets: 1 victoria contra 1 derrota]: favorece a DEN, moveria +0.4 pp (4,434 partidos con el angulo; z fuera de muestra 0.41)"
-    },
-    {
-     "codigo": "S16",
-     "nombre": "supera al modelo en sus ultimos 10",
-     "lado": "away",
-     "equipo": "DEN",
-     "x": -0.3345,
-     "con_peso": false,
-     "sujeto": "Denver Nuggets",
-     "detalle": "Denver Nuggets ha rendido más de lo que esperaba el modelo que Minnesota Timberwolves en sus últimos 10",
-     "familia": "senal del modelo",
-     "repite": null,
-     "efecto_pp": 0.96,
-     "mueve_pp": -1.86,
-     "favorece": "MIN",
-     "otro": "MIN",
-     "n_medido": 4760,
-     "z": -1.65,
-     "veredicto": "no pasa",
-     "tmle_pp": null,
-     "tmle_ic95": null,
-     "texto": "S16 supera al modelo en sus ultimos 10 [Denver Nuggets ha rendido más de lo que esperaba el modelo que Minnesota Timberwolves en sus últimos 10]: favorece a MIN, moveria +1.9 pp (4,760 partidos con el angulo; z fuera de muestra -1.65)"
-    },
-    {
-     "codigo": "L1",
-     "nombre": "Pitagoras (record arriba de su diferencial)",
-     "lado": "away",
-     "equipo": "DEN",
-     "x": -0.07646,
-     "con_peso": false,
-     "sujeto": "Denver Nuggets",
-     "detalle": "Denver Nuggets trae más victorias de las que dice su diferencial que Minnesota Timberwolves",
-     "familia": null,
-     "repite": null,
-     "efecto_pp": -2.02,
-     "mueve_pp": -2.03,
-     "favorece": "MIN",
-     "otro": "MIN",
-     "n_medido": 4644,
-     "z": 1.72,
-     "veredicto": "no pasa",
-     "tmle_pp": null,
-     "tmle_ic95": null,
-     "texto": "L1 Pitagoras (record arriba de su diferencial) [Denver Nuggets trae más victorias de las que dice su diferencial que Minnesota Timberwolves]: favorece a MIN, moveria +2.0 pp (4,644 partidos con el angulo; z fuera de muestra 1.72)"
-    },
-    {
-     "codigo": "L2",
-     "nombre": "record en juegos cerrados",
-     "lado": "away",
-     "equipo": "DEN",
-     "x": -0.05882,
-     "con_peso": false,
-     "sujeto": "Denver Nuggets",
-     "detalle": "Denver Nuggets ha ganado más juegos cerrados que Minnesota Timberwolves",
-     "familia": null,
-     "repite": null,
-     "efecto_pp": 0.64,
-     "mueve_pp": -1.18,
-     "favorece": "MIN",
-     "otro": "MIN",
-     "n_medido": 4400,
-     "z": 0.65,
-     "veredicto": "no pasa",
-     "tmle_pp": null,
-     "tmle_ic95": null,
-     "texto": "L2 record en juegos cerrados [Denver Nuggets ha ganado más juegos cerrados que Minnesota Timberwolves]: favorece a MIN, moveria +1.2 pp (4,400 partidos con el angulo; z fuera de muestra 0.65)"
-    },
-    {
-     "codigo": "L4",
-     "nombre": "conversion neta (PDO, BABIP, triples, perdidas)",
-     "lado": "away",
-     "equipo": "DEN",
-     "x": -0.04587,
-     "con_peso": false,
-     "sujeto": "Denver Nuggets",
-     "detalle": "Denver Nuggets viene con mejor conversión que Minnesota Timberwolves",
-     "familia": null,
-     "repite": null,
-     "efecto_pp": -0.3,
-     "mueve_pp": -1.07,
-     "favorece": "MIN",
-     "otro": "MIN",
-     "n_medido": 4644,
-     "z": -0.53,
-     "veredicto": "no pasa",
-     "tmle_pp": null,
-     "tmle_ic95": null,
-     "texto": "L4 conversion neta (PDO, BABIP, triples, perdidas) [Denver Nuggets viene con mejor conversión que Minnesota Timberwolves]: favorece a MIN, moveria +1.1 pp (4,644 partidos con el angulo; z fuera de muestra -0.53)"
-    }
-   ],
-   "angulos_total": [
-    {
-     "codigo": "TK5",
-     "nombre": "descanso largo de los dos (3+ dias)",
-     "x": 1,
-     "unidad": "puntos",
-     "moveria": -0.984,
-     "ic95": [
-      -2.803,
-      0.835
-     ],
-     "z": -2.06,
-     "n": 454,
-     "texto": "TK5 descanso largo de los dos (3+ dias): moveria -0.98 puntos al total (IC -2.80 a +0.83; 454 partidos con el angulo; z fuera de muestra -2.06)"
-    },
-    {
-     "codigo": "TL2",
-     "nombre": "triples en sus juegos contra su temporada",
-     "x": -0.0311,
-     "unidad": "puntos",
-     "moveria": -0.256,
-     "ic95": [
-      -0.74,
-      0.229
-     ],
-     "z": -0.25,
-     "n": 4644,
-     "texto": "TL2 triples en sus juegos contra su temporada: moveria -0.26 puntos al total (IC -0.74 a +0.23; 4644 partidos con el angulo; z fuera de muestra -0.25)"
-    },
-    {
-     "codigo": "TL7",
-     "nombre": "posesiones en sus juegos",
-     "x": 0.0161,
-     "unidad": "puntos",
-     "moveria": 0.848,
-     "ic95": [
-      0.661,
-      1.034
-     ],
-     "z": 0.19,
-     "n": 4644,
-     "texto": "TL7 posesiones en sus juegos: moveria +0.85 puntos al total (IC +0.66 a +1.03; 4644 partidos con el angulo; z fuera de muestra 0.19)"
-    },
-    {
-     "codigo": "TR3",
-     "nombre": "tasa de triples de los dos",
-     "x": 0.0109,
-     "unidad": "puntos",
-     "moveria": 0.072,
-     "ic95": [
-      -0.065,
-      0.209
-     ],
-     "z": -0.77,
-     "n": 4951,
-     "texto": "TR3 tasa de triples de los dos: moveria +0.07 puntos al total (IC -0.06 a +0.21; 4951 partidos con el angulo; z fuera de muestra -0.77)"
-    },
-    {
-     "codigo": "TR4",
-     "nombre": "choque de ritmos contra lo normal",
-     "x": 0.0095,
-     "unidad": "puntos",
-     "moveria": -0.201,
-     "ic95": [
-      -0.575,
-      0.175
-     ],
-     "z": -0.56,
-     "n": 4968,
-     "texto": "TR4 choque de ritmos contra lo normal: moveria -0.20 puntos al total (IC -0.58 a +0.17; 4968 partidos con el angulo; z fuera de muestra -0.56)"
-    }
-   ],
-   "marcador_angulos": {
-    "unidad": "puntos",
-    "home": {
-     "equipo": "Minnesota Timberwolves",
-     "modelo": 114.93,
-     "angulos": [
-      {
-       "codigo": "desc3",
-       "nombre": "descanso largo (3+ dias)",
-       "lectura": "ataque",
-       "x": 1,
-       "moveria": 0.09,
-       "sin_encoger": 0.336,
-       "z": -1.35,
-       "veredicto": "no pasa"
-      },
-      {
-       "codigo": "desc3",
-       "nombre": "rival: descanso largo (3+ dias)",
-       "lectura": "defensa del rival",
-       "x": 1,
-       "moveria": -0.097,
-       "sin_encoger": -0.34,
-       "z": 1.99,
-       "veredicto": "no pasa"
-      }
-     ],
-     "suma": -0.007,
-     "con_angulos": 114.92
-    },
-    "away": {
-     "equipo": "Denver Nuggets",
-     "modelo": 112.3,
-     "angulos": [
-      {
-       "codigo": "desc3",
-       "nombre": "descanso largo (3+ dias)",
-       "lectura": "ataque",
-       "x": 1,
-       "moveria": 0.09,
-       "sin_encoger": 0.336,
-       "z": -1.35,
-       "veredicto": "no pasa"
-      },
-      {
-       "codigo": "desc3",
-       "nombre": "rival: descanso largo (3+ dias)",
-       "lectura": "defensa del rival",
-       "x": 1,
-       "moveria": -0.097,
-       "sin_encoger": -0.34,
-       "z": 1.99,
-       "veredicto": "no pasa"
-      }
-     ],
-     "suma": -0.007,
-     "con_angulos": 112.29
-    },
-    "total_modelo": 227.23,
-    "total_con_angulos": 227.21
-   },
-   "angulos_conteo": {
-    "home": 4,
-    "away": 0
-   },
-   "prob_ajustada": {
-    "p_home_modelo": 0.6127,
-    "p_away_modelo": 0.3873,
-    "p_home_ajustada": 0.6627,
-    "ajuste_pp": 5.0,
-    "usados": [
-     "L1",
-     "L2",
-     "L4",
-     "Q1",
-     "S12",
-     "S16"
-    ],
-    "tope": true,
-    "p_away_ajustada": 0.3373,
-    "ganador_modelo": "Minnesota Timberwolves",
-    "ganador_ajustado": "Minnesota Timberwolves",
-    "cambia_ganador": false
-   },
-   "balance_angulos": {
-    "home": {
-     "equipo": "Minnesota Timberwolves",
-     "angulos": [
-      {
-       "codigo": "L1",
-       "nombre": "Pitagoras (record arriba de su diferencial)",
-       "pp": 2.03,
-       "familia": null,
-       "ya_en_modelo": false,
-       "veredicto": "no pasa"
-      },
-      {
-       "codigo": "S16",
-       "nombre": "supera al modelo en sus ultimos 10",
-       "pp": 1.86,
-       "familia": "senal del modelo",
-       "ya_en_modelo": false,
-       "veredicto": "no pasa"
-      },
-      {
-       "codigo": "L2",
-       "nombre": "record en juegos cerrados",
-       "pp": 1.18,
-       "familia": null,
-       "ya_en_modelo": false,
-       "veredicto": "no pasa"
-      },
-      {
-       "codigo": "L4",
-       "nombre": "conversion neta (PDO, BABIP, triples, perdidas)",
-       "pp": 1.07,
-       "familia": null,
-       "ya_en_modelo": false,
-       "veredicto": "no pasa"
-      },
-      {
-       "codigo": "Q1",
-       "nombre": "revancha (perdio el ultimo cruce)",
-       "pp": 0.16,
-       "familia": null,
-       "ya_en_modelo": false,
-       "veredicto": "no pasa"
-      }
-     ],
-     "n": 4,
-     "suma_pp": 6.3
-    },
-    "away": {
-     "equipo": "Denver Nuggets",
-     "angulos": [
-      {
-       "codigo": "K14",
-       "nombre": "ausencias (minutos de los que faltan)",
-       "pp": 0.96,
-       "familia": null,
-       "ya_en_modelo": true,
-       "veredicto": "pasa"
-      },
-      {
-       "codigo": "S12",
-       "nombre": "racha en dosis (el mas caliente)",
-       "pp": 0.44,
-       "familia": "racha",
-       "ya_en_modelo": false,
-       "veredicto": "no pasa"
-      }
-     ],
-     "n": 0,
-     "suma_pp": 0.44
-    },
-    "ventaja": "home",
-    "ventaja_equipo": "Minnesota Timberwolves",
-    "diferencia_pp": 5.86
-   },
-   "empezado": false,
-   "pick_partido": {
-    "n": 1,
-    "nivel": "modelo",
-    "mercado": "Ganador",
-    "lado": "away",
-    "pick": "Denver Nuggets gana",
-    "p": 0.5427,
-    "fuente": "casa",
-    "decimal": 1.769,
-    "cuota": -130,
-    "casa": "DraftKings",
-    "ev": -0.04,
-    "cuota_min": 1.85,
-    "cuota_min_americana": -118,
-    "monto_mxn": 1000,
-    "stake": "1,000 MXN solo a 1.85 (-118) o mejor"
-   },
-   "pick_2": {
-    "n": 2,
-    "nivel": "modelo",
-    "mercado": "Total 230.5",
-    "lado": "over",
-    "pick": "Over 230.5",
-    "p": 0.5043,
-    "fuente": "casa",
-    "decimal": 1.893,
-    "cuota": -112,
-    "casa": "DraftKings",
-    "ev": -0.0454,
-    "cuota_min": 1.99,
-    "cuota_min_americana": -101,
-    "monto_mxn": 1000,
-    "stake": "1,000 MXN solo a 1.99 (-101) o mejor"
-   },
-   "lectura_estado": "fija"
-  },
   {
    "liga": "ahl",
    "id": "ahl-1029588",
@@ -3018,7 +1108,7 @@
     "ventaja_equipo": "Chicago Wolves",
     "diferencia_pp": 1.52
    },
-   "empezado": false,
+   "empezado": true,
    "pick_partido": {
     "n": 1,
     "nivel": "modelo",
@@ -3060,7 +1150,7 @@
      "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
     ]
    },
-   "lectura_estado": "preliminar"
+   "lectura_estado": "fija"
   },
   {
    "liga": "ahl",
@@ -3106,7 +1196,7 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 10,
+     "home": 8,
      "away": 10,
      "fuente": "google_news_48h"
     }
@@ -3848,8 +1938,8 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 4,
-     "away": 3,
+     "home": 3,
+     "away": 2,
      "fuente": "google_news_48h"
     }
    },
@@ -4451,15 +2541,15 @@
    "ganador": {
     "lado": "away",
     "nombre": "Brooklyn Nets",
-    "p": 0.6365,
-    "cuota": -197.0,
+    "p": 0.6444,
+    "cuota": -204.0,
     "fuente": "decidir_v2 (una_casa, peso modelo 0.00)",
     "cuota_min": 1.8,
-    "ev": -0.0402,
+    "ev": -0.0398,
     "confianza": "minima",
     "unidades": 0,
     "conteo": {
-     "a_favor": 2,
+     "a_favor": 1,
      "en_contra": 0
     }
    },
@@ -4489,7 +2579,7 @@
      },
      "spread": {
       "tickets_home": 26.0,
-      "money_home": 34.0
+      "money_home": 32.0
      },
      "total": {
       "tickets_over": 57.0,
@@ -4497,7 +2587,7 @@
      },
      "casas": 6,
      "ml_home": 164,
-     "ml_away": -198,
+     "ml_away": -197,
      "spread_home": 5.5,
      "total_linea": 224.5,
      "under_odds": -112,
@@ -4517,15 +2607,15 @@
    "apostable": {
     "ganador": {
      "apostable": false,
-     "motivo": "cuota 1.51 por debajo del minimo 1.80",
+     "motivo": "cuota 1.49 por debajo del minimo 1.80",
      "confianza": "minima",
-     "ev": -0.0402,
-     "cuota": 1.508,
+     "ev": -0.0398,
+     "cuota": 1.49,
      "cuota_min": 1.8
     },
     "total": {
      "apostable": false,
-     "motivo": "mercado total de NBA descalibrado en vivo: prometio 59% y acerto 46% en 497 casos",
+     "motivo": "mercado total de NBA descalibrado en vivo: prometio 59% y acerto 46% en 498 casos",
      "confianza": "minima",
      "ev": -0.0453,
      "cuota": 1.926,
@@ -4537,42 +2627,41 @@
      "mercado": "Ganador",
      "lado": "away",
      "pick": "Brooklyn Nets",
-     "p_final": 0.6365,
+     "p_final": 0.6444,
      "p_modelo": 0.6486,
-     "p_sharp": 0.6365,
+     "p_sharp": 0.6444,
      "peso_modelo": 0.0,
      "p_desde": "mezcla",
-     "p_mezcla": 0.6365,
-     "ev_mezcla": -0.0402,
-     "cuota": -197.0,
-     "decimal": 1.508,
+     "p_mezcla": 0.6444,
+     "ev_mezcla": -0.0398,
+     "cuota": -204.0,
+     "decimal": 1.49,
      "casa": "DraftKings",
      "fuente": "una_casa",
-     "ev": -0.0402,
+     "ev": -0.0398,
      "cuota_min": 1.8,
      "confianza": "minima",
      "unidades": 0,
-     "brecha_modelo_mercado": 0.0121,
+     "brecha_modelo_mercado": 0.0042,
      "mov_linea": null,
      "conteo": {
-      "a_favor": 2,
+      "a_favor": 1,
       "en_contra": 0
      },
      "por_que_si": [
-      "modelo 63.6% (cuota justa 1.57) contra 1.51 en DraftKings; Pinnacle 63.6% (+0.0 pp)",
-      "modelo vs mercado a favor (+1.2 pp; modelo 0 % + Pinnacle 100 %)",
+      "modelo 64.4% (cuota justa 1.55) contra 1.49 en DraftKings; Pinnacle 64.4% (+0.0 pp)",
       "capas medidas (L5 y diferencial) a favor (3.2; ya dentro del modelo: -3.2 pp)",
       "EV -4.0%"
      ],
      "por_que_no": [
-      "cuota 1.51 menor a 1.80"
+      "cuota 1.49 menor a 1.80"
      ],
      "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
      "senales": [
       {
        "capa": "modelo vs mercado",
-       "dir": 1,
-       "valor": "+1.2 pp",
+       "dir": 0,
+       "valor": "+0.4 pp",
        "peso": "modelo 0 % + Pinnacle 100 %"
       },
       {
@@ -4593,23 +2682,23 @@
        "lado": "home",
        "mercado": "Ganador",
        "p_modelo": 0.3514,
-       "p_sharp": 0.3635,
-       "p_final": 0.3635,
+       "p_sharp": 0.3556,
+       "p_final": 0.3556,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.3635,
-       "ev_mezcla": -0.0404,
-       "cuota": 164.0,
-       "decimal": 2.64,
+       "p_mezcla": 0.3556,
+       "ev_mezcla": -0.0399,
+       "cuota": 170.0,
+       "decimal": 2.7,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.0404,
-       "brecha_modelo_mercado": -0.0121,
+       "ev": -0.0399,
+       "brecha_modelo_mercado": -0.0042,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
-         "dir": -1,
-         "valor": "-1.2 pp",
+         "dir": 0,
+         "valor": "-0.4 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         },
         {
@@ -4619,7 +2708,7 @@
          "peso": "ya dentro del modelo: -3.2 pp"
         }
        ],
-       "p_sin_angulos": 0.3635,
+       "p_sin_angulos": 0.3556,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -4629,23 +2718,23 @@
        "lado": "away",
        "mercado": "Ganador",
        "p_modelo": 0.6486,
-       "p_sharp": 0.6365,
-       "p_final": 0.6365,
+       "p_sharp": 0.6444,
+       "p_final": 0.6444,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.6365,
-       "ev_mezcla": -0.0402,
-       "cuota": -197.0,
-       "decimal": 1.508,
+       "p_mezcla": 0.6444,
+       "ev_mezcla": -0.0398,
+       "cuota": -204.0,
+       "decimal": 1.49,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.0402,
-       "brecha_modelo_mercado": 0.0121,
+       "ev": -0.0398,
+       "brecha_modelo_mercado": 0.0042,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
-         "dir": 1,
-         "valor": "+1.2 pp",
+         "dir": 0,
+         "valor": "+0.4 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         },
         {
@@ -4655,7 +2744,7 @@
          "peso": "ya dentro del modelo: -3.2 pp"
         }
        ],
-       "p_sin_angulos": 0.6365,
+       "p_sin_angulos": 0.6444,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -4777,7 +2866,7 @@
      "compra_linea": null,
      "linea_referencia": null
     },
-    "razonamiento": "Modelo: Sacramento Kings 107.8 - Brooklyn Nets 112.8 (total 220.6 vs linea 224.5); gana Brooklyn Nets 65%. Capas medidas (descanso +0 dias, b2b +0, net rating L10 -7.9): -3.2 pp al local. Ausencias (K14): -4.6 pp al local. Ganador: Brooklyn Nets, modelo 64.9% (Pinnacle de referencia 63.6%), cuota 1.51 EV -4.0% -> minima, 0 u. A favor 2 / en contra 0. Si: modelo 63.6% (cuota justa 1.57) contra 1.51 en DraftKings; Pinnacle 63.6% (+0.0 pp); modelo vs mercado a favor (+1.2 pp; modelo 0 % + Pinnacle 100 %); capas medidas (L5 y diferencial) a favor (3.2; ya dentro del modelo: -3.2 pp); EV -4.0%. No: cuota 1.51 menor a 1.80. Dudas: una sola casa (no Pinnacle). Total: Over 224.5, modelo 40.4% (Pinnacle de referencia 49.6%), cuota 1.93 EV -4.5% -> minima, 0 u. A favor 0 / en contra 1. Si: modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp); EV -4.5%. No: modelo vs mercado en contra (-9.2 pp). Dudas: una sola casa (no Pinnacle)."
+    "razonamiento": "Modelo: Sacramento Kings 107.8 - Brooklyn Nets 112.8 (total 220.6 vs linea 224.5); gana Brooklyn Nets 65%. Capas medidas (descanso +0 dias, b2b +0, net rating L10 -7.9): -3.2 pp al local. Ausencias (K14): -4.6 pp al local. Ganador: Brooklyn Nets, modelo 64.9% (Pinnacle de referencia 64.4%), cuota 1.49 EV -4.0% -> minima, 0 u. A favor 1 / en contra 0. Si: modelo 64.4% (cuota justa 1.55) contra 1.49 en DraftKings; Pinnacle 64.4% (+0.0 pp); capas medidas (L5 y diferencial) a favor (3.2; ya dentro del modelo: -3.2 pp); EV -4.0%. No: cuota 1.49 menor a 1.80. Dudas: una sola casa (no Pinnacle). Total: Over 224.5, modelo 40.4% (Pinnacle de referencia 49.6%), cuota 1.93 EV -4.5% -> minima, 0 u. A favor 0 / en contra 1. Si: modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp); EV -4.5%. No: modelo vs mercado en contra (-9.2 pp). Dudas: una sola casa (no Pinnacle)."
    },
    "angulos": [
     {
@@ -5346,8 +3435,8 @@
    "ganador": {
     "lado": "away",
     "nombre": "Colorado Avalanche",
-    "p": 0.5427,
-    "cuota": -130.0,
+    "p": 0.5514,
+    "cuota": -135.0,
     "fuente": "decidir_v2 (una_casa, peso modelo 0.00)",
     "cuota_min": null,
     "ev": -0.04,
@@ -5357,13 +3446,13 @@
     "valor": {
      "lado": "home",
      "nombre": "Utah Mammoth",
-     "p": 0.4573,
-     "cuota": 110.0,
-     "ev": -0.0397,
+     "p": 0.4486,
+     "cuota": 114.0,
+     "ev": -0.04,
      "confianza": "minima",
      "unidades": 0,
      "conteo": {
-      "a_favor": 0,
+      "a_favor": 1,
       "en_contra": 0
      }
     }
@@ -5401,8 +3490,8 @@
       "money_over": 77.0
      },
      "casas": 6,
-     "ml_away": -130,
-     "ml_home": 110,
+     "ml_away": -131,
+     "ml_home": 114,
      "spread_home": 1.5,
      "total_linea": 6.5,
      "under_odds": -105,
@@ -5412,8 +3501,8 @@
      "fuente": "action_network"
     },
     "atencion": {
-     "home": 81,
-     "away": 73,
+     "home": 84,
+     "away": 77,
      "fuente": "google_news_48h"
     }
    },
@@ -5424,9 +3513,9 @@
      "apostable": false,
      "motivo": "EV -4.0% por debajo del minimo +1.0%",
      "confianza": "minima",
-     "ev": -0.0397,
-     "cuota": 2.1,
-     "cuota_min": 2.19
+     "ev": -0.04,
+     "cuota": 2.14,
+     "cuota_min": 2.23
     },
     "total": {
      "apostable": false,
@@ -5442,29 +3531,30 @@
      "mercado": "Ganador",
      "lado": "home",
      "pick": "Utah Mammoth",
-     "p_final": 0.4573,
+     "p_final": 0.4486,
      "p_modelo": 0.4649,
-     "p_sharp": 0.4573,
+     "p_sharp": 0.4486,
      "peso_modelo": 0.0,
      "p_desde": "mezcla",
-     "p_mezcla": 0.4573,
-     "ev_mezcla": -0.0397,
-     "cuota": 110.0,
-     "decimal": 2.1,
+     "p_mezcla": 0.4486,
+     "ev_mezcla": -0.04,
+     "cuota": 114.0,
+     "decimal": 2.14,
      "casa": "DraftKings",
      "fuente": "una_casa",
-     "ev": -0.0397,
-     "cuota_min": 2.19,
+     "ev": -0.04,
+     "cuota_min": 2.23,
      "confianza": "minima",
      "unidades": 0,
-     "brecha_modelo_mercado": 0.0076,
+     "brecha_modelo_mercado": 0.0163,
      "mov_linea": null,
      "conteo": {
-      "a_favor": 0,
+      "a_favor": 1,
       "en_contra": 0
      },
      "por_que_si": [
-      "modelo 45.7% (cuota justa 2.19) contra 2.10 en DraftKings; Pinnacle 45.7% (+0.0 pp)",
+      "modelo 44.9% (cuota justa 2.23) contra 2.14 en DraftKings; Pinnacle 44.9% (+0.0 pp)",
+      "modelo vs mercado a favor (+1.6 pp; modelo 0 % + Pinnacle 100 %)",
       "EV -4.0%"
      ],
      "por_que_no": [],
@@ -5472,8 +3562,8 @@
      "senales": [
       {
        "capa": "modelo vs mercado",
-       "dir": 0,
-       "valor": "+0.8 pp",
+       "dir": 1,
+       "valor": "+1.6 pp",
        "peso": "modelo 0 % + Pinnacle 100 %"
       },
       {
@@ -5504,23 +3594,23 @@
        "lado": "home",
        "mercado": "Ganador",
        "p_modelo": 0.4649,
-       "p_sharp": 0.4573,
-       "p_final": 0.4573,
+       "p_sharp": 0.4486,
+       "p_final": 0.4486,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.4573,
-       "ev_mezcla": -0.0397,
-       "cuota": 110.0,
-       "decimal": 2.1,
+       "p_mezcla": 0.4486,
+       "ev_mezcla": -0.04,
+       "cuota": 114.0,
+       "decimal": 2.14,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.0397,
-       "brecha_modelo_mercado": 0.0076,
+       "ev": -0.04,
+       "brecha_modelo_mercado": 0.0163,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
-         "dir": 0,
-         "valor": "+0.8 pp",
+         "dir": 1,
+         "valor": "+1.6 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         },
         {
@@ -5536,33 +3626,33 @@
          "peso": "contexto: sv% de 10 juegos no predice (medido ~0)"
         }
        ],
-       "p_sin_angulos": 0.4573,
+       "p_sin_angulos": 0.4486,
        "angulos_capa": [],
        "angulos_pp": 0.0,
-       "p_capa_sombra": 0.4553,
-       "ev_capa_sombra": -0.0439
+       "p_capa_sombra": 0.4466,
+       "ev_capa_sombra": -0.0443
       },
       {
        "lado": "away",
        "mercado": "Ganador",
        "p_modelo": 0.5351,
-       "p_sharp": 0.5427,
-       "p_final": 0.5427,
+       "p_sharp": 0.5514,
+       "p_final": 0.5514,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.5427,
+       "p_mezcla": 0.5514,
        "ev_mezcla": -0.04,
-       "cuota": -130.0,
-       "decimal": 1.769,
+       "cuota": -135.0,
+       "decimal": 1.741,
        "casa": "DraftKings",
        "fuente": "una_casa",
        "ev": -0.04,
-       "brecha_modelo_mercado": -0.0076,
+       "brecha_modelo_mercado": -0.0163,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
-         "dir": 0,
-         "valor": "-0.8 pp",
+         "dir": -1,
+         "valor": "-1.6 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         },
         {
@@ -5578,11 +3668,11 @@
          "peso": "contexto: sv% de 10 juegos no predice (medido ~0)"
         }
        ],
-       "p_sin_angulos": 0.5427,
+       "p_sin_angulos": 0.5514,
        "angulos_capa": [],
        "angulos_pp": 0.0,
-       "p_capa_sombra": 0.5447,
-       "ev_capa_sombra": -0.0364
+       "p_capa_sombra": 0.5534,
+       "ev_capa_sombra": -0.0365
       }
      ],
      "compra_linea": null,
@@ -5593,7 +3683,7 @@
      "lado": "over",
      "pick": "Over 6.5",
      "p_final": 0.5108,
-     "p_modelo": 0.4394,
+     "p_modelo": 0.4395,
      "p_sharp": 0.5108,
      "peso_modelo": 0.0,
      "p_desde": "mezcla",
@@ -5607,7 +3697,7 @@
      "cuota_min": 1.96,
      "confianza": "solo_mercado",
      "unidades": 0,
-     "brecha_modelo_mercado": -0.0714,
+     "brecha_modelo_mercado": -0.0713,
      "mov_linea": null,
      "conteo": {
       "a_favor": 0,
@@ -5648,7 +3738,7 @@
       {
        "lado": "over",
        "mercado": "Total 6.5",
-       "p_modelo": 0.4394,
+       "p_modelo": 0.4395,
        "p_sharp": 0.5108,
        "p_final": 0.5108,
        "peso_modelo": 0.0,
@@ -5659,7 +3749,7 @@
        "casa": "DraftKings",
        "fuente": "una_casa",
        "ev": -0.0448,
-       "brecha_modelo_mercado": -0.0714,
+       "brecha_modelo_mercado": -0.0713,
        "mov_linea": null,
        "senales": [
         {
@@ -5678,7 +3768,7 @@
       {
        "lado": "under",
        "mercado": "Total 6.5",
-       "p_modelo": 0.5606,
+       "p_modelo": 0.5605,
        "p_sharp": 0.4892,
        "p_final": 0.4892,
        "peso_modelo": 0.0,
@@ -5689,7 +3779,7 @@
        "casa": "DraftKings",
        "fuente": "una_casa",
        "ev": -0.0451,
-       "brecha_modelo_mercado": 0.0714,
+       "brecha_modelo_mercado": 0.0713,
        "mov_linea": null,
        "senales": [
         {
@@ -5709,7 +3799,7 @@
      "compra_linea": null,
      "linea_referencia": null
     },
-    "razonamiento": "Modelo: Utah Mammoth 3.1 - Colorado Avalanche 3.4 (total 6.3 vs linea 6.5); gana Colorado Avalanche 54%. Portero titular (Daily Faceoff / ESPN): Utah Mammoth Karel Vejmelka (Confirmed, sv 0.909 en 10 juegos, GSAx -0.12 por juego en 40 aperturas); Colorado Avalanche Scott Wedgewood (Confirmed, sv 0.861 en 10 juegos, GSAx +0.07 por juego en 40 aperturas). 1X2 60 min: empate a 60 min = tasa de la liga (23.4 %, 1500 juegos); modelo 16.0 %. Ganador: Utah Mammoth, modelo 46.5% (Pinnacle de referencia 45.7%), cuota 2.10 EV -4.0% -> minima, 0 u. A favor 0 / en contra 0. Si: modelo 45.7% (cuota justa 2.19) contra 2.10 en DraftKings; Pinnacle 45.7% (+0.0 pp); EV -4.0%. No: -. Dudas: una sola casa (no Pinnacle); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales). Total: Over 6.5, modelo 43.9% (Pinnacle de referencia 51.1%), cuota 1.87 EV -4.5% -> solo_mercado, 0 u. A favor 0 / en contra 1. Si: modelo 51.1% (cuota justa 1.96) contra 1.87 en DraftKings; Pinnacle 51.1% (+0.0 pp); EV -4.5%. No: mercado Total de NHL: el modelo todavia no le gana a la tasa historica (walk-forward), lectura, no pick; modelo vs mercado en contra (-7.1 pp). Dudas: mercado Total: el modelo todavia no le gana a la tasa historica en esta liga; una sola casa (no Pinnacle); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales)."
+    "razonamiento": "Modelo: Utah Mammoth 3.1 - Colorado Avalanche 3.4 (total 6.3 vs linea 6.5); gana Colorado Avalanche 54%. Portero titular (Daily Faceoff / ESPN): Utah Mammoth Karel Vejmelka (Confirmed, sv 0.909 en 10 juegos, GSAx -0.12 por juego en 40 aperturas); Colorado Avalanche Scott Wedgewood (Confirmed, sv 0.861 en 10 juegos, GSAx +0.07 por juego en 40 aperturas). 1X2 60 min: empate a 60 min = tasa de la liga (23.4 %, 1500 juegos); modelo 16.0 %. Ganador: Utah Mammoth, modelo 46.5% (Pinnacle de referencia 44.9%), cuota 2.14 EV -4.0% -> minima, 0 u. A favor 1 / en contra 0. Si: modelo 44.9% (cuota justa 2.23) contra 2.14 en DraftKings; Pinnacle 44.9% (+0.0 pp); modelo vs mercado a favor (+1.6 pp; modelo 0 % + Pinnacle 100 %); EV -4.0%. No: -. Dudas: una sola casa (no Pinnacle); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales). Total: Over 6.5, modelo 44.0% (Pinnacle de referencia 51.1%), cuota 1.87 EV -4.5% -> solo_mercado, 0 u. A favor 0 / en contra 1. Si: modelo 51.1% (cuota justa 1.96) contra 1.87 en DraftKings; Pinnacle 51.1% (+0.0 pp); EV -4.5%. No: mercado Total de NHL: el modelo todavia no le gana a la tasa historica (walk-forward), lectura, no pick; modelo vs mercado en contra (-7.1 pp). Dudas: mercado Total: el modelo todavia no le gana a la tasa historica en esta liga; una sola casa (no Pinnacle); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales)."
    },
    "angulos": [
     {
@@ -6230,7 +4320,7 @@
     "splits": null,
     "atencion": {
      "home": 16,
-     "away": 9,
+     "away": 10,
      "fuente": "google_news_48h"
     }
    },
@@ -6951,11 +5041,11 @@
    "ganador": {
     "lado": "away",
     "nombre": "UConn Huskies",
-    "p": 0.7876,
-    "cuota": -420.0,
+    "p": 0.7897,
+    "cuota": -426.0,
     "fuente": "decidir_v2 (una_casa, peso modelo 0.00)",
     "cuota_min": 1.8,
-    "ev": -0.025,
+    "ev": -0.0247,
     "confianza": "minima",
     "unidades": 0,
     "conteo": {
@@ -6964,17 +5054,17 @@
     }
    },
    "total": {
-    "lado": "under",
-    "linea": "143.5",
-    "p": 0.4957,
-    "cuota": -108.0,
+    "lado": "over",
+    "linea": "144.5",
+    "p": 0.5,
+    "cuota": -110.0,
     "fuente": "decidir_v2 (una_casa, peso modelo 0.00)",
-    "ev": -0.0453,
+    "ev": -0.0455,
     "confianza": "minima",
     "unidades": 0,
     "conteo": {
-     "a_favor": 0,
-     "en_contra": 1
+     "a_favor": 1,
+     "en_contra": 0
     }
    },
    "sin_modelo": false,
@@ -6988,27 +5078,27 @@
       "money_home": 2.0
      },
      "spread": {
-      "tickets_home": 29.0,
-      "money_home": 32.0
+      "tickets_home": 30.0,
+      "money_home": 37.0
      },
      "total": {
-      "tickets_over": 85.0,
-      "money_over": 88.0
+      "tickets_over": 84.0,
+      "money_over": 79.0
      },
      "casas": 6,
-     "ml_home": 322,
-     "ml_away": -405,
+     "ml_home": 333,
+     "ml_away": -438,
      "spread_home": 8.5,
-     "total_linea": 143.5,
-     "over_odds": -115,
-     "under_odds": -108,
+     "total_linea": 144.5,
+     "over_odds": -110,
+     "under_odds": -110,
      "spread_publico": 8.5,
-     "total_publico": 143.5,
+     "total_publico": 144.5,
      "fuente": "action_network"
     },
     "atencion": {
-     "home": 43,
-     "away": 40,
+     "home": 41,
+     "away": 39,
      "fuente": "google_news_48h"
     }
    },
@@ -7019,17 +5109,17 @@
      "apostable": false,
      "motivo": "cuota 1.24 por debajo del minimo 1.80",
      "confianza": "minima",
-     "ev": -0.025,
-     "cuota": 1.238,
+     "ev": -0.0247,
+     "cuota": 1.235,
      "cuota_min": 1.8
     },
     "total": {
      "apostable": false,
      "motivo": "EV -4.5% por debajo del minimo +1.0%",
      "confianza": "minima",
-     "ev": -0.0453,
-     "cuota": 1.926,
-     "cuota_min": 2.02
+     "ev": -0.0455,
+     "cuota": 1.909,
+     "cuota_min": 2.0
     }
    },
    "decision_v2": {
@@ -7037,30 +5127,30 @@
      "mercado": "Ganador",
      "lado": "away",
      "pick": "UConn Huskies",
-     "p_final": 0.7876,
+     "p_final": 0.7897,
      "p_modelo": 0.822,
-     "p_sharp": 0.7876,
+     "p_sharp": 0.7897,
      "peso_modelo": 0.0,
      "p_desde": "mezcla",
-     "p_mezcla": 0.7876,
-     "ev_mezcla": -0.025,
-     "cuota": -420.0,
-     "decimal": 1.238,
+     "p_mezcla": 0.7897,
+     "ev_mezcla": -0.0247,
+     "cuota": -426.0,
+     "decimal": 1.235,
      "casa": "DraftKings",
      "fuente": "una_casa",
-     "ev": -0.025,
+     "ev": -0.0247,
      "cuota_min": 1.8,
      "confianza": "minima",
      "unidades": 0,
-     "brecha_modelo_mercado": 0.0344,
+     "brecha_modelo_mercado": 0.0323,
      "mov_linea": null,
      "conteo": {
       "a_favor": 1,
       "en_contra": 0
      },
      "por_que_si": [
-      "modelo 78.8% (cuota justa 1.27) contra 1.24 en DraftKings; Pinnacle 78.8% (+0.0 pp)",
-      "modelo vs mercado a favor (+3.4 pp; modelo 0 % + Pinnacle 100 %)",
+      "modelo 79.0% (cuota justa 1.27) contra 1.24 en DraftKings; Pinnacle 79.0% (+0.0 pp)",
+      "modelo vs mercado a favor (+3.2 pp; modelo 0 % + Pinnacle 100 %)",
       "EV -2.5%"
      ],
      "por_que_no": [
@@ -7071,7 +5161,7 @@
       {
        "capa": "modelo vs mercado",
        "dir": 1,
-       "valor": "+3.4 pp",
+       "valor": "+3.2 pp",
        "peso": "modelo 0 % + Pinnacle 100 %"
       }
      ],
@@ -7086,27 +5176,27 @@
        "lado": "home",
        "mercado": "Ganador",
        "p_modelo": 0.178,
-       "p_sharp": 0.2124,
-       "p_final": 0.2124,
+       "p_sharp": 0.2103,
+       "p_final": 0.2103,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.2124,
-       "ev_mezcla": -0.0867,
-       "cuota": 330.0,
-       "decimal": 4.3,
+       "p_mezcla": 0.2103,
+       "ev_mezcla": -0.0873,
+       "cuota": 334.0,
+       "decimal": 4.34,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.0867,
-       "brecha_modelo_mercado": -0.0344,
+       "ev": -0.0873,
+       "brecha_modelo_mercado": -0.0323,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": -1,
-         "valor": "-3.4 pp",
+         "valor": "-3.2 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
-       "p_sin_angulos": 0.2124,
+       "p_sin_angulos": 0.2103,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -7116,27 +5206,27 @@
        "lado": "away",
        "mercado": "Ganador",
        "p_modelo": 0.822,
-       "p_sharp": 0.7876,
-       "p_final": 0.7876,
+       "p_sharp": 0.7897,
+       "p_final": 0.7897,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.7876,
-       "ev_mezcla": -0.025,
-       "cuota": -420.0,
-       "decimal": 1.238,
+       "p_mezcla": 0.7897,
+       "ev_mezcla": -0.0247,
+       "cuota": -426.0,
+       "decimal": 1.235,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.025,
-       "brecha_modelo_mercado": 0.0344,
+       "ev": -0.0247,
+       "brecha_modelo_mercado": 0.0323,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": 1,
-         "valor": "+3.4 pp",
+         "valor": "+3.2 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
-       "p_sin_angulos": 0.7876,
+       "p_sin_angulos": 0.7897,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -7147,43 +5237,42 @@
      "linea_referencia": null
     },
     "total": {
-     "mercado": "Total 143.5",
-     "lado": "under",
-     "pick": "Under 143.5",
-     "p_final": 0.4957,
-     "p_modelo": 0.3787,
-     "p_sharp": 0.4957,
+     "mercado": "Total 144.5",
+     "lado": "over",
+     "pick": "Over 144.5",
+     "p_final": 0.5,
+     "p_modelo": 0.5967,
+     "p_sharp": 0.5,
      "peso_modelo": 0.0,
      "p_desde": "mezcla",
-     "p_mezcla": 0.4957,
-     "ev_mezcla": -0.0453,
-     "cuota": -108.0,
-     "decimal": 1.926,
+     "p_mezcla": 0.5,
+     "ev_mezcla": -0.0455,
+     "cuota": -110.0,
+     "decimal": 1.909,
      "casa": "DraftKings",
      "fuente": "una_casa",
-     "ev": -0.0453,
-     "cuota_min": 2.02,
+     "ev": -0.0455,
+     "cuota_min": 2.0,
      "confianza": "minima",
      "unidades": 0,
-     "brecha_modelo_mercado": -0.117,
+     "brecha_modelo_mercado": 0.0967,
      "mov_linea": null,
      "conteo": {
-      "a_favor": 0,
-      "en_contra": 1
+      "a_favor": 1,
+      "en_contra": 0
      },
      "por_que_si": [
-      "modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp)",
+      "modelo 50.0% (cuota justa 2.00) contra 1.91 en DraftKings; Pinnacle 50.0% (+0.0 pp)",
+      "modelo vs mercado a favor (+9.7 pp; modelo 0 % + Pinnacle 100 %)",
       "EV -4.5%"
      ],
-     "por_que_no": [
-      "modelo vs mercado en contra (-11.7 pp)"
-     ],
+     "por_que_no": [],
      "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
      "senales": [
       {
        "capa": "modelo vs mercado",
-       "dir": -1,
-       "valor": "-11.7 pp",
+       "dir": 1,
+       "valor": "+9.7 pp",
        "peso": "modelo 0 % + Pinnacle 100 %"
       }
      ],
@@ -7196,29 +5285,29 @@
      "lados": [
       {
        "lado": "over",
-       "mercado": "Total 143.5",
-       "p_modelo": 0.6213,
-       "p_sharp": 0.5043,
-       "p_final": 0.5043,
+       "mercado": "Total 144.5",
+       "p_modelo": 0.5967,
+       "p_sharp": 0.5,
+       "p_final": 0.5,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.5043,
-       "ev_mezcla": -0.0454,
-       "cuota": -112.0,
-       "decimal": 1.893,
+       "p_mezcla": 0.5,
+       "ev_mezcla": -0.0455,
+       "cuota": -110.0,
+       "decimal": 1.909,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.0454,
-       "brecha_modelo_mercado": 0.117,
+       "ev": -0.0455,
+       "brecha_modelo_mercado": 0.0967,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": 1,
-         "valor": "+11.7 pp",
+         "valor": "+9.7 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
-       "p_sin_angulos": 0.5043,
+       "p_sin_angulos": 0.5,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -7226,29 +5315,29 @@
       },
       {
        "lado": "under",
-       "mercado": "Total 143.5",
-       "p_modelo": 0.3787,
-       "p_sharp": 0.4957,
-       "p_final": 0.4957,
+       "mercado": "Total 144.5",
+       "p_modelo": 0.4033,
+       "p_sharp": 0.5,
+       "p_final": 0.5,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.4957,
-       "ev_mezcla": -0.0453,
-       "cuota": -108.0,
-       "decimal": 1.926,
+       "p_mezcla": 0.5,
+       "ev_mezcla": -0.0455,
+       "cuota": -110.0,
+       "decimal": 1.909,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.0453,
-       "brecha_modelo_mercado": -0.117,
+       "ev": -0.0455,
+       "brecha_modelo_mercado": -0.0967,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": -1,
-         "valor": "-11.7 pp",
+         "valor": "-9.7 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
-       "p_sin_angulos": 0.4957,
+       "p_sin_angulos": 0.5,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -7258,7 +5347,7 @@
      "compra_linea": null,
      "linea_referencia": null
     },
-    "razonamiento": "Modelo: Butler Bulldogs 71.0 - UConn Huskies 78.1 (total 149.1 vs linea 143.5); gana UConn Huskies 82%. ESPN 18% al local: +0.7 pp. Ganador: UConn Huskies, modelo 82.2% (Pinnacle de referencia 78.8%), cuota 1.24 EV -2.5% -> minima, 0 u. A favor 1 / en contra 0. Si: modelo 78.8% (cuota justa 1.27) contra 1.24 en DraftKings; Pinnacle 78.8% (+0.0 pp); modelo vs mercado a favor (+3.4 pp; modelo 0 % + Pinnacle 100 %); EV -2.5%. No: cuota 1.24 menor a 1.80. Dudas: una sola casa (no Pinnacle). Total: Under 143.5, modelo 37.9% (Pinnacle de referencia 49.6%), cuota 1.93 EV -4.5% -> minima, 0 u. A favor 0 / en contra 1. Si: modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp); EV -4.5%. No: modelo vs mercado en contra (-11.7 pp). Dudas: una sola casa (no Pinnacle)."
+    "razonamiento": "Modelo: Butler Bulldogs 71.0 - UConn Huskies 78.0 (total 149.1 vs linea 144.5); gana UConn Huskies 82%. ESPN 18% al local: +0.7 pp. Ganador: UConn Huskies, modelo 82.2% (Pinnacle de referencia 79.0%), cuota 1.24 EV -2.5% -> minima, 0 u. A favor 1 / en contra 0. Si: modelo 79.0% (cuota justa 1.27) contra 1.24 en DraftKings; Pinnacle 79.0% (+0.0 pp); modelo vs mercado a favor (+3.2 pp; modelo 0 % + Pinnacle 100 %); EV -2.5%. No: cuota 1.24 menor a 1.80. Dudas: una sola casa (no Pinnacle). Total: Over 144.5, modelo 59.7% (Pinnacle de referencia 50.0%), cuota 1.91 EV -4.5% -> minima, 0 u. A favor 1 / en contra 0. Si: modelo 50.0% (cuota justa 2.00) contra 1.91 en DraftKings; Pinnacle 50.0% (+0.0 pp); modelo vs mercado a favor (+9.7 pp; modelo 0 % + Pinnacle 100 %); EV -4.5%. No: -. Dudas: una sola casa (no Pinnacle)."
    },
    "angulos": [
     {
@@ -7506,7 +5595,7 @@
     "unidad": "puntos",
     "home": {
      "equipo": "Butler Bulldogs",
-     "modelo": 71.05,
+     "modelo": 71.0,
      "angulos": [
       {
        "codigo": "desc3",
@@ -7540,11 +5629,11 @@
       }
      ],
      "suma": 0.589,
-     "con_angulos": 71.64
+     "con_angulos": 71.59
     },
     "away": {
      "equipo": "UConn Huskies",
-     "modelo": 78.09,
+     "modelo": 78.04,
      "angulos": [
       {
        "codigo": "gano",
@@ -7578,10 +5667,10 @@
       }
      ],
      "suma": 1.781,
-     "con_angulos": 79.87
+     "con_angulos": 79.82
     },
-    "total_modelo": 149.14,
-    "total_con_angulos": 151.51
+    "total_modelo": 149.04,
+    "total_con_angulos": 151.41
    },
    "angulos_conteo": {
     "home": 1,
@@ -8082,8 +6171,8 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 7,
-     "away": 5,
+     "home": 6,
+     "away": 4,
      "fuente": "google_news_48h"
     }
    },
@@ -8525,8 +6614,8 @@
     }
    },
    "total": {
-    "lado": "under",
-    "linea": "45.5",
+    "lado": "over",
+    "linea": "46.5",
     "p": 0.4957,
     "cuota": -108.0,
     "fuente": "decidir_v2 (una_casa, peso modelo 0.00)",
@@ -8534,8 +6623,8 @@
     "confianza": "minima",
     "unidades": 0,
     "conteo": {
-     "a_favor": 0,
-     "en_contra": 1
+     "a_favor": 1,
+     "en_contra": 0
     }
    },
    "sin_modelo": false,
@@ -8545,20 +6634,20 @@
    "publico": {
     "splits": {
      "ml": {
-      "tickets_home": 91.0,
-      "money_home": 69.0
+      "tickets_home": 90.0,
+      "money_home": 73.0
      },
      "spread": {
-      "tickets_home": 65.0,
-      "money_home": 74.0
+      "tickets_home": 64.0,
+      "money_home": 72.0
      },
      "total": {
       "tickets_over": 76.0,
-      "money_over": 87.0
+      "money_over": 88.0
      },
      "casas": 6,
      "ml_away": 140,
-     "ml_home": -172,
+     "ml_home": -166,
      "spread_home": -3.5,
      "total_linea": 46.5,
      "under_odds": -108,
@@ -8568,8 +6657,8 @@
      "fuente": "action_network"
     },
     "atencion": {
-     "home": 61,
-     "away": 34,
+     "home": 67,
+     "away": 42,
      "fuente": "google_news_48h"
     }
    },
@@ -8586,7 +6675,7 @@
     },
     "total": {
      "apostable": false,
-     "motivo": "mercado total de NCAAFB descalibrado en vivo: prometio 59% y acerto 49% en 602 casos",
+     "motivo": "mercado total de NCAAFB descalibrado en vivo: prometio 59% y acerto 49% en 603 casos",
      "confianza": "minima",
      "ev": -0.0453,
      "cuota": 1.926,
@@ -8708,11 +6797,11 @@
      "linea_referencia": null
     },
     "total": {
-     "mercado": "Total 45.5",
-     "lado": "under",
-     "pick": "Under 45.5",
+     "mercado": "Total 46.5",
+     "lado": "over",
+     "pick": "Over 46.5",
      "p_final": 0.4957,
-     "p_modelo": 0.3053,
+     "p_modelo": 0.6767,
      "p_sharp": 0.4957,
      "peso_modelo": 0.0,
      "p_desde": "mezcla",
@@ -8726,25 +6815,26 @@
      "cuota_min": 2.02,
      "confianza": "minima",
      "unidades": 0,
-     "brecha_modelo_mercado": -0.1904,
+     "brecha_modelo_mercado": 0.181,
      "mov_linea": null,
      "conteo": {
-      "a_favor": 0,
-      "en_contra": 1
+      "a_favor": 1,
+      "en_contra": 0
      },
      "por_que_si": [
       "modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp)",
+      "modelo vs mercado a favor (+18.1 pp; modelo 0 % + Pinnacle 100 %)",
       "EV -4.5%"
      ],
      "por_que_no": [
-      "modelo vs mercado en contra (-19.0 pp)"
+      "modelo 18 pp arriba del mercado: buscar la causa (lesion, alineacion, portero) antes de apostar"
      ],
      "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
      "senales": [
       {
        "capa": "modelo vs mercado",
-       "dir": -1,
-       "valor": "-19.0 pp",
+       "dir": 1,
+       "valor": "+18.1 pp",
        "peso": "modelo 0 % + Pinnacle 100 %"
       }
      ],
@@ -8757,38 +6847,8 @@
      "lados": [
       {
        "lado": "over",
-       "mercado": "Total 45.5",
-       "p_modelo": 0.6947,
-       "p_sharp": 0.5043,
-       "p_final": 0.5043,
-       "peso_modelo": 0.0,
-       "p_mezcla": 0.5043,
-       "ev_mezcla": -0.0454,
-       "cuota": -112.0,
-       "decimal": 1.893,
-       "casa": "DraftKings",
-       "fuente": "una_casa",
-       "ev": -0.0454,
-       "brecha_modelo_mercado": 0.1904,
-       "mov_linea": null,
-       "senales": [
-        {
-         "capa": "modelo vs mercado",
-         "dir": 1,
-         "valor": "+19.0 pp",
-         "peso": "modelo 0 % + Pinnacle 100 %"
-        }
-       ],
-       "p_sin_angulos": 0.5043,
-       "angulos_capa": [],
-       "angulos_pp": 0.0,
-       "p_capa_sombra": null,
-       "ev_capa_sombra": null
-      },
-      {
-       "lado": "under",
-       "mercado": "Total 45.5",
-       "p_modelo": 0.3053,
+       "mercado": "Total 46.5",
+       "p_modelo": 0.6767,
        "p_sharp": 0.4957,
        "p_final": 0.4957,
        "peso_modelo": 0.0,
@@ -8799,17 +6859,47 @@
        "casa": "DraftKings",
        "fuente": "una_casa",
        "ev": -0.0453,
-       "brecha_modelo_mercado": -0.1904,
+       "brecha_modelo_mercado": 0.181,
+       "mov_linea": null,
+       "senales": [
+        {
+         "capa": "modelo vs mercado",
+         "dir": 1,
+         "valor": "+18.1 pp",
+         "peso": "modelo 0 % + Pinnacle 100 %"
+        }
+       ],
+       "p_sin_angulos": 0.4957,
+       "angulos_capa": [],
+       "angulos_pp": 0.0,
+       "p_capa_sombra": null,
+       "ev_capa_sombra": null
+      },
+      {
+       "lado": "under",
+       "mercado": "Total 46.5",
+       "p_modelo": 0.3233,
+       "p_sharp": 0.5043,
+       "p_final": 0.5043,
+       "peso_modelo": 0.0,
+       "p_mezcla": 0.5043,
+       "ev_mezcla": -0.0454,
+       "cuota": -112.0,
+       "decimal": 1.893,
+       "casa": "DraftKings",
+       "fuente": "una_casa",
+       "ev": -0.0454,
+       "brecha_modelo_mercado": -0.181,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": -1,
-         "valor": "-19.0 pp",
+         "valor": "-18.1 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
-       "p_sin_angulos": 0.4957,
+       "p_sin_angulos": 0.5043,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -8819,7 +6909,7 @@
      "compra_linea": null,
      "linea_referencia": null
     },
-    "razonamiento": "Modelo: Missouri Tigers 31.3 - Baylor Bears 23.2 (total 54.5 vs linea 45.5); gana Missouri Tigers 55%. ESPN 52% al local: -17.1 pp. Ganador: Missouri Tigers, modelo 54.7% (Pinnacle de referencia 61.4%), cuota 1.57 EV -3.5% -> minima, 0 u. A favor 0 / en contra 1. Si: modelo 61.4% (cuota justa 1.63) contra 1.57 en DraftKings; Pinnacle 61.4% (+0.0 pp); EV -3.5%. No: cuota 1.57 menor a 1.80; modelo vs mercado en contra (-6.7 pp). Dudas: una sola casa (no Pinnacle). Total: Under 45.5, modelo 30.5% (Pinnacle de referencia 49.6%), cuota 1.93 EV -4.5% -> minima, 0 u. A favor 0 / en contra 1. Si: modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp); EV -4.5%. No: modelo vs mercado en contra (-19.0 pp). Dudas: una sola casa (no Pinnacle)."
+    "razonamiento": "Modelo: Missouri Tigers 31.3 - Baylor Bears 23.2 (total 54.5 vs linea 46.5); gana Missouri Tigers 55%. ESPN 52% al local: -17.1 pp. Ganador: Missouri Tigers, modelo 54.7% (Pinnacle de referencia 61.4%), cuota 1.57 EV -3.5% -> minima, 0 u. A favor 0 / en contra 1. Si: modelo 61.4% (cuota justa 1.63) contra 1.57 en DraftKings; Pinnacle 61.4% (+0.0 pp); EV -3.5%. No: cuota 1.57 menor a 1.80; modelo vs mercado en contra (-6.7 pp). Dudas: una sola casa (no Pinnacle). Total: Over 46.5, modelo 67.7% (Pinnacle de referencia 49.6%), cuota 1.93 EV -4.5% -> minima, 0 u. A favor 1 / en contra 0. Si: modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp); modelo vs mercado a favor (+18.1 pp; modelo 0 % + Pinnacle 100 %); EV -4.5%. No: modelo 18 pp arriba del mercado: buscar la causa (lesion, alineacion, portero) antes de apostar. Dudas: una sola casa (no Pinnacle)."
    },
    "angulos": [
     {
@@ -9089,7 +7179,7 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 6,
+     "home": 7,
      "away": 17,
      "fuente": "google_news_48h"
     }
@@ -10778,17 +8868,17 @@
     }
    },
    "total": {
-    "lado": "over",
+    "lado": "under",
     "linea": "225.5",
-    "p": 0.4935,
-    "cuota": -107.0,
+    "p": 0.4957,
+    "cuota": -108.0,
     "fuente": "decidir_v2 (una_casa, peso modelo 0.00)",
-    "ev": -0.0451,
+    "ev": -0.0453,
     "confianza": "minima",
     "unidades": 0,
     "conteo": {
-     "a_favor": 0,
-     "en_contra": 1
+     "a_favor": 1,
+     "en_contra": 0
     }
    },
    "sin_modelo": false,
@@ -10802,12 +8892,12 @@
       "money_home": 5.0
      },
      "spread": {
-      "tickets_home": 27.0,
-      "money_home": 40.0
+      "tickets_home": 26.0,
+      "money_home": 37.0
      },
      "total": {
       "tickets_over": 66.0,
-      "money_over": 68.0
+      "money_over": 70.0
      },
      "casas": 6,
      "ml_away": -563,
@@ -10815,14 +8905,14 @@
      "spread_home": 10.5,
      "total_linea": 225.5,
      "over_odds": -110,
-     "under_odds": -113,
+     "under_odds": -108,
      "spread_publico": 10.5,
      "total_publico": 225.5,
      "fuente": "action_network"
     },
     "atencion": {
-     "home": 61,
-     "away": 90,
+     "home": 62,
+     "away": 94,
      "fuente": "google_news_48h"
     }
    },
@@ -10839,11 +8929,11 @@
     },
     "total": {
      "apostable": false,
-     "motivo": "mercado total de NBA descalibrado en vivo: prometio 59% y acerto 46% en 497 casos",
+     "motivo": "mercado total de NBA descalibrado en vivo: prometio 59% y acerto 46% en 498 casos",
      "confianza": "minima",
-     "ev": -0.0451,
-     "cuota": 1.935,
-     "cuota_min": 2.03
+     "ev": -0.0453,
+     "cuota": 1.926,
+     "cuota_min": 2.02
     }
    },
    "decision_v2": {
@@ -11000,42 +9090,41 @@
     },
     "total": {
      "mercado": "Total 225.5",
-     "lado": "over",
-     "pick": "Over 225.5",
-     "p_final": 0.4935,
-     "p_modelo": 0.4653,
-     "p_sharp": 0.4935,
+     "lado": "under",
+     "pick": "Under 225.5",
+     "p_final": 0.4957,
+     "p_modelo": 0.5347,
+     "p_sharp": 0.4957,
      "peso_modelo": 0.0,
      "p_desde": "mezcla",
-     "p_mezcla": 0.4935,
-     "ev_mezcla": -0.0451,
-     "cuota": -107.0,
-     "decimal": 1.935,
+     "p_mezcla": 0.4957,
+     "ev_mezcla": -0.0453,
+     "cuota": -108.0,
+     "decimal": 1.926,
      "casa": "DraftKings",
      "fuente": "una_casa",
-     "ev": -0.0451,
-     "cuota_min": 2.03,
+     "ev": -0.0453,
+     "cuota_min": 2.02,
      "confianza": "minima",
      "unidades": 0,
-     "brecha_modelo_mercado": -0.0282,
+     "brecha_modelo_mercado": 0.039,
      "mov_linea": null,
      "conteo": {
-      "a_favor": 0,
-      "en_contra": 1
+      "a_favor": 1,
+      "en_contra": 0
      },
      "por_que_si": [
-      "modelo 49.4% (cuota justa 2.03) contra 1.94 en DraftKings; Pinnacle 49.4% (+0.0 pp)",
+      "modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp)",
+      "modelo vs mercado a favor (+3.9 pp; modelo 0 % + Pinnacle 100 %)",
       "EV -4.5%"
      ],
-     "por_que_no": [
-      "modelo vs mercado en contra (-2.8 pp)"
-     ],
+     "por_que_no": [],
      "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
      "senales": [
       {
        "capa": "modelo vs mercado",
-       "dir": -1,
-       "valor": "-2.8 pp",
+       "dir": 1,
+       "valor": "+3.9 pp",
        "peso": "modelo 0 % + Pinnacle 100 %"
       }
      ],
@@ -11050,27 +9139,27 @@
        "lado": "over",
        "mercado": "Total 225.5",
        "p_modelo": 0.4653,
-       "p_sharp": 0.4935,
-       "p_final": 0.4935,
+       "p_sharp": 0.5043,
+       "p_final": 0.5043,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.4935,
-       "ev_mezcla": -0.0451,
-       "cuota": -107.0,
-       "decimal": 1.935,
+       "p_mezcla": 0.5043,
+       "ev_mezcla": -0.0454,
+       "cuota": -112.0,
+       "decimal": 1.893,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.0451,
-       "brecha_modelo_mercado": -0.0282,
+       "ev": -0.0454,
+       "brecha_modelo_mercado": -0.039,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": -1,
-         "valor": "-2.8 pp",
+         "valor": "-3.9 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
-       "p_sin_angulos": 0.4935,
+       "p_sin_angulos": 0.5043,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -11080,27 +9169,27 @@
        "lado": "under",
        "mercado": "Total 225.5",
        "p_modelo": 0.5347,
-       "p_sharp": 0.5065,
-       "p_final": 0.5065,
+       "p_sharp": 0.4957,
+       "p_final": 0.4957,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.5065,
-       "ev_mezcla": -0.0452,
-       "cuota": -113.0,
-       "decimal": 1.885,
+       "p_mezcla": 0.4957,
+       "ev_mezcla": -0.0453,
+       "cuota": -108.0,
+       "decimal": 1.926,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.0452,
-       "brecha_modelo_mercado": 0.0282,
+       "ev": -0.0453,
+       "brecha_modelo_mercado": 0.039,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": 1,
-         "valor": "+2.8 pp",
+         "valor": "+3.9 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
-       "p_sin_angulos": 0.5065,
+       "p_sin_angulos": 0.4957,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -11110,7 +9199,7 @@
      "compra_linea": null,
      "linea_referencia": null
     },
-    "razonamiento": "Modelo: New Orleans Pelicans 105.0 - Los Angeles Lakers 119.1 (total 224.1 vs linea 225.5); gana Los Angeles Lakers 89%. Capas medidas (descanso -1 dias, b2b +1, net rating L10 -9.3): -6.5 pp al local. Ausencias (K14): -2.3 pp al local. Ganador: Los Angeles Lakers, modelo 88.7% (Pinnacle de referencia 81.7%), cuota 1.18 EV -3.9% -> minima, 0 u. A favor 3 / en contra 0. Si: modelo 81.7% (cuota justa 1.22) contra 1.18 en DraftKings; Pinnacle 81.7% (+0.0 pp); modelo vs mercado a favor (+7.1 pp; modelo 0 % + Pinnacle 100 %); capas medidas (L5 y diferencial) a favor (6.5; ya dentro del modelo: -6.5 pp); rival en back-to-back a favor (1; +1.7 milesimas; cansado gana 44% vs 51% (ya en el modelo)); EV -3.9%. No: cuota 1.18 menor a 1.80. Dudas: una sola casa (no Pinnacle). Total: Over 225.5, modelo 46.5% (Pinnacle de referencia 49.4%), cuota 1.94 EV -4.5% -> minima, 0 u. A favor 0 / en contra 1. Si: modelo 49.4% (cuota justa 2.03) contra 1.94 en DraftKings; Pinnacle 49.4% (+0.0 pp); EV -4.5%. No: modelo vs mercado en contra (-2.8 pp). Dudas: una sola casa (no Pinnacle)."
+    "razonamiento": "Modelo: New Orleans Pelicans 105.0 - Los Angeles Lakers 119.1 (total 224.1 vs linea 225.5); gana Los Angeles Lakers 89%. Capas medidas (descanso -1 dias, b2b +1, net rating L10 -9.3): -6.5 pp al local. Ausencias (K14): -2.3 pp al local. Ganador: Los Angeles Lakers, modelo 88.7% (Pinnacle de referencia 81.7%), cuota 1.18 EV -3.9% -> minima, 0 u. A favor 3 / en contra 0. Si: modelo 81.7% (cuota justa 1.22) contra 1.18 en DraftKings; Pinnacle 81.7% (+0.0 pp); modelo vs mercado a favor (+7.1 pp; modelo 0 % + Pinnacle 100 %); capas medidas (L5 y diferencial) a favor (6.5; ya dentro del modelo: -6.5 pp); rival en back-to-back a favor (1; +1.7 milesimas; cansado gana 44% vs 51% (ya en el modelo)); EV -3.9%. No: cuota 1.18 menor a 1.80. Dudas: una sola casa (no Pinnacle). Total: Under 225.5, modelo 53.5% (Pinnacle de referencia 49.6%), cuota 1.93 EV -4.5% -> minima, 0 u. A favor 1 / en contra 0. Si: modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp); modelo vs mercado a favor (+3.9 pp; modelo 0 % + Pinnacle 100 %); EV -4.5%. No: -. Dudas: una sola casa (no Pinnacle)."
    },
    "angulos": [
     {
@@ -11862,14 +9951,14 @@
    "total": {
     "lado": "over",
     "linea": "226.5",
-    "p": 0.4957,
-    "cuota": -108.0,
+    "p": 0.5097,
+    "cuota": -115.0,
     "fuente": "decidir_v2 (una_casa, peso modelo 0.00)",
-    "ev": -0.0453,
+    "ev": -0.0469,
     "confianza": "minima",
     "unidades": 0,
     "conteo": {
-     "a_favor": 1,
+     "a_favor": 0,
      "en_contra": 0
     }
    },
@@ -11884,12 +9973,12 @@
       "money_home": 63.0
      },
      "spread": {
-      "tickets_home": 57.0,
-      "money_home": 57.0
+      "tickets_home": 58.0,
+      "money_home": 58.0
      },
      "total": {
       "tickets_over": 68.0,
-      "money_over": 63.0
+      "money_over": 64.0
      },
      "casas": 6,
      "ml_away": 110,
@@ -11897,14 +9986,14 @@
      "spread_home": -2.5,
      "total_linea": 226.5,
      "over_odds": -105,
-     "under_odds": -112,
+     "under_odds": -106,
      "spread_publico": -2.5,
      "total_publico": 226.5,
      "fuente": "action_network"
     },
     "atencion": {
-     "home": 69,
-     "away": 71,
+     "home": 70,
+     "away": 73,
      "fuente": "google_news_48h"
     }
    },
@@ -11921,11 +10010,11 @@
     },
     "total": {
      "apostable": false,
-     "motivo": "mercado total de NBA descalibrado en vivo: prometio 59% y acerto 46% en 497 casos",
+     "motivo": "mercado total de NBA descalibrado en vivo: prometio 59% y acerto 46% en 498 casos",
      "confianza": "minima",
-     "ev": -0.0453,
-     "cuota": 1.926,
-     "cuota_min": 2.02
+     "ev": -0.0469,
+     "cuota": 1.87,
+     "cuota_min": 1.96
     }
    },
    "decision_v2": {
@@ -12065,39 +10154,38 @@
      "mercado": "Total 226.5",
      "lado": "over",
      "pick": "Over 226.5",
-     "p_final": 0.4957,
+     "p_final": 0.5097,
      "p_modelo": 0.5113,
-     "p_sharp": 0.4957,
+     "p_sharp": 0.5097,
      "peso_modelo": 0.0,
      "p_desde": "mezcla",
-     "p_mezcla": 0.4957,
-     "ev_mezcla": -0.0453,
-     "cuota": -108.0,
-     "decimal": 1.926,
+     "p_mezcla": 0.5097,
+     "ev_mezcla": -0.0469,
+     "cuota": -115.0,
+     "decimal": 1.87,
      "casa": "DraftKings",
      "fuente": "una_casa",
-     "ev": -0.0453,
-     "cuota_min": 2.02,
+     "ev": -0.0469,
+     "cuota_min": 1.96,
      "confianza": "minima",
      "unidades": 0,
-     "brecha_modelo_mercado": 0.0156,
+     "brecha_modelo_mercado": 0.0016,
      "mov_linea": null,
      "conteo": {
-      "a_favor": 1,
+      "a_favor": 0,
       "en_contra": 0
      },
      "por_que_si": [
-      "modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp)",
-      "modelo vs mercado a favor (+1.6 pp; modelo 0 % + Pinnacle 100 %)",
-      "EV -4.5%"
+      "modelo 51.0% (cuota justa 1.96) contra 1.87 en DraftKings; Pinnacle 51.0% (+0.0 pp)",
+      "EV -4.7%"
      ],
      "por_que_no": [],
      "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
      "senales": [
       {
        "capa": "modelo vs mercado",
-       "dir": 1,
-       "valor": "+1.6 pp",
+       "dir": 0,
+       "valor": "+0.2 pp",
        "peso": "modelo 0 % + Pinnacle 100 %"
       }
      ],
@@ -12112,27 +10200,27 @@
        "lado": "over",
        "mercado": "Total 226.5",
        "p_modelo": 0.5113,
-       "p_sharp": 0.4957,
-       "p_final": 0.4957,
+       "p_sharp": 0.5097,
+       "p_final": 0.5097,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.4957,
-       "ev_mezcla": -0.0453,
-       "cuota": -108.0,
-       "decimal": 1.926,
+       "p_mezcla": 0.5097,
+       "ev_mezcla": -0.0469,
+       "cuota": -115.0,
+       "decimal": 1.87,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.0453,
-       "brecha_modelo_mercado": 0.0156,
+       "ev": -0.0469,
+       "brecha_modelo_mercado": 0.0016,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
-         "dir": 1,
-         "valor": "+1.6 pp",
+         "dir": 0,
+         "valor": "+0.2 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
-       "p_sin_angulos": 0.4957,
+       "p_sin_angulos": 0.5097,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -12142,27 +10230,27 @@
        "lado": "under",
        "mercado": "Total 226.5",
        "p_modelo": 0.4887,
-       "p_sharp": 0.5043,
-       "p_final": 0.5043,
+       "p_sharp": 0.4903,
+       "p_final": 0.4903,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.5043,
-       "ev_mezcla": -0.0454,
-       "cuota": -112.0,
-       "decimal": 1.893,
+       "p_mezcla": 0.4903,
+       "ev_mezcla": -0.0473,
+       "cuota": -106.0,
+       "decimal": 1.943,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.0454,
-       "brecha_modelo_mercado": -0.0156,
+       "ev": -0.0473,
+       "brecha_modelo_mercado": -0.0016,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
-         "dir": -1,
-         "valor": "-1.6 pp",
+         "dir": 0,
+         "valor": "-0.2 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
-       "p_sin_angulos": 0.5043,
+       "p_sin_angulos": 0.4903,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -12172,7 +10260,7 @@
      "compra_linea": null,
      "linea_referencia": null
     },
-    "razonamiento": "Modelo: Oklahoma City Thunder 117.2 - Miami Heat 110.0 (total 227.2 vs linea 226.5); gana Oklahoma City Thunder 68%. Capas medidas (descanso +0 dias, b2b +0, net rating L10 +11.3): +3.8 pp al local. Ganador: Miami Heat, modelo 31.7% (Pinnacle de referencia 45.7%), cuota 2.10 EV -4.0% -> minima, 0 u. A favor 0 / en contra 2. Si: modelo 45.7% (cuota justa 2.19) contra 2.10 en DraftKings; Pinnacle 45.7% (+0.0 pp); EV -4.0%. No: perro puro: el modelo le da 32 % (minimo 40 %); modelo vs mercado en contra (-14.0 pp); capas medidas (L5 y diferencial) en contra (3.8). Dudas: una sola casa (no Pinnacle). Total: Over 226.5, modelo 51.1% (Pinnacle de referencia 49.6%), cuota 1.93 EV -4.5% -> minima, 0 u. A favor 1 / en contra 0. Si: modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp); modelo vs mercado a favor (+1.6 pp; modelo 0 % + Pinnacle 100 %); EV -4.5%. No: -. Dudas: una sola casa (no Pinnacle)."
+    "razonamiento": "Modelo: Oklahoma City Thunder 117.2 - Miami Heat 110.0 (total 227.2 vs linea 226.5); gana Oklahoma City Thunder 68%. Capas medidas (descanso +0 dias, b2b +0, net rating L10 +11.3): +3.8 pp al local. Ganador: Miami Heat, modelo 31.7% (Pinnacle de referencia 45.7%), cuota 2.10 EV -4.0% -> minima, 0 u. A favor 0 / en contra 2. Si: modelo 45.7% (cuota justa 2.19) contra 2.10 en DraftKings; Pinnacle 45.7% (+0.0 pp); EV -4.0%. No: perro puro: el modelo le da 32 % (minimo 40 %); modelo vs mercado en contra (-14.0 pp); capas medidas (L5 y diferencial) en contra (3.8). Dudas: una sola casa (no Pinnacle). Total: Over 226.5, modelo 51.1% (Pinnacle de referencia 51.0%), cuota 1.87 EV -4.7% -> minima, 0 u. A favor 0 / en contra 0. Si: modelo 51.0% (cuota justa 1.96) contra 1.87 en DraftKings; Pinnacle 51.0% (+0.0 pp); EV -4.7%. No: -. Dudas: una sola casa (no Pinnacle)."
    },
    "angulos": [
     {
@@ -12708,15 +10796,15 @@
      },
      "spread": {
       "tickets_home": 47.0,
-      "money_home": 48.0
+      "money_home": 46.0
      },
      "total": {
       "tickets_over": 74.0,
-      "money_over": 72.0
+      "money_over": 73.0
      },
      "casas": 6,
      "ml_home": 114,
-     "ml_away": -135,
+     "ml_away": -134,
      "spread_home": 1.5,
      "total_linea": 6.5,
      "under_odds": -125,
@@ -12726,8 +10814,8 @@
      "fuente": "action_network"
     },
     "atencion": {
-     "home": 70,
-     "away": 39,
+     "home": 73,
+     "away": 40,
      "fuente": "google_news_48h"
     }
    },
@@ -13719,20 +11807,20 @@
    "ganador": {
     "lado": "home",
     "nombre": "Cincinnati Bengals",
-    "p": 0.8272,
-    "cuota": -620.0,
+    "p": 0.8236,
+    "cuota": -598.0,
     "fuente": "decidir_v2 (una_casa, peso modelo 0.00)",
     "cuota_min": null,
-    "ev": -0.0396,
+    "ev": -0.0389,
     "confianza": null,
     "unidades": 0,
     "conteo": null,
     "valor": {
      "lado": "away",
      "nombre": "Baltimore Ravens",
-     "p": 0.1728,
-     "cuota": 456.0,
-     "ev": -0.0392,
+     "p": 0.1764,
+     "cuota": 445.0,
+     "ev": -0.0386,
      "confianza": "minima",
      "unidades": 0,
      "conteo": {
@@ -13762,20 +11850,20 @@
    "publico": {
     "splits": {
      "ml": {
-      "tickets_home": 96.0,
+      "tickets_home": 95.0,
       "money_home": 92.0
      },
      "spread": {
-      "tickets_home": 65.0,
-      "money_home": 71.0
+      "tickets_home": 64.0,
+      "money_home": 66.0
      },
      "total": {
       "tickets_over": 44.0,
-      "money_over": 51.0
+      "money_over": 53.0
      },
      "casas": 6,
-     "ml_home": -625,
-     "ml_away": 475,
+     "ml_home": -600,
+     "ml_away": 450,
      "spread_home": -11,
      "total_linea": 51.5,
      "under_odds": -109,
@@ -13785,8 +11873,8 @@
      "fuente": "action_network"
     },
     "atencion": {
-     "home": 91,
-     "away": 83,
+     "home": 87,
+     "away": 77,
      "fuente": "google_news_48h"
     }
    },
@@ -13795,11 +11883,11 @@
    "apostable": {
     "ganador": {
      "apostable": false,
-     "motivo": "cuota 5.56 por encima del maximo 4.50",
+     "motivo": "cuota 5.45 por encima del maximo 4.50",
      "confianza": "minima",
-     "ev": -0.0392,
-     "cuota": 5.56,
-     "cuota_min": 5.79
+     "ev": -0.0386,
+     "cuota": 5.45,
+     "cuota_min": 5.67
     },
     "total": {
      "apostable": false,
@@ -13815,35 +11903,35 @@
      "mercado": "Ganador",
      "lado": "away",
      "pick": "Baltimore Ravens",
-     "p_final": 0.1728,
+     "p_final": 0.1764,
      "p_modelo": 0.3235,
-     "p_sharp": 0.1728,
+     "p_sharp": 0.1764,
      "peso_modelo": 0.0,
      "p_desde": "mezcla",
-     "p_mezcla": 0.1728,
-     "ev_mezcla": -0.0392,
-     "cuota": 456.0,
-     "decimal": 5.56,
+     "p_mezcla": 0.1764,
+     "ev_mezcla": -0.0386,
+     "cuota": 445.0,
+     "decimal": 5.45,
      "casa": "DraftKings",
      "fuente": "una_casa",
-     "ev": -0.0392,
-     "cuota_min": 5.79,
+     "ev": -0.0386,
+     "cuota_min": 5.67,
      "confianza": "minima",
      "unidades": 0,
-     "brecha_modelo_mercado": 0.1507,
+     "brecha_modelo_mercado": 0.1471,
      "mov_linea": null,
      "conteo": {
       "a_favor": 1,
       "en_contra": 0
      },
      "por_que_si": [
-      "modelo 17.3% (cuota justa 5.79) contra 5.56 en DraftKings; Pinnacle 17.3% (+0.0 pp)",
-      "modelo vs mercado a favor (+15.1 pp; modelo 0 % + Pinnacle 100 %)",
+      "modelo 17.6% (cuota justa 5.67) contra 5.45 en DraftKings; Pinnacle 17.6% (+0.0 pp)",
+      "modelo vs mercado a favor (+14.7 pp; modelo 0 % + Pinnacle 100 %)",
       "EV -3.9%"
      ],
      "por_que_no": [
-      "modelo 15 pp arriba del mercado: buscar la causa (lesion, alineacion, portero) antes de apostar",
-      "cuota 5.56 mayor a 4.50",
+      "modelo 15 pp arriba del mercado: revisar",
+      "cuota 5.45 mayor a 4.50",
       "perro puro: el modelo le da 32 % (minimo 40 %)"
      ],
      "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
@@ -13851,7 +11939,7 @@
       {
        "capa": "modelo vs mercado",
        "dir": 1,
-       "valor": "+15.1 pp",
+       "valor": "+14.7 pp",
        "peso": "modelo 0 % + Pinnacle 100 %"
       }
      ],
@@ -13866,27 +11954,27 @@
        "lado": "home",
        "mercado": "Ganador",
        "p_modelo": 0.6765,
-       "p_sharp": 0.8272,
-       "p_final": 0.8272,
+       "p_sharp": 0.8236,
+       "p_final": 0.8236,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.8272,
-       "ev_mezcla": -0.0396,
-       "cuota": -620.0,
-       "decimal": 1.161,
+       "p_mezcla": 0.8236,
+       "ev_mezcla": -0.0389,
+       "cuota": -598.0,
+       "decimal": 1.167,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.0396,
-       "brecha_modelo_mercado": -0.1507,
+       "ev": -0.0389,
+       "brecha_modelo_mercado": -0.1471,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": -1,
-         "valor": "-15.1 pp",
+         "valor": "-14.7 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
-       "p_sin_angulos": 0.8272,
+       "p_sin_angulos": 0.8236,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -13896,27 +11984,27 @@
        "lado": "away",
        "mercado": "Ganador",
        "p_modelo": 0.3235,
-       "p_sharp": 0.1728,
-       "p_final": 0.1728,
+       "p_sharp": 0.1764,
+       "p_final": 0.1764,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.1728,
-       "ev_mezcla": -0.0392,
-       "cuota": 456.0,
-       "decimal": 5.56,
+       "p_mezcla": 0.1764,
+       "ev_mezcla": -0.0386,
+       "cuota": 445.0,
+       "decimal": 5.45,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.0392,
-       "brecha_modelo_mercado": 0.1507,
+       "ev": -0.0386,
+       "brecha_modelo_mercado": 0.1471,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": 1,
-         "valor": "+15.1 pp",
+         "valor": "+14.7 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
-       "p_sin_angulos": 0.1728,
+       "p_sin_angulos": 0.1764,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -14111,7 +12199,7 @@
      "compra_linea": null,
      "linea_referencia": null
     },
-    "razonamiento": "Modelo: Cincinnati Bengals 28.6 - Baltimore Ravens 22.1 (total 50.7 vs linea 51.5); gana Cincinnati Bengals 68%. Ganador: Baltimore Ravens, modelo 32.4% (Pinnacle de referencia 17.3%), cuota 5.56 EV -3.9% -> minima, 0 u. A favor 1 / en contra 0. Si: modelo 17.3% (cuota justa 5.79) contra 5.56 en DraftKings; Pinnacle 17.3% (+0.0 pp); modelo vs mercado a favor (+15.1 pp; modelo 0 % + Pinnacle 100 %); EV -3.9%. No: modelo 15 pp arriba del mercado: buscar la causa (lesion, alineacion, portero) antes de apostar; cuota 5.56 mayor a 4.50; perro puro: el modelo le da 32 % (minimo 40 %). Dudas: una sola casa (no Pinnacle). Total: Under 51.5, modelo 55.8% (Pinnacle de referencia 49.9%), cuota 1.92 EV -0.7% -> solo_mercado, 0 u. A favor 2 / en contra 1. Si: modelo 51.8% (cuota justa 1.93) contra 1.92 en DraftKings; Pinnacle 49.9% (+1.9 pp); modelo vs mercado a favor (+5.9 pp; modelo 0 % + Pinnacle 100 %); angulo NOCHE (kickoff >= 20:00 ET) a favor (+3.8 pp; capa bayesiana, beta +0.150 (sd 0.083)); EV -0.7%. No: mercado Total de NFL: el modelo todavia no le gana a la tasa historica (walk-forward), lectura, no pick; angulo BASE (termino base (todos los totales NFL)) en contra (-1.8 pp). Dudas: mercado Total: el modelo todavia no le gana a la tasa historica en esta liga; una sola casa (no Pinnacle)."
+    "razonamiento": "Modelo: Cincinnati Bengals 28.6 - Baltimore Ravens 22.1 (total 50.7 vs linea 51.5); gana Cincinnati Bengals 68%. Ganador: Baltimore Ravens, modelo 32.4% (Pinnacle de referencia 17.6%), cuota 5.45 EV -3.9% -> minima, 0 u. A favor 1 / en contra 0. Si: modelo 17.6% (cuota justa 5.67) contra 5.45 en DraftKings; Pinnacle 17.6% (+0.0 pp); modelo vs mercado a favor (+14.7 pp; modelo 0 % + Pinnacle 100 %); EV -3.9%. No: modelo 15 pp arriba del mercado: revisar; cuota 5.45 mayor a 4.50; perro puro: el modelo le da 32 % (minimo 40 %). Dudas: una sola casa (no Pinnacle). Total: Under 51.5, modelo 55.8% (Pinnacle de referencia 49.9%), cuota 1.92 EV -0.7% -> solo_mercado, 0 u. A favor 2 / en contra 1. Si: modelo 51.8% (cuota justa 1.93) contra 1.92 en DraftKings; Pinnacle 49.9% (+1.9 pp); modelo vs mercado a favor (+5.9 pp; modelo 0 % + Pinnacle 100 %); angulo NOCHE (kickoff >= 20:00 ET) a favor (+3.8 pp; capa bayesiana, beta +0.150 (sd 0.083)); EV -0.7%. No: mercado Total de NFL: el modelo todavia no le gana a la tasa historica (walk-forward), lectura, no pick; angulo BASE (termino base (todos los totales NFL)) en contra (-1.8 pp). Dudas: mercado Total: el modelo todavia no le gana a la tasa historica en esta liga; una sola casa (no Pinnacle)."
    },
    "angulos": [
     {
@@ -14680,7 +12768,7 @@
     "splits": null,
     "atencion": {
      "home": 4,
-     "away": 3,
+     "away": 4,
      "fuente": "google_news_48h"
     }
    },
@@ -15000,8 +13088,8 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 6,
-     "away": null,
+     "home": 5,
+     "away": 5,
      "fuente": "google_news_48h"
     }
    },
@@ -15044,7 +13132,7 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 4,
+     "home": 3,
      "away": 4,
      "fuente": "google_news_48h"
     }
@@ -15430,21 +13518,31 @@
    "ganador": {
     "lado": "home",
     "nombre": "Phoenix Suns",
-    "p": 0.5273,
-    "cuota": -122.0,
+    "p": 0.5427,
+    "cuota": -130.0,
     "fuente": "decidir_v2 (una_casa, peso modelo 0.00)",
-    "cuota_min": 1.9,
-    "ev": -0.0403,
-    "confianza": "minima",
+    "cuota_min": null,
+    "ev": -0.04,
+    "confianza": null,
     "unidades": 0,
-    "conteo": {
-     "a_favor": 0,
-     "en_contra": 1
+    "conteo": null,
+    "valor": {
+     "lado": "away",
+     "nombre": "New York Knicks",
+     "p": 0.4573,
+     "cuota": 110.0,
+     "ev": -0.0397,
+     "confianza": "minima",
+     "unidades": 0,
+     "conteo": {
+      "a_favor": 1,
+      "en_contra": 0
+     }
     }
    },
    "total": {
-    "lado": "over",
-    "linea": "212.5",
+    "lado": "under",
+    "linea": "211.5",
     "p": 0.4957,
     "cuota": -108.0,
     "fuente": "decidir_v2 (una_casa, peso modelo 0.00)",
@@ -15452,8 +13550,8 @@
     "confianza": "minima",
     "unidades": 0,
     "conteo": {
-     "a_favor": 1,
-     "en_contra": 0
+     "a_favor": 0,
+     "en_contra": 1
     }
    },
    "sin_modelo": false,
@@ -15463,11 +13561,11 @@
    "publico": {
     "splits": {
      "ml": {
-      "tickets_home": 31.0,
-      "money_home": 47.0
+      "tickets_home": 33.0,
+      "money_home": 50.0
      },
      "spread": {
-      "tickets_home": 44.0,
+      "tickets_home": 45.0,
       "money_home": 62.0
      },
      "total": {
@@ -15475,19 +13573,19 @@
       "money_over": 85.0
      },
      "casas": 6,
-     "ml_home": -127,
-     "ml_away": 104,
+     "ml_home": -129,
+     "ml_away": 109,
      "spread_home": -1.5,
-     "total_linea": 212.5,
-     "over_odds": -108,
-     "under_odds": -112,
+     "total_linea": 211.5,
+     "over_odds": -116,
+     "under_odds": -111,
      "spread_publico": -1.5,
-     "total_publico": 212.5,
+     "total_publico": 211.5,
      "fuente": "action_network"
     },
     "atencion": {
-     "home": 94,
-     "away": 89,
+     "home": 95,
+     "away": 93,
      "fuente": "google_news_48h"
     }
    },
@@ -15498,13 +13596,13 @@
      "apostable": false,
      "motivo": "EV -4.0% por debajo del minimo +1.0%",
      "confianza": "minima",
-     "ev": -0.0403,
-     "cuota": 1.82,
-     "cuota_min": 1.9
+     "ev": -0.0397,
+     "cuota": 2.1,
+     "cuota_min": 2.19
     },
     "total": {
      "apostable": false,
-     "motivo": "mercado total de NBA descalibrado en vivo: prometio 59% y acerto 46% en 497 casos",
+     "motivo": "mercado total de NBA descalibrado en vivo: prometio 59% y acerto 46% en 498 casos",
      "confianza": "minima",
      "ev": -0.0453,
      "cuota": 1.926,
@@ -15514,42 +13612,41 @@
    "decision_v2": {
     "ganador": {
      "mercado": "Ganador",
-     "lado": "home",
-     "pick": "Phoenix Suns",
-     "p_final": 0.5273,
-     "p_modelo": 0.451,
-     "p_sharp": 0.5273,
+     "lado": "away",
+     "pick": "New York Knicks",
+     "p_final": 0.4573,
+     "p_modelo": 0.549,
+     "p_sharp": 0.4573,
      "peso_modelo": 0.0,
      "p_desde": "mezcla",
-     "p_mezcla": 0.5273,
-     "ev_mezcla": -0.0403,
-     "cuota": -122.0,
-     "decimal": 1.82,
+     "p_mezcla": 0.4573,
+     "ev_mezcla": -0.0397,
+     "cuota": 110.0,
+     "decimal": 2.1,
      "casa": "DraftKings",
      "fuente": "una_casa",
-     "ev": -0.0403,
-     "cuota_min": 1.9,
+     "ev": -0.0397,
+     "cuota_min": 2.19,
      "confianza": "minima",
      "unidades": 0,
-     "brecha_modelo_mercado": -0.0763,
+     "brecha_modelo_mercado": 0.0917,
      "mov_linea": null,
      "conteo": {
-      "a_favor": 0,
-      "en_contra": 1
+      "a_favor": 1,
+      "en_contra": 0
      },
      "por_que_si": [
-      "modelo 52.7% (cuota justa 1.90) contra 1.82 en DraftKings; Pinnacle 52.7% (+0.0 pp)",
+      "modelo 45.7% (cuota justa 2.19) contra 2.10 en DraftKings; Pinnacle 45.7% (+0.0 pp)",
+      "modelo vs mercado a favor (+9.2 pp; modelo 0 % + Pinnacle 100 %)",
       "EV -4.0%"
      ],
-     "por_que_no": [
-      "modelo vs mercado en contra (-7.6 pp)"
-     ],
+     "por_que_no": [],
      "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
      "senales": [
       {
        "capa": "modelo vs mercado",
-       "dir": -1,
-       "valor": "-7.6 pp",
+       "dir": 1,
+       "valor": "+9.2 pp",
        "peso": "modelo 0 % + Pinnacle 100 %"
       }
      ],
@@ -15564,27 +13661,27 @@
        "lado": "home",
        "mercado": "Ganador",
        "p_modelo": 0.451,
-       "p_sharp": 0.5273,
-       "p_final": 0.5273,
+       "p_sharp": 0.5427,
+       "p_final": 0.5427,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.5273,
-       "ev_mezcla": -0.0403,
-       "cuota": -122.0,
-       "decimal": 1.82,
+       "p_mezcla": 0.5427,
+       "ev_mezcla": -0.04,
+       "cuota": -130.0,
+       "decimal": 1.769,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.0403,
-       "brecha_modelo_mercado": -0.0763,
+       "ev": -0.04,
+       "brecha_modelo_mercado": -0.0917,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": -1,
-         "valor": "-7.6 pp",
+         "valor": "-9.2 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
-       "p_sin_angulos": 0.5273,
+       "p_sin_angulos": 0.5427,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -15594,27 +13691,27 @@
        "lado": "away",
        "mercado": "Ganador",
        "p_modelo": 0.549,
-       "p_sharp": 0.4727,
-       "p_final": 0.4727,
+       "p_sharp": 0.4573,
+       "p_final": 0.4573,
        "peso_modelo": 0.0,
-       "p_mezcla": 0.4727,
-       "ev_mezcla": -0.0404,
-       "cuota": 103.0,
-       "decimal": 2.03,
+       "p_mezcla": 0.4573,
+       "ev_mezcla": -0.0397,
+       "cuota": 110.0,
+       "decimal": 2.1,
        "casa": "DraftKings",
        "fuente": "una_casa",
-       "ev": -0.0404,
-       "brecha_modelo_mercado": 0.0763,
+       "ev": -0.0397,
+       "brecha_modelo_mercado": 0.0917,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": 1,
-         "valor": "+7.6 pp",
+         "valor": "+9.2 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
-       "p_sin_angulos": 0.4727,
+       "p_sin_angulos": 0.4573,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -15625,11 +13722,11 @@
      "linea_referencia": null
     },
     "total": {
-     "mercado": "Total 212.5",
-     "lado": "over",
-     "pick": "Over 212.5",
+     "mercado": "Total 211.5",
+     "lado": "under",
+     "pick": "Under 211.5",
      "p_final": 0.4957,
-     "p_modelo": 0.524,
+     "p_modelo": 0.4573,
      "p_sharp": 0.4957,
      "peso_modelo": 0.0,
      "p_desde": "mezcla",
@@ -15643,24 +13740,25 @@
      "cuota_min": 2.02,
      "confianza": "minima",
      "unidades": 0,
-     "brecha_modelo_mercado": 0.0283,
+     "brecha_modelo_mercado": -0.0384,
      "mov_linea": null,
      "conteo": {
-      "a_favor": 1,
-      "en_contra": 0
+      "a_favor": 0,
+      "en_contra": 1
      },
      "por_que_si": [
       "modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp)",
-      "modelo vs mercado a favor (+2.8 pp; modelo 0 % + Pinnacle 100 %)",
       "EV -4.5%"
      ],
-     "por_que_no": [],
+     "por_que_no": [
+      "modelo vs mercado en contra (-3.8 pp)"
+     ],
      "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
      "senales": [
       {
        "capa": "modelo vs mercado",
-       "dir": 1,
-       "valor": "+2.8 pp",
+       "dir": -1,
+       "valor": "-3.8 pp",
        "peso": "modelo 0 % + Pinnacle 100 %"
       }
      ],
@@ -15673,38 +13771,8 @@
      "lados": [
       {
        "lado": "over",
-       "mercado": "Total 212.5",
-       "p_modelo": 0.524,
-       "p_sharp": 0.4957,
-       "p_final": 0.4957,
-       "peso_modelo": 0.0,
-       "p_mezcla": 0.4957,
-       "ev_mezcla": -0.0453,
-       "cuota": -108.0,
-       "decimal": 1.926,
-       "casa": "DraftKings",
-       "fuente": "una_casa",
-       "ev": -0.0453,
-       "brecha_modelo_mercado": 0.0283,
-       "mov_linea": null,
-       "senales": [
-        {
-         "capa": "modelo vs mercado",
-         "dir": 1,
-         "valor": "+2.8 pp",
-         "peso": "modelo 0 % + Pinnacle 100 %"
-        }
-       ],
-       "p_sin_angulos": 0.4957,
-       "angulos_capa": [],
-       "angulos_pp": 0.0,
-       "p_capa_sombra": null,
-       "ev_capa_sombra": null
-      },
-      {
-       "lado": "under",
-       "mercado": "Total 212.5",
-       "p_modelo": 0.476,
+       "mercado": "Total 211.5",
+       "p_modelo": 0.5427,
        "p_sharp": 0.5043,
        "p_final": 0.5043,
        "peso_modelo": 0.0,
@@ -15715,17 +13783,47 @@
        "casa": "DraftKings",
        "fuente": "una_casa",
        "ev": -0.0454,
-       "brecha_modelo_mercado": -0.0283,
+       "brecha_modelo_mercado": 0.0384,
+       "mov_linea": null,
+       "senales": [
+        {
+         "capa": "modelo vs mercado",
+         "dir": 1,
+         "valor": "+3.8 pp",
+         "peso": "modelo 0 % + Pinnacle 100 %"
+        }
+       ],
+       "p_sin_angulos": 0.5043,
+       "angulos_capa": [],
+       "angulos_pp": 0.0,
+       "p_capa_sombra": null,
+       "ev_capa_sombra": null
+      },
+      {
+       "lado": "under",
+       "mercado": "Total 211.5",
+       "p_modelo": 0.4573,
+       "p_sharp": 0.4957,
+       "p_final": 0.4957,
+       "peso_modelo": 0.0,
+       "p_mezcla": 0.4957,
+       "ev_mezcla": -0.0453,
+       "cuota": -108.0,
+       "decimal": 1.926,
+       "casa": "DraftKings",
+       "fuente": "una_casa",
+       "ev": -0.0453,
+       "brecha_modelo_mercado": -0.0384,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": -1,
-         "valor": "-2.8 pp",
+         "valor": "-3.8 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
-       "p_sin_angulos": 0.5043,
+       "p_sin_angulos": 0.4957,
        "angulos_capa": [],
        "angulos_pp": 0.0,
        "p_capa_sombra": null,
@@ -15735,7 +13833,7 @@
      "compra_linea": null,
      "linea_referencia": null
     },
-    "razonamiento": "Modelo: Phoenix Suns 107.7 - New York Knicks 106.2 (total 213.8 vs linea 212.5); gana New York Knicks 55%. Capas medidas (descanso +0 dias, b2b +0, net rating L10 -0.4): -0.2 pp al local. Ausencias (K14): +5.4 pp al local. Ganador: Phoenix Suns, modelo 45.1% (Pinnacle de referencia 52.7%), cuota 1.82 EV -4.0% -> minima, 0 u. A favor 0 / en contra 1. Si: modelo 52.7% (cuota justa 1.90) contra 1.82 en DraftKings; Pinnacle 52.7% (+0.0 pp); EV -4.0%. No: modelo vs mercado en contra (-7.6 pp). Dudas: una sola casa (no Pinnacle). Total: Over 212.5, modelo 52.4% (Pinnacle de referencia 49.6%), cuota 1.93 EV -4.5% -> minima, 0 u. A favor 1 / en contra 0. Si: modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp); modelo vs mercado a favor (+2.8 pp; modelo 0 % + Pinnacle 100 %); EV -4.5%. No: -. Dudas: una sola casa (no Pinnacle)."
+    "razonamiento": "Modelo: Phoenix Suns 107.7 - New York Knicks 106.2 (total 213.8 vs linea 211.5); gana New York Knicks 55%. Capas medidas (descanso +0 dias, b2b +0, net rating L10 -0.4): -0.2 pp al local. Ausencias (K14): +5.4 pp al local. Ganador: New York Knicks, modelo 54.9% (Pinnacle de referencia 45.7%), cuota 2.10 EV -4.0% -> minima, 0 u. A favor 1 / en contra 0. Si: modelo 45.7% (cuota justa 2.19) contra 2.10 en DraftKings; Pinnacle 45.7% (+0.0 pp); modelo vs mercado a favor (+9.2 pp; modelo 0 % + Pinnacle 100 %); EV -4.0%. No: -. Dudas: una sola casa (no Pinnacle). Total: Under 211.5, modelo 45.7% (Pinnacle de referencia 49.6%), cuota 1.93 EV -4.5% -> minima, 0 u. A favor 0 / en contra 1. Si: modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp); EV -4.5%. No: modelo vs mercado en contra (-3.8 pp). Dudas: una sola casa (no Pinnacle)."
    },
    "angulos": [
     {
@@ -16273,15 +14371,15 @@
     "splits": {
      "ml": {
       "tickets_home": 81.0,
-      "money_home": 79.0
+      "money_home": 77.0
      },
      "spread": {
       "tickets_home": 46.0,
-      "money_home": 54.0
+      "money_home": 52.0
      },
      "total": {
       "tickets_over": 79.0,
-      "money_over": 78.0
+      "money_over": 79.0
      },
      "casas": 6,
      "ml_home": -135,
@@ -16296,7 +14394,7 @@
     },
     "atencion": {
      "home": 70,
-     "away": 65,
+     "away": 74,
      "fuente": "google_news_48h"
     }
    },
@@ -16484,7 +14582,7 @@
      "lado": "over",
      "pick": "Over 6.5",
      "p_final": 0.4486,
-     "p_modelo": 0.4241,
+     "p_modelo": 0.4242,
      "p_sharp": 0.4486,
      "peso_modelo": 0.0,
      "p_desde": "mezcla",
@@ -16498,7 +14596,7 @@
      "cuota_min": 2.23,
      "confianza": "solo_mercado",
      "unidades": 0,
-     "brecha_modelo_mercado": -0.0245,
+     "brecha_modelo_mercado": -0.0244,
      "mov_linea": null,
      "conteo": {
       "a_favor": 0,
@@ -16510,14 +14608,14 @@
      ],
      "por_que_no": [
       "mercado Total de NHL: el modelo todavia no le gana a la tasa historica (walk-forward), lectura, no pick",
-      "modelo vs mercado en contra (-2.5 pp)"
+      "modelo vs mercado en contra (-2.4 pp)"
      ],
      "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
      "senales": [
       {
        "capa": "modelo vs mercado",
        "dir": -1,
-       "valor": "-2.5 pp",
+       "valor": "-2.4 pp",
        "peso": "modelo 0 % + Pinnacle 100 %"
       }
      ],
@@ -16539,7 +14637,7 @@
       {
        "lado": "over",
        "mercado": "Total 6.5",
-       "p_modelo": 0.4241,
+       "p_modelo": 0.4242,
        "p_sharp": 0.4486,
        "p_final": 0.4486,
        "peso_modelo": 0.0,
@@ -16550,13 +14648,13 @@
        "casa": "DraftKings",
        "fuente": "una_casa",
        "ev": -0.04,
-       "brecha_modelo_mercado": -0.0245,
+       "brecha_modelo_mercado": -0.0244,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": -1,
-         "valor": "-2.5 pp",
+         "valor": "-2.4 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
@@ -16569,7 +14667,7 @@
       {
        "lado": "under",
        "mercado": "Total 6.5",
-       "p_modelo": 0.5759,
+       "p_modelo": 0.5758,
        "p_sharp": 0.5514,
        "p_final": 0.5514,
        "peso_modelo": 0.0,
@@ -16580,7 +14678,7 @@
        "casa": "DraftKings",
        "fuente": "una_casa",
        "ev": -0.04,
-       "brecha_modelo_mercado": 0.0245,
+       "brecha_modelo_mercado": 0.0244,
        "mov_linea": null,
        "senales": [
         {
@@ -16600,7 +14698,7 @@
      "compra_linea": null,
      "linea_referencia": null
     },
-    "razonamiento": "Modelo: Dallas Stars 3.3 - New York Rangers 2.9 (total 6.2 vs linea 6.5); gana Dallas Stars 57%. Portero titular (Daily Faceoff / ESPN): Dallas Stars Casey DeSmith (Confirmed, sv 0.865 en 10 juegos, GSAx +0.04 por juego en 40 aperturas); New York Rangers Joonas Korpisalo (Likely, sv 0.891 en 10 juegos, GSAx -0.02 por juego en 40 aperturas). 1X2 60 min: empate a 60 min = tasa de la liga (23.4 %, 1500 juegos); modelo 16.2 %. Ganador: Dallas Stars, modelo 56.6% (Pinnacle de referencia 55.1%), cuota 1.74 EV -4.0% -> minima, 0 u. A favor 2 / en contra 0. Si: modelo 55.1% (cuota justa 1.81) contra 1.74 en DraftKings; Pinnacle 55.1% (+0.0 pp); modelo vs mercado a favor (+1.5 pp; modelo 0 % + Pinnacle 100 %); away viene de 3 victorias a favor (W3; -1 a -2 pp (medido)); EV -4.0%. No: cuota 1.74 menor a 1.80. Dudas: una sola casa (no Pinnacle); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales); portero de away sin confirmar (Joonas Korpisalo). Total: Over 6.5, modelo 42.4% (Pinnacle de referencia 44.9%), cuota 2.14 EV -4.0% -> solo_mercado, 0 u. A favor 0 / en contra 1. Si: modelo 44.9% (cuota justa 2.23) contra 2.14 en DraftKings; Pinnacle 44.9% (+0.0 pp); EV -4.0%. No: mercado Total de NHL: el modelo todavia no le gana a la tasa historica (walk-forward), lectura, no pick; modelo vs mercado en contra (-2.5 pp). Dudas: mercado Total: el modelo todavia no le gana a la tasa historica en esta liga; una sola casa (no Pinnacle); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales)."
+    "razonamiento": "Modelo: Dallas Stars 3.3 - New York Rangers 2.9 (total 6.2 vs linea 6.5); gana Dallas Stars 57%. Portero titular (Daily Faceoff / ESPN): Dallas Stars Casey DeSmith (Confirmed, sv 0.865 en 10 juegos, GSAx +0.04 por juego en 40 aperturas); New York Rangers Joonas Korpisalo (Likely, sv 0.891 en 10 juegos, GSAx -0.02 por juego en 40 aperturas). 1X2 60 min: empate a 60 min = tasa de la liga (23.4 %, 1500 juegos); modelo 16.2 %. Ganador: Dallas Stars, modelo 56.6% (Pinnacle de referencia 55.1%), cuota 1.74 EV -4.0% -> minima, 0 u. A favor 2 / en contra 0. Si: modelo 55.1% (cuota justa 1.81) contra 1.74 en DraftKings; Pinnacle 55.1% (+0.0 pp); modelo vs mercado a favor (+1.5 pp; modelo 0 % + Pinnacle 100 %); away viene de 3 victorias a favor (W3; -1 a -2 pp (medido)); EV -4.0%. No: cuota 1.74 menor a 1.80. Dudas: una sola casa (no Pinnacle); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales); portero de away sin confirmar (Joonas Korpisalo). Total: Over 6.5, modelo 42.4% (Pinnacle de referencia 44.9%), cuota 2.14 EV -4.0% -> solo_mercado, 0 u. A favor 0 / en contra 1. Si: modelo 44.9% (cuota justa 2.23) contra 2.14 en DraftKings; Pinnacle 44.9% (+0.0 pp); EV -4.0%. No: mercado Total de NHL: el modelo todavia no le gana a la tasa historica (walk-forward), lectura, no pick; modelo vs mercado en contra (-2.4 pp). Dudas: mercado Total: el modelo todavia no le gana a la tasa historica en esta liga; una sola casa (no Pinnacle); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales)."
    },
    "angulos": [
     {
@@ -17540,7 +15638,7 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 5,
+     "home": 6,
      "away": 4,
      "fuente": "google_news_48h"
     }
@@ -17889,7 +15987,7 @@
     "splits": null,
     "atencion": {
      "home": 3,
-     "away": 5,
+     "away": 6,
      "fuente": "google_news_48h"
     }
    },
@@ -18209,7 +16307,7 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 3,
+     "home": 5,
      "away": 4,
      "fuente": "google_news_48h"
     }
@@ -18969,7 +17067,7 @@
       "money_home": 81.0
      },
      "spread": {
-      "tickets_home": 41.0,
+      "tickets_home": 42.0,
       "money_home": 55.0
      },
      "total": {
@@ -18977,7 +17075,7 @@
       "money_over": 84.0
      },
      "casas": 6,
-     "ml_away": 310,
+     "ml_away": 320,
      "ml_home": -400,
      "spread_home": -10.5,
      "total_linea": 43.5,
@@ -18989,7 +17087,7 @@
     },
     "atencion": {
      "home": 81,
-     "away": 78,
+     "away": 84,
      "fuente": "google_news_48h"
     }
    },
@@ -19006,7 +17104,7 @@
     },
     "total": {
      "apostable": false,
-     "motivo": "mercado total de NCAAFB descalibrado en vivo: prometio 59% y acerto 49% en 602 casos",
+     "motivo": "mercado total de NCAAFB descalibrado en vivo: prometio 59% y acerto 49% en 603 casos",
      "confianza": "minima",
      "ev": -0.0444,
      "cuota": 1.847,
@@ -19446,7 +17544,7 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 14,
+     "home": 11,
      "away": 6,
      "fuente": "google_news_48h"
     }
@@ -20141,15 +18239,15 @@
     "splits": {
      "ml": {
       "tickets_home": 14.0,
-      "money_home": 17.0
+      "money_home": 9.0
      },
      "spread": {
       "tickets_home": null,
       "money_home": null
      },
      "total": {
-      "tickets_over": null,
-      "money_over": null
+      "tickets_over": 81.0,
+      "money_over": 84.0
      },
      "casas": 6,
      "ml_home": 105,
@@ -20158,11 +18256,12 @@
      "total_linea": 6,
      "under_odds": -102,
      "over_odds": -118,
+     "total_publico": 6.0,
      "fuente": "action_network"
     },
     "atencion": {
-     "home": 41,
-     "away": 65,
+     "home": 42,
+     "away": 66,
      "fuente": "google_news_48h"
     }
    },
@@ -21103,8 +19202,8 @@
    "publico": {
     "splits": {
      "ml": {
-      "tickets_home": 7.0,
-      "money_home": 5.0
+      "tickets_home": 8.0,
+      "money_home": 9.0
      },
      "spread": {
       "tickets_home": null,
@@ -21124,7 +19223,7 @@
      "fuente": "action_network"
     },
     "atencion": {
-     "home": 59,
+     "home": 61,
      "away": 70,
      "fuente": "google_news_48h"
     }
@@ -21996,8 +20095,8 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 86,
-     "away": 77,
+     "home": 77,
+     "away": 76,
      "fuente": "google_news_48h"
     }
    },
@@ -22756,7 +20855,7 @@
     "splits": {
      "ml": {
       "tickets_home": 96.0,
-      "money_home": 74.0
+      "money_home": 73.0
      },
      "spread": {
       "tickets_home": 46.0,
@@ -22778,8 +20877,8 @@
      "fuente": "action_network"
     },
     "atencion": {
-     "home": 83,
-     "away": 52,
+     "home": 86,
+     "away": 54,
      "fuente": "google_news_48h"
     }
    },
@@ -22796,7 +20895,7 @@
     },
     "total": {
      "apostable": false,
-     "motivo": "mercado total de NCAAFB descalibrado en vivo: prometio 59% y acerto 49% en 602 casos",
+     "motivo": "mercado total de NCAAFB descalibrado en vivo: prometio 59% y acerto 49% en 603 casos",
      "confianza": "minima",
      "ev": -0.0448,
      "cuota": 1.87,
@@ -23416,7 +21515,7 @@
      "linea_referencia": null
     },
     "total": null,
-    "razonamiento": "Modelo: Utah State Aggies 90.2 - Westminster (UT) Griffins 67.1 (total 157.4); gana Utah State Aggies 100%. ESPN 100% al local: +2.3 pp. Ganador: Utah State Aggies, modelo 100.0% (Pinnacle de referencia sin cuota), cuota minima 1.80 -> sin_cuota, 0 u. A favor 1 / en contra 0. Si: modelo a favor (1.0; sin cuota: el modelo es la unica probabilidad). No: -. Dudas: sin cuota de mercado; sin movimiento (sin cuotas de apertura y actuales para este partido); away con 1 juegos de temporada. Total: sin modelo ni cuota."
+    "razonamiento": "Modelo: Utah State Aggies 90.4 - Westminster (UT) Griffins 67.3 (total 157.6); gana Utah State Aggies 100%. ESPN 100% al local: +2.3 pp. Ganador: Utah State Aggies, modelo 100.0% (Pinnacle de referencia sin cuota), cuota minima 1.80 -> sin_cuota, 0 u. A favor 1 / en contra 0. Si: modelo a favor (1.0; sin cuota: el modelo es la unica probabilidad). No: -. Dudas: sin cuota de mercado; sin movimiento (sin cuotas de apertura y actuales para este partido); away con 1 juegos de temporada. Total: sin modelo ni cuota."
    },
    "angulos": [
     {
@@ -23564,7 +21663,7 @@
     "unidad": "puntos",
     "home": {
      "equipo": "Utah State Aggies",
-     "modelo": 90.21,
+     "modelo": 90.42,
      "angulos": [
       {
        "codigo": "gano",
@@ -23618,11 +21717,11 @@
       }
      ],
      "suma": 3.407,
-     "con_angulos": 93.62
+     "con_angulos": 93.83
     },
     "away": {
      "equipo": "Westminster (UT) Griffins",
-     "modelo": 67.12,
+     "modelo": 67.28,
      "angulos": [
       {
        "codigo": "perdio",
@@ -23666,10 +21765,10 @@
       }
      ],
      "suma": -0.313,
-     "con_angulos": 66.81
+     "con_angulos": 66.97
     },
-    "total_modelo": 157.33,
-    "total_con_angulos": 160.43
+    "total_modelo": 157.7,
+    "total_con_angulos": 160.8
    },
    "angulos_conteo": {
     "home": 5,
@@ -23819,7 +21918,7 @@
     "splits": {
      "ml": {
       "tickets_home": 8.0,
-      "money_home": 16.0
+      "money_home": 13.0
      },
      "spread": {
       "tickets_home": null,
@@ -23830,8 +21929,8 @@
       "money_over": null
      },
      "casas": 6,
-     "ml_home": 127,
-     "ml_away": -143,
+     "ml_home": 125,
+     "ml_away": -148,
      "spread_home": 1.5,
      "total_linea": 6.5,
      "over_odds": -125,
@@ -23839,8 +21938,8 @@
      "fuente": "action_network"
     },
     "atencion": {
-     "home": 32,
-     "away": 52,
+     "home": 33,
+     "away": 53,
      "fuente": "google_news_48h"
     }
    },
@@ -24901,10 +23000,31 @@
    "mov_total": null,
    "senales_mercado": "",
    "publico": {
-    "splits": null,
+    "splits": {
+     "ml": {
+      "tickets_home": 63.0,
+      "money_home": 70.0
+     },
+     "spread": {
+      "tickets_home": null,
+      "money_home": null
+     },
+     "total": {
+      "tickets_over": null,
+      "money_over": null
+     },
+     "casas": 6,
+     "ml_home": -110,
+     "ml_away": -110,
+     "spread_home": -1.5,
+     "total_linea": 6.5,
+     "under_odds": -122,
+     "over_odds": 105,
+     "fuente": "action_network"
+    },
     "atencion": {
-     "home": 38,
-     "away": 61,
+     "home": 41,
+     "away": 60,
      "fuente": "google_news_48h"
     }
    },
@@ -25971,8 +24091,8 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 65,
-     "away": 79,
+     "home": 64,
+     "away": 77,
      "fuente": "google_news_48h"
     }
    },
@@ -26217,31 +24337,6 @@
      "tmle_pp": null,
      "tmle_ic95": null,
      "texto": "K8a gira del visitante (2+ seguidos de visita) [San Antonio Spurs juega su partido 3 seguido de visita]: favorece a SA, moveria +3.6 pp (2,887 partidos con el angulo; z fuera de muestra -1.17)"
-    },
-    {
-     "codigo": "Q3",
-     "nombre": "mirando adelante",
-     "lado": "away",
-     "equipo": "SA",
-     "x": -1,
-     "con_peso": false,
-     "sujeto": "San Antonio Spurs",
-     "detalle": "San Antonio Spurs enfrenta hoy a un débil y después a un fuerte",
-     "familia": null,
-     "repite": null,
-     "efecto_pp": 5.36,
-     "mueve_pp": 1.62,
-     "favorece": "SA",
-     "otro": "WSH",
-     "n_medido": 586,
-     "z": 0.66,
-     "veredicto": "muestra insuficiente",
-     "tmle_pp": 2.19,
-     "tmle_ic95": [
-      -2.57,
-      6.95
-     ],
-     "texto": "Q3 mirando adelante [San Antonio Spurs enfrenta hoy a un débil y después a un fuerte]: favorece a SA, moveria +1.6 pp (586 partidos con el angulo; z fuera de muestra 0.66)"
     },
     {
      "codigo": "Q6b",
@@ -26685,26 +24780,25 @@
    },
    "angulos_conteo": {
     "home": 7,
-    "away": 3
+    "away": 2
    },
    "prob_ajustada": {
     "p_home_modelo": 0.1313,
     "p_away_modelo": 0.8687,
-    "p_home_ajustada": 0.137,
-    "ajuste_pp": 0.57,
+    "p_home_ajustada": 0.1448,
+    "ajuste_pp": 1.35,
     "usados": [
      "K1",
      "K8a",
      "L1",
      "L2",
      "L4",
-     "Q3",
      "S1",
      "S12",
      "S16"
     ],
     "tope": false,
-    "p_away_ajustada": 0.863,
+    "p_away_ajustada": 0.8552,
     "ganador_modelo": "San Antonio Spurs",
     "ganador_ajustado": "San Antonio Spurs",
     "cambia_ganador": false
@@ -26809,14 +24903,6 @@
        "veredicto": "no pasa"
       },
       {
-       "codigo": "Q3",
-       "nombre": "mirando adelante",
-       "pp": 1.62,
-       "familia": null,
-       "ya_en_modelo": false,
-       "veredicto": "muestra insuficiente"
-      },
-      {
        "codigo": "S1",
        "nombre": "tras ganar por mucho",
        "pp": 1.42,
@@ -26833,12 +24919,12 @@
        "veredicto": "no pasa"
       }
      ],
-     "n": 3,
-     "suma_pp": 7.14
+     "n": 2,
+     "suma_pp": 5.52
     },
     "ventaja": "home",
     "ventaja_equipo": "Washington Wizards",
-    "diferencia_pp": 2.3
+    "diferencia_pp": 3.92
    },
    "empezado": false,
    "pick_partido": {
@@ -26893,7 +24979,7 @@
      "unidades": 0,
      "conteo": {
       "a_favor": 1,
-      "en_contra": 3
+      "en_contra": 2
      }
     }
    },
@@ -26916,10 +25002,31 @@
    "mov_total": null,
    "senales_mercado": "",
    "publico": {
-    "splits": null,
+    "splits": {
+     "ml": {
+      "tickets_home": 5.0,
+      "money_home": 3.0
+     },
+     "spread": {
+      "tickets_home": null,
+      "money_home": null
+     },
+     "total": {
+      "tickets_over": null,
+      "money_over": null
+     },
+     "casas": 6,
+     "ml_home": 170,
+     "ml_away": -210,
+     "spread_home": 1.5,
+     "total_linea": 6.5,
+     "under_odds": -110,
+     "over_odds": -110,
+     "fuente": "action_network"
+    },
     "atencion": {
-     "home": 63,
-     "away": 45,
+     "home": 71,
+     "away": 41,
      "fuente": "google_news_48h"
     }
    },
@@ -26967,18 +25074,17 @@
      "mov_linea": null,
      "conteo": {
       "a_favor": 1,
-      "en_contra": 3
+      "en_contra": 2
      },
      "por_que_si": [
       "modelo 36.9% (cuota justa 2.71) contra 2.60 en DraftKings; Pinnacle 36.9% (+0.0 pp)",
-      "home viene de 3 derrotas a favor (L3; +2-3 pp de rebote (medido))",
+      "home viene de 4 derrotas a favor (L4; +2-3 pp de rebote (medido))",
       "EV -4.0%"
      ],
      "por_que_no": [
       "perro puro: el modelo le da 35 % (minimo 40 %)",
       "modelo vs mercado en contra (-2.3 pp)",
-      "propio back-to-back en contra (1)",
-      "capa de angulos en sombra en contra (-3.4 pp (EV con capa -12.9%))"
+      "propio back-to-back en contra (1)"
      ],
      "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
      "senales": [
@@ -26995,9 +25101,9 @@
        "peso": "idem"
       },
       {
-       "capa": "home viene de 3 derrotas",
+       "capa": "home viene de 4 derrotas",
        "dir": 1,
-       "valor": "L3",
+       "valor": "L4",
        "peso": "+2-3 pp de rebote (medido)"
       },
       {
@@ -27005,12 +25111,6 @@
        "dir": 0,
        "valor": 0.853,
        "peso": "contexto: sv% de 10 juegos no predice (medido ~0)"
-      },
-      {
-       "capa": "capa de angulos en sombra",
-       "dir": -1,
-       "valor": "-3.4 pp (EV con capa -12.9%)",
-       "peso": "sombra: medida contra el mercado, sin activar (claude/capa-bayesiana-nhl-2026-11-27.md)"
       }
      ],
      "dudas": [
@@ -27058,9 +25158,9 @@
          "peso": "idem"
         },
         {
-         "capa": "home viene de 3 derrotas",
+         "capa": "home viene de 4 derrotas",
          "dir": 1,
-         "valor": "L3",
+         "valor": "L4",
          "peso": "+2-3 pp de rebote (medido)"
         },
         {
@@ -27068,19 +25168,13 @@
          "dir": 0,
          "valor": 0.853,
          "peso": "contexto: sv% de 10 juegos no predice (medido ~0)"
-        },
-        {
-         "capa": "capa de angulos en sombra",
-         "dir": -1,
-         "valor": "-3.4 pp (EV con capa -12.9%)",
-         "peso": "sombra: medida contra el mercado, sin activar (claude/capa-bayesiana-nhl-2026-11-27.md)"
         }
        ],
        "p_sin_angulos": 0.3691,
        "angulos_capa": [],
        "angulos_pp": 0.0,
-       "p_capa_sombra": 0.3351,
-       "ev_capa_sombra": -0.1287
+       "p_capa_sombra": 0.3691,
+       "ev_capa_sombra": -0.0403
       },
       {
        "lado": "away",
@@ -27112,9 +25206,9 @@
          "peso": "+1.7 milesimas; cansado gana 44% vs 51% (ya en el modelo)"
         },
         {
-         "capa": "home viene de 3 derrotas",
+         "capa": "home viene de 4 derrotas",
          "dir": -1,
-         "valor": "L3",
+         "valor": "L4",
          "peso": "+2-3 pp de rebote (medido)"
         },
         {
@@ -27122,19 +25216,13 @@
          "dir": 0,
          "valor": 0.853,
          "peso": "contexto: sv% de 10 juegos no predice (medido ~0)"
-        },
-        {
-         "capa": "capa de angulos en sombra",
-         "dir": 1,
-         "valor": "+3.4 pp (EV con capa +1.1%)",
-         "peso": "sombra: medida contra el mercado, sin activar (claude/capa-bayesiana-nhl-2026-11-27.md)"
         }
        ],
        "p_sin_angulos": 0.6309,
        "angulos_capa": [],
        "angulos_pp": 0.0,
-       "p_capa_sombra": 0.6649,
-       "ev_capa_sombra": 0.0113
+       "p_capa_sombra": 0.6309,
+       "ev_capa_sombra": -0.0404
       }
      ],
      "compra_linea": null,
@@ -27145,7 +25233,7 @@
      "lado": "over",
      "pick": "Over 6.5",
      "p_final": 0.4957,
-     "p_modelo": 0.4394,
+     "p_modelo": 0.4405,
      "p_sharp": 0.4957,
      "peso_modelo": 0.0,
      "p_desde": "mezcla",
@@ -27159,7 +25247,7 @@
      "cuota_min": 2.02,
      "confianza": "solo_mercado",
      "unidades": 0,
-     "brecha_modelo_mercado": -0.0563,
+     "brecha_modelo_mercado": -0.0552,
      "mov_linea": null,
      "conteo": {
       "a_favor": 0,
@@ -27171,14 +25259,14 @@
      ],
      "por_que_no": [
       "mercado Total de NHL: el modelo todavia no le gana a la tasa historica (walk-forward), lectura, no pick",
-      "modelo vs mercado en contra (-5.6 pp)"
+      "modelo vs mercado en contra (-5.5 pp)"
      ],
      "etiqueta": "estilo Alejandro: cuota 1.80-4.50, modelo >= 40 %, linea sin moverse en contra (por medir en vivo)",
      "senales": [
       {
        "capa": "modelo vs mercado",
        "dir": -1,
-       "valor": "-5.6 pp",
+       "valor": "-5.5 pp",
        "peso": "modelo 0 % + Pinnacle 100 %"
       }
      ],
@@ -27200,7 +25288,7 @@
       {
        "lado": "over",
        "mercado": "Total 6.5",
-       "p_modelo": 0.4394,
+       "p_modelo": 0.4405,
        "p_sharp": 0.4957,
        "p_final": 0.4957,
        "peso_modelo": 0.0,
@@ -27211,13 +25299,13 @@
        "casa": "DraftKings",
        "fuente": "una_casa",
        "ev": -0.0453,
-       "brecha_modelo_mercado": -0.0563,
+       "brecha_modelo_mercado": -0.0552,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": -1,
-         "valor": "-5.6 pp",
+         "valor": "-5.5 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
@@ -27230,7 +25318,7 @@
       {
        "lado": "under",
        "mercado": "Total 6.5",
-       "p_modelo": 0.5606,
+       "p_modelo": 0.5595,
        "p_sharp": 0.5043,
        "p_final": 0.5043,
        "peso_modelo": 0.0,
@@ -27241,13 +25329,13 @@
        "casa": "DraftKings",
        "fuente": "una_casa",
        "ev": -0.0454,
-       "brecha_modelo_mercado": 0.0563,
+       "brecha_modelo_mercado": 0.0552,
        "mov_linea": null,
        "senales": [
         {
          "capa": "modelo vs mercado",
          "dir": 1,
-         "valor": "+5.6 pp",
+         "valor": "+5.5 pp",
          "peso": "modelo 0 % + Pinnacle 100 %"
         }
        ],
@@ -27261,44 +25349,154 @@
      "compra_linea": null,
      "linea_referencia": null
     },
-    "razonamiento": "Modelo: Pittsburgh Penguins 2.7 - Minnesota Wild 3.8 (total 6.3 vs linea 6.5); gana Minnesota Wild 65%. Portero titular (Daily Faceoff / ESPN): Pittsburgh Penguins Arturs Silovs (Unconfirmed, sv 0.868 en 10 juegos, GSAx -0.13 por juego en 40 aperturas); Minnesota Wild Jesper Wallstedt (Confirmed, sv 0.853 en 10 juegos, GSAx +0.08 por juego en 40 aperturas). Back-to-back: Pittsburgh Penguins (ofensiva x0.95, defensa x1.03, estimado de los datos). 1X2 60 min: empate a 60 min = tasa de la liga (23.4 %, 1500 juegos); modelo 14.8 %. Ganador: Pittsburgh Penguins, modelo 34.6% (Pinnacle de referencia 36.9%), cuota 2.60 EV -4.0% -> minima, 0 u. A favor 1 / en contra 3. Si: modelo 36.9% (cuota justa 2.71) contra 2.60 en DraftKings; Pinnacle 36.9% (+0.0 pp); home viene de 3 derrotas a favor (L3; +2-3 pp de rebote (medido)); EV -4.0%. No: perro puro: el modelo le da 35 % (minimo 40 %); modelo vs mercado en contra (-2.3 pp); propio back-to-back en contra (1); capa de angulos en sombra en contra (-3.4 pp (EV con capa -12.9%)). Dudas: una sola casa (no Pinnacle); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales); portero de home sin confirmar (Arturs Silovs). Total: Over 6.5, modelo 43.9% (Pinnacle de referencia 49.6%), cuota 1.93 EV -4.5% -> solo_mercado, 0 u. A favor 0 / en contra 1. Si: modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp); EV -4.5%. No: mercado Total de NHL: el modelo todavia no le gana a la tasa historica (walk-forward), lectura, no pick; modelo vs mercado en contra (-5.6 pp). Dudas: mercado Total: el modelo todavia no le gana a la tasa historica en esta liga; una sola casa (no Pinnacle); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales)."
+    "razonamiento": "Modelo: Pittsburgh Penguins 2.7 - Minnesota Wild 3.8 (total 6.3 vs linea 6.5); gana Minnesota Wild 65%. Portero titular (Daily Faceoff / ESPN): Pittsburgh Penguins Arturs Silovs (Unconfirmed, sv 0.868 en 10 juegos, GSAx -0.13 por juego en 40 aperturas); Minnesota Wild Jesper Wallstedt (Confirmed, sv 0.853 en 10 juegos, GSAx +0.08 por juego en 40 aperturas). Back-to-back: Pittsburgh Penguins (ofensiva x0.95, defensa x1.03, estimado de los datos). 1X2 60 min: empate a 60 min = tasa de la liga (23.4 %, 1500 juegos); modelo 14.8 %. Ganador: Pittsburgh Penguins, modelo 34.6% (Pinnacle de referencia 36.9%), cuota 2.60 EV -4.0% -> minima, 0 u. A favor 1 / en contra 2. Si: modelo 36.9% (cuota justa 2.71) contra 2.60 en DraftKings; Pinnacle 36.9% (+0.0 pp); home viene de 4 derrotas a favor (L4; +2-3 pp de rebote (medido)); EV -4.0%. No: perro puro: el modelo le da 35 % (minimo 40 %); modelo vs mercado en contra (-2.3 pp); propio back-to-back en contra (1). Dudas: una sola casa (no Pinnacle); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales); portero de home sin confirmar (Arturs Silovs). Total: Over 6.5, modelo 44.0% (Pinnacle de referencia 49.6%), cuota 1.93 EV -4.5% -> solo_mercado, 0 u. A favor 0 / en contra 1. Si: modelo 49.6% (cuota justa 2.02) contra 1.93 en DraftKings; Pinnacle 49.6% (+0.0 pp); EV -4.5%. No: mercado Total de NHL: el modelo todavia no le gana a la tasa historica (walk-forward), lectura, no pick; modelo vs mercado en contra (-5.5 pp). Dudas: mercado Total: el modelo todavia no le gana a la tasa historica en esta liga; una sola casa (no Pinnacle); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales)."
    },
    "angulos": [
     {
-     "codigo": "S16",
-     "nombre": "supera al modelo en sus ultimos 10",
+     "codigo": "H2",
+     "nombre": "local en segunda noche, visita descansada",
      "lado": "home",
      "equipo": "PIT",
-     "x": 0.0777,
+     "x": 1,
      "con_peso": false,
      "sujeto": "Pittsburgh Penguins",
-     "detalle": "Pittsburgh Penguins ha rendido más de lo que esperaba el modelo que Minnesota Wild en sus últimos 10",
+     "detalle": "Pittsburgh Penguins juega en noches seguidas en casa y Minnesota Wild descansó",
+     "familia": "descanso",
+     "repite": null,
+     "efecto_pp": -0.4,
+     "mueve_pp": -3.33,
+     "favorece": "MIN",
+     "otro": "MIN",
+     "n_medido": 501,
+     "z": -0.54,
+     "veredicto": "muestra insuficiente",
+     "tmle_pp": null,
+     "tmle_ic95": null,
+     "texto": "H2 local en segunda noche, visita descansada [Pittsburgh Penguins juega en noches seguidas en casa y Minnesota Wild descansó]: favorece a MIN, moveria +3.3 pp (501 partidos con el angulo; z fuera de muestra -0.54)"
+    },
+    {
+     "codigo": "H6",
+     "nombre": "tercer juego en 4 noches",
+     "lado": "away",
+     "equipo": "MIN",
+     "x": -1,
+     "con_peso": false,
+     "sujeto": "Pittsburgh Penguins",
+     "detalle": "tercer juego de Pittsburgh Penguins en 4 noches",
+     "familia": "descanso",
+     "repite": null,
+     "efecto_pp": 2.64,
+     "mueve_pp": 1.88,
+     "favorece": "MIN",
+     "otro": "PIT",
+     "n_medido": 2412,
+     "z": 0.67,
+     "veredicto": "no pasa",
+     "tmle_pp": null,
+     "tmle_ic95": null,
+     "texto": "H6 tercer juego en 4 noches [tercer juego de Pittsburgh Penguins en 4 noches]: favorece a MIN, moveria +1.9 pp (2,412 partidos con el angulo; z fuera de muestra 0.67)"
+    },
+    {
+     "codigo": "H7",
+     "nombre": "carga de 7 dias",
+     "lado": "away",
+     "equipo": "MIN",
+     "x": -1,
+     "con_peso": false,
+     "sujeto": "Pittsburgh Penguins",
+     "detalle": "Pittsburgh Penguins trae más juegos que Minnesota Wild en los últimos 7 días",
+     "familia": "descanso",
+     "repite": null,
+     "efecto_pp": 3.34,
+     "mueve_pp": 1.3,
+     "favorece": "MIN",
+     "otro": "PIT",
+     "n_medido": 5074,
+     "z": 1.78,
+     "veredicto": "no pasa",
+     "tmle_pp": null,
+     "tmle_ic95": null,
+     "texto": "H7 carga de 7 dias [Pittsburgh Penguins trae más juegos que Minnesota Wild en los últimos 7 días]: favorece a MIN, moveria +1.3 pp (5,074 partidos con el angulo; z fuera de muestra 1.78)"
+    },
+    {
+     "codigo": "S11",
+     "nombre": "perdio su ultimo juego",
+     "lado": "home",
+     "equipo": "PIT",
+     "x": 1,
+     "con_peso": false,
+     "sujeto": "Pittsburgh Penguins",
+     "detalle": "Pittsburgh Penguins perdió su último juego y Minnesota Wild no",
+     "familia": "ultimo juego",
+     "repite": null,
+     "efecto_pp": 0.33,
+     "mueve_pp": 0.76,
+     "favorece": "PIT",
+     "otro": "MIN",
+     "n_medido": 5757,
+     "z": 0.27,
+     "veredicto": "no pasa",
+     "tmle_pp": null,
+     "tmle_ic95": null,
+     "texto": "S11 perdio su ultimo juego [Pittsburgh Penguins perdió su último juego y Minnesota Wild no]: favorece a PIT, moveria +0.8 pp (5,757 partidos con el angulo; z fuera de muestra 0.27)"
+    },
+    {
+     "codigo": "S12",
+     "nombre": "racha en dosis (el mas caliente)",
+     "lado": "away",
+     "equipo": "MIN",
+     "x": -1.0,
+     "con_peso": false,
+     "sujeto": "Minnesota Wild",
+     "detalle": "Minnesota Wild llega con mejor racha que Pittsburgh Penguins: 1 victoria contra 4 derrotas",
+     "familia": "racha",
+     "repite": null,
+     "efecto_pp": -0.51,
+     "mueve_pp": -1.01,
+     "favorece": "PIT",
+     "otro": "PIT",
+     "n_medido": 8908,
+     "z": 0.07,
+     "veredicto": "no pasa",
+     "tmle_pp": null,
+     "tmle_ic95": null,
+     "texto": "S12 racha en dosis (el mas caliente) [Minnesota Wild llega con mejor racha que Pittsburgh Penguins: 1 victoria contra 4 derrotas]: favorece a PIT, moveria +1.0 pp (8,908 partidos con el angulo; z fuera de muestra 0.07)"
+    },
+    {
+     "codigo": "S16",
+     "nombre": "supera al modelo en sus ultimos 10",
+     "lado": "away",
+     "equipo": "MIN",
+     "x": -0.0047,
+     "con_peso": false,
+     "sujeto": "Minnesota Wild",
+     "detalle": "Minnesota Wild ha rendido más de lo que esperaba el modelo que Pittsburgh Penguins en sus últimos 10",
      "familia": "senal del modelo",
      "repite": null,
      "efecto_pp": -1.27,
-     "mueve_pp": -0.51,
-     "favorece": "MIN",
-     "otro": "MIN",
+     "mueve_pp": -0.03,
+     "favorece": "PIT",
+     "otro": "PIT",
      "n_medido": 9525,
      "z": 0.43,
      "veredicto": "no pasa",
      "tmle_pp": null,
      "tmle_ic95": null,
-     "texto": "S16 supera al modelo en sus ultimos 10 [Pittsburgh Penguins ha rendido más de lo que esperaba el modelo que Minnesota Wild en sus últimos 10]: favorece a MIN, moveria +0.5 pp (9,525 partidos con el angulo; z fuera de muestra 0.43)"
+     "texto": "S16 supera al modelo en sus ultimos 10 [Minnesota Wild ha rendido más de lo que esperaba el modelo que Pittsburgh Penguins en sus últimos 10]: favorece a PIT, moveria +0.0 pp (9,525 partidos con el angulo; z fuera de muestra 0.43)"
     },
     {
      "codigo": "L1",
      "nombre": "Pitagoras (record arriba de su diferencial)",
      "lado": "away",
      "equipo": "MIN",
-     "x": -0.03689,
+     "x": -0.03829,
      "con_peso": false,
      "sujeto": "Minnesota Wild",
      "detalle": "Minnesota Wild trae más victorias de las que dice su diferencial que Pittsburgh Penguins",
      "familia": null,
      "repite": null,
      "efecto_pp": 1.46,
-     "mueve_pp": 0.31,
+     "mueve_pp": 0.33,
      "favorece": "MIN",
      "otro": "PIT",
      "n_medido": 8917,
@@ -27313,7 +25511,7 @@
      "nombre": "record en juegos cerrados",
      "lado": "home",
      "equipo": "PIT",
-     "x": 0.07192,
+     "x": 0.07256,
      "con_peso": false,
      "sujeto": "Pittsburgh Penguins",
      "detalle": "Pittsburgh Penguins ha ganado más juegos cerrados que Minnesota Wild",
@@ -27335,7 +25533,7 @@
      "nombre": "dominio de tiros o yardas",
      "lado": "away",
      "equipo": "MIN",
-     "x": -0.12544,
+     "x": -0.13262,
      "con_peso": false,
      "sujeto": "Minnesota Wild",
      "detalle": "Minnesota Wild domina más que Pittsburgh Penguins en tiros o yardas",
@@ -27357,7 +25555,7 @@
      "nombre": "conversion neta (PDO, BABIP, triples, perdidas)",
      "lado": "home",
      "equipo": "PIT",
-     "x": 0.08237,
+     "x": 0.08093,
      "con_peso": false,
      "sujeto": "Pittsburgh Penguins",
      "detalle": "Pittsburgh Penguins viene con mejor conversión que Minnesota Wild",
@@ -27377,6 +25575,34 @@
    ],
    "angulos_total": [
     {
+     "codigo": "TH1",
+     "nombre": "segunda noche",
+     "x": 1,
+     "unidad": "goles",
+     "moveria": -0.016,
+     "ic95": [
+      -0.094,
+      0.062
+     ],
+     "z": -1.47,
+     "n": 2559,
+     "texto": "TH1 segunda noche: moveria -0.02 goles al total (IC -0.09 a +0.06; 2559 partidos con el angulo; z fuera de muestra -1.47)"
+    },
+    {
+     "codigo": "TH2",
+     "nombre": "juegos de los dos en 7 dias contra lo normal",
+     "x": 5,
+     "unidad": "goles",
+     "moveria": 0.029,
+     "ic95": [
+      -0.001,
+      0.058
+     ],
+     "z": 0.99,
+     "n": 10288,
+     "texto": "TH2 juegos de los dos en 7 dias contra lo normal: moveria +0.03 goles al total (IC -0.00 a +0.06; 10288 partidos con el angulo; z fuera de muestra 0.99)"
+    },
+    {
      "codigo": "TL1",
      "nombre": "conversion de tiros en sus juegos",
      "x": 0.027,
@@ -27393,24 +25619,54 @@
     {
      "codigo": "TL5",
      "nombre": "volumen de tiros en sus juegos",
-     "x": -0.1185,
+     "x": -0.1388,
      "unidad": "goles",
-     "moveria": -0.149,
+     "moveria": -0.175,
      "ic95": [
-      -0.251,
-      -0.049
+      -0.294,
+      -0.058
      ],
      "z": 1.19,
      "n": 3856,
-     "texto": "TL5 volumen de tiros en sus juegos: moveria -0.15 goles al total (IC -0.25 a -0.05; 3856 partidos con el angulo; z fuera de muestra 1.19)"
+     "texto": "TL5 volumen de tiros en sus juegos: moveria -0.17 goles al total (IC -0.29 a -0.06; 3856 partidos con el angulo; z fuera de muestra 1.19)"
     }
    ],
    "marcador_angulos": {
     "unidad": "goles",
     "home": {
      "equipo": "Pittsburgh Penguins",
-     "modelo": 2.67,
+     "modelo": 2.68,
      "angulos": [
+      {
+       "codigo": "frio",
+       "nombre": "frio (racha de derrotas)",
+       "lectura": "ataque",
+       "x": 1,
+       "moveria": 0.0,
+       "sin_encoger": 0.015,
+       "z": -1.65,
+       "veredicto": "no pasa"
+      },
+      {
+       "codigo": "b2b",
+       "nombre": "segunda noche",
+       "lectura": "ataque",
+       "x": 1,
+       "moveria": -0.14,
+       "sin_encoger": -0.147,
+       "z": 2.33,
+       "veredicto": "pasa"
+      },
+      {
+       "codigo": "carga7",
+       "nombre": "carga de 7 dias (juegos)",
+       "lectura": "ataque",
+       "x": 3,
+       "moveria": -0.0,
+       "sin_encoger": -0.145,
+       "z": 1.86,
+       "veredicto": "no pasa"
+      },
       {
        "codigo": "carga7",
        "nombre": "rival: carga de 7 dias (juegos)",
@@ -27452,12 +25708,12 @@
        "veredicto": "no pasa"
       }
      ],
-     "suma": -0.001,
-     "con_angulos": 2.67
+     "suma": -0.141,
+     "con_angulos": 2.54
     },
     "away": {
      "equipo": "Minnesota Wild",
-     "modelo": 3.75,
+     "modelo": 3.76,
      "angulos": [
       {
        "codigo": "carga7",
@@ -27498,17 +25754,47 @@
        "sin_encoger": -0.006,
        "z": 0.7,
        "veredicto": "no pasa"
+      },
+      {
+       "codigo": "frio",
+       "nombre": "rival: frio (racha de derrotas)",
+       "lectura": "defensa del rival",
+       "x": 1,
+       "moveria": 0.071,
+       "sin_encoger": 0.086,
+       "z": 1.14,
+       "veredicto": "no pasa"
+      },
+      {
+       "codigo": "b2b",
+       "nombre": "rival: segunda noche",
+       "lectura": "defensa del rival",
+       "x": 1,
+       "moveria": 0.118,
+       "sin_encoger": 0.127,
+       "z": 0.0,
+       "veredicto": "no pasa"
+      },
+      {
+       "codigo": "carga7",
+       "nombre": "rival: carga de 7 dias (juegos)",
+       "lectura": "defensa del rival",
+       "x": 3,
+       "moveria": -0.0,
+       "sin_encoger": -0.002,
+       "z": -0.8,
+       "veredicto": "no pasa"
       }
      ],
-     "suma": 0.09,
-     "con_angulos": 3.84
+     "suma": 0.28,
+     "con_angulos": 4.04
     },
-    "total_modelo": 6.42,
-    "total_con_angulos": 6.51
+    "total_modelo": 6.44,
+    "total_con_angulos": 6.58
    },
    "angulos_conteo": {
-    "home": 0,
-    "away": 2
+    "home": 1,
+    "away": 5
    },
    "prob_ajustada": {
     "p_home_modelo": 0.3458,
@@ -27516,10 +25802,13 @@
     "p_home_ajustada": 0.2958,
     "ajuste_pp": -5.0,
     "usados": [
+     "H2",
      "L1",
      "L2",
      "L3",
      "L4",
+     "S11",
+     "S12",
      "S16"
     ],
     "tope": true,
@@ -27533,16 +25822,40 @@
      "equipo": "Pittsburgh Penguins",
      "angulos": [
       {
+       "codigo": "S12",
+       "nombre": "racha en dosis (el mas caliente)",
+       "pp": 1.01,
+       "familia": "racha",
+       "ya_en_modelo": false,
+       "veredicto": "no pasa"
+      },
+      {
+       "codigo": "S11",
+       "nombre": "perdio su ultimo juego",
+       "pp": 0.76,
+       "familia": "ultimo juego",
+       "ya_en_modelo": false,
+       "veredicto": "no pasa"
+      },
+      {
        "codigo": "L2",
        "nombre": "record en juegos cerrados",
        "pp": 0.46,
        "familia": null,
        "ya_en_modelo": false,
        "veredicto": "no pasa"
+      },
+      {
+       "codigo": "S16",
+       "nombre": "supera al modelo en sus ultimos 10",
+       "pp": 0.03,
+       "familia": "senal del modelo",
+       "ya_en_modelo": false,
+       "veredicto": "no pasa"
       }
      ],
-     "n": 0,
-     "suma_pp": 0.46
+     "n": 1,
+     "suma_pp": 2.26
     },
     "away": {
      "equipo": "Minnesota Wild",
@@ -27556,6 +25869,22 @@
        "veredicto": "no pasa"
       },
       {
+       "codigo": "H2",
+       "nombre": "local en segunda noche, visita descansada",
+       "pp": 3.33,
+       "familia": "descanso",
+       "ya_en_modelo": false,
+       "veredicto": "muestra insuficiente"
+      },
+      {
+       "codigo": "H6",
+       "nombre": "tercer juego en 4 noches",
+       "pp": 1.88,
+       "familia": "descanso",
+       "ya_en_modelo": false,
+       "veredicto": "no pasa"
+      },
+      {
        "codigo": "L4",
        "nombre": "conversion neta (PDO, BABIP, triples, perdidas)",
        "pp": 1.44,
@@ -27564,28 +25893,28 @@
        "veredicto": "no pasa"
       },
       {
-       "codigo": "S16",
-       "nombre": "supera al modelo en sus ultimos 10",
-       "pp": 0.51,
-       "familia": "senal del modelo",
+       "codigo": "H7",
+       "nombre": "carga de 7 dias",
+       "pp": 1.3,
+       "familia": "descanso",
        "ya_en_modelo": false,
        "veredicto": "no pasa"
       },
       {
        "codigo": "L1",
        "nombre": "Pitagoras (record arriba de su diferencial)",
-       "pp": 0.31,
+       "pp": 0.33,
        "familia": null,
        "ya_en_modelo": false,
        "veredicto": "no pasa"
       }
      ],
-     "n": 2,
-     "suma_pp": 7.24
+     "n": 5,
+     "suma_pp": 10.08
     },
     "ventaja": "away",
     "ventaja_equipo": "Minnesota Wild",
-    "diferencia_pp": 6.78
+    "diferencia_pp": 7.82
    },
    "empezado": false,
    "pick_partido": {
@@ -27668,8 +25997,8 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 17,
-     "away": 15,
+     "home": 16,
+     "away": 16,
      "fuente": "google_news_48h"
     }
    },
@@ -27944,130 +26273,14 @@
     },
     "razonamiento": "Modelo: Manitoba Moose 3.1 - Calgary Wranglers 3.0 (total 6.1 vs linea 6.5); gana Calgary Wranglers 50%. Sin ajuste por portero titular (sin trabajo/porteros_<fecha>.json; corre colectores/recolectar_porteros.py). 1X2 60 min: empate a 60 min = tasa de la liga (22.5 %, 1500 juegos); modelo 16.5 %. Ganador: Calgary Wranglers, modelo 50.3% (Pinnacle de referencia sin cuota), cuota minima 1.99 -> sin_cuota, 0 u. A favor 1 / en contra 0. Si: modelo a favor (0.503; sin cuota: el modelo es la unica probabilidad). No: -. Dudas: sin cuota de mercado; sin movimiento (sin cuotas de apertura y actuales para este partido); sin jugadores_clave (tus archivos de jugadores no traen ahl todavia); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales). Total: Under 6.5, modelo 59.4% (Pinnacle de referencia sin cuota), cuota minima 1.80 -> solo_mercado, 0 u. A favor 1 / en contra 0. Si: modelo a favor (0.594; sin cuota: el modelo es la unica probabilidad). No: mercado Total de AHL: el modelo todavia no le gana a la tasa historica (walk-forward), lectura, no pick. Dudas: mercado Total: el modelo todavia no le gana a la tasa historica en esta liga; sin cuota de mercado; sin movimiento (sin cuotas de apertura y actuales para este partido); sin jugadores_clave (tus archivos de jugadores no traen ahl todavia); capas medidas no aplicadas (el modelo ya usa xG por partido (MoneyPuck); la capa de tiros/PDO se midio sobre goles reales)."
    },
-   "angulos": [
-    {
-     "codigo": "H2",
-     "nombre": "local en segunda noche, visita descansada",
-     "lado": "home",
-     "equipo": "Manitoba Moose",
-     "x": 1,
-     "con_peso": false,
-     "sujeto": "Manitoba Moose",
-     "detalle": "Manitoba Moose juega en noches seguidas en casa y Calgary Wranglers descansó",
-     "familia": "descanso",
-     "repite": null,
-     "efecto_pp": -5.51,
-     "mueve_pp": -1.83,
-     "favorece": "Calgary Wranglers",
-     "otro": "Calgary Wranglers",
-     "n_medido": 99,
-     "z": 0.3,
-     "veredicto": "muestra insuficiente",
-     "tmle_pp": null,
-     "tmle_ic95": null,
-     "texto": "H2 local en segunda noche, visita descansada [Manitoba Moose juega en noches seguidas en casa y Calgary Wranglers descansó]: favorece a Calgary Wranglers, moveria +1.8 pp (99 partidos con el angulo; z fuera de muestra 0.3)"
-    },
-    {
-     "codigo": "H4",
-     "nombre": "un dia de diferencia de descanso",
-     "lado": "away",
-     "equipo": "Calgary Wranglers",
-     "x": -1,
-     "con_peso": false,
-     "sujeto": "Calgary Wranglers",
-     "detalle": "Calgary Wranglers descansó un día más que Manitoba Moose",
-     "familia": "descanso",
-     "repite": null,
-     "efecto_pp": -1.67,
-     "mueve_pp": -0.16,
-     "favorece": "Manitoba Moose",
-     "otro": "Manitoba Moose",
-     "n_medido": 432,
-     "z": -0.43,
-     "veredicto": "muestra insuficiente",
-     "tmle_pp": null,
-     "tmle_ic95": null,
-     "texto": "H4 un dia de diferencia de descanso [Calgary Wranglers descansó un día más que Manitoba Moose]: favorece a Manitoba Moose, moveria +0.2 pp (432 partidos con el angulo; z fuera de muestra -0.43)"
-    },
-    {
-     "codigo": "H6",
-     "nombre": "tercer juego en 4 noches",
-     "lado": "away",
-     "equipo": "Calgary Wranglers",
-     "x": -1,
-     "con_peso": false,
-     "sujeto": "Manitoba Moose",
-     "detalle": "tercer juego de Manitoba Moose en 4 noches",
-     "familia": "descanso",
-     "repite": null,
-     "efecto_pp": 5.25,
-     "mueve_pp": 1.52,
-     "favorece": "Calgary Wranglers",
-     "otro": "Manitoba Moose",
-     "n_medido": 391,
-     "z": 0.78,
-     "veredicto": "muestra insuficiente",
-     "tmle_pp": null,
-     "tmle_ic95": null,
-     "texto": "H6 tercer juego en 4 noches [tercer juego de Manitoba Moose en 4 noches]: favorece a Calgary Wranglers, moveria +1.5 pp (391 partidos con el angulo; z fuera de muestra 0.78)"
-    }
-   ],
-   "angulos_total": [
-    {
-     "codigo": "TH1",
-     "nombre": "segunda noche",
-     "x": 1,
-     "unidad": "goles",
-     "moveria": 0.081,
-     "ic95": [
-      -0.022,
-      0.184
-     ],
-     "z": 1.53,
-     "n": 931,
-     "texto": "TH1 segunda noche: moveria +0.08 goles al total (IC -0.02 a +0.18; 931 partidos con el angulo; z fuera de muestra 1.53)"
-    },
-    {
-     "codigo": "TH2",
-     "nombre": "juegos de los dos en 7 dias contra lo normal",
-     "x": 4,
-     "unidad": "goles",
-     "moveria": -0.008,
-     "ic95": [
-      -0.076,
-      0.061
-     ],
-     "z": -0.86,
-     "n": 2213,
-     "texto": "TH2 juegos de los dos en 7 dias contra lo normal: moveria -0.01 goles al total (IC -0.08 a +0.06; 2213 partidos con el angulo; z fuera de muestra -0.86)"
-    }
-   ],
+   "angulos": [],
+   "angulos_total": [],
    "marcador_angulos": {
     "unidad": "goles",
     "home": {
      "equipo": "Manitoba Moose",
      "modelo": 3.11,
      "angulos": [
-      {
-       "codigo": "b2b",
-       "nombre": "segunda noche",
-       "lectura": "ataque",
-       "x": 1,
-       "moveria": 0.0,
-       "sin_encoger": 0.047,
-       "z": 0.72,
-       "veredicto": "no pasa"
-      },
-      {
-       "codigo": "carga7",
-       "nombre": "carga de 7 dias (juegos)",
-       "lectura": "ataque",
-       "x": 2,
-       "moveria": 0.0,
-       "sin_encoger": -0.058,
-       "z": 0.44,
-       "veredicto": "no pasa"
-      },
       {
        "codigo": "carga7",
        "nombre": "rival: carga de 7 dias (juegos)",
@@ -28095,95 +26308,17 @@
        "sin_encoger": -0.058,
        "z": 0.44,
        "veredicto": "no pasa"
-      },
-      {
-       "codigo": "b2b",
-       "nombre": "rival: segunda noche",
-       "lectura": "defensa del rival",
-       "x": 1,
-       "moveria": 0.061,
-       "sin_encoger": 0.092,
-       "z": 1.82,
-       "veredicto": "no pasa"
-      },
-      {
-       "codigo": "carga7",
-       "nombre": "rival: carga de 7 dias (juegos)",
-       "lectura": "defensa del rival",
-       "x": 2,
-       "moveria": -0.0,
-       "sin_encoger": 0.037,
-       "z": 0.77,
-       "veredicto": "no pasa"
       }
      ],
-     "suma": 0.061,
-     "con_angulos": 3.03
+     "suma": 0.0,
+     "con_angulos": 2.97
     },
     "total_modelo": 6.08,
-    "total_con_angulos": 6.14
+    "total_con_angulos": 6.08
    },
-   "angulos_conteo": {
-    "home": 0,
-    "away": 2
-   },
-   "prob_ajustada": {
-    "p_home_modelo": 0.4971,
-    "p_away_modelo": 0.5029,
-    "p_home_ajustada": 0.4788,
-    "ajuste_pp": -1.83,
-    "usados": [
-     "H2"
-    ],
-    "tope": false,
-    "p_away_ajustada": 0.5212,
-    "ganador_modelo": "Calgary Wranglers",
-    "ganador_ajustado": "Calgary Wranglers",
-    "cambia_ganador": false
-   },
-   "balance_angulos": {
-    "home": {
-     "equipo": "Manitoba Moose",
-     "angulos": [
-      {
-       "codigo": "H4",
-       "nombre": "un dia de diferencia de descanso",
-       "pp": 0.16,
-       "familia": "descanso",
-       "ya_en_modelo": false,
-       "veredicto": "muestra insuficiente"
-      }
-     ],
-     "n": 0,
-     "suma_pp": 0.16
-    },
-    "away": {
-     "equipo": "Calgary Wranglers",
-     "angulos": [
-      {
-       "codigo": "H2",
-       "nombre": "local en segunda noche, visita descansada",
-       "pp": 1.83,
-       "familia": "descanso",
-       "ya_en_modelo": false,
-       "veredicto": "muestra insuficiente"
-      },
-      {
-       "codigo": "H6",
-       "nombre": "tercer juego en 4 noches",
-       "pp": 1.52,
-       "familia": "descanso",
-       "ya_en_modelo": false,
-       "veredicto": "muestra insuficiente"
-      }
-     ],
-     "n": 2,
-     "suma_pp": 1.83
-    },
-    "ventaja": "away",
-    "ventaja_equipo": "Calgary Wranglers",
-    "diferencia_pp": 1.67
-   },
+   "angulos_conteo": null,
+   "prob_ajustada": null,
+   "balance_angulos": null,
    "empezado": false,
    "pick_partido": {
     "n": 1,
@@ -28272,8 +26407,8 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 14,
-     "away": 13,
+     "home": 15,
+     "away": 12,
      "fuente": "google_news_48h"
     }
    },
@@ -28897,8 +27032,8 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 81,
-     "away": 55,
+     "home": 80,
+     "away": 59,
      "fuente": "google_news_48h"
     }
    },
@@ -29423,7 +27558,7 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 60,
+     "home": 59,
      "away": 59,
      "fuente": "google_news_48h"
     }
@@ -29626,31 +27761,6 @@
      "texto": "Q1 revancha (perdio el ultimo cruce) [LA Clippers perdió el último cruce contra Toronto Raptors]: favorece a TOR, moveria +0.2 pp (3,524 partidos con el angulo; z fuera de muestra -0.01)"
     },
     {
-     "codigo": "Q3",
-     "nombre": "mirando adelante",
-     "lado": "home",
-     "equipo": "TOR",
-     "x": 1,
-     "con_peso": false,
-     "sujeto": "Toronto Raptors",
-     "detalle": "Toronto Raptors enfrenta hoy a un débil y después a un fuerte",
-     "familia": null,
-     "repite": null,
-     "efecto_pp": 5.36,
-     "mueve_pp": 1.62,
-     "favorece": "TOR",
-     "otro": "LAC",
-     "n_medido": 586,
-     "z": 0.66,
-     "veredicto": "muestra insuficiente",
-     "tmle_pp": 2.19,
-     "tmle_ic95": [
-      -2.57,
-      6.95
-     ],
-     "texto": "Q3 mirando adelante [Toronto Raptors enfrenta hoy a un débil y después a un fuerte]: favorece a TOR, moveria +1.6 pp (586 partidos con el angulo; z fuera de muestra 0.66)"
-    },
-    {
      "codigo": "K14",
      "nombre": "ausencias (minutos de los que faltan)",
      "lado": "home",
@@ -29839,24 +27949,23 @@
     "total_con_angulos": 218.73
    },
    "angulos_conteo": {
-    "home": 2,
+    "home": 1,
     "away": 2
    },
    "prob_ajustada": {
     "p_home_modelo": 0.6951,
     "p_away_modelo": 0.3049,
-    "p_home_ajustada": 0.6824,
-    "ajuste_pp": -1.27,
+    "p_home_ajustada": 0.6682,
+    "ajuste_pp": -2.69,
     "usados": [
      "L1",
      "L2",
      "L4",
      "Q1",
-     "Q3",
      "S16"
     ],
     "tope": false,
-    "p_away_ajustada": 0.3176,
+    "p_away_ajustada": 0.3318,
     "ganador_modelo": "Toronto Raptors",
     "ganador_ajustado": "Toronto Raptors",
     "cambia_ganador": false
@@ -29872,14 +27981,6 @@
        "familia": null,
        "ya_en_modelo": true,
        "veredicto": "pasa"
-      },
-      {
-       "codigo": "Q3",
-       "nombre": "mirando adelante",
-       "pp": 1.62,
-       "familia": null,
-       "ya_en_modelo": false,
-       "veredicto": "muestra insuficiente"
       },
       {
        "codigo": "L4",
@@ -29898,8 +27999,8 @@
        "veredicto": "no pasa"
       }
      ],
-     "n": 3,
-     "suma_pp": 2.82
+     "n": 2,
+     "suma_pp": 1.2
     },
     "away": {
      "equipo": "LA Clippers",
@@ -29934,7 +28035,7 @@
     },
     "ventaja": "away",
     "ventaja_equipo": "LA Clippers",
-    "diferencia_pp": 1.48
+    "diferencia_pp": 3.1
    },
    "empezado": false,
    "pick_partido": {
@@ -29991,8 +28092,8 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 68,
-     "away": 83,
+     "home": 65,
+     "away": 87,
      "fuente": "google_news_48h"
     }
    },
@@ -30581,15 +28682,15 @@
     "splits": {
      "ml": {
       "tickets_home": 18.0,
-      "money_home": 29.0
+      "money_home": 28.0
      },
      "spread": {
       "tickets_home": 73.0,
-      "money_home": 49.0
+      "money_home": 48.0
      },
      "total": {
       "tickets_over": 62.0,
-      "money_over": 33.0
+      "money_over": 34.0
      },
      "casas": 6,
      "ml_away": -175,
@@ -30597,14 +28698,14 @@
      "spread_home": 3.5,
      "total_linea": 43.5,
      "under_odds": -109,
-     "over_odds": -111,
+     "over_odds": -112,
      "spread_publico": 3.5,
      "total_publico": 43.5,
      "fuente": "action_network"
     },
     "atencion": {
-     "home": 76,
-     "away": 83,
+     "home": 77,
+     "away": 88,
      "fuente": "google_news_48h"
     }
    },
@@ -30621,7 +28722,7 @@
     },
     "total": {
      "apostable": false,
-     "motivo": "mercado total de NCAAFB descalibrado en vivo: prometio 59% y acerto 49% en 602 casos",
+     "motivo": "mercado total de NCAAFB descalibrado en vivo: prometio 59% y acerto 49% en 603 casos",
      "confianza": "minima",
      "ev": -0.0448,
      "cuota": 1.87,
@@ -31147,8 +29248,8 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 84,
-     "away": 73,
+     "home": 82,
+     "away": 77,
      "fuente": "google_news_48h"
     }
    },
@@ -32008,8 +30109,8 @@
    "publico": {
     "splits": null,
     "atencion": {
-     "home": 81,
-     "away": 68,
+     "home": 76,
+     "away": 69,
      "fuente": "google_news_48h"
     }
    },

@@ -361,7 +361,7 @@ _Lectura fija desde 2026-12-31 14:58: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 57.9 %.
 - En contra: sus últimos 10 juegos promedian 6.7 en total.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 15:18: ya no cambia._
 
 ---
 
@@ -613,12 +613,9 @@ _Lectura preliminar: se fija el día del partido._
 - Calgary Wranglers: récord 21-13, racha L1, últimos 10: 8-2 (anota 3.9, recibe 2.4). Osciladores: forma +0.38, ataque +0.27, defensa -0.27, diferencia últimos 5 +1.1, subiendo, RSI10 83.
 - Manitoba Moose: récord 21-14, racha W1, últimos 10: 5-5 (anota 3.4, recibe 3.4). Osciladores: forma -0.05, ataque +0.14, defensa +0.14, diferencia últimos 5 -1.2, estable, RSI10 50.
 - Entre ellos: Manitoba Moose ganó 4 de 12.
-- Ángulos. A favor de Calgary Wranglers: Manitoba Moose juega en noches seguidas en casa y Calgary Wranglers descansó (1.8 pp); tercer juego de Manitoba Moose en 4 noches (1.5 pp).
-- Ángulos. A favor de Manitoba Moose: Calgary Wranglers descansó un día más que Manitoba Moose (0.2 pp).
-- Ángulos. Del total: segunda noche (+0.08 goles); juegos de los dos en 7 dias contra lo normal (-0.01 goles).
 
 **Por qué Calgary Wranglers gana**
-- A favor: nuestro modelo por su cuenta le da 50.3 %; últimos 10: 8 ganados contra 5 del rival; la suma de ángulos va a favor (+1.7 pp).
+- A favor: nuestro modelo por su cuenta le da 50.3 %; últimos 10: 8 ganados contra 5 del rival.
 - En contra: es casi un volado: 50.3 %.
 
 **Por qué Under 6.5**

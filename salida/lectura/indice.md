@@ -1,8 +1,8 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-31 15:18 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-31 16:12 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
-**Diagnóstico de datos** (detalle en `diagnostico.md`): 23 partidos en revisión, no jugarlos todavía.
+**Diagnóstico de datos** (detalle en `diagnostico.md`): 22 partidos en revisión, no jugarlos todavía.
 
 ## 2026-12-30
 
@@ -258,9 +258,9 @@ Actualizado 2026-12-31 15:18 CDMX. El análisis completo de cada partido está e
 - NHL 15:00, New Jersey Devils @ Anaheim Ducks: New Jersey Devils gana 57.2 % + Over 6.5 54.3 % (preliminar)
   - Mercados: New Jersey Devils gana 57.2 % a 1.68 · Over 6.5 54.3 % a 1.77 · Anaheim Ducks +1.5 63.1 % a 1.52 · Anaheim Ducks: Under 3.5 54.9 % · New Jersey Devils: Under 3.5 57.2 %
 - NHL 15:00, Philadelphia Flyers @ San Jose Sharks: Under 6.5 53.2 % + Philadelphia Flyers gana 50.4 % (preliminar)
-  - Mercados: Philadelphia Flyers gana 50.4 % a 1.89 · Under 6.5 53.2 % a 1.80 · Philadelphia Flyers +1.5 69.1 % a 1.39 · San Jose Sharks: Under 3.5 61.5 % · Philadelphia Flyers: Under 3.5 60.7 %
+  - Mercados: Philadelphia Flyers gana 50.4 % a 1.89 · Under 6.5 53.2 % a 1.80 · Philadelphia Flyers +1.5 70.0 % a 1.37 · San Jose Sharks: Under 3.5 61.5 % · Philadelphia Flyers: Under 3.5 60.7 %
 - NHL 17:00, Minnesota Wild @ Pittsburgh Penguins: Minnesota Wild gana 63.1 % + Under 6.5 50.4 % (preliminar)
-  - Mercados: Minnesota Wild gana 63.1 % a 1.52 · Under 6.5 50.4 % a 1.89 · Pittsburgh Penguins +1.5 56.4 % a 1.70 · Pittsburgh Penguins: Under 3.5 69.6 % · Minnesota Wild: Over 3.5 53.7 %
+  - Mercados: Minnesota Wild gana 63.1 % a 1.52 · Under 6.5 50.4 % a 1.89 · Pittsburgh Penguins +1.5 56.4 % a 1.70 · Pittsburgh Penguins: Under 3.5 69.3 % · Minnesota Wild: Over 3.5 53.9 %
 - PREMIER 14:00, Everton @ Leeds United: Under 2.5 54.1 % + Leeds United gana 52.8 % (preliminar)
   - Mercados: Leeds United gana 52.8 % a 1.83 · Under 2.5 54.1 % a 1.74 · Leeds United -0.5 52.5 % a 1.77
 - WTA 23:00, TBD @ TBD: pendiente (preliminar)

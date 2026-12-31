@@ -548,14 +548,14 @@ _Lectura fija desde 2026-12-31 09:43: ya no cambia._
 - San Antonio Spurs: récord 30-7, racha W7, últimos 10: 9-1 (anota 111.4, recibe 99.0). Osciladores: forma +0.23, ataque -0.03, defensa -0.07, diferencia últimos 5 +8.8, subiendo, RSI10 97.
 - Washington Wizards: récord 12-22, racha L2, últimos 10: 3-7 (anota 106.5, recibe 113.5). Osciladores: forma +0.05, ataque -0.04, defensa -0.07, diferencia últimos 5 +3.0, estable, RSI10 18.
 - Entre ellos: Washington Wizards ganó 3 de 8.
-- Bajas. San Antonio Spurs: Jayden Quaintance (Out), Keldon Johnson (Out), Maliq Brown (Day-To-Day), De'Aaron Fox (Out). Washington Wizards: Will Riley (Day-To-Day), Draymond Green (Out), Kyshawn George (Out), Kristaps Porzingis (Out), Moses Moody (Out).
-- Ángulos. A favor de San Antonio Spurs: San Antonio Spurs juega su partido 3 seguido de visita (3.6 pp); San Antonio Spurs enfrenta hoy a un débil y después a un fuerte (1.6 pp); San Antonio Spurs ganó su último juego por mucho (1.4 pp); Washington Wizards trae más victorias de las que dice su diferencial que San Antonio Spurs (0.5 pp).
+- Bajas. San Antonio Spurs: Jayden Quaintance (Out), Keldon Johnson (Out), Maliq Brown (Day-To-Day), De'Aaron Fox (Out). Washington Wizards: Will Riley (Day-To-Day), Alex Sarr (Day-To-Day), Kyshawn George (Out), Draymond Green (Out), Kristaps Porzingis (Out).
+- Ángulos. A favor de San Antonio Spurs: San Antonio Spurs juega su partido 3 seguido de visita (3.6 pp); San Antonio Spurs ganó su último juego por mucho (1.4 pp); Washington Wizards trae más victorias de las que dice su diferencial que San Antonio Spurs (0.5 pp).
 - Ángulos. A favor de Washington Wizards: San Antonio Spurs juega en noches seguidas y Washington Wizards descansó (5.0 pp); Washington Wizards descansó más que San Antonio Spurs (3.2 pp); tercer juego de San Antonio Spurs en 4 noches (3.1 pp); cuarto juego de San Antonio Spurs en 6 noches (2.6 pp); San Antonio Spurs llega con mejor racha que Washington Wizards: 5 o más victorias contra 2 derrotas (1.3 pp); Washington Wizards perdió su último juego y San Antonio Spurs no (1.1 pp); San Antonio Spurs ha rendido más de lo que esperaba el modelo que Washington Wizards en sus últimos 10 (1.0 pp); San Antonio Spurs trae 5 o más victorias seguidas (0.7 pp); San Antonio Spurs viene con mejor conversión que Washington Wizards (0.5 pp); San Antonio Spurs ha ganado más juegos cerrados que Washington Wizards (0.5 pp).
 - Ángulos. Del total: segunda noche (+0.32 puntos); tercer juego en 4 noches (+0.45 puntos); gira del visitante 3+ (+0.99 puntos); tras paliza (-0.46 puntos); triples en sus juegos contra su temporada (-0.16 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.16 puntos); choque de ritmos contra lo normal (+0.31 puntos).
 
 **Por qué San Antonio Spurs gana**
 - A favor: nuestro modelo por su cuenta le da 86.9 %; últimos 10: 9 ganados contra 3 del rival.
-- En contra: la suma de ángulos va en contra (-2.3 pp).
+- En contra: la suma de ángulos va en contra (-3.9 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -608,14 +608,14 @@ _Lectura preliminar: se fija el día del partido._
 - LA Clippers: récord 6-26, racha L3, últimos 10: 1-9 (anota 107.2, recibe 119.2). Osciladores: forma -0.25, ataque -0.04, defensa +0.04, diferencia últimos 5 -8.6, bajando, RSI10 4.
 - Toronto Raptors: récord 14-19, racha W2, últimos 10: 4-6 (anota 103.6, recibe 108.9). Osciladores: forma -0.07, ataque -0.10, defensa -0.02, diferencia últimos 5 -6.7, estable, RSI10 27.
 - Entre ellos: Toronto Raptors ganó 2 de 9.
-- Bajas. LA Clippers: Baba Miller (Out), Bradley Beal (Out), Jordan Miller (Out). Toronto Raptors: Immanuel Quickley (Day-To-Day), Scottie Barnes (Out), Trayce Jackson-Davis (Out), Kawhi Leonard (Out).
+- Bajas. LA Clippers: Baba Miller (Out), Bradley Beal (Out), Jordan Miller (Out). Toronto Raptors: Jakob Poeltl (Day-To-Day), Immanuel Quickley (Day-To-Day), Scottie Barnes (Out), Trayce Jackson-Davis (Out), Kawhi Leonard (Out).
 - Ángulos. A favor de LA Clippers: Toronto Raptors ha ganado más juegos cerrados que LA Clippers (2.4 pp); Toronto Raptors ha rendido más de lo que esperaba el modelo que LA Clippers en sus últimos 10 (1.0 pp); Toronto Raptors trae más victorias de las que dice su diferencial que LA Clippers (0.9 pp).
-- Ángulos. A favor de Toronto Raptors: LA Clippers trae más minutos fuera por lesión que Toronto Raptors (4.0 pp); Toronto Raptors enfrenta hoy a un débil y después a un fuerte (1.6 pp); LA Clippers viene con mejor conversión que Toronto Raptors (1.0 pp); LA Clippers perdió el último cruce contra Toronto Raptors (0.2 pp).
+- Ángulos. A favor de Toronto Raptors: LA Clippers trae más minutos fuera por lesión que Toronto Raptors (4.0 pp); LA Clippers viene con mejor conversión que Toronto Raptors (1.0 pp); LA Clippers perdió el último cruce contra Toronto Raptors (0.2 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (-0.21 puntos); posesiones en sus juegos (-1.38 puntos); tasa de triples de los dos (+0.16 puntos); choque de ritmos contra lo normal (+0.10 puntos).
 
 **Por qué Toronto Raptors gana**
 - A favor: nuestro modelo por su cuenta le da 69.5 %; últimos 10: 4 ganados contra 1 del rival.
-- En contra: la suma de ángulos va en contra (-1.5 pp).
+- En contra: la suma de ángulos va en contra (-3.1 pp).
 
 _Lectura preliminar: se fija el día del partido._
 
