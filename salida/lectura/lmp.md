@@ -398,7 +398,7 @@ _Lectura preliminar: se fija el día del partido._
 - Hándicap: Caneros de los Mochis +1.5, 66.8 % (línea de la casa sin comisión)
 - Carreras por equipo: Algodoneros de Guasave: Over 4.5, 50.3 % (nuestro modelo recalibrado)
 - Carreras por equipo: Caneros de los Mochis: Under 4.5, 50.4 % (promedio histórico de la liga)
-- Nuestro modelo sin mirar a la casa: Algodoneros de Guasave 52.7 %, marcador 4.8 a 4.5 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Algodoneros de Guasave 52.7 %, marcador 4.8 a 4.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Abridores: Nico Tellache (Caneros de los Mochis) y Tadeo Sanchez (Algodoneros de Guasave).
