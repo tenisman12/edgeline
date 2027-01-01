@@ -740,7 +740,7 @@ _Lectura preliminar: se fija el día del partido._
 - Los Angeles Lakers: récord 26-8, racha W3, últimos 10: 8-2 (anota 115.7, recibe 113.1). Osciladores: forma +0.17, ataque +0.03, defensa +0.02, diferencia últimos 5 -5.3, subiendo, RSI10 61.
 - Chicago Bulls: récord 13-20, racha L3, últimos 10: 4-6 (anota 116.6, recibe 114.3). Osciladores: forma +0.07, ataque +0.00, defensa -0.07, diferencia últimos 5 +6.3, estable, RSI10 58.
 - Entre ellos: Chicago Bulls ganó 4 de 8.
-- Bajas. Los Angeles Lakers: Walker Kessler (Out), Chris Manon (Day-To-Day). Chicago Bulls: Tobe Awaka (Day-To-Day), Jalen Smith (Out).
+- Bajas. Los Angeles Lakers: Walker Kessler (Out), Chris Manon (Day-To-Day). Chicago Bulls: Josh Giddey (Day-To-Day), Tobe Awaka (Day-To-Day), Jalen Smith (Out).
 - Ángulos. A favor de Chicago Bulls: Los Angeles Lakers trae más minutos fuera por lesión que Chicago Bulls (4.9 pp); Chicago Bulls descansó más que Los Angeles Lakers (3.2 pp); Los Angeles Lakers trae más victorias de las que dice su diferencial que Chicago Bulls (2.4 pp); Los Angeles Lakers llega con mejor racha que Chicago Bulls: 3 victorias contra 3 derrotas (1.3 pp); Chicago Bulls perdió su último juego y Los Angeles Lakers no (1.1 pp); Chicago Bulls viene frío y Los Angeles Lakers caliente (0.7 pp); Los Angeles Lakers ha rendido más de lo que esperaba el modelo que Chicago Bulls en sus últimos 10 (0.6 pp); Los Angeles Lakers viene con mejor conversión que Chicago Bulls (0.5 pp).
 - Ángulos. A favor de Los Angeles Lakers: Los Angeles Lakers juega su partido 2 seguido de visita (1.8 pp); Chicago Bulls ha ganado más juegos cerrados que Los Angeles Lakers (0.0 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.15 puntos); posesiones en sus juegos (+0.37 puntos); tasa de triples de los dos (+0.19 puntos); choque de ritmos contra lo normal (+0.07 puntos).
@@ -788,13 +788,13 @@ _Lectura preliminar: se fija el día del partido._
 
 **EN REVISIÓN: no jugar todavía Golden State Warriors gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Golden State Warriors gana**: 59.2 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Golden State Warriors gana**: 61.8 % de probabilidad, sin momio todavía. Conviene desde 1.62 (-161). Monto: 0 MXN hasta que se corrija el dato.
 - Total: todavía no hay línea; nuestro modelo espera 219.9: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: Brooklyn Nets 109.0, Golden State Warriors 110.9 (total 219.9)
-- Ganador: Golden State Warriors, 59.2 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Golden State Warriors 59.2 %, marcador 109.0 a 110.9 (visita, local). Es referencia, no otro pick.
+- Ganador: Golden State Warriors, 61.8 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Golden State Warriors 61.8 %, marcador 109.0 a 110.9 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Brooklyn Nets: récord 13-21, racha W1, últimos 10: 5-5 (anota 109.6, recibe 108.4). Osciladores: forma +0.23, ataque +0.02, defensa -0.07, diferencia últimos 5 +7.5, subiendo, RSI10 57.
@@ -806,7 +806,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); tras paliza (-0.46 puntos); triples en sus juegos contra su temporada (-0.37 puntos); posesiones en sus juegos (-2.87 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos contra lo normal (+0.09 puntos).
 
 **Por qué Golden State Warriors gana**
-- A favor: nuestro modelo por su cuenta le da 59.2 %.
+- A favor: nuestro modelo por su cuenta le da 61.8 %.
 - En contra: últimos 10: 3 ganados contra 5 del rival.
 
 _Lectura preliminar: se fija el día del partido._

@@ -62,7 +62,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Manchester United: récord 4-5-9, racha W2, últimos 10: 3-6, 1 empate (anota 1.5, recibe 2.2). Osciladores: forma -0.25, ataque -0.06, defensa +0.69, diferencia últimos 5 +1.2, bajando, RSI10 32.
 - Brighton & Hove Albion: récord 10-4-4, racha D1, últimos 10: 5-2, 3 empates (anota 1.4, recibe 0.5). Osciladores: forma +0.00, ataque -0.32, defensa -0.47, diferencia últimos 5 +0.9, estable, RSI10 80.
 - Entre ellos: Brighton & Hove Albion ganó 6 de 10.
-- Clima: 4 °C, viento 15 km/h, lluvia 0 %.
+- Clima: 4 °C, viento 14 km/h, lluvia 0 %.
 - Mercado: Brighton & Hove Albion pasó de 75.3 % a 69.9 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Brighton & Hove Albion: Brighton & Hove Albion domina más que Manchester United en tiros o yardas (1.4 pp); a Brighton & Hove Albion le acaban de cortar una racha de victorias (0.8 pp); Brighton & Hove Albion ha ganado más juegos cerrados que Manchester United (0.3 pp).
 - Ángulos. A favor de Manchester United: Manchester United llega con mejor racha que Brighton & Hove Albion: 2 victorias contra sin racha (empató) (1.0 pp); Brighton & Hove Albion viene con mejor conversión que Manchester United (0.6 pp); Brighton & Hove Albion descansó más que Manchester United (0.6 pp); Manchester United trae más victorias de las que dice su diferencial que Brighton & Hove Albion (0.0 pp).
@@ -85,21 +85,21 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, total: **Under 2.5**: 59.7 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -5.2 %. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
+- Pick 1, total: **Under 2.5**: 60.4 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -5.1 %. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
 - Pick 2, moneyline: **Sunderland gana**: 47.1 % de probabilidad, momio 2.05 (+105) en DraftKings, EV -3.4 %. Conviene desde 2.13 (+113). Monto: 1,000 MXN solo a 2.13 (+113) o mejor.
-- **El mejor de los dos: Under 2.5.** Es más probable: 59.7 % contra 47.1 %; valor esperado -5.2 % contra -3.4 %. A su momio de hoy no conviene: solo desde 1.68.
+- **El mejor de los dos: Under 2.5.** Es más probable: 60.4 % contra 47.1 %; valor esperado -5.1 % contra -3.4 %. A su momio de hoy no conviene: solo desde 1.66.
 
 **Predicciones**
 - Marcador esperado: Hull City 0.9, Sunderland 1.4 (total 2.3)
 - Ganador: Sunderland, 47.1 % (línea de la casa sin comisión)
-- Total: Under 2.5, 59.7 % (línea de la casa sin comisión)
+- Total: Under 2.5, 60.4 % (línea de la casa sin comisión)
 - Hándicap: Hull City +0.5, 52.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Hull City 35.0 %, marcador 1.2 a 1.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Hull City: récord 6-7-5, racha L1, últimos 10: 4-3, 3 empates (anota 1.4, recibe 1.4). Osciladores: forma +0.05, ataque +0.24, defensa +0.40, diferencia últimos 5 -0.6, estable, RSI10 50.
 - Sunderland: récord 4-5-9, racha L1, últimos 10: 3-4, 3 empates (anota 1.0, recibe 1.3). Osciladores: forma +0.03, ataque -0.05, defensa -0.19, diferencia últimos 5 +0.9, estable, RSI10 36.
-- Clima: 4 °C, viento 18 km/h, lluvia 0 %.
+- Clima: 3 °C, viento 17 km/h, lluvia 0 %.
 - Mercado: Sunderland pasó de 65.8 % a 66.1 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Hull City: Sunderland viene con mejor conversión que Hull City (0.1 pp).
 - Ángulos. A favor de Sunderland: Sunderland domina más que Hull City en tiros o yardas (2.6 pp); el modelo eligió a Hull City, perdió y hoy lo vuelve a elegir (1.4 pp); Hull City perdió su último partido por 3 o más (0.8 pp); Hull City descansó más que Sunderland (0.6 pp); Sunderland ha ganado más juegos cerrados que Hull City (0.2 pp); Sunderland trae más victorias de las que dice su diferencial que Hull City (0.0 pp).
@@ -107,7 +107,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Under 2.5**
 - A favor: nuestro modelo por su cuenta le da 61.4 %.
-- En contra: al momio de hoy (1.59) el valor esperado es -5.2 %.
+- En contra: al momio de hoy (1.57) el valor esperado es -5.1 %.
 
 **Por qué Sunderland gana**
 - A favor: la suma de ángulos va a favor (+5.5 pp).
@@ -174,7 +174,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Coventry City: récord 5-1-12, racha L2, últimos 10: 3-6, 1 empate (anota 1.3, recibe 2.5). Osciladores: forma +0.10, ataque +0.73, defensa +0.33, diferencia últimos 5 -1.7, estable, RSI10 23.
 - Liverpool: récord 9-6-3, racha W1, últimos 10: 5-2, 3 empates (anota 1.8, recibe 1.1). Osciladores: forma +0.05, ataque +0.09, defensa -0.15, diferencia últimos 5 -0.3, estable, RSI10 73.
-- Clima: 5 °C, viento 17 km/h, lluvia 0 %.
+- Clima: 5 °C, viento 16 km/h, lluvia 0 %.
 - Mercado: Liverpool pasó de 87.7 % a 89.5 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Coventry City: Liverpool viene con mejor conversión que Coventry City (0.5 pp).
 - Ángulos. A favor de Liverpool: Liverpool domina más que Coventry City en tiros o yardas (5.6 pp); Liverpool ganó su último juego por mucho (2.1 pp); Liverpool llega con mejor racha que Coventry City: 1 victoria contra 2 derrotas (1.5 pp); Coventry City perdió su último juego y Liverpool no (0.9 pp); Liverpool viene de ganarle a un fuerte y hoy enfrenta a un débil (0.8 pp); Liverpool ha ganado más juegos cerrados que Coventry City (0.3 pp); Liverpool trae más victorias de las que dice su diferencial que Coventry City (0.0 pp).
@@ -250,6 +250,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ipswich Town: récord 3-4-11, racha L1, últimos 10: 0-7, 3 empates (anota 0.6, recibe 2.3). Osciladores: forma -0.12, ataque -0.50, defensa +0.04, diferencia últimos 5 -1.4, estable, RSI10 0.
 - Arsenal: récord 12-5-1, racha W1, últimos 10: 5-0, 5 empates (anota 1.8, recibe 1.1). Osciladores: forma -0.07, ataque +0.06, defensa +0.57, diferencia últimos 5 +0.2, estable, RSI10 100.
 - Entre ellos: Arsenal ganó 2 de 2.
+- Clima: 5 °C, viento 10 km/h, lluvia 0 %.
 - Mercado: Arsenal pasó de 91.0 % a 93.6 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Arsenal: Arsenal domina más que Ipswich Town en tiros o yardas (5.6 pp); Arsenal llega con mejor racha que Ipswich Town: 1 victoria contra 1 derrota (1.0 pp); Ipswich Town perdió su último juego y Arsenal no (0.9 pp); Ipswich Town perdió su último partido por 3 o más (0.8 pp); Ipswich Town trae sequía de anotación (0.7 pp); Arsenal ha ganado más juegos cerrados que Ipswich Town (0.4 pp); Arsenal trae más victorias de las que dice su diferencial que Ipswich Town (0.0 pp).
 - Ángulos. A favor de Ipswich Town: Arsenal viene con mejor conversión que Ipswich Town (0.7 pp).
@@ -287,7 +288,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Aston Villa: récord 7-7-4, racha L1, últimos 10: 4-1, 5 empates (anota 2.4, recibe 1.6). Osciladores: forma +0.17, ataque +0.71, defensa -0.06, diferencia últimos 5 +1.4, subiendo, RSI10 79.
 - AFC Bournemouth: récord 7-5-6, racha W1, últimos 10: 5-3, 2 empates (anota 1.2, recibe 1.0). Osciladores: forma +0.03, ataque -0.11, defensa -0.09, diferencia últimos 5 -1.4, estable, RSI10 57.
 - Entre ellos: AFC Bournemouth ganó 1 de 8.
-- Clima: 4 °C, viento 11 km/h, lluvia 0 %.
+- Clima: 4 °C, viento 13 km/h, lluvia 0 %.
 - Mercado: AFC Bournemouth pasó de 58.7 % a 58.5 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AFC Bournemouth: AFC Bournemouth llega con mejor racha que Aston Villa: 1 victoria contra 1 derrota (1.0 pp); Aston Villa perdió su último juego y AFC Bournemouth no (0.9 pp); Aston Villa viene con mejor conversión que AFC Bournemouth (0.8 pp); Aston Villa perdió su último partido por 3 o más (0.8 pp); AFC Bournemouth domina más que Aston Villa en tiros o yardas (0.2 pp).
 - Ángulos. A favor de Aston Villa: a Aston Villa le acaban de cortar una racha de victorias (0.8 pp); Aston Villa ha ganado más juegos cerrados que AFC Bournemouth (0.2 pp); Aston Villa trae más victorias de las que dice su diferencial que AFC Bournemouth (0.0 pp).

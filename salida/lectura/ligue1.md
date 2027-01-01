@@ -22,7 +22,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Marseille: récord 9-0-5, racha W3, últimos 10: 8-2 (anota 2.3, recibe 1.2). Osciladores: forma +0.33, ataque +0.64, defensa -0.25, diferencia últimos 5 +0.4, subiendo, RSI10 87.
 - Brest: récord 6-3-5, racha L2, últimos 10: 5-4, 1 empate (anota 1.7, recibe 1.1). Osciladores: forma +0.12, ataque +0.36, defensa -0.31, diferencia últimos 5 +0.7, estable, RSI10 71.
 - Entre ellos: Brest ganó 4 de 10.
-- Clima: 4 °C, viento 19 km/h, lluvia 0 %.
+- Clima: 4 °C, viento 21 km/h, lluvia 0 %.
 - Mercado: Brest pasó de 49.0 % a 47.1 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Brest: Brest domina más que Marseille en tiros o yardas (0.6 pp); Marseille viene con mejor conversión que Brest (0.2 pp).
 - Ángulos. A favor de Marseille: Brest viene frío y Marseille caliente (3.2 pp); Marseille llega con mejor racha que Brest: 3 victorias contra 2 derrotas (2.0 pp); Brest perdió su último juego y Marseille no (0.9 pp); Brest descansó más que Marseille (0.6 pp); Marseille ha ganado más juegos cerrados que Brest (0.2 pp); Brest perdió cerrado su último juego (0.1 pp); Marseille trae más victorias de las que dice su diferencial que Brest (0.0 pp).
@@ -97,7 +97,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Angers: récord 3-2-9, racha W1, últimos 10: 2-7, 1 empate (anota 0.9, recibe 2.5). Osciladores: forma -0.10, ataque +0.39, defensa +0.79, diferencia últimos 5 -0.8, estable, RSI10 14.
 - Toulouse: récord 4-6-4, racha D1, últimos 10: 4-2, 4 empates (anota 1.6, recibe 1.3). Osciladores: forma +0.20, ataque +0.46, defensa -0.13, diferencia últimos 5 +0.5, subiendo, RSI10 64.
 - Entre ellos: Toulouse ganó 3 de 6.
-- Clima: 7 °C, viento 15 km/h, lluvia 23 %.
+- Clima: 7 °C, viento 15 km/h, lluvia 40 %.
 - Mercado: Toulouse pasó de 79.3 % a 80.0 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Angers: Toulouse viene con mejor conversión que Angers (0.6 pp); Toulouse descansó más que Angers (0.6 pp); Angers llega con mejor racha que Toulouse: 1 victoria contra sin racha (empató) (0.5 pp); Angers trae más victorias de las que dice su diferencial que Toulouse (0.0 pp).
 - Ángulos. A favor de Toulouse: Toulouse domina más que Angers en tiros o yardas (3.8 pp); Angers acaba de cortar una racha de derrotas (2.0 pp); Toulouse ha ganado más juegos cerrados que Angers (0.2 pp).
@@ -135,7 +135,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Nice: récord 6-2-6, racha L2, últimos 10: 6-4 (anota 2.1, recibe 1.4). Osciladores: forma +0.25, ataque +1.47, defensa -0.07, diferencia últimos 5 +0.8, subiendo, RSI10 73.
 - AS Monaco: récord 6-5-3, racha L1, últimos 10: 3-3, 4 empates (anota 1.5, recibe 1.6). Osciladores: forma -0.23, ataque -0.21, defensa +0.39, diferencia últimos 5 -0.1, bajando, RSI10 44.
 - Entre ellos: AS Monaco ganó 4 de 10.
-- Clima: 11 °C, viento 12 km/h, lluvia 8 %.
+- Clima: 11 °C, viento 12 km/h, lluvia 3 %.
 - Mercado: AS Monaco pasó de 64.8 % a 65.1 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AS Monaco: Nice descansó más que AS Monaco (0.6 pp); AS Monaco llega con mejor racha que Nice: 1 derrota contra 2 derrotas (0.5 pp); AS Monaco ha ganado más juegos cerrados que Nice (0.4 pp); Nice perdió cerrado su último juego (0.1 pp); AS Monaco trae más victorias de las que dice su diferencial que Nice (0.0 pp).
 - Ángulos. A favor de Nice: Nice domina más que AS Monaco en tiros o yardas (1.1 pp); AS Monaco viene con mejor conversión que Nice (0.1 pp).

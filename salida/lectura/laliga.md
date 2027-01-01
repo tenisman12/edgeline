@@ -22,7 +22,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Atlético Madrid: récord 12-2-4, racha W1, últimos 10: 6-3, 1 empate (anota 2.1, recibe 1.4). Osciladores: forma +0.03, ataque +0.14, defensa -0.03, diferencia últimos 5 -0.6, estable, RSI10 77.
 - Rayo Vallecano: récord 6-3-8, racha W1, últimos 10: 4-5, 1 empate (anota 1.0, recibe 1.6). Osciladores: forma -0.12, ataque -0.31, defensa +0.14, diferencia últimos 5 +0.4, estable, RSI10 33.
 - Entre ellos: Rayo Vallecano ganó 1 de 10.
-- Clima: 10 °C, viento 24 km/h, lluvia 8 %.
+- Clima: 10 °C, viento 24 km/h, lluvia 20 %.
 - Mercado: Rayo Vallecano pasó de 29.8 % a 26.0 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Atlético Madrid: Rayo Vallecano es el no favorito del derbi (0.3 pp).
 - Ángulos. A favor de Rayo Vallecano: Rayo Vallecano domina más que Atlético Madrid en tiros o yardas (1.9 pp); Atlético Madrid viene con mejor conversión que Rayo Vallecano (0.4 pp); Rayo Vallecano trae más victorias de las que dice su diferencial que Atlético Madrid (0.0 pp); Rayo Vallecano ha ganado más juegos cerrados que Atlético Madrid (0.0 pp).
@@ -60,6 +60,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Valencia: récord 4-5-8, racha L1, últimos 10: 3-3, 4 empates (anota 1.1, recibe 1.2). Osciladores: forma +0.03, ataque -0.08, defensa -0.17, diferencia últimos 5 +0.9, estable, RSI10 46.
 - Levante: récord 2-7-8, racha L1, últimos 10: 1-5, 4 empates (anota 1.1, recibe 1.6). Osciladores: forma -0.25, ataque -0.31, defensa +0.00, diferencia últimos 5 -0.7, bajando, RSI10 22.
 - Entre ellos: Levante ganó 0 de 4.
+- Clima: 19 °C, viento 22 km/h, lluvia 0 %.
 - Mercado: Levante pasó de 51.0 % a 51.4 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Levante: Valencia viene con mejor conversión que Levante (0.8 pp); Valencia descansó más que Levante (0.6 pp); Valencia es el no favorito del derbi (0.3 pp); Levante domina más que Valencia en tiros o yardas (0.1 pp).
 - Ángulos. A favor de Valencia: Valencia ha ganado más juegos cerrados que Levante (0.1 pp); Levante perdió cerrado su último juego (0.1 pp); Valencia trae más victorias de las que dice su diferencial que Levante (0.0 pp).
@@ -128,14 +129,14 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Marcador esperado: Barcelona 3.3, Espanyol 0.8 (total 4.1)
 - Ganador: Barcelona, 84.6 % (línea de la casa sin comisión)
 - Total: Over 3.5, 58.6 % (línea de la casa sin comisión)
-- Hándicap: Espanyol +2.5, 53.5 % (línea de la casa sin comisión)
+- Hándicap: Espanyol +2.5, 53.8 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Barcelona 68.0 %, marcador 2.4 a 1.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Barcelona: récord 17-0-1, racha W8, últimos 10: 9-1 (anota 3.7, recibe 1.1). Osciladores: forma +0.00, ataque +0.28, defensa +0.29, diferencia últimos 5 +1.4, estable, RSI10 96.
 - Espanyol: récord 5-6-6, racha W1, últimos 10: 3-2, 5 empates (anota 0.9, recibe 0.7). Osciladores: forma +0.20, ataque -0.18, defensa -0.50, diferencia últimos 5 +0.8, subiendo, RSI10 67.
 - Entre ellos: Espanyol ganó 0 de 8.
-- Clima: 12 °C, viento 5 km/h, lluvia 25 %.
+- Clima: 12 °C, viento 5 km/h, lluvia 15 %.
 - Mercado: Espanyol pasó de 14.7 % a 7.1 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Barcelona: Barcelona domina más que Espanyol en tiros o yardas (4.4 pp); Barcelona ganó su último juego por mucho (2.1 pp); Barcelona llega con mejor racha que Espanyol: 5 o más victorias contra 1 victoria (2.0 pp); Barcelona trae 5 o más victorias seguidas (1.2 pp); Barcelona ha ganado más juegos cerrados que Espanyol (0.3 pp); Espanyol es el no favorito del derbi (0.3 pp); Barcelona trae más victorias de las que dice su diferencial que Espanyol (0.0 pp).
 - Ángulos. A favor de Espanyol: Barcelona viene con mejor conversión que Espanyol (0.5 pp).
