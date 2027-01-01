@@ -107,3 +107,91 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 - Ángulos. Del total: BABIP en sus juegos (-0.01 carreras); ponches esperados del juego (-0.02 carreras).
 
 _Lectura fija desde 2026-12-31 21:04: ya no cambia._
+
+---
+
+### Brisbane Bandits @ Sydney Blue Sox
+2027-01-02, 01:00 h CDMX · Blacktown International Sportspark
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Abridores: sin anunciar (Brisbane Bandits) y sin anunciar (Sydney Blue Sox).
+- Brisbane Bandits: récord 13-11, racha L1, últimos 10: 7-3 (anota 7.8, recibe 4.5). Osciladores: forma +0.31, ataque +0.74, defensa -0.29, diferencia últimos 5 +3.1, subiendo, RSI10 80.
+- Sydney Blue Sox: récord 7-15, racha W1, últimos 10: 3-7 (anota 3.9, recibe 7.4). Osciladores: forma -0.19, ataque -0.22, defensa +0.51, diferencia últimos 5 -3.3, bajando, RSI10 16.
+- Entre ellos: Sydney Blue Sox ganó 22 de 47.
+- Ángulos. A favor de Brisbane Bandits: Brisbane Bandits trae mejor balance de ponches que Sydney Blue Sox (0.3 pp).
+- Ángulos. A favor de Sydney Blue Sox: Brisbane Bandits viene con mejor conversión que Sydney Blue Sox (1.1 pp); Sydney Blue Sox trae más victorias de las que dice su diferencial que Brisbane Bandits (0.4 pp); Brisbane Bandits juega su partido 3 seguido de visita (0.1 pp).
+- Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (+0.01 carreras).
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Perth Heat @ Adelaide Giants
+2027-01-02, 02:30 h CDMX · Dicolor Australia Stadium
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Abridores: sin anunciar (Perth Heat) y sin anunciar (Adelaide Giants).
+- Perth Heat: récord 8-14, racha L4, últimos 10: 1-9 (anota 3.9, recibe 7.1). Osciladores: forma -0.42, ataque -0.19, defensa +0.48, diferencia últimos 5 -2.3, bajando, RSI10 10.
+- Adelaide Giants: récord 18-6, racha W5, últimos 10: 9-1 (anota 6.7, recibe 3.3). Osciladores: forma +0.35, ataque +0.20, defensa -0.28, diferencia últimos 5 +2.4, subiendo, RSI10 97.
+- Entre ellos: Adelaide Giants ganó 28 de 53.
+- Ángulos. A favor de Adelaide Giants: Adelaide Giants trae mejor balance de ponches que Perth Heat (0.3 pp); Perth Heat juega su partido 3 seguido de visita (0.1 pp).
+- Ángulos. A favor de Perth Heat: Adelaide Giants viene con mejor conversión que Perth Heat (0.5 pp); Adelaide Giants ha ganado más juegos cerrados que Perth Heat (0.2 pp); Perth Heat trae más victorias de las que dice su diferencial que Adelaide Giants (0.1 pp).
+- Ángulos. Del total: BABIP en sus juegos (-0.01 carreras); ponches esperados del juego (-0.02 carreras).
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Brisbane Bandits @ Sydney Blue Sox
+2027-01-02, 19:00 h CDMX · Blacktown International Sportspark
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Abridores: sin anunciar (Brisbane Bandits) y sin anunciar (Sydney Blue Sox).
+- Brisbane Bandits: récord 13-11, racha L1, últimos 10: 7-3 (anota 7.8, recibe 4.5). Osciladores: forma +0.31, ataque +0.74, defensa -0.29, diferencia últimos 5 +3.1, subiendo, RSI10 80.
+- Sydney Blue Sox: récord 7-15, racha W1, últimos 10: 3-7 (anota 3.9, recibe 7.4). Osciladores: forma -0.19, ataque -0.22, defensa +0.51, diferencia últimos 5 -3.3, bajando, RSI10 16.
+- Entre ellos: Sydney Blue Sox ganó 22 de 47.
+- Ángulos. A favor de Brisbane Bandits: Brisbane Bandits trae mejor balance de ponches que Sydney Blue Sox (0.3 pp).
+- Ángulos. A favor de Sydney Blue Sox: Brisbane Bandits viene con mejor conversión que Sydney Blue Sox (1.1 pp); Sydney Blue Sox trae más victorias de las que dice su diferencial que Brisbane Bandits (0.4 pp); Brisbane Bandits juega su partido 4 seguido de visita (0.1 pp).
+- Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (+0.01 carreras).
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Perth Heat @ Adelaide Giants
+2027-01-02, 21:30 h CDMX · Dicolor Australia Stadium
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Abridores: sin anunciar (Perth Heat) y sin anunciar (Adelaide Giants).
+- Perth Heat: récord 8-14, racha L4, últimos 10: 1-9 (anota 3.9, recibe 7.1). Osciladores: forma -0.42, ataque -0.19, defensa +0.48, diferencia últimos 5 -2.3, bajando, RSI10 10.
+- Adelaide Giants: récord 18-6, racha W5, últimos 10: 9-1 (anota 6.7, recibe 3.3). Osciladores: forma +0.35, ataque +0.20, defensa -0.28, diferencia últimos 5 +2.4, subiendo, RSI10 97.
+- Entre ellos: Adelaide Giants ganó 28 de 53.
+- Ángulos. A favor de Adelaide Giants: Adelaide Giants trae mejor balance de ponches que Perth Heat (0.3 pp); Perth Heat juega su partido 4 seguido de visita (0.1 pp).
+- Ángulos. A favor de Perth Heat: Adelaide Giants viene con mejor conversión que Perth Heat (0.5 pp); Adelaide Giants ha ganado más juegos cerrados que Perth Heat (0.2 pp); Perth Heat trae más victorias de las que dice su diferencial que Adelaide Giants (0.1 pp).
+- Ángulos. Del total: BABIP en sus juegos (-0.01 carreras); ponches esperados del juego (-0.02 carreras).
+
+_Lectura preliminar: se fija el día del partido._

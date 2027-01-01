@@ -1,9 +1,9 @@
 {
- "generado": "2027-01-01T03:01:45",
- "escrito": "2027-01-01T03:02:53Z",
+ "generado": "2027-01-01T09:49:26",
+ "escrito": "2027-01-01T09:54:12Z",
  "fechas": [
-  "2026-12-31",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ],
  "tz": "America/Mexico_City",
  "picks_modelo": {
@@ -154,62 +154,244 @@
     "stake": "1,000 MXN solo a 1.88 (-114) o mejor",
     "fija": false
    }
+  ],
+  "2027-01-02": [
+   {
+    "liga": "nfl",
+    "id": "401873158",
+    "fecha": "2027-01-02",
+    "hora": "19:00",
+    "home": "Los Angeles Chargers",
+    "away": "Kansas City Chiefs",
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Total 44.5",
+    "lado": "under",
+    "pick": "Under 44.5",
+    "p": 0.5364,
+    "fuente": "casa y angulos",
+    "decimal": 1.847,
+    "cuota": -118,
+    "casa": "DraftKings",
+    "ev": -0.0093,
+    "cuota_min": 1.87,
+    "cuota_min_americana": -115,
+    "monto_mxn": 1000,
+    "stake": "1,000 MXN solo a 1.87 (-115) o mejor",
+    "fija": false
+   },
+   {
+    "liga": "premier",
+    "id": "401878728",
+    "fecha": "2027-01-02",
+    "hora": "06:30",
+    "home": "Brighton & Hove Albion",
+    "away": "Manchester United",
+    "n": 2,
+    "nivel": "modelo",
+    "mercado": "Ganador",
+    "lado": "home",
+    "pick": "Brighton & Hove Albion gana",
+    "p": 0.5269,
+    "fuente": "casa",
+    "decimal": 1.833,
+    "cuota": -120,
+    "casa": "DraftKings",
+    "ev": -0.0342,
+    "cuota_min": 1.9,
+    "cuota_min_americana": -111,
+    "monto_mxn": 1000,
+    "stake": "1,000 MXN solo a 1.90 (-111) o mejor",
+    "fija": false
+   },
+   {
+    "liga": "premier",
+    "id": "401879179",
+    "fecha": "2027-01-02",
+    "hora": "09:00",
+    "home": "Nottingham Forest",
+    "away": "Fulham",
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Total 2.5",
+    "lado": "under",
+    "pick": "Under 2.5",
+    "p": 0.5263,
+    "fuente": "casa",
+    "decimal": 1.8,
+    "cuota": -125,
+    "casa": "DraftKings",
+    "ev": -0.0527,
+    "cuota_min": 1.91,
+    "cuota_min_americana": -110,
+    "monto_mxn": 1000,
+    "stake": "1,000 MXN solo a 1.91 (-110) o mejor",
+    "fija": false
+   }
   ]
  },
  "ligas": {
   "abl": {
-   "partidos": 2,
+   "partidos": 6,
    "con_modelo": 0,
-   "kb": 59,
+   "kb": 164,
    "archivo": "abl.json"
   },
   "ahl": {
-   "partidos": 3,
-   "con_modelo": 3,
-   "kb": 75,
+   "partidos": 17,
+   "con_modelo": 17,
+   "kb": 421,
    "archivo": "ahl.json"
   },
-  "nba": {
-   "partidos": 6,
-   "con_modelo": 6,
-   "kb": 251,
-   "archivo": "nba.json"
+  "atp": {
+   "partidos": 18,
+   "con_modelo": 8,
+   "kb": 342,
+   "archivo": "atp.json"
   },
-  "ncaafb": {
+  "del": {
    "partidos": 3,
    "con_modelo": 3,
-   "kb": 90,
+   "kb": 76,
+   "archivo": "del.json"
+  },
+  "laliga": {
+   "partidos": 4,
+   "con_modelo": 4,
+   "kb": 168,
+   "archivo": "laliga.json"
+  },
+  "lidom": {
+   "partidos": 2,
+   "con_modelo": 0,
+   "kb": 65,
+   "archivo": "lidom.json"
+  },
+  "ligue1": {
+   "partidos": 5,
+   "con_modelo": 5,
+   "kb": 216,
+   "archivo": "ligue1.json"
+  },
+  "liiga": {
+   "partidos": 8,
+   "con_modelo": 8,
+   "kb": 194,
+   "archivo": "liiga.json"
+  },
+  "lmp": {
+   "partidos": 4,
+   "con_modelo": 0,
+   "kb": 132,
+   "archivo": "lmp.json"
+  },
+  "lvbp": {
+   "partidos": 2,
+   "con_modelo": 0,
+   "kb": 60,
+   "archivo": "lvbp.json"
+  },
+  "nba": {
+   "partidos": 16,
+   "con_modelo": 16,
+   "kb": 627,
+   "archivo": "nba.json",
+   "por_dia": {
+    "2027-01-01": {
+     "archivo": "nba_2027-01-01.json",
+     "partidos": 6,
+     "kb": 269
+    },
+    "2027-01-02": {
+     "archivo": "nba_2027-01-02.json",
+     "partidos": 10,
+     "kb": 358
+    }
+   }
+  },
+  "ncaafb": {
+   "partidos": 7,
+   "con_modelo": 7,
+   "kb": 205,
    "archivo": "ncaafb.json"
   },
   "ncaamb": {
-   "partidos": 1,
-   "con_modelo": 1,
-   "kb": 33,
-   "archivo": "ncaamb.json"
+   "partidos": 18,
+   "con_modelo": 18,
+   "kb": 635,
+   "archivo": "ncaamb.json",
+   "por_dia": {
+    "2027-01-01": {
+     "archivo": "ncaamb_2027-01-01.json",
+     "partidos": 1,
+     "kb": 33
+    },
+    "2027-01-02": {
+     "archivo": "ncaamb_2027-01-02.json",
+     "partidos": 17,
+     "kb": 603
+    }
+   }
+  },
+  "nfl": {
+   "partidos": 2,
+   "con_modelo": 2,
+   "kb": 122,
+   "archivo": "nfl.json"
   },
   "nhl": {
-   "partidos": 5,
-   "con_modelo": 5,
-   "kb": 206,
-   "archivo": "nhl.json"
+   "partidos": 19,
+   "con_modelo": 19,
+   "kb": 726,
+   "archivo": "nhl.json",
+   "por_dia": {
+    "2027-01-01": {
+     "archivo": "nhl_2027-01-01.json",
+     "partidos": 5,
+     "kb": 207
+    },
+    "2027-01-02": {
+     "archivo": "nhl_2027-01-02.json",
+     "partidos": 14,
+     "kb": 520
+    }
+   }
   },
   "premier": {
-   "partidos": 1,
-   "con_modelo": 1,
-   "kb": 45,
+   "partidos": 8,
+   "con_modelo": 8,
+   "kb": 355,
    "archivo": "premier.json"
   },
-  "wta": {
-   "partidos": 10,
-   "con_modelo": 2,
-   "kb": 92,
-   "archivo": "wta.json"
+  "seriea": {
+   "partidos": 5,
+   "con_modelo": 5,
+   "kb": 219,
+   "archivo": "seriea.json"
   },
-  "atp": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "atp.json"
+  "shl": {
+   "partidos": 7,
+   "con_modelo": 7,
+   "kb": 186,
+   "archivo": "shl.json"
+  },
+  "wta": {
+   "partidos": 32,
+   "con_modelo": 12,
+   "kb": 601,
+   "archivo": "wta.json",
+   "por_dia": {
+    "2027-01-01": {
+     "archivo": "wta_2027-01-01.json",
+     "partidos": 18,
+     "kb": 385
+    },
+    "2027-01-02": {
+     "archivo": "wta_2027-01-02.json",
+     "partidos": 14,
+     "kb": 216
+    }
+   }
   },
   "bundesliga": {
    "partidos": 0,
@@ -223,59 +405,17 @@
    "kb": 0,
    "archivo": "champions.json"
   },
-  "del": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "del.json"
-  },
   "kbo": {
    "partidos": 0,
    "con_modelo": 0,
    "kb": 0,
    "archivo": "kbo.json"
   },
-  "laliga": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "laliga.json"
-  },
-  "lidom": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "lidom.json"
-  },
   "ligamx": {
    "partidos": 0,
    "con_modelo": 0,
    "kb": 0,
    "archivo": "ligamx.json"
-  },
-  "ligue1": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "ligue1.json"
-  },
-  "liiga": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "liiga.json"
-  },
-  "lmp": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "lmp.json"
-  },
-  "lvbp": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "lvbp.json"
   },
   "mlb": {
    "partidos": 0,
@@ -289,29 +429,11 @@
    "kb": 0,
    "archivo": "mls.json"
   },
-  "nfl": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "nfl.json"
-  },
   "npb": {
    "partidos": 0,
    "con_modelo": 0,
    "kb": 0,
    "archivo": "npb.json"
-  },
-  "seriea": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "seriea.json"
-  },
-  "shl": {
-   "partidos": 0,
-   "con_modelo": 0,
-   "kb": 0,
-   "archivo": "shl.json"
   }
  },
  "como_leer": "salida/resumen/LEEME.md",
