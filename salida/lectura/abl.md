@@ -84,7 +84,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 - Ángulos. A favor de Sydney Blue Sox: Brisbane Bandits viene con mejor conversión que Sydney Blue Sox (1.1 pp); Sydney Blue Sox trae más victorias de las que dice su diferencial que Brisbane Bandits (0.4 pp); Brisbane Bandits juega su partido 2 seguido de visita (0.0 pp).
 - Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (+0.01 carreras).
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 21:04: ya no cambia._
 
 ---
 
@@ -106,4 +106,4 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 - Ángulos. A favor de Perth Heat: Perth Heat viene frío y Adelaide Giants caliente (3.1 pp); Perth Heat perdió el último cruce contra Adelaide Giants (0.9 pp); Adelaide Giants llega con mejor racha que Perth Heat: 5 o más victorias contra 4 derrotas (0.8 pp); Adelaide Giants trae 5 o más victorias seguidas (0.5 pp); Adelaide Giants viene con mejor conversión que Perth Heat (0.5 pp); Adelaide Giants ha ganado más juegos cerrados que Perth Heat (0.2 pp); Perth Heat trae más victorias de las que dice su diferencial que Adelaide Giants (0.1 pp).
 - Ángulos. Del total: BABIP en sus juegos (-0.01 carreras); ponches esperados del juego (-0.02 carreras).
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 21:04: ya no cambia._

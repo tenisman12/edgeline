@@ -4,191 +4,6 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 
 Acierto de estas lecturas en NHL: 28 de 46 (61 %).
 
-### Washington Capitals @ New York Islanders
-2026-12-30, 15:00 h CDMX · UBS Arena
-
-- Pick 1: **Washington Capitals gana**: 56.4 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
-- Pick 2: **Over 5.5**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
-
-**Predicciones**
-- Marcador esperado: Washington Capitals 3.2, New York Islanders 2.8 (total 6.0)
-- Ganador: Washington Capitals, 56.4 % (línea de la casa sin comisión)
-- Total: Over 5.5, 55.1 % (línea de la casa sin comisión)
-- Hándicap: New York Islanders +1.5, 65.8 % (línea de la casa sin comisión)
-- Goles por equipo: New York Islanders: Under 3.5, 64.6 % (nuestro modelo)
-- Goles por equipo: Washington Capitals: Over 3.5, 50.4 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Washington Capitals 59.9 %, marcador 3.6 a 2.9 (visita, local). Es referencia, no otro pick.
-
-**Análisis**
-- Porteros: Logan Thompson (Washington Capitals, confirmado, +0.05 goles evitados por juego) y Ilya Sorokin (New York Islanders, probable, +0.23 goles evitados por juego).
-- Washington Capitals: récord 21-15, racha W3, últimos 10: 8-2 (anota 4.1, recibe 2.4). Osciladores: forma +0.23, ataque +0.16, defensa -0.29, diferencia últimos 5 -0.3, subiendo, RSI10 79.
-- New York Islanders: récord 19-20, racha W1, últimos 10: 5-5 (anota 2.7, recibe 2.8). Osciladores: forma +0.07, ataque -0.05, defensa -0.09, diferencia últimos 5 +0.8, estable, RSI10 47.
-- Entre ellos: New York Islanders ganó 17 de 40.
-- Bajas. Washington Capitals: Jordan Kyrou (Day-To-Day), Boone Jenner (Injured Reserve). New York Islanders: Bo Horvat (Injured Reserve), Mitchell Chaffee (Out), Anthony Duclair (Injured Reserve), Kyle Palmieri (Injured Reserve), Alexander Romanov (Injured Reserve).
-- Mercado: New York Islanders pasó de 44.9 % a 43.6 % desde la apertura; total de 6.5 a 5.5; 83 % de los boletos al ganador van con Washington Capitals; 71 % de los boletos del total van al Over.
-- Ángulos. A favor de New York Islanders: New York Islanders descansó un día más que Washington Capitals (1.7 pp); Washington Capitals ha rendido más de lo que esperaba el modelo que New York Islanders en sus últimos 10 (1.5 pp); Washington Capitals viene con mejor conversión que New York Islanders (0.9 pp); Washington Capitals llega con mejor racha que New York Islanders: 3 victorias contra 1 victoria (0.4 pp).
-- Ángulos. A favor de Washington Capitals: Washington Capitals domina más que New York Islanders en tiros o yardas (3.8 pp); Washington Capitals trae más victorias de las que dice su diferencial que New York Islanders (0.5 pp); Washington Capitals ha ganado más juegos cerrados que New York Islanders (0.2 pp); Washington Capitals trae más castigos que New York Islanders en su último partido (0.1 pp).
-- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); volumen de tiros en sus juegos (-0.05 goles).
-- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
-
-**Por qué Washington Capitals gana**
-- A favor: nuestro modelo por su cuenta le da 59.9 %; últimos 10: 8 ganados contra 5 del rival; la línea se movió 1.2 puntos hacia este lado.
-- En contra: al momio de hoy (1.70) el valor esperado es -4.0 %.
-
-**Por qué Over 5.5**
-- A favor: nuestro modelo por su cuenta le da 60.4 %; sus últimos 10 juegos promedian 6.0 en total.
-- En contra: la línea del total pasó de 6.5 a 5.5; los ángulos del total suman -0.19; al momio de hoy (1.74) el valor esperado es -4.0 %.
-
-_Lectura fija desde 2026-12-30 10:16: ya no cambia._
-
----
-
-### Buffalo Sabres @ Florida Panthers
-2026-12-30, 18:00 h CDMX · Amerant Bank Arena
-
-- Pick 1: **Florida Panthers gana**: 60.4 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -4.1 %. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
-
-**Predicciones**
-- Marcador esperado: Buffalo Sabres 3.0, Florida Panthers 3.6 (total 6.7)
-- Ganador: Florida Panthers, 60.4 % (línea de la casa sin comisión)
-- Total: Over 6.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Buffalo Sabres +1.5, 60.9 % (línea de la casa sin comisión)
-- Goles por equipo: Florida Panthers: Over 3.5, 53.6 % (nuestro modelo)
-- Goles por equipo: Buffalo Sabres: Under 3.5, 63.1 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Florida Panthers 61.7 %, marcador 3.0 a 3.7 (visita, local). Es referencia, no otro pick.
-
-**Análisis**
-- Porteros: Ukko-Pekka Luukkonen (Buffalo Sabres, sin confirmar, +0.09 goles evitados por juego) y Jacob Markstrom (Florida Panthers, confirmado, +0.08 goles evitados por juego).
-- Buffalo Sabres: récord 20-19, racha L1, últimos 10: 7-3 (anota 3.5, recibe 3.1). Osciladores: forma +0.23, ataque +0.08, defensa -0.04, diferencia últimos 5 +1.3, subiendo, RSI10 60.
-- Florida Panthers: récord 23-16, racha W2, últimos 10: 6-4 (anota 3.8, recibe 3.0). Osciladores: forma +0.05, ataque +0.16, defensa -0.02, diferencia últimos 5 +0.3, estable, RSI10 70.
-- Entre ellos: Florida Panthers ganó 18 de 28.
-- Bajas. Buffalo Sabres: Josh Norris (Out), Mattias Samuelsson (Injured Reserve), Jason Zucker (Injured Reserve), Noah Ostlund (Injured Reserve), Matt Grzelcyk (Injured Reserve). Florida Panthers: Jonah Gadjovich (Injured Reserve).
-- Mercado: Florida Panthers pasó de 59.3 % a 60.4 % desde la apertura; total quieto en 6.5; 91 % de los boletos al ganador van con Florida Panthers; 80 % de los boletos del total van al Over.
-- Ángulos. A favor de Buffalo Sabres: Buffalo Sabres perdió su último juego por 4 o más (1.0 pp); Buffalo Sabres perdió su último juego y Florida Panthers no (0.8 pp); Florida Panthers llega con mejor racha que Buffalo Sabres: 2 victorias contra 1 derrota (0.6 pp); Florida Panthers viene con mejor conversión que Buffalo Sabres (0.1 pp); Buffalo Sabres perdió el último cruce contra Florida Panthers (0.1 pp); Buffalo Sabres trae más victorias de las que dice su diferencial que Florida Panthers (0.0 pp).
-- Ángulos. A favor de Florida Panthers: Florida Panthers domina más que Buffalo Sabres en tiros o yardas (1.1 pp); Buffalo Sabres ha rendido más de lo que esperaba el modelo que Florida Panthers en sus últimos 10 (0.5 pp); a Buffalo Sabres le acaban de cortar una racha de victorias (0.5 pp); Florida Panthers viene de tiempo extra o shootout (0.3 pp); Florida Panthers trae más castigos que Buffalo Sabres en su último partido (0.2 pp); Florida Panthers ha ganado más juegos cerrados que Buffalo Sabres (0.2 pp).
-- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); conversion de tiros en sus juegos (-0.07 goles); volumen de tiros en sus juegos (+0.03 goles).
-- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
-
-**Por qué Florida Panthers gana**
-- A favor: nuestro modelo por su cuenta le da 61.7 %; la línea se movió 1.0 puntos hacia este lado; la suma de ángulos va a favor (+1.0 pp).
-- En contra: últimos 10: 6 ganados contra 7 del rival; al momio de hoy (1.59) el valor esperado es -4.1 %.
-
-_Lectura fija desde 2026-12-30 10:16: ya no cambia._
-
----
-
-### Edmonton Oilers @ Boston Bruins
-2026-12-30, 18:30 h CDMX · TD Garden
-
-- Pick 1: **Edmonton Oilers gana**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
-- Pick 2: **Under 6.5**: 52.2 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
-
-**Predicciones**
-- Marcador esperado: Edmonton Oilers 3.4, Boston Bruins 3.1 (total 6.5)
-- Ganador: Edmonton Oilers, 55.1 % (línea de la casa sin comisión)
-- Total: Under 6.5, 52.2 % (línea de la casa sin comisión)
-- Hándicap: Boston Bruins +1.5, 66.4 % (línea de la casa sin comisión)
-- Goles por equipo: Boston Bruins: Under 3.5, 63.8 % (nuestro modelo)
-- Goles por equipo: Edmonton Oilers: Under 3.5, 54.1 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Edmonton Oilers 56.4 %, marcador 3.4 a 2.9 (visita, local). Es referencia, no otro pick.
-
-**Análisis**
-- Porteros: Devon Levi (Edmonton Oilers, sin confirmar, +0.11 goles evitados por juego) y Michael DiPietro (Boston Bruins, confirmado, +0.23 goles evitados por juego).
-- Edmonton Oilers: récord 28-13, racha L1, últimos 10: 8-2 (anota 3.1, recibe 2.0). Osciladores: forma +0.23, ataque -0.14, defensa -0.34, diferencia últimos 5 +0.3, subiendo, RSI10 76.
-- Boston Bruins: récord 21-18, racha W2, últimos 10: 4-6 (anota 3.0, recibe 3.5). Osciladores: forma -0.12, ataque -0.06, defensa +0.18, diferencia últimos 5 -0.7, estable, RSI10 41.
-- Entre ellos: Boston Bruins ganó 6 de 14.
-- Bajas. Edmonton Oilers: Shakir Mukhamadullin (Injured Reserve), Trent Frederic (Injured Reserve), Frederik Andersen (Injured Reserve), Zach Hyman (Injured Reserve), Filip Hallander (Injured Reserve). Boston Bruins: Will Borgen (Injured Reserve), Hampus Lindholm (Injured Reserve), Nikita Zadorov (Injured Reserve), Elias Lindholm (Injured Reserve).
-- Mercado: Boston Bruins pasó de 45.7 % a 44.9 % desde la apertura; total quieto en 6.5; 87 % de los boletos al ganador van con Edmonton Oilers; 78 % de los boletos del total van al Over.
-- Ángulos. A favor de Boston Bruins: Edmonton Oilers ha rendido más de lo que esperaba el modelo que Boston Bruins en sus últimos 10 (2.0 pp); tercer juego de Edmonton Oilers en 4 noches (1.9 pp); Boston Bruins descansó un día más que Edmonton Oilers (1.7 pp); Edmonton Oilers viene con mejor conversión que Boston Bruins (0.7 pp); Boston Bruins trae más castigos que Edmonton Oilers en su último partido (0.3 pp).
-- Ángulos. A favor de Edmonton Oilers: Edmonton Oilers domina más que Boston Bruins en tiros o yardas (4.2 pp); Edmonton Oilers perdió su último juego y Boston Bruins no (0.8 pp); Boston Bruins llega con mejor racha que Edmonton Oilers: 2 victorias contra 1 derrota (0.6 pp); Edmonton Oilers juega su partido 3 seguido de visita (0.6 pp); Edmonton Oilers trae más victorias de las que dice su diferencial que Boston Bruins (0.4 pp); Edmonton Oilers ha ganado más juegos cerrados que Boston Bruins (0.3 pp).
-- Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.06 goles); castigos del partido anterior contra lo normal (-0.03 goles); volumen de tiros en sus juegos (-0.16 goles).
-- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
-
-**Por qué Edmonton Oilers gana**
-- A favor: nuestro modelo por su cuenta le da 56.4 %; últimos 10: 8 ganados contra 4 del rival; la línea se movió 0.9 puntos hacia este lado; la suma de ángulos va a favor (+2.0 pp).
-- En contra: al momio de hoy (1.74) el valor esperado es -4.0 %.
-
-**Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 57.0 %; sus últimos 10 juegos promedian 5.8 en total; los ángulos del total suman -0.32.
-- En contra: al momio de hoy (1.83) el valor esperado es -4.4 %; es casi un volado: 52.2 %.
-
-_Lectura fija desde 2026-12-30 10:16: ya no cambia._
-
----
-
-### Seattle Kraken @ Vancouver Canucks
-2026-12-30, 20:30 h CDMX · Rogers Arena
-
-- Pick 1: **Over 6.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
-
-**Predicciones**
-- Marcador esperado: Seattle Kraken 3.3, Vancouver Canucks 3.3 (total 6.7)
-- Ganador: Seattle Kraken, 50.4 % (línea de la casa sin comisión)
-- Total: Over 6.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Vancouver Canucks +1.5, 70.5 % (línea de la casa sin comisión)
-- Goles por equipo: Vancouver Canucks: Under 3.5, 60.4 % (nuestro modelo)
-- Goles por equipo: Seattle Kraken: Under 3.5, 60.9 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Vancouver Canucks 50.8 %, marcador 3.1 a 3.1 (visita, local). Es referencia, no otro pick.
-
-**Análisis**
-- Porteros: Joey Daccord (Seattle Kraken, sin confirmar, -0.12 goles evitados por juego) y Leevi Merilainen (Vancouver Canucks, sin confirmar, -0.26 goles evitados por juego).
-- Seattle Kraken: récord 16-21, racha W1, últimos 10: 3-7 (anota 3.8, recibe 3.9). Osciladores: forma -0.10, ataque +0.30, defensa +0.08, diferencia últimos 5 -0.4, estable, RSI10 48.
-- Vancouver Canucks: récord 8-33, racha L2, últimos 10: 2-8 (anota 2.1, recibe 3.3). Osciladores: forma -0.05, ataque -0.26, defensa -0.25, diferencia últimos 5 +1.4, estable, RSI10 23.
-- Entre ellos: Vancouver Canucks ganó 9 de 20.
-- Bajas. Seattle Kraken: Ryker Evans (Injured Reserve), Berkly Catton (Injured Reserve). Vancouver Canucks: Arshdeep Bains (Day-To-Day), Cole Reinhardt (Injured Reserve), Elias Pettersson (Injured Reserve), Jake DeBrusk (Injured Reserve), Zeev Buium (Injured Reserve).
-- Mercado: Vancouver Canucks pasó de 48.3 % a 49.6 % desde la apertura; total quieto en 6.5; 78 % de los boletos al ganador van con Seattle Kraken; 76 % de los boletos del total van al Over.
-- Ángulos. A favor de Seattle Kraken: Vancouver Canucks trae más juegos que Seattle Kraken en los últimos 7 días (1.3 pp); Seattle Kraken trae más victorias de las que dice su diferencial que Vancouver Canucks (0.4 pp); Seattle Kraken ha ganado más juegos cerrados que Vancouver Canucks (0.1 pp).
-- Ángulos. A favor de Vancouver Canucks: Seattle Kraken juega en noches seguidas y Vancouver Canucks descansó (1.9 pp); Vancouver Canucks descansó un día más que Seattle Kraken (1.7 pp); Vancouver Canucks domina más que Seattle Kraken en tiros o yardas (1.7 pp); Seattle Kraken viene con mejor conversión que Vancouver Canucks (1.4 pp); Vancouver Canucks perdió su último juego y Seattle Kraken no (0.8 pp); Seattle Kraken llega con mejor racha que Vancouver Canucks: 1 victoria contra 2 derrotas (0.6 pp); Seattle Kraken ha rendido más de lo que esperaba el modelo que Vancouver Canucks en sus últimos 10 (0.5 pp); Vancouver Canucks trae más castigos que Seattle Kraken en su último partido (0.2 pp); Vancouver Canucks perdió cerrado su último juego (0.2 pp); Vancouver Canucks perdió el último cruce contra Seattle Kraken (0.1 pp).
-- Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (+0.09 goles); castigos del partido anterior contra lo normal (-0.01 goles); conversion de tiros en sus juegos (-0.10 goles); volumen de tiros en sus juegos (-0.10 goles).
-- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
-
-**Por qué Over 6.5**
-- A favor: solo la probabilidad de la lectura.
-- En contra: nuestro modelo por su cuenta le da 41.7 %; los ángulos del total suman -0.34; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
-
-_Lectura fija desde 2026-12-30 10:16: ya no cambia._
-
----
-
-### Toronto Maple Leafs @ Los Angeles Kings
-2026-12-30, 21:00 h CDMX · crypto.com Arena
-
-- Pick 1: **Los Angeles Kings gana**: 60.9 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -4.3 %. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
-- Pick 2: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
-
-**Predicciones**
-- Marcador esperado: Toronto Maple Leafs 2.9, Los Angeles Kings 3.5 (total 6.5)
-- Ganador: Los Angeles Kings, 60.9 % (línea de la casa sin comisión)
-- Total: Under 6.5, 53.2 % (línea de la casa sin comisión)
-- Hándicap: Toronto Maple Leafs +1.5, 60.4 % (línea de la casa sin comisión)
-- Goles por equipo: Los Angeles Kings: Over 3.5, 51.0 % (nuestro modelo)
-- Goles por equipo: Toronto Maple Leafs: Under 3.5, 69.3 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Los Angeles Kings 64.5 %, marcador 2.7 a 3.6 (visita, local). Es referencia, no otro pick.
-
-**Análisis**
-- Porteros: Sergei Bobrovsky (Toronto Maple Leafs, sin confirmar, -0.13 goles evitados por juego) y Anton Forsberg (Los Angeles Kings, sin confirmar, +0.11 goles evitados por juego).
-- Toronto Maple Leafs: récord 13-28, racha W1, últimos 10: 2-8 (anota 2.1, recibe 3.4). Osciladores: forma -0.10, ataque -0.29, defensa -0.08, diferencia últimos 5 -1.0, estable, RSI10 19.
-- Los Angeles Kings: récord 17-20, racha W3, últimos 10: 5-5 (anota 3.6, recibe 3.2). Osciladores: forma +0.05, ataque +0.24, defensa +0.02, diferencia últimos 5 +1.8, estable, RSI10 58.
-- Entre ellos: Los Angeles Kings ganó 7 de 15.
-- Bajas. Toronto Maple Leafs: Miles Wood (Injured Reserve), Marshall Rifai (Injured Reserve), Max Domi (Injured Reserve), Elvis Merzlikins (Injured Reserve), William Villeneuve (Injured Reserve). Los Angeles Kings: Mikey Anderson (Injured Reserve), Darcy Kuemper (Injured Reserve).
-- Mercado: Los Angeles Kings pasó de 63.1 % a 60.9 % desde la apertura; total quieto en 6.5; 88 % de los boletos al ganador van con Los Angeles Kings; 84 % de los boletos del total van al Over.
-- Ángulos. A favor de Los Angeles Kings: Los Angeles Kings domina más que Toronto Maple Leafs en tiros o yardas (4.1 pp); Toronto Maple Leafs juega en noches seguidas y Los Angeles Kings descansó (1.9 pp); Los Angeles Kings descansó un día más que Toronto Maple Leafs (1.7 pp); Los Angeles Kings ha ganado más juegos cerrados que Toronto Maple Leafs (1.4 pp); Los Angeles Kings trae más victorias de las que dice su diferencial que Toronto Maple Leafs (0.5 pp); Toronto Maple Leafs acaba de cortar una racha de derrotas (0.4 pp); Los Angeles Kings trae más castigos que Toronto Maple Leafs en su último partido (0.3 pp).
-- Ángulos. A favor de Toronto Maple Leafs: Los Angeles Kings ha rendido más de lo que esperaba el modelo que Toronto Maple Leafs en sus últimos 10 (1.2 pp); Toronto Maple Leafs juega su partido 4 seguido de visita (0.8 pp); Los Angeles Kings viene con mejor conversión que Toronto Maple Leafs (0.8 pp); Los Angeles Kings llega con mejor racha que Toronto Maple Leafs: 3 victorias contra 1 victoria (0.4 pp); Toronto Maple Leafs perdió el último cruce contra Los Angeles Kings (0.1 pp).
-- Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (+0.06 goles); castigos del partido anterior contra lo normal (-0.01 goles); conversion de tiros en sus juegos (+0.02 goles); volumen de tiros en sus juegos (+0.04 goles).
-- Ángulos corregidos a las 11:19 h; el pick y su probabilidad son los mismos.
-
-**Por qué Los Angeles Kings gana**
-- A favor: nuestro modelo por su cuenta le da 64.5 %; últimos 10: 5 ganados contra 2 del rival; la suma de ángulos va a favor (+5.4 pp).
-- En contra: la línea se movió 2.2 puntos hacia el rival; al momio de hoy (1.57) el valor esperado es -4.3 %.
-
-**Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 57.0 %; sus últimos 10 juegos promedian 6.2 en total; los ángulos del total suman -0.11.
-- En contra: al momio de hoy (1.80) el valor esperado es -4.2 %; es casi un volado: 53.2 %.
-
-_Lectura fija desde 2026-12-30 10:16: ya no cambia._
-
----
-
 ### Pittsburgh Penguins @ Ottawa Senators
 2026-12-31, 13:00 h CDMX · Canadian Tire Centre
 
@@ -520,8 +335,6 @@ _Lectura fija desde 2026-12-31 09:43: ya no cambia._
 ### Florida Panthers @ Nashville Predators
 2027-01-01, 13:00 h CDMX · Bridgestone Arena
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
 - Pick 1, total: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 - Pick 2, moneyline: **Florida Panthers gana**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 - **El mejor de los dos: Under 6.5.** Es más probable: 54.3 % contra 53.2 %; valor esperado -4.0 % contra -4.2 %. A su momio de hoy no conviene: solo desde 1.85.
@@ -560,8 +373,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Boston Bruins @ Chicago Blackhawks
 2027-01-01, 14:00 h CDMX · United Center
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Boston Bruins gana**: 58.3 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -4.1 %. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor.
 - Pick 2, total: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
@@ -602,8 +413,6 @@ _Lectura preliminar: se fija el día del partido._
 ### New Jersey Devils @ Anaheim Ducks
 2027-01-01, 15:00 h CDMX · Honda Center
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
 - Pick 1, moneyline: **New Jersey Devils gana**: 57.2 % de probabilidad, momio 1.68 (-148) en DraftKings, EV -4.1 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
 - Pick 2, total: **Over 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 - **El mejor de los dos: New Jersey Devils gana.** Es más probable: 57.2 % contra 54.3 %; valor esperado -4.1 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.75.
@@ -643,8 +452,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Philadelphia Flyers @ San Jose Sharks
 2027-01-01, 15:00 h CDMX · SAP Center at San Jose
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
 - Pick 1, total: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 - Pick 2, moneyline: **Philadelphia Flyers gana**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 - **El mejor de los dos: Under 6.5.** Es más probable: 53.2 % contra 50.4 %; valor esperado -4.2 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.88.
@@ -683,8 +490,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Minnesota Wild @ Pittsburgh Penguins
 2027-01-01, 17:00 h CDMX · PPG Paints Arena
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Minnesota Wild gana**: 63.1 % de probabilidad, momio 1.52 (-192) en DraftKings, EV -4.0 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
 - Pick 2, total: **Under 6.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.

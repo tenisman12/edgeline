@@ -38,128 +38,6 @@
   "angulos": "'angulos' de cada partido: angulos situacionales activos (nucleo/angulos.py) con su medicion fuera de muestra (modelos/angulos_medidos.json). efecto_pp = cuanto rindio el equipo al que apunta el angulo contra el modelo. Ninguno paso la validacion: no cambian p ni EV. 'angulos_conteo' = cuantos favorecen a cada lado (los de menos de 1 pp no cuentan). Se miden en vivo en salida/angulos_vivo.json."
  },
  "picks_modelo": {
-  "2026-12-30": [
-   {
-    "liga": "lmp",
-    "id": "mlbapi-850237",
-    "fecha": "2026-12-30",
-    "hora": "20:30",
-    "home": "Algodoneros de Guasave",
-    "away": "Caneros de los Mochis",
-    "n": 1,
-    "nivel": "selecto",
-    "mercado": "Total 10",
-    "lado": "under",
-    "pick": "Under 10",
-    "p": 0.6022,
-    "fuente": "modelo LMP",
-    "decimal": 1.847,
-    "cuota": -118,
-    "casa": null,
-    "ev": 0.1123,
-    "cuota_min": 1.67,
-    "cuota_min_americana": -149,
-    "monto_mxn": 1000,
-    "stake": "1,000 MXN",
-    "fija": true
-   },
-   {
-    "liga": "lmp",
-    "id": "mlbapi-850219",
-    "fecha": "2026-12-30",
-    "hora": "20:10",
-    "home": "Yaquis de Obregon",
-    "away": "Venados de Mazatlan",
-    "n": 1,
-    "nivel": "selecto",
-    "mercado": "Total 10",
-    "lado": "under",
-    "pick": "Under 10",
-    "p": 0.632,
-    "fuente": "modelo LMP",
-    "decimal": 1.84,
-    "cuota": -119,
-    "casa": null,
-    "ev": 0.1629,
-    "cuota_min": 1.59,
-    "cuota_min_americana": -169,
-    "monto_mxn": 1000,
-    "stake": "1,000 MXN",
-    "fija": true
-   },
-   {
-    "liga": "nhl",
-    "id": "401893034",
-    "fecha": "2026-12-30",
-    "hora": "21:00",
-    "home": "Los Angeles Kings",
-    "away": "Toronto Maple Leafs",
-    "n": 2,
-    "nivel": "modelo",
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.5325,
-    "fuente": "casa",
-    "decimal": 1.8,
-    "cuota": -125,
-    "casa": "DraftKings",
-    "ev": -0.0415,
-    "cuota_min": 1.88,
-    "cuota_min_americana": -114,
-    "monto_mxn": 1000,
-    "stake": "1,000 MXN solo a 1.88 (-114) o mejor",
-    "fija": true
-   },
-   {
-    "liga": "premier",
-    "id": "401879189",
-    "fecha": "2026-12-30",
-    "hora": "14:15",
-    "home": "Ipswich Town",
-    "away": "Chelsea",
-    "n": 2,
-    "nivel": "modelo",
-    "mercado": "Total 2.5",
-    "lado": "over",
-    "pick": "Over 2.5",
-    "p": 0.5263,
-    "fuente": "casa",
-    "decimal": 1.8,
-    "cuota": -125,
-    "casa": "DraftKings",
-    "ev": -0.0527,
-    "cuota_min": 1.91,
-    "cuota_min_americana": -110,
-    "monto_mxn": 1000,
-    "stake": "1,000 MXN solo a 1.91 (-110) o mejor",
-    "fija": true
-   },
-   {
-    "liga": "premier",
-    "id": "401879193",
-    "fecha": "2026-12-30",
-    "hora": "13:30",
-    "home": "Crystal Palace",
-    "away": "AFC Bournemouth",
-    "n": 1,
-    "nivel": "modelo",
-    "mercado": "Total 2.5",
-    "lado": "over",
-    "pick": "Over 2.5",
-    "p": 0.5263,
-    "fuente": "casa",
-    "decimal": 1.8,
-    "cuota": -125,
-    "casa": "DraftKings",
-    "ev": -0.0527,
-    "cuota_min": 1.91,
-    "cuota_min_americana": -110,
-    "monto_mxn": 1000,
-    "stake": "1,000 MXN solo a 1.91 (-110) o mejor",
-    "fija": true
-   }
-  ],
   "2026-12-31": [
    {
     "liga": "ncaafb",
@@ -746,7 +624,7 @@
      "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
     ]
    },
-   "lectura_estado": "preliminar"
+   "lectura_estado": "fija"
   },
   {
    "liga": "wta",
@@ -1094,7 +972,7 @@
      "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
     ]
    },
-   "lectura_estado": "preliminar"
+   "lectura_estado": "fija"
   },
   {
    "liga": "abl",
@@ -2972,10 +2850,7 @@
     "cuota_min": 1.95,
     "cuota_min_americana": -105,
     "monto_mxn": 1000,
-    "stake": "0 MXN hasta que se corrija el dato",
-    "en_revision": [
-     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
-    ]
+    "stake": "1,000 MXN solo a 1.95 (-105) o mejor"
    },
    "pick_2": {
     "n": 2,
@@ -2993,10 +2868,7 @@
     "linea_modelo": true,
     "cuota_min_americana": -132,
     "monto_mxn": 1000,
-    "stake": "0 MXN hasta que se corrija el dato",
-    "en_revision": [
-     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
-    ]
+    "stake": "1,000 MXN solo a 1.76 (-132) o mejor"
    },
    "lectura_estado": "preliminar"
   },
@@ -6670,11 +6542,7 @@
     "cuota_min": 1.01,
     "cuota_min_americana": -10000,
     "monto_mxn": 1000,
-    "stake": "0 MXN hasta que se corrija el dato",
-    "en_revision": [
-     "probabilidad del modelo fuera de rango",
-     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
-    ]
+    "stake": "1,000 MXN solo a 1.01 (-10000) o mejor"
    },
    "pick_2": null,
    "lectura_estado": "preliminar"
@@ -9736,10 +9604,7 @@
     "cuota_min": 1.16,
     "cuota_min_americana": -625,
     "monto_mxn": 1000,
-    "stake": "0 MXN hasta que se corrija el dato",
-    "en_revision": [
-     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
-    ]
+    "stake": "1,000 MXN solo a 1.16 (-625) o mejor"
    },
    "pick_2": null,
    "lectura_estado": "preliminar"
@@ -11348,10 +11213,7 @@
     "cuota_min": 1.95,
     "cuota_min_americana": -105,
     "monto_mxn": 1000,
-    "stake": "0 MXN hasta que se corrija el dato",
-    "en_revision": [
-     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
-    ]
+    "stake": "1,000 MXN solo a 1.95 (-105) o mejor"
    },
    "pick_2": {
     "n": 2,
@@ -11369,10 +11231,7 @@
     "linea_modelo": true,
     "cuota_min_americana": -132,
     "monto_mxn": 1000,
-    "stake": "0 MXN hasta que se corrija el dato",
-    "en_revision": [
-     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
-    ]
+    "stake": "1,000 MXN solo a 1.76 (-132) o mejor"
    },
    "lectura_estado": "preliminar"
   },
@@ -11986,10 +11845,7 @@
     "cuota_min": 1.57,
     "cuota_min_americana": -175,
     "monto_mxn": 1000,
-    "stake": "0 MXN hasta que se corrija el dato",
-    "en_revision": [
-     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
-    ]
+    "stake": "1,000 MXN solo a 1.57 (-175) o mejor"
    },
    "pick_2": {
     "n": 2,
@@ -12007,10 +11863,7 @@
     "linea_modelo": true,
     "cuota_min_americana": -132,
     "monto_mxn": 1000,
-    "stake": "0 MXN hasta que se corrija el dato",
-    "en_revision": [
-     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
-    ]
+    "stake": "1,000 MXN solo a 1.76 (-132) o mejor"
    },
    "lectura_estado": "preliminar"
   },
@@ -12532,10 +12385,7 @@
     "cuota_min": 1.36,
     "cuota_min_americana": -278,
     "monto_mxn": 1000,
-    "stake": "0 MXN hasta que se corrija el dato",
-    "en_revision": [
-     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
-    ]
+    "stake": "1,000 MXN solo a 1.36 (-278) o mejor"
    },
    "pick_2": null,
    "lectura_estado": "preliminar"
@@ -13036,10 +12886,7 @@
     "cuota_min": 1.5,
     "cuota_min_americana": -200,
     "monto_mxn": 1000,
-    "stake": "0 MXN hasta que se corrija el dato",
-    "en_revision": [
-     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)"
-    ]
+    "stake": "1,000 MXN solo a 1.50 (-200) o mejor"
    },
    "pick_2": null,
    "lectura_estado": "preliminar"

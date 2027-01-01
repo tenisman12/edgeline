@@ -248,7 +248,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 - Mia Wan: sin dato de forma.
 - Clima: 33 °C, viento 10 km/h, lluvia 0 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 21:04: ya no cambia._
 
 ---
 
@@ -281,7 +281,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 59.4 %.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 21:04: ya no cambia._
 
 ---
 
@@ -314,14 +314,12 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 64.9 %.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 21:04: ya no cambia._
 
 ---
 
 ### TBD @ TBD
 2027-01-01, 23:00 h CDMX
-
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -339,7 +337,21 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-01, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- TBD: sin dato de forma.
+- TBD: sin dato de forma.
+- Clima: 28 °C, viento 11 km/h, lluvia 24 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### TBD @ TBD
+2027-01-01, 23:00 h CDMX
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -357,8 +369,6 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-01, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
 - Pick: pendiente, todavía no hay modelo ni momio.
 
 **Predicciones**
@@ -375,8 +385,6 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-01, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
 - Pick: pendiente, todavía no hay modelo ni momio.
 
 **Predicciones**
@@ -392,26 +400,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### TBD @ TBD
 2027-01-01, 23:00 h CDMX
-
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
-- Pick: pendiente, todavía no hay modelo ni momio.
-
-**Predicciones**
-
-**Análisis**
-- TBD: sin dato de forma.
-- TBD: sin dato de forma.
-- Clima: 28 °C, viento 11 km/h, lluvia 24 %.
-
-_Lectura preliminar: se fija el día del partido._
-
----
-
-### TBD @ TBD
-2027-01-01, 23:00 h CDMX
-
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
