@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en AHL: 19 de 26 (73 %).
+Acierto de estas lecturas en AHL: 25 de 34 (74 %).
 
 ### Providence Bruins @ Wilkes-Barre/Scranton Penguins
 2026-12-30, 17:35 h CDMX · Mohegan Arena at Casey Plaza
@@ -556,8 +556,10 @@ _Lectura fija desde 2026-12-31 16:12: ya no cambia._
 ### Charlotte Checkers @ Toronto Marlies
 2027-01-01, 13:00 h CDMX · Coca-Cola Coliseum
 
-- Pick 1, moneyline: **Toronto Marlies gana**: 51.3 % de probabilidad, sin momio todavía. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Toronto Marlies gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Toronto Marlies gana**: 51.3 % de probabilidad, sin momio todavía. Conviene desde 1.95 (-105). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Toronto Marlies gana.** Aunque es menos probable: 51.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
 
 **Predicciones**
@@ -566,7 +568,7 @@ _Lectura fija desde 2026-12-31 16:12: ya no cambia._
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: Charlotte Checkers +1.5, 70.0 % (promedio histórico de la liga)
 - Goles por equipo: Toronto Marlies: Under 3.5, 62.7 % (nuestro modelo recalibrado)
-- Goles por equipo: Charlotte Checkers: Over 2.5, 58.0 % (nuestro modelo)
+- Goles por equipo: Charlotte Checkers: Under 3.5, 64.3 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Toronto Marlies 51.3 %, marcador 2.9 a 3.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -592,30 +594,35 @@ _Lectura preliminar: se fija el día del partido._
 ### Calgary Wranglers @ Manitoba Moose
 2027-01-01, 18:00 h CDMX · Canada Life Centre
 
-- Pick 1, moneyline: **Calgary Wranglers gana**: 50.3 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
-- **El mejor de los dos: Calgary Wranglers gana.** Aunque es menos probable: 50.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
+**EN REVISIÓN: no jugar todavía Calgary Wranglers gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Calgary Wranglers gana**: 51.4 % de probabilidad, sin momio todavía. Conviene desde 1.95 (-105). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Calgary Wranglers gana.** Aunque es menos probable: 51.4 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
 
 **Predicciones**
-- Marcador esperado: Calgary Wranglers 3.0, Manitoba Moose 3.0 (total 6.1)
-- Ganador: Calgary Wranglers, 50.3 % (nuestro modelo)
+- Marcador esperado: Calgary Wranglers 3.1, Manitoba Moose 3.0 (total 6.0)
+- Ganador: Calgary Wranglers, 51.4 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
-- Hándicap: Manitoba Moose +1.5, 75.2 % (nuestro modelo)
-- Goles por equipo: Manitoba Moose: Under 3.5, 63.3 % (nuestro modelo recalibrado)
-- Goles por equipo: Calgary Wranglers: Over 2.5, 59.2 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Calgary Wranglers 50.3 %, marcador 3.0 a 3.1 (visita, local). Es referencia, no otro pick.
+- Hándicap: Manitoba Moose +1.5, 74.2 % (nuestro modelo)
+- Goles por equipo: Manitoba Moose: Under 3.5, 64.0 % (nuestro modelo recalibrado)
+- Goles por equipo: Calgary Wranglers: Under 3.5, 62.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Calgary Wranglers 51.4 %, marcador 3.0 a 3.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Calgary Wranglers: récord 21-13, racha L1, últimos 10: 8-2 (anota 3.9, recibe 2.4). Osciladores: forma +0.38, ataque +0.27, defensa -0.27, diferencia últimos 5 +1.1, subiendo, RSI10 83.
-- Manitoba Moose: récord 21-14, racha W1, últimos 10: 5-5 (anota 3.4, recibe 3.4). Osciladores: forma -0.05, ataque +0.14, defensa +0.14, diferencia últimos 5 -1.2, estable, RSI10 50.
+- Manitoba Moose: récord 21-15, racha L1, últimos 10: 4-6 (anota 3.0, recibe 3.4). Osciladores: forma -0.17, ataque +0.00, defensa +0.16, diferencia últimos 5 -1.2, bajando, RSI10 41.
 - Entre ellos: Manitoba Moose ganó 4 de 12.
+- Ángulos. A favor de Calgary Wranglers: Manitoba Moose juega en noches seguidas en casa y Calgary Wranglers descansó (1.8 pp); tercer juego de Manitoba Moose en 4 noches (1.5 pp).
+- Ángulos. A favor de Manitoba Moose: Calgary Wranglers descansó un día más que Manitoba Moose (0.2 pp).
+- Ángulos. Del total: segunda noche (+0.08 goles); juegos de los dos en 7 dias contra lo normal (-0.01 goles).
 
 **Por qué Calgary Wranglers gana**
-- A favor: nuestro modelo por su cuenta le da 50.3 %; últimos 10: 8 ganados contra 5 del rival.
-- En contra: es casi un volado: 50.3 %.
+- A favor: nuestro modelo por su cuenta le da 51.4 %; últimos 10: 8 ganados contra 4 del rival; la suma de ángulos va a favor (+1.7 pp).
+- En contra: es casi un volado: 51.4 %.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 59.4 %.
+- A favor: nuestro modelo por su cuenta le da 59.9 %; sus últimos 10 juegos promedian 6.3 en total.
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -625,8 +632,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Lehigh Valley Phantoms @ Wilkes-Barre/Scranton Penguins
 2027-01-01, 18:05 h CDMX · Mohegan Arena at Casey Plaza
 
-- Pick 1, moneyline: **Wilkes-Barre/Scranton Penguins gana**: 63.7 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 1,000 MXN solo a 1.57 (-175) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Wilkes-Barre/Scranton Penguins gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Wilkes-Barre/Scranton Penguins gana**: 63.7 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Wilkes-Barre/Scranton Penguins gana.** Es más probable: 63.7 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -635,7 +644,7 @@ _Lectura preliminar: se fija el día del partido._
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: Lehigh Valley Phantoms +1.5, 64.9 % (promedio histórico de la liga)
 - Goles por equipo: Wilkes-Barre/Scranton Penguins: Under 3.5, 57.1 % (nuestro modelo recalibrado)
-- Goles por equipo: Lehigh Valley Phantoms: Under 2.5, 50.5 % (nuestro modelo)
+- Goles por equipo: Lehigh Valley Phantoms: Under 3.5, 72.0 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Wilkes-Barre/Scranton Penguins 63.7 %, marcador 2.6 a 3.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**

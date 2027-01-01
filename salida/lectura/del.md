@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en DEL: 3 de 7 (43 %).
+Acierto de estas lecturas en DEL: 4 de 9 (44 %).
 
 ### Iserlohn Roosters @ ERC Ingolstadt
 2026-12-30, 12:30 h CDMX

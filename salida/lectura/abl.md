@@ -69,6 +69,8 @@ _Lectura fija desde 2026-12-31 01:09: ya no cambia._
 ### Brisbane Bandits @ Sydney Blue Sox
 2027-01-01, 02:00 h CDMX · Blacktown International Sportspark
 
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
 - Pick: pendiente, todavía no hay modelo ni momio.
 
 **Predicciones**
@@ -88,6 +90,8 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Perth Heat @ Adelaide Giants
 2027-01-01, 02:30 h CDMX · Dicolor Australia Stadium
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 

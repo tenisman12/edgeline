@@ -205,8 +205,10 @@ _Lectura fija desde 2026-12-31 16:12: ya no cambia._
 ### Storm Hunter @ Zhang Shuai
 2026-12-31, 21:00 h CDMX
 
-- Pick 1, moneyline: **Zhang Shuai gana**: 54.2 % de probabilidad, sin momio todavía. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
-- Pick 2, total: **Under 22.5**: 59.4 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Zhang Shuai gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Zhang Shuai gana**: 54.2 % de probabilidad, sin momio todavía. Conviene desde 1.85 (-118). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 22.5**: 59.4 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Zhang Shuai gana.** Aunque es menos probable: 54.2 % contra 59.4 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -218,7 +220,7 @@ _Lectura fija desde 2026-12-31 16:12: ya no cambia._
 **Análisis**
 - Storm Hunter: récord sin dato, racha W1. Osciladores: sin señal.
 - Zhang Shuai: récord sin dato, racha L2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 31 °C, viento 9 km/h, lluvia 22 %.
+- Clima: 33 °C, viento 10 km/h, lluvia 0 %.
 
 **Por qué Zhang Shuai gana**
 - A favor: nuestro modelo por su cuenta le da 54.2 %.
@@ -235,6 +237,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Elizara Yaneva @ Mia Wan
 2026-12-31, 21:00 h CDMX
 
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
 - Pick: pendiente, todavía no hay modelo ni momio.
 
 **Predicciones**
@@ -242,7 +246,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Elizara Yaneva: sin dato de forma.
 - Mia Wan: sin dato de forma.
-- Clima: 31 °C, viento 9 km/h, lluvia 22 %.
+- Clima: 33 °C, viento 10 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -251,8 +255,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Katarzyna Kawa @ Jil Teichmann
 2026-12-31, 21:00 h CDMX
 
-- Pick 1, moneyline: **Jil Teichmann gana**: 53.5 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 1,000 MXN solo a 1.87 (-115) o mejor.
-- Pick 2, total: **Under 22.5**: 59.4 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Jil Teichmann gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Jil Teichmann gana**: 53.5 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 22.5**: 59.4 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Jil Teichmann gana.** Aunque es menos probable: 53.5 % contra 59.4 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -265,7 +271,7 @@ _Lectura preliminar: se fija el día del partido._
 - Katarzyna Kawa: récord sin dato, racha L2. Osciladores: forma -0.12, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Jil Teichmann: récord sin dato, racha L4. Osciladores: forma -0.11, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Jil Teichmann ganó 0 de 1.
-- Clima: 31 °C, viento 9 km/h, lluvia 22 %.
+- Clima: 33 °C, viento 10 km/h, lluvia 0 %.
 
 **Por qué Jil Teichmann gana**
 - A favor: nuestro modelo por su cuenta le da 53.5 %.
@@ -280,10 +286,12 @@ _Lectura preliminar: se fija el día del partido._
 ---
 
 ### Teodora Kostovic @ Maria Timofeeva
-2026-12-31, 21:00 h CDMX
+2026-12-31, 21:30 h CDMX
 
-- Pick 1, moneyline: **Maria Timofeeva gana**: 71.6 % de probabilidad, sin momio todavía. Conviene desde 1.40 (-250). Monto: 1,000 MXN solo a 1.40 (-250) o mejor.
-- Pick 2, total: **Under 22.5**: 64.9 % de probabilidad, sin momio todavía. Conviene desde 1.55 (-182). Monto: 1,000 MXN solo a 1.55 (-182) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Maria Timofeeva gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Maria Timofeeva gana**: 71.6 % de probabilidad, sin momio todavía. Conviene desde 1.40 (-250). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 22.5**: 64.9 % de probabilidad, sin momio todavía. Conviene desde 1.55 (-182). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Maria Timofeeva gana.** Es más probable: 71.6 % contra 64.9 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -296,7 +304,7 @@ _Lectura preliminar: se fija el día del partido._
 - Teodora Kostovic: récord sin dato, racha L1. Osciladores: sin señal.
 - Maria Timofeeva: récord sin dato, racha L3. Osciladores: forma +0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Maria Timofeeva ganó 1 de 1.
-- Clima: 31 °C, viento 9 km/h, lluvia 22 %.
+- Clima: 33 °C, viento 10 km/h, lluvia 0 %.
 
 **Por qué Maria Timofeeva gana**
 - A favor: nuestro modelo por su cuenta le da 71.6 %.
@@ -313,6 +321,8 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-01, 23:00 h CDMX
 
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
 - Pick: pendiente, todavía no hay modelo ni momio.
 
 **Predicciones**
@@ -320,7 +330,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 12 km/h, lluvia 6 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 24 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -329,6 +339,8 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-01, 23:00 h CDMX
 
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
 - Pick: pendiente, todavía no hay modelo ni momio.
 
 **Predicciones**
@@ -336,7 +348,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 12 km/h, lluvia 6 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 24 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -345,6 +357,8 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-01, 23:00 h CDMX
 
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
 - Pick: pendiente, todavía no hay modelo ni momio.
 
 **Predicciones**
@@ -352,7 +366,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 12 km/h, lluvia 6 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 24 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -361,6 +375,8 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-01, 23:00 h CDMX
 
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
 - Pick: pendiente, todavía no hay modelo ni momio.
 
 **Predicciones**
@@ -368,7 +384,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 12 km/h, lluvia 6 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 24 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -377,6 +393,8 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-01, 23:00 h CDMX
 
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
 - Pick: pendiente, todavía no hay modelo ni momio.
 
 **Predicciones**
@@ -384,7 +402,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 12 km/h, lluvia 6 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 24 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -393,6 +411,8 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-01, 23:00 h CDMX
 
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
 - Pick: pendiente, todavía no hay modelo ni momio.
 
 **Predicciones**
@@ -400,6 +420,6 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 12 km/h, lluvia 6 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 24 %.
 
 _Lectura preliminar: se fija el día del partido._

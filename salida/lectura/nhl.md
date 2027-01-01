@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NHL: 26 de 42 (62 %).
+Acierto de estas lecturas en NHL: 28 de 46 (61 %).
 
 ### Washington Capitals @ New York Islanders
 2026-12-30, 15:00 h CDMX · UBS Arena
@@ -520,6 +520,8 @@ _Lectura fija desde 2026-12-31 09:43: ya no cambia._
 ### Florida Panthers @ Nashville Predators
 2027-01-01, 13:00 h CDMX · Bridgestone Arena
 
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
 - Pick 1, total: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 - Pick 2, moneyline: **Florida Panthers gana**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 - **El mejor de los dos: Under 6.5.** Es más probable: 54.3 % contra 53.2 %; valor esperado -4.0 % contra -4.2 %. A su momio de hoy no conviene: solo desde 1.85.
@@ -539,7 +541,7 @@ _Lectura fija desde 2026-12-31 09:43: ya no cambia._
 - Nashville Predators: récord 21-19, racha W1, últimos 10: 6-4 (anota 3.5, recibe 3.1). Osciladores: forma +0.12, ataque +0.12, defensa +0.05, diferencia últimos 5 +0.1, estable, RSI10 59.
 - Entre ellos: Nashville Predators ganó 9 de 23.
 - Bajas. Florida Panthers: Jonah Gadjovich (Injured Reserve). Nashville Predators: Ross Colton (Day-To-Day).
-- Mercado: Nashville Predators pasó de 47.8 % a 46.8 % desde la apertura; total quieto en 6.5; 86 % de los boletos al ganador van con Florida Panthers; 81 % de los boletos del total van al Over.
+- Mercado: Nashville Predators pasó de 47.8 % a 46.8 % desde la apertura; total quieto en 6.5; 87 % de los boletos al ganador van con Florida Panthers; 75 % de los boletos del total van al Over.
 - Ángulos. A favor de Florida Panthers: Florida Panthers domina más que Nashville Predators en tiros o yardas (1.3 pp); Florida Panthers ha ganado más juegos cerrados que Nashville Predators (1.3 pp); Florida Panthers trae más victorias de las que dice su diferencial que Nashville Predators (0.3 pp); Florida Panthers trae más castigos que Nashville Predators en su último partido (0.3 pp).
 - Ángulos. A favor de Nashville Predators: Nashville Predators descansó un día más que Florida Panthers (1.7 pp); Florida Panthers ha rendido más de lo que esperaba el modelo que Nashville Predators en sus últimos 10 (0.5 pp); Florida Panthers llega con mejor racha que Nashville Predators: 3 victorias contra 1 victoria (0.4 pp); Florida Panthers viene con mejor conversión que Nashville Predators (0.3 pp); Nashville Predators perdió el último cruce contra Florida Panthers (0.1 pp).
 - Ángulos. Del total: conversion de tiros en sus juegos (-0.01 goles); volumen de tiros en sus juegos (+0.18 goles).
@@ -559,14 +561,16 @@ _Lectura preliminar: se fija el día del partido._
 ### Boston Bruins @ Chicago Blackhawks
 2027-01-01, 14:00 h CDMX · United Center
 
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
 - Pick 1, moneyline: **Boston Bruins gana**: 58.3 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -4.1 %. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor.
-- Pick 2, total: **Under 6.5**: 52.6 % de probabilidad, momio 1.82 (-122) en DraftKings, EV -4.2 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
-- **El mejor de los dos: Boston Bruins gana.** Es más probable: 58.3 % contra 52.6 %; valor esperado -4.1 % contra -4.2 %. A su momio de hoy no conviene: solo desde 1.72.
+- Pick 2, total: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- **El mejor de los dos: Boston Bruins gana.** Es más probable: 58.3 % contra 53.2 %. A su momio de hoy no conviene: solo desde 1.72.
 
 **Predicciones**
 - Marcador esperado: Boston Bruins 3.5, Chicago Blackhawks 3.0 (total 6.5)
 - Ganador: Boston Bruins, 58.3 % (línea de la casa sin comisión)
-- Total: Under 6.5, 52.6 % (línea de la casa sin comisión)
+- Total: Under 6.5, 53.2 % (línea de la casa sin comisión)
 - Hándicap: Chicago Blackhawks +1.5, 63.1 % (línea de la casa sin comisión)
 - Goles por equipo: Chicago Blackhawks: Under 3.5, 66.5 % (nuestro modelo)
 - Goles por equipo: Boston Bruins: Under 3.5, 51.5 % (nuestro modelo)
@@ -578,7 +582,7 @@ _Lectura preliminar: se fija el día del partido._
 - Chicago Blackhawks: récord 14-24, racha L1, últimos 10: 2-8 (anota 2.0, recibe 4.2). Osciladores: forma -0.17, ataque -0.24, defensa +0.10, diferencia últimos 5 +0.1, bajando, RSI10 18.
 - Entre ellos: Chicago Blackhawks ganó 3 de 15.
 - Bajas. Boston Bruins: Will Borgen (Injured Reserve), Hampus Lindholm (Injured Reserve), Nikita Zadorov (Injured Reserve), Elias Lindholm (Injured Reserve). Chicago Blackhawks: Patrick Kane (Day-To-Day), Bowen Byram (Injured Reserve), Connor Bedard (Injured Reserve).
-- Mercado: Chicago Blackhawks pasó de 40.7 % a 41.7 % desde la apertura; total quieto en 6.5; 92 % de los boletos al ganador van con Boston Bruins.
+- Mercado: Chicago Blackhawks pasó de 40.7 % a 41.7 % desde la apertura; total quieto en 6.5; 90 % de los boletos al ganador van con Boston Bruins; 79 % de los boletos del total van al Over.
 - Ángulos. A favor de Boston Bruins: Boston Bruins trae más castigos que Chicago Blackhawks en su último partido (0.3 pp).
 - Ángulos. A favor de Chicago Blackhawks: Chicago Blackhawks descansó un día más que Boston Bruins (1.7 pp); Boston Bruins trae más juegos que Chicago Blackhawks en los últimos 7 días (1.3 pp); Boston Bruins viene con mejor conversión que Chicago Blackhawks (1.1 pp); Chicago Blackhawks domina más que Boston Bruins en tiros o yardas (1.0 pp); Chicago Blackhawks trae más victorias de las que dice su diferencial que Boston Bruins (0.6 pp); Boston Bruins ha rendido más de lo que esperaba el modelo que Chicago Blackhawks en sus últimos 10 (0.1 pp); Chicago Blackhawks perdió el último cruce contra Boston Bruins (0.1 pp); Chicago Blackhawks ha ganado más juegos cerrados que Boston Bruins (0.0 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.03 goles); castigos del partido anterior contra lo normal (-0.01 goles); conversion de tiros en sus juegos (-0.10 goles); volumen de tiros en sus juegos (-0.18 goles).
@@ -589,7 +593,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 57.0 %; sus últimos 10 juegos promedian 6.3 en total; los ángulos del total suman -0.26.
-- En contra: al momio de hoy (1.82) el valor esperado es -4.2 %; es casi un volado: 52.6 %.
+- En contra: al momio de hoy (1.80) el valor esperado es -4.2 %; es casi un volado: 53.2 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -597,6 +601,8 @@ _Lectura preliminar: se fija el día del partido._
 
 ### New Jersey Devils @ Anaheim Ducks
 2027-01-01, 15:00 h CDMX · Honda Center
+
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **New Jersey Devils gana**: 57.2 % de probabilidad, momio 1.68 (-148) en DraftKings, EV -4.1 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
 - Pick 2, total: **Over 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
@@ -617,7 +623,7 @@ _Lectura preliminar: se fija el día del partido._
 - Anaheim Ducks: récord 19-22, racha L1, últimos 10: 5-5 (anota 2.8, recibe 3.2). Osciladores: forma +0.05, ataque -0.21, defensa -0.13, diferencia últimos 5 -0.2, estable, RSI10 39.
 - Entre ellos: Anaheim Ducks ganó 7 de 15.
 - Bajas. New Jersey Devils: Anton Silaev (Injured Reserve), Luke Hughes (Day-To-Day), Brett Pesce (Injured Reserve). Anaheim Ducks: Ville Husso (Out), Troy Terry (Injured Reserve), Jeff Malott (Injured Reserve), Tim Washe (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 92 % de los boletos al ganador van con New Jersey Devils.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 87 % de los boletos al ganador van con New Jersey Devils; 73 % de los boletos del total van al Over.
 - Ángulos. A favor de Anaheim Ducks: New Jersey Devils trae 5 o más derrotas seguidas (1.6 pp); New Jersey Devils trae más juegos que Anaheim Ducks en los últimos 7 días (1.3 pp); Anaheim Ducks domina más que New Jersey Devils en tiros o yardas (0.6 pp); el modelo eligió a Anaheim Ducks, perdió y hoy lo vuelve a elegir (0.4 pp); New Jersey Devils viene con mejor conversión que Anaheim Ducks (0.3 pp); Anaheim Ducks perdió el último cruce contra New Jersey Devils (0.1 pp).
 - Ángulos. A favor de New Jersey Devils: Anaheim Ducks ha rendido más de lo que esperaba el modelo que New Jersey Devils en sus últimos 10 (1.1 pp); New Jersey Devils ha ganado más juegos cerrados que Anaheim Ducks (1.1 pp); Anaheim Ducks llega con mejor racha que New Jersey Devils: 1 derrota contra 5 o más derrotas (0.8 pp); New Jersey Devils trae más victorias de las que dice su diferencial que Anaheim Ducks (0.5 pp); New Jersey Devils juega su partido 2 seguido de visita (0.3 pp); New Jersey Devils trae más castigos que Anaheim Ducks en su último partido (0.2 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.03 goles); castigos del partido anterior contra lo normal (-0.01 goles); descanso largo de los dos (3+ dias) (+0.03 goles); conversion de tiros en sus juegos (-0.05 goles); volumen de tiros en sus juegos (-0.18 goles).
@@ -637,6 +643,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Philadelphia Flyers @ San Jose Sharks
 2027-01-01, 15:00 h CDMX · SAP Center at San Jose
 
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
 - Pick 1, total: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 - Pick 2, moneyline: **Philadelphia Flyers gana**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 - **El mejor de los dos: Under 6.5.** Es más probable: 53.2 % contra 50.4 %; valor esperado -4.2 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.88.
@@ -645,7 +653,7 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Philadelphia Flyers 3.2, San Jose Sharks 3.2 (total 6.5)
 - Ganador: Philadelphia Flyers, 50.4 % (línea de la casa sin comisión)
 - Total: Under 6.5, 53.2 % (línea de la casa sin comisión)
-- Hándicap: Philadelphia Flyers +1.5, 70.0 % (línea de la casa sin comisión)
+- Hándicap: Philadelphia Flyers +1.5, 71.0 % (línea de la casa sin comisión)
 - Goles por equipo: San Jose Sharks: Under 3.5, 61.5 % (nuestro modelo)
 - Goles por equipo: Philadelphia Flyers: Under 3.5, 60.7 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Philadelphia Flyers 50.2 %, marcador 3.1 a 3.0 (visita, local). Es referencia, no otro pick.
@@ -656,7 +664,7 @@ _Lectura preliminar: se fija el día del partido._
 - San Jose Sharks: récord 21-22, racha L1, últimos 10: 8-2 (anota 3.9, recibe 2.8). Osciladores: forma +0.40, ataque +0.44, defensa -0.27, diferencia últimos 5 +2.0, subiendo, RSI10 72.
 - Entre ellos: San Jose Sharks ganó 7 de 14.
 - Bajas. Philadelphia Flyers: Owen Tippett (Injured Reserve), Nikita Grebenkin (Injured Reserve). San Jose Sharks: Yaroslav Askarov (Injured Reserve), Michael Misa (Day-To-Day), Zack Ostapchuk (Injured Reserve).
-- Mercado: San Jose Sharks pasó de 51.7 % a 49.6 % desde la apertura; total quieto en 6.5; 63 % de los boletos al ganador van con San Jose Sharks.
+- Mercado: San Jose Sharks pasó de 51.7 % a 49.6 % desde la apertura; total quieto en 6.5; 60 % de los boletos al ganador van con San Jose Sharks; 80 % de los boletos del total van al Over.
 - Ángulos. A favor de Philadelphia Flyers: San Jose Sharks ha rendido más de lo que esperaba el modelo que Philadelphia Flyers en sus últimos 10 (2.0 pp); San Jose Sharks trae más juegos que Philadelphia Flyers en los últimos 7 días (1.3 pp); Philadelphia Flyers juega su partido 3 seguido de visita (0.6 pp); San Jose Sharks viene con mejor conversión que Philadelphia Flyers (0.5 pp); a San Jose Sharks le acaban de cortar una racha de victorias (0.5 pp); el modelo eligió a Philadelphia Flyers, perdió y hoy lo vuelve a elegir (0.4 pp); San Jose Sharks llega con mejor racha que Philadelphia Flyers: 1 derrota contra 3 derrotas (0.4 pp); Philadelphia Flyers domina más que San Jose Sharks en tiros o yardas (0.1 pp).
 - Ángulos. A favor de San Jose Sharks: San Jose Sharks ha ganado más juegos cerrados que Philadelphia Flyers (1.4 pp); San Jose Sharks perdió su último juego por 4 o más (1.0 pp); San Jose Sharks trae más victorias de las que dice su diferencial que Philadelphia Flyers (0.7 pp); San Jose Sharks trae más castigos que Philadelphia Flyers en su último partido (0.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.03 goles); castigos del partido anterior contra lo normal (-0.03 goles); descanso largo de los dos (3+ dias) (+0.03 goles); conversion de tiros en sus juegos (-0.05 goles); volumen de tiros en sus juegos (-0.16 goles).
@@ -675,6 +683,8 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Minnesota Wild @ Pittsburgh Penguins
 2027-01-01, 17:00 h CDMX · PPG Paints Arena
+
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Minnesota Wild gana**: 63.1 % de probabilidad, momio 1.52 (-192) en DraftKings, EV -4.0 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
 - Pick 2, total: **Under 6.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
@@ -695,7 +705,7 @@ _Lectura preliminar: se fija el día del partido._
 - Pittsburgh Penguins: récord 15-25, racha L4, últimos 10: 4-6 (anota 3.2, recibe 4.0). Osciladores: forma +0.05, ataque +0.10, defensa +0.13, diferencia últimos 5 -2.0, estable, RSI10 33.
 - Entre ellos: Pittsburgh Penguins ganó 10 de 14.
 - Bajas. Minnesota Wild: Zach Bogosian (Injured Reserve), Yakov Trenin (Injured Reserve). Pittsburgh Penguins: Rickard Rakell (Injured Reserve), Blake Lizotte (Injured Reserve), Owen Pickering (Out), Egor Chinakhov (Injured Reserve), Ryan Graves (Injured Reserve).
-- Mercado: Pittsburgh Penguins pasó de 39.1 % a 36.9 % desde la apertura; total quieto en 6.5; 95 % de los boletos al ganador van con Minnesota Wild.
+- Mercado: Pittsburgh Penguins pasó de 39.1 % a 36.9 % desde la apertura; total quieto en 6.5; 93 % de los boletos al ganador van con Minnesota Wild; 88 % de los boletos del total van al Over.
 - Ángulos. A favor de Minnesota Wild: Minnesota Wild domina más que Pittsburgh Penguins en tiros o yardas (5.0 pp); Pittsburgh Penguins juega en noches seguidas en casa y Minnesota Wild descansó (3.3 pp); tercer juego de Pittsburgh Penguins en 4 noches (1.9 pp); Pittsburgh Penguins viene con mejor conversión que Minnesota Wild (1.4 pp); Pittsburgh Penguins trae más juegos que Minnesota Wild en los últimos 7 días (1.3 pp); Minnesota Wild trae más victorias de las que dice su diferencial que Pittsburgh Penguins (0.3 pp).
 - Ángulos. A favor de Pittsburgh Penguins: Minnesota Wild llega con mejor racha que Pittsburgh Penguins: 1 victoria contra 4 derrotas (1.0 pp); Pittsburgh Penguins perdió su último juego y Minnesota Wild no (0.8 pp); Pittsburgh Penguins ha ganado más juegos cerrados que Minnesota Wild (0.5 pp); Minnesota Wild ha rendido más de lo que esperaba el modelo que Pittsburgh Penguins en sus últimos 10 (0.0 pp).
 - Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (+0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.17 goles).

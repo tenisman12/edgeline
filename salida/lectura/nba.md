@@ -534,7 +534,9 @@ _Lectura fija desde 2026-12-31 09:43: ya no cambia._
 ### San Antonio Spurs @ Washington Wizards
 2027-01-01, 16:00 h CDMX · Capital One Arena
 
-- Pick 1, moneyline: **San Antonio Spurs gana**: 86.9 % de probabilidad, sin momio todavía. Conviene desde 1.16 (-625). Monto: 1,000 MXN solo a 1.16 (-625) o mejor.
+**EN REVISIÓN: no jugar todavía San Antonio Spurs gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **San Antonio Spurs gana**: 86.9 % de probabilidad, sin momio todavía. Conviene desde 1.16 (-625). Monto: 0 MXN hasta que se corrija el dato.
 - Total: todavía no hay línea; nuestro modelo espera 217.8: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
@@ -546,7 +548,7 @@ _Lectura fija desde 2026-12-31 09:43: ya no cambia._
 - San Antonio Spurs: récord 30-7, racha W7, últimos 10: 9-1 (anota 111.4, recibe 99.0). Osciladores: forma +0.23, ataque -0.03, defensa -0.07, diferencia últimos 5 +8.8, subiendo, RSI10 97.
 - Washington Wizards: récord 12-22, racha L2, últimos 10: 3-7 (anota 106.5, recibe 113.5). Osciladores: forma +0.05, ataque -0.04, defensa -0.07, diferencia últimos 5 +3.0, estable, RSI10 18.
 - Entre ellos: Washington Wizards ganó 3 de 8.
-- Bajas. San Antonio Spurs: Jayden Quaintance (Out), Keldon Johnson (Out), Maliq Brown (Day-To-Day), De'Aaron Fox (Out). Washington Wizards: Will Riley (Day-To-Day), Alex Sarr (Day-To-Day), Kyshawn George (Out), Draymond Green (Out), Kristaps Porzingis (Out).
+- Bajas. San Antonio Spurs: Jayden Quaintance (Out), Keldon Johnson (Out), Maliq Brown (Day-To-Day), De'Aaron Fox (Out). Washington Wizards: Draymond Green (Out), Tristan Vukcevic (Out), Kristaps Porzingis (Out), Will Riley (Day-To-Day), Alex Sarr (Day-To-Day).
 - Ángulos. A favor de San Antonio Spurs: San Antonio Spurs juega su partido 3 seguido de visita (3.6 pp); San Antonio Spurs ganó su último juego por mucho (1.4 pp); Washington Wizards trae más victorias de las que dice su diferencial que San Antonio Spurs (0.5 pp).
 - Ángulos. A favor de Washington Wizards: San Antonio Spurs juega en noches seguidas y Washington Wizards descansó (5.0 pp); Washington Wizards descansó más que San Antonio Spurs (3.2 pp); tercer juego de San Antonio Spurs en 4 noches (3.1 pp); cuarto juego de San Antonio Spurs en 6 noches (2.6 pp); San Antonio Spurs llega con mejor racha que Washington Wizards: 5 o más victorias contra 2 derrotas (1.3 pp); Washington Wizards perdió su último juego y San Antonio Spurs no (1.1 pp); San Antonio Spurs ha rendido más de lo que esperaba el modelo que Washington Wizards en sus últimos 10 (1.0 pp); San Antonio Spurs trae 5 o más victorias seguidas (0.7 pp); San Antonio Spurs viene con mejor conversión que Washington Wizards (0.5 pp); San Antonio Spurs ha ganado más juegos cerrados que Washington Wizards (0.5 pp).
 - Ángulos. Del total: segunda noche (+0.32 puntos); tercer juego en 4 noches (+0.45 puntos); gira del visitante 3+ (+0.99 puntos); tras paliza (-0.46 puntos); triples en sus juegos contra su temporada (-0.16 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.16 puntos); choque de ritmos contra lo normal (+0.31 puntos).
@@ -562,13 +564,15 @@ _Lectura preliminar: se fija el día del partido._
 ### Orlando Magic @ Detroit Pistons
 2027-01-01, 18:30 h CDMX · Little Caesars Arena
 
-- Pick 1, moneyline: **Detroit Pistons gana**: 74.6 % de probabilidad, sin momio todavía. Conviene desde 1.35 (-286). Monto: 1,000 MXN solo a 1.35 (-286) o mejor.
+**EN REVISIÓN: no jugar todavía Detroit Pistons gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Detroit Pistons gana**: 73.9 % de probabilidad, sin momio todavía. Conviene desde 1.36 (-278). Monto: 0 MXN hasta que se corrija el dato.
 - Total: todavía no hay línea; nuestro modelo espera 209.2: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
 - Marcador esperado: Orlando Magic 102.2, Detroit Pistons 107.0 (total 209.2)
-- Ganador: Detroit Pistons, 74.6 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Detroit Pistons 74.6 %, marcador 102.2 a 107.0 (visita, local). Es referencia, no otro pick.
+- Ganador: Detroit Pistons, 73.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Detroit Pistons 73.9 %, marcador 102.2 a 107.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Orlando Magic: récord 17-15, racha L1, últimos 10: 6-4 (anota 109.1, recibe 103.7). Osciladores: forma +0.07, ataque +0.01, defensa -0.05, diferencia últimos 5 +4.6, estable, RSI10 65.
@@ -580,7 +584,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: triples en sus juegos contra su temporada (-0.27 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.24 puntos); choque de ritmos contra lo normal (-0.12 puntos).
 
 **Por qué Detroit Pistons gana**
-- A favor: nuestro modelo por su cuenta le da 74.6 %; la suma de ángulos va a favor (+4.1 pp).
+- A favor: nuestro modelo por su cuenta le da 73.9 %; la suma de ángulos va a favor (+4.1 pp).
 - En contra: últimos 10: 5 ganados contra 6 del rival.
 
 _Lectura preliminar: se fija el día del partido._
@@ -590,25 +594,27 @@ _Lectura preliminar: se fija el día del partido._
 ### LA Clippers @ Toronto Raptors
 2027-01-01, 18:30 h CDMX · Scotiabank Arena
 
-- Pick 1, moneyline: **Toronto Raptors gana**: 69.5 % de probabilidad, sin momio todavía. Conviene desde 1.44 (-227). Monto: 1,000 MXN solo a 1.44 (-227) o mejor.
+**EN REVISIÓN: no jugar todavía Toronto Raptors gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Toronto Raptors gana**: 66.8 % de probabilidad, sin momio todavía. Conviene desde 1.50 (-200). Monto: 0 MXN hasta que se corrija el dato.
 - Total: todavía no hay línea; nuestro modelo espera 218.7: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: LA Clippers 105.6, Toronto Raptors 113.1 (total 218.7)
-- Ganador: Toronto Raptors, 69.5 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Toronto Raptors 69.5 %, marcador 105.6 a 113.1 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: LA Clippers 106.4, Toronto Raptors 112.3 (total 218.7)
+- Ganador: Toronto Raptors, 66.8 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Toronto Raptors 66.8 %, marcador 106.4 a 112.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - LA Clippers: récord 6-26, racha L3, últimos 10: 1-9 (anota 107.2, recibe 119.2). Osciladores: forma -0.25, ataque -0.04, defensa +0.04, diferencia últimos 5 -8.6, bajando, RSI10 4.
 - Toronto Raptors: récord 14-19, racha W2, últimos 10: 4-6 (anota 103.6, recibe 108.9). Osciladores: forma -0.07, ataque -0.10, defensa -0.02, diferencia últimos 5 -6.7, estable, RSI10 27.
 - Entre ellos: Toronto Raptors ganó 2 de 9.
-- Bajas. LA Clippers: Baba Miller (Out), Bradley Beal (Out), Jordan Miller (Out). Toronto Raptors: Jakob Poeltl (Day-To-Day), Immanuel Quickley (Day-To-Day), Scottie Barnes (Out), Trayce Jackson-Davis (Out), Kawhi Leonard (Out).
+- Bajas. LA Clippers: Baba Miller (Day-To-Day), Bradley Beal (Out), Jordan Miller (Out). Toronto Raptors: Jakob Poeltl (Day-To-Day), Immanuel Quickley (Day-To-Day), Scottie Barnes (Out), Trayce Jackson-Davis (Out), Kawhi Leonard (Out).
 - Ángulos. A favor de LA Clippers: Toronto Raptors ha ganado más juegos cerrados que LA Clippers (2.4 pp); Toronto Raptors ha rendido más de lo que esperaba el modelo que LA Clippers en sus últimos 10 (1.0 pp); Toronto Raptors trae más victorias de las que dice su diferencial que LA Clippers (0.9 pp).
-- Ángulos. A favor de Toronto Raptors: LA Clippers trae más minutos fuera por lesión que Toronto Raptors (4.0 pp); LA Clippers viene con mejor conversión que Toronto Raptors (1.0 pp); LA Clippers perdió el último cruce contra Toronto Raptors (0.2 pp).
+- Ángulos. A favor de Toronto Raptors: LA Clippers viene con mejor conversión que Toronto Raptors (1.0 pp); LA Clippers perdió el último cruce contra Toronto Raptors (0.2 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (-0.21 puntos); posesiones en sus juegos (-1.38 puntos); tasa de triples de los dos (+0.16 puntos); choque de ritmos contra lo normal (+0.10 puntos).
 
 **Por qué Toronto Raptors gana**
-- A favor: nuestro modelo por su cuenta le da 69.5 %; últimos 10: 4 ganados contra 1 del rival.
+- A favor: nuestro modelo por su cuenta le da 66.8 %; últimos 10: 4 ganados contra 1 del rival.
 - En contra: la suma de ángulos va en contra (-3.1 pp).
 
 _Lectura preliminar: se fija el día del partido._
@@ -618,25 +624,27 @@ _Lectura preliminar: se fija el día del partido._
 ### Philadelphia 76ers @ Milwaukee Bucks
 2027-01-01, 19:00 h CDMX · Fiserv Forum
 
-- Pick 1, moneyline: **Philadelphia 76ers gana**: 79.3 % de probabilidad, sin momio todavía. Conviene desde 1.27 (-370). Monto: 1,000 MXN solo a 1.27 (-370) o mejor.
+**EN REVISIÓN: no jugar todavía Philadelphia 76ers gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Philadelphia 76ers gana**: 81.8 % de probabilidad, sin momio todavía. Conviene desde 1.23 (-435). Monto: 0 MXN hasta que se corrija el dato.
 - Total: todavía no hay línea; nuestro modelo espera 222.6: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: Philadelphia 76ers 116.3, Milwaukee Bucks 106.3 (total 222.6)
-- Ganador: Philadelphia 76ers, 79.3 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Philadelphia 76ers 79.3 %, marcador 116.3 a 106.3 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Philadelphia 76ers 115.3, Milwaukee Bucks 107.3 (total 222.6)
+- Ganador: Philadelphia 76ers, 81.8 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Philadelphia 76ers 81.8 %, marcador 115.3 a 107.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Philadelphia 76ers: récord 22-12, racha L1, últimos 10: 4-6 (anota 108.8, recibe 112.9). Osciladores: forma -0.23, ataque -0.01, defensa +0.02, diferencia últimos 5 +10.4, bajando, RSI10 39.
 - Milwaukee Bucks: récord 5-29, racha L11, últimos 10: 0-10 (anota 104.6, recibe 119.3). Osciladores: forma -0.25, ataque -0.05, defensa -0.01, diferencia últimos 5 -3.9, bajando, RSI10 0.
 - Entre ellos: Milwaukee Bucks ganó 9 de 17.
-- Bajas. Philadelphia 76ers: VJ Edgecombe (Day-To-Day), LeBron James (Day-To-Day), Joel Embiid (Day-To-Day), Ariel Hukporti (Out). Milwaukee Bucks: Ryan Rollins (Out), Kyle Kuzma (Out), Jaime Jaquez Jr. (Out), Myles Turner (Out).
+- Bajas. Philadelphia 76ers: Kentavious Caldwell-Pope (Day-To-Day), VJ Edgecombe (Day-To-Day), Ariel Hukporti (Out). Milwaukee Bucks: Ryan Rollins (Day-To-Day), Kyle Kuzma (Out), Jaime Jaquez Jr. (Out), Myles Turner (Out).
 - Ángulos. A favor de Milwaukee Bucks: Philadelphia 76ers ha ganado más juegos cerrados que Milwaukee Bucks (2.4 pp); Philadelphia 76ers trae más victorias de las que dice su diferencial que Milwaukee Bucks (2.4 pp); Philadelphia 76ers ha rendido más de lo que esperaba el modelo que Milwaukee Bucks en sus últimos 10 (0.4 pp).
-- Ángulos. A favor de Philadelphia 76ers: Milwaukee Bucks trae más minutos fuera por lesión que Philadelphia 76ers (5.0 pp); Milwaukee Bucks viene con mejor conversión que Philadelphia 76ers (0.2 pp); Milwaukee Bucks perdió el último cruce contra Philadelphia 76ers (0.2 pp).
+- Ángulos. A favor de Philadelphia 76ers: Milwaukee Bucks viene con mejor conversión que Philadelphia 76ers (0.2 pp); Milwaukee Bucks perdió el último cruce contra Philadelphia 76ers (0.2 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.06 puntos); posesiones en sus juegos (-2.24 puntos); tasa de triples de los dos (+0.31 puntos); choque de ritmos contra lo normal (+0.06 puntos).
 
 **Por qué Philadelphia 76ers gana**
-- A favor: nuestro modelo por su cuenta le da 79.3 %; últimos 10: 4 ganados contra 0 del rival.
+- A favor: nuestro modelo por su cuenta le da 81.8 %; últimos 10: 4 ganados contra 0 del rival.
 - En contra: la suma de ángulos va en contra (-4.7 pp).
 
 _Lectura preliminar: se fija el día del partido._
@@ -646,26 +654,36 @@ _Lectura preliminar: se fija el día del partido._
 ### Dallas Mavericks @ Houston Rockets
 2027-01-01, 19:30 h CDMX · Toyota Center (Houston)
 
-- Pick 1, moneyline: **Houston Rockets gana**: 69.9 % de probabilidad, sin momio todavía. Conviene desde 1.44 (-227). Monto: 1,000 MXN solo a 1.44 (-227) o mejor.
-- Total: todavía no hay línea; nuestro modelo espera 223.7: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, total: **Under 220.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 2, moneyline: **Houston Rockets gana**: 88.6 % de probabilidad, momio 1.08 (-1176) en DraftKings, EV -3.9 %. Conviene desde 1.13 (-769). Monto: 1,000 MXN solo a 1.13 (-769) o mejor.
+- **El mejor de los dos: Under 220.5.** Aunque es menos probable: 50.9 % contra 88.6 %; el otro paga muy poco (1.08); valor esperado -4.5 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.97.
 
 **Predicciones**
-- Marcador esperado: Dallas Mavericks 110.0, Houston Rockets 113.7 (total 223.7)
-- Ganador: Houston Rockets, 69.9 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Houston Rockets 69.9 %, marcador 110.0 a 113.7 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Dallas Mavericks 102.0, Houston Rockets 118.5 (total 220.5)
+- Ganador: Houston Rockets, 88.6 % (línea de la casa sin comisión)
+- Total: Under 220.5, 50.9 % (línea de la casa sin comisión)
+- Hándicap: Houston Rockets -16.5, 50.0 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: Houston Rockets 71.0 %, marcador 110.0 a 113.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Dallas Mavericks: récord 20-11, racha W5, últimos 10: 8-2 (anota 120.7, recibe 110.1). Osciladores: forma +0.38, ataque +0.06, defensa -0.07, diferencia últimos 5 +14.3, subiendo, RSI10 92.
 - Houston Rockets: récord 22-11, racha L3, últimos 10: 4-6 (anota 114.4, recibe 111.7). Osciladores: forma -0.33, ataque -0.02, defensa +0.04, diferencia últimos 5 -10.3, bajando, RSI10 60.
 - Entre ellos: Houston Rockets ganó 8 de 18.
-- Bajas. Dallas Mavericks: Kyrie Irving (Out), Cooper Flagg (Day-To-Day), Dereck Lively II (Out), Tobi Lawal (Out), P.J. Washington (Out). Houston Rockets: Fred VanVleet (Day-To-Day), Tari Eason (Day-To-Day), Kevin Durant (Day-To-Day), Julian Phillips (Day-To-Day).
+- Bajas. Dallas Mavericks: Tobi Lawal (Out), Cooper Flagg (Day-To-Day), Caleb Martin (Day-To-Day), Daniel Gafford (Day-To-Day), Kyrie Irving (Out). Houston Rockets: Tari Eason (Day-To-Day), Julian Phillips (Day-To-Day).
+- Mercado: la línea del ganador no se ha movido; total de 222.5 a 220.5; 68 % de los boletos al ganador van con Houston Rockets; 77 % de los boletos del total van al Over.
 - Ángulos. A favor de Dallas Mavericks: Dallas Mavericks descansó más que Houston Rockets (3.2 pp); tercer juego de Houston Rockets en 4 noches (3.1 pp); cuarto juego de Houston Rockets en 6 noches (2.6 pp); Houston Rockets perdió el último cruce contra Dallas Mavericks (0.2 pp); el modelo eligió a Houston Rockets, perdió y hoy lo vuelve a elegir (0.1 pp).
 - Ángulos. A favor de Houston Rockets: Dallas Mavericks trae más victorias de las que dice su diferencial que Houston Rockets (2.4 pp); Dallas Mavericks ha rendido más de lo que esperaba el modelo que Houston Rockets en sus últimos 10 (1.9 pp); Dallas Mavericks ha ganado más juegos cerrados que Houston Rockets (1.8 pp); Dallas Mavericks viene con mejor conversión que Houston Rockets (1.8 pp); Dallas Mavericks llega con mejor racha que Houston Rockets: 5 o más victorias contra 3 derrotas (1.3 pp); Houston Rockets perdió su último juego y Dallas Mavericks no (1.1 pp); Dallas Mavericks trae 5 o más victorias seguidas (0.7 pp); Houston Rockets viene frío y Dallas Mavericks caliente (0.7 pp); Houston Rockets perdió cerrado su último juego (0.1 pp).
 - Ángulos. Del total: tercer juego en 4 noches (+0.45 puntos); triples en sus juegos contra su temporada (+0.38 puntos); posesiones en sus juegos (-3.09 puntos); tasa de triples de los dos (+0.18 puntos); choque de ritmos contra lo normal (-0.05 puntos).
 
+**Por qué Under 220.5**
+- A favor: la línea del total pasó de 222.5 a 220.5; los ángulos del total suman -2.12.
+- En contra: nuestro modelo por su cuenta le da 44.5 %; sus últimos 10 juegos promedian 228.5 en total; al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
+
 **Por qué Houston Rockets gana**
-- A favor: nuestro modelo por su cuenta le da 69.9 %; la suma de ángulos va a favor (+6.7 pp).
-- En contra: últimos 10: 4 ganados contra 8 del rival.
+- A favor: nuestro modelo por su cuenta le da 71.0 %; la suma de ángulos va a favor (+6.7 pp).
+- En contra: últimos 10: 4 ganados contra 8 del rival; al momio de hoy (1.08) el valor esperado es -3.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -674,25 +692,35 @@ _Lectura preliminar: se fija el día del partido._
 ### Boston Celtics @ Utah Jazz
 2027-01-01, 20:30 h CDMX · Delta Center
 
-- Pick 1, moneyline: **Boston Celtics gana**: 84.2 % de probabilidad, sin momio todavía. Conviene desde 1.19 (-526). Monto: 1,000 MXN solo a 1.19 (-526) o mejor.
-- Total: todavía no hay línea; nuestro modelo espera 224.2: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+
+- Pick 1, total: **Under 223.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 2, moneyline: **Boston Celtics gana**: 71.1 % de probabilidad, momio 1.35 (-285) en DraftKings, EV -3.9 %. Conviene desde 1.41 (-244). Monto: 1,000 MXN solo a 1.41 (-244) o mejor.
+- **El mejor de los dos: Under 223.5.** Aunque es menos probable: 50.9 % contra 71.1 %; el otro paga muy poco (1.35); valor esperado -4.5 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.97.
 
 **Predicciones**
-- Marcador esperado: Boston Celtics 120.0, Utah Jazz 104.2 (total 224.2)
-- Ganador: Boston Celtics, 84.2 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Boston Celtics 84.2 %, marcador 120.0 a 104.2 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Boston Celtics 115.5, Utah Jazz 108.0 (total 223.5)
+- Ganador: Boston Celtics, 71.1 % (línea de la casa sin comisión)
+- Total: Under 223.5, 50.9 % (línea de la casa sin comisión)
+- Hándicap: Utah Jazz +7.5, 50.9 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: Boston Celtics 86.0 %, marcador 121.8 a 102.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Boston Celtics: récord 26-8, racha W14, últimos 10: 10-0 (anota 121.1, recibe 105.9). Osciladores: forma +0.35, ataque +0.07, defensa +0.01, diferencia últimos 5 +7.9, subiendo, RSI10 100.
 - Utah Jazz: récord 9-25, racha L1, últimos 10: 3-7 (anota 117.2, recibe 123.3). Osciladores: forma +0.10, ataque +0.04, defensa +0.02, diferencia últimos 5 +10.0, estable, RSI10 19.
 - Entre ellos: Utah Jazz ganó 2 de 9.
-- Bajas. Boston Celtics: Devin Carter (Day-To-Day). Utah Jazz: Chucky Hepburn (Day-To-Day), Harrison Ingram (Day-To-Day), Jaxson Hayes (Day-To-Day), Jusuf Nurkic (Out), Josh Green (Out).
-- Ángulos. A favor de Boston Celtics: Boston Celtics juega su partido 2 seguido de visita (1.8 pp); Utah Jazz juega en su altitud (0.7 pp); Utah Jazz ha ganado más juegos cerrados que Boston Celtics (0.6 pp); Utah Jazz perdió el último cruce contra Boston Celtics (0.2 pp).
+- Bajas. Boston Celtics: Mitchell Robinson (Day-To-Day), Devin Carter (Day-To-Day), Jayson Tatum (Day-To-Day). Utah Jazz: Josh Green (Out), Ace Bailey (Out), Jaxson Hayes (Out), Jusuf Nurkic (Out), Chucky Hepburn (Day-To-Day).
+- Mercado: Utah Jazz pasó de 28.6 % a 28.9 % desde la apertura; total quieto en 223.5; 96 % de los boletos al ganador van con Boston Celtics.
+- Ángulos. A favor de Boston Celtics: Utah Jazz trae más minutos fuera por lesión que Boston Celtics (9.3 pp); Boston Celtics juega su partido 2 seguido de visita (1.8 pp); Utah Jazz juega en su altitud (0.7 pp); Utah Jazz ha ganado más juegos cerrados que Boston Celtics (0.6 pp); Utah Jazz perdió el último cruce contra Boston Celtics (0.2 pp).
 - Ángulos. A favor de Utah Jazz: Boston Celtics ha rendido más de lo que esperaba el modelo que Utah Jazz en sus últimos 10 (1.5 pp); Boston Celtics llega con mejor racha que Utah Jazz: 5 o más victorias contra 1 derrota (1.3 pp); Boston Celtics trae más victorias de las que dice su diferencial que Utah Jazz (1.1 pp); Utah Jazz perdió su último juego y Boston Celtics no (1.1 pp); Boston Celtics viene con mejor conversión que Utah Jazz (0.7 pp); Boston Celtics trae 5 o más victorias seguidas (0.7 pp).
 - Ángulos. Del total: altitud (Denver, Utah) (+2.53 puntos); triples en sus juegos contra su temporada (+0.05 puntos); posesiones en sus juegos (-0.15 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos contra lo normal (-0.02 puntos).
 
+**Por qué Under 223.5**
+- A favor: solo la probabilidad de la lectura.
+- En contra: nuestro modelo por su cuenta le da 48.7 %; sus últimos 10 juegos promedian 233.8 en total; los ángulos del total suman +2.84; al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
+
 **Por qué Boston Celtics gana**
-- A favor: nuestro modelo por su cuenta le da 84.2 %; últimos 10: 10 ganados contra 3 del rival.
-- En contra: la suma de ángulos va en contra (-2.5 pp).
+- A favor: nuestro modelo por su cuenta le da 86.0 %; últimos 10: 10 ganados contra 3 del rival.
+- En contra: la suma de ángulos va en contra (-2.5 pp); al momio de hoy (1.35) el valor esperado es -3.9 %.
 
 _Lectura preliminar: se fija el día del partido._
