@@ -624,28 +624,36 @@ _Lectura preliminar: se fija el día del partido._
 ### Philadelphia 76ers @ Milwaukee Bucks
 2027-01-01, 19:00 h CDMX · Fiserv Forum
 
-**EN REVISIÓN: no jugar todavía Philadelphia 76ers gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Philadelphia 76ers gana**: 81.8 % de probabilidad, sin momio todavía. Conviene desde 1.23 (-435). Monto: 0 MXN hasta que se corrija el dato.
-- Total: todavía no hay línea; nuestro modelo espera 222.6: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
+- Pick 1, total: **Over 224.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 2, moneyline: **Philadelphia 76ers gana**: 82.5 % de probabilidad, momio 1.16 (-610) en DraftKings, EV -4.0 %. Conviene desde 1.22 (-455). Monto: 1,000 MXN solo a 1.22 (-455) o mejor.
+- **El mejor de los dos: Over 224.5.** Aunque es menos probable: 50.0 % contra 82.5 %; el otro paga muy poco (1.16); valor esperado -4.5 % contra -4.0 %. A su momio de hoy no conviene: solo desde 2.00.
 
 **Predicciones**
-- Marcador esperado: Philadelphia 76ers 115.3, Milwaukee Bucks 107.3 (total 222.6)
-- Ganador: Philadelphia 76ers, 81.8 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Philadelphia 76ers 81.8 %, marcador 115.3 a 107.3 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Philadelphia 76ers 118.0, Milwaukee Bucks 106.5 (total 224.5)
+- Ganador: Philadelphia 76ers, 82.5 % (línea de la casa sin comisión)
+- Total: Over 224.5, 50.0 % (línea de la casa sin comisión)
+- Hándicap: Milwaukee Bucks +11.5, 50.0 % (línea de la casa sin comisión)
+- Nuestro modelo sin mirar a la casa: Philadelphia 76ers 81.9 %, marcador 115.3 a 107.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Philadelphia 76ers: récord 22-12, racha L1, últimos 10: 4-6 (anota 108.8, recibe 112.9). Osciladores: forma -0.23, ataque -0.01, defensa +0.02, diferencia últimos 5 +10.4, bajando, RSI10 39.
 - Milwaukee Bucks: récord 5-29, racha L11, últimos 10: 0-10 (anota 104.6, recibe 119.3). Osciladores: forma -0.25, ataque -0.05, defensa -0.01, diferencia últimos 5 -3.9, bajando, RSI10 0.
 - Entre ellos: Milwaukee Bucks ganó 9 de 17.
 - Bajas. Philadelphia 76ers: Kentavious Caldwell-Pope (Day-To-Day), VJ Edgecombe (Day-To-Day), Ariel Hukporti (Out). Milwaukee Bucks: Ryan Rollins (Day-To-Day), Kyle Kuzma (Out), Jaime Jaquez Jr. (Out), Myles Turner (Out).
+- Mercado: la línea del ganador no se ha movido; total quieto en 224.5; 94 % de los boletos al ganador van con Philadelphia 76ers.
 - Ángulos. A favor de Milwaukee Bucks: Philadelphia 76ers ha ganado más juegos cerrados que Milwaukee Bucks (2.4 pp); Philadelphia 76ers trae más victorias de las que dice su diferencial que Milwaukee Bucks (2.4 pp); Philadelphia 76ers ha rendido más de lo que esperaba el modelo que Milwaukee Bucks en sus últimos 10 (0.4 pp).
 - Ángulos. A favor de Philadelphia 76ers: Milwaukee Bucks viene con mejor conversión que Philadelphia 76ers (0.2 pp); Milwaukee Bucks perdió el último cruce contra Philadelphia 76ers (0.2 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.06 puntos); posesiones en sus juegos (-2.24 puntos); tasa de triples de los dos (+0.31 puntos); choque de ritmos contra lo normal (+0.06 puntos).
 
+**Por qué Over 224.5**
+- A favor: solo la probabilidad de la lectura.
+- En contra: nuestro modelo por su cuenta le da 45.4 %; sus últimos 10 juegos promedian 222.8 en total; los ángulos del total suman -1.81; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
+
 **Por qué Philadelphia 76ers gana**
-- A favor: nuestro modelo por su cuenta le da 81.8 %; últimos 10: 4 ganados contra 0 del rival.
-- En contra: la suma de ángulos va en contra (-4.7 pp).
+- A favor: nuestro modelo por su cuenta le da 81.9 %; últimos 10: 4 ganados contra 0 del rival.
+- En contra: la suma de ángulos va en contra (-4.7 pp); al momio de hoy (1.16) el valor esperado es -4.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -657,14 +665,14 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
 - Pick 1, total: **Under 220.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
-- Pick 2, moneyline: **Houston Rockets gana**: 88.6 % de probabilidad, momio 1.08 (-1176) en DraftKings, EV -3.9 %. Conviene desde 1.13 (-769). Monto: 1,000 MXN solo a 1.13 (-769) o mejor.
-- **El mejor de los dos: Under 220.5.** Aunque es menos probable: 50.9 % contra 88.6 %; el otro paga muy poco (1.08); valor esperado -4.5 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.97.
+- Pick 2, moneyline: **Houston Rockets gana**: 88.3 % de probabilidad, momio 1.09 (-1136) en DraftKings, EV -3.9 %. Conviene desde 1.14 (-714). Monto: 1,000 MXN solo a 1.14 (-714) o mejor.
+- **El mejor de los dos: Under 220.5.** Aunque es menos probable: 50.9 % contra 88.3 %; el otro paga muy poco (1.09); valor esperado -4.5 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.97.
 
 **Predicciones**
-- Marcador esperado: Dallas Mavericks 102.0, Houston Rockets 118.5 (total 220.5)
-- Ganador: Houston Rockets, 88.6 % (línea de la casa sin comisión)
+- Marcador esperado: Dallas Mavericks 102.5, Houston Rockets 118.0 (total 220.5)
+- Ganador: Houston Rockets, 88.3 % (línea de la casa sin comisión)
 - Total: Under 220.5, 50.9 % (línea de la casa sin comisión)
-- Hándicap: Houston Rockets -16.5, 50.0 % (línea de la casa sin comisión)
+- Hándicap: Houston Rockets -15.5, 50.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Houston Rockets 71.0 %, marcador 110.0 a 113.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -672,7 +680,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Houston Rockets: récord 22-11, racha L3, últimos 10: 4-6 (anota 114.4, recibe 111.7). Osciladores: forma -0.33, ataque -0.02, defensa +0.04, diferencia últimos 5 -10.3, bajando, RSI10 60.
 - Entre ellos: Houston Rockets ganó 8 de 18.
 - Bajas. Dallas Mavericks: Tobi Lawal (Out), Cooper Flagg (Day-To-Day), Caleb Martin (Day-To-Day), Daniel Gafford (Day-To-Day), Kyrie Irving (Out). Houston Rockets: Tari Eason (Day-To-Day), Julian Phillips (Day-To-Day).
-- Mercado: la línea del ganador no se ha movido; total de 222.5 a 220.5; 68 % de los boletos al ganador van con Houston Rockets; 77 % de los boletos del total van al Over.
+- Mercado: Houston Rockets pasó de 88.6 % a 88.3 % desde la apertura; total de 222.5 a 220.5; 68 % de los boletos al ganador van con Houston Rockets; 72 % de los boletos del total van al Over.
 - Ángulos. A favor de Dallas Mavericks: Dallas Mavericks descansó más que Houston Rockets (3.2 pp); tercer juego de Houston Rockets en 4 noches (3.1 pp); cuarto juego de Houston Rockets en 6 noches (2.6 pp); Houston Rockets perdió el último cruce contra Dallas Mavericks (0.2 pp); el modelo eligió a Houston Rockets, perdió y hoy lo vuelve a elegir (0.1 pp).
 - Ángulos. A favor de Houston Rockets: Dallas Mavericks trae más victorias de las que dice su diferencial que Houston Rockets (2.4 pp); Dallas Mavericks ha rendido más de lo que esperaba el modelo que Houston Rockets en sus últimos 10 (1.9 pp); Dallas Mavericks ha ganado más juegos cerrados que Houston Rockets (1.8 pp); Dallas Mavericks viene con mejor conversión que Houston Rockets (1.8 pp); Dallas Mavericks llega con mejor racha que Houston Rockets: 5 o más victorias contra 3 derrotas (1.3 pp); Houston Rockets perdió su último juego y Dallas Mavericks no (1.1 pp); Dallas Mavericks trae 5 o más victorias seguidas (0.7 pp); Houston Rockets viene frío y Dallas Mavericks caliente (0.7 pp); Houston Rockets perdió cerrado su último juego (0.1 pp).
 - Ángulos. Del total: tercer juego en 4 noches (+0.45 puntos); triples en sus juegos contra su temporada (+0.38 puntos); posesiones en sus juegos (-3.09 puntos); tasa de triples de los dos (+0.18 puntos); choque de ritmos contra lo normal (-0.05 puntos).
@@ -683,7 +691,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Houston Rockets gana**
 - A favor: nuestro modelo por su cuenta le da 71.0 %; la suma de ángulos va a favor (+6.7 pp).
-- En contra: últimos 10: 4 ganados contra 8 del rival; al momio de hoy (1.08) el valor esperado es -3.9 %.
+- En contra: últimos 10: 4 ganados contra 8 del rival; al momio de hoy (1.09) el valor esperado es -3.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -694,15 +702,15 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
-- Pick 1, total: **Under 223.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
-- Pick 2, moneyline: **Boston Celtics gana**: 71.1 % de probabilidad, momio 1.35 (-285) en DraftKings, EV -3.9 %. Conviene desde 1.41 (-244). Monto: 1,000 MXN solo a 1.41 (-244) o mejor.
-- **El mejor de los dos: Under 223.5.** Aunque es menos probable: 50.9 % contra 71.1 %; el otro paga muy poco (1.35); valor esperado -4.5 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.97.
+- Pick 1, total: **Over 223.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 2, moneyline: **Boston Celtics gana**: 71.8 % de probabilidad, momio 1.34 (-295) en DraftKings, EV -3.9 %. Conviene desde 1.40 (-250). Monto: 1,000 MXN solo a 1.40 (-250) o mejor.
+- **El mejor de los dos: Over 223.5.** Aunque es menos probable: 50.0 % contra 71.8 %; el otro paga muy poco (1.34); valor esperado -4.5 % contra -3.9 %. A su momio de hoy no conviene: solo desde 2.00.
 
 **Predicciones**
 - Marcador esperado: Boston Celtics 115.5, Utah Jazz 108.0 (total 223.5)
-- Ganador: Boston Celtics, 71.1 % (línea de la casa sin comisión)
-- Total: Under 223.5, 50.9 % (línea de la casa sin comisión)
-- Hándicap: Utah Jazz +7.5, 50.9 % (línea de la casa sin comisión)
+- Ganador: Boston Celtics, 71.8 % (línea de la casa sin comisión)
+- Total: Over 223.5, 50.0 % (línea de la casa sin comisión)
+- Hándicap: Utah Jazz +7.5, 50.0 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Boston Celtics 86.0 %, marcador 121.8 a 102.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -710,17 +718,17 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Utah Jazz: récord 9-25, racha L1, últimos 10: 3-7 (anota 117.2, recibe 123.3). Osciladores: forma +0.10, ataque +0.04, defensa +0.02, diferencia últimos 5 +10.0, estable, RSI10 19.
 - Entre ellos: Utah Jazz ganó 2 de 9.
 - Bajas. Boston Celtics: Mitchell Robinson (Day-To-Day), Devin Carter (Day-To-Day), Jayson Tatum (Day-To-Day). Utah Jazz: Josh Green (Out), Ace Bailey (Out), Jaxson Hayes (Out), Jusuf Nurkic (Out), Chucky Hepburn (Day-To-Day).
-- Mercado: Utah Jazz pasó de 28.6 % a 28.9 % desde la apertura; total quieto en 223.5; 96 % de los boletos al ganador van con Boston Celtics.
+- Mercado: Utah Jazz pasó de 28.6 % a 28.2 % desde la apertura; total quieto en 223.5; 95 % de los boletos al ganador van con Boston Celtics; 77 % de los boletos del total van al Over.
 - Ángulos. A favor de Boston Celtics: Utah Jazz trae más minutos fuera por lesión que Boston Celtics (9.3 pp); Boston Celtics juega su partido 2 seguido de visita (1.8 pp); Utah Jazz juega en su altitud (0.7 pp); Utah Jazz ha ganado más juegos cerrados que Boston Celtics (0.6 pp); Utah Jazz perdió el último cruce contra Boston Celtics (0.2 pp).
 - Ángulos. A favor de Utah Jazz: Boston Celtics ha rendido más de lo que esperaba el modelo que Utah Jazz en sus últimos 10 (1.5 pp); Boston Celtics llega con mejor racha que Utah Jazz: 5 o más victorias contra 1 derrota (1.3 pp); Boston Celtics trae más victorias de las que dice su diferencial que Utah Jazz (1.1 pp); Utah Jazz perdió su último juego y Boston Celtics no (1.1 pp); Boston Celtics viene con mejor conversión que Utah Jazz (0.7 pp); Boston Celtics trae 5 o más victorias seguidas (0.7 pp).
 - Ángulos. Del total: altitud (Denver, Utah) (+2.53 puntos); triples en sus juegos contra su temporada (+0.05 puntos); posesiones en sus juegos (-0.15 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos contra lo normal (-0.02 puntos).
 
-**Por qué Under 223.5**
-- A favor: solo la probabilidad de la lectura.
-- En contra: nuestro modelo por su cuenta le da 48.7 %; sus últimos 10 juegos promedian 233.8 en total; los ángulos del total suman +2.84; al momio de hoy (1.88) el valor esperado es -4.5 %; es casi un volado: 50.9 %.
+**Por qué Over 223.5**
+- A favor: nuestro modelo por su cuenta le da 51.3 %; sus últimos 10 juegos promedian 233.8 en total; los ángulos del total suman +2.84.
+- En contra: al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
 
 **Por qué Boston Celtics gana**
 - A favor: nuestro modelo por su cuenta le da 86.0 %; últimos 10: 10 ganados contra 3 del rival.
-- En contra: la suma de ángulos va en contra (-2.5 pp); al momio de hoy (1.35) el valor esperado es -3.9 %.
+- En contra: la suma de ángulos va en contra (-2.5 pp); al momio de hoy (1.34) el valor esperado es -3.9 %.
 
 _Lectura preliminar: se fija el día del partido._

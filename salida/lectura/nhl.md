@@ -572,27 +572,27 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ganador: Boston Bruins, 58.3 % (línea de la casa sin comisión)
 - Total: Under 6.5, 53.2 % (línea de la casa sin comisión)
 - Hándicap: Chicago Blackhawks +1.5, 63.1 % (línea de la casa sin comisión)
-- Goles por equipo: Chicago Blackhawks: Under 3.5, 66.5 % (nuestro modelo)
-- Goles por equipo: Boston Bruins: Under 3.5, 51.5 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Boston Bruins 60.1 %, marcador 3.5 a 2.8 (visita, local). Es referencia, no otro pick.
+- Goles por equipo: Chicago Blackhawks: Under 3.5, 65.9 % (nuestro modelo)
+- Goles por equipo: Boston Bruins: Under 3.5, 50.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Boston Bruins 59.9 %, marcador 3.5 a 2.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Michael DiPietro (Boston Bruins, sin confirmar, +0.21 goles evitados por juego) y Spencer Knight (Chicago Blackhawks, sin confirmar, -0.13 goles evitados por juego).
+- Porteros: Jeremy Swayman (Boston Bruins, sin confirmar, +0.00 goles evitados por juego) y Spencer Knight (Chicago Blackhawks, sin confirmar, -0.13 goles evitados por juego).
 - Boston Bruins: récord 21-19, racha L1, últimos 10: 3-7 (anota 2.6, recibe 3.8). Osciladores: forma -0.25, ataque -0.21, defensa +0.29, diferencia últimos 5 -0.7, bajando, RSI10 27.
 - Chicago Blackhawks: récord 14-24, racha L1, últimos 10: 2-8 (anota 2.0, recibe 4.2). Osciladores: forma -0.17, ataque -0.24, defensa +0.10, diferencia últimos 5 +0.1, bajando, RSI10 18.
 - Entre ellos: Chicago Blackhawks ganó 3 de 15.
 - Bajas. Boston Bruins: Will Borgen (Injured Reserve), Hampus Lindholm (Injured Reserve), Nikita Zadorov (Injured Reserve), Elias Lindholm (Injured Reserve). Chicago Blackhawks: Patrick Kane (Day-To-Day), Bowen Byram (Injured Reserve), Connor Bedard (Injured Reserve).
-- Mercado: Chicago Blackhawks pasó de 40.7 % a 41.7 % desde la apertura; total quieto en 6.5; 90 % de los boletos al ganador van con Boston Bruins; 79 % de los boletos del total van al Over.
+- Mercado: Chicago Blackhawks pasó de 40.7 % a 41.7 % desde la apertura; total quieto en 6.5; 90 % de los boletos al ganador van con Boston Bruins; 80 % de los boletos del total van al Over.
 - Ángulos. A favor de Boston Bruins: Boston Bruins trae más castigos que Chicago Blackhawks en su último partido (0.3 pp).
 - Ángulos. A favor de Chicago Blackhawks: Chicago Blackhawks descansó un día más que Boston Bruins (1.7 pp); Boston Bruins trae más juegos que Chicago Blackhawks en los últimos 7 días (1.3 pp); Boston Bruins viene con mejor conversión que Chicago Blackhawks (1.1 pp); Chicago Blackhawks domina más que Boston Bruins en tiros o yardas (1.0 pp); Chicago Blackhawks trae más victorias de las que dice su diferencial que Boston Bruins (0.6 pp); Boston Bruins ha rendido más de lo que esperaba el modelo que Chicago Blackhawks en sus últimos 10 (0.1 pp); Chicago Blackhawks perdió el último cruce contra Boston Bruins (0.1 pp); Chicago Blackhawks ha ganado más juegos cerrados que Boston Bruins (0.0 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.03 goles); castigos del partido anterior contra lo normal (-0.01 goles); conversion de tiros en sus juegos (-0.10 goles); volumen de tiros en sus juegos (-0.18 goles).
 
 **Por qué Boston Bruins gana**
-- A favor: nuestro modelo por su cuenta le da 60.1 %; últimos 10: 3 ganados contra 2 del rival.
+- A favor: nuestro modelo por su cuenta le da 59.9 %; últimos 10: 3 ganados contra 2 del rival.
 - En contra: la suma de ángulos va en contra (-4.4 pp); la línea se movió 1.0 puntos hacia el rival; al momio de hoy (1.65) el valor esperado es -4.1 %.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 57.0 %; sus últimos 10 juegos promedian 6.3 en total; los ángulos del total suman -0.26.
+- A favor: nuestro modelo por su cuenta le da 56.6 %; sus últimos 10 juegos promedian 6.3 en total; los ángulos del total suman -0.26.
 - En contra: al momio de hoy (1.80) el valor esperado es -4.2 %; es casi un volado: 53.2 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -618,12 +618,12 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Nuestro modelo sin mirar a la casa: Anaheim Ducks 52.0 %, marcador 3.2 a 3.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Connor Hellebuyck (New Jersey Devils, sin confirmar, -0.02 goles evitados por juego) y Laurent Brossoit (Anaheim Ducks, confirmado, +0.12 goles evitados por juego).
+- Porteros: Connor Hellebuyck (New Jersey Devils, sin confirmar, -0.02 goles evitados por juego) y Laurent Brossoit (Anaheim Ducks, sin confirmar, +0.12 goles evitados por juego).
 - New Jersey Devils: récord 27-14, racha L5, últimos 10: 4-6 (anota 2.9, recibe 3.0). Osciladores: forma -0.28, ataque -0.24, defensa -0.01, diferencia últimos 5 -3.5, bajando, RSI10 48.
 - Anaheim Ducks: récord 19-22, racha L1, últimos 10: 5-5 (anota 2.8, recibe 3.2). Osciladores: forma +0.05, ataque -0.21, defensa -0.13, diferencia últimos 5 -0.2, estable, RSI10 39.
 - Entre ellos: Anaheim Ducks ganó 7 de 15.
 - Bajas. New Jersey Devils: Anton Silaev (Injured Reserve), Luke Hughes (Day-To-Day), Brett Pesce (Injured Reserve). Anaheim Ducks: Ville Husso (Out), Troy Terry (Injured Reserve), Jeff Malott (Injured Reserve), Tim Washe (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 87 % de los boletos al ganador van con New Jersey Devils; 73 % de los boletos del total van al Over.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 88 % de los boletos al ganador van con New Jersey Devils; 74 % de los boletos del total van al Over.
 - Ángulos. A favor de Anaheim Ducks: New Jersey Devils trae 5 o más derrotas seguidas (1.6 pp); New Jersey Devils trae más juegos que Anaheim Ducks en los últimos 7 días (1.3 pp); Anaheim Ducks domina más que New Jersey Devils en tiros o yardas (0.6 pp); el modelo eligió a Anaheim Ducks, perdió y hoy lo vuelve a elegir (0.4 pp); New Jersey Devils viene con mejor conversión que Anaheim Ducks (0.3 pp); Anaheim Ducks perdió el último cruce contra New Jersey Devils (0.1 pp).
 - Ángulos. A favor de New Jersey Devils: Anaheim Ducks ha rendido más de lo que esperaba el modelo que New Jersey Devils en sus últimos 10 (1.1 pp); New Jersey Devils ha ganado más juegos cerrados que Anaheim Ducks (1.1 pp); Anaheim Ducks llega con mejor racha que New Jersey Devils: 1 derrota contra 5 o más derrotas (0.8 pp); New Jersey Devils trae más victorias de las que dice su diferencial que Anaheim Ducks (0.5 pp); New Jersey Devils juega su partido 2 seguido de visita (0.3 pp); New Jersey Devils trae más castigos que Anaheim Ducks en su último partido (0.2 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.03 goles); castigos del partido anterior contra lo normal (-0.01 goles); descanso largo de los dos (3+ dias) (+0.03 goles); conversion de tiros en sus juegos (-0.05 goles); volumen de tiros en sus juegos (-0.18 goles).
@@ -664,7 +664,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - San Jose Sharks: récord 21-22, racha L1, últimos 10: 8-2 (anota 3.9, recibe 2.8). Osciladores: forma +0.40, ataque +0.44, defensa -0.27, diferencia últimos 5 +2.0, subiendo, RSI10 72.
 - Entre ellos: San Jose Sharks ganó 7 de 14.
 - Bajas. Philadelphia Flyers: Owen Tippett (Injured Reserve), Nikita Grebenkin (Injured Reserve). San Jose Sharks: Yaroslav Askarov (Injured Reserve), Michael Misa (Day-To-Day), Zack Ostapchuk (Injured Reserve).
-- Mercado: San Jose Sharks pasó de 51.7 % a 49.6 % desde la apertura; total quieto en 6.5; 60 % de los boletos al ganador van con San Jose Sharks; 80 % de los boletos del total van al Over.
+- Mercado: San Jose Sharks pasó de 51.7 % a 49.6 % desde la apertura; total quieto en 6.5; 60 % de los boletos al ganador van con San Jose Sharks; 79 % de los boletos del total van al Over.
 - Ángulos. A favor de Philadelphia Flyers: San Jose Sharks ha rendido más de lo que esperaba el modelo que Philadelphia Flyers en sus últimos 10 (2.0 pp); San Jose Sharks trae más juegos que Philadelphia Flyers en los últimos 7 días (1.3 pp); Philadelphia Flyers juega su partido 3 seguido de visita (0.6 pp); San Jose Sharks viene con mejor conversión que Philadelphia Flyers (0.5 pp); a San Jose Sharks le acaban de cortar una racha de victorias (0.5 pp); el modelo eligió a Philadelphia Flyers, perdió y hoy lo vuelve a elegir (0.4 pp); San Jose Sharks llega con mejor racha que Philadelphia Flyers: 1 derrota contra 3 derrotas (0.4 pp); Philadelphia Flyers domina más que San Jose Sharks en tiros o yardas (0.1 pp).
 - Ángulos. A favor de San Jose Sharks: San Jose Sharks ha ganado más juegos cerrados que Philadelphia Flyers (1.4 pp); San Jose Sharks perdió su último juego por 4 o más (1.0 pp); San Jose Sharks trae más victorias de las que dice su diferencial que Philadelphia Flyers (0.7 pp); San Jose Sharks trae más castigos que Philadelphia Flyers en su último partido (0.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.03 goles); castigos del partido anterior contra lo normal (-0.03 goles); descanso largo de los dos (3+ dias) (+0.03 goles); conversion de tiros en sus juegos (-0.05 goles); volumen de tiros en sus juegos (-0.16 goles).
@@ -695,23 +695,23 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ganador: Minnesota Wild, 63.1 % (línea de la casa sin comisión)
 - Total: Under 6.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: Pittsburgh Penguins +1.5, 56.4 % (línea de la casa sin comisión)
-- Goles por equipo: Pittsburgh Penguins: Under 3.5, 69.3 % (nuestro modelo)
-- Goles por equipo: Minnesota Wild: Over 3.5, 53.9 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Minnesota Wild 65.4 %, marcador 3.8 a 2.7 (visita, local). Es referencia, no otro pick.
+- Goles por equipo: Pittsburgh Penguins: Under 3.5, 69.1 % (nuestro modelo)
+- Goles por equipo: Minnesota Wild: Over 3.5, 53.5 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Minnesota Wild 65.0 %, marcador 3.7 a 2.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Jesper Wallstedt (Minnesota Wild, confirmado, +0.08 goles evitados por juego) y Arturs Silovs (Pittsburgh Penguins, sin confirmar, -0.13 goles evitados por juego).
+- Porteros: Jesper Wallstedt (Minnesota Wild, sin confirmar, +0.08 goles evitados por juego) y Sergei Murashov (Pittsburgh Penguins, sin confirmar, -0.11 goles evitados por juego).
 - Minnesota Wild: récord 25-16, racha W1, últimos 10: 5-5 (anota 2.8, recibe 3.7). Osciladores: forma -0.10, ataque -0.23, defensa +0.34, diferencia últimos 5 -2.0, estable, RSI10 29.
 - Pittsburgh Penguins: récord 15-25, racha L4, últimos 10: 4-6 (anota 3.2, recibe 4.0). Osciladores: forma +0.05, ataque +0.10, defensa +0.13, diferencia últimos 5 -2.0, estable, RSI10 33.
 - Entre ellos: Pittsburgh Penguins ganó 10 de 14.
 - Bajas. Minnesota Wild: Zach Bogosian (Injured Reserve), Yakov Trenin (Injured Reserve). Pittsburgh Penguins: Rickard Rakell (Injured Reserve), Blake Lizotte (Injured Reserve), Owen Pickering (Out), Egor Chinakhov (Injured Reserve), Ryan Graves (Injured Reserve).
-- Mercado: Pittsburgh Penguins pasó de 39.1 % a 36.9 % desde la apertura; total quieto en 6.5; 93 % de los boletos al ganador van con Minnesota Wild; 88 % de los boletos del total van al Over.
+- Mercado: Pittsburgh Penguins pasó de 39.1 % a 36.9 % desde la apertura; total quieto en 6.5; 93 % de los boletos al ganador van con Minnesota Wild; 89 % de los boletos del total van al Over.
 - Ángulos. A favor de Minnesota Wild: Minnesota Wild domina más que Pittsburgh Penguins en tiros o yardas (5.0 pp); Pittsburgh Penguins juega en noches seguidas en casa y Minnesota Wild descansó (3.3 pp); tercer juego de Pittsburgh Penguins en 4 noches (1.9 pp); Pittsburgh Penguins viene con mejor conversión que Minnesota Wild (1.4 pp); Pittsburgh Penguins trae más juegos que Minnesota Wild en los últimos 7 días (1.3 pp); Minnesota Wild trae más victorias de las que dice su diferencial que Pittsburgh Penguins (0.3 pp).
 - Ángulos. A favor de Pittsburgh Penguins: Minnesota Wild llega con mejor racha que Pittsburgh Penguins: 1 victoria contra 4 derrotas (1.0 pp); Pittsburgh Penguins perdió su último juego y Minnesota Wild no (0.8 pp); Pittsburgh Penguins ha ganado más juegos cerrados que Minnesota Wild (0.5 pp); Minnesota Wild ha rendido más de lo que esperaba el modelo que Pittsburgh Penguins en sus últimos 10 (0.0 pp).
 - Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (+0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.17 goles).
 
 **Por qué Minnesota Wild gana**
-- A favor: nuestro modelo por su cuenta le da 65.4 %; últimos 10: 5 ganados contra 4 del rival; la suma de ángulos va a favor (+7.8 pp); la línea se movió 2.2 puntos hacia este lado.
+- A favor: nuestro modelo por su cuenta le da 65.0 %; últimos 10: 5 ganados contra 4 del rival; la suma de ángulos va a favor (+7.8 pp); la línea se movió 2.2 puntos hacia este lado.
 - En contra: al momio de hoy (1.52) el valor esperado es -4.0 %.
 
 **Por qué Under 6.5**

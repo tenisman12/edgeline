@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en NCAAMB: 12 de 22 (54 %).
+Acierto de estas lecturas en NCAAMB: 13 de 24 (54 %).
 
 ### New Haven Chargers @ Nebraska Cornhuskers
 2026-12-30, 13:00 h CDMX · Pinnacle Bank Arena

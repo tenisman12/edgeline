@@ -1,8 +1,8 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-31 20:17 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-31 21:04 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
-**Diagnóstico de datos** (detalle en `diagnostico.md`): 11 partidos en revisión, no jugarlos todavía.
+**Diagnóstico de datos** (detalle en `diagnostico.md`): 9 partidos en revisión, no jugarlos todavía.
 
 ## 2026-12-30
 
@@ -209,10 +209,10 @@ Actualizado 2026-12-31 20:17 CDMX. El análisis completo de cada partido está e
   - Mercados: Olivia Gadecki gana 50.9 % · Under 22.5 58.1 % · Oleksandra Oliynykova +0.5 50.2 %
 - WTA 21:00, Storm Hunter @ Zhang Shuai: Zhang Shuai gana 54.2 % + Under 22.5 59.4 % (EN REVISIÓN)
   - Mercados: Zhang Shuai gana 54.2 % · Under 22.5 59.4 % · Storm Hunter +1.5 50.1 %
-- WTA 21:00, Elizara Yaneva @ Mia Wan: pendiente (preliminar)
-- WTA 21:00, Katarzyna Kawa @ Jil Teichmann: Jil Teichmann gana 53.5 % + Under 22.5 59.4 % (EN REVISIÓN)
+- WTA 21:20, Elizara Yaneva @ Mia Wan: pendiente (preliminar)
+- WTA 21:20, Katarzyna Kawa @ Jil Teichmann: Jil Teichmann gana 53.5 % + Under 22.5 59.4 % (EN REVISIÓN)
   - Mercados: Jil Teichmann gana 53.5 % · Under 22.5 59.4 % · Katarzyna Kawa +1.5 50.8 %
-- WTA 21:30, Teodora Kostovic @ Maria Timofeeva: Maria Timofeeva gana 71.6 % + Under 22.5 64.9 % (EN REVISIÓN)
+- WTA 22:00, Teodora Kostovic @ Maria Timofeeva: Maria Timofeeva gana 71.6 % + Under 22.5 64.9 % (EN REVISIÓN)
   - Mercados: Maria Timofeeva gana 71.6 % · Under 22.5 64.9 % · Teodora Kostovic +4.5 50.9 %
 
 ## 2027-01-01
@@ -226,23 +226,23 @@ Actualizado 2026-12-31 20:17 CDMX. El análisis completo de cada partido está e
 - ABL 02:00, Brisbane Bandits @ Sydney Blue Sox: pendiente (preliminar)
 - ABL 02:30, Perth Heat @ Adelaide Giants: pendiente (preliminar)
 - AHL 13:00, Charlotte Checkers @ Toronto Marlies: Toronto Marlies gana 51.3 % + Under 6.5 56.9 % (EN REVISIÓN)
-  - Mercados: Toronto Marlies gana 51.3 % · Under 6.5 56.9 % · Charlotte Checkers +1.5 70.0 % · Toronto Marlies: Under 3.5 62.7 % · Charlotte Checkers: Under 3.5 64.3 %
+  - Mercados: Toronto Marlies gana 51.3 % · Under 6.5 56.9 % · Charlotte Checkers +1.5 70.0 % · Toronto Marlies: Under 3.5 62.7 % · Charlotte Checkers: Over 2.5 58.0 %
 - AHL 18:00, Calgary Wranglers @ Manitoba Moose: Calgary Wranglers gana 51.4 % + Under 6.5 56.9 % (EN REVISIÓN)
-  - Mercados: Calgary Wranglers gana 51.4 % · Under 6.5 56.9 % · Manitoba Moose +1.5 74.2 % · Manitoba Moose: Under 3.5 64.0 % · Calgary Wranglers: Under 3.5 62.7 %
+  - Mercados: Calgary Wranglers gana 51.4 % · Under 6.5 56.9 % · Manitoba Moose +1.5 74.2 % · Manitoba Moose: Under 3.5 64.0 % · Calgary Wranglers: Over 2.5 59.7 %
 - AHL 18:05, Lehigh Valley Phantoms @ Wilkes-Barre/Scranton Penguins: Wilkes-Barre/Scranton Penguins gana 63.7 % + Under 6.5 56.9 % (EN REVISIÓN)
-  - Mercados: Wilkes-Barre/Scranton Penguins gana 63.7 % · Under 6.5 56.9 % · Lehigh Valley Phantoms +1.5 64.9 % · Wilkes-Barre/Scranton Penguins: Under 3.5 57.1 % · Lehigh Valley Phantoms: Under 3.5 72.0 %
+  - Mercados: Wilkes-Barre/Scranton Penguins gana 63.7 % · Under 6.5 56.9 % · Lehigh Valley Phantoms +1.5 64.9 % · Wilkes-Barre/Scranton Penguins: Under 3.5 57.1 % · Lehigh Valley Phantoms: Under 2.5 50.5 %
 - NBA 16:00, San Antonio Spurs @ Washington Wizards: San Antonio Spurs gana 86.9 % (EN REVISIÓN)
   - Mercados: San Antonio Spurs gana 86.9 %
 - NBA 18:30, Orlando Magic @ Detroit Pistons: Detroit Pistons gana 73.9 % (EN REVISIÓN)
   - Mercados: Detroit Pistons gana 73.9 %
 - NBA 18:30, LA Clippers @ Toronto Raptors: Toronto Raptors gana 66.8 % (EN REVISIÓN)
   - Mercados: Toronto Raptors gana 66.8 %
-- NBA 19:00, Philadelphia 76ers @ Milwaukee Bucks: Philadelphia 76ers gana 81.8 % (EN REVISIÓN)
-  - Mercados: Philadelphia 76ers gana 81.8 %
-- NBA 19:30, Dallas Mavericks @ Houston Rockets: Under 220.5 50.9 % + Houston Rockets gana 88.6 % (preliminar)
-  - Mercados: Houston Rockets gana 88.6 % a 1.08 · Under 220.5 50.9 % a 1.88 · Houston Rockets -16.5 50.0 % a 1.91
-- NBA 20:30, Boston Celtics @ Utah Jazz: Under 223.5 50.9 % + Boston Celtics gana 71.1 % (preliminar)
-  - Mercados: Boston Celtics gana 71.1 % a 1.35 · Under 223.5 50.9 % a 1.88 · Utah Jazz +7.5 50.9 % a 1.88
+- NBA 19:00, Philadelphia 76ers @ Milwaukee Bucks: Over 224.5 50.0 % + Philadelphia 76ers gana 82.5 % (preliminar)
+  - Mercados: Philadelphia 76ers gana 82.5 % a 1.16 · Over 224.5 50.0 % a 1.91 · Milwaukee Bucks +11.5 50.0 % a 1.91
+- NBA 19:30, Dallas Mavericks @ Houston Rockets: Under 220.5 50.9 % + Houston Rockets gana 88.3 % (preliminar)
+  - Mercados: Houston Rockets gana 88.3 % a 1.09 · Under 220.5 50.9 % a 1.88 · Houston Rockets -15.5 50.9 % a 1.88
+- NBA 20:30, Boston Celtics @ Utah Jazz: Over 223.5 50.0 % + Boston Celtics gana 71.8 % (preliminar)
+  - Mercados: Boston Celtics gana 71.8 % a 1.34 · Over 223.5 50.0 % a 1.91 · Utah Jazz +7.5 50.0 % a 1.91
 - NCAAFB 11:00, Iowa Hawkeyes @ Notre Dame Fighting Irish: Over 43.5 51.7 % + Notre Dame Fighting Irish gana 77.7 % (preliminar)
   - Mercados: Notre Dame Fighting Irish gana 77.7 % a 1.25 · Over 43.5 51.7 % a 1.85 · Iowa Hawkeyes +10.5 51.1 % a 1.87
 - NCAAFB 15:00, BYU Cougars @ Georgia Bulldogs: Over 49.5 51.1 % + Georgia Bulldogs gana 87.9 % (preliminar)
@@ -254,13 +254,13 @@ Actualizado 2026-12-31 20:17 CDMX. El análisis completo de cada partido está e
 - NHL 13:00, Florida Panthers @ Nashville Predators: Under 6.5 54.3 % + Florida Panthers gana 53.2 % (preliminar)
   - Mercados: Florida Panthers gana 53.2 % a 1.80 · Under 6.5 54.3 % a 1.77 · Nashville Predators +1.5 67.5 % a 1.42 · Nashville Predators: Under 3.5 62.5 % · Florida Panthers: Under 3.5 51.1 %
 - NHL 14:00, Boston Bruins @ Chicago Blackhawks: Boston Bruins gana 58.3 % + Under 6.5 53.2 % (preliminar)
-  - Mercados: Boston Bruins gana 58.3 % a 1.65 · Under 6.5 53.2 % a 1.80 · Chicago Blackhawks +1.5 63.1 % a 1.52 · Chicago Blackhawks: Under 3.5 66.5 % · Boston Bruins: Under 3.5 51.5 %
+  - Mercados: Boston Bruins gana 58.3 % a 1.65 · Under 6.5 53.2 % a 1.80 · Chicago Blackhawks +1.5 63.1 % a 1.52 · Chicago Blackhawks: Under 3.5 65.9 % · Boston Bruins: Under 3.5 50.9 %
 - NHL 15:00, New Jersey Devils @ Anaheim Ducks: New Jersey Devils gana 57.2 % + Over 6.5 54.3 % (preliminar)
   - Mercados: New Jersey Devils gana 57.2 % a 1.68 · Over 6.5 54.3 % a 1.77 · Anaheim Ducks +1.5 63.1 % a 1.52 · Anaheim Ducks: Under 3.5 54.9 % · New Jersey Devils: Under 3.5 57.2 %
 - NHL 15:00, Philadelphia Flyers @ San Jose Sharks: Under 6.5 53.2 % + Philadelphia Flyers gana 50.4 % (preliminar)
   - Mercados: Philadelphia Flyers gana 50.4 % a 1.89 · Under 6.5 53.2 % a 1.80 · Philadelphia Flyers +1.5 71.0 % a 1.35 · San Jose Sharks: Under 3.5 61.5 % · Philadelphia Flyers: Under 3.5 60.7 %
 - NHL 17:00, Minnesota Wild @ Pittsburgh Penguins: Minnesota Wild gana 63.1 % + Under 6.5 50.4 % (preliminar)
-  - Mercados: Minnesota Wild gana 63.1 % a 1.52 · Under 6.5 50.4 % a 1.89 · Pittsburgh Penguins +1.5 56.4 % a 1.70 · Pittsburgh Penguins: Under 3.5 69.3 % · Minnesota Wild: Over 3.5 53.9 %
+  - Mercados: Minnesota Wild gana 63.1 % a 1.52 · Under 6.5 50.4 % a 1.89 · Pittsburgh Penguins +1.5 56.4 % a 1.70 · Pittsburgh Penguins: Under 3.5 69.1 % · Minnesota Wild: Over 3.5 53.5 %
 - PREMIER 14:00, Everton @ Leeds United: Under 2.5 53.7 % + Leeds United gana 52.8 % (preliminar)
   - Mercados: Leeds United gana 52.8 % a 1.83 · Under 2.5 53.7 % a 1.77 · Leeds United -0.5 52.9 % a 1.74
 - WTA 23:00, TBD @ TBD: pendiente (preliminar)

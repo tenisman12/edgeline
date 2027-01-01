@@ -1,22 +1,19 @@
 # Diagnóstico de la corrida
 
-2026-12-31 20:17 CDMX. Se hace antes de escribir la lectura.
+2026-12-31 21:04 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - ABL: 2 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - AHL: 3 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- NBA: 7 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- NBA: 6 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NCAAFB: 3 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NCAAMB: 1 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - NHL: 5 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - PREMIER: 1 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- WTA: 12 partidos, último resultado sin dato. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
+- WTA: 10 partidos, último resultado sin dato. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 
 **Partidos con algo por revisar**
-- NBA, New York Knicks @ Phoenix Suns: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- WTA, Noma Noha Akugue @ Anastasiia Sobolieva: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - WTA, Lucia Bronzetti @ Tahlia Kokkinis: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
-- WTA, Storm Hunter @ Zhang Shuai: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - WTA, Elizara Yaneva @ Mia Wan: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - WTA, Katarzyna Kawa @ Jil Teichmann: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
 - WTA, Teodora Kostovic @ Maria Timofeeva: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16)
@@ -54,8 +51,8 @@
 
 **El modelo en los últimos 30 días** (lo que promete contra lo que acierta)
 - ABL Ganador: promete 59 %, acierta 62 % (32 casos)
-- AHL Ganador: promete 56 %, acierta 54 % (168 casos)
-- AHL Total: promete 58 %, acierta 61 % (168 casos)
+- AHL Ganador: promete 56 %, acierta 54 % (169 casos)
+- AHL Total: promete 58 %, acierta 61 % (169 casos)
 - ATP Ganador: promete 58 %, acierta 50 % (4 casos)
 - ATP Total: promete 57 %, acierta 50 % (4 casos)
 - BUNDESLIGA Ganador: promete 54 %, acierta 52 % (27 casos)
@@ -82,8 +79,8 @@
 - NBA Total: promete 56 %, acierta 45 % (195 casos)
 - NCAAFB Ganador: promete 63 %, acierta 74 % (47 casos)
 - NCAAFB Total: promete 60 %, acierta 68 % (47 casos)
-- NCAAMB Ganador: promete 85 %, acierta 85 % (180 casos)
-- NCAAMB Total: promete 59 %, acierta 56 % (168 casos)
+- NCAAMB Ganador: promete 85 %, acierta 85 % (181 casos)
+- NCAAMB Total: promete 59 %, acierta 56 % (169 casos)
 - NFL Ganador: promete 65 %, acierta 62 % (61 casos)
 - NFL Total: promete 59 %, acierta 51 % (61 casos)
 - NHL Ganador: promete 57 %, acierta 63 % (212 casos)

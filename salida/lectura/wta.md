@@ -230,12 +230,12 @@ _Lectura fija desde 2026-12-31 16:12: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 59.4 %.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 20:17: ya no cambia._
 
 ---
 
 ### Elizara Yaneva @ Mia Wan
-2026-12-31, 21:00 h CDMX
+2026-12-31, 21:20 h CDMX
 
 Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
@@ -253,7 +253,7 @@ _Lectura preliminar: se fija el día del partido._
 ---
 
 ### Katarzyna Kawa @ Jil Teichmann
-2026-12-31, 21:00 h CDMX
+2026-12-31, 21:20 h CDMX
 
 **EN REVISIÓN: no jugar todavía Jil Teichmann gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
@@ -286,7 +286,7 @@ _Lectura preliminar: se fija el día del partido._
 ---
 
 ### Teodora Kostovic @ Maria Timofeeva
-2026-12-31, 21:30 h CDMX
+2026-12-31, 22:00 h CDMX
 
 **EN REVISIÓN: no jugar todavía Maria Timofeeva gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
@@ -304,7 +304,7 @@ _Lectura preliminar: se fija el día del partido._
 - Teodora Kostovic: récord sin dato, racha L1. Osciladores: sin señal.
 - Maria Timofeeva: récord sin dato, racha L3. Osciladores: forma +0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Maria Timofeeva ganó 1 de 1.
-- Clima: 33 °C, viento 10 km/h, lluvia 0 %.
+- Clima: 33 °C, viento 2 km/h, lluvia 0 %.
 
 **Por qué Maria Timofeeva gana**
 - A favor: nuestro modelo por su cuenta le da 71.6 %.

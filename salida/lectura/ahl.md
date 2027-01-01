@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en AHL: 25 de 34 (74 %).
+Acierto de estas lecturas en AHL: 27 de 36 (75 %).
 
 ### Providence Bruins @ Wilkes-Barre/Scranton Penguins
 2026-12-30, 17:35 h CDMX · Mohegan Arena at Casey Plaza
@@ -568,7 +568,7 @@ _Lectura fija desde 2026-12-31 16:12: ya no cambia._
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: Charlotte Checkers +1.5, 70.0 % (promedio histórico de la liga)
 - Goles por equipo: Toronto Marlies: Under 3.5, 62.7 % (nuestro modelo recalibrado)
-- Goles por equipo: Charlotte Checkers: Under 3.5, 64.3 % (nuestro modelo)
+- Goles por equipo: Charlotte Checkers: Over 2.5, 58.0 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Toronto Marlies 51.3 %, marcador 2.9 a 3.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -606,7 +606,7 @@ _Lectura preliminar: se fija el día del partido._
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: Manitoba Moose +1.5, 74.2 % (nuestro modelo)
 - Goles por equipo: Manitoba Moose: Under 3.5, 64.0 % (nuestro modelo recalibrado)
-- Goles por equipo: Calgary Wranglers: Under 3.5, 62.7 % (nuestro modelo)
+- Goles por equipo: Calgary Wranglers: Over 2.5, 59.7 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Calgary Wranglers 51.4 %, marcador 3.0 a 3.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -644,7 +644,7 @@ _Lectura preliminar: se fija el día del partido._
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: Lehigh Valley Phantoms +1.5, 64.9 % (promedio histórico de la liga)
 - Goles por equipo: Wilkes-Barre/Scranton Penguins: Under 3.5, 57.1 % (nuestro modelo recalibrado)
-- Goles por equipo: Lehigh Valley Phantoms: Under 3.5, 72.0 % (nuestro modelo)
+- Goles por equipo: Lehigh Valley Phantoms: Under 2.5, 50.5 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Wilkes-Barre/Scranton Penguins 63.7 %, marcador 2.6 a 3.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**

@@ -250,7 +250,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Iowa Hawkeyes: récord 11-2, racha W6, últimos 10: 8-2 (anota 25.7, recibe 15.2). Osciladores: forma +0.09, ataque -0.15, defensa +0.04, diferencia últimos 5 +2.2, estable, RSI10 86.
 - Notre Dame Fighting Irish: récord 11-1, racha W5, últimos 10: 9-1 (anota 37.8, recibe 14.5). Osciladores: forma +0.08, ataque -0.04, defensa -0.16, diferencia últimos 5 -5.1, estable, RSI10 98.
-- Mercado: Notre Dame Fighting Irish pasó de 76.0 % a 76.6 % desde la apertura; total de 44.5 a 43.5; 94 % de los boletos al ganador van con Notre Dame Fighting Irish; 72 % de los boletos del total van al Over.
+- Mercado: Notre Dame Fighting Irish pasó de 76.0 % a 76.6 % desde la apertura; total de 44.5 a 43.5; 94 % de los boletos al ganador van con Notre Dame Fighting Irish; 71 % de los boletos del total van al Over.
 - Ángulos. A favor de Iowa Hawkeyes: Iowa Hawkeyes ha rendido más de lo que esperaba el modelo que Notre Dame Fighting Irish en sus últimos 10 (0.7 pp).
 - Ángulos. Del total: viene de semana libre (-0.53 puntos).
 
@@ -321,7 +321,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Texas Longhorns: récord 11-3, racha W1, últimos 10: 7-3 (anota 29.1, recibe 18.6). Osciladores: forma -0.12, ataque -0.07, defensa -0.00, diferencia últimos 5 +2.6, estable, RSI10 85.
 - Wake Forest Demon Deacons: récord 12-1, racha W10, últimos 10: 10-0 (anota 45.8, recibe 13.2). Osciladores: forma +0.35, ataque +0.63, defensa -0.43, diferencia últimos 5 +20.1, subiendo, RSI10 100.
-- Clima: 20 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 18 °C, viento 7 km/h, lluvia 0 %.
 - Mercado: Wake Forest Demon Deacons pasó de 40.0 % a 39.1 % desde la apertura; total de 51.5 a 43.5; 81 % de los boletos al ganador van con Texas Longhorns; 61 % de los boletos del total van al Over.
 - Ángulos. A favor de Texas Longhorns: Texas Longhorns ganó su último juego por mucho (5.0 pp).
 - Ángulos. A favor de Wake Forest Demon Deacons: Wake Forest Demon Deacons llega con mejor racha que Texas Longhorns: 5 o más victorias contra 1 victoria (2.9 pp); Wake Forest Demon Deacons ha rendido más de lo que esperaba el modelo que Texas Longhorns en sus últimos 10 (1.1 pp).
