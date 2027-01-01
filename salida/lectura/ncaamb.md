@@ -65,7 +65,7 @@ _Lectura fija desde 2026-12-31 09:43: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 100.0 %; últimos 10: 8 ganados contra 0 del rival; la suma de ángulos va a favor (+11.0 pp).
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 14:26: ya no cambia._
 
 ---
 
