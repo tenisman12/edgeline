@@ -143,12 +143,12 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; doble cartelera: 
 
 **Análisis**
 - Abridores: sin anunciar (Perth Heat) y sin anunciar (Adelaide Giants).
-- Perth Heat: récord 8-14, racha L4, últimos 10: 1-9 (anota 3.9, recibe 7.1). Osciladores: forma -0.42, ataque -0.19, defensa +0.48, diferencia últimos 5 -2.3, bajando, RSI10 10.
-- Adelaide Giants: récord 18-6, racha W5, últimos 10: 9-1 (anota 6.7, recibe 3.3). Osciladores: forma +0.35, ataque +0.20, defensa -0.28, diferencia últimos 5 +2.4, subiendo, RSI10 97.
-- Entre ellos: Adelaide Giants ganó 28 de 53.
-- Ángulos. A favor de Adelaide Giants: Adelaide Giants trae mejor balance de ponches que Perth Heat (0.3 pp); Perth Heat juega su partido 3 seguido de visita (0.1 pp).
-- Ángulos. A favor de Perth Heat: Adelaide Giants viene con mejor conversión que Perth Heat (0.5 pp); Adelaide Giants ha ganado más juegos cerrados que Perth Heat (0.2 pp); Perth Heat trae más victorias de las que dice su diferencial que Adelaide Giants (0.1 pp).
-- Ángulos. Del total: BABIP en sus juegos (-0.01 carreras); ponches esperados del juego (-0.02 carreras).
+- Perth Heat: récord 9-14, racha W1, últimos 10: 2-8 (anota 4.7, recibe 7.2). Osciladores: forma -0.30, ataque -0.01, defensa +0.49, diferencia últimos 5 -2.7, bajando, RSI10 16.
+- Adelaide Giants: récord 18-7, racha L1, últimos 10: 8-2 (anota 6.8, recibe 4.1). Osciladores: forma +0.25, ataque +0.19, defensa -0.11, diferencia últimos 5 +1.7, subiendo, RSI10 91.
+- Entre ellos: Adelaide Giants ganó 28 de 54.
+- Ángulos. A favor de Adelaide Giants: Adelaide Giants perdió el último cruce contra Perth Heat (0.9 pp); Adelaide Giants trae mejor balance de ponches que Perth Heat (0.3 pp); Perth Heat llega con mejor racha que Adelaide Giants: 1 victoria contra 1 derrota (0.2 pp); Perth Heat juega su partido 3 seguido de visita (0.1 pp).
+- Ángulos. A favor de Perth Heat: a Adelaide Giants le acaban de cortar una racha de victorias (1.1 pp); Adelaide Giants viene con mejor conversión que Perth Heat (0.3 pp); Perth Heat trae más victorias de las que dice su diferencial que Adelaide Giants (0.2 pp); Adelaide Giants ha ganado más juegos cerrados que Perth Heat (0.2 pp).
+- Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (-0.02 carreras).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -168,8 +168,8 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; doble cartelera: 
 - Brisbane Bandits: récord 14-11, racha W1, últimos 10: 7-3 (anota 8.0, recibe 4.9). Osciladores: forma +0.29, ataque +0.76, defensa -0.20, diferencia últimos 5 +5.4, subiendo, RSI10 79.
 - Sydney Blue Sox: récord 7-16, racha L1, últimos 10: 3-7 (anota 4.3, recibe 7.6). Osciladores: forma -0.19, ataque -0.13, defensa +0.57, diferencia últimos 5 -4.6, bajando, RSI10 16.
 - Entre ellos: Sydney Blue Sox ganó 22 de 48.
-- Ángulos. A favor de Brisbane Bandits: Brisbane Bandits trae mejor balance de ponches que Sydney Blue Sox (0.3 pp).
-- Ángulos. A favor de Sydney Blue Sox: Brisbane Bandits viene con mejor conversión que Sydney Blue Sox (0.6 pp); Sydney Blue Sox trae más victorias de las que dice su diferencial que Brisbane Bandits (0.4 pp); Brisbane Bandits juega su partido 4 seguido de visita (0.1 pp).
+- Ángulos. A favor de Brisbane Bandits: Sydney Blue Sox es local en el último juego de la serie (0.8 pp); Brisbane Bandits trae mejor balance de ponches que Sydney Blue Sox (0.3 pp).
+- Ángulos. A favor de Sydney Blue Sox: Brisbane Bandits enfrenta hoy a un débil y después a un fuerte (1.5 pp); Brisbane Bandits viene con mejor conversión que Sydney Blue Sox (0.6 pp); Sydney Blue Sox trae más victorias de las que dice su diferencial que Brisbane Bandits (0.4 pp); Brisbane Bandits juega su partido 4 seguido de visita (0.1 pp).
 - Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (+0.02 carreras).
 
 _Lectura preliminar: se fija el día del partido._
@@ -187,11 +187,11 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; doble cartelera: 
 
 **Análisis**
 - Abridores: sin anunciar (Perth Heat) y sin anunciar (Adelaide Giants).
-- Perth Heat: récord 8-14, racha L4, últimos 10: 1-9 (anota 3.9, recibe 7.1). Osciladores: forma -0.42, ataque -0.19, defensa +0.48, diferencia últimos 5 -2.3, bajando, RSI10 10.
-- Adelaide Giants: récord 18-6, racha W5, últimos 10: 9-1 (anota 6.7, recibe 3.3). Osciladores: forma +0.35, ataque +0.20, defensa -0.28, diferencia últimos 5 +2.4, subiendo, RSI10 97.
-- Entre ellos: Adelaide Giants ganó 28 de 53.
+- Perth Heat: récord 9-14, racha W1, últimos 10: 2-8 (anota 4.7, recibe 7.2). Osciladores: forma -0.30, ataque -0.01, defensa +0.49, diferencia últimos 5 -2.7, bajando, RSI10 16.
+- Adelaide Giants: récord 18-7, racha L1, últimos 10: 8-2 (anota 6.8, recibe 4.1). Osciladores: forma +0.25, ataque +0.19, defensa -0.11, diferencia últimos 5 +1.7, subiendo, RSI10 91.
+- Entre ellos: Adelaide Giants ganó 28 de 54.
 - Ángulos. A favor de Adelaide Giants: Adelaide Giants trae mejor balance de ponches que Perth Heat (0.3 pp); Perth Heat juega su partido 4 seguido de visita (0.1 pp).
-- Ángulos. A favor de Perth Heat: Adelaide Giants viene con mejor conversión que Perth Heat (0.5 pp); Adelaide Giants ha ganado más juegos cerrados que Perth Heat (0.2 pp); Perth Heat trae más victorias de las que dice su diferencial que Adelaide Giants (0.1 pp).
-- Ángulos. Del total: BABIP en sus juegos (-0.01 carreras); ponches esperados del juego (-0.02 carreras).
+- Ángulos. A favor de Perth Heat: Adelaide Giants es local en el último juego de la serie (0.8 pp); Adelaide Giants viene con mejor conversión que Perth Heat (0.3 pp); Perth Heat trae más victorias de las que dice su diferencial que Adelaide Giants (0.2 pp); Adelaide Giants ha ganado más juegos cerrados que Perth Heat (0.2 pp).
+- Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (-0.02 carreras).
 
 _Lectura preliminar: se fija el día del partido._

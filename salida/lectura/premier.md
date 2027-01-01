@@ -24,7 +24,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Everton: récord 4-7-7, racha D1, últimos 10: 2-5, 3 empates (anota 1.0, recibe 1.6). Osciladores: forma -0.07, ataque -0.23, defensa +0.10, diferencia últimos 5 -0.4, estable, RSI10 25.
 - Leeds United: récord 8-6-4, racha W1, últimos 10: 6-3, 1 empate (anota 1.8, recibe 0.8). Osciladores: forma +0.10, ataque +0.64, defensa -0.06, diferencia últimos 5 +0.9, estable, RSI10 73.
 - Entre ellos: Leeds United ganó 1 de 6.
-- Clima: 2 °C, viento 7 km/h, lluvia 0 %.
+- Clima: 2 °C, viento 10 km/h, lluvia 0 %.
 - Mercado: Leeds United pasó de 69.2 % a 71.5 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Everton: Leeds United viene con mejor conversión que Everton (0.8 pp); Everton trae más victorias de las que dice su diferencial que Leeds United (0.0 pp).
 - Ángulos. A favor de Leeds United: Leeds United domina más que Everton en tiros o yardas (3.0 pp); Leeds United ganó su último juego por mucho (2.1 pp); Everton trae sequía de anotación (0.7 pp); Leeds United llega con mejor racha que Everton: 1 victoria contra sin racha (empató) (0.5 pp); Leeds United ha ganado más juegos cerrados que Everton (0.2 pp).
@@ -93,7 +93,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Marcador esperado: Hull City 0.9, Sunderland 1.4 (total 2.4)
 - Ganador: Sunderland, 47.2 % (línea de la casa sin comisión)
 - Total: Under 2.5, 57.8 % (línea de la casa sin comisión)
-- Hándicap: Hull City +0.5, 51.9 % (línea de la casa sin comisión)
+- Hándicap: Hull City +0.5, 52.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Hull City 35.0 %, marcador 1.2 a 1.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -198,13 +198,13 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Brentford gana**: 60.4 % de probabilidad, momio 1.61 (-165) en DraftKings, EV -2.9 %. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
-- Pick 2, total: **Under 3.5**: 60.4 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -5.1 %. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
-- **El mejor de los dos: Brentford gana.** Valor esperado -2.9 % contra -5.1 %. A su momio de hoy no conviene: solo desde 1.66.
+- Pick 2, total: **Over 2.5**: 59.7 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -5.2 %. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
+- **El mejor de los dos: Brentford gana.** Es más probable: 60.4 % contra 59.7 %; valor esperado -2.9 % contra -5.2 %. A su momio de hoy no conviene: solo desde 1.66.
 
 **Predicciones**
-- Marcador esperado: Crystal Palace 1.1, Brentford 2.1 (total 3.2)
+- Marcador esperado: Crystal Palace 1.0, Brentford 2.1 (total 3.1)
 - Ganador: Brentford, 60.4 % (línea de la casa sin comisión)
-- Total: Under 3.5, 60.4 % (línea de la casa sin comisión)
+- Total: Over 2.5, 59.7 % (línea de la casa sin comisión)
 - Hándicap: Brentford -0.5, 59.7 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Brentford 58.9 %, marcador 1.0 a 1.9 (visita, local). Es referencia, no otro pick.
 
@@ -212,19 +212,19 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Crystal Palace: récord 3-4-11, racha L1, últimos 10: 1-6, 3 empates (anota 1.4, recibe 2.2). Osciladores: forma -0.12, ataque +0.27, defensa +0.16, diferencia últimos 5 +1.1, estable, RSI10 10.
 - Brentford: récord 7-8-3, racha W1, últimos 10: 5-2, 3 empates (anota 1.8, recibe 0.9). Osciladores: forma +0.15, ataque +0.24, defensa -0.31, diferencia últimos 5 -0.4, subiendo, RSI10 74.
 - Entre ellos: Brentford ganó 2 de 10.
-- Clima: 1 °C, viento 17 km/h, lluvia 0 %.
-- Mercado: Brentford pasó de 75.3 % a 76.6 % desde la apertura; total quieto en 3.5.
-- Ángulos. A favor de Brentford: Brentford domina más que Crystal Palace en tiros o yardas (2.7 pp); Brentford llega con mejor racha que Crystal Palace: 1 victoria contra 1 derrota (1.0 pp); Crystal Palace perdió su último juego y Brentford no (0.9 pp); Crystal Palace viene con mejor conversión que Brentford (0.4 pp); Crystal Palace es el no favorito del derbi (0.3 pp); Brentford ha ganado más juegos cerrados que Crystal Palace (0.1 pp).
+- Clima: 1 °C, viento 19 km/h, lluvia 0 %.
+- Mercado: Brentford pasó de 75.3 % a 76.6 % desde la apertura; total de 3.5 a 2.5.
+- Ángulos. A favor de Brentford: Brentford domina más que Crystal Palace en tiros o yardas (2.7 pp); Brentford llega con mejor racha que Crystal Palace: 1 victoria contra 1 derrota (1.0 pp); Crystal Palace perdió su último juego y Brentford no (0.9 pp); Brentford enfrenta hoy a un débil y después a un fuerte (0.7 pp); Crystal Palace viene con mejor conversión que Brentford (0.4 pp); Crystal Palace es el no favorito del derbi (0.3 pp); Brentford ha ganado más juegos cerrados que Crystal Palace (0.1 pp).
 - Ángulos. A favor de Crystal Palace: Crystal Palace trae más victorias de las que dice su diferencial que Brentford (0.0 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (+0.04 goles); derbi (misma ciudad) (-0.15 goles); goles por tiro a puerta en sus juegos (+0.01 goles); volumen de tiros a puerta en sus juegos (+0.04 goles).
 
 **Por qué Brentford gana**
-- A favor: nuestro modelo por su cuenta le da 58.9 %; últimos 10: 5 ganados contra 1 del rival; la suma de ángulos va a favor (+5.4 pp); la línea se movió 1.3 puntos hacia este lado.
+- A favor: nuestro modelo por su cuenta le da 58.9 %; últimos 10: 5 ganados contra 1 del rival; la suma de ángulos va a favor (+6.1 pp); la línea se movió 1.3 puntos hacia este lado.
 - En contra: al momio de hoy (1.61) el valor esperado es -2.9 %.
 
-**Por qué Under 3.5**
-- A favor: nuestro modelo por su cuenta le da 65.5 %; sus últimos 10 juegos promedian 3.2 en total.
-- En contra: al momio de hoy (1.57) el valor esperado es -5.1 %.
+**Por qué Over 2.5**
+- A favor: nuestro modelo por su cuenta le da 56.9 %; sus últimos 10 juegos promedian 3.2 en total.
+- En contra: la línea del total pasó de 3.5 a 2.5; al momio de hoy (1.59) el valor esperado es -5.2 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -236,14 +236,14 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, total: **Under 3.5**: 54.7 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.8 %. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
-- Pick 2, moneyline: **Arsenal gana**: 83.0 % de probabilidad, momio 1.17 (-575) en DraftKings, EV -2.6 %. Conviene desde 1.21 (-476). Monto: 1,000 MXN solo a 1.21 (-476) o mejor.
-- **El mejor de los dos: Under 3.5.** Aunque es menos probable: 54.7 % contra 83.0 %; el otro paga muy poco (1.17); valor esperado -4.8 % contra -2.6 %. A su momio de hoy no conviene: solo desde 1.83.
+- Pick 2, moneyline: **Arsenal gana**: 83.5 % de probabilidad, momio 1.17 (-599) en DraftKings, EV -2.6 %. Conviene desde 1.20 (-500). Monto: 1,000 MXN solo a 1.20 (-500) o mejor.
+- **El mejor de los dos: Under 3.5.** Aunque es menos probable: 54.7 % contra 83.5 %; el otro paga muy poco (1.17); valor esperado -4.8 % contra -2.6 %. A su momio de hoy no conviene: solo desde 1.83.
 
 **Predicciones**
 - Marcador esperado: Ipswich Town 0.6, Arsenal 2.8 (total 3.5)
-- Ganador: Arsenal, 83.0 % (línea de la casa sin comisión)
+- Ganador: Arsenal, 83.5 % (línea de la casa sin comisión)
 - Total: Under 3.5, 54.7 % (línea de la casa sin comisión)
-- Hándicap: Ipswich Town +2.5, 57.8 % (línea de la casa sin comisión)
+- Hándicap: Ipswich Town +2.5, 56.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Arsenal 83.0 %, marcador 0.6 a 2.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -251,8 +251,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Arsenal: récord 12-5-1, racha W1, últimos 10: 5-0, 5 empates (anota 1.8, recibe 1.1). Osciladores: forma -0.07, ataque +0.06, defensa +0.57, diferencia últimos 5 +0.2, estable, RSI10 100.
 - Entre ellos: Arsenal ganó 2 de 2.
 - Clima: 5 °C, viento 11 km/h, lluvia 0 %.
-- Mercado: Arsenal pasó de 91.0 % a 92.3 % desde la apertura; total quieto en 3.5.
-- Ángulos. A favor de Arsenal: Arsenal domina más que Ipswich Town en tiros o yardas (5.6 pp); Arsenal llega con mejor racha que Ipswich Town: 1 victoria contra 1 derrota (1.0 pp); Ipswich Town perdió su último juego y Arsenal no (0.9 pp); Ipswich Town perdió su último partido por 3 o más (0.8 pp); Ipswich Town trae sequía de anotación (0.7 pp); Arsenal ha ganado más juegos cerrados que Ipswich Town (0.4 pp); Arsenal trae más victorias de las que dice su diferencial que Ipswich Town (0.0 pp).
+- Mercado: Arsenal pasó de 91.0 % a 92.8 % desde la apertura; total quieto en 3.5.
+- Ángulos. A favor de Arsenal: Arsenal domina más que Ipswich Town en tiros o yardas (5.6 pp); Arsenal llega con mejor racha que Ipswich Town: 1 victoria contra 1 derrota (1.0 pp); Ipswich Town perdió su último juego y Arsenal no (0.9 pp); Ipswich Town perdió su último partido por 3 o más (0.8 pp); Arsenal enfrenta hoy a un débil y después a un fuerte (0.7 pp); Ipswich Town trae sequía de anotación (0.7 pp); Arsenal ha ganado más juegos cerrados que Ipswich Town (0.4 pp); Arsenal trae más victorias de las que dice su diferencial que Ipswich Town (0.0 pp).
 - Ángulos. A favor de Ipswich Town: Arsenal viene con mejor conversión que Ipswich Town (0.7 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (+0.04 goles); tras paliza (-0.06 goles); sequia de anotacion (+0.02 goles); goles por tiro a puerta en sus juegos (-0.04 goles); volumen de tiros a puerta en sus juegos (-0.02 goles).
 
@@ -261,7 +261,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: al momio de hoy (1.74) el valor esperado es -4.8 %; es casi un volado: 54.7 %.
 
 **Por qué Arsenal gana**
-- A favor: nuestro modelo por su cuenta le da 83.0 %; últimos 10: 5 ganados contra 0 del rival; la suma de ángulos va a favor (+7.9 pp); la línea se movió 1.3 puntos hacia este lado.
+- A favor: nuestro modelo por su cuenta le da 83.0 %; últimos 10: 5 ganados contra 0 del rival; la suma de ángulos va a favor (+8.6 pp); la línea se movió 1.8 puntos hacia este lado.
 - En contra: al momio de hoy (1.17) el valor esperado es -2.6 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -273,15 +273,15 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, total: **Under 3.5**: 60.4 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -5.1 %. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
-- Pick 2, moneyline: **AFC Bournemouth gana**: 41.7 % de probabilidad, momio 2.30 (+130) en DraftKings, EV -4.1 %. Conviene desde 2.40 (+140). Monto: 1,000 MXN solo a 2.40 (+140) o mejor.
-- **El mejor de los dos: Under 3.5.** Es más probable: 60.4 % contra 41.7 %; valor esperado -5.1 % contra -4.1 %. A su momio de hoy no conviene: solo desde 1.66.
+- Pick 1, total: **Over 2.5**: 60.4 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -5.1 %. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
+- Pick 2, moneyline: **AFC Bournemouth gana**: 42.7 % de probabilidad, momio 2.25 (+125) en DraftKings, EV -3.9 %. Conviene desde 2.35 (+135). Monto: 1,000 MXN solo a 2.35 (+135) o mejor.
+- **El mejor de los dos: Over 2.5.** Es más probable: 60.4 % contra 42.7 %; valor esperado -5.1 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.66.
 
 **Predicciones**
-- Marcador esperado: Aston Villa 1.5, AFC Bournemouth 1.7 (total 3.2)
-- Ganador: AFC Bournemouth, 41.7 % (línea de la casa sin comisión)
-- Total: Under 3.5, 60.4 % (línea de la casa sin comisión)
-- Hándicap: Aston Villa +0.5, 57.2 % (línea de la casa sin comisión)
+- Marcador esperado: Aston Villa 1.4, AFC Bournemouth 1.7 (total 3.1)
+- Ganador: AFC Bournemouth, 42.7 % (línea de la casa sin comisión)
+- Total: Over 2.5, 60.4 % (línea de la casa sin comisión)
+- Hándicap: Aston Villa +0.5, 56.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: AFC Bournemouth 40.1 %, marcador 1.4 a 1.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -289,17 +289,17 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - AFC Bournemouth: récord 7-5-6, racha W1, últimos 10: 5-3, 2 empates (anota 1.2, recibe 1.0). Osciladores: forma +0.03, ataque -0.11, defensa -0.09, diferencia últimos 5 -1.4, estable, RSI10 57.
 - Entre ellos: AFC Bournemouth ganó 1 de 8.
 - Clima: 4 °C, viento 10 km/h, lluvia 0 %.
-- Mercado: AFC Bournemouth pasó de 58.7 % a 55.8 % desde la apertura; total de 2.5 a 3.5.
+- Mercado: AFC Bournemouth pasó de 58.7 % a 57.1 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AFC Bournemouth: AFC Bournemouth llega con mejor racha que Aston Villa: 1 victoria contra 1 derrota (1.0 pp); Aston Villa perdió su último juego y AFC Bournemouth no (0.9 pp); Aston Villa viene con mejor conversión que AFC Bournemouth (0.8 pp); Aston Villa perdió su último partido por 3 o más (0.8 pp); AFC Bournemouth domina más que Aston Villa en tiros o yardas (0.2 pp).
 - Ángulos. A favor de Aston Villa: a Aston Villa le acaban de cortar una racha de victorias (0.8 pp); Aston Villa ha ganado más juegos cerrados que AFC Bournemouth (0.2 pp); Aston Villa trae más victorias de las que dice su diferencial que AFC Bournemouth (0.0 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (+0.04 goles); tras paliza (-0.06 goles); goles por tiro a puerta en sus juegos (-0.01 goles); volumen de tiros a puerta en sus juegos (+0.07 goles).
 
-**Por qué Under 3.5**
-- A favor: nuestro modelo por su cuenta le da 66.8 %; sus últimos 10 juegos promedian 3.1 en total.
-- En contra: la línea del total pasó de 2.5 a 3.5; al momio de hoy (1.57) el valor esperado es -5.1 %.
+**Por qué Over 2.5**
+- A favor: nuestro modelo por su cuenta le da 55.5 %; sus últimos 10 juegos promedian 3.1 en total.
+- En contra: al momio de hoy (1.57) el valor esperado es -5.1 %.
 
 **Por qué AFC Bournemouth gana**
 - A favor: últimos 10: 5 ganados contra 4 del rival; la suma de ángulos va a favor (+1.9 pp).
-- En contra: nuestro modelo por su cuenta le da 40.1 %; la línea se movió 2.9 puntos hacia el rival; al momio de hoy (2.30) el valor esperado es -4.1 %; es casi un volado: 41.7 %.
+- En contra: nuestro modelo por su cuenta le da 40.1 %; la línea se movió 1.5 puntos hacia el rival; al momio de hoy (2.25) el valor esperado es -3.9 %; es casi un volado: 42.7 %.
 
 _Lectura preliminar: se fija el día del partido._

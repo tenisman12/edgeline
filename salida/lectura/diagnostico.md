@@ -1,9 +1,9 @@
 # Diagnóstico de la corrida
 
-2027-01-01 05:42 CDMX. Se hace antes de escribir la lectura.
+2027-01-01 08:15 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
-- ABL: 5 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- ABL: 4 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - AHL: 17 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - ATP: 18 partidos, último resultado sin dato. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - DEL: 3 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
@@ -24,7 +24,6 @@
 - WTA: 32 partidos, último resultado sin dato. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 
 **Partidos con algo por revisar**
-- ABL, Perth Heat @ Adelaide Giants: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NCAAFB, Iowa Hawkeyes @ Notre Dame Fighting Irish: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - AHL, Charlotte Checkers @ Toronto Marlies: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NHL, Florida Panthers @ Nashville Predators: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
@@ -49,9 +48,9 @@
 - WTA, Noma Noha Akugue @ Olivia Gadecki: falta el resultado de Olivia Gadecki contra Oleksandra Oliynykova del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - WTA, Lizette Cabrera @ Aliaksandra Sasnovich: falta el resultado de Aliaksandra Sasnovich contra Maddison Inglis del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - AHL, Lehigh Valley Phantoms @ Wilkes-Barre/Scranton Penguins: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- NBA, Orlando Magic @ Detroit Pistons: falta el resultado de Orlando Magic contra Indiana Pacers del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- NBA, LA Clippers @ Toronto Raptors: falta el resultado de LA Clippers contra Cleveland Cavaliers del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- NBA, Philadelphia 76ers @ Milwaukee Bucks: falta el resultado de Milwaukee Bucks contra Atlanta Hawks del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- NBA, Orlando Magic @ Detroit Pistons: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- NBA, LA Clippers @ Toronto Raptors: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- NBA, Philadelphia 76ers @ Milwaukee Bucks: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NCAAFB, Texas Longhorns @ Wake Forest Demon Deacons: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - WTA, Nadia Podoroska @ Robin Montgomery: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - WTA, Monique Barry @ Oksana Selekhmeteva: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
@@ -110,7 +109,7 @@
 - SHL, Örebro HK @ Skellefteå AIK: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - LALIGA, Osasuna @ Real Sociedad: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - PREMIER, Aston Villa @ AFC Bournemouth: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- NBA, Cleveland Cavaliers @ Charlotte Hornets: falta el resultado de Cleveland Cavaliers contra LA Clippers del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- NBA, Cleveland Cavaliers @ Charlotte Hornets: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NCAAMB, Georgia Bulldogs @ Ole Miss Rebels: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NHL, Montreal Canadiens @ Florida Panthers: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NCAAMB, West Virginia Mountaineers @ Kansas Jayhawks: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
@@ -136,7 +135,7 @@
 - NCAAFB, Ohio Bobcats @ North Dakota State Bison: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NFL, Washington Commanders @ Jacksonville Jaguars: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - AHL, Lehigh Valley Phantoms @ Syracuse Crunch: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- NBA, New York Knicks @ Denver Nuggets: falta el resultado de Denver Nuggets contra Minnesota Timberwolves del 2026-12-31; falta el resultado de New York Knicks contra Phoenix Suns del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- NBA, New York Knicks @ Denver Nuggets: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - AHL, Utica Comets @ Rochester Americans: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - AHL, Cleveland Monsters @ Hershey Bears: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - LVBP, Tigres de Aragua @ Cardenales de Lara: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
@@ -149,8 +148,8 @@
 - AHL, Grand Rapids Griffins @ Milwaukee Admirals: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - AHL, Belleville Senators @ Hamilton Hammers: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - LVBP, Tiburones de La Guaira @ Leones del Caracas: falta el resultado de Tiburones de La Guaira contra Navegantes del Magallanes del 2026-12-30; el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- NBA, Minnesota Timberwolves @ Indiana Pacers: falta el resultado de Indiana Pacers contra Orlando Magic del 2026-12-31; falta el resultado de Minnesota Timberwolves contra Denver Nuggets del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- NBA, Miami Heat @ New Orleans Pelicans: falta el resultado de New Orleans Pelicans contra Los Angeles Lakers del 2026-12-31; falta el resultado de Miami Heat contra Oklahoma City Thunder del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- NBA, Minnesota Timberwolves @ Indiana Pacers: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- NBA, Miami Heat @ New Orleans Pelicans: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NHL, Buffalo Sabres @ Tampa Bay Lightning: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NHL, Ottawa Senators @ Washington Capitals: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NHL, Nashville Predators @ Carolina Hurricanes: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
@@ -158,7 +157,7 @@
 - NHL, St. Louis Blues @ Minnesota Wild: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NHL, Calgary Flames @ Winnipeg Jets: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NHL, Toronto Maple Leafs @ San Jose Sharks: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- NBA, Dallas Mavericks @ Atlanta Hawks: falta el resultado de Atlanta Hawks contra Milwaukee Bucks del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- NBA, Dallas Mavericks @ Atlanta Hawks: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NCAAFB, Iowa State Cyclones @ LSU Tigers: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - ABL, Brisbane Bandits @ Sydney Blue Sox: el partido no tiene modelo; doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - AHL, Iowa Wild @ Chicago Wolves: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
@@ -166,19 +165,19 @@
 - LMP, Venados de Mazatlan @ Naranjeros de Hermosillo: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - LMP, Yaquis de Obregon @ Caneros de los Mochis: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - LMP, Aguilas de Mexicali @ Algodoneros de Guasave: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- NBA, Los Angeles Lakers @ Chicago Bulls: falta el resultado de Los Angeles Lakers contra New Orleans Pelicans del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- NBA, Utah Jazz @ Oklahoma City Thunder: falta el resultado de Oklahoma City Thunder contra Miami Heat del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- NBA, Los Angeles Lakers @ Chicago Bulls: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- NBA, Utah Jazz @ Oklahoma City Thunder: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NCAAMB, Illinois Fighting Illini @ Wisconsin Badgers: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NCAAMB, TCU Horned Frogs @ Houston Cougars: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NCAAMB, Vanderbilt Commodores @ Tennessee Volunteers: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NFL, Kansas City Chiefs @ Los Angeles Chargers: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NHL, Chicago Blackhawks @ Dallas Stars: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - LMP, Charros de Jalisco @ Tomateros de Culiacan: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- NBA, Brooklyn Nets @ Golden State Warriors: falta el resultado de Brooklyn Nets contra Sacramento Kings del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- NBA, Brooklyn Nets @ Golden State Warriors: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NCAAMB, Auburn Tigers @ Texas A&M Aggies: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - AHL, Tucson Roadrunners @ San Diego Gulls: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - AHL, Henderson Silver Knights @ Abbotsford Canucks: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- NBA, Sacramento Kings @ Phoenix Suns: falta el resultado de Phoenix Suns contra New York Knicks del 2026-12-31; falta el resultado de Sacramento Kings contra Brooklyn Nets del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- NBA, Sacramento Kings @ Phoenix Suns: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NHL, New Jersey Devils @ Los Angeles Kings: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NBA, Boston Celtics @ Portland Trail Blazers: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NHL, Vancouver Canucks @ Utah Mammoth: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
@@ -208,7 +207,7 @@
 - WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 
 **Mercados donde no se le cree al modelo** (la probabilidad sale de la línea de la casa)
-- Total de NBA: el modelo promete 59 % y acierta 46 % en 498 casos
+- Total de NBA: el modelo promete 59 % y acierta 46 % en 506 casos
 - Total de NFL: el modelo promete 59 % y acierta 49 % en 192 casos
 - Total de SERIEA: el modelo promete 59 % y acierta 46 % en 110 casos
 
@@ -238,8 +237,8 @@
 - LVBP Ganador: promete 57 %, acierta 64 % (75 casos)
 - MLS Ganador: promete 49 %, acierta 90 % (10 casos)
 - MLS Total: promete 60 %, acierta 30 % (10 casos)
-- NBA Ganador: promete 68 %, acierta 65 % (187 casos)
-- NBA Total: promete 56 %, acierta 45 % (187 casos)
+- NBA Ganador: promete 68 %, acierta 65 % (195 casos)
+- NBA Total: promete 56 %, acierta 45 % (195 casos)
 - NCAAFB Ganador: promete 63 %, acierta 75 % (48 casos)
 - NCAAFB Total: promete 60 %, acierta 69 % (48 casos)
 - NCAAMB Ganador: promete 86 %, acierta 86 % (170 casos)

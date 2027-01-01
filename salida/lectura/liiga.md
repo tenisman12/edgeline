@@ -27,12 +27,12 @@ Acierto de estas lecturas en LIIGA: 7 de 14 (50 %).
 - HIFK: récord 18-17, racha L1, últimos 10: 5-5 (anota 3.1, recibe 2.5). Osciladores: forma -0.05, ataque +0.11, defensa -0.05, diferencia últimos 5 +0.4, estable, RSI10 65.
 - Entre ellos: HIFK ganó 7 de 9.
 - Ángulos. A favor de HIFK: Tappara perdió el último cruce contra HIFK (3.0 pp); HIFK vuelve a casa tras una gira de 3 o más (1.0 pp); Tappara trae más juegos que HIFK en los últimos 7 días (1.0 pp); Tappara juega su partido 3 seguido de visita (0.9 pp).
-- Ángulos. A favor de Tappara: HIFK perdió su último juego en tiempo extra o shootout (1.6 pp).
+- Ángulos. A favor de Tappara: HIFK perdió su último juego en tiempo extra o shootout (1.6 pp); último juego de la gira de Tappara (0.6 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.01 goles); prorroga en el anterior (-0.24 goles); gira del visitante 3+ (+0.01 goles); descanso largo de los dos (3+ dias) (+0.04 goles).
 
 **Por qué Tappara gana**
 - A favor: nuestro modelo por su cuenta le da 53.5 %; últimos 10: 7 ganados contra 5 del rival.
-- En contra: la suma de ángulos va en contra (-3.4 pp); es casi un volado: 53.5 %.
+- En contra: la suma de ángulos va en contra (-2.8 pp); es casi un volado: 53.5 %.
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 69.3 %; sus últimos 10 juegos promedian 5.8 en total; los ángulos del total suman -0.20.
@@ -177,12 +177,12 @@ _Lectura preliminar: se fija el día del partido._
 - KooKoo: récord 8-29, racha L3, últimos 10: 3-7 (anota 2.1, recibe 2.7). Osciladores: forma -0.05, ataque -0.25, defensa -0.28, diferencia últimos 5 +1.4, estable, RSI10 33.
 - Lukko: récord 26-11, racha W1, últimos 10: 5-5 (anota 3.0, recibe 3.0). Osciladores: forma -0.23, ataque -0.03, defensa +0.33, diferencia últimos 5 -1.7, bajando, RSI10 50.
 - Entre ellos: Lukko ganó 6 de 10.
-- Ángulos. A favor de KooKoo: Lukko viene de ganarle a un fuerte y hoy enfrenta a un débil (0.0 pp).
-- Ángulos. A favor de Lukko: KooKoo perdió el último cruce contra Lukko (3.0 pp); KooKoo perdió su último juego en tiempo extra o shootout (1.6 pp).
+- Ángulos. A favor de KooKoo: Lukko viene de ganarle a un fuerte y hoy enfrenta a un débil (0.0 pp); Lukko enfrenta a un débil entre dos fuertes (0.0 pp).
+- Ángulos. A favor de Lukko: KooKoo perdió el último cruce contra Lukko (3.0 pp); KooKoo perdió su último juego en tiempo extra o shootout (1.6 pp); Lukko enfrenta hoy a un débil y después a un fuerte (0.2 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.01 goles); prorroga en el anterior (-0.24 goles); descanso largo de los dos (3+ dias) (+0.04 goles).
 
 **Por qué Lukko gana**
-- A favor: nuestro modelo por su cuenta le da 65.9 %; últimos 10: 5 ganados contra 3 del rival; la suma de ángulos va a favor (+4.6 pp).
+- A favor: nuestro modelo por su cuenta le da 65.9 %; últimos 10: 5 ganados contra 3 del rival; la suma de ángulos va a favor (+4.8 pp).
 - En contra: nada medido.
 
 **Por qué Under 6.5**
@@ -292,12 +292,12 @@ _Lectura preliminar: se fija el día del partido._
 - Jokerit: récord 14-23, racha W3, últimos 10: 6-4 (anota 2.9, recibe 2.8). Osciladores: forma +0.30, ataque +0.15, defensa -0.13, diferencia últimos 5 +1.7, subiendo, RSI10 53.
 - Entre ellos: Jokerit ganó 0 de 2.
 - Ángulos. A favor de Jokerit: KalPa juega su partido 3 seguido de visita (0.9 pp).
-- Ángulos. A favor de KalPa: Jokerit perdió el último cruce contra KalPa (3.0 pp); KalPa descansó un día más que Jokerit (0.5 pp); Jokerit viene de tiempo extra o shootout (0.1 pp).
+- Ángulos. A favor de KalPa: Jokerit perdió el último cruce contra KalPa (3.0 pp); KalPa descansó un día más que Jokerit (0.5 pp); KalPa enfrenta hoy a un débil y después a un fuerte (0.2 pp); Jokerit viene de tiempo extra o shootout (0.1 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.01 goles); prorroga en el anterior (-0.12 goles); gira del visitante 3+ (+0.01 goles); descanso largo de los dos (3+ dias) (+0.04 goles).
 
 **Por qué Jokerit gana**
 - A favor: nuestro modelo por su cuenta le da 58.1 %; últimos 10: 6 ganados contra 5 del rival.
-- En contra: la suma de ángulos va en contra (-2.7 pp).
+- En contra: la suma de ángulos va en contra (-2.9 pp).
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 69.2 %; sus últimos 10 juegos promedian 5.6 en total.

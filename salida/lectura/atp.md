@@ -20,7 +20,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 **Análisis**
 - Stefano Travaglia: récord sin dato, racha L1. Osciladores: forma -0.27, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
 - Toby Samuel: récord sin dato, racha L1. Osciladores: sin señal.
-- Clima: 27 °C, viento 11 km/h, lluvia 0 %.
+- Clima: 27 °C, viento 10 km/h, lluvia 0 %.
 
 **Por qué Toby Samuel gana**
 - A favor: nuestro modelo por su cuenta le da 61.2 %.
@@ -52,7 +52,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Max Purcell: récord sin dato, racha L1. Osciladores: forma +0.40, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Marco Trungelliti: récord sin dato, racha L2. Osciladores: forma +0.03, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 27 °C, viento 11 km/h, lluvia 0 %.
+- Clima: 27 °C, viento 10 km/h, lluvia 0 %.
 
 **Por qué Max Purcell gana**
 - A favor: nuestro modelo por su cuenta le da 61.2 %.
@@ -84,7 +84,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Henrique Rocha: récord sin dato, racha L3. Osciladores: forma +0.20, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - SoonWoo Kwon: récord sin dato, racha W3. Osciladores: sin señal.
-- Clima: 27 °C, viento 11 km/h, lluvia 0 %.
+- Clima: 27 °C, viento 10 km/h, lluvia 0 %.
 
 **Por qué SoonWoo Kwon gana**
 - A favor: nuestro modelo por su cuenta le da 59.2 %.
@@ -116,7 +116,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Alexandre Muller: récord sin dato, racha L1. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Jacob Fearnley: récord sin dato, racha L2. Osciladores: forma +0.05, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 12 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 4 %.
 
 **Por qué Jacob Fearnley gana**
 - A favor: nuestro modelo por su cuenta le da 61.6 %.
@@ -148,7 +148,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Grigor Dimitrov: récord sin dato, racha L2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Zachary Svajda: récord sin dato, racha L1. Osciladores: forma -0.04, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 12 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 4 %.
 
 **Por qué Grigor Dimitrov gana**
 - A favor: nuestro modelo por su cuenta le da 57.6 %.
@@ -174,7 +174,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Bu Yunchaokete: récord sin dato, racha L1. Osciladores: forma -0.04, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Cruz Hewitt: récord sin dato, racha L1. Osciladores: sin señal.
-- Clima: 28 °C, viento 12 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -198,7 +198,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Lloyd Harris: récord sin dato, racha L1. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Dane Sweeny: récord sin dato, racha L2. Osciladores: forma -0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 12 km/h, lluvia 16 %.
+- Clima: 29 °C, viento 11 km/h, lluvia 16 %.
 
 **Por qué Lloyd Harris gana**
 - A favor: nuestro modelo por su cuenta le da 62.2 %.
@@ -224,7 +224,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Benjamin Bonzi: récord sin dato, racha L2. Osciladores: forma +0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Aidan Mayo: récord sin dato, racha L1. Osciladores: sin señal.
-- Clima: 28 °C, viento 12 km/h, lluvia 16 %.
+- Clima: 29 °C, viento 11 km/h, lluvia 16 %.
 
 _Lectura preliminar: se fija el día del partido._
 

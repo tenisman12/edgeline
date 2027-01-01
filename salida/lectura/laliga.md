@@ -22,7 +22,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Atlético Madrid: récord 12-2-4, racha W1, últimos 10: 6-3, 1 empate (anota 2.1, recibe 1.4). Osciladores: forma +0.03, ataque +0.14, defensa -0.03, diferencia últimos 5 -0.6, estable, RSI10 77.
 - Rayo Vallecano: récord 6-3-8, racha W1, últimos 10: 4-5, 1 empate (anota 1.0, recibe 1.6). Osciladores: forma -0.12, ataque -0.31, defensa +0.14, diferencia últimos 5 +0.4, estable, RSI10 33.
 - Entre ellos: Rayo Vallecano ganó 1 de 10.
-- Clima: 10 °C, viento 22 km/h, lluvia 8 %.
+- Clima: 10 °C, viento 20 km/h, lluvia 8 %.
 - Mercado: Rayo Vallecano pasó de 29.8 % a 26.0 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Atlético Madrid: Rayo Vallecano es el no favorito del derbi (0.3 pp).
 - Ángulos. A favor de Rayo Vallecano: Rayo Vallecano domina más que Atlético Madrid en tiros o yardas (1.9 pp); Atlético Madrid viene con mejor conversión que Rayo Vallecano (0.4 pp); Rayo Vallecano trae más victorias de las que dice su diferencial que Atlético Madrid (0.0 pp); Rayo Vallecano ha ganado más juegos cerrados que Atlético Madrid (0.0 pp).
@@ -60,7 +60,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Valencia: récord 4-5-8, racha L1, últimos 10: 3-3, 4 empates (anota 1.1, recibe 1.2). Osciladores: forma +0.03, ataque -0.08, defensa -0.17, diferencia últimos 5 +0.9, estable, RSI10 46.
 - Levante: récord 2-7-8, racha L1, últimos 10: 1-5, 4 empates (anota 1.1, recibe 1.6). Osciladores: forma -0.25, ataque -0.31, defensa +0.00, diferencia últimos 5 -0.7, bajando, RSI10 22.
 - Entre ellos: Levante ganó 0 de 4.
-- Clima: 19 °C, viento 23 km/h, lluvia 0 %.
+- Clima: 20 °C, viento 22 km/h, lluvia 0 %.
 - Mercado: Levante pasó de 51.0 % a 50.5 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Levante: Valencia viene con mejor conversión que Levante (0.8 pp); Valencia descansó más que Levante (0.6 pp); Valencia es el no favorito del derbi (0.3 pp); Levante domina más que Valencia en tiros o yardas (0.1 pp).
 - Ángulos. A favor de Valencia: Valencia ha ganado más juegos cerrados que Levante (0.1 pp); Levante perdió cerrado su último juego (0.1 pp); Valencia trae más victorias de las que dice su diferencial que Levante (0.0 pp).
@@ -98,7 +98,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Osasuna: récord 5-4-8, racha L2, últimos 10: 3-5, 2 empates (anota 1.1, recibe 1.9). Osciladores: forma +0.07, ataque +0.10, defensa +0.12, diferencia últimos 5 +0.0, estable, RSI10 28.
 - Real Sociedad: récord 8-1-9, racha L1, últimos 10: 4-6 (anota 1.6, recibe 2.2). Osciladores: forma -0.05, ataque -0.03, defensa +0.16, diferencia últimos 5 -1.6, estable, RSI10 35.
 - Entre ellos: Real Sociedad ganó 6 de 10.
-- Clima: 26 °C, viento 15 km/h, lluvia 57 %.
+- Clima: 26 °C, viento 14 km/h, lluvia 57 %.
 - Mercado: Real Sociedad pasó de 70.7 % a 74.9 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Osasuna: Real Sociedad perdió su último partido por 3 o más (0.8 pp); Osasuna domina más que Real Sociedad en tiros o yardas (0.4 pp); Osasuna trae más victorias de las que dice su diferencial que Real Sociedad (0.0 pp).
 - Ángulos. A favor de Real Sociedad: Real Sociedad llega con mejor racha que Osasuna: 1 derrota contra 2 derrotas (0.5 pp); Osasuna viene con mejor conversión que Real Sociedad (0.3 pp); Real Sociedad ha ganado más juegos cerrados que Osasuna (0.1 pp).

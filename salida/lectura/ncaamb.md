@@ -104,10 +104,10 @@ _Lectura preliminar: se fija el día del partido._
 **EN REVISIÓN: no jugar todavía Cincinnati Bearcats gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Cincinnati Bearcats gana**: 52.5 % de probabilidad, sin momio todavía. Conviene desde 1.91 (-110). Monto: 0 MXN hasta que se corrija el dato.
-- Total: todavía no hay línea; nuestro modelo espera 137.0: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
+- Total: todavía no hay línea; nuestro modelo espera 136.9: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: Texas Tech Red Raiders 65.6, Cincinnati Bearcats 71.4 (total 137.0)
+- Marcador esperado: Texas Tech Red Raiders 65.6, Cincinnati Bearcats 71.4 (total 136.9)
 - Ganador: Cincinnati Bearcats, 52.5 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Cincinnati Bearcats 52.5 %, marcador 65.6 a 71.4 (visita, local). Es referencia, no otro pick.
 
@@ -133,10 +133,10 @@ _Lectura preliminar: se fija el día del partido._
 **EN REVISIÓN: no jugar todavía Ole Miss Rebels gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Ole Miss Rebels gana**: 80.8 % de probabilidad, sin momio todavía. Conviene desde 1.24 (-417). Monto: 0 MXN hasta que se corrija el dato.
-- Total: todavía no hay línea; nuestro modelo espera 151.7: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
+- Total: todavía no hay línea; nuestro modelo espera 151.8: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: Georgia Bulldogs 72.5, Ole Miss Rebels 79.2 (total 151.7)
+- Marcador esperado: Georgia Bulldogs 72.5, Ole Miss Rebels 79.2 (total 151.8)
 - Ganador: Ole Miss Rebels, 80.8 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Ole Miss Rebels 80.8 %, marcador 72.5 a 79.2 (visita, local). Es referencia, no otro pick.
 
@@ -220,12 +220,12 @@ _Lectura preliminar: se fija el día del partido._
 **EN REVISIÓN: no jugar todavía Indiana Hoosiers gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Indiana Hoosiers gana**: 68.3 % de probabilidad, sin momio todavía. Conviene desde 1.47 (-213). Monto: 0 MXN hasta que se corrija el dato.
-- Total: todavía no hay línea; nuestro modelo espera 151.5: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
+- Total: todavía no hay línea; nuestro modelo espera 151.6: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: USC Trojans 72.1, Indiana Hoosiers 79.4 (total 151.5)
+- Marcador esperado: USC Trojans 72.2, Indiana Hoosiers 79.4 (total 151.6)
 - Ganador: Indiana Hoosiers, 68.3 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Indiana Hoosiers 68.3 %, marcador 72.1 a 79.3 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Indiana Hoosiers 68.3 %, marcador 72.1 a 79.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - USC Trojans: récord 13-2, racha L1, últimos 10: 8-2 (anota 77.5, recibe 66.7). Osciladores: forma +0.20, ataque -0.04, defensa -0.11, diferencia últimos 5 +10.4, subiendo, RSI10 93.
@@ -249,12 +249,12 @@ _Lectura preliminar: se fija el día del partido._
 **EN REVISIÓN: no jugar todavía Duke Blue Devils gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Duke Blue Devils gana**: 97.0 % de probabilidad, sin momio todavía. Conviene desde 1.04 (-2500). Monto: 0 MXN hasta que se corrija el dato.
-- Total: todavía no hay línea; nuestro modelo espera 147.7: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
+- Total: todavía no hay línea; nuestro modelo espera 147.6: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: California Golden Bears 64.0, Duke Blue Devils 83.6 (total 147.7)
+- Marcador esperado: California Golden Bears 64.0, Duke Blue Devils 83.6 (total 147.6)
 - Ganador: Duke Blue Devils, 97.0 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Duke Blue Devils 97.0 %, marcador 64.0 a 83.6 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Duke Blue Devils 97.0 %, marcador 64.0 a 83.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - California Golden Bears: récord 11-4, racha L1, últimos 10: 8-2 (anota 79.9, recibe 65.0). Osciladores: forma +0.17, ataque +0.02, defensa -0.12, diferencia últimos 5 +10.3, subiendo, RSI10 84.
@@ -262,7 +262,7 @@ _Lectura preliminar: se fija el día del partido._
 - Entre ellos: Duke Blue Devils ganó 2 de 2.
 - Ángulos. A favor de California Golden Bears: Duke Blue Devils trae más victorias de las que dice su diferencial que California Golden Bears (0.4 pp); California Golden Bears ha rendido más de lo que esperaba el modelo que Duke Blue Devils en sus últimos 10 (0.1 pp).
 - Ángulos. A favor de Duke Blue Devils: Duke Blue Devils llega con mejor racha que California Golden Bears: 5 o más victorias contra 1 derrota (3.9 pp); Duke Blue Devils ganó su último juego por mucho (3.8 pp); California Golden Bears perdió su último juego y Duke Blue Devils no (2.3 pp); California Golden Bears juega su partido 2 seguido de visita (1.9 pp); Duke Blue Devils viene con mejor conversión que California Golden Bears (0.1 pp).
-- Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+1.03 puntos); triples en sus juegos contra su temporada (-0.01 puntos); posesiones en sus juegos (-2.07 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos contra lo normal (+0.12 puntos).
+- Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+1.03 puntos); triples en sus juegos contra su temporada (-0.01 puntos); posesiones en sus juegos (-2.08 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos contra lo normal (+0.12 puntos).
 
 **Por qué Duke Blue Devils gana**
 - A favor: nuestro modelo por su cuenta le da 97.0 %; últimos 10: 9 ganados contra 8 del rival; la suma de ángulos va a favor (+9.2 pp).
@@ -307,10 +307,10 @@ _Lectura preliminar: se fija el día del partido._
 **EN REVISIÓN: no jugar todavía Nebraska Cornhuskers gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Nebraska Cornhuskers gana**: 62.7 % de probabilidad, sin momio todavía. Conviene desde 1.60 (-167). Monto: 0 MXN hasta que se corrija el dato.
-- Total: todavía no hay línea; nuestro modelo espera 150.7: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
+- Total: todavía no hay línea; nuestro modelo espera 150.6: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: Michigan State Spartans 74.5, Nebraska Cornhuskers 76.2 (total 150.7)
+- Marcador esperado: Michigan State Spartans 74.5, Nebraska Cornhuskers 76.2 (total 150.6)
 - Ganador: Nebraska Cornhuskers, 62.7 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Nebraska Cornhuskers 62.7 %, marcador 74.5 a 76.2 (visita, local). Es referencia, no otro pick.
 
@@ -394,10 +394,10 @@ _Lectura preliminar: se fija el día del partido._
 **EN REVISIÓN: no jugar todavía Virginia Cavaliers gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Virginia Cavaliers gana**: 85.5 % de probabilidad, sin momio todavía. Conviene desde 1.17 (-588). Monto: 0 MXN hasta que se corrija el dato.
-- Total: todavía no hay línea; nuestro modelo espera 150.3: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
+- Total: todavía no hay línea; nuestro modelo espera 150.4: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: SMU Mustangs 69.9, Virginia Cavaliers 80.5 (total 150.3)
+- Marcador esperado: SMU Mustangs 69.9, Virginia Cavaliers 80.5 (total 150.4)
 - Ganador: Virginia Cavaliers, 85.5 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Virginia Cavaliers 85.5 %, marcador 69.9 a 80.5 (visita, local). Es referencia, no otro pick.
 
@@ -423,12 +423,12 @@ _Lectura preliminar: se fija el día del partido._
 **EN REVISIÓN: no jugar todavía UCLA Bruins gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **UCLA Bruins gana**: 76.1 % de probabilidad, sin momio todavía. Conviene desde 1.32 (-312). Monto: 0 MXN hasta que se corrija el dato.
-- Total: todavía no hay línea; nuestro modelo espera 148.2: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
+- Total: todavía no hay línea; nuestro modelo espera 148.1: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: UCLA Bruins 76.4, Maryland Terrapins 71.8 (total 148.2)
+- Marcador esperado: UCLA Bruins 76.3, Maryland Terrapins 71.7 (total 148.1)
 - Ganador: UCLA Bruins, 76.1 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: UCLA Bruins 76.1 %, marcador 76.4 a 71.8 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: UCLA Bruins 76.1 %, marcador 76.3 a 71.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - UCLA Bruins: récord 13-1, racha W7, últimos 10: 9-1 (anota 85.4, recibe 67.9). Osciladores: forma +0.20, ataque +0.07, defensa -0.03, diferencia últimos 5 +15.1, subiendo, RSI10 93.
@@ -455,7 +455,7 @@ _Lectura preliminar: se fija el día del partido._
 - Total: todavía no hay línea; nuestro modelo espera 147.2: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: Vanderbilt Commodores 71.3, Tennessee Volunteers 75.8 (total 147.2)
+- Marcador esperado: Vanderbilt Commodores 71.4, Tennessee Volunteers 75.9 (total 147.2)
 - Ganador: Tennessee Volunteers, 50.9 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Tennessee Volunteers 50.9 %, marcador 71.3 a 75.8 (visita, local). Es referencia, no otro pick.
 
@@ -539,10 +539,10 @@ _Lectura preliminar: se fija el día del partido._
 **EN REVISIÓN: no jugar todavía Texas A&M Aggies gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Texas A&M Aggies gana**: 56.1 % de probabilidad, sin momio todavía. Conviene desde 1.79 (-127). Monto: 0 MXN hasta que se corrija el dato.
-- Total: todavía no hay línea; nuestro modelo espera 165.1: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
+- Total: todavía no hay línea; nuestro modelo espera 165.2: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: Auburn Tigers 79.5, Texas A&M Aggies 85.6 (total 165.1)
+- Marcador esperado: Auburn Tigers 79.6, Texas A&M Aggies 85.6 (total 165.2)
 - Ganador: Texas A&M Aggies, 56.1 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Texas A&M Aggies 56.1 %, marcador 79.5 a 85.5 (visita, local). Es referencia, no otro pick.
 

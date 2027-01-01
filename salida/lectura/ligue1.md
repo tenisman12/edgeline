@@ -60,7 +60,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Stade Rennais: récord 7-2-5, racha W2, últimos 10: 4-5, 1 empate (anota 2.4, recibe 2.5). Osciladores: forma -0.20, ataque +0.30, defensa +0.67, diferencia últimos 5 -0.2, bajando, RSI10 47.
 - Troyes: récord 4-2-8, racha W1, últimos 10: 3-6, 1 empate (anota 0.9, recibe 1.5). Osciladores: forma +0.15, ataque +0.12, defensa -0.29, diferencia últimos 5 +0.7, subiendo, RSI10 31.
 - Entre ellos: Troyes ganó 0 de 4.
-- Clima: 4 °C, viento 4 km/h, lluvia 0 %.
+- Clima: 4 °C, viento 5 km/h, lluvia 0 %.
 - Mercado: Troyes pasó de 37.4 % a 36.7 % desde la apertura; total de 2.5 a 3.5.
 - Ángulos. A favor de Stade Rennais: Stade Rennais domina más que Troyes en tiros o yardas (5.6 pp); Stade Rennais viene de ganarle a un fuerte y hoy enfrenta a un débil (0.8 pp); Troyes viene con mejor conversión que Stade Rennais (0.7 pp); Troyes descansó más que Stade Rennais (0.6 pp); Stade Rennais llega con mejor racha que Troyes: 2 victorias contra 1 victoria (0.5 pp); Stade Rennais ha ganado más juegos cerrados que Troyes (0.1 pp); Stade Rennais trae más victorias de las que dice su diferencial que Troyes (0.0 pp).
 - Ángulos. Del total: goles por tiro a puerta en sus juegos (-0.07 goles); volumen de tiros a puerta en sus juegos (+0.03 goles).
@@ -83,13 +83,13 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Toulouse gana**: 64.6 % de probabilidad, momio 1.50 (-200) en DraftKings, EV -3.1 %. Conviene desde 1.55 (-182). Monto: 1,000 MXN solo a 1.55 (-182) o mejor.
-- Pick 2, total: **Over 2.5**: 58.1 % de probabilidad, momio 1.62 (-160) en DraftKings, EV -5.7 %. Conviene desde 1.73 (-137). Monto: 1,000 MXN solo a 1.73 (-137) o mejor.
-- **El mejor de los dos: Toulouse gana.** Es más probable: 64.6 % contra 58.1 %; valor esperado -3.1 % contra -5.7 %. A su momio de hoy no conviene: solo desde 1.55.
+- Pick 2, total: **Over 2.5**: 57.2 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -5.9 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
+- **El mejor de los dos: Toulouse gana.** Es más probable: 64.6 % contra 57.2 %; valor esperado -3.1 % contra -5.9 %. A su momio de hoy no conviene: solo desde 1.55.
 
 **Predicciones**
 - Marcador esperado: Angers 0.9, Toulouse 2.1 (total 3.0)
 - Ganador: Toulouse, 64.6 % (línea de la casa sin comisión)
-- Total: Over 2.5, 58.1 % (línea de la casa sin comisión)
+- Total: Over 2.5, 57.2 % (línea de la casa sin comisión)
 - Hándicap: Angers +1.5, 58.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Toulouse 58.9 %, marcador 0.8 a 1.8 (visita, local). Es referencia, no otro pick.
 
@@ -97,7 +97,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Angers: récord 3-2-9, racha W1, últimos 10: 2-7, 1 empate (anota 0.9, recibe 2.5). Osciladores: forma -0.10, ataque +0.39, defensa +0.79, diferencia últimos 5 -0.8, estable, RSI10 14.
 - Toulouse: récord 4-6-4, racha D1, últimos 10: 4-2, 4 empates (anota 1.6, recibe 1.3). Osciladores: forma +0.20, ataque +0.46, defensa -0.13, diferencia últimos 5 +0.5, subiendo, RSI10 64.
 - Entre ellos: Toulouse ganó 3 de 6.
-- Clima: 7 °C, viento 13 km/h, lluvia 18 %.
+- Clima: 7 °C, viento 12 km/h, lluvia 18 %.
 - Mercado: Toulouse pasó de 79.3 % a 80.0 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Angers: Toulouse viene con mejor conversión que Angers (0.6 pp); Toulouse descansó más que Angers (0.6 pp); Angers llega con mejor racha que Toulouse: 1 victoria contra sin racha (empató) (0.5 pp); Angers trae más victorias de las que dice su diferencial que Toulouse (0.0 pp).
 - Ángulos. A favor de Toulouse: Toulouse domina más que Angers en tiros o yardas (3.8 pp); Angers acaba de cortar una racha de derrotas (2.0 pp); Toulouse ha ganado más juegos cerrados que Angers (0.2 pp).
@@ -109,7 +109,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Over 2.5**
 - A favor: sus últimos 10 juegos promedian 3.2 en total.
-- En contra: nuestro modelo por su cuenta le da 48.8 %; al momio de hoy (1.62) el valor esperado es -5.7 %.
+- En contra: nuestro modelo por su cuenta le da 48.8 %; al momio de hoy (1.65) el valor esperado es -5.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -135,7 +135,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Nice: récord 6-2-6, racha L2, últimos 10: 6-4 (anota 2.1, recibe 1.4). Osciladores: forma +0.25, ataque +1.47, defensa -0.07, diferencia últimos 5 +0.8, subiendo, RSI10 73.
 - AS Monaco: récord 6-5-3, racha L1, últimos 10: 3-3, 4 empates (anota 1.5, recibe 1.6). Osciladores: forma -0.23, ataque -0.21, defensa +0.39, diferencia últimos 5 -0.1, bajando, RSI10 44.
 - Entre ellos: AS Monaco ganó 4 de 10.
-- Clima: 12 °C, viento 15 km/h, lluvia 5 %.
+- Clima: 11 °C, viento 14 km/h, lluvia 5 %.
 - Mercado: AS Monaco pasó de 64.8 % a 65.1 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AS Monaco: Nice descansó más que AS Monaco (0.6 pp); AS Monaco llega con mejor racha que Nice: 1 derrota contra 2 derrotas (0.5 pp); AS Monaco ha ganado más juegos cerrados que Nice (0.4 pp); Nice perdió cerrado su último juego (0.1 pp); AS Monaco trae más victorias de las que dice su diferencial que Nice (0.0 pp).
 - Ángulos. A favor de Nice: Nice domina más que AS Monaco en tiros o yardas (1.1 pp); AS Monaco viene con mejor conversión que Nice (0.1 pp).
@@ -173,7 +173,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - AJ Auxerre: récord 3-4-7, racha D2, últimos 10: 2-4, 4 empates (anota 1.1, recibe 1.8). Osciladores: forma -0.07, ataque -0.12, defensa +0.33, diferencia últimos 5 -0.4, estable, RSI10 23.
 - Lorient: récord 6-4-4, racha W2, últimos 10: 5-3, 2 empates (anota 1.0, recibe 0.7). Osciladores: forma +0.07, ataque -0.31, defensa -0.44, diferencia últimos 5 +0.8, estable, RSI10 62.
 - Entre ellos: Lorient ganó 1 de 4.
-- Clima: 6 °C, viento 11 km/h, lluvia 0 %.
+- Clima: 5 °C, viento 4 km/h, lluvia 0 %.
 - Mercado: Lorient pasó de 72.1 % a 78.0 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AJ Auxerre: Lorient viene con mejor conversión que AJ Auxerre (0.7 pp); AJ Auxerre trae más victorias de las que dice su diferencial que Lorient (0.0 pp).
 - Ángulos. A favor de Lorient: Lorient domina más que AJ Auxerre en tiros o yardas (1.9 pp); AJ Auxerre descansó más que Lorient (1.1 pp); Lorient llega con mejor racha que AJ Auxerre: 2 victorias contra sin racha (empató) (1.0 pp); Lorient viene de ganarle a un fuerte y hoy enfrenta a un débil (0.8 pp).
