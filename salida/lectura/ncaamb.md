@@ -163,9 +163,7 @@ _Lectura fija desde 2026-12-31 09:43: ya no cambia._
 ### Westminster (UT) Griffins @ Utah State Aggies
 2027-01-01, 15:00 h CDMX · Dee Glen Smith Spectrum
 
-**EN REVISIÓN: no jugar todavía Utah State Aggies gana.** Probabilidad del modelo fuera de rango; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Utah State Aggies gana**: 100.0 % de probabilidad, sin momio todavía. Conviene desde 1.01 (-10000). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Utah State Aggies gana**: 100.0 % de probabilidad, sin momio todavía. Conviene desde 1.01 (-10000). Monto: 1,000 MXN solo a 1.01 (-10000) o mejor.
 - Total: todavía no hay línea; nuestro modelo espera 157.6: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**

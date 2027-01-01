@@ -399,7 +399,7 @@ _Lectura fija desde 2026-12-31 15:18: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 61.1 %; sus últimos 10 juegos promedian 6.2 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 16:12: ya no cambia._
 
 ---
 
@@ -436,7 +436,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 58.6 %; sus últimos 10 juegos promedian 6.3 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 16:12: ya no cambia._
 
 ---
 
@@ -473,7 +473,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 62.8 %; sus últimos 10 juegos promedian 5.3 en total; los ángulos del total suman -0.13.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 16:12: ya no cambia._
 
 ---
 
@@ -511,7 +511,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 56.1 %.
 - En contra: sus últimos 10 juegos promedian 6.7 en total.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 16:12: ya no cambia._
 
 ---
 
@@ -549,17 +549,15 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 57.4 %; sus últimos 10 juegos promedian 6.2 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2026-12-31 16:12: ya no cambia._
 
 ---
 
 ### Charlotte Checkers @ Toronto Marlies
 2027-01-01, 13:00 h CDMX · Coca-Cola Coliseum
 
-**EN REVISIÓN: no jugar todavía Toronto Marlies gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Toronto Marlies gana**: 51.3 % de probabilidad, sin momio todavía. Conviene desde 1.95 (-105). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Toronto Marlies gana**: 51.3 % de probabilidad, sin momio todavía. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Toronto Marlies gana.** Aunque es menos probable: 51.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
 
 **Predicciones**
@@ -594,10 +592,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Calgary Wranglers @ Manitoba Moose
 2027-01-01, 18:00 h CDMX · Canada Life Centre
 
-**EN REVISIÓN: no jugar todavía Calgary Wranglers gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Calgary Wranglers gana**: 50.3 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Calgary Wranglers gana**: 50.3 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Calgary Wranglers gana.** Aunque es menos probable: 50.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
 
 **Predicciones**
@@ -629,10 +625,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Lehigh Valley Phantoms @ Wilkes-Barre/Scranton Penguins
 2027-01-01, 18:05 h CDMX · Mohegan Arena at Casey Plaza
 
-**EN REVISIÓN: no jugar todavía Wilkes-Barre/Scranton Penguins gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Wilkes-Barre/Scranton Penguins gana**: 63.7 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Wilkes-Barre/Scranton Penguins gana**: 63.7 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 1,000 MXN solo a 1.57 (-175) o mejor.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Wilkes-Barre/Scranton Penguins gana.** Es más probable: 63.7 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**

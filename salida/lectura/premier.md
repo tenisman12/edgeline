@@ -238,8 +238,6 @@ _Lectura fija desde 2026-12-30 10:16: ya no cambia._
 ### Everton @ Leeds United
 2027-01-01, 14:00 h CDMX · Elland Road
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
 - Pick 1, total: **Under 2.5**: 54.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -5.9 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 - Pick 2, moneyline: **Leeds United gana**: 52.8 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -3.1 %. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
 - **El mejor de los dos: Under 2.5.** Es más probable: 54.1 % contra 52.8 %; valor esperado -5.9 % contra -3.1 %. A su momio de hoy no conviene: solo desde 1.85.

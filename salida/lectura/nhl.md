@@ -520,8 +520,6 @@ _Lectura fija desde 2026-12-31 09:43: ya no cambia._
 ### Florida Panthers @ Nashville Predators
 2027-01-01, 13:00 h CDMX · Bridgestone Arena
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
 - Pick 1, total: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 - Pick 2, moneyline: **Florida Panthers gana**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 - **El mejor de los dos: Under 6.5.** Es más probable: 54.3 % contra 53.2 %; valor esperado -4.0 % contra -4.2 %. A su momio de hoy no conviene: solo desde 1.85.
@@ -560,8 +558,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Boston Bruins @ Chicago Blackhawks
 2027-01-01, 14:00 h CDMX · United Center
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Boston Bruins gana**: 58.3 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -4.1 %. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor.
 - Pick 2, total: **Under 6.5**: 52.6 % de probabilidad, momio 1.82 (-122) en DraftKings, EV -4.2 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
@@ -602,8 +598,6 @@ _Lectura preliminar: se fija el día del partido._
 ### New Jersey Devils @ Anaheim Ducks
 2027-01-01, 15:00 h CDMX · Honda Center
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
 - Pick 1, moneyline: **New Jersey Devils gana**: 57.2 % de probabilidad, momio 1.68 (-148) en DraftKings, EV -4.1 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
 - Pick 2, total: **Over 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 - **El mejor de los dos: New Jersey Devils gana.** Es más probable: 57.2 % contra 54.3 %; valor esperado -4.1 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.75.
@@ -643,8 +637,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Philadelphia Flyers @ San Jose Sharks
 2027-01-01, 15:00 h CDMX · SAP Center at San Jose
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
 - Pick 1, total: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 - Pick 2, moneyline: **Philadelphia Flyers gana**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 - **El mejor de los dos: Under 6.5.** Es más probable: 53.2 % contra 50.4 %; valor esperado -4.2 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.88.
@@ -683,8 +675,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Minnesota Wild @ Pittsburgh Penguins
 2027-01-01, 17:00 h CDMX · PPG Paints Arena
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Minnesota Wild gana**: 63.1 % de probabilidad, momio 1.52 (-192) en DraftKings, EV -4.0 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
 - Pick 2, total: **Under 6.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.

@@ -234,8 +234,6 @@ _Lectura fija desde 2026-12-31 09:43: ya no cambia._
 ### Iowa Hawkeyes @ Notre Dame Fighting Irish
 2027-01-01, 11:00 h CDMX · AT&T Stadium
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
 - Pick 1, total: **Over 43.5**: 51.7 % de probabilidad, momio 1.85 (-118) en DraftKings, EV -4.4 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
 - Pick 2, moneyline: **Notre Dame Fighting Irish gana**: 77.7 % de probabilidad, momio 1.25 (-395) en DraftKings, EV -2.6 %. Conviene desde 1.29 (-345). Monto: 1,000 MXN solo a 1.29 (-345) o mejor.
 - **El mejor de los dos: Over 43.5.** Aunque es menos probable: 51.7 % contra 77.7 %; el otro paga muy poco (1.25); valor esperado -4.4 % contra -2.6 %. A su momio de hoy no conviene: solo desde 1.94.
@@ -268,8 +266,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### BYU Cougars @ Georgia Bulldogs
 2027-01-01, 15:00 h CDMX · Mercedes-Benz Stadium
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 49.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 - Pick 2, moneyline: **Georgia Bulldogs gana**: 87.9 % de probabilidad, momio 1.11 (-901) en DraftKings, EV -2.4 %. Conviene desde 1.14 (-714). Monto: 1,000 MXN solo a 1.14 (-714) o mejor.
@@ -304,8 +300,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Texas Longhorns @ Wake Forest Demon Deacons
 2027-01-01, 19:00 h CDMX · Rose Bowl
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Texas Longhorns gana**: 61.4 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -3.5 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
 - Pick 2, total: **Over 43.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.

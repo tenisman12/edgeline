@@ -534,9 +534,7 @@ _Lectura fija desde 2026-12-31 09:43: ya no cambia._
 ### San Antonio Spurs @ Washington Wizards
 2027-01-01, 16:00 h CDMX · Capital One Arena
 
-**EN REVISIÓN: no jugar todavía San Antonio Spurs gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **San Antonio Spurs gana**: 86.9 % de probabilidad, sin momio todavía. Conviene desde 1.16 (-625). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **San Antonio Spurs gana**: 86.9 % de probabilidad, sin momio todavía. Conviene desde 1.16 (-625). Monto: 1,000 MXN solo a 1.16 (-625) o mejor.
 - Total: todavía no hay línea; nuestro modelo espera 217.8: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
@@ -564,9 +562,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Orlando Magic @ Detroit Pistons
 2027-01-01, 18:30 h CDMX · Little Caesars Arena
 
-**EN REVISIÓN: no jugar todavía Detroit Pistons gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Detroit Pistons gana**: 74.6 % de probabilidad, sin momio todavía. Conviene desde 1.35 (-286). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Detroit Pistons gana**: 74.6 % de probabilidad, sin momio todavía. Conviene desde 1.35 (-286). Monto: 1,000 MXN solo a 1.35 (-286) o mejor.
 - Total: todavía no hay línea; nuestro modelo espera 209.2: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
@@ -594,9 +590,7 @@ _Lectura preliminar: se fija el día del partido._
 ### LA Clippers @ Toronto Raptors
 2027-01-01, 18:30 h CDMX · Scotiabank Arena
 
-**EN REVISIÓN: no jugar todavía Toronto Raptors gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Toronto Raptors gana**: 69.5 % de probabilidad, sin momio todavía. Conviene desde 1.44 (-227). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Toronto Raptors gana**: 69.5 % de probabilidad, sin momio todavía. Conviene desde 1.44 (-227). Monto: 1,000 MXN solo a 1.44 (-227) o mejor.
 - Total: todavía no hay línea; nuestro modelo espera 218.7: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
@@ -624,9 +618,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Philadelphia 76ers @ Milwaukee Bucks
 2027-01-01, 19:00 h CDMX · Fiserv Forum
 
-**EN REVISIÓN: no jugar todavía Philadelphia 76ers gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Philadelphia 76ers gana**: 79.3 % de probabilidad, sin momio todavía. Conviene desde 1.27 (-370). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Philadelphia 76ers gana**: 79.3 % de probabilidad, sin momio todavía. Conviene desde 1.27 (-370). Monto: 1,000 MXN solo a 1.27 (-370) o mejor.
 - Total: todavía no hay línea; nuestro modelo espera 222.6: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
@@ -654,9 +646,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Dallas Mavericks @ Houston Rockets
 2027-01-01, 19:30 h CDMX · Toyota Center (Houston)
 
-**EN REVISIÓN: no jugar todavía Houston Rockets gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Houston Rockets gana**: 69.9 % de probabilidad, sin momio todavía. Conviene desde 1.44 (-227). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Houston Rockets gana**: 69.9 % de probabilidad, sin momio todavía. Conviene desde 1.44 (-227). Monto: 1,000 MXN solo a 1.44 (-227) o mejor.
 - Total: todavía no hay línea; nuestro modelo espera 223.7: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
@@ -684,9 +674,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Boston Celtics @ Utah Jazz
 2027-01-01, 20:30 h CDMX · Delta Center
 
-**EN REVISIÓN: no jugar todavía Boston Celtics gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (17 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Boston Celtics gana**: 84.2 % de probabilidad, sin momio todavía. Conviene desde 1.19 (-526). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Boston Celtics gana**: 84.2 % de probabilidad, sin momio todavía. Conviene desde 1.19 (-526). Monto: 1,000 MXN solo a 1.19 (-526) o mejor.
 - Total: todavía no hay línea; nuestro modelo espera 224.2: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**

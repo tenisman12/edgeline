@@ -1,8 +1,8 @@
 # Lectura única de Edgeline
 
-Actualizado 2026-12-31 16:12 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2026-12-31 20:03 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
-**Diagnóstico de datos** (detalle en `diagnostico.md`): 22 partidos en revisión, no jugarlos todavía.
+**Diagnóstico de datos** (detalle en `diagnostico.md`): no corrió en esta actualización; tomar los picks con reserva.
 
 ## 2026-12-30
 
@@ -197,22 +197,22 @@ Actualizado 2026-12-31 16:12 CDMX. El análisis completo de cada partido está e
   - Mercados: Dallas Stars gana 59.3 % a 1.62 · Over 5.5 52.6 % a 1.82 · New York Rangers +1.5 64.5 % a 1.49 · Dallas Stars: Under 3.5 55.3 % · New York Rangers: Under 3.5 64.7 %
 - WTA 18:00, Maddison Inglis @ Aliaksandra Sasnovich: Aliaksandra Sasnovich gana 67.7 % + Under 22.5 63.0 % (EN REVISIÓN)
   - Mercados: Aliaksandra Sasnovich gana 67.7 % · Under 22.5 63.0 % · Aliaksandra Sasnovich -3.5 53.6 %
-- WTA 18:00, Kristina Liutova @ Lizette Cabrera: pendiente (preliminar)
-- WTA 18:00, Irina-Camelia Begu-Crivoi @ Anastasia Zakharova: pendiente (preliminar)
+- WTA 18:00, Kristina Liutova @ Lizette Cabrera: pendiente (fija)
+- WTA 18:00, Irina-Camelia Begu-Crivoi @ Anastasia Zakharova: pendiente (fija)
 - WTA 18:00, Kayla Day @ Jodie Burrage: Kayla Day gana 62.9 % + Under 22.5 56.0 % (EN REVISIÓN)
   - Mercados: Kayla Day gana 62.9 % · Under 22.5 56.0 % · Jodie Burrage +3.5 51.9 %
 - WTA 19:30, Rebecca Sramkova @ Polina Kudermetova: Polina Kudermetova gana 55.9 % + Under 22.5 57.9 % (EN REVISIÓN)
   - Mercados: Polina Kudermetova gana 55.9 % · Under 22.5 57.9 % · Polina Kudermetova -1.5 51.6 %
-- WTA 19:30, Lucia Bronzetti @ Tahlia Kokkinis: pendiente (preliminar)
-- WTA 19:30, Noma Noha Akugue @ Anastasiia Sobolieva: pendiente (preliminar)
+- WTA 19:30, Lucia Bronzetti @ Tahlia Kokkinis: pendiente (fija)
+- WTA 19:30, Noma Noha Akugue @ Anastasiia Sobolieva: pendiente (fija)
 - WTA 19:30, Olivia Gadecki @ Oleksandra Oliynykova: Olivia Gadecki gana 50.9 % + Under 22.5 58.1 % (EN REVISIÓN)
   - Mercados: Olivia Gadecki gana 50.9 % · Under 22.5 58.1 % · Oleksandra Oliynykova +0.5 50.2 %
-- WTA 21:00, Storm Hunter @ Zhang Shuai: Zhang Shuai gana 54.2 % + Under 22.5 59.4 % (EN REVISIÓN)
+- WTA 21:00, Storm Hunter @ Zhang Shuai: Zhang Shuai gana 54.2 % + Under 22.5 59.4 % (preliminar)
   - Mercados: Zhang Shuai gana 54.2 % · Under 22.5 59.4 % · Storm Hunter +1.5 50.1 %
 - WTA 21:00, Elizara Yaneva @ Mia Wan: pendiente (preliminar)
-- WTA 21:00, Katarzyna Kawa @ Jil Teichmann: Jil Teichmann gana 53.5 % + Under 22.5 59.4 % (EN REVISIÓN)
+- WTA 21:00, Katarzyna Kawa @ Jil Teichmann: Jil Teichmann gana 53.5 % + Under 22.5 59.4 % (preliminar)
   - Mercados: Jil Teichmann gana 53.5 % · Under 22.5 59.4 % · Katarzyna Kawa +1.5 50.8 %
-- WTA 21:00, Teodora Kostovic @ Maria Timofeeva: Maria Timofeeva gana 71.6 % + Under 22.5 64.9 % (EN REVISIÓN)
+- WTA 21:00, Teodora Kostovic @ Maria Timofeeva: Maria Timofeeva gana 71.6 % + Under 22.5 64.9 % (preliminar)
   - Mercados: Maria Timofeeva gana 71.6 % · Under 22.5 64.9 % · Teodora Kostovic +4.5 50.9 %
 
 ## 2027-01-01
@@ -225,23 +225,23 @@ Actualizado 2026-12-31 16:12 CDMX. El análisis completo de cada partido está e
 **Todos los partidos, con todos sus mercados**
 - ABL 02:00, Brisbane Bandits @ Sydney Blue Sox: pendiente (preliminar)
 - ABL 02:30, Perth Heat @ Adelaide Giants: pendiente (preliminar)
-- AHL 13:00, Charlotte Checkers @ Toronto Marlies: Toronto Marlies gana 51.3 % + Under 6.5 56.9 % (EN REVISIÓN)
+- AHL 13:00, Charlotte Checkers @ Toronto Marlies: Toronto Marlies gana 51.3 % + Under 6.5 56.9 % (preliminar)
   - Mercados: Toronto Marlies gana 51.3 % · Under 6.5 56.9 % · Charlotte Checkers +1.5 70.0 % · Toronto Marlies: Under 3.5 62.7 % · Charlotte Checkers: Over 2.5 58.0 %
-- AHL 18:00, Calgary Wranglers @ Manitoba Moose: Calgary Wranglers gana 50.3 % + Under 6.5 56.9 % (EN REVISIÓN)
+- AHL 18:00, Calgary Wranglers @ Manitoba Moose: Calgary Wranglers gana 50.3 % + Under 6.5 56.9 % (preliminar)
   - Mercados: Calgary Wranglers gana 50.3 % · Under 6.5 56.9 % · Manitoba Moose +1.5 75.2 % · Manitoba Moose: Under 3.5 63.3 % · Calgary Wranglers: Over 2.5 59.2 %
-- AHL 18:05, Lehigh Valley Phantoms @ Wilkes-Barre/Scranton Penguins: Wilkes-Barre/Scranton Penguins gana 63.7 % + Under 6.5 56.9 % (EN REVISIÓN)
+- AHL 18:05, Lehigh Valley Phantoms @ Wilkes-Barre/Scranton Penguins: Wilkes-Barre/Scranton Penguins gana 63.7 % + Under 6.5 56.9 % (preliminar)
   - Mercados: Wilkes-Barre/Scranton Penguins gana 63.7 % · Under 6.5 56.9 % · Lehigh Valley Phantoms +1.5 64.9 % · Wilkes-Barre/Scranton Penguins: Under 3.5 57.1 % · Lehigh Valley Phantoms: Under 2.5 50.5 %
-- NBA 16:00, San Antonio Spurs @ Washington Wizards: San Antonio Spurs gana 86.9 % (EN REVISIÓN)
+- NBA 16:00, San Antonio Spurs @ Washington Wizards: San Antonio Spurs gana 86.9 % (preliminar)
   - Mercados: San Antonio Spurs gana 86.9 %
-- NBA 18:30, Orlando Magic @ Detroit Pistons: Detroit Pistons gana 74.6 % (EN REVISIÓN)
+- NBA 18:30, Orlando Magic @ Detroit Pistons: Detroit Pistons gana 74.6 % (preliminar)
   - Mercados: Detroit Pistons gana 74.6 %
-- NBA 18:30, LA Clippers @ Toronto Raptors: Toronto Raptors gana 69.5 % (EN REVISIÓN)
+- NBA 18:30, LA Clippers @ Toronto Raptors: Toronto Raptors gana 69.5 % (preliminar)
   - Mercados: Toronto Raptors gana 69.5 %
-- NBA 19:00, Philadelphia 76ers @ Milwaukee Bucks: Philadelphia 76ers gana 79.3 % (EN REVISIÓN)
+- NBA 19:00, Philadelphia 76ers @ Milwaukee Bucks: Philadelphia 76ers gana 79.3 % (preliminar)
   - Mercados: Philadelphia 76ers gana 79.3 %
-- NBA 19:30, Dallas Mavericks @ Houston Rockets: Houston Rockets gana 69.9 % (EN REVISIÓN)
+- NBA 19:30, Dallas Mavericks @ Houston Rockets: Houston Rockets gana 69.9 % (preliminar)
   - Mercados: Houston Rockets gana 69.9 %
-- NBA 20:30, Boston Celtics @ Utah Jazz: Boston Celtics gana 84.2 % (EN REVISIÓN)
+- NBA 20:30, Boston Celtics @ Utah Jazz: Boston Celtics gana 84.2 % (preliminar)
   - Mercados: Boston Celtics gana 84.2 %
 - NCAAFB 11:00, Iowa Hawkeyes @ Notre Dame Fighting Irish: Over 43.5 51.7 % + Notre Dame Fighting Irish gana 77.7 % (preliminar)
   - Mercados: Notre Dame Fighting Irish gana 77.7 % a 1.25 · Over 43.5 51.7 % a 1.85 · Iowa Hawkeyes +10.5 51.1 % a 1.87
@@ -249,7 +249,7 @@ Actualizado 2026-12-31 16:12 CDMX. El análisis completo de cada partido está e
   - Mercados: Georgia Bulldogs gana 87.9 % a 1.11 · Over 49.5 51.1 % a 1.87 · BYU Cougars +17.5 51.1 % a 1.87
 - NCAAFB 19:00, Texas Longhorns @ Wake Forest Demon Deacons: Texas Longhorns gana 61.4 % + Over 43.5 51.1 % (preliminar)
   - Mercados: Texas Longhorns gana 61.4 % a 1.57 · Over 43.5 51.1 % a 1.87 · Wake Forest Demon Deacons +3.5 51.1 % a 1.87
-- NCAAMB 15:00, Westminster (UT) Griffins @ Utah State Aggies: Utah State Aggies gana 100.0 % (EN REVISIÓN)
+- NCAAMB 15:00, Westminster (UT) Griffins @ Utah State Aggies: Utah State Aggies gana 100.0 % (preliminar)
   - Mercados: Utah State Aggies gana 100.0 %
 - NHL 13:00, Florida Panthers @ Nashville Predators: Under 6.5 54.3 % + Florida Panthers gana 53.2 % (preliminar)
   - Mercados: Florida Panthers gana 53.2 % a 1.80 · Under 6.5 54.3 % a 1.77 · Nashville Predators +1.5 67.5 % a 1.42 · Nashville Predators: Under 3.5 62.5 % · Florida Panthers: Under 3.5 51.1 %
