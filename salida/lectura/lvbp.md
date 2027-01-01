@@ -27,7 +27,7 @@ _Lectura preliminar: se fija el día del partido._
 ---
 
 ### Tiburones de La Guaira @ Leones del Caracas
-2027-01-02, 18:00 h CDMX · Monumental Simon Bolivar
+2027-01-02, 17:00 h CDMX · Monumental Simon Bolivar
 
 Aviso de datos (no frena el pick): falta el resultado de Tiburones de La Guaira contra Navegantes del Magallanes del 2026-12-30; el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 

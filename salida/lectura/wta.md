@@ -467,7 +467,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Noma Noha Akugue: récord sin dato, racha L1. Osciladores: forma +0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Olivia Gadecki: récord sin dato, racha L1. Osciladores: forma -0.30, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 27 °C, viento 10 km/h, lluvia 0 %.
+- Clima: 27 °C, viento 9 km/h, lluvia 0 %.
 
 **Por qué Noma Noha Akugue gana**
 - A favor: nuestro modelo por su cuenta le da 57.6 %.
@@ -499,7 +499,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Lizette Cabrera: récord sin dato, racha L7. Osciladores: forma +0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Aliaksandra Sasnovich: récord sin dato, racha L1. Osciladores: forma +0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 27 °C, viento 10 km/h, lluvia 0 %.
+- Clima: 27 °C, viento 9 km/h, lluvia 0 %.
 
 **Por qué Aliaksandra Sasnovich gana**
 - A favor: nuestro modelo por su cuenta le da 79.1 %.
@@ -597,7 +597,7 @@ _Lectura preliminar: se fija el día del partido._
 - Lucia Bronzetti: récord sin dato, racha L2. Osciladores: forma +0.19, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Rebecca Sramkova: récord sin dato, racha L1. Osciladores: forma +0.20, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Entre ellos: Rebecca Sramkova ganó 1 de 1.
-- Clima: 28 °C, viento 11 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 10 km/h, lluvia 2 %.
 
 **Por qué Rebecca Sramkova gana**
 - A favor: nuestro modelo por su cuenta le da 52.5 %.
@@ -623,7 +623,7 @@ Aviso de datos (no frena el pick): falta el resultado de Kayla Day contra Jodie 
 **Análisis**
 - Kayla Day: récord sin dato, racha L1. Osciladores: forma -0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Irina-Camelia Begu-Crivoi: sin dato de forma.
-- Clima: 28 °C, viento 11 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 10 km/h, lluvia 2 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -698,7 +698,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Jil Teichmann: récord sin dato, racha L4. Osciladores: forma -0.11, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Maria Timofeeva: récord sin dato, racha L3. Osciladores: forma +0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 29 °C, viento 11 km/h, lluvia 16 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 8 %.
 
 **Por qué Maria Timofeeva gana**
 - A favor: nuestro modelo por su cuenta le da 65.1 %.
@@ -724,7 +724,7 @@ Aviso de datos (no frena el pick): falta el resultado de Zhang Shuai contra Stor
 **Análisis**
 - Elizara Yaneva: sin dato de forma.
 - Zhang Shuai: récord sin dato, racha L2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 29 °C, viento 11 km/h, lluvia 16 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 8 %.
 
 _Lectura preliminar: se fija el día del partido._
 

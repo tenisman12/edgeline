@@ -301,7 +301,7 @@ _Lectura fija desde 2026-12-31 16:12: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 59.3 %.
 - En contra: sus últimos 10 juegos promedian 6.6 en total.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 08:15: ya no cambia._
 
 ---
 
@@ -477,17 +477,14 @@ _Lectura preliminar: se fija el día del partido._
 - Charlotte Checkers: récord 18-16, racha W2, últimos 10: 5-5 (anota 2.9, recibe 3.1). Osciladores: forma -0.10, ataque +0.00, defensa +0.29, diferencia últimos 5 +0.3, estable, RSI10 46.
 - Toronto Marlies: récord 16-15, racha W1, últimos 10: 5-5 (anota 3.5, recibe 3.7). Osciladores: forma -0.03, ataque +0.02, defensa +0.30, diferencia últimos 5 -1.8, estable, RSI10 46.
 - Entre ellos: Toronto Marlies ganó 3 de 8.
-- Ángulos. A favor de Charlotte Checkers: Charlotte Checkers juega su partido 4 seguido de visita (5.3 pp).
-- Ángulos. A favor de Toronto Marlies: cuarto juego de Charlotte Checkers en 6 noches (0.2 pp).
-- Ángulos. Del total: segunda noche (+0.16 goles); juegos de los dos en 7 dias contra lo normal (+0.01 goles); gira del visitante 3+ (-0.04 goles).
 
 **Por qué Toronto Marlies gana**
 - A favor: nuestro modelo por su cuenta le da 51.3 %.
-- En contra: la suma de ángulos va en contra (-5.1 pp); es casi un volado: 51.3 %.
+- En contra: es casi un volado: 51.3 %.
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 59.3 %.
-- En contra: sus últimos 10 juegos promedian 6.6 en total; los ángulos del total suman +0.13.
+- En contra: sus últimos 10 juegos promedian 6.6 en total.
 
 _Lectura preliminar: se fija el día del partido._
 
