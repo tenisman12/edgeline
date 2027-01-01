@@ -10,22 +10,22 @@ Acierto de estas lecturas en PREMIER: 7 de 14 (50 %).
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, total: **Under 2.5**: 56.0 % de probabilidad, momio 1.69 (-145) en DraftKings, EV -5.4 %. Conviene desde 1.79 (-127). Monto: 1,000 MXN solo a 1.79 (-127) o mejor.
-- Pick 2, moneyline: **Leeds United gana**: 51.7 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -3.3 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
-- **El mejor de los dos: Under 2.5.** Es más probable: 56.0 % contra 51.7 %; valor esperado -5.4 % contra -3.3 %. A su momio de hoy no conviene: solo desde 1.79.
+- Pick 2, moneyline: **Leeds United gana**: 52.7 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -3.4 %. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
+- **El mejor de los dos: Under 2.5.** Es más probable: 56.0 % contra 52.7 %; valor esperado -5.4 % contra -3.4 %. A su momio de hoy no conviene: solo desde 1.79.
 
 **Predicciones**
 - Marcador esperado: Everton 0.9, Leeds United 1.6 (total 2.4)
-- Ganador: Leeds United, 51.7 % (línea de la casa sin comisión)
+- Ganador: Leeds United, 52.7 % (línea de la casa sin comisión)
 - Total: Under 2.5, 56.0 % (línea de la casa sin comisión)
-- Hándicap: Leeds United -0.5, 51.5 % (línea de la casa sin comisión)
+- Hándicap: Leeds United -0.5, 52.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Leeds United 47.9 %, marcador 1.0 a 1.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Everton: récord 4-7-7, racha D1, últimos 10: 2-5, 3 empates (anota 1.0, recibe 1.6). Osciladores: forma -0.07, ataque -0.23, defensa +0.10, diferencia últimos 5 -0.4, estable, RSI10 25.
 - Leeds United: récord 8-6-4, racha W1, últimos 10: 6-3, 1 empate (anota 1.8, recibe 0.8). Osciladores: forma +0.10, ataque +0.64, defensa -0.06, diferencia últimos 5 +0.9, estable, RSI10 73.
 - Entre ellos: Leeds United ganó 1 de 6.
-- Clima: 2 °C, viento 10 km/h, lluvia 0 %.
-- Mercado: Leeds United pasó de 69.2 % a 70.7 % desde la apertura; total quieto en 2.5.
+- Clima: 2 °C, viento 7 km/h, lluvia 0 %.
+- Mercado: Leeds United pasó de 69.2 % a 71.5 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Everton: Leeds United viene con mejor conversión que Everton (0.8 pp); Everton trae más victorias de las que dice su diferencial que Leeds United (0.0 pp).
 - Ángulos. A favor de Leeds United: Leeds United domina más que Everton en tiros o yardas (3.0 pp); Leeds United ganó su último juego por mucho (2.1 pp); Everton trae sequía de anotación (0.7 pp); Leeds United llega con mejor racha que Everton: 1 victoria contra sin racha (empató) (0.5 pp); Leeds United ha ganado más juegos cerrados que Everton (0.2 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (+0.04 goles); tras paliza (-0.06 goles); sequia de anotacion (+0.02 goles); goles por tiro a puerta en sus juegos (+0.01 goles); volumen de tiros a puerta en sus juegos (-0.06 goles).
@@ -35,8 +35,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: sus últimos 10 juegos promedian 2.6 en total; al momio de hoy (1.69) el valor esperado es -5.4 %.
 
 **Por qué Leeds United gana**
-- A favor: últimos 10: 6 ganados contra 2 del rival; la suma de ángulos va a favor (+5.7 pp); la línea se movió 1.4 puntos hacia este lado.
-- En contra: nuestro modelo por su cuenta le da 47.9 %; al momio de hoy (1.87) el valor esperado es -3.3 %; es casi un volado: 51.7 %.
+- A favor: últimos 10: 6 ganados contra 2 del rival; la suma de ángulos va a favor (+5.7 pp); la línea se movió 2.3 puntos hacia este lado.
+- En contra: nuestro modelo por su cuenta le da 47.9 %; al momio de hoy (1.83) el valor esperado es -3.4 %; es casi un volado: 52.7 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -62,7 +62,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Manchester United: récord 4-5-9, racha W2, últimos 10: 3-6, 1 empate (anota 1.5, recibe 2.2). Osciladores: forma -0.25, ataque -0.06, defensa +0.69, diferencia últimos 5 +1.2, bajando, RSI10 32.
 - Brighton & Hove Albion: récord 10-4-4, racha D1, últimos 10: 5-2, 3 empates (anota 1.4, recibe 0.5). Osciladores: forma +0.00, ataque -0.32, defensa -0.47, diferencia últimos 5 +0.9, estable, RSI10 80.
 - Entre ellos: Brighton & Hove Albion ganó 6 de 10.
-- Clima: 4 °C, viento 17 km/h, lluvia 0 %.
+- Clima: 4 °C, viento 16 km/h, lluvia 0 %.
 - Mercado: Brighton & Hove Albion pasó de 75.3 % a 68.3 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Brighton & Hove Albion: Brighton & Hove Albion domina más que Manchester United en tiros o yardas (1.4 pp); a Brighton & Hove Albion le acaban de cortar una racha de victorias (0.8 pp); Brighton & Hove Albion ha ganado más juegos cerrados que Manchester United (0.3 pp).
 - Ángulos. A favor de Manchester United: Manchester United llega con mejor racha que Brighton & Hove Albion: 2 victorias contra sin racha (empató) (1.0 pp); Brighton & Hove Albion viene con mejor conversión que Manchester United (0.6 pp); Brighton & Hove Albion descansó más que Manchester United (0.6 pp); Manchester United trae más victorias de las que dice su diferencial que Brighton & Hove Albion (0.0 pp).
@@ -99,7 +99,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Hull City: récord 6-7-5, racha L1, últimos 10: 4-3, 3 empates (anota 1.4, recibe 1.4). Osciladores: forma +0.05, ataque +0.24, defensa +0.40, diferencia últimos 5 -0.6, estable, RSI10 50.
 - Sunderland: récord 4-5-9, racha L1, últimos 10: 3-4, 3 empates (anota 1.0, recibe 1.3). Osciladores: forma +0.03, ataque -0.05, defensa -0.19, diferencia últimos 5 +0.9, estable, RSI10 36.
-- Clima: 4 °C, viento 18 km/h, lluvia 0 %.
+- Clima: 4 °C, viento 17 km/h, lluvia 2 %.
 - Mercado: la línea del ganador no se ha movido; total quieto en 2.5.
 - Ángulos. A favor de Hull City: Sunderland viene con mejor conversión que Hull City (0.1 pp).
 - Ángulos. A favor de Sunderland: Sunderland domina más que Hull City en tiros o yardas (2.6 pp); el modelo eligió a Hull City, perdió y hoy lo vuelve a elegir (1.4 pp); Hull City perdió su último partido por 3 o más (0.8 pp); Hull City descansó más que Sunderland (0.6 pp); Sunderland ha ganado más juegos cerrados que Hull City (0.2 pp); Sunderland trae más victorias de las que dice su diferencial que Hull City (0.0 pp).
@@ -174,7 +174,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Coventry City: récord 5-1-12, racha L2, últimos 10: 3-6, 1 empate (anota 1.3, recibe 2.5). Osciladores: forma +0.10, ataque +0.73, defensa +0.33, diferencia últimos 5 -1.7, estable, RSI10 23.
 - Liverpool: récord 9-6-3, racha W1, últimos 10: 5-2, 3 empates (anota 1.8, recibe 1.1). Osciladores: forma +0.05, ataque +0.09, defensa -0.15, diferencia últimos 5 -0.3, estable, RSI10 73.
-- Clima: 5 °C, viento 12 km/h, lluvia 2 %.
+- Clima: 5 °C, viento 12 km/h, lluvia 0 %.
 - Mercado: Liverpool pasó de 87.7 % a 89.5 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Coventry City: Liverpool viene con mejor conversión que Coventry City (0.5 pp).
 - Ángulos. A favor de Liverpool: Liverpool domina más que Coventry City en tiros o yardas (5.6 pp); Liverpool ganó su último juego por mucho (2.1 pp); Liverpool llega con mejor racha que Coventry City: 1 victoria contra 2 derrotas (1.5 pp); Coventry City perdió su último juego y Liverpool no (0.9 pp); Liverpool viene de ganarle a un fuerte y hoy enfrenta a un débil (0.8 pp); Liverpool ha ganado más juegos cerrados que Coventry City (0.3 pp); Liverpool trae más victorias de las que dice su diferencial que Coventry City (0.0 pp).

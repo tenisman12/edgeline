@@ -356,7 +356,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Nashville Predators: récord 21-19, racha W1, últimos 10: 6-4 (anota 3.5, recibe 3.1). Osciladores: forma +0.12, ataque +0.12, defensa +0.05, diferencia últimos 5 +0.1, estable, RSI10 59.
 - Entre ellos: Nashville Predators ganó 9 de 23.
 - Bajas. Florida Panthers: Jonah Gadjovich (Injured Reserve). Nashville Predators: Ross Colton (Day-To-Day).
-- Mercado: Nashville Predators pasó de 47.8 % a 46.8 % desde la apertura; total quieto en 6.5; 85 % de los boletos al ganador van con Florida Panthers; 83 % de los boletos del total van al Over.
+- Mercado: Nashville Predators pasó de 47.8 % a 46.8 % desde la apertura; total quieto en 6.5; 85 % de los boletos al ganador van con Florida Panthers; 84 % de los boletos del total van al Over.
 - Ángulos. A favor de Florida Panthers: Florida Panthers domina más que Nashville Predators en tiros o yardas (1.3 pp); Florida Panthers ha ganado más juegos cerrados que Nashville Predators (1.3 pp); Florida Panthers trae más victorias de las que dice su diferencial que Nashville Predators (0.3 pp); Florida Panthers trae más castigos que Nashville Predators en su último partido (0.3 pp).
 - Ángulos. A favor de Nashville Predators: Nashville Predators descansó un día más que Florida Panthers (1.7 pp); Florida Panthers ha rendido más de lo que esperaba el modelo que Nashville Predators en sus últimos 10 (0.5 pp); Florida Panthers llega con mejor racha que Nashville Predators: 3 victorias contra 1 victoria (0.4 pp); Florida Panthers viene con mejor conversión que Nashville Predators (0.3 pp); Nashville Predators perdió el último cruce contra Florida Panthers (0.1 pp).
 - Ángulos. Del total: conversion de tiros en sus juegos (-0.01 goles); volumen de tiros en sus juegos (+0.18 goles).
@@ -387,12 +387,12 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ganador: Boston Bruins, 58.3 % (línea de la casa sin comisión)
 - Total: Under 6.5, 53.2 % (línea de la casa sin comisión)
 - Hándicap: Chicago Blackhawks +1.5, 64.5 % (línea de la casa sin comisión)
-- Goles por equipo: Chicago Blackhawks: Under 3.5, 66.5 % (nuestro modelo)
-- Goles por equipo: Boston Bruins: Under 3.5, 51.5 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Boston Bruins 60.1 %, marcador 3.5 a 2.8 (visita, local). Es referencia, no otro pick.
+- Goles por equipo: Chicago Blackhawks: Under 3.5, 65.9 % (nuestro modelo)
+- Goles por equipo: Boston Bruins: Under 3.5, 50.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Boston Bruins 59.9 %, marcador 3.5 a 2.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Michael DiPietro (Boston Bruins, sin confirmar, +0.21 goles evitados por juego) y Spencer Knight (Chicago Blackhawks, sin confirmar, -0.13 goles evitados por juego).
+- Porteros: Jeremy Swayman (Boston Bruins, sin confirmar, +0.00 goles evitados por juego) y Spencer Knight (Chicago Blackhawks, sin confirmar, -0.13 goles evitados por juego).
 - Boston Bruins: récord 21-19, racha L1, últimos 10: 3-7 (anota 2.6, recibe 3.8). Osciladores: forma -0.25, ataque -0.21, defensa +0.29, diferencia últimos 5 -0.7, bajando, RSI10 27.
 - Chicago Blackhawks: récord 14-24, racha L1, últimos 10: 2-8 (anota 2.0, recibe 4.2). Osciladores: forma -0.17, ataque -0.24, defensa +0.10, diferencia últimos 5 +0.1, bajando, RSI10 18.
 - Entre ellos: Chicago Blackhawks ganó 3 de 15.
@@ -403,11 +403,11 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.03 goles); castigos del partido anterior contra lo normal (-0.01 goles); conversion de tiros en sus juegos (-0.10 goles); volumen de tiros en sus juegos (-0.18 goles).
 
 **Por qué Boston Bruins gana**
-- A favor: nuestro modelo por su cuenta le da 60.1 %; últimos 10: 3 ganados contra 2 del rival.
+- A favor: nuestro modelo por su cuenta le da 59.9 %; últimos 10: 3 ganados contra 2 del rival.
 - En contra: la suma de ángulos va en contra (-4.4 pp); la línea se movió 1.0 puntos hacia el rival; al momio de hoy (1.65) el valor esperado es -4.1 %.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 57.0 %; sus últimos 10 juegos promedian 6.3 en total; los ángulos del total suman -0.26.
+- A favor: nuestro modelo por su cuenta le da 56.6 %; sus últimos 10 juegos promedian 6.3 en total; los ángulos del total suman -0.26.
 - En contra: al momio de hoy (1.80) el valor esperado es -4.2 %; es casi un volado: 53.2 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -433,7 +433,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Nuestro modelo sin mirar a la casa: Anaheim Ducks 52.0 %, marcador 3.2 a 3.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Connor Hellebuyck (New Jersey Devils, sin confirmar, -0.02 goles evitados por juego) y Laurent Brossoit (Anaheim Ducks, confirmado, +0.12 goles evitados por juego).
+- Porteros: Connor Hellebuyck (New Jersey Devils, sin confirmar, -0.02 goles evitados por juego) y Laurent Brossoit (Anaheim Ducks, sin confirmar, +0.12 goles evitados por juego).
 - New Jersey Devils: récord 27-14, racha L5, últimos 10: 4-6 (anota 2.9, recibe 3.0). Osciladores: forma -0.28, ataque -0.24, defensa -0.01, diferencia últimos 5 -3.5, bajando, RSI10 48.
 - Anaheim Ducks: récord 19-22, racha L1, últimos 10: 5-5 (anota 2.8, recibe 3.2). Osciladores: forma +0.05, ataque -0.21, defensa -0.13, diferencia últimos 5 -0.2, estable, RSI10 39.
 - Entre ellos: Anaheim Ducks ganó 7 de 15.
@@ -468,7 +468,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Marcador esperado: Philadelphia Flyers 3.2, San Jose Sharks 3.2 (total 6.5)
 - Ganador: Philadelphia Flyers, 50.4 % (línea de la casa sin comisión)
 - Total: Under 6.5, 53.2 % (línea de la casa sin comisión)
-- Hándicap: San Jose Sharks +1.5, 71.4 % (línea de la casa sin comisión)
+- Hándicap: Philadelphia Flyers +1.5, 70.5 % (línea de la casa sin comisión)
 - Goles por equipo: San Jose Sharks: Under 3.5, 61.5 % (nuestro modelo)
 - Goles por equipo: Philadelphia Flyers: Under 3.5, 60.7 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Philadelphia Flyers 50.2 %, marcador 3.1 a 3.0 (visita, local). Es referencia, no otro pick.
@@ -479,7 +479,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - San Jose Sharks: récord 21-22, racha L1, últimos 10: 8-2 (anota 3.9, recibe 2.8). Osciladores: forma +0.40, ataque +0.44, defensa -0.27, diferencia últimos 5 +2.0, subiendo, RSI10 72.
 - Entre ellos: San Jose Sharks ganó 7 de 14.
 - Bajas. Philadelphia Flyers: Owen Tippett (Injured Reserve), Nikita Grebenkin (Injured Reserve). San Jose Sharks: Yaroslav Askarov (Injured Reserve), Michael Misa (Day-To-Day), Zack Ostapchuk (Injured Reserve).
-- Mercado: San Jose Sharks pasó de 51.7 % a 49.6 % desde la apertura; total quieto en 6.5; 66 % de los boletos al ganador van con San Jose Sharks; 68 % de los boletos del total van al Over.
+- Mercado: San Jose Sharks pasó de 51.7 % a 49.6 % desde la apertura; total quieto en 6.5; 68 % de los boletos al ganador van con San Jose Sharks; 67 % de los boletos del total van al Over.
 - Ángulos. A favor de Philadelphia Flyers: San Jose Sharks ha rendido más de lo que esperaba el modelo que Philadelphia Flyers en sus últimos 10 (2.0 pp); San Jose Sharks trae más juegos que Philadelphia Flyers en los últimos 7 días (1.3 pp); Philadelphia Flyers juega su partido 3 seguido de visita (0.6 pp); San Jose Sharks viene con mejor conversión que Philadelphia Flyers (0.5 pp); a San Jose Sharks le acaban de cortar una racha de victorias (0.5 pp); el modelo eligió a Philadelphia Flyers, perdió y hoy lo vuelve a elegir (0.4 pp); San Jose Sharks llega con mejor racha que Philadelphia Flyers: 1 derrota contra 3 derrotas (0.4 pp); Philadelphia Flyers domina más que San Jose Sharks en tiros o yardas (0.1 pp).
 - Ángulos. A favor de San Jose Sharks: San Jose Sharks ha ganado más juegos cerrados que Philadelphia Flyers (1.4 pp); San Jose Sharks perdió su último juego por 4 o más (1.0 pp); San Jose Sharks trae más victorias de las que dice su diferencial que Philadelphia Flyers (0.7 pp); San Jose Sharks trae más castigos que Philadelphia Flyers en su último partido (0.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.03 goles); castigos del partido anterior contra lo normal (-0.03 goles); descanso largo de los dos (3+ dias) (+0.03 goles); conversion de tiros en sus juegos (-0.05 goles); volumen de tiros en sus juegos (-0.16 goles).
@@ -510,12 +510,12 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ganador: Minnesota Wild, 64.5 % (línea de la casa sin comisión)
 - Total: Over 6.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: Pittsburgh Penguins +1.5, 56.4 % (línea de la casa sin comisión)
-- Goles por equipo: Pittsburgh Penguins: Under 3.5, 69.3 % (nuestro modelo)
-- Goles por equipo: Minnesota Wild: Over 3.5, 53.9 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Minnesota Wild 65.4 %, marcador 3.8 a 2.7 (visita, local). Es referencia, no otro pick.
+- Goles por equipo: Pittsburgh Penguins: Under 3.5, 69.1 % (nuestro modelo)
+- Goles por equipo: Minnesota Wild: Over 3.5, 53.5 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Minnesota Wild 65.0 %, marcador 3.7 a 2.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Jesper Wallstedt (Minnesota Wild, confirmado, +0.08 goles evitados por juego) y Arturs Silovs (Pittsburgh Penguins, sin confirmar, -0.13 goles evitados por juego).
+- Porteros: Jesper Wallstedt (Minnesota Wild, sin confirmar, +0.08 goles evitados por juego) y Sergei Murashov (Pittsburgh Penguins, sin confirmar, -0.11 goles evitados por juego).
 - Minnesota Wild: récord 25-16, racha W1, últimos 10: 5-5 (anota 2.8, recibe 3.7). Osciladores: forma -0.10, ataque -0.23, defensa +0.34, diferencia últimos 5 -2.0, estable, RSI10 29.
 - Pittsburgh Penguins: récord 15-25, racha L4, últimos 10: 4-6 (anota 3.2, recibe 4.0). Osciladores: forma +0.05, ataque +0.10, defensa +0.13, diferencia últimos 5 -2.0, estable, RSI10 33.
 - Entre ellos: Pittsburgh Penguins ganó 10 de 14.
@@ -530,7 +530,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: nuestro modelo por su cuenta le da 44.0 %; los ángulos del total suman -0.29; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
 **Por qué Minnesota Wild gana**
-- A favor: nuestro modelo por su cuenta le da 65.4 %; últimos 10: 5 ganados contra 4 del rival; la suma de ángulos va a favor (+7.8 pp); la línea se movió 3.5 puntos hacia este lado.
+- A favor: nuestro modelo por su cuenta le da 65.0 %; últimos 10: 5 ganados contra 4 del rival; la suma de ángulos va a favor (+7.8 pp); la línea se movió 3.5 puntos hacia este lado.
 - En contra: al momio de hoy (1.49) el valor esperado es -4.1 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -542,21 +542,21 @@ _Lectura preliminar: se fija el día del partido._
 
 **EN REVISIÓN: no jugar todavía Florida Panthers gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Florida Panthers gana**: 56.0 % de probabilidad, sin momio todavía. Conviene desde 1.79 (-127). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Florida Panthers gana**: 55.0 % de probabilidad, sin momio todavía. Conviene desde 1.82 (-122). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
-- **El mejor de los dos: Florida Panthers gana.** Es más probable: 56.0 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
+- **El mejor de los dos: Florida Panthers gana.** Aunque es menos probable: 55.0 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Montreal Canadiens 3.0, Florida Panthers 3.3 (total 6.3)
-- Ganador: Florida Panthers, 56.0 % (nuestro modelo)
+- Ganador: Florida Panthers, 55.0 % (nuestro modelo)
 - Total: Under 6.5, 55.3 % (promedio histórico de la liga)
-- Hándicap: Montreal Canadiens +1.5, 68.1 % (nuestro modelo)
-- Goles por equipo: Florida Panthers: Under 3.5, 53.1 % (nuestro modelo)
-- Goles por equipo: Montreal Canadiens: Under 3.5, 61.2 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Florida Panthers 56.0 %, marcador 3.1 a 3.4 (visita, local). Es referencia, no otro pick.
+- Hándicap: Montreal Canadiens +1.5, 69.1 % (nuestro modelo)
+- Goles por equipo: Florida Panthers: Under 3.5, 53.8 % (nuestro modelo)
+- Goles por equipo: Montreal Canadiens: Under 3.5, 60.3 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Florida Panthers 55.0 %, marcador 3.1 a 3.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Jacob Fowler (Montreal Canadiens, sin confirmar, +0.21 goles evitados por juego) y Jacob Markstrom (Florida Panthers, sin confirmar, +0.08 goles evitados por juego).
+- Porteros: Jacob Fowler (Montreal Canadiens, sin confirmar, +0.21 goles evitados por juego) y Akira Schmid (Florida Panthers, sin confirmar, +0.04 goles evitados por juego).
 - Montreal Canadiens: récord 21-21, racha W1, últimos 10: 6-4 (anota 3.5, recibe 2.7). Osciladores: forma +0.15, ataque +0.25, defensa -0.16, diferencia últimos 5 +0.9, estable, RSI10 75.
 - Florida Panthers: récord 24-16, racha W3, últimos 10: 7-3 (anota 4.0, recibe 2.9). Osciladores: forma +0.15, ataque +0.22, defensa -0.04, diferencia últimos 5 +0.7, estable, RSI10 79.
 - Entre ellos: Florida Panthers ganó 13 de 27.
@@ -566,11 +566,11 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (-0.06 goles); conversion de tiros en sus juegos (-0.06 goles); volumen de tiros en sus juegos (+0.04 goles).
 
 **Por qué Florida Panthers gana**
-- A favor: nuestro modelo por su cuenta le da 56.0 %; últimos 10: 7 ganados contra 6 del rival; la suma de ángulos va a favor (+2.2 pp).
+- A favor: nuestro modelo por su cuenta le da 55.0 %; últimos 10: 7 ganados contra 6 del rival; la suma de ángulos va a favor (+2.2 pp).
 - En contra: nada medido.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 55.8 %.
+- A favor: nuestro modelo por su cuenta le da 55.7 %.
 - En contra: sus últimos 10 juegos promedian 6.6 en total.
 
 _Lectura preliminar: se fija el día del partido._
@@ -662,21 +662,21 @@ _Lectura preliminar: se fija el día del partido._
 
 **EN REVISIÓN: no jugar todavía Washington Capitals gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Washington Capitals gana**: 58.0 % de probabilidad, sin momio todavía. Conviene desde 1.73 (-137). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Washington Capitals gana**: 58.2 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
-- **El mejor de los dos: Washington Capitals gana.** Es más probable: 58.0 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
+- **El mejor de los dos: Washington Capitals gana.** Es más probable: 58.2 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
-- Marcador esperado: Ottawa Senators 2.9, Washington Capitals 3.4 (total 6.3)
-- Ganador: Washington Capitals, 58.0 % (nuestro modelo)
+- Marcador esperado: Ottawa Senators 2.9, Washington Capitals 3.3 (total 6.2)
+- Ganador: Washington Capitals, 58.2 % (nuestro modelo)
 - Total: Under 6.5, 55.3 % (promedio histórico de la liga)
-- Hándicap: Ottawa Senators +1.5, 66.2 % (nuestro modelo)
-- Goles por equipo: Washington Capitals: Under 3.5, 52.1 % (nuestro modelo)
-- Goles por equipo: Ottawa Senators: Under 3.5, 63.2 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Washington Capitals 58.0 %, marcador 3.0 a 3.5 (visita, local). Es referencia, no otro pick.
+- Hándicap: Ottawa Senators +1.5, 66.3 % (nuestro modelo)
+- Goles por equipo: Washington Capitals: Under 3.5, 52.7 % (nuestro modelo)
+- Goles por equipo: Ottawa Senators: Under 3.5, 63.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Washington Capitals 58.2 %, marcador 2.9 a 3.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Linus Ullmark (Ottawa Senators, sin confirmar, +0.38 goles evitados por juego) y Charlie Lindgren (Washington Capitals, sin confirmar, -0.19 goles evitados por juego).
+- Porteros: Linus Ullmark (Ottawa Senators, sin confirmar, +0.38 goles evitados por juego) y Logan Thompson (Washington Capitals, sin confirmar, +0.04 goles evitados por juego).
 - Ottawa Senators: récord 25-16, racha W2, últimos 10: 6-4 (anota 3.4, recibe 2.3). Osciladores: forma +0.03, ataque +0.09, defensa -0.14, diferencia últimos 5 +0.5, estable, RSI10 72.
 - Washington Capitals: récord 23-15, racha W5, últimos 10: 8-2 (anota 3.9, recibe 2.4). Osciladores: forma +0.23, ataque +0.05, defensa -0.30, diferencia últimos 5 +2.5, subiendo, RSI10 78.
 - Entre ellos: Washington Capitals ganó 13 de 21.
@@ -686,11 +686,11 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.03 goles); conversion de tiros en sus juegos (+0.01 goles); volumen de tiros en sus juegos (-0.18 goles).
 
 **Por qué Washington Capitals gana**
-- A favor: nuestro modelo por su cuenta le da 58.0 %; últimos 10: 8 ganados contra 6 del rival.
+- A favor: nuestro modelo por su cuenta le da 58.2 %; últimos 10: 8 ganados contra 6 del rival.
 - En contra: nada medido.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 56.1 %; sus últimos 10 juegos promedian 6.0 en total; los ángulos del total suman -0.21.
+- A favor: nuestro modelo por su cuenta le da 56.6 %; sus últimos 10 juegos promedian 6.0 en total; los ángulos del total suman -0.21.
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -702,21 +702,21 @@ _Lectura preliminar: se fija el día del partido._
 
 **EN REVISIÓN: no jugar todavía Carolina Hurricanes gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Carolina Hurricanes gana**: 78.3 % de probabilidad, sin momio todavía. Conviene desde 1.28 (-357). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Carolina Hurricanes gana**: 77.9 % de probabilidad, sin momio todavía. Conviene desde 1.29 (-345). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
-- **El mejor de los dos: Carolina Hurricanes gana.** Es más probable: 78.3 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
+- **El mejor de los dos: Carolina Hurricanes gana.** Es más probable: 77.9 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Nashville Predators 2.3, Carolina Hurricanes 4.0 (total 6.3)
-- Ganador: Carolina Hurricanes, 78.3 % (nuestro modelo)
+- Ganador: Carolina Hurricanes, 77.9 % (nuestro modelo)
 - Total: Under 6.5, 55.3 % (promedio histórico de la liga)
-- Hándicap: Carolina Hurricanes -1.5, 56.6 % (nuestro modelo)
+- Hándicap: Carolina Hurricanes -1.5, 56.2 % (nuestro modelo)
 - Goles por equipo: Carolina Hurricanes: Over 3.5, 63.4 % (nuestro modelo)
-- Goles por equipo: Nashville Predators: Under 3.5, 78.7 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Carolina Hurricanes 78.3 %, marcador 2.3 a 4.2 (visita, local). Es referencia, no otro pick.
+- Goles por equipo: Nashville Predators: Under 3.5, 78.1 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Carolina Hurricanes 77.9 %, marcador 2.3 a 4.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Juuse Saros (Nashville Predators, sin confirmar, +0.15 goles evitados por juego) y Pyotr Kochetkov (Carolina Hurricanes, sin confirmar, -0.03 goles evitados por juego).
+- Porteros: Justus Annunen (Nashville Predators, sin confirmar, +0.06 goles evitados por juego) y Pyotr Kochetkov (Carolina Hurricanes, sin confirmar, -0.03 goles evitados por juego).
 - Nashville Predators: récord 21-19, racha W1, últimos 10: 6-4 (anota 3.5, recibe 3.1). Osciladores: forma +0.12, ataque +0.12, defensa +0.05, diferencia últimos 5 +0.1, estable, RSI10 59.
 - Carolina Hurricanes: récord 31-9, racha W4, últimos 10: 8-2 (anota 4.6, recibe 2.4). Osciladores: forma +0.03, ataque +0.13, defensa +0.10, diferencia últimos 5 +0.5, estable, RSI10 87.
 - Entre ellos: Carolina Hurricanes ganó 18 de 29.
@@ -726,11 +726,11 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (-0.06 goles); conversion de tiros en sus juegos (-0.09 goles); volumen de tiros en sus juegos (+0.02 goles).
 
 **Por qué Carolina Hurricanes gana**
-- A favor: nuestro modelo por su cuenta le da 78.3 %; últimos 10: 8 ganados contra 6 del rival; la suma de ángulos va a favor (+4.8 pp).
+- A favor: nuestro modelo por su cuenta le da 77.9 %; últimos 10: 8 ganados contra 6 del rival; la suma de ángulos va a favor (+4.8 pp).
 - En contra: nada medido.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 55.2 %; los ángulos del total suman -0.14.
+- A favor: nuestro modelo por su cuenta le da 55.0 %; los ángulos del total suman -0.14.
 - En contra: sus últimos 10 juegos promedian 6.8 en total.
 
 _Lectura preliminar: se fija el día del partido._
@@ -742,21 +742,21 @@ _Lectura preliminar: se fija el día del partido._
 
 **EN REVISIÓN: no jugar todavía Columbus Blue Jackets gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Columbus Blue Jackets gana**: 55.7 % de probabilidad, sin momio todavía. Conviene desde 1.80 (-125). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Columbus Blue Jackets gana**: 57.4 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
-- **El mejor de los dos: Columbus Blue Jackets gana.** Es más probable: 55.7 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
+- **El mejor de los dos: Columbus Blue Jackets gana.** Es más probable: 57.4 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
-- Marcador esperado: Boston Bruins 3.0, Columbus Blue Jackets 3.3 (total 6.2)
-- Ganador: Columbus Blue Jackets, 55.7 % (nuestro modelo)
+- Marcador esperado: Boston Bruins 2.9, Columbus Blue Jackets 3.3 (total 6.2)
+- Ganador: Columbus Blue Jackets, 57.4 % (nuestro modelo)
 - Total: Under 6.5, 55.3 % (promedio histórico de la liga)
-- Hándicap: Boston Bruins +1.5, 68.6 % (nuestro modelo)
-- Goles por equipo: Columbus Blue Jackets: Under 3.5, 55.1 % (nuestro modelo)
-- Goles por equipo: Boston Bruins: Under 3.5, 62.7 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Columbus Blue Jackets 55.7 %, marcador 3.0 a 3.3 (visita, local). Es referencia, no otro pick.
+- Hándicap: Boston Bruins +1.5, 67.1 % (nuestro modelo)
+- Goles por equipo: Columbus Blue Jackets: Under 3.5, 53.8 % (nuestro modelo)
+- Goles por equipo: Boston Bruins: Under 3.5, 63.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Columbus Blue Jackets 57.4 %, marcador 2.9 a 3.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Michael DiPietro (Boston Bruins, sin confirmar, +0.21 goles evitados por juego) y Cam Talbot (Columbus Blue Jackets, sin confirmar, -0.03 goles evitados por juego).
+- Porteros: Michael DiPietro (Boston Bruins, sin confirmar, +0.21 goles evitados por juego) y Jet Greaves (Columbus Blue Jackets, sin confirmar, -0.07 goles evitados por juego).
 - Boston Bruins: récord 21-19, racha L1, últimos 10: 3-7 (anota 2.6, recibe 3.8). Osciladores: forma -0.25, ataque -0.21, defensa +0.29, diferencia últimos 5 -0.7, bajando, RSI10 27.
 - Columbus Blue Jackets: récord 19-21, racha L1, últimos 10: 5-5 (anota 3.5, recibe 4.5). Osciladores: forma +0.10, ataque +0.39, defensa +0.42, diferencia últimos 5 -0.7, estable, RSI10 25.
 - Entre ellos: Columbus Blue Jackets ganó 8 de 26.
@@ -766,11 +766,11 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (-0.06 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.08 goles).
 
 **Por qué Columbus Blue Jackets gana**
-- A favor: nuestro modelo por su cuenta le da 55.7 %; últimos 10: 5 ganados contra 3 del rival; la suma de ángulos va a favor (+3.5 pp).
+- A favor: nuestro modelo por su cuenta le da 57.4 %; últimos 10: 5 ganados contra 3 del rival; la suma de ángulos va a favor (+3.5 pp).
 - En contra: nada medido.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 57.0 %; los ángulos del total suman -0.28.
+- A favor: nuestro modelo por su cuenta le da 56.9 %; los ángulos del total suman -0.28.
 - En contra: sus últimos 10 juegos promedian 7.2 en total.
 
 _Lectura preliminar: se fija el día del partido._
@@ -796,7 +796,7 @@ _Lectura preliminar: se fija el día del partido._
 - Nuestro modelo sin mirar a la casa: Minnesota Wild 61.3 %, marcador 2.9 a 3.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Jordan Binnington (St. Louis Blues, sin confirmar, -0.33 goles evitados por juego) y Filip Gustavsson (Minnesota Wild, confirmado, -0.11 goles evitados por juego).
+- Porteros: Jordan Binnington (St. Louis Blues, sin confirmar, -0.33 goles evitados por juego) y Filip Gustavsson (Minnesota Wild, sin confirmar, -0.11 goles evitados por juego).
 - St. Louis Blues: récord 22-20, racha W1, últimos 10: 5-5 (anota 3.5, recibe 3.9). Osciladores: forma -0.07, ataque -0.01, defensa +0.27, diferencia últimos 5 -0.0, estable, RSI10 42.
 - Minnesota Wild: récord 25-16, racha W1, últimos 10: 5-5 (anota 2.8, recibe 3.7). Osciladores: forma -0.10, ataque -0.23, defensa +0.34, diferencia últimos 5 -2.0, estable, RSI10 29.
 - Entre ellos: Minnesota Wild ganó 16 de 40.
@@ -862,21 +862,21 @@ _Lectura preliminar: se fija el día del partido._
 
 **EN REVISIÓN: no jugar todavía Toronto Maple Leafs gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Toronto Maple Leafs gana**: 56.3 % de probabilidad, sin momio todavía. Conviene desde 1.78 (-128). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Toronto Maple Leafs gana**: 60.0 % de probabilidad, sin momio todavía. Conviene desde 1.67 (-149). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
-- **El mejor de los dos: Toronto Maple Leafs gana.** Es más probable: 56.3 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
+- **El mejor de los dos: Toronto Maple Leafs gana.** Es más probable: 60.0 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
-- Marcador esperado: Toronto Maple Leafs 3.3, San Jose Sharks 3.0 (total 6.3)
-- Ganador: Toronto Maple Leafs, 56.3 % (nuestro modelo)
+- Marcador esperado: Toronto Maple Leafs 3.4, San Jose Sharks 2.8 (total 6.2)
+- Ganador: Toronto Maple Leafs, 60.0 % (nuestro modelo)
 - Total: Under 6.5, 55.3 % (promedio histórico de la liga)
-- Hándicap: San Jose Sharks +1.5, 66.6 % (nuestro modelo)
-- Goles por equipo: San Jose Sharks: Under 3.5, 63.1 % (nuestro modelo)
-- Goles por equipo: Toronto Maple Leafs: Under 3.5, 53.4 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Toronto Maple Leafs 56.3 %, marcador 3.4 a 3.0 (visita, local). Es referencia, no otro pick.
+- Hándicap: San Jose Sharks +1.5, 62.9 % (nuestro modelo)
+- Goles por equipo: San Jose Sharks: Under 3.5, 66.3 % (nuestro modelo)
+- Goles por equipo: Toronto Maple Leafs: Under 3.5, 51.1 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Toronto Maple Leafs 60.0 %, marcador 3.5 a 2.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Sergei Bobrovsky (Toronto Maple Leafs, sin confirmar, -0.14 goles evitados por juego) y Alex Nedeljkovic (San Jose Sharks, sin confirmar, +0.04 goles evitados por juego).
+- Porteros: Anthony Stolarz (Toronto Maple Leafs, sin confirmar, +0.02 goles evitados por juego) y Eric Comrie (San Jose Sharks, sin confirmar, +0.03 goles evitados por juego).
 - Toronto Maple Leafs: récord 13-29, racha L1, últimos 10: 2-8 (anota 2.3, recibe 3.4). Osciladores: forma -0.10, ataque -0.21, defensa -0.07, diferencia últimos 5 -0.3, estable, RSI10 21.
 - San Jose Sharks: récord 21-22, racha L1, últimos 10: 8-2 (anota 3.9, recibe 2.8). Osciladores: forma +0.40, ataque +0.44, defensa -0.27, diferencia últimos 5 +2.0, subiendo, RSI10 72.
 - Entre ellos: San Jose Sharks ganó 7 de 15.
@@ -886,11 +886,11 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (-0.03 goles); conversion de tiros en sus juegos (-0.04 goles); volumen de tiros en sus juegos (-0.09 goles).
 
 **Por qué Toronto Maple Leafs gana**
-- A favor: nuestro modelo por su cuenta le da 56.3 %; la suma de ángulos va a favor (+4.0 pp).
+- A favor: nuestro modelo por su cuenta le da 60.0 %; la suma de ángulos va a favor (+4.0 pp).
 - En contra: últimos 10: 2 ganados contra 8 del rival.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 56.5 %; sus últimos 10 juegos promedian 6.2 en total; los ángulos del total suman -0.17.
+- A favor: nuestro modelo por su cuenta le da 56.8 %; sus últimos 10 juegos promedian 6.2 en total; los ángulos del total suman -0.17.
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -902,21 +902,21 @@ _Lectura preliminar: se fija el día del partido._
 
 **EN REVISIÓN: no jugar todavía Dallas Stars gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Dallas Stars gana**: 76.3 % de probabilidad, sin momio todavía. Conviene desde 1.31 (-323). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Dallas Stars gana**: 76.1 % de probabilidad, sin momio todavía. Conviene desde 1.32 (-312). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
-- **El mejor de los dos: Dallas Stars gana.** Es más probable: 76.3 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
+- **El mejor de los dos: Dallas Stars gana.** Es más probable: 76.1 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
-- Marcador esperado: Chicago Blackhawks 2.3, Dallas Stars 3.8 (total 6.2)
-- Ganador: Dallas Stars, 76.3 % (nuestro modelo)
+- Marcador esperado: Chicago Blackhawks 2.3, Dallas Stars 3.8 (total 6.1)
+- Ganador: Dallas Stars, 76.1 % (nuestro modelo)
 - Total: Under 6.5, 55.3 % (promedio histórico de la liga)
-- Hándicap: Dallas Stars -1.5, 53.4 % (nuestro modelo)
-- Goles por equipo: Dallas Stars: Over 3.5, 58.4 % (nuestro modelo)
-- Goles por equipo: Chicago Blackhawks: Under 3.5, 79.8 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Dallas Stars 76.3 %, marcador 2.2 a 4.0 (visita, local). Es referencia, no otro pick.
+- Hándicap: Dallas Stars -1.5, 52.8 % (nuestro modelo)
+- Goles por equipo: Dallas Stars: Over 3.5, 57.2 % (nuestro modelo)
+- Goles por equipo: Chicago Blackhawks: Under 3.5, 80.2 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Dallas Stars 76.1 %, marcador 2.2 a 3.9 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Spencer Knight (Chicago Blackhawks, sin confirmar, -0.13 goles evitados por juego) y Casey DeSmith (Dallas Stars, sin confirmar, +0.04 goles evitados por juego).
+- Porteros: Drew Commesso (Chicago Blackhawks, sin confirmar, +0.07 goles evitados por juego) y Jake Oettinger (Dallas Stars, sin confirmar, +0.15 goles evitados por juego).
 - Chicago Blackhawks: récord 14-24, racha L1, últimos 10: 2-8 (anota 2.0, recibe 4.2). Osciladores: forma -0.17, ataque -0.24, defensa +0.10, diferencia últimos 5 +0.1, bajando, RSI10 18.
 - Dallas Stars: récord 22-17, racha L3, últimos 10: 4-6 (anota 3.3, recibe 3.4). Osciladores: forma -0.23, ataque +0.07, defensa +0.19, diferencia últimos 5 -0.1, bajando, RSI10 48.
 - Entre ellos: Dallas Stars ganó 20 de 34.
@@ -926,11 +926,11 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: segunda noche (-0.02 goles); conversion de tiros en sus juegos (-0.10 goles); volumen de tiros en sus juegos (-0.17 goles).
 
 **Por qué Dallas Stars gana**
-- A favor: nuestro modelo por su cuenta le da 76.3 %; últimos 10: 4 ganados contra 2 del rival; la suma de ángulos va a favor (+2.5 pp).
+- A favor: nuestro modelo por su cuenta le da 76.1 %; últimos 10: 4 ganados contra 2 del rival; la suma de ángulos va a favor (+2.5 pp).
 - En contra: nada medido.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 57.8 %; sus últimos 10 juegos promedian 6.4 en total; los ángulos del total suman -0.29.
+- A favor: nuestro modelo por su cuenta le da 58.5 %; sus últimos 10 juegos promedian 6.4 en total; los ángulos del total suman -0.29.
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -942,21 +942,21 @@ _Lectura preliminar: se fija el día del partido._
 
 **EN REVISIÓN: no jugar todavía Los Angeles Kings gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Los Angeles Kings gana**: 53.6 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Los Angeles Kings gana**: 54.6 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
-- **El mejor de los dos: Los Angeles Kings gana.** Aunque es menos probable: 53.6 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
+- **El mejor de los dos: Los Angeles Kings gana.** Aunque es menos probable: 54.6 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: New Jersey Devils 3.0, Los Angeles Kings 3.2 (total 6.2)
-- Ganador: Los Angeles Kings, 53.6 % (nuestro modelo)
+- Ganador: Los Angeles Kings, 54.6 % (nuestro modelo)
 - Total: Under 6.5, 55.3 % (promedio histórico de la liga)
-- Hándicap: New Jersey Devils +1.5, 70.9 % (nuestro modelo)
-- Goles por equipo: Los Angeles Kings: Under 3.5, 57.7 % (nuestro modelo)
-- Goles por equipo: New Jersey Devils: Under 3.5, 62.0 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Los Angeles Kings 53.6 %, marcador 3.0 a 3.2 (visita, local). Es referencia, no otro pick.
+- Hándicap: New Jersey Devils +1.5, 69.9 % (nuestro modelo)
+- Goles por equipo: Los Angeles Kings: Under 3.5, 57.1 % (nuestro modelo)
+- Goles por equipo: New Jersey Devils: Under 3.5, 62.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Los Angeles Kings 54.6 %, marcador 3.0 a 3.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Connor Hellebuyck (New Jersey Devils, sin confirmar, -0.02 goles evitados por juego) y Anton Forsberg (Los Angeles Kings, sin confirmar, +0.09 goles evitados por juego).
+- Porteros: Jake Allen (New Jersey Devils, sin confirmar, +0.02 goles evitados por juego) y Anton Forsberg (Los Angeles Kings, sin confirmar, +0.09 goles evitados por juego).
 - New Jersey Devils: récord 27-14, racha L5, últimos 10: 4-6 (anota 2.9, recibe 3.0). Osciladores: forma -0.28, ataque -0.24, defensa -0.01, diferencia últimos 5 -3.5, bajando, RSI10 48.
 - Los Angeles Kings: récord 18-20, racha W4, últimos 10: 5-5 (anota 3.3, recibe 3.1). Osciladores: forma +0.05, ataque +0.10, defensa -0.02, diferencia últimos 5 +2.3, estable, RSI10 54.
 - Entre ellos: Los Angeles Kings ganó 7 de 15.
@@ -966,11 +966,11 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (-0.03 goles); conversion de tiros en sus juegos (-0.04 goles); volumen de tiros en sus juegos (-0.11 goles).
 
 **Por qué Los Angeles Kings gana**
-- A favor: nuestro modelo por su cuenta le da 53.6 %; últimos 10: 5 ganados contra 4 del rival.
-- En contra: es casi un volado: 53.6 %.
+- A favor: nuestro modelo por su cuenta le da 54.6 %; últimos 10: 5 ganados contra 4 del rival.
+- En contra: es casi un volado: 54.6 %.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 57.8 %; sus últimos 10 juegos promedian 6.2 en total; los ángulos del total suman -0.20.
+- A favor: nuestro modelo por su cuenta le da 57.9 %; sus últimos 10 juegos promedian 6.2 en total; los ángulos del total suman -0.20.
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -1062,21 +1062,21 @@ _Lectura preliminar: se fija el día del partido._
 
 **EN REVISIÓN: no jugar todavía New York Islanders gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **New York Islanders gana**: 56.3 % de probabilidad, sin momio todavía. Conviene desde 1.78 (-128). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **New York Islanders gana**: 56.2 % de probabilidad, sin momio todavía. Conviene desde 1.79 (-127). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
-- **El mejor de los dos: New York Islanders gana.** Es más probable: 56.3 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
+- **El mejor de los dos: New York Islanders gana.** Es más probable: 56.2 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
-- Marcador esperado: New York Islanders 3.3, Seattle Kraken 2.9 (total 6.2)
-- Ganador: New York Islanders, 56.3 % (nuestro modelo)
+- Marcador esperado: New York Islanders 3.2, Seattle Kraken 2.9 (total 6.2)
+- Ganador: New York Islanders, 56.2 % (nuestro modelo)
 - Total: Under 6.5, 55.3 % (promedio histórico de la liga)
-- Hándicap: Seattle Kraken +1.5, 66.9 % (nuestro modelo)
-- Goles por equipo: Seattle Kraken: Under 3.5, 64.7 % (nuestro modelo)
-- Goles por equipo: New York Islanders: Under 3.5, 55.2 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: New York Islanders 56.3 %, marcador 3.3 a 2.9 (visita, local). Es referencia, no otro pick.
+- Hándicap: Seattle Kraken +1.5, 67.1 % (nuestro modelo)
+- Goles por equipo: Seattle Kraken: Under 3.5, 64.9 % (nuestro modelo)
+- Goles por equipo: New York Islanders: Under 3.5, 55.6 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: New York Islanders 56.2 %, marcador 3.3 a 2.9 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Ilya Sorokin (New York Islanders, sin confirmar, +0.25 goles evitados por juego) y Joey Daccord (Seattle Kraken, sin confirmar, -0.13 goles evitados por juego).
+- Porteros: Ilya Sorokin (New York Islanders, sin confirmar, +0.25 goles evitados por juego) y Philipp Grubauer (Seattle Kraken, sin confirmar, -0.00 goles evitados por juego).
 - New York Islanders: récord 19-21, racha L1, últimos 10: 5-5 (anota 2.8, recibe 3.0). Osciladores: forma +0.07, ataque +0.00, defensa -0.01, diferencia últimos 5 +0.1, estable, RSI10 44.
 - Seattle Kraken: récord 16-22, racha L1, últimos 10: 2-8 (anota 3.4, recibe 3.9). Osciladores: forma -0.23, ataque +0.15, defensa +0.09, diferencia últimos 5 -0.6, bajando, RSI10 38.
 - Entre ellos: Seattle Kraken ganó 7 de 10.
@@ -1086,11 +1086,11 @@ _Lectura preliminar: se fija el día del partido._
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.03 goles); castigos del partido anterior contra lo normal (+0.01 goles); descanso largo de los dos (3+ dias) (+0.03 goles); conversion de tiros en sus juegos (-0.02 goles); volumen de tiros en sus juegos (+0.10 goles).
 
 **Por qué New York Islanders gana**
-- A favor: nuestro modelo por su cuenta le da 56.3 %; últimos 10: 5 ganados contra 2 del rival.
+- A favor: nuestro modelo por su cuenta le da 56.2 %; últimos 10: 5 ganados contra 2 del rival.
 - En contra: nada medido.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 57.7 %.
+- A favor: nuestro modelo por su cuenta le da 58.0 %.
 - En contra: los ángulos del total suman +0.15.
 
 _Lectura preliminar: se fija el día del partido._

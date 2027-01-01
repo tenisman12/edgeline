@@ -202,7 +202,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - BYU Cougars: récord 11-2, racha W4, últimos 10: 8-2 (anota 27.9, recibe 19.8). Osciladores: forma -0.08, ataque -0.17, defensa +0.07, diferencia últimos 5 +2.6, estable, RSI10 86.
 - Georgia Bulldogs: récord 12-1, racha W6, últimos 10: 9-1 (anota 37.1, recibe 13.0). Osciladores: forma +0.02, ataque +0.01, defensa -0.23, diferencia últimos 5 +14.5, estable, RSI10 99.
-- Mercado: Georgia Bulldogs pasó de 85.8 % a 86.3 % desde la apertura; total de 47.5 a 49.5; 96 % de los boletos al ganador van con Georgia Bulldogs; 65 % de los boletos del total van al Over.
+- Mercado: Georgia Bulldogs pasó de 85.8 % a 86.3 % desde la apertura; total de 47.5 a 49.5; 96 % de los boletos al ganador van con Georgia Bulldogs; 66 % de los boletos del total van al Over.
 - Ángulos. A favor de BYU Cougars: BYU Cougars ha rendido más de lo que esperaba el modelo que Georgia Bulldogs en sus últimos 10 (0.2 pp).
 - Ángulos. A favor de Georgia Bulldogs: Georgia Bulldogs llega con mejor racha que BYU Cougars: 5 o más victorias contra 4 victorias (0.7 pp).
 - Ángulos. Del total: viene de semana libre (-0.53 puntos).
@@ -238,8 +238,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Texas Longhorns: récord 11-3, racha W1, últimos 10: 7-3 (anota 29.1, recibe 18.6). Osciladores: forma -0.12, ataque -0.07, defensa -0.00, diferencia últimos 5 +2.6, estable, RSI10 85.
 - Wake Forest Demon Deacons: récord 12-1, racha W10, últimos 10: 10-0 (anota 45.8, recibe 13.2). Osciladores: forma +0.35, ataque +0.63, defensa -0.43, diferencia últimos 5 +20.1, subiendo, RSI10 100.
-- Clima: 11 °C, viento 12 km/h, lluvia 86 %.
-- Mercado: Wake Forest Demon Deacons pasó de 40.0 % a 39.1 % desde la apertura; total de 51.5 a 43.5; 82 % de los boletos al ganador van con Texas Longhorns; 64 % de los boletos del total van al Over.
+- Clima: 19 °C, viento 10 km/h, lluvia 1 %.
+- Mercado: Wake Forest Demon Deacons pasó de 40.0 % a 39.1 % desde la apertura; total de 51.5 a 43.5; 81 % de los boletos al ganador van con Texas Longhorns; 64 % de los boletos del total van al Over.
 - Ángulos. A favor de Texas Longhorns: Texas Longhorns ganó su último juego por mucho (5.0 pp).
 - Ángulos. A favor de Wake Forest Demon Deacons: Wake Forest Demon Deacons llega con mejor racha que Texas Longhorns: 5 o más victorias contra 1 victoria (2.9 pp); Wake Forest Demon Deacons ha rendido más de lo que esperaba el modelo que Texas Longhorns en sus últimos 10 (1.1 pp).
 - Ángulos. Del total: viene de semana libre (-0.53 puntos); tras paliza (+0.44 puntos).
@@ -346,7 +346,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Ohio Bobcats: récord 8-4, racha L1, últimos 10: 7-3 (anota 29.8, recibe 21.5). Osciladores: forma -0.01, ataque +0.06, defensa -0.07, diferencia últimos 5 -9.5, estable, RSI10 81.
 - North Dakota State Bison: récord 10-3, racha L1, últimos 10: 7-3 (anota 26.1, recibe 16.7). Osciladores: forma -0.24, ataque -0.35, defensa +0.18, diferencia últimos 5 -10.9, bajando, RSI10 88.
-- Clima: 10 °C, viento 12 km/h, lluvia 34 %.
+- Clima: 10 °C, viento 12 km/h, lluvia 43 %.
 - Mercado: North Dakota State Bison pasó de 77.1 % a 76.6 % desde la apertura; total quieto en 44.5; 98 % de los boletos al ganador van con North Dakota State Bison; 74 % de los boletos del total van al Over.
 - Ángulos. A favor de Ohio Bobcats: Ohio Bobcats ha rendido más de lo que esperaba el modelo que North Dakota State Bison en sus últimos 10 (0.2 pp).
 
@@ -381,7 +381,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Iowa State Cyclones: récord 6-6, racha W1, últimos 10: 5-5 (anota 30.8, recibe 31.5). Osciladores: forma -0.15, ataque +0.11, defensa +0.43, diferencia últimos 5 -1.6, estable, RSI10 48.
 - LSU Tigers: récord 7-5, racha W1, últimos 10: 5-5 (anota 29.7, recibe 19.4). Osciladores: forma -0.15, ataque +0.07, defensa -0.00, diferencia últimos 5 -9.9, estable, RSI10 78.
-- Clima: 14 °C, viento 10 km/h, lluvia 8 %.
+- Clima: 14 °C, viento 10 km/h, lluvia 1 %.
 - Mercado: LSU Tigers pasó de 68.1 % a 70.5 % desde la apertura; total quieto en 52.5; 98 % de los boletos al ganador van con LSU Tigers; 50 % de los boletos del total van al Over.
 - Ángulos. A favor de Iowa State Cyclones: Iowa State Cyclones ha rendido más de lo que esperaba el modelo que LSU Tigers en sus últimos 10 (0.9 pp).
 

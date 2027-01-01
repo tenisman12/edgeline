@@ -121,12 +121,12 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; doble cartelera: 
 
 **Análisis**
 - Abridores: sin anunciar (Brisbane Bandits) y sin anunciar (Sydney Blue Sox).
-- Brisbane Bandits: récord 13-11, racha L1, últimos 10: 7-3 (anota 7.8, recibe 4.5). Osciladores: forma +0.31, ataque +0.74, defensa -0.29, diferencia últimos 5 +3.1, subiendo, RSI10 80.
-- Sydney Blue Sox: récord 7-15, racha W1, últimos 10: 3-7 (anota 3.9, recibe 7.4). Osciladores: forma -0.19, ataque -0.22, defensa +0.51, diferencia últimos 5 -3.3, bajando, RSI10 16.
-- Entre ellos: Sydney Blue Sox ganó 22 de 47.
+- Brisbane Bandits: récord 14-11, racha W1, últimos 10: 7-3 (anota 8.0, recibe 4.9). Osciladores: forma +0.29, ataque +0.76, defensa -0.20, diferencia últimos 5 +5.4, subiendo, RSI10 79.
+- Sydney Blue Sox: récord 7-16, racha L1, últimos 10: 3-7 (anota 4.3, recibe 7.6). Osciladores: forma -0.19, ataque -0.13, defensa +0.57, diferencia últimos 5 -4.6, bajando, RSI10 16.
+- Entre ellos: Sydney Blue Sox ganó 22 de 48.
 - Ángulos. A favor de Brisbane Bandits: Brisbane Bandits trae mejor balance de ponches que Sydney Blue Sox (0.3 pp).
-- Ángulos. A favor de Sydney Blue Sox: Brisbane Bandits viene con mejor conversión que Sydney Blue Sox (1.1 pp); Sydney Blue Sox trae más victorias de las que dice su diferencial que Brisbane Bandits (0.4 pp); Brisbane Bandits juega su partido 3 seguido de visita (0.1 pp).
-- Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (+0.01 carreras).
+- Ángulos. A favor de Sydney Blue Sox: Brisbane Bandits ganó su último juego por 7 o más (1.0 pp); Sydney Blue Sox perdió el último cruce contra Brisbane Bandits (0.9 pp); Brisbane Bandits viene con mejor conversión que Sydney Blue Sox (0.6 pp); Sydney Blue Sox perdió su último juego por 7 o más (0.6 pp); Sydney Blue Sox trae más victorias de las que dice su diferencial que Brisbane Bandits (0.4 pp); Brisbane Bandits llega con mejor racha que Sydney Blue Sox: 1 victoria contra 1 derrota (0.2 pp); Brisbane Bandits juega su partido 3 seguido de visita (0.1 pp).
+- Ángulos. Del total: tras paliza (+0.12 carreras); BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (+0.02 carreras).
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -165,12 +165,12 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; doble cartelera: 
 
 **Análisis**
 - Abridores: sin anunciar (Brisbane Bandits) y sin anunciar (Sydney Blue Sox).
-- Brisbane Bandits: récord 13-11, racha L1, últimos 10: 7-3 (anota 7.8, recibe 4.5). Osciladores: forma +0.31, ataque +0.74, defensa -0.29, diferencia últimos 5 +3.1, subiendo, RSI10 80.
-- Sydney Blue Sox: récord 7-15, racha W1, últimos 10: 3-7 (anota 3.9, recibe 7.4). Osciladores: forma -0.19, ataque -0.22, defensa +0.51, diferencia últimos 5 -3.3, bajando, RSI10 16.
-- Entre ellos: Sydney Blue Sox ganó 22 de 47.
+- Brisbane Bandits: récord 14-11, racha W1, últimos 10: 7-3 (anota 8.0, recibe 4.9). Osciladores: forma +0.29, ataque +0.76, defensa -0.20, diferencia últimos 5 +5.4, subiendo, RSI10 79.
+- Sydney Blue Sox: récord 7-16, racha L1, últimos 10: 3-7 (anota 4.3, recibe 7.6). Osciladores: forma -0.19, ataque -0.13, defensa +0.57, diferencia últimos 5 -4.6, bajando, RSI10 16.
+- Entre ellos: Sydney Blue Sox ganó 22 de 48.
 - Ángulos. A favor de Brisbane Bandits: Brisbane Bandits trae mejor balance de ponches que Sydney Blue Sox (0.3 pp).
-- Ángulos. A favor de Sydney Blue Sox: Brisbane Bandits viene con mejor conversión que Sydney Blue Sox (1.1 pp); Sydney Blue Sox trae más victorias de las que dice su diferencial que Brisbane Bandits (0.4 pp); Brisbane Bandits juega su partido 4 seguido de visita (0.1 pp).
-- Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (+0.01 carreras).
+- Ángulos. A favor de Sydney Blue Sox: Brisbane Bandits viene con mejor conversión que Sydney Blue Sox (0.6 pp); Sydney Blue Sox trae más victorias de las que dice su diferencial que Brisbane Bandits (0.4 pp); Brisbane Bandits juega su partido 4 seguido de visita (0.1 pp).
+- Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (+0.02 carreras).
 
 _Lectura preliminar: se fija el día del partido._
 

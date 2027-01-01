@@ -22,7 +22,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Genoa: récord 5-2-9, racha L2, últimos 10: 4-5, 1 empate (anota 1.0, recibe 1.6). Osciladores: forma +0.05, ataque +0.18, defensa +0.28, diferencia últimos 5 -0.8, estable, RSI10 33.
 - Cagliari: récord 5-2-9, racha L1, últimos 10: 1-8, 1 empate (anota 0.5, recibe 1.9). Osciladores: forma -0.35, ataque -0.44, defensa +0.65, diferencia últimos 5 -0.8, bajando, RSI10 6.
 - Entre ellos: Cagliari ganó 1 de 8.
-- Clima: 16 °C, viento 23 km/h, lluvia 0 %.
+- Clima: 17 °C, viento 22 km/h, lluvia 0 %.
 - Mercado: Cagliari pasó de 49.5 % a 52.3 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Cagliari: Cagliari domina más que Genoa en tiros o yardas (0.8 pp); Cagliari llega con mejor racha que Genoa: 1 derrota contra 2 derrotas (0.5 pp); Genoa viene con mejor conversión que Cagliari (0.2 pp); Cagliari ha ganado más juegos cerrados que Genoa (0.1 pp); Cagliari trae más victorias de las que dice su diferencial que Genoa (0.0 pp).
 - Ángulos. A favor de Genoa: Cagliari perdió cerrado su último juego (0.1 pp).
@@ -60,7 +60,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Lazio: récord 13-3-0, racha W2, últimos 10: 8-0, 2 empates (anota 2.9, recibe 1.1). Osciladores: forma +0.25, ataque +1.23, defensa +0.05, diferencia últimos 5 +1.0, subiendo, RSI10 100.
 - Fiorentina: récord 3-3-10, racha L2, últimos 10: 2-6, 2 empates (anota 1.4, recibe 2.0). Osciladores: forma -0.23, ataque +0.33, defensa +0.54, diferencia últimos 5 -0.6, bajando, RSI10 29.
 - Entre ellos: Fiorentina ganó 4 de 10.
-- Clima: 14 °C, viento 10 km/h, lluvia 100 %.
+- Clima: 13 °C, viento 8 km/h, lluvia 100 %.
 - Mercado: Fiorentina pasó de 48.5 % a 35.6 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Fiorentina: Fiorentina domina más que Lazio en tiros o yardas (3.0 pp); Lazio descansó más que Fiorentina (1.1 pp); Lazio viene con mejor conversión que Fiorentina (0.8 pp).
 - Ángulos. A favor de Lazio: Fiorentina viene frío y Lazio caliente (3.2 pp); Lazio ganó su último juego por mucho (2.1 pp); Lazio llega con mejor racha que Fiorentina: 2 victorias contra 2 derrotas (2.0 pp); Fiorentina perdió su último juego y Lazio no (0.9 pp); Lazio viene de ganarle a un fuerte y hoy enfrenta a un débil (0.8 pp); Lazio ha ganado más juegos cerrados que Fiorentina (0.4 pp); Lazio trae más victorias de las que dice su diferencial que Fiorentina (0.0 pp).
@@ -136,7 +136,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Frosinone: récord 8-3-5, racha L1, últimos 10: 5-3, 2 empates (anota 2.8, recibe 2.5). Osciladores: forma +0.17, ataque +1.67, defensa +0.85, diferencia últimos 5 -1.1, subiendo, RSI10 57.
 - AS Roma: récord 10-3-3, racha L3, últimos 10: 6-3, 1 empate (anota 2.7, recibe 1.4). Osciladores: forma -0.07, ataque +0.23, defensa +0.40, diferencia últimos 5 -1.1, estable, RSI10 78.
 - Entre ellos: AS Roma ganó 2 de 2.
-- Clima: 5 °C, viento 4 km/h, lluvia 88 %.
+- Clima: 4 °C, viento 4 km/h, lluvia 0 %.
 - Mercado: AS Roma pasó de 79.9 % a 77.5 % desde la apertura; total de 3.5 a 4.5.
 - Ángulos. A favor de AS Roma: Frosinone descansó más que AS Roma (0.6 pp).
 - Ángulos. A favor de Frosinone: el modelo eligió a AS Roma, perdió y hoy lo vuelve a elegir (1.4 pp); Frosinone llega con mejor racha que AS Roma: 1 derrota contra 3 derrotas (1.0 pp); Frosinone domina más que AS Roma en tiros o yardas (0.7 pp); AS Roma viene con mejor conversión que Frosinone (0.7 pp); Frosinone ha ganado más juegos cerrados que AS Roma (0.1 pp); Frosinone trae más victorias de las que dice su diferencial que AS Roma (0.0 pp).
