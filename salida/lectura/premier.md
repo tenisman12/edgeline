@@ -62,7 +62,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Manchester United: récord 4-5-9, racha W2, últimos 10: 3-6, 1 empate (anota 1.5, recibe 2.2). Osciladores: forma -0.25, ataque -0.06, defensa +0.69, diferencia últimos 5 +1.2, bajando, RSI10 32.
 - Brighton & Hove Albion: récord 10-4-4, racha D1, últimos 10: 5-2, 3 empates (anota 1.4, recibe 0.5). Osciladores: forma +0.00, ataque -0.32, defensa -0.47, diferencia últimos 5 +0.9, estable, RSI10 80.
 - Entre ellos: Brighton & Hove Albion ganó 6 de 10.
-- Clima: 4 °C, viento 16 km/h, lluvia 0 %.
+- Clima: 4 °C, viento 17 km/h, lluvia 0 %.
 - Mercado: Brighton & Hove Albion pasó de 75.3 % a 69.9 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Brighton & Hove Albion: Brighton & Hove Albion domina más que Manchester United en tiros o yardas (1.4 pp); a Brighton & Hove Albion le acaban de cortar una racha de victorias (0.8 pp); Brighton & Hove Albion ha ganado más juegos cerrados que Manchester United (0.3 pp).
 - Ángulos. A favor de Manchester United: Manchester United llega con mejor racha que Brighton & Hove Albion: 2 victorias contra sin racha (empató) (1.0 pp); Brighton & Hove Albion viene con mejor conversión que Manchester United (0.6 pp); Brighton & Hove Albion descansó más que Manchester United (0.6 pp); Manchester United trae más victorias de las que dice su diferencial que Brighton & Hove Albion (0.0 pp).
@@ -99,7 +99,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Hull City: récord 6-7-5, racha L1, últimos 10: 4-3, 3 empates (anota 1.4, recibe 1.4). Osciladores: forma +0.05, ataque +0.24, defensa +0.40, diferencia últimos 5 -0.6, estable, RSI10 50.
 - Sunderland: récord 4-5-9, racha L1, últimos 10: 3-4, 3 empates (anota 1.0, recibe 1.3). Osciladores: forma +0.03, ataque -0.05, defensa -0.19, diferencia últimos 5 +0.9, estable, RSI10 36.
-- Clima: 3 °C, viento 14 km/h, lluvia 0 %.
+- Clima: 4 °C, viento 17 km/h, lluvia 0 %.
 - Mercado: Sunderland pasó de 65.8 % a 67.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Hull City: Sunderland viene con mejor conversión que Hull City (0.1 pp).
 - Ángulos. A favor de Sunderland: Sunderland domina más que Hull City en tiros o yardas (2.6 pp); el modelo eligió a Hull City, perdió y hoy lo vuelve a elegir (1.4 pp); Hull City perdió su último partido por 3 o más (0.8 pp); Hull City descansó más que Sunderland (0.6 pp); Sunderland ha ganado más juegos cerrados que Hull City (0.2 pp); Sunderland trae más victorias de las que dice su diferencial que Hull City (0.0 pp).
@@ -137,7 +137,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Fulham: récord 2-7-9, racha L4, últimos 10: 0-5, 5 empates (anota 0.8, recibe 1.9). Osciladores: forma -0.23, ataque -0.20, defensa +0.81, diferencia últimos 5 -1.7, bajando, RSI10 0.
 - Nottingham Forest: récord 4-7-7, racha D1, últimos 10: 3-3, 4 empates (anota 1.3, recibe 1.5). Osciladores: forma +0.05, ataque -0.10, defensa +0.30, diferencia últimos 5 -0.4, estable, RSI10 40.
 - Entre ellos: Nottingham Forest ganó 1 de 8.
-- Clima: 4 °C, viento 12 km/h, lluvia 4 %.
+- Clima: 5 °C, viento 10 km/h, lluvia 4 %.
 - Mercado: Nottingham Forest pasó de 66.9 % a 70.2 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Fulham: Nottingham Forest viene con mejor conversión que Fulham (0.1 pp).
 - Ángulos. A favor de Nottingham Forest: Nottingham Forest domina más que Fulham en tiros o yardas (5.6 pp); Nottingham Forest llega con mejor racha que Fulham: sin racha (empató) contra 4 derrotas (2.0 pp); Fulham perdió su último juego y Nottingham Forest no (0.9 pp); Nottingham Forest ha ganado más juegos cerrados que Fulham (0.3 pp); Fulham perdió cerrado su último juego (0.1 pp); Nottingham Forest trae más victorias de las que dice su diferencial que Fulham (0.0 pp).
@@ -174,7 +174,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Coventry City: récord 5-1-12, racha L2, últimos 10: 3-6, 1 empate (anota 1.3, recibe 2.5). Osciladores: forma +0.10, ataque +0.73, defensa +0.33, diferencia últimos 5 -1.7, estable, RSI10 23.
 - Liverpool: récord 9-6-3, racha W1, últimos 10: 5-2, 3 empates (anota 1.8, recibe 1.1). Osciladores: forma +0.05, ataque +0.09, defensa -0.15, diferencia últimos 5 -0.3, estable, RSI10 73.
-- Clima: 5 °C, viento 13 km/h, lluvia 0 %.
+- Clima: 5 °C, viento 17 km/h, lluvia 0 %.
 - Mercado: Liverpool pasó de 87.7 % a 90.0 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Coventry City: Liverpool viene con mejor conversión que Coventry City (0.5 pp).
 - Ángulos. A favor de Liverpool: Liverpool domina más que Coventry City en tiros o yardas (5.6 pp); Liverpool ganó su último juego por mucho (2.1 pp); Liverpool llega con mejor racha que Coventry City: 1 victoria contra 2 derrotas (1.5 pp); Coventry City perdió su último juego y Liverpool no (0.9 pp); Liverpool viene de ganarle a un fuerte y hoy enfrenta a un débil (0.8 pp); Liverpool ha ganado más juegos cerrados que Coventry City (0.3 pp); Liverpool trae más victorias de las que dice su diferencial que Coventry City (0.0 pp).
@@ -212,7 +212,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Crystal Palace: récord 3-4-11, racha L1, últimos 10: 1-6, 3 empates (anota 1.4, recibe 2.2). Osciladores: forma -0.12, ataque +0.27, defensa +0.16, diferencia últimos 5 +1.1, estable, RSI10 10.
 - Brentford: récord 7-8-3, racha W1, últimos 10: 5-2, 3 empates (anota 1.8, recibe 0.9). Osciladores: forma +0.15, ataque +0.24, defensa -0.31, diferencia últimos 5 -0.4, subiendo, RSI10 74.
 - Entre ellos: Brentford ganó 2 de 10.
-- Clima: 1 °C, viento 20 km/h, lluvia 0 %.
+- Clima: 5 °C, viento 13 km/h, lluvia 0 %.
 - Mercado: Brentford pasó de 75.3 % a 77.8 % desde la apertura; total de 3.5 a 2.5.
 - Ángulos. A favor de Brentford: Brentford domina más que Crystal Palace en tiros o yardas (2.7 pp); Brentford llega con mejor racha que Crystal Palace: 1 victoria contra 1 derrota (1.0 pp); Crystal Palace perdió su último juego y Brentford no (0.9 pp); Crystal Palace viene con mejor conversión que Brentford (0.4 pp); Crystal Palace es el no favorito del derbi (0.3 pp); Brentford ha ganado más juegos cerrados que Crystal Palace (0.1 pp).
 - Ángulos. A favor de Crystal Palace: Crystal Palace trae más victorias de las que dice su diferencial que Brentford (0.0 pp).
@@ -250,7 +250,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ipswich Town: récord 3-4-11, racha L1, últimos 10: 0-7, 3 empates (anota 0.6, recibe 2.3). Osciladores: forma -0.12, ataque -0.50, defensa +0.04, diferencia últimos 5 -1.4, estable, RSI10 0.
 - Arsenal: récord 12-5-1, racha W1, últimos 10: 5-0, 5 empates (anota 1.8, recibe 1.1). Osciladores: forma -0.07, ataque +0.06, defensa +0.57, diferencia últimos 5 +0.2, estable, RSI10 100.
 - Entre ellos: Arsenal ganó 2 de 2.
-- Clima: 5 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 5 °C, viento 13 km/h, lluvia 0 %.
 - Mercado: Arsenal pasó de 91.0 % a 93.6 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Arsenal: Arsenal domina más que Ipswich Town en tiros o yardas (5.6 pp); Arsenal llega con mejor racha que Ipswich Town: 1 victoria contra 1 derrota (1.0 pp); Ipswich Town perdió su último juego y Arsenal no (0.9 pp); Ipswich Town perdió su último partido por 3 o más (0.8 pp); Ipswich Town trae sequía de anotación (0.7 pp); Arsenal ha ganado más juegos cerrados que Ipswich Town (0.4 pp); Arsenal trae más victorias de las que dice su diferencial que Ipswich Town (0.0 pp).
 - Ángulos. A favor de Ipswich Town: Arsenal viene con mejor conversión que Ipswich Town (0.7 pp).
@@ -273,14 +273,14 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 2.5**: 60.4 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -5.1 %. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
+- Pick 1, total: **Over 2.5**: 60.2 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -4.4 %. Conviene desde 1.67 (-149). Monto: 1,000 MXN solo a 1.67 (-149) o mejor.
 - Pick 2, moneyline: **AFC Bournemouth gana**: 43.6 % de probabilidad, momio 2.20 (+120) en DraftKings, EV -4.0 %. Conviene desde 2.30 (+130). Monto: 1,000 MXN solo a 2.30 (+130) o mejor.
-- **El mejor de los dos: Over 2.5.** Es más probable: 60.4 % contra 43.6 %; valor esperado -5.1 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.66.
+- **El mejor de los dos: Over 2.5.** Es más probable: 60.2 % contra 43.6 %; valor esperado -4.4 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.67.
 
 **Predicciones**
 - Marcador esperado: Aston Villa 1.4, AFC Bournemouth 1.7 (total 3.1)
 - Ganador: AFC Bournemouth, 43.6 % (línea de la casa sin comisión)
-- Total: Over 2.5, 60.4 % (línea de la casa sin comisión)
+- Total: Over 2.5, 60.2 % (línea de la casa sin comisión)
 - Hándicap: Aston Villa +0.5, 55.8 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: AFC Bournemouth 40.1 %, marcador 1.4 a 1.5 (visita, local). Es referencia, no otro pick.
 
@@ -296,7 +296,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 55.5 %; sus últimos 10 juegos promedian 3.1 en total.
-- En contra: al momio de hoy (1.57) el valor esperado es -5.1 %.
+- En contra: al momio de hoy (1.59) el valor esperado es -4.4 %.
 
 **Por qué AFC Bournemouth gana**
 - A favor: últimos 10: 5 ganados contra 4 del rival; la suma de ángulos va a favor (+1.9 pp).

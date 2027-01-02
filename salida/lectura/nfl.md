@@ -67,7 +67,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Jacksonville Jaguars: récord 11-4, racha W3, últimos 10: 7-3 (anota 28.3, recibe 18.7). Osciladores: forma -0.07, ataque -0.00, defensa +0.02, diferencia últimos 5 -8.2, estable, RSI10 82.
 - Entre ellos: Jacksonville Jaguars ganó 0 de 2.
 - Bajas. Washington Commanders: Stefon Diggs (Questionable), Treylon Burks (Out), Quan Martin (Out), Percy Butler (Out), Lucas Patrick (Questionable). Jacksonville Jaguars: Travis Hunter (Questionable), Zach Durfee (Injured Reserve), Wyatt Milum (Out), Jessie Bates III (Questionable), Ventrell Miller (Questionable).
-- Clima: 16 °C, viento 8 km/h, lluvia 0 %.
+- Clima: 16 °C, viento 7 km/h, lluvia 0 %.
 - Mercado: Jacksonville Jaguars pasó de 63.1 % a 73.0 % desde la apertura; total de 48.5 a 43.5; 93 % de los boletos al ganador van con Jacksonville Jaguars; 62 % de los boletos del total van al Over.
 - Ángulos. A favor de Jacksonville Jaguars: Jacksonville Jaguars llega con mejor racha que Washington Commanders: 3 victorias contra 1 victoria (2.0 pp); Jacksonville Jaguars domina más que Washington Commanders en tiros o yardas (0.6 pp); Washington Commanders viene con mejor conversión que Jacksonville Jaguars (0.4 pp); segundo juego seguido de visita de Washington Commanders (0.1 pp); Washington Commanders trae más victorias de las que dice su diferencial que Jacksonville Jaguars (0.0 pp); Jacksonville Jaguars ha ganado más juegos cerrados que Washington Commanders (0.0 pp).
 - Ángulos. A favor de Washington Commanders: Washington Commanders ha rendido más de lo que esperaba el modelo que Jacksonville Jaguars en sus últimos 10 (2.4 pp).
@@ -91,14 +91,14 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 43.5**: 50.8 % de probabilidad, momio 1.82 (-122) en DraftKings, EV -7.6 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
-- Pick 2, moneyline: **Kansas City Chiefs gana**: 76.6 % de probabilidad, momio 1.25 (-392) en DraftKings, EV -3.9 %. Conviene desde 1.31 (-323). Monto: 1,000 MXN solo a 1.31 (-323) o mejor.
-- **El mejor de los dos: Over 43.5.** Aunque es menos probable: 50.8 % contra 76.6 %; el otro paga muy poco (1.25); valor esperado -7.6 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.97.
+- Pick 2, moneyline: **Kansas City Chiefs gana**: 75.8 % de probabilidad, momio 1.27 (-375) en DraftKings, EV -3.9 %. Conviene desde 1.32 (-312). Monto: 1,000 MXN solo a 1.32 (-312) o mejor.
+- **El mejor de los dos: Over 43.5.** Aunque es menos probable: 50.8 % contra 75.8 %; el otro paga muy poco (1.27); valor esperado -7.6 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.97.
 
 **Predicciones**
 - Marcador esperado: Kansas City Chiefs 24.0, Los Angeles Chargers 17.0 (total 41.1)
-- Ganador: Kansas City Chiefs, 76.6 % (línea de la casa sin comisión)
+- Ganador: Kansas City Chiefs, 75.8 % (línea de la casa sin comisión)
 - Total: Over 43.5, 50.8 % (línea de la casa sin comisión más los ángulos medidos)
-- Hándicap: Kansas City Chiefs -7, 51.1 % (línea de la casa sin comisión)
+- Hándicap: Kansas City Chiefs -7, 50.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Kansas City Chiefs 74.5 %, marcador 24.3 a 16.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -106,9 +106,9 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Kansas City Chiefs: récord 10-5, racha W1, últimos 10: 5-5 (anota 21.8, recibe 16.5). Osciladores: forma -0.03, ataque -0.02, defensa -0.08, diferencia últimos 5 -3.7, estable, RSI10 71.
 - Los Angeles Chargers: récord 3-12, racha W1, últimos 10: 3-7 (anota 19.0, recibe 26.1). Osciladores: forma -0.11, ataque -0.01, defensa +0.23, diferencia últimos 5 +1.8, estable, RSI10 22.
 - Entre ellos: Los Angeles Chargers ganó 5 de 19.
-- Bajas. Kansas City Chiefs: Harrison Butker (Out), Xavier Worthy (Out), Bryson Eason (Out), Omarr Norman-Lott (Injured Reserve), Jadon Canady (Out). Los Angeles Chargers: Isaiah World (Out), Daiyan Henley (Out), Tre' Harris (Questionable), Alec Ingold (Injured Reserve), Brenen Thompson (Injured Reserve).
-- Clima: 11 °C, viento 9 km/h, lluvia 0 %.
-- Mercado: Los Angeles Chargers pasó de 53.2 % a 23.4 % desde la apertura; total de 45.5 a 43.5; 98 % de los boletos al ganador van con Kansas City Chiefs; 60 % de los boletos del total van al Over.
+- Bajas. Kansas City Chiefs: Omarr Norman-Lott (Injured Reserve), Bryson Eason (Out), Harrison Butker (Out), Xavier Worthy (Out), Jadon Canady (Out). Los Angeles Chargers: Isaiah World (Out), Daiyan Henley (Out), Tre' Harris (Questionable), Alec Ingold (Injured Reserve), Brenen Thompson (Injured Reserve).
+- Clima: 10 °C, viento 13 km/h, lluvia 0 %.
+- Mercado: Los Angeles Chargers pasó de 53.2 % a 24.1 % desde la apertura; total de 45.5 a 43.5; 98 % de los boletos al ganador van con Kansas City Chiefs; 60 % de los boletos del total van al Over.
 - Ángulos. A favor de Kansas City Chiefs: Kansas City Chiefs domina más que Los Angeles Chargers en tiros o yardas (4.0 pp); Los Angeles Chargers es local en partido divisional (1.3 pp); Kansas City Chiefs ha rendido más de lo que esperaba el modelo que Los Angeles Chargers en sus últimos 10 (0.6 pp); Los Angeles Chargers perdió el último cruce contra Kansas City Chiefs (0.5 pp); Kansas City Chiefs ha ganado más juegos cerrados que Los Angeles Chargers (0.0 pp).
 - Ángulos. A favor de Los Angeles Chargers: Kansas City Chiefs viene con mejor conversión que Los Angeles Chargers (0.7 pp); Los Angeles Chargers es el no favorito en partido divisional (0.5 pp); Kansas City Chiefs viene de ganarle a un fuerte y hoy enfrenta a un débil (0.3 pp); Kansas City Chiefs trae más victorias de las que dice su diferencial que Los Angeles Chargers (0.1 pp).
 - Ángulos. Del total, ya sumados a su probabilidad: juego de noche; juntos dan -1.8 puntos al Over.
@@ -119,7 +119,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: nuestro modelo por su cuenta le da 39.1 %; sus últimos 10 juegos promedian 41.7 en total; los ángulos medidos le dan -1.8 puntos; la línea del total pasó de 45.5 a 43.5; los ángulos del total suman -0.36; al momio de hoy (1.82) el valor esperado es -7.6 %; es casi un volado: 50.8 %.
 
 **Por qué Kansas City Chiefs gana**
-- A favor: nuestro modelo por su cuenta le da 74.5 %; últimos 10: 5 ganados contra 3 del rival; la suma de ángulos va a favor (+4.9 pp); la línea se movió 29.9 puntos hacia este lado.
-- En contra: al momio de hoy (1.25) el valor esperado es -3.9 %.
+- A favor: nuestro modelo por su cuenta le da 74.5 %; últimos 10: 5 ganados contra 3 del rival; la suma de ángulos va a favor (+4.9 pp); la línea se movió 29.1 puntos hacia este lado.
+- En contra: al momio de hoy (1.27) el valor esperado es -3.9 %.
 
 _Lectura preliminar: se fija el día del partido._

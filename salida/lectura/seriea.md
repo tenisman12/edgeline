@@ -98,7 +98,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Venezia: récord 3-2-11, racha L1, últimos 10: 3-5, 2 empates (anota 0.6, recibe 1.2). Osciladores: forma +0.12, ataque -0.20, defensa -0.27, diferencia últimos 5 +0.1, estable, RSI10 25.
 - Torino: récord 5-4-7, racha W1, últimos 10: 3-4, 3 empates (anota 1.5, recibe 1.6). Osciladores: forma +0.00, ataque +0.11, defensa +0.07, diferencia últimos 5 -0.1, estable, RSI10 46.
 - Entre ellos: Torino ganó 1 de 4.
-- Clima: 7 °C, viento 2 km/h, lluvia 0 %.
+- Clima: 6 °C, viento 4 km/h, lluvia 0 %.
 - Mercado: Torino pasó de 56.3 % a 59.3 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Torino: Torino llega con mejor racha que Venezia: 1 victoria contra 1 derrota (1.0 pp); Venezia perdió su último juego y Torino no (0.9 pp); Torino domina más que Venezia en tiros o yardas (0.6 pp); Torino ha ganado más juegos cerrados que Venezia (0.1 pp); Venezia perdió cerrado su último juego (0.1 pp).
 - Ángulos. A favor de Venezia: Torino viene con mejor conversión que Venezia (0.4 pp); Venezia trae más victorias de las que dice su diferencial que Torino (0.0 pp).
@@ -136,7 +136,6 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Frosinone: récord 8-3-5, racha L1, últimos 10: 5-3, 2 empates (anota 2.8, recibe 2.5). Osciladores: forma +0.17, ataque +1.67, defensa +0.85, diferencia últimos 5 -1.1, subiendo, RSI10 57.
 - AS Roma: récord 10-3-3, racha L3, últimos 10: 6-3, 1 empate (anota 2.7, recibe 1.4). Osciladores: forma -0.07, ataque +0.23, defensa +0.40, diferencia últimos 5 -1.1, estable, RSI10 78.
 - Entre ellos: AS Roma ganó 2 de 2.
-- Clima: 3 °C, viento 3 km/h, lluvia 0 %.
 - Mercado: AS Roma pasó de 79.9 % a 78.5 % desde la apertura; total de 3.5 a 4.5.
 - Ángulos. A favor de AS Roma: Frosinone descansó más que AS Roma (0.6 pp).
 - Ángulos. A favor de Frosinone: el modelo eligió a AS Roma, perdió y hoy lo vuelve a elegir (1.4 pp); Frosinone llega con mejor racha que AS Roma: 1 derrota contra 3 derrotas (1.0 pp); Frosinone domina más que AS Roma en tiros o yardas (0.7 pp); AS Roma viene con mejor conversión que Frosinone (0.7 pp); Frosinone ha ganado más juegos cerrados que AS Roma (0.1 pp); Frosinone trae más victorias de las que dice su diferencial que AS Roma (0.0 pp).

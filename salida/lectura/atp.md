@@ -330,6 +330,24 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
+### Jaime Faria @ Diego Dedura
+2027-01-02, 22:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Jaime Faria: récord sin dato, racha L3. Osciladores: forma -0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Diego Dedura: sin dato de forma.
+- Clima: 27 °C, viento 10 km/h, lluvia 59 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
 ### TBD @ TBD
 2027-01-02, 23:00 h CDMX
 

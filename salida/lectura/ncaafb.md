@@ -238,7 +238,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Oklahoma Sooners: récord 8-4, racha W4, últimos 10: 7-3 (anota 22.4, recibe 21.1). Osciladores: forma +0.05, ataque -0.13, defensa +0.30, diferencia últimos 5 +1.0, estable, RSI10 56.
 - Wisconsin Badgers: récord 8-4, racha W2, últimos 10: 7-3 (anota 26.2, recibe 13.6). Osciladores: forma +0.41, ataque +0.80, defensa -0.41, diferencia últimos 5 +12.8, subiendo, RSI10 80.
-- Clima: 19 °C, viento 8 km/h, lluvia 0 %.
+- Clima: 18 °C, viento 8 km/h, lluvia 0 %.
 - Mercado: Wisconsin Badgers pasó de 33.6 % a 46.8 % desde la apertura; total de 37.5 a 38.5; 88 % de los boletos al ganador van con Oklahoma Sooners; 85 % de los boletos del total van al Over.
 - Ángulos. A favor de Oklahoma Sooners: Oklahoma Sooners llega con mejor racha que Wisconsin Badgers: 4 victorias contra 2 victorias (1.4 pp); Oklahoma Sooners ha rendido más de lo que esperaba el modelo que Wisconsin Badgers en sus últimos 10 (0.7 pp).
 
@@ -264,10 +264,10 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - **El mejor de los dos: Texas Longhorns gana.** Es más probable: 62.8 % contra 50.4 %; valor esperado -3.3 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.60.
 
 **Predicciones**
-- Marcador esperado: Texas Longhorns 26.2, Wake Forest Demon Deacons 23.2 (total 49.5)
+- Marcador esperado: Texas Longhorns 26.5, Wake Forest Demon Deacons 23.0 (total 49.5)
 - Ganador: Texas Longhorns, 62.8 % (línea de la casa sin comisión)
 - Total: Over 49.5, 50.4 % (línea de la casa sin comisión)
-- Hándicap: Texas Longhorns -3, 51.7 % (línea de la casa sin comisión)
+- Hándicap: Wake Forest Demon Deacons +3.5, 51.7 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Texas Longhorns 59.4 %, marcador 23.7 a 27.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -302,13 +302,13 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Marcador esperado: Memphis Tigers 33.5, Louisiana Tech Bulldogs 21.0 (total 54.5)
 - Ganador: Memphis Tigers, 80.4 % (línea de la casa sin comisión)
 - Total: Over 54.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: Louisiana Tech Bulldogs +12.5, 50.4 % (línea de la casa sin comisión)
+- Hándicap: Memphis Tigers -12.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Memphis Tigers 54.7 %, marcador 29.9 a 32.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Memphis Tigers: récord 8-4, racha L2, últimos 10: 6-4 (anota 38.6, recibe 28.1). Osciladores: forma -0.11, ataque +0.16, defensa +0.17, diferencia últimos 5 -0.5, estable, RSI10 78.
 - Louisiana Tech Bulldogs: récord 9-4, racha L2, últimos 10: 8-2 (anota 32.0, recibe 21.3). Osciladores: forma +0.27, ataque +0.15, defensa -0.06, diferencia últimos 5 +0.4, subiendo, RSI10 73.
-- Clima: 22 °C, viento 19 km/h, lluvia 0 %.
+- Clima: 22 °C, viento 24 km/h, lluvia 0 %.
 - Mercado: Louisiana Tech Bulldogs pasó de 55.1 % a 20.9 % desde la apertura; total de 59.5 a 54.5; 96 % de los boletos al ganador van con Memphis Tigers; 51 % de los boletos del total van al Over.
 - Ángulos. A favor de Louisiana Tech Bulldogs: el modelo eligió a Memphis Tigers, perdió y hoy lo vuelve a elegir (3.0 pp); Louisiana Tech Bulldogs ha rendido más de lo que esperaba el modelo que Memphis Tigers en sus últimos 10 (1.0 pp).
 - Ángulos. A favor de Memphis Tigers: Louisiana Tech Bulldogs perdió su último juego por 20 o más (4.9 pp).
@@ -338,13 +338,13 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Marcador esperado: Ohio Bobcats 16.8, North Dakota State Bison 26.8 (total 43.5)
 - Ganador: North Dakota State Bison, 77.7 % (línea de la casa sin comisión)
 - Total: Over 43.5, 50.4 % (línea de la casa sin comisión)
-- Hándicap: Ohio Bobcats +10, 50.4 % (línea de la casa sin comisión)
+- Hándicap: North Dakota State Bison -10, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: North Dakota State Bison 75.1 %, marcador 19.6 a 29.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Ohio Bobcats: récord 8-4, racha L1, últimos 10: 7-3 (anota 29.8, recibe 21.5). Osciladores: forma -0.01, ataque +0.06, defensa -0.07, diferencia últimos 5 -9.5, estable, RSI10 81.
 - North Dakota State Bison: récord 10-3, racha L1, últimos 10: 7-3 (anota 26.1, recibe 16.7). Osciladores: forma -0.24, ataque -0.35, defensa +0.18, diferencia últimos 5 -10.9, bajando, RSI10 88.
-- Clima: 11 °C, viento 21 km/h, lluvia 30 %.
+- Clima: 12 °C, viento 19 km/h, lluvia 30 %.
 - Mercado: North Dakota State Bison pasó de 77.1 % a 76.6 % desde la apertura; total de 44.5 a 43.5; 97 % de los boletos al ganador van con North Dakota State Bison; 75 % de los boletos del total van al Over.
 - Ángulos. A favor de Ohio Bobcats: Ohio Bobcats ha rendido más de lo que esperaba el modelo que North Dakota State Bison en sus últimos 10 (0.2 pp).
 
@@ -366,21 +366,21 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 52.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
-- Pick 2, moneyline: **LSU Tigers gana**: 71.4 % de probabilidad, momio 1.36 (-278) en DraftKings, EV -2.9 %. Conviene desde 1.41 (-244). Monto: 1,000 MXN solo a 1.41 (-244) o mejor.
-- **El mejor de los dos: Over 52.5.** Aunque es menos probable: 51.1 % contra 71.4 %; el otro paga muy poco (1.36); valor esperado -4.5 % contra -2.9 %. A su momio de hoy no conviene: solo desde 1.96.
+- Pick 2, moneyline: **LSU Tigers gana**: 69.9 % de probabilidad, momio 1.39 (-258) en DraftKings, EV -3.0 %. Conviene desde 1.44 (-227). Monto: 1,000 MXN solo a 1.44 (-227) o mejor.
+- **El mejor de los dos: Over 52.5.** Aunque es menos probable: 51.1 % contra 69.9 %; el otro paga muy poco (1.39); valor esperado -4.5 % contra -3.0 %. A su momio de hoy no conviene: solo desde 1.96.
 
 **Predicciones**
-- Marcador esperado: Iowa State Cyclones 22.8, LSU Tigers 29.8 (total 52.5)
-- Ganador: LSU Tigers, 71.4 % (línea de la casa sin comisión)
+- Marcador esperado: Iowa State Cyclones 23.0, LSU Tigers 29.5 (total 52.5)
+- Ganador: LSU Tigers, 69.9 % (línea de la casa sin comisión)
 - Total: Over 52.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: Iowa State Cyclones +7, 51.7 % (línea de la casa sin comisión)
+- Hándicap: LSU Tigers -6.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: LSU Tigers 82.8 %, marcador 22.9 a 32.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Iowa State Cyclones: récord 6-6, racha W1, últimos 10: 5-5 (anota 30.8, recibe 31.5). Osciladores: forma -0.15, ataque +0.11, defensa +0.43, diferencia últimos 5 -1.6, estable, RSI10 48.
 - LSU Tigers: récord 7-5, racha W1, últimos 10: 5-5 (anota 29.7, recibe 19.4). Osciladores: forma -0.15, ataque +0.07, defensa -0.00, diferencia últimos 5 -9.9, estable, RSI10 78.
-- Clima: 12 °C, viento 10 km/h, lluvia 1 %.
-- Mercado: LSU Tigers pasó de 68.1 % a 70.5 % desde la apertura; total quieto en 52.5; 98 % de los boletos al ganador van con LSU Tigers; 52 % de los boletos del total van al Over.
+- Clima: 14 °C, viento 13 km/h, lluvia 1 %.
+- Mercado: LSU Tigers pasó de 68.1 % a 69.1 % desde la apertura; total quieto en 52.5; 98 % de los boletos al ganador van con LSU Tigers; 52 % de los boletos del total van al Over.
 - Ángulos. A favor de Iowa State Cyclones: Iowa State Cyclones ha rendido más de lo que esperaba el modelo que LSU Tigers en sus últimos 10 (0.9 pp).
 
 **Por qué Over 52.5**
@@ -388,7 +388,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 **Por qué LSU Tigers gana**
-- A favor: nuestro modelo por su cuenta le da 82.8 %; la línea se movió 2.5 puntos hacia este lado.
-- En contra: al momio de hoy (1.36) el valor esperado es -2.9 %.
+- A favor: nuestro modelo por su cuenta le da 82.8 %; la línea se movió 1.0 puntos hacia este lado.
+- En contra: al momio de hoy (1.39) el valor esperado es -3.0 %.
 
 _Lectura preliminar: se fija el día del partido._

@@ -730,26 +730,8 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### Daria Snigur @ TBD
-2027-01-02, 23:00 h CDMX
-
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
-
-- Pick: pendiente, todavía no hay modelo ni momio.
-
-**Predicciones**
-
-**Análisis**
-- Daria Snigur: récord sin dato, racha L3. Osciladores: forma -0.18, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- TBD: sin dato de forma.
-- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
-
-_Lectura preliminar: se fija el día del partido._
-
----
-
 ### Kimberly Birrell @ Ashlyn Krueger
-2027-01-02, 23:00 h CDMX
+2027-01-02, 20:00 h CDMX
 
 **EN REVISIÓN: no jugar todavía Ashlyn Krueger gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
@@ -766,7 +748,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Kimberly Birrell: récord sin dato, racha L3. Osciladores: forma +0.21, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Ashlyn Krueger: récord sin dato, racha W1. Osciladores: forma +0.16, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
-- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
+- Clima: 27 °C, viento 10 km/h, lluvia 60 %.
 
 **Por qué Ashlyn Krueger gana**
 - A favor: nuestro modelo por su cuenta le da 64.8 %.
@@ -775,6 +757,24 @@ _Lectura preliminar: se fija el día del partido._
 **Por qué Under 22.5**
 - A favor: nuestro modelo por su cuenta le da 56.8 %.
 - En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Daria Snigur @ TBD
+2027-01-02, 23:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Daria Snigur: récord sin dato, racha L3. Osciladores: forma -0.18, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
+- TBD: sin dato de forma.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -947,7 +947,7 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ Yeonwoo Ku
+### Elizabeth Mandlik @ Yeonwoo Ku
 2027-01-02, 23:00 h CDMX
 
 Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
@@ -957,7 +957,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Predicciones**
 
 **Análisis**
-- TBD: sin dato de forma.
+- Elizabeth Mandlik: récord sin dato, racha L1. Osciladores: forma +0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Yeonwoo Ku: récord sin dato, racha L1. Osciladores: sin señal.
 
 _Lectura preliminar: se fija el día del partido._
