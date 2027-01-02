@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en LIIGA: 7 de 14 (50 %).
+Acierto de estas lecturas en LIIGA: 8 de 16 (50 %).
 
 ### Tappara @ HIFK
 2027-01-02, 08:00 h CDMX · Helsingin jäähalli I

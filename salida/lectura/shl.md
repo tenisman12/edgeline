@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en SHL: 6 de 12 (50 %).
+Acierto de estas lecturas en SHL: 10 de 18 (56 %).
 
 ### IF Malmö Redhawks @ Djurgårdens IF
 2027-01-02, 08:15 h CDMX · Hovet, Johanneshov
@@ -151,7 +151,7 @@ _Lectura fija desde 2027-01-02 07:19: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 71.8 %; sus últimos 10 juegos promedian 4.4 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 09:50: ya no cambia._
 
 ---
 
@@ -189,7 +189,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 69.3 %; sus últimos 10 juegos promedian 4.9 en total; los ángulos del total suman -0.11.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 09:50: ya no cambia._
 
 ---
 
@@ -227,7 +227,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 66.0 %; sus últimos 10 juegos promedian 5.3 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 09:50: ya no cambia._
 
 ---
 
@@ -265,4 +265,4 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 69.8 %; sus últimos 10 juegos promedian 4.9 en total; los ángulos del total suman -0.63.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 09:50: ya no cambia._

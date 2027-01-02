@@ -1,5 +1,5 @@
 {
- "generado_cdmx": "2027-01-02T09:50",
+ "generado_cdmx": "2027-01-02T11:24",
  "nota": "Consideracion aparte: no es pick ni cambia p, EV ni la lectura.",
  "cortes": {
   "cuota": 2.1,
@@ -138,6 +138,75 @@
  },
  "equipos": [
   {
+   "id": "401893062",
+   "liga": "nhl",
+   "fecha": "2027-01-03",
+   "hora": "17:00",
+   "local": "NYR",
+   "visita": "CBJ",
+   "partido": "Columbus Blue Jackets @ New York Rangers",
+   "equipo": "Columbus Blue Jackets",
+   "lado": "away",
+   "cuota": 2.3,
+   "casa": "Draft Kings",
+   "p_casa": 0.417,
+   "p_modelo": 0.3636,
+   "p_detector": 0.4743,
+   "ev": 0.0908,
+   "p_ev_pos": 0.71,
+   "cuota_min": 2.21,
+   "angulos_pp": 1.9,
+   "a_favor": [
+    {
+     "codigo": "H23",
+     "nombre": "cuarto juego de Columbus Blue Jackets en 6 noches",
+     "pp": 2.2
+    },
+    {
+     "codigo": "L4",
+     "nombre": "New York Rangers viene con mejor conversión que Columbus Blue Jackets",
+     "pp": 0.9
+    },
+    {
+     "codigo": "H6",
+     "nombre": "tercer juego de Columbus Blue Jackets en 4 noches",
+     "pp": 0.6
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Columbus Blue Jackets ha ganado más juegos cerrados que New York Rangers",
+     "pp": 0.4
+    },
+    {
+     "codigo": "Q1",
+     "nombre": "Columbus Blue Jackets perdió el último cruce contra New York Rangers",
+     "pp": 0.3
+    },
+    {
+     "codigo": "L1",
+     "nombre": "New York Rangers trae más victorias de las que dice su diferencial que Columbus Blue Jackets",
+     "pp": 0.2
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "H1",
+     "nombre": "Columbus Blue Jackets juega en noches seguidas y New York Rangers descansó",
+     "pp": -2.6
+    },
+    {
+     "codigo": "L3",
+     "nombre": "New York Rangers domina más que Columbus Blue Jackets en tiros o yardas",
+     "pp": -0.1
+    }
+   ],
+   "ok_prob": true,
+   "ok_edge": false,
+   "ok_angulos": true,
+   "piezas": 2,
+   "junta": false
+  },
+  {
    "id": "401873166",
    "liga": "nfl",
    "fecha": "2027-01-03",
@@ -148,7 +217,7 @@
    "equipo": "Tennessee Titans",
    "lado": "home",
    "cuota": 2.25,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.4275,
    "p_modelo": 0.458,
    "p_detector": 0.4599,
@@ -187,75 +256,6 @@
    "junta": false
   },
   {
-   "id": "401876367",
-   "liga": "ligue1",
-   "fecha": "2027-01-02",
-   "hora": "10:00",
-   "local": "Brest",
-   "visita": "Marseille",
-   "partido": "Marseille @ Brest",
-   "equipo": "Marseille",
-   "lado": "away",
-   "cuota": 2.35,
-   "casa": "DraftKings",
-   "p_casa": 0.4099,
-   "p_modelo": 0.437,
-   "p_detector": 0.4284,
-   "ev": 0.0067,
-   "p_ev_pos": 0.542,
-   "cuota_min": 2.45,
-   "angulos_pp": 1.3,
-   "a_favor": [
-    {
-     "codigo": "S4",
-     "nombre": "Brest viene frío y Marseille caliente",
-     "pp": 3.5
-    },
-    {
-     "codigo": "S11",
-     "nombre": "Brest perdió su último juego y Marseille no",
-     "pp": 1.5
-    },
-    {
-     "codigo": "F1",
-     "nombre": "Brest descansó más que Marseille",
-     "pp": 0.8
-    },
-    {
-     "codigo": "L1",
-     "nombre": "Marseille trae más victorias de las que dice su diferencial que Brest",
-     "pp": 0.3
-    },
-    {
-     "codigo": "L3",
-     "nombre": "Brest domina más que Marseille en tiros o yardas",
-     "pp": 0.1
-    }
-   ],
-   "en_contra": [
-    {
-     "codigo": "S12",
-     "nombre": "Marseille llega con mejor racha que Brest: 3 victorias contra 2 derrotas",
-     "pp": -4.6
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Marseille ha ganado más juegos cerrados que Brest",
-     "pp": -0.2
-    },
-    {
-     "codigo": "S13",
-     "nombre": "Brest perdió cerrado su último juego",
-     "pp": -0.1
-    }
-   ],
-   "ok_prob": true,
-   "ok_edge": false,
-   "ok_angulos": true,
-   "piezas": 2,
-   "junta": false
-  },
-  {
    "id": "401873165",
    "liga": "nfl",
    "fecha": "2027-01-03",
@@ -266,7 +266,7 @@
    "equipo": "New York Giants",
    "lado": "away",
    "cuota": 2.33,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.412,
    "p_modelo": 0.339,
    "p_detector": 0.4298,
@@ -345,7 +345,7 @@
    "equipo": "Indianapolis Colts",
    "lado": "away",
    "cuota": 3.38,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.2845,
    "p_modelo": 0.3382,
    "p_detector": 0.3156,
@@ -394,7 +394,7 @@
    "equipo": "Chicago Bulls",
    "lado": "home",
    "cuota": 3.31,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.2902,
    "p_modelo": 0.3336,
    "p_detector": 0.3211,
@@ -442,70 +442,6 @@
    "junta": false
   },
   {
-   "id": "401878729",
-   "liga": "premier",
-   "fecha": "2027-01-02",
-   "hora": "11:30",
-   "local": "Bournemouth",
-   "visita": "Aston Villa",
-   "partido": "Aston Villa @ AFC Bournemouth",
-   "equipo": "AFC Bournemouth",
-   "lado": "home",
-   "cuota": 2.2,
-   "casa": "DraftKings",
-   "p_casa": 0.4398,
-   "p_modelo": 0.4012,
-   "p_detector": 0.4693,
-   "ev": 0.0324,
-   "p_ev_pos": 0.714,
-   "cuota_min": 2.24,
-   "angulos_pp": 3.5,
-   "a_favor": [
-    {
-     "codigo": "S2",
-     "nombre": "a Aston Villa le acaban de cortar una racha de victorias",
-     "pp": 4.2
-    },
-    {
-     "codigo": "S11",
-     "nombre": "Aston Villa perdió su último juego y AFC Bournemouth no",
-     "pp": 1.5
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Aston Villa ha ganado más juegos cerrados que AFC Bournemouth",
-     "pp": 0.2
-    },
-    {
-     "codigo": "L4",
-     "nombre": "Aston Villa viene con mejor conversión que AFC Bournemouth",
-     "pp": 0.1
-    }
-   ],
-   "en_contra": [
-    {
-     "codigo": "S12",
-     "nombre": "AFC Bournemouth llega con mejor racha que Aston Villa: 1 victoria contra 1 derrota",
-     "pp": -1.9
-    },
-    {
-     "codigo": "F13",
-     "nombre": "Aston Villa perdió su último partido por 3 o más",
-     "pp": -0.7
-    },
-    {
-     "codigo": "L1",
-     "nombre": "Aston Villa trae más victorias de las que dice su diferencial que AFC Bournemouth",
-     "pp": -0.1
-    }
-   ],
-   "ok_prob": true,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 1,
-   "junta": false
-  },
-  {
    "id": "401910249",
    "liga": "nba",
    "fecha": "2027-01-02",
@@ -516,7 +452,7 @@
    "equipo": "Sacramento Kings",
    "lado": "away",
    "cuota": 5.85,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.1642,
    "p_modelo": 0.1497,
    "p_detector": 0.1753,
@@ -585,32 +521,63 @@
    "junta": false
   },
   {
-   "id": "401874432",
-   "liga": "ncaafb",
+   "id": "401878729",
+   "liga": "premier",
    "fecha": "2027-01-02",
-   "hora": "11:00",
-   "local": "Wisconsin Badgers",
-   "visita": "Oklahoma Sooners",
-   "partido": "Oklahoma Sooners @ Wisconsin Badgers",
-   "equipo": "Oklahoma Sooners",
-   "lado": "away",
-   "cuota": 2.14,
+   "hora": "11:30",
+   "local": "Bournemouth",
+   "visita": "Aston Villa",
+   "partido": "Aston Villa @ AFC Bournemouth",
+   "equipo": "AFC Bournemouth",
+   "lado": "home",
+   "cuota": 2.25,
    "casa": "DraftKings",
-   "p_casa": 0.4464,
-   "p_modelo": 0.5869,
-   "p_detector": 0.4743,
-   "ev": 0.015,
-   "p_ev_pos": 0.565,
-   "cuota_min": 2.21,
-   "angulos_pp": 0.5,
+   "p_casa": 0.4286,
+   "p_modelo": 0.4012,
+   "p_detector": 0.4556,
+   "ev": 0.0251,
+   "p_ev_pos": 0.666,
+   "cuota_min": 2.3,
+   "angulos_pp": 3.4,
    "a_favor": [
     {
-     "codigo": "S12",
-     "nombre": "Oklahoma Sooners llega con mejor racha que Wisconsin Badgers: 4 victorias contra 2 victorias",
-     "pp": 0.5
+     "codigo": "S2",
+     "nombre": "a Aston Villa le acaban de cortar una racha de victorias",
+     "pp": 4.2
+    },
+    {
+     "codigo": "S11",
+     "nombre": "Aston Villa perdió su último juego y AFC Bournemouth no",
+     "pp": 1.5
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Aston Villa ha ganado más juegos cerrados que AFC Bournemouth",
+     "pp": 0.2
+    },
+    {
+     "codigo": "L4",
+     "nombre": "Aston Villa viene con mejor conversión que AFC Bournemouth",
+     "pp": 0.1
     }
    ],
-   "en_contra": [],
+   "en_contra": [
+    {
+     "codigo": "S12",
+     "nombre": "AFC Bournemouth llega con mejor racha que Aston Villa: 1 victoria contra 1 derrota",
+     "pp": -1.9
+    },
+    {
+     "codigo": "F13",
+     "nombre": "Aston Villa perdió su último partido por 3 o más",
+     "pp": -0.7
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Aston Villa trae más victorias de las que dice su diferencial que AFC Bournemouth",
+     "pp": -0.1
+    }
+   ],
    "ok_prob": true,
    "ok_edge": false,
    "ok_angulos": false,
@@ -628,7 +595,7 @@
    "equipo": "Tampa Bay Buccaneers",
    "lado": "home",
    "cuota": 2.59,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.3708,
    "p_modelo": 0.4073,
    "p_detector": 0.3919,
@@ -668,70 +635,6 @@
      "codigo": "L1",
      "nombre": "Los Angeles Rams trae más victorias de las que dice su diferencial que Tampa Bay Buccaneers",
      "pp": -0.3
-    }
-   ],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": true,
-   "piezas": 1,
-   "junta": false
-  },
-  {
-   "id": "401873163",
-   "liga": "nfl",
-   "fecha": "2027-01-03",
-   "hora": "12:00",
-   "local": "NYJ",
-   "visita": "MIN",
-   "partido": "Minnesota Vikings @ New York Jets",
-   "equipo": "New York Jets",
-   "lado": "home",
-   "cuota": 2.54,
-   "casa": "DraftKings",
-   "p_casa": 0.378,
-   "p_modelo": 0.3664,
-   "p_detector": 0.3977,
-   "ev": 0.0101,
-   "p_ev_pos": 0.533,
-   "cuota_min": 2.64,
-   "angulos_pp": 1.8,
-   "a_favor": [
-    {
-     "codigo": "S11",
-     "nombre": "Minnesota Vikings perdió su último juego y New York Jets no",
-     "pp": 1.4
-    },
-    {
-     "codigo": "S1",
-     "nombre": "New York Jets ganó su último juego por mucho",
-     "pp": 0.8
-    },
-    {
-     "codigo": "S4",
-     "nombre": "Minnesota Vikings viene frío y New York Jets caliente",
-     "pp": 0.6
-    },
-    {
-     "codigo": "S12",
-     "nombre": "New York Jets llega con mejor racha que Minnesota Vikings: 2 victorias contra 2 derrotas",
-     "pp": 0.4
-    }
-   ],
-   "en_contra": [
-    {
-     "codigo": "L1",
-     "nombre": "Minnesota Vikings trae más victorias de las que dice su diferencial que New York Jets",
-     "pp": -0.9
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Minnesota Vikings ha ganado más juegos cerrados que New York Jets",
-     "pp": -0.6
-    },
-    {
-     "codigo": "L4",
-     "nombre": "New York Jets viene con mejor conversión que Minnesota Vikings",
-     "pp": -0.1
     }
    ],
    "ok_prob": false,
@@ -789,71 +692,66 @@
    "junta": false
   },
   {
-   "id": "401910241",
-   "liga": "nba",
-   "fecha": "2027-01-02",
+   "id": "401873163",
+   "liga": "nfl",
+   "fecha": "2027-01-03",
    "hora": "12:00",
-   "local": "CHA",
-   "visita": "CLE",
-   "partido": "Cleveland Cavaliers @ Charlotte Hornets",
-   "equipo": "Charlotte Hornets",
+   "local": "NYJ",
+   "visita": "MIN",
+   "partido": "Minnesota Vikings @ New York Jets",
+   "equipo": "New York Jets",
    "lado": "home",
-   "cuota": 2.14,
-   "casa": "DraftKings",
-   "p_casa": 0.4486,
-   "p_modelo": 0.4885,
-   "p_detector": 0.4707,
-   "ev": 0.0073,
-   "p_ev_pos": 0.53,
-   "cuota_min": 2.23,
-   "angulos_pp": 0.5,
+   "cuota": 2.64,
+   "casa": "Draft Kings",
+   "p_casa": 0.3639,
+   "p_modelo": 0.3664,
+   "p_detector": 0.3815,
+   "ev": 0.0071,
+   "p_ev_pos": 0.523,
+   "cuota_min": 2.75,
+   "angulos_pp": 1.8,
    "a_favor": [
     {
-     "codigo": "K10",
-     "nombre": "Charlotte Hornets perdió su último juego por 20 o más",
-     "pp": 1.1
-    },
-    {
      "codigo": "S11",
-     "nombre": "Charlotte Hornets perdió su último juego y Cleveland Cavaliers no",
-     "pp": 0.9
+     "nombre": "Minnesota Vikings perdió su último juego y New York Jets no",
+     "pp": 1.4
     },
     {
-     "codigo": "L2",
-     "nombre": "Cleveland Cavaliers ha ganado más juegos cerrados que Charlotte Hornets",
-     "pp": 0.4
+     "codigo": "S1",
+     "nombre": "New York Jets ganó su último juego por mucho",
+     "pp": 0.8
+    },
+    {
+     "codigo": "S4",
+     "nombre": "Minnesota Vikings viene frío y New York Jets caliente",
+     "pp": 0.6
     },
     {
      "codigo": "S12",
-     "nombre": "Cleveland Cavaliers llega con mejor racha que Charlotte Hornets: 1 victoria contra 1 derrota",
-     "pp": 0.2
-    },
-    {
-     "codigo": "Q1",
-     "nombre": "Cleveland Cavaliers perdió el último cruce contra Charlotte Hornets",
-     "pp": 0.1
+     "nombre": "New York Jets llega con mejor racha que Minnesota Vikings: 2 victorias contra 2 derrotas",
+     "pp": 0.4
     }
    ],
    "en_contra": [
     {
-     "codigo": "L4",
-     "nombre": "Charlotte Hornets viene con mejor conversión que Cleveland Cavaliers",
-     "pp": -1.1
-    },
-    {
-     "codigo": "S2",
-     "nombre": "a Charlotte Hornets le acaban de cortar una racha de victorias",
-     "pp": -1.0
-    },
-    {
      "codigo": "L1",
-     "nombre": "Charlotte Hornets trae más victorias de las que dice su diferencial que Cleveland Cavaliers",
+     "nombre": "Minnesota Vikings trae más victorias de las que dice su diferencial que New York Jets",
+     "pp": -0.9
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Minnesota Vikings ha ganado más juegos cerrados que New York Jets",
+     "pp": -0.5
+    },
+    {
+     "codigo": "L4",
+     "nombre": "New York Jets viene con mejor conversión que Minnesota Vikings",
      "pp": -0.1
     }
    ],
-   "ok_prob": true,
+   "ok_prob": false,
    "ok_edge": false,
-   "ok_angulos": false,
+   "ok_angulos": true,
    "piezas": 1,
    "junta": false
   },
@@ -868,12 +766,12 @@
    "equipo": "Detroit Lions",
    "lado": "away",
    "cuota": 3.0,
-   "casa": "DraftKings",
-   "p_casa": 0.3205,
+   "casa": "Draft Kings",
+   "p_casa": 0.3202,
    "p_modelo": 0.39,
-   "p_detector": 0.3343,
-   "ev": 0.0029,
-   "p_ev_pos": 0.51,
+   "p_detector": 0.334,
+   "ev": 0.002,
+   "p_ev_pos": 0.507,
    "cuota_min": 3.14,
    "angulos_pp": 2.0,
    "a_favor": [
@@ -932,7 +830,7 @@
    "equipo": "Indiana Pacers",
    "lado": "home",
    "cuota": 2.2,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.4365,
    "p_modelo": 0.3649,
    "p_detector": 0.4543,
@@ -976,7 +874,7 @@
    "equipo": "New England Patriots",
    "lado": "home",
    "cuota": 2.25,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.4269,
    "p_modelo": 0.3719,
    "p_detector": 0.439,
@@ -1035,7 +933,7 @@
    "equipo": "Calgary Flames",
    "lado": "away",
    "cuota": 2.45,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.3908,
    "p_modelo": 0.3826,
    "p_detector": 0.4,
@@ -1109,7 +1007,7 @@
    "equipo": "St. Louis Blues",
    "lado": "away",
    "cuota": 2.3,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.417,
    "p_modelo": 0.424,
    "p_detector": 0.4256,
@@ -1182,14 +1080,14 @@
    "partido": "Montreal Canadiens @ Florida Panthers",
    "equipo": "Montreal Canadiens",
    "lado": "away",
-   "cuota": 2.2,
-   "casa": "DraftKings",
-   "p_casa": 0.4365,
+   "cuota": 2.3,
+   "casa": "Draft Kings",
+   "p_casa": 0.417,
    "p_modelo": 0.4373,
-   "p_detector": 0.4418,
-   "ev": -0.028,
-   "p_ev_pos": 0.38,
-   "cuota_min": 2.38,
+   "p_detector": 0.4229,
+   "ev": -0.0274,
+   "p_ev_pos": 0.386,
+   "cuota_min": 2.48,
    "angulos_pp": -2.4,
    "a_favor": [
     {
@@ -1291,14 +1189,14 @@
    "partido": "Michigan State Spartans @ Nebraska Cornhuskers",
    "equipo": "Michigan State Spartans",
    "lado": "away",
-   "cuota": 2.55,
-   "casa": "DraftKings",
-   "p_casa": 0.3697,
+   "cuota": 2.45,
+   "casa": "Draft Kings",
+   "p_casa": 0.3852,
    "p_modelo": 0.3726,
-   "p_detector": 0.3665,
-   "ev": -0.0654,
-   "p_ev_pos": 0.048,
-   "cuota_min": 2.86,
+   "p_detector": 0.3832,
+   "ev": -0.0612,
+   "p_ev_pos": 0.056,
+   "cuota_min": 2.74,
    "angulos_pp": 1.0,
    "a_favor": [
     {
@@ -1341,7 +1239,7 @@
    "equipo": "Atlanta Falcons",
    "lado": "home",
    "cuota": 2.11,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.4553,
    "p_modelo": 0.4419,
    "p_detector": 0.4429,
@@ -1415,7 +1313,7 @@
    "equipo": "Tennessee Volunteers",
    "lado": "home",
    "cuota": 2.19,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.4332,
    "p_modelo": 0.5103,
    "p_detector": 0.4195,
@@ -1468,15 +1366,15 @@
    "partido": "Ottawa Senators @ Washington Capitals",
    "equipo": "Ottawa Senators",
    "lado": "away",
-   "cuota": 2.2,
-   "casa": "DraftKings",
-   "p_casa": 0.4365,
+   "cuota": 2.14,
+   "casa": "Draft Kings",
+   "p_casa": 0.4486,
    "p_modelo": 0.4105,
-   "p_detector": 0.4142,
-   "ev": -0.0888,
-   "p_ev_pos": 0.157,
-   "cuota_min": 2.53,
-   "angulos_pp": -8.7,
+   "p_detector": 0.4257,
+   "ev": -0.089,
+   "p_ev_pos": 0.153,
+   "cuota_min": 2.47,
+   "angulos_pp": -8.8,
    "a_favor": [
     {
      "codigo": "H18",
@@ -1538,6 +1436,75 @@
    "junta": false
   },
   {
+   "id": "401893064",
+   "liga": "nhl",
+   "fecha": "2027-01-03",
+   "hora": "19:00",
+   "local": "ANA",
+   "visita": "PHI",
+   "partido": "Philadelphia Flyers @ Anaheim Ducks",
+   "equipo": "Philadelphia Flyers",
+   "lado": "away",
+   "cuota": 2.1,
+   "casa": "Draft Kings",
+   "p_casa": 0.4573,
+   "p_modelo": 0.392,
+   "p_detector": 0.4303,
+   "ev": -0.0964,
+   "p_ev_pos": 0.127,
+   "cuota_min": 2.44,
+   "angulos_pp": -2.0,
+   "a_favor": [
+    {
+     "codigo": "L1",
+     "nombre": "Anaheim Ducks trae más victorias de las que dice su diferencial que Philadelphia Flyers",
+     "pp": 0.5
+    },
+    {
+     "codigo": "Q1",
+     "nombre": "Philadelphia Flyers perdió el último cruce contra Anaheim Ducks",
+     "pp": 0.3
+    },
+    {
+     "codigo": "H13",
+     "nombre": "Philadelphia Flyers juega su partido 4 seguido de visita",
+     "pp": 0.2
+    },
+    {
+     "codigo": "H18",
+     "nombre": "Philadelphia Flyers trae más castigos que Anaheim Ducks en su último partido",
+     "pp": 0.1
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "L2",
+     "nombre": "Anaheim Ducks ha ganado más juegos cerrados que Philadelphia Flyers",
+     "pp": -1.1
+    },
+    {
+     "codigo": "Q2",
+     "nombre": "Anaheim Ducks viene de ganarle a un fuerte y hoy enfrenta a un débil",
+     "pp": -0.9
+    },
+    {
+     "codigo": "L4",
+     "nombre": "Philadelphia Flyers viene con mejor conversión que Anaheim Ducks",
+     "pp": -0.7
+    },
+    {
+     "codigo": "L3",
+     "nombre": "Anaheim Ducks domina más que Philadelphia Flyers en tiros o yardas",
+     "pp": -0.5
+    }
+   ],
+   "ok_prob": true,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 1,
+   "junta": false
+  },
+  {
    "id": "401893052",
    "liga": "nhl",
    "fecha": "2027-01-02",
@@ -1548,7 +1515,7 @@
    "equipo": "Boston Bruins",
    "lado": "away",
    "cuota": 2.2,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.4365,
    "p_modelo": 0.4327,
    "p_detector": 0.4065,
@@ -1691,7 +1658,7 @@
    "equipo": "New Orleans Pelicans",
    "lado": "home",
    "cuota": 3.16,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.3038,
    "p_modelo": 0.256,
    "p_detector": 0.3362,
@@ -1814,7 +1781,7 @@
    "equipo": "Carolina Panthers",
    "lado": "home",
    "cuota": 2.66,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.3614,
    "p_modelo": 0.3388,
    "p_detector": 0.3687,
@@ -1863,7 +1830,7 @@
    "equipo": "Los Angeles Chargers",
    "lado": "home",
    "cuota": 3.99,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.241,
    "p_modelo": 0.2549,
    "p_detector": 0.2457,
@@ -1922,32 +1889,63 @@
    "junta": false
   },
   {
-   "id": "401874433",
-   "liga": "ncaafb",
-   "fecha": "2027-01-02",
-   "hora": "15:00",
-   "local": "Louisiana Tech Bulldogs",
-   "visita": "Memphis Tigers",
-   "partido": "Memphis Tigers @ Louisiana Tech Bulldogs",
-   "equipo": "Louisiana Tech Bulldogs",
-   "lado": "home",
-   "cuota": 4.9,
-   "casa": "DraftKings",
-   "p_casa": 0.1827,
-   "p_modelo": 0.453,
-   "p_detector": 0.1981,
-   "ev": -0.0292,
-   "p_ev_pos": 0.378,
-   "cuota_min": 5.3,
-   "angulos_pp": 1.0,
+   "id": "401893065",
+   "liga": "nhl",
+   "fecha": "2027-01-03",
+   "hora": "19:00",
+   "local": "SEA",
+   "visita": "VAN",
+   "partido": "Vancouver Canucks @ Seattle Kraken",
+   "equipo": "Vancouver Canucks",
+   "lado": "away",
+   "cuota": 2.6,
+   "casa": "Draft Kings",
+   "p_casa": 0.3691,
+   "p_modelo": 0.3623,
+   "p_detector": 0.3738,
+   "ev": -0.0281,
+   "p_ev_pos": 0.365,
+   "cuota_min": 2.81,
+   "angulos_pp": -0.7,
    "a_favor": [
     {
-     "codigo": "N12",
-     "nombre": "Louisiana Tech Bulldogs perdió su último juego por 20 o más",
-     "pp": 1.0
+     "codigo": "L1",
+     "nombre": "Seattle Kraken trae más victorias de las que dice su diferencial que Vancouver Canucks",
+     "pp": 0.7
+    },
+    {
+     "codigo": "L4",
+     "nombre": "Seattle Kraken viene con mejor conversión que Vancouver Canucks",
+     "pp": 0.5
+    },
+    {
+     "codigo": "L3",
+     "nombre": "Vancouver Canucks domina más que Seattle Kraken en tiros o yardas",
+     "pp": 0.5
+    },
+    {
+     "codigo": "H13",
+     "nombre": "Vancouver Canucks juega su partido 2 seguido de visita",
+     "pp": 0.1
     }
    ],
-   "en_contra": [],
+   "en_contra": [
+    {
+     "codigo": "H23",
+     "nombre": "cuarto juego de Seattle Kraken en 6 noches",
+     "pp": -2.1
+    },
+    {
+     "codigo": "Q1",
+     "nombre": "Seattle Kraken perdió el último cruce contra Vancouver Canucks",
+     "pp": -0.3
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Seattle Kraken ha ganado más juegos cerrados que Vancouver Canucks",
+     "pp": -0.1
+    }
+   ],
    "ok_prob": false,
    "ok_edge": false,
    "ok_angulos": false,
@@ -2019,7 +2017,7 @@
    "equipo": "Dallas Mavericks",
    "lado": "away",
    "cuota": 2.96,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.3245,
    "p_modelo": 0.3728,
    "p_detector": 0.3277,
@@ -2077,14 +2075,14 @@
    "partido": "Nice @ AS Monaco",
    "equipo": "Nice",
    "lado": "away",
-   "cuota": 3.45,
+   "cuota": 3.6,
    "casa": "DraftKings",
-   "p_casa": 0.2722,
+   "p_casa": 0.2653,
    "p_modelo": 0.2352,
-   "p_detector": 0.2766,
-   "ev": -0.0457,
-   "p_ev_pos": 0.178,
-   "cuota_min": 3.8,
+   "p_detector": 0.2681,
+   "ev": -0.0347,
+   "p_ev_pos": 0.246,
+   "cuota_min": 3.92,
    "angulos_pp": -0.0,
    "a_favor": [
     {
@@ -2127,6 +2125,39 @@
    "junta": false
   },
   {
+   "id": "401874433",
+   "liga": "ncaafb",
+   "fecha": "2027-01-02",
+   "hora": "15:00",
+   "local": "Louisiana Tech Bulldogs",
+   "visita": "Memphis Tigers",
+   "partido": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "equipo": "Louisiana Tech Bulldogs",
+   "lado": "home",
+   "cuota": 5.4,
+   "casa": "Draft Kings",
+   "p_casa": 0.164,
+   "p_modelo": 0.453,
+   "p_detector": 0.1772,
+   "ev": -0.0433,
+   "p_ev_pos": 0.327,
+   "cuota_min": 5.93,
+   "angulos_pp": 0.9,
+   "a_favor": [
+    {
+     "codigo": "N12",
+     "nombre": "Louisiana Tech Bulldogs perdió su último juego por 20 o más",
+     "pp": 0.9
+    }
+   ],
+   "en_contra": [],
+   "ok_prob": false,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 0,
+   "junta": false
+  },
+  {
    "id": "401893058",
    "liga": "nhl",
    "fecha": "2027-01-02",
@@ -2137,7 +2168,7 @@
    "equipo": "Vancouver Canucks",
    "lado": "away",
    "cuota": 3.7,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.2591,
    "p_modelo": 0.1973,
    "p_detector": 0.2572,
@@ -2255,7 +2286,7 @@
    "equipo": "USC Trojans",
    "lado": "away",
    "cuota": 3.37,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.2753,
    "p_modelo": 0.3157,
    "p_detector": 0.2811,
@@ -2334,7 +2365,7 @@
    "equipo": "Maryland Terrapins",
    "lado": "home",
    "cuota": 2.87,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.3262,
    "p_modelo": 0.2392,
    "p_detector": 0.3286,
@@ -2425,20 +2456,20 @@
    "partido": "Las Vegas Raiders @ Arizona Cardinals",
    "equipo": "Arizona Cardinals",
    "lado": "home",
-   "cuota": 2.95,
-   "casa": "DraftKings",
-   "p_casa": 0.3258,
+   "cuota": 2.96,
+   "casa": "Draft Kings",
+   "p_casa": 0.3248,
    "p_modelo": 0.3933,
-   "p_detector": 0.3156,
-   "ev": -0.0689,
+   "p_detector": 0.3145,
+   "ev": -0.0691,
    "p_ev_pos": 0.244,
-   "cuota_min": 3.33,
+   "cuota_min": 3.34,
    "angulos_pp": 0.8,
    "a_favor": [
     {
      "codigo": "N12",
      "nombre": "Arizona Cardinals perdió su último juego por 20 o más",
-     "pp": 1.3
+     "pp": 1.2
     },
     {
      "codigo": "L4",
@@ -2475,6 +2506,60 @@
    "junta": false
   },
   {
+   "id": "401873160",
+   "liga": "nfl",
+   "fecha": "2027-01-02",
+   "hora": "15:30",
+   "local": "JAX",
+   "visita": "WAS",
+   "partido": "Washington Commanders @ Jacksonville Jaguars",
+   "equipo": "Washington Commanders",
+   "lado": "away",
+   "cuota": 3.46,
+   "casa": "Draft Kings",
+   "p_casa": 0.2778,
+   "p_modelo": 0.2466,
+   "p_detector": 0.2678,
+   "ev": -0.0735,
+   "p_ev_pos": 0.211,
+   "cuota_min": 3.92,
+   "angulos_pp": -1.1,
+   "a_favor": [
+    {
+     "codigo": "L1",
+     "nombre": "Washington Commanders trae más victorias de las que dice su diferencial que Jacksonville Jaguars",
+     "pp": 0.2
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "N8",
+     "nombre": "segundo juego seguido de visita de Washington Commanders",
+     "pp": -0.7
+    },
+    {
+     "codigo": "L4",
+     "nombre": "Washington Commanders viene con mejor conversión que Jacksonville Jaguars",
+     "pp": -0.3
+    },
+    {
+     "codigo": "S12",
+     "nombre": "Jacksonville Jaguars llega con mejor racha que Washington Commanders: 3 victorias contra 1 victoria",
+     "pp": -0.2
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Jacksonville Jaguars ha ganado más juegos cerrados que Washington Commanders",
+     "pp": -0.1
+    }
+   ],
+   "ok_prob": false,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 0,
+   "junta": false
+  },
+  {
    "id": "401873171",
    "liga": "nfl",
    "fecha": "2027-01-04",
@@ -2485,7 +2570,7 @@
    "equipo": "Houston Texans",
    "lado": "away",
    "cuota": 2.47,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.3888,
    "p_modelo": 0.467,
    "p_detector": 0.375,
@@ -2549,60 +2634,6 @@
    "junta": false
   },
   {
-   "id": "401873160",
-   "liga": "nfl",
-   "fecha": "2027-01-02",
-   "hora": "15:30",
-   "local": "JAX",
-   "visita": "WAS",
-   "partido": "Washington Commanders @ Jacksonville Jaguars",
-   "equipo": "Washington Commanders",
-   "lado": "away",
-   "cuota": 3.5,
-   "casa": "DraftKings",
-   "p_casa": 0.2747,
-   "p_modelo": 0.2466,
-   "p_detector": 0.2644,
-   "ev": -0.0748,
-   "p_ev_pos": 0.208,
-   "cuota_min": 3.97,
-   "angulos_pp": -1.1,
-   "a_favor": [
-    {
-     "codigo": "L1",
-     "nombre": "Washington Commanders trae más victorias de las que dice su diferencial que Jacksonville Jaguars",
-     "pp": 0.2
-    }
-   ],
-   "en_contra": [
-    {
-     "codigo": "N8",
-     "nombre": "segundo juego seguido de visita de Washington Commanders",
-     "pp": -0.7
-    },
-    {
-     "codigo": "L4",
-     "nombre": "Washington Commanders viene con mejor conversión que Jacksonville Jaguars",
-     "pp": -0.3
-    },
-    {
-     "codigo": "S12",
-     "nombre": "Jacksonville Jaguars llega con mejor racha que Washington Commanders: 3 victorias contra 1 victoria",
-     "pp": -0.2
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Jacksonville Jaguars ha ganado más juegos cerrados que Washington Commanders",
-     "pp": -0.1
-    }
-   ],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
    "id": "401902308",
    "liga": "ncaamb",
    "fecha": "2027-01-02",
@@ -2613,7 +2644,7 @@
    "equipo": "Georgia Bulldogs",
    "lado": "away",
    "cuota": 4.29,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.2129,
    "p_modelo": 0.1919,
    "p_detector": 0.2141,
@@ -2667,7 +2698,7 @@
    "equipo": "Auburn Tigers",
    "lado": "away",
    "cuota": 2.5,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.3773,
    "p_modelo": 0.4392,
    "p_detector": 0.3601,
@@ -2716,7 +2747,7 @@
    "equipo": "Philadelphia Eagles",
    "lado": "away",
    "cuota": 9.7,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.0991,
    "p_modelo": 0.118,
    "p_detector": 0.0928,
@@ -2897,14 +2928,14 @@
    "partido": "New York Knicks @ Denver Nuggets",
    "equipo": "New York Knicks",
    "lado": "away",
-   "cuota": 2.46,
-   "casa": "DraftKings",
-   "p_casa": 0.3903,
+   "cuota": 2.37,
+   "casa": "Draft Kings",
+   "p_casa": 0.405,
    "p_modelo": 0.4399,
-   "p_detector": 0.3603,
-   "ev": -0.1137,
-   "p_ev_pos": 0.107,
-   "cuota_min": 2.91,
+   "p_detector": 0.3753,
+   "ev": -0.1105,
+   "p_ev_pos": 0.108,
+   "cuota_min": 2.8,
    "angulos_pp": -1.1,
    "a_favor": [
     {
@@ -2942,12 +2973,12 @@
     {
      "codigo": "K13",
      "nombre": "Denver Nuggets juega en su altitud",
-     "pp": -3.2
+     "pp": -3.3
     },
     {
      "codigo": "K2",
      "nombre": "tercer juego de New York Knicks en 4 noches",
-     "pp": -0.3
+     "pp": -0.4
     }
    ],
    "ok_prob": false,
@@ -3021,97 +3052,6 @@
    "junta": false
   },
   {
-   "id": "401876367",
-   "liga": "ligue1",
-   "fecha": "2027-01-02",
-   "hora": "10:00",
-   "local": "Brest",
-   "visita": "Marseille",
-   "partido": "Marseille @ Brest",
-   "equipo": "Brest",
-   "lado": "home",
-   "cuota": 2.9,
-   "casa": "DraftKings",
-   "p_casa": 0.3301,
-   "p_modelo": 0.3139,
-   "p_detector": 0.3045,
-   "ev": -0.1169,
-   "p_ev_pos": 0.047,
-   "cuota_min": 3.45,
-   "angulos_pp": -1.2,
-   "a_favor": [
-    {
-     "codigo": "S12",
-     "nombre": "Marseille llega con mejor racha que Brest: 3 victorias contra 2 derrotas",
-     "pp": 3.8
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Marseille ha ganado más juegos cerrados que Brest",
-     "pp": 0.2
-    },
-    {
-     "codigo": "S13",
-     "nombre": "Brest perdió cerrado su último juego",
-     "pp": 0.1
-    }
-   ],
-   "en_contra": [
-    {
-     "codigo": "S4",
-     "nombre": "Brest viene frío y Marseille caliente",
-     "pp": -3.2
-    },
-    {
-     "codigo": "S11",
-     "nombre": "Brest perdió su último juego y Marseille no",
-     "pp": -1.3
-    },
-    {
-     "codigo": "F1",
-     "nombre": "Brest descansó más que Marseille",
-     "pp": -0.7
-    },
-    {
-     "codigo": "L1",
-     "nombre": "Marseille trae más victorias de las que dice su diferencial que Brest",
-     "pp": -0.3
-    }
-   ],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
-   "id": "401874321",
-   "liga": "ncaafb",
-   "fecha": "2027-01-02",
-   "hora": "15:00",
-   "local": "Wake Forest Demon Deacons",
-   "visita": "Texas Longhorns",
-   "partido": "Texas Longhorns @ Wake Forest Demon Deacons",
-   "equipo": "Wake Forest Demon Deacons",
-   "lado": "home",
-   "cuota": 2.54,
-   "casa": "DraftKings",
-   "p_casa": 0.3723,
-   "p_modelo": 0.4016,
-   "p_detector": 0.3462,
-   "ev": -0.1206,
-   "p_ev_pos": 0.232,
-   "cuota_min": 3.03,
-   "angulos_pp": 0.0,
-   "a_favor": [],
-   "en_contra": [],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
    "id": "401882748",
    "liga": "laliga",
    "fecha": "2027-01-02",
@@ -3123,12 +3063,12 @@
    "lado": "away",
    "cuota": 4.9,
    "casa": "DraftKings",
-   "p_casa": 0.1892,
+   "p_casa": 0.1898,
    "p_modelo": 0.2524,
-   "p_detector": 0.1793,
-   "ev": -0.1216,
-   "p_ev_pos": 0.023,
-   "cuota_min": 5.86,
+   "p_detector": 0.18,
+   "ev": -0.1182,
+   "p_ev_pos": 0.026,
+   "cuota_min": 5.83,
    "angulos_pp": 0.3,
    "a_favor": [
     {
@@ -3156,6 +3096,33 @@
    "junta": false
   },
   {
+   "id": "401874321",
+   "liga": "ncaafb",
+   "fecha": "2027-01-02",
+   "hora": "15:00",
+   "local": "Wake Forest Demon Deacons",
+   "visita": "Texas Longhorns",
+   "partido": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "equipo": "Wake Forest Demon Deacons",
+   "lado": "home",
+   "cuota": 2.54,
+   "casa": "Draft Kings",
+   "p_casa": 0.3723,
+   "p_modelo": 0.4016,
+   "p_detector": 0.3462,
+   "ev": -0.1206,
+   "p_ev_pos": 0.232,
+   "cuota_min": 3.03,
+   "angulos_pp": 0.0,
+   "a_favor": [],
+   "en_contra": [],
+   "ok_prob": false,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 0,
+   "junta": false
+  },
+  {
    "id": "401874395",
    "liga": "ncaafb",
    "fecha": "2027-01-02",
@@ -3166,7 +3133,7 @@
    "equipo": "Iowa State Cyclones",
    "lado": "away",
    "cuota": 3.15,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.2957,
    "p_modelo": 0.1717,
    "p_detector": 0.2784,
@@ -3193,7 +3160,7 @@
    "equipo": "TCU Horned Frogs",
    "lado": "away",
    "cuota": 7.9,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.1092,
    "p_modelo": 0.1136,
    "p_detector": 0.1102,
@@ -3219,6 +3186,70 @@
     }
    ],
    "en_contra": [],
+   "ok_prob": false,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 0,
+   "junta": false
+  },
+  {
+   "id": "401878729",
+   "liga": "premier",
+   "fecha": "2027-01-02",
+   "hora": "11:30",
+   "local": "Bournemouth",
+   "visita": "Aston Villa",
+   "partido": "Aston Villa @ AFC Bournemouth",
+   "equipo": "Aston Villa",
+   "lado": "away",
+   "cuota": 3.0,
+   "casa": "DraftKings",
+   "p_casa": 0.3187,
+   "p_modelo": 0.3334,
+   "p_detector": 0.2894,
+   "ev": -0.1318,
+   "p_ev_pos": 0.026,
+   "cuota_min": 3.63,
+   "angulos_pp": -3.0,
+   "a_favor": [
+    {
+     "codigo": "S12",
+     "nombre": "AFC Bournemouth llega con mejor racha que Aston Villa: 1 victoria contra 1 derrota",
+     "pp": 1.5
+    },
+    {
+     "codigo": "F13",
+     "nombre": "Aston Villa perdió su último partido por 3 o más",
+     "pp": 0.5
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Aston Villa trae más victorias de las que dice su diferencial que AFC Bournemouth",
+     "pp": 0.1
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "S2",
+     "nombre": "a Aston Villa le acaban de cortar una racha de victorias",
+     "pp": -3.6
+    },
+    {
+     "codigo": "S11",
+     "nombre": "Aston Villa perdió su último juego y AFC Bournemouth no",
+     "pp": -1.3
+    },
+    {
+     "codigo": "L2",
+     "nombre": "Aston Villa ha ganado más juegos cerrados que AFC Bournemouth",
+     "pp": -0.2
+    },
+    {
+     "codigo": "L4",
+     "nombre": "Aston Villa viene con mejor conversión que AFC Bournemouth",
+     "pp": -0.1
+    }
+   ],
    "ok_prob": false,
    "ok_edge": false,
    "ok_angulos": false,
@@ -3295,7 +3326,7 @@
    "equipo": "Brooklyn Nets",
    "lado": "away",
    "cuota": 3.49,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.2753,
    "p_modelo": 0.3838,
    "p_detector": 0.2466,
@@ -3340,60 +3371,6 @@
      "codigo": "K3",
      "nombre": "Golden State Warriors descansó más que Brooklyn Nets",
      "pp": -0.2
-    }
-   ],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
-   "id": "401922769",
-   "liga": "ncaamb",
-   "fecha": "2027-01-02",
-   "hora": "11:00",
-   "local": "Iowa State Cyclones",
-   "visita": "Arizona Wildcats",
-   "partido": "Arizona Wildcats @ Iowa State Cyclones",
-   "equipo": "Arizona Wildcats",
-   "lado": "away",
-   "cuota": 2.34,
-   "casa": "DraftKings",
-   "p_casa": 0.4045,
-   "p_modelo": 0.3903,
-   "p_detector": 0.3677,
-   "ev": -0.1396,
-   "p_ev_pos": 0.0,
-   "cuota_min": 2.86,
-   "angulos_pp": -1.1,
-   "a_favor": [
-    {
-     "codigo": "L1",
-     "nombre": "Arizona Wildcats trae más victorias de las que dice su diferencial que Iowa State Cyclones",
-     "pp": 0.5
-    }
-   ],
-   "en_contra": [
-    {
-     "codigo": "K3",
-     "nombre": "Arizona Wildcats descansó más que Iowa State Cyclones",
-     "pp": -0.9
-    },
-    {
-     "codigo": "L4",
-     "nombre": "Iowa State Cyclones viene con mejor conversión que Arizona Wildcats",
-     "pp": -0.4
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Iowa State Cyclones ha ganado más juegos cerrados que Arizona Wildcats",
-     "pp": -0.3
-    },
-    {
-     "codigo": "S12",
-     "nombre": "Iowa State Cyclones llega con mejor racha que Arizona Wildcats: 5 o más victorias contra 4 victorias",
-     "pp": -0.1
     }
    ],
    "ok_prob": false,
@@ -3452,70 +3429,6 @@
    "junta": false
   },
   {
-   "id": "401878729",
-   "liga": "premier",
-   "fecha": "2027-01-02",
-   "hora": "11:30",
-   "local": "Bournemouth",
-   "visita": "Aston Villa",
-   "partido": "Aston Villa @ AFC Bournemouth",
-   "equipo": "Aston Villa",
-   "lado": "away",
-   "cuota": 3.2,
-   "casa": "DraftKings",
-   "p_casa": 0.2992,
-   "p_modelo": 0.3334,
-   "p_detector": 0.2672,
-   "ev": -0.1448,
-   "p_ev_pos": 0.018,
-   "cuota_min": 3.93,
-   "angulos_pp": -2.8,
-   "a_favor": [
-    {
-     "codigo": "S12",
-     "nombre": "AFC Bournemouth llega con mejor racha que Aston Villa: 1 victoria contra 1 derrota",
-     "pp": 1.4
-    },
-    {
-     "codigo": "F13",
-     "nombre": "Aston Villa perdió su último partido por 3 o más",
-     "pp": 0.5
-    },
-    {
-     "codigo": "L1",
-     "nombre": "Aston Villa trae más victorias de las que dice su diferencial que AFC Bournemouth",
-     "pp": 0.1
-    }
-   ],
-   "en_contra": [
-    {
-     "codigo": "S2",
-     "nombre": "a Aston Villa le acaban de cortar una racha de victorias",
-     "pp": -3.5
-    },
-    {
-     "codigo": "S11",
-     "nombre": "Aston Villa perdió su último juego y AFC Bournemouth no",
-     "pp": -1.2
-    },
-    {
-     "codigo": "L2",
-     "nombre": "Aston Villa ha ganado más juegos cerrados que AFC Bournemouth",
-     "pp": -0.2
-    },
-    {
-     "codigo": "L4",
-     "nombre": "Aston Villa viene con mejor conversión que AFC Bournemouth",
-     "pp": -0.1
-    }
-   ],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
    "id": "401893047",
    "liga": "nhl",
    "fecha": "2027-01-02",
@@ -3526,7 +3439,7 @@
    "equipo": "Detroit Red Wings",
    "lado": "home",
    "cuota": 2.2,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.4365,
    "p_modelo": 0.4204,
    "p_detector": 0.3865,
@@ -3600,6 +3513,124 @@
    "junta": false
   },
   {
+   "id": "401893063",
+   "liga": "nhl",
+   "fecha": "2027-01-03",
+   "hora": "18:00",
+   "local": "STL",
+   "visita": "CGY",
+   "partido": "Calgary Flames @ St. Louis Blues",
+   "equipo": "Calgary Flames",
+   "lado": "away",
+   "cuota": 2.7,
+   "casa": "Draft Kings",
+   "p_casa": 0.3553,
+   "p_modelo": 0.3417,
+   "p_detector": 0.3141,
+   "ev": -0.152,
+   "p_ev_pos": 0.013,
+   "cuota_min": 3.34,
+   "angulos_pp": -2.6,
+   "a_favor": [
+    {
+     "codigo": "L2",
+     "nombre": "Calgary Flames ha ganado más juegos cerrados que St. Louis Blues",
+     "pp": 0.1
+    },
+    {
+     "codigo": "H13",
+     "nombre": "Calgary Flames juega su partido 2 seguido de visita",
+     "pp": 0.1
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "H14",
+     "nombre": "St. Louis Blues vuelve a casa tras una gira de 3 o más",
+     "pp": -1.6
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Calgary Flames trae más victorias de las que dice su diferencial que St. Louis Blues",
+     "pp": -0.9
+    },
+    {
+     "codigo": "L4",
+     "nombre": "Calgary Flames viene con mejor conversión que St. Louis Blues",
+     "pp": -0.1
+    },
+    {
+     "codigo": "L3",
+     "nombre": "St. Louis Blues domina más que Calgary Flames en tiros o yardas",
+     "pp": -0.1
+    }
+   ],
+   "ok_prob": false,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 0,
+   "junta": false
+  },
+  {
+   "id": "401882751",
+   "liga": "laliga",
+   "fecha": "2027-01-03",
+   "hora": "11:30",
+   "local": "Santander",
+   "visita": "Ath Bilbao",
+   "partido": "Athletic Club @ Racing Santander",
+   "equipo": "Racing Santander",
+   "lado": "home",
+   "cuota": 4.1,
+   "casa": "DraftKings",
+   "p_casa": 0.2299,
+   "p_modelo": 0.3344,
+   "p_detector": 0.2035,
+   "ev": -0.1657,
+   "p_ev_pos": 0.005,
+   "cuota_min": 5.16,
+   "angulos_pp": 0.4,
+   "a_favor": [
+    {
+     "codigo": "S12",
+     "nombre": "Athletic Club llega con mejor racha que Racing Santander: 1 victoria contra 1 derrota",
+     "pp": 1.2
+    },
+    {
+     "codigo": "L1",
+     "nombre": "Racing Santander trae más victorias de las que dice su diferencial que Athletic Club",
+     "pp": 0.6
+    },
+    {
+     "codigo": "F13",
+     "nombre": "Racing Santander perdió su último partido por 3 o más",
+     "pp": 0.4
+    },
+    {
+     "codigo": "L3",
+     "nombre": "Athletic Club domina más que Racing Santander en tiros o yardas",
+     "pp": 0.2
+    }
+   ],
+   "en_contra": [
+    {
+     "codigo": "F1",
+     "nombre": "Racing Santander descansó más que Athletic Club",
+     "pp": -1.1
+    },
+    {
+     "codigo": "S11",
+     "nombre": "Racing Santander perdió su último juego y Athletic Club no",
+     "pp": -1.0
+    }
+   ],
+   "ok_prob": false,
+   "ok_edge": false,
+   "ok_angulos": false,
+   "piezas": 0,
+   "junta": false
+  },
+  {
    "id": "401873161",
    "liga": "nfl",
    "fecha": "2027-01-03",
@@ -3610,7 +3641,7 @@
    "equipo": "Miami Dolphins",
    "lado": "home",
    "cuota": 10.1,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.0952,
    "p_modelo": 0.1066,
    "p_detector": 0.0823,
@@ -3699,7 +3730,7 @@
    "equipo": "Pittsburgh Panthers",
    "lado": "home",
    "cuota": 2.83,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.331,
    "p_modelo": 0.2774,
    "p_detector": 0.2935,
@@ -3802,7 +3833,7 @@
    "equipo": "Nashville Predators",
    "lado": "away",
    "cuota": 3.95,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.2428,
    "p_modelo": 0.2168,
    "p_detector": 0.2101,
@@ -3857,65 +3888,6 @@
      "codigo": "S12",
      "nombre": "Carolina Hurricanes llega con mejor racha que Nashville Predators: 4 victorias contra 2 victorias",
      "pp": -0.1
-    }
-   ],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
-   "id": "401882751",
-   "liga": "laliga",
-   "fecha": "2027-01-03",
-   "hora": "11:30",
-   "local": "Santander",
-   "visita": "Ath Bilbao",
-   "partido": "Athletic Club @ Racing Santander",
-   "equipo": "Racing Santander",
-   "lado": "home",
-   "cuota": 4.3,
-   "casa": "DraftKings",
-   "p_casa": 0.2194,
-   "p_modelo": 0.3344,
-   "p_detector": 0.192,
-   "ev": -0.1745,
-   "p_ev_pos": 0.004,
-   "cuota_min": 5.47,
-   "angulos_pp": 0.4,
-   "a_favor": [
-    {
-     "codigo": "S12",
-     "nombre": "Athletic Club llega con mejor racha que Racing Santander: 1 victoria contra 1 derrota",
-     "pp": 1.1
-    },
-    {
-     "codigo": "L1",
-     "nombre": "Racing Santander trae más victorias de las que dice su diferencial que Athletic Club",
-     "pp": 0.5
-    },
-    {
-     "codigo": "F13",
-     "nombre": "Racing Santander perdió su último partido por 3 o más",
-     "pp": 0.4
-    },
-    {
-     "codigo": "L3",
-     "nombre": "Athletic Club domina más que Racing Santander en tiros o yardas",
-     "pp": 0.2
-    }
-   ],
-   "en_contra": [
-    {
-     "codigo": "F1",
-     "nombre": "Racing Santander descansó más que Athletic Club",
-     "pp": -1.0
-    },
-    {
-     "codigo": "S11",
-     "nombre": "Racing Santander perdió su último juego y Athletic Club no",
-     "pp": -1.0
     }
    ],
    "ok_prob": false,
@@ -3989,7 +3961,7 @@
    "equipo": "Vegas Golden Knights",
    "lado": "home",
    "cuota": 2.14,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.4486,
    "p_modelo": 0.4347,
    "p_detector": 0.383,
@@ -4047,20 +4019,20 @@
    "partido": "Chicago Blackhawks @ Dallas Stars",
    "equipo": "Chicago Blackhawks",
    "lado": "away",
-   "cuota": 3.4,
-   "casa": "DraftKings",
-   "p_casa": 0.282,
-   "p_modelo": 0.2317,
-   "p_detector": 0.2405,
-   "ev": -0.1822,
-   "p_ev_pos": 0.033,
-   "cuota_min": 4.37,
-   "angulos_pp": -2.9,
+   "cuota": 3.15,
+   "casa": "Draft Kings",
+   "p_casa": 0.3042,
+   "p_modelo": 0.2369,
+   "p_detector": 0.2601,
+   "ev": -0.1808,
+   "p_ev_pos": 0.032,
+   "cuota_min": 4.04,
+   "angulos_pp": -3.0,
    "a_favor": [
     {
      "codigo": "S11",
      "nombre": "Dallas Stars perdió su último juego y Chicago Blackhawks no",
-     "pp": 0.8
+     "pp": 0.9
     },
     {
      "codigo": "L4",
@@ -4087,7 +4059,7 @@
     {
      "codigo": "H1",
      "nombre": "Chicago Blackhawks juega en noches seguidas y Dallas Stars descansó",
-     "pp": -2.0
+     "pp": -2.1
     },
     {
      "codigo": "L1",
@@ -4107,7 +4079,7 @@
     {
      "codigo": "H4",
      "nombre": "Dallas Stars descansó un día más que Chicago Blackhawks",
-     "pp": -0.6
+     "pp": -0.7
     }
    ],
    "ok_prob": false,
@@ -4239,14 +4211,14 @@
    "partido": "Toronto Maple Leafs @ San Jose Sharks",
    "equipo": "San Jose Sharks",
    "lado": "home",
-   "cuota": 2.2,
-   "casa": "DraftKings",
-   "p_casa": 0.4365,
+   "cuota": 2.24,
+   "casa": "Draft Kings",
+   "p_casa": 0.4279,
    "p_modelo": 0.401,
-   "p_detector": 0.3686,
-   "ev": -0.189,
-   "p_ev_pos": 0.039,
-   "cuota_min": 2.85,
+   "p_detector": 0.3608,
+   "ev": -0.1918,
+   "p_ev_pos": 0.038,
+   "cuota_min": 2.91,
    "angulos_pp": -2.7,
    "a_favor": [
     {
@@ -4257,7 +4229,7 @@
     {
      "codigo": "H23",
      "nombre": "cuarto juego de San Jose Sharks en 6 noches",
-     "pp": 2.1
+     "pp": 2.0
     },
     {
      "codigo": "Q1",
@@ -4267,14 +4239,14 @@
     {
      "codigo": "L3",
      "nombre": "San Jose Sharks domina más que Toronto Maple Leafs en tiros o yardas",
-     "pp": 0.2
+     "pp": 0.1
     }
    ],
    "en_contra": [
     {
      "codigo": "L1",
      "nombre": "San Jose Sharks trae más victorias de las que dice su diferencial que Toronto Maple Leafs",
-     "pp": -3.9
+     "pp": -3.8
     },
     {
      "codigo": "L4",
@@ -4319,7 +4291,7 @@
    "equipo": "Seattle Kraken",
    "lado": "home",
    "cuota": 2.1,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.4573,
    "p_modelo": 0.4382,
    "p_detector": 0.3838,
@@ -4373,7 +4345,7 @@
    "equipo": "West Virginia Mountaineers",
    "lado": "away",
    "cuota": 4.26,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.2146,
    "p_modelo": 0.2686,
    "p_detector": 0.1891,
@@ -4417,7 +4389,7 @@
    "equipo": "Wisconsin Badgers",
    "lado": "home",
    "cuota": 8.1,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.1064,
    "p_modelo": 0.1205,
    "p_detector": 0.0992,
@@ -4475,14 +4447,14 @@
    "partido": "Angers @ Toulouse",
    "equipo": "Angers",
    "lado": "away",
-   "cuota": 6.0,
+   "cuota": 5.75,
    "casa": "DraftKings",
-   "p_casa": 0.1537,
+   "p_casa": 0.1591,
    "p_modelo": 0.1643,
-   "p_detector": 0.1336,
-   "ev": -0.1984,
-   "p_ev_pos": 0.016,
-   "cuota_min": 7.86,
+   "p_detector": 0.1394,
+   "ev": -0.1985,
+   "p_ev_pos": 0.015,
+   "cuota_min": 7.53,
    "angulos_pp": -1.2,
    "a_favor": [
     {
@@ -4510,12 +4482,12 @@
     {
      "codigo": "S3",
      "nombre": "Angers acaba de cortar una racha de derrotas",
-     "pp": -1.5
+     "pp": -1.6
     },
     {
      "codigo": "S12",
      "nombre": "Angers llega con mejor racha que Toulouse: 1 victoria contra sin racha (empató)",
-     "pp": -0.4
+     "pp": -0.5
     }
    ],
    "ok_prob": false,
@@ -4535,7 +4507,7 @@
    "equipo": "South Carolina Gamecocks",
    "lado": "away",
    "cuota": 6.72,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.1312,
    "p_modelo": 0.1955,
    "p_detector": 0.119,
@@ -4588,14 +4560,14 @@
    "partido": "Ohio Bobcats @ North Dakota State Bison",
    "equipo": "Ohio Bobcats",
    "lado": "away",
-   "cuota": 4.2,
-   "casa": "DraftKings",
-   "p_casa": 0.2171,
+   "cuota": 3.7,
+   "casa": "Draft Kings",
+   "p_casa": 0.2488,
    "p_modelo": 0.2493,
-   "p_detector": 0.1877,
-   "ev": -0.2118,
-   "p_ev_pos": 0.039,
-   "cuota_min": 5.59,
+   "p_detector": 0.2153,
+   "ev": -0.2032,
+   "p_ev_pos": 0.042,
+   "cuota_min": 4.88,
    "angulos_pp": 0.0,
    "a_favor": [],
    "en_contra": [],
@@ -4670,7 +4642,7 @@
    "equipo": "Utah Jazz",
    "lado": "away",
    "cuota": 5.51,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.1744,
    "p_modelo": 0.1717,
    "p_detector": 0.1382,
@@ -4749,7 +4721,7 @@
    "equipo": "SMU Mustangs",
    "lado": "away",
    "cuota": 7.9,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.1096,
    "p_modelo": 0.1443,
    "p_detector": 0.0956,
@@ -4779,50 +4751,6 @@
      "codigo": "S1",
      "nombre": "SMU Mustangs ganó su último juego por mucho",
      "pp": -0.1
-    }
-   ],
-   "ok_prob": false,
-   "ok_edge": false,
-   "ok_angulos": false,
-   "piezas": 0,
-   "junta": false
-  },
-  {
-   "id": "401875076",
-   "liga": "seriea",
-   "fecha": "2027-01-02",
-   "hora": "11:00",
-   "local": "Roma",
-   "visita": "Frosinone",
-   "partido": "Frosinone @ AS Roma",
-   "equipo": "Frosinone",
-   "lado": "away",
-   "cuota": 5.75,
-   "casa": "DraftKings",
-   "p_casa": 0.149,
-   "p_modelo": 0.1528,
-   "p_detector": 0.1311,
-   "ev": -0.2464,
-   "p_ev_pos": 0.0,
-   "cuota_min": 8.01,
-   "angulos_pp": -1.0,
-   "a_favor": [
-    {
-     "codigo": "L1",
-     "nombre": "Frosinone trae más victorias de las que dice su diferencial que AS Roma",
-     "pp": 0.2
-    }
-   ],
-   "en_contra": [
-    {
-     "codigo": "S12",
-     "nombre": "Frosinone llega con mejor racha que AS Roma: 1 derrota contra 3 derrotas",
-     "pp": -0.9
-    },
-    {
-     "codigo": "F1",
-     "nombre": "Frosinone descansó más que AS Roma",
-     "pp": -0.4
     }
    ],
    "ok_prob": false,
@@ -4950,7 +4878,7 @@
    "equipo": "California Golden Bears",
    "lado": "away",
    "cuota": 14.8,
-   "casa": "DraftKings",
+   "casa": "Draft Kings",
    "p_casa": 0.0538,
    "p_modelo": 0.0304,
    "p_detector": 0.0482,
@@ -5160,12 +5088,10 @@
   "LMP 2027-01-02 Aguilas de Mexicali @ Algodoneros de Guasave",
   "LMP 2027-01-02 Charros de Jalisco @ Tomateros de Culiacan",
   "NCAAMB 2027-01-03 UConn Huskies @ Creighton Bluejays",
-  "NHL 2027-01-03 Edmonton Oilers @ Pittsburgh Penguins",
   "NBA 2027-01-03 Detroit Pistons @ Denver Nuggets",
   "NCAAMB 2027-01-03 St. John's Red Storm @ Butler Bulldogs",
   "NBA 2027-01-03 Charlotte Hornets @ Milwaukee Bucks",
   "NBA 2027-01-03 Memphis Grizzlies @ Orlando Magic",
-  "NHL 2027-01-03 Columbus Blue Jackets @ New York Rangers",
   "LMP 2027-01-03 Venados de Mazatlan @ Naranjeros de Hermosillo",
   "LMP 2027-01-03 Yaquis de Obregon @ Caneros de los Mochis",
   "LMP 2027-01-03 Aguilas de Mexicali @ Algodoneros de Guasave",
@@ -5173,11 +5099,8 @@
   "NBA 2027-01-03 LA Clippers @ Washington Wizards",
   "NBA 2027-01-03 Cleveland Cavaliers @ Houston Rockets",
   "NBA 2027-01-03 San Antonio Spurs @ Minnesota Timberwolves",
-  "NHL 2027-01-03 Calgary Flames @ St. Louis Blues",
   "LMP 2027-01-03 Charros de Jalisco @ Tomateros de Culiacan",
   "NBA 2027-01-03 Sacramento Kings @ Oklahoma City Thunder",
-  "NHL 2027-01-03 Philadelphia Flyers @ Anaheim Ducks",
-  "NHL 2027-01-03 Vancouver Canucks @ Seattle Kraken",
   "NCAAMB 2027-01-04 Pennsylvania Quakers @ Princeton Tigers",
   "NCAAMB 2027-01-04 Harvard Crimson @ Dartmouth Big Green",
   "NBA 2027-01-04 Chicago Bulls @ Indiana Pacers",

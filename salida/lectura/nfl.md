@@ -90,8 +90,8 @@ _Lectura fija desde 2027-01-02 09:50: ya no cambia._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Los Angeles Rams gana**: 62.9 % de probabilidad, momio 1.53 (-190) en DraftKings, EV -4.0 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
-- Pick 2, total: **Over 40.5**: 50.8 % de probabilidad, momio 1.95 (-105) en DraftKings, EV -0.9 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 1, moneyline: **Los Angeles Rams gana**: 62.9 % de probabilidad, momio 1.53 (-190) en Draft Kings, EV -4.0 %. Conviene desde 1.59 (-169). Monto: 1,000 MXN solo a 1.59 (-169) o mejor.
+- Pick 2, total: **Over 40.5**: 50.8 % de probabilidad, momio 1.95 (-105) en Draft Kings, EV -0.9 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
 - **El mejor de los dos: Los Angeles Rams gana.** Es más probable: 62.9 % contra 50.8 %; valor esperado -4.0 % contra -0.9 %. A su momio de hoy no conviene: solo desde 1.59.
 
 **Predicciones**
@@ -108,7 +108,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Entre ellos: Tampa Bay Buccaneers ganó 2 de 7.
 - Bajas. Los Angeles Rams: Omar Speights (Out), Myles Garrett (Out), Davante Adams (Injured Reserve), Stetson Bennett IV (Suspension), Warren McClendon Jr. (Injured Reserve). Tampa Bay Buccaneers: Graham Barton (Out), Jacob Parrish (Out), Elijah Simmons (Questionable), A'Shawn Robinson (Questionable), Bucky Irving (Out).
 - Clima: 20 °C, viento 10 km/h, lluvia 0 %.
-- Mercado: Tampa Bay Buccaneers pasó de 37.8 % a 37.1 % desde la apertura; total de 48.5 a 40.5; 91 % de los boletos al ganador van con Los Angeles Rams; 62 % de los boletos del total van al Over.
+- Mercado: Tampa Bay Buccaneers pasó de 37.8 % a 37.1 % desde la apertura; total de 48.5 a 40.5; 91 % de los boletos al ganador van con Los Angeles Rams; 63 % de los boletos del total van al Over.
 - Ángulos. A favor de Los Angeles Rams: Los Angeles Rams es de la costa oeste y juega a la 1 pm en el este (1.7 pp); Tampa Bay Buccaneers viene con mejor conversión que Los Angeles Rams (0.4 pp); Los Angeles Rams ha ganado más juegos cerrados que Tampa Bay Buccaneers (0.1 pp).
 - Ángulos. A favor de Tampa Bay Buccaneers: Los Angeles Rams perdió su último juego y Tampa Bay Buccaneers no (2.9 pp); Tampa Bay Buccaneers domina más que Los Angeles Rams en tiros o yardas (2.6 pp); Tampa Bay Buccaneers llega con mejor racha que Los Angeles Rams: 1 victoria contra 1 derrota (2.0 pp); Tampa Bay Buccaneers ha rendido más de lo que esperaba el modelo que Los Angeles Rams en sus últimos 10 (1.2 pp); segundo juego seguido de visita de Los Angeles Rams (0.1 pp); Los Angeles Rams trae más victorias de las que dice su diferencial que Tampa Bay Buccaneers (0.0 pp).
 - Ángulos. Del total, ya sumados a su probabilidad: nivel de la liga; juntos dan +1.9 puntos al Over.
@@ -130,8 +130,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 44.5**: 52.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -0.8 %. Conviene desde 1.93 (-108). Monto: 1,000 MXN solo a 1.93 (-108) o mejor.
-- Pick 2, moneyline: **Buffalo Bills gana**: 90.5 % de probabilidad, momio 1.06 (-1613) en DraftKings, EV -3.9 %. Conviene desde 1.11 (-909). Monto: 1,000 MXN solo a 1.11 (-909) o mejor.
+- Pick 1, total: **Over 44.5**: 52.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -0.8 %. Conviene desde 1.93 (-108). Monto: 1,000 MXN solo a 1.93 (-108) o mejor.
+- Pick 2, moneyline: **Buffalo Bills gana**: 90.5 % de probabilidad, momio 1.06 (-1613) en Draft Kings, EV -3.9 %. Conviene desde 1.11 (-909). Monto: 1,000 MXN solo a 1.11 (-909) o mejor.
 - **El mejor de los dos: Over 44.5.** Aunque es menos probable: 52.0 % contra 90.5 %; el otro paga muy poco (1.06); valor esperado -0.8 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.93.
 
 **Predicciones**
@@ -148,7 +148,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Entre ellos: Miami Dolphins ganó 5 de 24.
 - Bajas. Buffalo Bills: Keleki Latu (Out), Dawson Knox (Out), Dalton Kincaid (Questionable), DJ Moore (Out), DeWayne Carter (Questionable). Miami Dolphins: Jarrett Kingston (Out), Michael Taaffe (Doubtful), Malik Willis (Injured Reserve), Jaylin Simpson (Injured Reserve), Major Burns (Questionable).
 - Clima: 23 °C, viento 9 km/h, lluvia 0 %.
-- Mercado: Miami Dolphins pasó de 25.2 % a 9.5 % desde la apertura; total de 48.5 a 44.5; 98 % de los boletos al ganador van con Buffalo Bills; 73 % de los boletos del total van al Over.
+- Mercado: Miami Dolphins pasó de 25.2 % a 9.5 % desde la apertura; total de 48.5 a 44.5; 98 % de los boletos al ganador van con Buffalo Bills; 74 % de los boletos del total van al Over.
 - Ángulos. A favor de Buffalo Bills: Buffalo Bills llega con mejor racha que Miami Dolphins: 3 victorias contra 5 o más derrotas (6.0 pp); Buffalo Bills ha rendido más de lo que esperaba el modelo que Miami Dolphins en sus últimos 10 (5.6 pp); Miami Dolphins perdió su último juego y Buffalo Bills no (2.9 pp); Buffalo Bills domina más que Miami Dolphins en tiros o yardas (2.3 pp); Miami Dolphins perdió cerrado su último juego (2.1 pp); Miami Dolphins es local en partido divisional (1.3 pp); Miami Dolphins trae 5 o más derrotas seguidas (1.1 pp); Miami Dolphins viene frío y Buffalo Bills caliente (0.9 pp); Miami Dolphins perdió el último cruce contra Buffalo Bills (0.5 pp); Miami Dolphins viene con mejor conversión que Buffalo Bills (0.3 pp); Buffalo Bills ha ganado más juegos cerrados que Miami Dolphins (0.3 pp).
 - Ángulos. A favor de Miami Dolphins: Miami Dolphins es el no favorito en partido divisional (0.5 pp); Buffalo Bills viene de ganarle a un fuerte y hoy enfrenta a un débil (0.3 pp); Buffalo Bills trae más victorias de las que dice su diferencial que Miami Dolphins (0.2 pp); segundo juego seguido de visita de Buffalo Bills (0.1 pp).
 - Ángulos. Del total, ya sumados a su probabilidad: nivel de la liga; juntos dan +1.9 puntos al Over.
@@ -171,8 +171,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 41.5**: 52.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -0.8 %. Conviene desde 1.93 (-108). Monto: 1,000 MXN solo a 1.93 (-108) o mejor.
-- Pick 2, moneyline: **Cleveland Browns gana**: 71.5 % de probabilidad, momio 1.34 (-291) en DraftKings, EV -3.8 %. Conviene desde 1.40 (-250). Monto: 1,000 MXN solo a 1.40 (-250) o mejor.
+- Pick 1, total: **Over 41.5**: 52.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -0.8 %. Conviene desde 1.93 (-108). Monto: 1,000 MXN solo a 1.93 (-108) o mejor.
+- Pick 2, moneyline: **Cleveland Browns gana**: 71.5 % de probabilidad, momio 1.34 (-291) en Draft Kings, EV -3.8 %. Conviene desde 1.40 (-250). Monto: 1,000 MXN solo a 1.40 (-250) o mejor.
 - **El mejor de los dos: Over 41.5.** Aunque es menos probable: 52.0 % contra 71.5 %; el otro paga muy poco (1.34); valor esperado -0.8 % contra -3.8 %. A su momio de hoy no conviene: solo desde 1.93.
 
 **Predicciones**
@@ -212,14 +212,14 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Minnesota Vikings gana**: 62.2 % de probabilidad, momio 1.54 (-184) en DraftKings, EV -4.0 %. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor.
-- Pick 2, total: **Under 38.5**: 56.5 % de probabilidad, momio 1.89 (-113) en DraftKings, EV +6.5 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN.
-- **El mejor de los dos: Minnesota Vikings gana.** Es más probable: 62.2 % contra 56.5 %; valor esperado -4.0 % contra +6.5 %. A su momio de hoy no conviene: solo desde 1.61.
+- Pick 1, moneyline: **Minnesota Vikings gana**: 63.6 % de probabilidad, momio 1.51 (-196) en Draft Kings, EV -4.0 %. Conviene desde 1.58 (-172). Monto: 1,000 MXN solo a 1.58 (-172) o mejor.
+- Pick 2, total: **Under 38.5**: 57.0 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV +6.5 %. Conviene desde 1.76 (-132). Monto: 1,000 MXN.
+- **El mejor de los dos: Minnesota Vikings gana.** Es más probable: 63.6 % contra 57.0 %; valor esperado -4.0 % contra +6.5 %. A su momio de hoy no conviene: solo desde 1.58.
 
 **Predicciones**
 - Marcador esperado: Minnesota Vikings 21.5, New York Jets 18.0 (total 39.5)
-- Ganador: Minnesota Vikings, 62.2 % (línea de la casa sin comisión)
-- Total: Under 38.5, 56.5 % (línea de la casa sin comisión más los ángulos medidos)
+- Ganador: Minnesota Vikings, 63.6 % (línea de la casa sin comisión)
+- Total: Under 38.5, 57.0 % (línea de la casa sin comisión más los ángulos medidos)
 - Hándicap: Minnesota Vikings -3.5, 50.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Minnesota Vikings 63.4 %, marcador 21.8 a 17.8 (visita, local). Es referencia, no otro pick.
 
@@ -230,15 +230,15 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Entre ellos: New York Jets ganó 0 de 3.
 - Bajas. Minnesota Vikings: Kyle Van Noy (Out), Josh Oliver (Injured Reserve), Joe Huber (Questionable), Christian Darrisaw (Questionable), Bo Richter (Injured Reserve). New York Jets: Geno Smith (Questionable), Dylan Parham (Questionable), Jordan Meredith (Injured Reserve), Tyler Baron (Out), Blake Freeland (Injured Reserve).
 - Clima: 2 °C, viento 20 km/h, lluvia 0 %.
-- Mercado: New York Jets pasó de 37.8 % a 37.8 % desde la apertura; total de 40.5 a 38.5; 87 % de los boletos al ganador van con Minnesota Vikings; 68 % de los boletos del total van al Over.
+- Mercado: New York Jets pasó de 37.8 % a 36.4 % desde la apertura; total de 40.5 a 38.5; 87 % de los boletos al ganador van con Minnesota Vikings; 68 % de los boletos del total van al Over.
 - Ángulos. A favor de Minnesota Vikings: el modelo eligió a Minnesota Vikings, perdió y hoy lo vuelve a elegir (0.5 pp); Minnesota Vikings ha ganado más juegos cerrados que New York Jets (0.2 pp); New York Jets viene con mejor conversión que Minnesota Vikings (0.1 pp).
 - Ángulos. A favor de New York Jets: New York Jets llega con mejor racha que Minnesota Vikings: 2 victorias contra 2 derrotas (4.0 pp); Minnesota Vikings perdió su último juego y New York Jets no (2.9 pp); New York Jets ha rendido más de lo que esperaba el modelo que Minnesota Vikings en sus últimos 10 (2.6 pp); New York Jets ganó su último juego por mucho (1.8 pp); Minnesota Vikings viene frío y New York Jets caliente (0.9 pp); New York Jets domina más que Minnesota Vikings en tiros o yardas (0.6 pp); Minnesota Vikings trae más victorias de las que dice su diferencial que New York Jets (0.1 pp).
 - Ángulos. Del total, ya sumados a su probabilidad: viento de 10 a 20 mph; juntos dan +5.8 puntos al Under.
 - Ángulos. Del total: tras paliza (-0.06 puntos).
 
 **Por qué Minnesota Vikings gana**
-- A favor: nuestro modelo por su cuenta le da 63.4 %; últimos 10: 5 ganados contra 4 del rival.
-- En contra: la suma de ángulos va en contra (-9.5 pp); al momio de hoy (1.54) el valor esperado es -4.0 %.
+- A favor: nuestro modelo por su cuenta le da 63.4 %; últimos 10: 5 ganados contra 4 del rival; la línea se movió 1.4 puntos hacia este lado.
+- En contra: la suma de ángulos va en contra (-9.5 pp); al momio de hoy (1.51) el valor esperado es -4.0 %.
 
 **Por qué Under 38.5**
 - A favor: los ángulos medidos le dan +5.8 puntos; la línea del total pasó de 40.5 a 38.5.
@@ -253,8 +253,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **New Orleans Saints gana**: 54.5 % de probabilidad, momio 1.76 (-131) en DraftKings, EV -4.0 %. Conviene desde 1.84 (-119). Monto: 1,000 MXN solo a 1.84 (-119) o mejor.
-- Pick 2, total: **Under 45.5**: 52.8 % de probabilidad, momio 1.89 (-113) en DraftKings, EV -0.4 %. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
+- Pick 1, moneyline: **New Orleans Saints gana**: 54.5 % de probabilidad, momio 1.76 (-131) en Draft Kings, EV -4.0 %. Conviene desde 1.84 (-119). Monto: 1,000 MXN solo a 1.84 (-119) o mejor.
+- Pick 2, total: **Under 45.5**: 52.8 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -0.4 %. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
 - **El mejor de los dos: New Orleans Saints gana.** Es más probable: 54.5 % contra 52.8 %; valor esperado -4.0 % contra -0.4 %. A su momio de hoy no conviene: solo desde 1.84.
 
 **Predicciones**
@@ -293,8 +293,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Dallas Cowboys gana**: 58.8 % de probabilidad, momio 1.63 (-158) en DraftKings, EV -4.0 %. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
-- Pick 2, total: **Under 53.5**: 54.2 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -0.6 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+- Pick 1, moneyline: **Dallas Cowboys gana**: 58.8 % de probabilidad, momio 1.63 (-158) en Draft Kings, EV -4.0 %. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
+- Pick 2, total: **Under 53.5**: 54.2 % de probabilidad, momio 1.83 (-120) en Draft Kings, EV -0.6 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 - **El mejor de los dos: Dallas Cowboys gana.** Es más probable: 58.8 % contra 54.2 %; valor esperado -4.0 % contra -0.6 %. A su momio de hoy no conviene: solo desde 1.71.
 
 **Predicciones**
@@ -310,7 +310,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Dallas Cowboys: récord 5-10, racha L4, últimos 10: 3-7 (anota 29.4, recibe 31.1). Osciladores: forma -0.11, ataque +0.09, defensa +0.07, diferencia últimos 5 -1.5, estable, RSI10 42.
 - Entre ellos: Dallas Cowboys ganó 17 de 23.
 - Bajas. New York Giants: Francis Mauigoa (Out), Korie Black (Out), Greg Newsome II (Injured Reserve), Deonte Banks (Questionable), Dawuane Smoot (Doubtful). Dallas Cowboys: Tyler Guyton (Questionable), Otito Ogbonnia (Out), CeeDee Lamb (Doubtful), Shavon Revel Jr. (Injured Reserve), Luke Schoonmaker (Injured Reserve).
-- Mercado: Dallas Cowboys pasó de 65.8 % a 58.8 % desde la apertura; total de 49.5 a 53.5; 69 % de los boletos al ganador van con Dallas Cowboys; 63 % de los boletos del total van al Over.
+- Mercado: Dallas Cowboys pasó de 65.8 % a 58.8 % desde la apertura; total de 49.5 a 53.5; 69 % de los boletos al ganador van con Dallas Cowboys; 64 % de los boletos del total van al Over.
 - Ángulos. A favor de Dallas Cowboys: Dallas Cowboys domina más que New York Giants en tiros o yardas (3.2 pp); New York Giants viene con mejor conversión que Dallas Cowboys (0.4 pp); New York Giants jugó el lunes (0.2 pp); New York Giants trae más victorias de las que dice su diferencial que Dallas Cowboys (0.2 pp); segundo juego seguido de visita de New York Giants (0.1 pp).
 - Ángulos. A favor de New York Giants: New York Giants llega con mejor racha que Dallas Cowboys: 1 derrota contra 4 derrotas (3.0 pp); New York Giants ha rendido más de lo que esperaba el modelo que Dallas Cowboys en sus últimos 10 (3.0 pp); Dallas Cowboys es local en partido divisional (1.3 pp); New York Giants es el no favorito en partido divisional (0.5 pp); Dallas Cowboys perdió el último cruce contra New York Giants (0.5 pp); New York Giants ha ganado más juegos cerrados que Dallas Cowboys (0.2 pp).
 - Ángulos. Del total, ya sumados a su probabilidad: línea de 3 o menos; juntos dan +2.1 puntos al Under.
@@ -333,8 +333,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Pittsburgh Steelers gana**: 57.2 % de probabilidad, momio 1.68 (-147) en DraftKings, EV -3.8 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
-- Pick 2, total: **Under 38.5**: 52.8 % de probabilidad, momio 1.89 (-113) en DraftKings, EV -0.4 %. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
+- Pick 1, moneyline: **Pittsburgh Steelers gana**: 57.2 % de probabilidad, momio 1.68 (-147) en Draft Kings, EV -3.8 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
+- Pick 2, total: **Under 38.5**: 52.8 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -0.4 %. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
 - **El mejor de los dos: Pittsburgh Steelers gana.** Es más probable: 57.2 % contra 52.8 %; valor esperado -3.8 % contra -0.4 %. A su momio de hoy no conviene: solo desde 1.75.
 
 **Predicciones**
@@ -351,7 +351,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Entre ellos: Tennessee Titans ganó 0 de 4.
 - Bajas. Pittsburgh Steelers: Jamel Dean (Questionable), Donte Kent (Out), Mason Rudolph (Out), Sean Murphy-Bunting (Injured Reserve), Mason McCormick (Injured Reserve). Tennessee Titans: Kevin Winston Jr. (Questionable), Solomon Thomas (Questionable), Cor'Dale Flott (Out), Carnell Tate (Out), Alontae Taylor (Injured Reserve).
 - Clima: 13 °C, viento 14 km/h, lluvia 0 %.
-- Mercado: Tennessee Titans pasó de 46.8 % a 42.8 % desde la apertura; total de 42.5 a 38.5; 75 % de los boletos al ganador van con Pittsburgh Steelers; 71 % de los boletos del total van al Over.
+- Mercado: Tennessee Titans pasó de 46.8 % a 42.8 % desde la apertura; total de 42.5 a 38.5; 75 % de los boletos al ganador van con Pittsburgh Steelers; 70 % de los boletos del total van al Over.
 - Ángulos. A favor de Pittsburgh Steelers: el modelo eligió a Pittsburgh Steelers, perdió y hoy lo vuelve a elegir (0.5 pp); Pittsburgh Steelers ha ganado más juegos cerrados que Tennessee Titans (0.2 pp).
 - Ángulos. A favor de Tennessee Titans: Pittsburgh Steelers trae sequía de anotación (2.1 pp); Pittsburgh Steelers viene con mejor conversión que Tennessee Titans (0.4 pp); Tennessee Titans domina más que Pittsburgh Steelers en tiros o yardas (0.2 pp); Pittsburgh Steelers trae más victorias de las que dice su diferencial que Tennessee Titans (0.1 pp); Tennessee Titans ha rendido más de lo que esperaba el modelo que Pittsburgh Steelers en sus últimos 10 (0.1 pp).
 - Ángulos. Del total, ya sumados a su probabilidad: línea de 3 o menos; juntos dan +2.1 puntos al Under.
@@ -374,8 +374,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Seattle Seahawks gana**: 63.9 % de probabilidad, momio 1.50 (-198) en DraftKings, EV -3.9 %. Conviene desde 1.57 (-175). Monto: 1,000 MXN solo a 1.57 (-175) o mejor.
-- Pick 2, total: **Over 45.5**: 51.7 % de probabilidad, momio 1.92 (-109) en DraftKings, EV -0.8 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
+- Pick 1, moneyline: **Seattle Seahawks gana**: 63.9 % de probabilidad, momio 1.50 (-198) en Draft Kings, EV -3.9 %. Conviene desde 1.57 (-175). Monto: 1,000 MXN solo a 1.57 (-175) o mejor.
+- Pick 2, total: **Over 45.5**: 51.7 % de probabilidad, momio 1.92 (-109) en Draft Kings, EV -0.8 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
 - **El mejor de los dos: Seattle Seahawks gana.** Es más probable: 63.9 % contra 51.7 %; valor esperado -3.9 % contra -0.8 %. A su momio de hoy no conviene: solo desde 1.57.
 
 **Predicciones**
@@ -391,7 +391,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Carolina Panthers: récord 9-6, racha W3, últimos 10: 6-4 (anota 27.6, recibe 25.7). Osciladores: forma +0.13, ataque +0.32, defensa +0.12, diferencia últimos 5 +14.0, estable, RSI10 57.
 - Entre ellos: Carolina Panthers ganó 3 de 8.
 - Bajas. Seattle Seahawks: Julian Neal (Injured Reserve), DeMarcus Lawrence (Out), Josh Jobe (Out), George Holani (Injured Reserve), Jalen Milroe (Questionable). Carolina Panthers: Torricelli Simpkins III (Out), Damien Lewis (Out), Jaycee Horn (Injured Reserve), Darren Waller (Out), Feleipe Franks (Injured Reserve).
-- Mercado: Carolina Panthers pasó de 31.9 % a 36.1 % desde la apertura; total de 42.5 a 45.5; 84 % de los boletos al ganador van con Seattle Seahawks; 75 % de los boletos del total van al Over.
+- Mercado: Carolina Panthers pasó de 31.9 % a 36.1 % desde la apertura; total de 42.5 a 45.5; 84 % de los boletos al ganador van con Seattle Seahawks; 76 % de los boletos del total van al Over.
 - Ángulos. A favor de Carolina Panthers: Carolina Panthers ha rendido más de lo que esperaba el modelo que Seattle Seahawks en sus últimos 10 (2.7 pp); Carolina Panthers ha ganado más juegos cerrados que Seattle Seahawks (0.1 pp).
 - Ángulos. A favor de Seattle Seahawks: Seattle Seahawks es de la costa oeste y juega a la 1 pm en el este (1.7 pp); Seattle Seahawks llega con mejor racha que Carolina Panthers: 4 victorias contra 3 victorias (1.0 pp); Seattle Seahawks domina más que Carolina Panthers en tiros o yardas (0.9 pp); Carolina Panthers viene con mejor conversión que Seattle Seahawks (0.4 pp); Carolina Panthers trae más victorias de las que dice su diferencial que Seattle Seahawks (0.1 pp).
 - Ángulos. Del total, ya sumados a su probabilidad: nivel de la liga; juntos dan +1.9 puntos al Over.
@@ -414,14 +414,14 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 46.5**: 52.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -0.8 %. Conviene desde 1.93 (-108). Monto: 1,000 MXN solo a 1.93 (-108) o mejor.
-- Pick 2, moneyline: **Las Vegas Raiders gana**: 67.4 % de probabilidad, momio 1.43 (-235) en DraftKings, EV -3.9 %. Conviene desde 1.49 (-204). Monto: 1,000 MXN solo a 1.49 (-204) o mejor.
-- **El mejor de los dos: Over 46.5.** Aunque es menos probable: 52.0 % contra 67.4 %; el otro paga muy poco (1.43); valor esperado -0.8 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.93.
+- Pick 1, total: **Over 46.5**: 50.9 % de probabilidad, momio 1.95 (-105) en Draft Kings, EV -0.7 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 2, moneyline: **Las Vegas Raiders gana**: 67.5 % de probabilidad, momio 1.42 (-236) en Draft Kings, EV -3.9 %. Conviene desde 1.49 (-204). Monto: 1,000 MXN solo a 1.49 (-204) o mejor.
+- **El mejor de los dos: Over 46.5.** Aunque es menos probable: 50.9 % contra 67.5 %; el otro paga muy poco (1.42); valor esperado -0.7 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.97.
 
 **Predicciones**
 - Marcador esperado: Las Vegas Raiders 26.9, Arizona Cardinals 22.4 (total 49.2)
-- Ganador: Las Vegas Raiders, 67.4 % (línea de la casa sin comisión)
-- Total: Over 46.5, 52.0 % (línea de la casa sin comisión más los ángulos medidos)
+- Ganador: Las Vegas Raiders, 67.5 % (línea de la casa sin comisión)
+- Total: Over 46.5, 50.9 % (línea de la casa sin comisión más los ángulos medidos)
 - Hándicap: Las Vegas Raiders -4.5, 51.0 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Las Vegas Raiders 60.7 %, marcador 26.4 a 22.8 (visita, local). Es referencia, no otro pick.
 
@@ -431,7 +431,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Arizona Cardinals: récord 4-11, racha L2, últimos 10: 3-7 (anota 16.9, recibe 30.2). Osciladores: forma +0.18, ataque -0.20, defensa -0.07, diferencia últimos 5 -4.3, subiendo, RSI10 4.
 - Entre ellos: Arizona Cardinals ganó 1 de 1.
 - Bajas. Las Vegas Raiders: Taron Johnson (Injured Reserve), Jeremy Chinn (Questionable), Adam Butler (Questionable), Dont'e Thornton Jr. (Out), Maxx Crosby (Questionable). Arizona Cardinals: Jedrick Wills Jr. (Out), Denzel Burke (Out), Andrew Wingard (Questionable), Kedon Slovis (Out), Jon Gaines II (Injured Reserve).
-- Mercado: Arizona Cardinals pasó de 46.8 % a 32.6 % desde la apertura; total de 42.5 a 46.5; 94 % de los boletos al ganador van con Las Vegas Raiders; 55 % de los boletos del total van al Over.
+- Mercado: Arizona Cardinals pasó de 46.8 % a 32.5 % desde la apertura; total de 42.5 a 46.5; 94 % de los boletos al ganador van con Las Vegas Raiders; 57 % de los boletos del total van al Over.
 - Ángulos. A favor de Arizona Cardinals: Las Vegas Raiders viene con mejor conversión que Arizona Cardinals (0.9 pp); Arizona Cardinals ha rendido más de lo que esperaba el modelo que Las Vegas Raiders en sus últimos 10 (0.7 pp); Arizona Cardinals domina más que Las Vegas Raiders en tiros o yardas (0.6 pp); Arizona Cardinals perdió su último juego por 20 o más (0.2 pp); Arizona Cardinals ha ganado más juegos cerrados que Las Vegas Raiders (0.1 pp).
 - Ángulos. A favor de Las Vegas Raiders: Las Vegas Raiders llega con mejor racha que Arizona Cardinals: 1 victoria contra 2 derrotas (3.0 pp); Arizona Cardinals perdió su último juego y Las Vegas Raiders no (2.9 pp); Arizona Cardinals trae más victorias de las que dice su diferencial que Las Vegas Raiders (0.0 pp).
 - Ángulos. Del total, ya sumados a su probabilidad: nivel de la liga; juntos dan +1.9 puntos al Over.
@@ -439,11 +439,11 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Over 46.5**
 - A favor: nuestro modelo por su cuenta le da 56.1 %; sus últimos 10 juegos promedian 49.3 en total; los ángulos medidos le dan +1.9 puntos; la línea del total pasó de 42.5 a 46.5.
-- En contra: al momio de hoy (1.91) el valor esperado es -0.8 %; es casi un volado: 52.0 %.
+- En contra: al momio de hoy (1.95) el valor esperado es -0.7 %; es casi un volado: 50.9 %.
 
 **Por qué Las Vegas Raiders gana**
-- A favor: nuestro modelo por su cuenta le da 60.7 %; la suma de ángulos va a favor (+3.4 pp); la línea se movió 14.2 puntos hacia este lado.
-- En contra: al momio de hoy (1.43) el valor esperado es -3.9 %.
+- A favor: nuestro modelo por su cuenta le da 60.7 %; la suma de ángulos va a favor (+3.4 pp); la línea se movió 14.3 puntos hacia este lado.
+- En contra: al momio de hoy (1.42) el valor esperado es -3.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -454,15 +454,15 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, total: **Under 48.5**: 54.8 % de probabilidad, momio 1.95 (-105) en DraftKings, EV +7.0 %. Conviene desde 1.83 (-120). Monto: 1,000 MXN.
-- Pick 2, moneyline: **Chicago Bears gana**: 68.0 % de probabilidad, momio 1.42 (-241) en DraftKings, EV -3.9 %. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
-- **El mejor de los dos: Under 48.5.** Aunque es menos probable: 54.8 % contra 68.0 %; el otro paga muy poco (1.42); valor esperado +7.0 % contra -3.9 %.
+- Pick 1, total: **Under 48.5**: 54.8 % de probabilidad, momio 1.95 (-105) en Draft Kings, EV +7.0 %. Conviene desde 1.83 (-120). Monto: 1,000 MXN.
+- Pick 2, moneyline: **Chicago Bears gana**: 68.0 % de probabilidad, momio 1.41 (-242) en Draft Kings, EV -3.9 %. Conviene desde 1.48 (-208). Monto: 1,000 MXN solo a 1.48 (-208) o mejor.
+- **El mejor de los dos: Under 48.5.** Aunque es menos probable: 54.8 % contra 68.0 %; el otro paga muy poco (1.41); valor esperado +7.0 % contra -3.9 %.
 
 **Predicciones**
 - Marcador esperado: Detroit Lions 22.2, Chicago Bears 28.2 (total 50.3)
 - Ganador: Chicago Bears, 68.0 % (línea de la casa sin comisión)
 - Total: Under 48.5, 54.8 % (línea de la casa sin comisión más los ángulos medidos)
-- Hándicap: Detroit Lions +6, 51.4 % (línea de la casa sin comisión)
+- Hándicap: Detroit Lions +6, 51.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Chicago Bears 61.0 %, marcador 23.2 a 27.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -472,7 +472,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Entre ellos: Chicago Bears ganó 10 de 23.
 - Bajas. Detroit Lions: Giovanni Manu (Out), Larry Borom (Questionable), Kelvin Beachum (Out), Thomas Harper (Injured Reserve), Jack Campbell (Injured Reserve). Chicago Bears: Buddy Johnson (Out), Zavier Scott (Injured Reserve), Coby Bryant (Injured Reserve), Kyler Gordon (Out), Sam Roush (Out).
 - Clima: 6 °C, viento 23 km/h, lluvia 0 %.
-- Mercado: Chicago Bears pasó de 53.2 % a 68.0 % desde la apertura; total de 49.5 a 48.5; 77 % de los boletos al ganador van con Chicago Bears; 70 % de los boletos del total van al Over.
+- Mercado: Chicago Bears pasó de 53.2 % a 68.0 % desde la apertura; total de 49.5 a 48.5; 77 % de los boletos al ganador van con Chicago Bears; 71 % de los boletos del total van al Over.
 - Ángulos. A favor de Chicago Bears: Chicago Bears ha rendido más de lo que esperaba el modelo que Detroit Lions en sus últimos 10 (1.0 pp); Detroit Lions perdió el último cruce contra Chicago Bears (0.5 pp); Detroit Lions jugó el lunes (0.2 pp); Detroit Lions viene con mejor conversión que Chicago Bears (0.2 pp).
 - Ángulos. A favor de Detroit Lions: Detroit Lions llega con mejor racha que Chicago Bears: 4 victorias contra 1 victoria (3.0 pp); Detroit Lions domina más que Chicago Bears en tiros o yardas (2.6 pp); Chicago Bears es local en partido divisional (1.3 pp); Detroit Lions es el no favorito en partido divisional (0.5 pp); Detroit Lions ha ganado más juegos cerrados que Chicago Bears (0.1 pp); Detroit Lions trae más victorias de las que dice su diferencial que Chicago Bears (0.0 pp).
 - Ángulos. Del total, ya sumados a su probabilidad: viento de 10 a 20 mph; juntos dan +5.8 puntos al Under.
@@ -484,7 +484,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Chicago Bears gana**
 - A favor: nuestro modelo por su cuenta le da 61.0 %; la línea se movió 14.7 puntos hacia este lado.
-- En contra: la suma de ángulos va en contra (-5.6 pp); al momio de hoy (1.42) el valor esperado es -3.9 %.
+- En contra: la suma de ángulos va en contra (-5.6 pp); al momio de hoy (1.41) el valor esperado es -3.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -495,8 +495,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 37.5**: 52.8 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -0.8 %. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
-- Pick 2, moneyline: **San Francisco 49ers gana**: 90.1 % de probabilidad, momio 1.07 (-1493) en DraftKings, EV -3.9 %. Conviene desde 1.12 (-833). Monto: 1,000 MXN solo a 1.12 (-833) o mejor.
+- Pick 1, total: **Over 37.5**: 52.8 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -0.8 %. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
+- Pick 2, moneyline: **San Francisco 49ers gana**: 90.1 % de probabilidad, momio 1.07 (-1493) en Draft Kings, EV -3.9 %. Conviene desde 1.12 (-833). Monto: 1,000 MXN solo a 1.12 (-833) o mejor.
 - **El mejor de los dos: Over 37.5.** Aunque es menos probable: 52.8 % contra 90.1 %; el otro paga muy poco (1.07); valor esperado -0.8 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.90.
 
 **Predicciones**
@@ -535,8 +535,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Denver Broncos gana**: 57.3 % de probabilidad, momio 1.68 (-148) en DraftKings, EV -4.0 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
-- Pick 2, total: **Under 38.5**: 54.5 % de probabilidad, momio 1.96 (-104) en DraftKings, EV +7.0 %. Conviene desde 1.84 (-119). Monto: 1,000 MXN.
+- Pick 1, moneyline: **Denver Broncos gana**: 57.3 % de probabilidad, momio 1.68 (-148) en Draft Kings, EV -4.0 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
+- Pick 2, total: **Under 38.5**: 54.5 % de probabilidad, momio 1.96 (-104) en Draft Kings, EV +7.0 %. Conviene desde 1.84 (-119). Monto: 1,000 MXN.
 - **El mejor de los dos: Denver Broncos gana.** Es más probable: 57.3 % contra 54.5 %; valor esperado -4.0 % contra +7.0 %. A su momio de hoy no conviene: solo desde 1.75.
 
 **Predicciones**
@@ -553,7 +553,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Entre ellos: New England Patriots ganó 4 de 7.
 - Bajas. Denver Broncos: Nick Gargiulo (Out), Frank Crum (Injured Reserve), Jonathon Cooper (Questionable), Sai'vion Jones (Injured Reserve), Jonah Elliss (Injured Reserve). New England Patriots: Darius Muasau (Out), Eric Gregory (Out), Christian Elliss (Questionable), Tommy DeVito (Questionable), Rhamondre Stevenson (Questionable).
 - Clima: -1 °C, viento 15 km/h, lluvia 0 %.
-- Mercado: New England Patriots pasó de 55.1 % a 42.7 % desde la apertura; total de 43.5 a 38.5; 89 % de los boletos al ganador van con Denver Broncos; 58 % de los boletos del total van al Over.
+- Mercado: New England Patriots pasó de 55.1 % a 42.7 % desde la apertura; total de 43.5 a 38.5; 89 % de los boletos al ganador van con Denver Broncos; 60 % de los boletos del total van al Over.
 - Ángulos. A favor de Denver Broncos: Denver Broncos domina más que New England Patriots en tiros o yardas (4.7 pp); Denver Broncos ha rendido más de lo que esperaba el modelo que New England Patriots en sus últimos 10 (3.4 pp); Denver Broncos ha ganado más juegos cerrados que New England Patriots (0.2 pp); a Denver Broncos le acaban de cortar una racha de victorias (0.0 pp).
 - Ángulos. A favor de New England Patriots: Denver Broncos viene con mejor conversión que New England Patriots (0.5 pp); New England Patriots perdió su último juego por 20 o más (0.2 pp); Denver Broncos trae más victorias de las que dice su diferencial que New England Patriots (0.1 pp).
 - Ángulos. Del total, ya sumados a su probabilidad: juego de noche, línea de 3 o menos; juntos dan +5.7 puntos al Under.

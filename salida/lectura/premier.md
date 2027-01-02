@@ -326,7 +326,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Newcastle United: récord 7-5-6, racha D1, últimos 10: 4-3, 3 empates (anota 1.6, recibe 1.1). Osciladores: forma +0.12, ataque +0.14, defensa -0.31, diferencia últimos 5 +0.9, estable, RSI10 73.
 - Chelsea: récord 9-2-7, racha W2, últimos 10: 5-4, 1 empate (anota 2.0, recibe 1.5). Osciladores: forma +0.17, ataque +0.43, defensa -0.19, diferencia últimos 5 +1.9, subiendo, RSI10 63.
 - Entre ellos: Chelsea ganó 4 de 10.
-- Clima: 4 °C, viento 10 km/h, lluvia 94 %.
+- Clima: 3 °C, viento 11 km/h, lluvia 94 %.
 - Mercado: Chelsea pasó de 67.7 % a 70.0 % desde la apertura; total de 2.5 a 3.5.
 - Ángulos. A favor de Chelsea: Chelsea domina más que Newcastle United en tiros o yardas (3.7 pp); Chelsea ganó su último juego por mucho (2.1 pp); Chelsea llega con mejor racha que Newcastle United: 2 victorias contra sin racha (empató) (1.0 pp); Newcastle United viene con mejor conversión que Chelsea (0.3 pp); Chelsea ha ganado más juegos cerrados que Newcastle United (0.1 pp).
 - Ángulos. A favor de Newcastle United: Newcastle United trae más victorias de las que dice su diferencial que Chelsea (0.0 pp).
@@ -364,7 +364,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Tottenham Hotspur: récord 6-6-6, racha D1, últimos 10: 4-3, 3 empates (anota 1.1, recibe 0.8). Osciladores: forma +0.15, ataque +0.10, defensa -0.47, diferencia últimos 5 -0.6, estable, RSI10 64.
 - Manchester City: récord 10-5-3, racha D1, últimos 10: 3-2, 5 empates (anota 1.4, recibe 1.3). Osciladores: forma -0.25, ataque -0.35, defensa +0.30, diferencia últimos 5 -0.5, bajando, RSI10 57.
 - Entre ellos: Manchester City ganó 3 de 10.
-- Clima: 1 °C, viento 7 km/h, lluvia 15 %.
+- Clima: 2 °C, viento 14 km/h, lluvia 15 %.
 - Mercado: Manchester City pasó de 74.5 % a 73.1 % desde la apertura; total de 3.5 a 2.5.
 - Ángulos. A favor de Manchester City: Manchester City domina más que Tottenham Hotspur en tiros o yardas (1.8 pp); Manchester City ha ganado más juegos cerrados que Tottenham Hotspur (0.4 pp); Manchester City trae más victorias de las que dice su diferencial que Tottenham Hotspur (0.0 pp).
 - Ángulos. A favor de Tottenham Hotspur: Manchester City viene con mejor conversión que Tottenham Hotspur (0.2 pp).

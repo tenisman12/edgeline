@@ -646,25 +646,25 @@ _Lectura preliminar: se fija el día del partido._
 
 **EN REVISIÓN: no jugar todavía Charlotte Hornets gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Charlotte Hornets gana**: 66.3 % de probabilidad, sin momio todavía. Conviene desde 1.51 (-196). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Charlotte Hornets gana**: 65.2 % de probabilidad, sin momio todavía. Conviene desde 1.54 (-185). Monto: 0 MXN hasta que se corrija el dato.
 - Total: todavía no hay línea; nuestro modelo espera 214.5: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
-- Marcador esperado: Charlotte Hornets 109.9, Milwaukee Bucks 104.5 (total 214.5)
-- Ganador: Charlotte Hornets, 66.3 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Charlotte Hornets 66.3 %, marcador 110.0 a 104.6 (visita, local). Es referencia, no otro pick.
+- Marcador esperado: Charlotte Hornets 109.3, Milwaukee Bucks 105.2 (total 214.5)
+- Ganador: Charlotte Hornets, 65.2 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Charlotte Hornets 65.2 %, marcador 109.3 a 105.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Charlotte Hornets: récord 14-19, racha L1, últimos 10: 8-2 (anota 111.9, recibe 104.7). Osciladores: forma +0.38, ataque +0.03, defensa -0.04, diferencia últimos 5 +7.5, subiendo, RSI10 76.
 - Milwaukee Bucks: récord 5-31, racha L13, últimos 10: 0-10 (anota 103.6, recibe 116.8). Osciladores: forma -0.23, ataque -0.05, defensa -0.03, diferencia últimos 5 -4.5, bajando, RSI10 0.
 - Entre ellos: Milwaukee Bucks ganó 11 de 14.
-- Bajas. Charlotte Hornets: Kon Knueppel (Out), Coby White (Out). Milwaukee Bucks: Ryan Rollins (Out), Kyle Kuzma (Out), Jaime Jaquez Jr. (Out), Myles Turner (Out).
+- Bajas. Charlotte Hornets: Ryan Kalkbrenner (Out), Kon Knueppel (Out), Coby White (Out). Milwaukee Bucks: Ryan Rollins (Out), Kyle Kuzma (Out), Jaime Jaquez Jr. (Out), Myles Turner (Out).
 - Ángulos. A favor de Charlotte Hornets: Milwaukee Bucks ha ganado más juegos cerrados que Charlotte Hornets (0.7 pp).
-- Ángulos. A favor de Milwaukee Bucks: Charlotte Hornets juega en noches seguidas y Milwaukee Bucks descansó (5.0 pp); Milwaukee Bucks descansó más que Charlotte Hornets (3.2 pp); Charlotte Hornets trae más victorias de las que dice su diferencial que Milwaukee Bucks (2.3 pp); Charlotte Hornets viene con mejor conversión que Milwaukee Bucks (2.2 pp); Charlotte Hornets ha rendido más de lo que esperaba el modelo que Milwaukee Bucks en sus últimos 10 (1.9 pp).
+- Ángulos. A favor de Milwaukee Bucks: Charlotte Hornets juega en noches seguidas y Milwaukee Bucks descansó (5.0 pp); Charlotte Hornets trae más minutos fuera por lesión que Milwaukee Bucks (3.5 pp); Milwaukee Bucks descansó más que Charlotte Hornets (3.2 pp); Charlotte Hornets trae más victorias de las que dice su diferencial que Milwaukee Bucks (2.3 pp); Charlotte Hornets viene con mejor conversión que Milwaukee Bucks (2.2 pp); Charlotte Hornets ha rendido más de lo que esperaba el modelo que Milwaukee Bucks en sus últimos 10 (1.9 pp).
 - Ángulos. Del total: segunda noche (+0.32 puntos); tercer juego en 4 noches (+0.91 puntos); triples en sus juegos contra su temporada (-0.07 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos contra lo normal (-0.02 puntos).
 
 **Por qué Charlotte Hornets gana**
-- A favor: nuestro modelo por su cuenta le da 66.3 %; últimos 10: 8 ganados contra 0 del rival.
+- A favor: nuestro modelo por su cuenta le da 65.2 %; últimos 10: 8 ganados contra 0 del rival.
 - En contra: la suma de ángulos va en contra (-10.7 pp).
 
 _Lectura preliminar: se fija el día del partido._

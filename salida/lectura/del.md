@@ -37,7 +37,7 @@ Acierto de estas lecturas en DEL: 4 de 9 (44 %).
 - A favor: nuestro modelo por su cuenta le da 59.3 %; sus últimos 10 juegos promedian 5.8 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 09:50: ya no cambia._
 
 ---
 

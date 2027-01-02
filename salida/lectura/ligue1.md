@@ -208,7 +208,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Lyon: récord 7-2-5, racha L1, últimos 10: 5-5 (anota 1.4, recibe 1.3). Osciladores: forma -0.12, ataque -0.12, defensa +0.08, diferencia últimos 5 -0.9, estable, RSI10 53.
 - Le Mans: récord 3-6-5, racha L1, últimos 10: 3-4, 3 empates (anota 1.0, recibe 1.6). Osciladores: forma +0.02, ataque -0.18, defensa -0.07, diferencia últimos 5 +0.8, estable, RSI10 25.
-- Clima: 6 °C, viento 10 km/h, lluvia 0 %.
+- Clima: 5 °C, viento 8 km/h, lluvia 0 %.
 - Mercado: Le Mans pasó de 33.4 % a 34.5 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Le Mans: el modelo eligió a Lyon, perdió y hoy lo vuelve a elegir (1.4 pp); Le Mans domina más que Lyon en tiros o yardas (0.3 pp); Le Mans ha ganado más juegos cerrados que Lyon (0.1 pp); Lyon perdió cerrado su último juego (0.1 pp); Le Mans trae más victorias de las que dice su diferencial que Lyon (0.0 pp).
 - Ángulos. A favor de Lyon: Le Mans trae sequía de anotación (0.7 pp); Le Mans descansó más que Lyon (0.6 pp); Le Mans viene con mejor conversión que Lyon (0.3 pp).
@@ -246,7 +246,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Le Havre AC: récord 2-2-10, racha W2, últimos 10: 2-8 (anota 1.2, recibe 2.4). Osciladores: forma -0.17, ataque +0.33, defensa +1.00, diferencia últimos 5 +0.1, bajando, RSI10 17.
 - Paris FC: récord 7-3-4, racha L1, últimos 10: 5-4, 1 empate (anota 1.5, recibe 1.1). Osciladores: forma -0.07, ataque +0.03, defensa +0.10, diferencia últimos 5 -0.4, estable, RSI10 64.
 - Entre ellos: Paris FC ganó 1 de 2.
-- Clima: 5 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 5 °C, viento 14 km/h, lluvia 0 %.
 - Mercado: Paris FC pasó de 85.7 % a 86.3 % desde la apertura; total de 2.5 a 3.5.
 - Ángulos. A favor de Le Havre AC: Le Havre AC llega con mejor racha que Paris FC: 2 victorias contra 1 derrota (1.5 pp); Paris FC perdió su último juego y Le Havre AC no (0.9 pp); Paris FC trae sequía de anotación (0.7 pp).
 - Ángulos. A favor de Paris FC: Paris FC domina más que Le Havre AC en tiros o yardas (5.6 pp); Le Havre AC viene con mejor conversión que Paris FC (0.4 pp); Paris FC ha ganado más juegos cerrados que Le Havre AC (0.4 pp); Paris FC trae más victorias de las que dice su diferencial que Le Havre AC (0.0 pp).
@@ -284,7 +284,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Strasbourg: récord 4-1-9, racha L2, últimos 10: 2-8 (anota 1.2, recibe 1.9). Osciladores: forma -0.40, ataque -0.39, defensa +0.15, diferencia últimos 5 -0.8, bajando, RSI10 32.
 - Lille: récord 6-4-4, racha L1, últimos 10: 3-4, 3 empates (anota 0.9, recibe 1.1). Osciladores: forma -0.25, ataque -0.31, defensa +0.57, diferencia últimos 5 -1.4, bajando, RSI10 38.
 - Entre ellos: Lille ganó 5 de 10.
-- Clima: 5 °C, viento 18 km/h, lluvia 21 %.
+- Clima: 5 °C, viento 14 km/h, lluvia 21 %.
 - Mercado: Lille pasó de 69.5 % a 67.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Lille: Strasbourg trae sequía de anotación (0.7 pp); Strasbourg descansó más que Lille (0.6 pp); Lille llega con mejor racha que Strasbourg: 1 derrota contra 2 derrotas (0.5 pp); Lille ha ganado más juegos cerrados que Strasbourg (0.3 pp); Strasbourg perdió cerrado su último juego (0.1 pp); Lille trae más victorias de las que dice su diferencial que Strasbourg (0.0 pp).
 - Ángulos. A favor de Strasbourg: Strasbourg domina más que Lille en tiros o yardas (5.6 pp); el modelo eligió a Lille, perdió y hoy lo vuelve a elegir (1.4 pp); Lille viene con mejor conversión que Strasbourg (0.8 pp).

@@ -325,7 +325,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Napoli: récord 5-6-5, racha D2, últimos 10: 2-3, 5 empates (anota 1.2, recibe 1.2). Osciladores: forma -0.20, ataque -0.25, defensa +0.26, diferencia últimos 5 -0.6, bajando, RSI10 50.
 - Parma: récord 3-2-11, racha L1, últimos 10: 2-7, 1 empate (anota 0.8, recibe 2.0). Osciladores: forma -0.17, ataque +0.00, defensa +0.54, diferencia últimos 5 -1.4, bajando, RSI10 20.
 - Entre ellos: Parma ganó 0 de 4.
-- Clima: 3 °C, viento 4 km/h, lluvia 0 %.
+- Clima: 4 °C, viento 4 km/h, lluvia 0 %.
 - Mercado: Parma pasó de 17.4 % a 16.6 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Napoli: Napoli domina más que Parma en tiros o yardas (5.6 pp); Parma perdió su último juego y Napoli no (0.9 pp); Parma perdió su último partido por 3 o más (0.8 pp); Parma descansó más que Napoli (0.6 pp); Napoli llega con mejor racha que Parma: sin racha (empató) contra 1 derrota (0.5 pp); Napoli ha ganado más juegos cerrados que Parma (0.1 pp).
 - Ángulos. A favor de Parma: Napoli viene con mejor conversión que Parma (0.1 pp); Parma trae más victorias de las que dice su diferencial que Napoli (0.0 pp).
@@ -363,7 +363,6 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Juventus: récord 8-3-5, racha W1, últimos 10: 5-4, 1 empate (anota 1.8, recibe 1.2). Osciladores: forma -0.07, ataque +0.24, defensa +0.26, diferencia últimos 5 +1.1, estable, RSI10 62.
 - Bologna: récord 7-4-5, racha W1, últimos 10: 6-2, 2 empates (anota 1.7, recibe 1.1). Osciladores: forma +0.15, ataque +0.55, defensa +0.00, diferencia últimos 5 +0.3, estable, RSI10 75.
 - Entre ellos: Bologna ganó 0 de 10.
-- Clima: 4 °C, viento 5 km/h, lluvia 3 %.
 - Mercado: Bologna pasó de 38.9 % a 33.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Bologna: Juventus descansó más que Bologna (0.6 pp); Juventus viene con mejor conversión que Bologna (0.2 pp); Bologna ha ganado más juegos cerrados que Juventus (0.1 pp); Bologna trae más victorias de las que dice su diferencial que Juventus (0.0 pp).
 - Ángulos. A favor de Juventus: Juventus domina más que Bologna en tiros o yardas (2.9 pp); Juventus ganó su último juego por mucho (2.1 pp).
