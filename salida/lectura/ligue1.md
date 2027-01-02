@@ -22,7 +22,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Marseille: récord 9-0-5, racha W3, últimos 10: 8-2 (anota 2.3, recibe 1.2). Osciladores: forma +0.33, ataque +0.64, defensa -0.25, diferencia últimos 5 +0.4, subiendo, RSI10 87.
 - Brest: récord 6-3-5, racha L2, últimos 10: 5-4, 1 empate (anota 1.7, recibe 1.1). Osciladores: forma +0.12, ataque +0.36, defensa -0.31, diferencia últimos 5 +0.7, estable, RSI10 71.
 - Entre ellos: Brest ganó 4 de 10.
-- Clima: 4 °C, viento 18 km/h, lluvia 1 %.
+- Clima: 4 °C, viento 18 km/h, lluvia 22 %.
 - Mercado: Brest pasó de 49.0 % a 45.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Brest: Brest domina más que Marseille en tiros o yardas (0.6 pp); Marseille viene con mejor conversión que Brest (0.2 pp).
 - Ángulos. A favor de Marseille: Brest viene frío y Marseille caliente (3.2 pp); Marseille llega con mejor racha que Brest: 3 victorias contra 2 derrotas (2.0 pp); Brest perdió su último juego y Marseille no (0.9 pp); Brest descansó más que Marseille (0.6 pp); Marseille ha ganado más juegos cerrados que Brest (0.2 pp); Brest perdió cerrado su último juego (0.1 pp); Marseille trae más victorias de las que dice su diferencial que Brest (0.0 pp).
@@ -53,14 +53,13 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Marcador esperado: Stade Rennais 1.9, Troyes 1.4 (total 3.3)
 - Ganador: Stade Rennais, 49.2 % (línea de la casa sin comisión)
 - Total: Under 3.5, 58.1 % (línea de la casa sin comisión)
-- Hándicap: Troyes +0.5, 50.5 % (línea de la casa sin comisión)
+- Hándicap: Troyes +0.5, 51.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Stade Rennais 54.9 %, marcador 2.1 a 1.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Stade Rennais: récord 7-2-5, racha W2, últimos 10: 4-5, 1 empate (anota 2.4, recibe 2.5). Osciladores: forma -0.20, ataque +0.30, defensa +0.67, diferencia últimos 5 -0.2, bajando, RSI10 47.
 - Troyes: récord 4-2-8, racha W1, últimos 10: 3-6, 1 empate (anota 0.9, recibe 1.5). Osciladores: forma +0.15, ataque +0.12, defensa -0.29, diferencia últimos 5 +0.7, subiendo, RSI10 31.
 - Entre ellos: Troyes ganó 0 de 4.
-- Clima: 5 °C, viento 8 km/h, lluvia 0 %.
 - Mercado: Troyes pasó de 37.4 % a 35.8 % desde la apertura; total de 2.5 a 3.5.
 - Ángulos. A favor de Stade Rennais: Stade Rennais domina más que Troyes en tiros o yardas (5.6 pp); Stade Rennais viene de ganarle a un fuerte y hoy enfrenta a un débil (0.8 pp); Troyes viene con mejor conversión que Stade Rennais (0.7 pp); Troyes descansó más que Stade Rennais (0.6 pp); Stade Rennais llega con mejor racha que Troyes: 2 victorias contra 1 victoria (0.5 pp); Stade Rennais ha ganado más juegos cerrados que Troyes (0.1 pp); Stade Rennais trae más victorias de las que dice su diferencial que Troyes (0.0 pp).
 - Ángulos. Del total: goles por tiro a puerta en sus juegos (-0.07 goles); volumen de tiros a puerta en sus juegos (+0.03 goles).
@@ -83,21 +82,21 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Toulouse gana**: 64.6 % de probabilidad, momio 1.50 (-200) en DraftKings, EV -3.1 %. Conviene desde 1.55 (-182). Monto: 1,000 MXN solo a 1.55 (-182) o mejor.
-- Pick 2, total: **Over 2.5**: 57.2 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -5.9 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
-- **El mejor de los dos: Toulouse gana.** Es más probable: 64.6 % contra 57.2 %; valor esperado -3.1 % contra -5.9 %. A su momio de hoy no conviene: solo desde 1.55.
+- Pick 2, total: **Over 2.5**: 58.1 % de probabilidad, momio 1.62 (-160) en DraftKings, EV -5.7 %. Conviene desde 1.73 (-137). Monto: 1,000 MXN solo a 1.73 (-137) o mejor.
+- **El mejor de los dos: Toulouse gana.** Es más probable: 64.6 % contra 58.1 %; valor esperado -3.1 % contra -5.7 %. A su momio de hoy no conviene: solo desde 1.55.
 
 **Predicciones**
 - Marcador esperado: Angers 0.9, Toulouse 2.1 (total 3.0)
 - Ganador: Toulouse, 64.6 % (línea de la casa sin comisión)
-- Total: Over 2.5, 57.2 % (línea de la casa sin comisión)
-- Hándicap: Angers +1.5, 58.1 % (línea de la casa sin comisión)
+- Total: Over 2.5, 58.1 % (línea de la casa sin comisión)
+- Hándicap: Angers +1.5, 58.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Toulouse 58.9 %, marcador 0.8 a 1.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Angers: récord 3-2-9, racha W1, últimos 10: 2-7, 1 empate (anota 0.9, recibe 2.5). Osciladores: forma -0.10, ataque +0.39, defensa +0.79, diferencia últimos 5 -0.8, estable, RSI10 14.
 - Toulouse: récord 4-6-4, racha D1, últimos 10: 4-2, 4 empates (anota 1.6, recibe 1.3). Osciladores: forma +0.20, ataque +0.46, defensa -0.13, diferencia últimos 5 +0.5, subiendo, RSI10 64.
 - Entre ellos: Toulouse ganó 3 de 6.
-- Clima: 7 °C, viento 15 km/h, lluvia 48 %.
+- Clima: 7 °C, viento 16 km/h, lluvia 48 %.
 - Mercado: Toulouse pasó de 79.3 % a 80.0 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Angers: Toulouse viene con mejor conversión que Angers (0.6 pp); Toulouse descansó más que Angers (0.6 pp); Angers llega con mejor racha que Toulouse: 1 victoria contra sin racha (empató) (0.5 pp); Angers trae más victorias de las que dice su diferencial que Toulouse (0.0 pp).
 - Ángulos. A favor de Toulouse: Toulouse domina más que Angers en tiros o yardas (3.8 pp); Angers acaba de cortar una racha de derrotas (2.0 pp); Toulouse ha ganado más juegos cerrados que Angers (0.2 pp).
@@ -109,7 +108,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Over 2.5**
 - A favor: sus últimos 10 juegos promedian 3.2 en total.
-- En contra: nuestro modelo por su cuenta le da 48.8 %; al momio de hoy (1.65) el valor esperado es -5.9 %.
+- En contra: nuestro modelo por su cuenta le da 48.8 %; al momio de hoy (1.62) el valor esperado es -5.7 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -135,7 +134,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Nice: récord 6-2-6, racha L2, últimos 10: 6-4 (anota 2.1, recibe 1.4). Osciladores: forma +0.25, ataque +1.47, defensa -0.07, diferencia últimos 5 +0.8, subiendo, RSI10 73.
 - AS Monaco: récord 6-5-3, racha L1, últimos 10: 3-3, 4 empates (anota 1.5, recibe 1.6). Osciladores: forma -0.23, ataque -0.21, defensa +0.39, diferencia últimos 5 -0.1, bajando, RSI10 44.
 - Entre ellos: AS Monaco ganó 4 de 10.
-- Clima: 11 °C, viento 19 km/h, lluvia 0 %.
+- Clima: 11 °C, viento 18 km/h, lluvia 0 %.
 - Mercado: AS Monaco pasó de 64.8 % a 63.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AS Monaco: Nice descansó más que AS Monaco (0.6 pp); AS Monaco llega con mejor racha que Nice: 1 derrota contra 2 derrotas (0.5 pp); AS Monaco ha ganado más juegos cerrados que Nice (0.4 pp); Nice perdió cerrado su último juego (0.1 pp); AS Monaco trae más victorias de las que dice su diferencial que Nice (0.0 pp).
 - Ángulos. A favor de Nice: Nice domina más que AS Monaco en tiros o yardas (1.1 pp); AS Monaco viene con mejor conversión que Nice (0.1 pp).
@@ -210,7 +209,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Lyon: récord 7-2-5, racha L1, últimos 10: 5-5 (anota 1.4, recibe 1.3). Osciladores: forma -0.12, ataque -0.12, defensa +0.08, diferencia últimos 5 -0.9, estable, RSI10 53.
 - Le Mans: récord 3-6-5, racha L1, últimos 10: 3-4, 3 empates (anota 1.0, recibe 1.6). Osciladores: forma +0.02, ataque -0.18, defensa -0.07, diferencia últimos 5 +0.8, estable, RSI10 25.
-- Clima: 6 °C, viento 9 km/h, lluvia 0 %.
+- Clima: 5 °C, viento 6 km/h, lluvia 0 %.
 - Mercado: Le Mans pasó de 33.4 % a 34.5 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Le Mans: el modelo eligió a Lyon, perdió y hoy lo vuelve a elegir (1.4 pp); Le Mans domina más que Lyon en tiros o yardas (0.3 pp); Le Mans ha ganado más juegos cerrados que Lyon (0.1 pp); Lyon perdió cerrado su último juego (0.1 pp); Le Mans trae más victorias de las que dice su diferencial que Lyon (0.0 pp).
 - Ángulos. A favor de Lyon: Le Mans trae sequía de anotación (0.7 pp); Le Mans descansó más que Lyon (0.6 pp); Le Mans viene con mejor conversión que Lyon (0.3 pp).
@@ -248,7 +247,6 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Le Havre AC: récord 2-2-10, racha W2, últimos 10: 2-8 (anota 1.2, recibe 2.4). Osciladores: forma -0.17, ataque +0.33, defensa +1.00, diferencia últimos 5 +0.1, bajando, RSI10 17.
 - Paris FC: récord 7-3-4, racha L1, últimos 10: 5-4, 1 empate (anota 1.5, recibe 1.1). Osciladores: forma -0.07, ataque +0.03, defensa +0.10, diferencia últimos 5 -0.4, estable, RSI10 64.
 - Entre ellos: Paris FC ganó 1 de 2.
-- Clima: 3 °C, viento 14 km/h, lluvia 0 %.
 - Mercado: Paris FC pasó de 85.7 % a 86.3 % desde la apertura; total de 2.5 a 3.5.
 - Ángulos. A favor de Le Havre AC: Le Havre AC llega con mejor racha que Paris FC: 2 victorias contra 1 derrota (1.5 pp); Paris FC perdió su último juego y Le Havre AC no (0.9 pp); Paris FC trae sequía de anotación (0.7 pp).
 - Ángulos. A favor de Paris FC: Paris FC domina más que Le Havre AC en tiros o yardas (5.6 pp); Le Havre AC viene con mejor conversión que Paris FC (0.4 pp); Paris FC ha ganado más juegos cerrados que Le Havre AC (0.4 pp); Paris FC trae más victorias de las que dice su diferencial que Le Havre AC (0.0 pp).
@@ -286,7 +284,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Strasbourg: récord 4-1-9, racha L2, últimos 10: 2-8 (anota 1.2, recibe 1.9). Osciladores: forma -0.40, ataque -0.39, defensa +0.15, diferencia últimos 5 -0.8, bajando, RSI10 32.
 - Lille: récord 6-4-4, racha L1, últimos 10: 3-4, 3 empates (anota 0.9, recibe 1.1). Osciladores: forma -0.25, ataque -0.31, defensa +0.57, diferencia últimos 5 -1.4, bajando, RSI10 38.
 - Entre ellos: Lille ganó 5 de 10.
-- Clima: 5 °C, viento 13 km/h, lluvia 31 %.
+- Clima: 5 °C, viento 14 km/h, lluvia 20 %.
 - Mercado: Lille pasó de 69.5 % a 67.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Lille: Strasbourg trae sequía de anotación (0.7 pp); Strasbourg descansó más que Lille (0.6 pp); Lille llega con mejor racha que Strasbourg: 1 derrota contra 2 derrotas (0.5 pp); Lille ha ganado más juegos cerrados que Strasbourg (0.3 pp); Strasbourg perdió cerrado su último juego (0.1 pp); Lille trae más victorias de las que dice su diferencial que Strasbourg (0.0 pp).
 - Ángulos. A favor de Strasbourg: Strasbourg domina más que Lille en tiros o yardas (5.6 pp); el modelo eligió a Lille, perdió y hoy lo vuelve a elegir (1.4 pp); Lille viene con mejor conversión que Strasbourg (0.8 pp).
@@ -309,33 +307,33 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Paris Saint-Germain gana**: 60.5 % de probabilidad, momio 1.61 (-165) en DraftKings, EV -2.8 %. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
-- Pick 2, total: **Under 3.5**: 54.7 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.8 %. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
-- **El mejor de los dos: Paris Saint-Germain gana.** Es más probable: 60.5 % contra 54.7 %; valor esperado -2.8 % contra -4.8 %. A su momio de hoy no conviene: solo desde 1.66.
+- Pick 1, moneyline: **Paris Saint-Germain gana**: 61.7 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -3.1 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
+- Pick 2, total: **Under 3.5**: 52.0 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -6.3 %. Conviene desde 1.93 (-108). Monto: 1,000 MXN solo a 1.93 (-108) o mejor.
+- **El mejor de los dos: Paris Saint-Germain gana.** Es más probable: 61.7 % contra 52.0 %; valor esperado -3.1 % contra -6.3 %. A su momio de hoy no conviene: solo desde 1.63.
 
 **Predicciones**
-- Marcador esperado: Paris Saint-Germain 2.3, Lens 1.2 (total 3.5)
-- Ganador: Paris Saint-Germain, 60.5 % (línea de la casa sin comisión)
-- Total: Under 3.5, 54.7 % (línea de la casa sin comisión)
-- Hándicap: Paris Saint-Germain -0.5, 59.9 % (línea de la casa sin comisión)
+- Marcador esperado: Paris Saint-Germain 2.3, Lens 1.2 (total 3.6)
+- Ganador: Paris Saint-Germain, 61.7 % (línea de la casa sin comisión)
+- Total: Under 3.5, 52.0 % (línea de la casa sin comisión)
+- Hándicap: Lens +1.5, 59.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Paris Saint-Germain 49.4 %, marcador 1.7 a 1.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Paris Saint-Germain: récord 11-2-1, racha W11, últimos 10: 10-0 (anota 2.5, recibe 0.6). Osciladores: forma +0.33, ataque +0.25, defensa -0.40, diferencia últimos 5 +0.5, subiendo, RSI10 100.
 - Lens: récord 6-2-6, racha W1, últimos 10: 5-4, 1 empate (anota 1.7, recibe 1.3). Osciladores: forma +0.00, ataque -0.19, defensa -0.10, diferencia últimos 5 -0.1, estable, RSI10 67.
 - Entre ellos: Lens ganó 1 de 10.
-- Clima: 2 °C, viento 14 km/h, lluvia 79 %.
-- Mercado: Lens pasó de 26.3 % a 24.7 % desde la apertura; total quieto en 3.5.
+- Clima: 2 °C, viento 20 km/h, lluvia 82 %.
+- Mercado: Lens pasó de 26.3 % a 23.9 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Lens: Paris Saint-Germain viene con mejor conversión que Lens (0.5 pp).
 - Ángulos. A favor de Paris Saint-Germain: Paris Saint-Germain domina más que Lens en tiros o yardas (3.3 pp); Paris Saint-Germain llega con mejor racha que Lens: 5 o más victorias contra 1 victoria (2.0 pp); Paris Saint-Germain trae 5 o más victorias seguidas (1.2 pp); Paris Saint-Germain ha ganado más juegos cerrados que Lens (0.4 pp); Paris Saint-Germain trae más victorias de las que dice su diferencial que Lens (0.0 pp).
 - Ángulos. Del total: goles por tiro a puerta en sus juegos (+0.03 goles); volumen de tiros a puerta en sus juegos (+0.05 goles).
 
 **Por qué Paris Saint-Germain gana**
-- A favor: últimos 10: 10 ganados contra 5 del rival; la suma de ángulos va a favor (+5.2 pp); la línea se movió 1.6 puntos hacia este lado.
-- En contra: nuestro modelo por su cuenta le da 49.4 %; al momio de hoy (1.61) el valor esperado es -2.8 %.
+- A favor: últimos 10: 10 ganados contra 5 del rival; la suma de ángulos va a favor (+5.2 pp); la línea se movió 2.4 puntos hacia este lado.
+- En contra: nuestro modelo por su cuenta le da 49.4 %; al momio de hoy (1.57) el valor esperado es -3.1 %.
 
 **Por qué Under 3.5**
 - A favor: nuestro modelo por su cuenta le da 65.6 %; sus últimos 10 juegos promedian 3.0 en total.
-- En contra: al momio de hoy (1.74) el valor esperado es -4.8 %; es casi un volado: 54.7 %.
+- En contra: al momio de hoy (1.80) el valor esperado es -6.3 %; es casi un volado: 52.0 %.
 
 _Lectura preliminar: se fija el día del partido._

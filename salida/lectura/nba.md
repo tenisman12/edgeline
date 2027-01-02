@@ -242,10 +242,10 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - **El mejor de los dos: Cleveland Cavaliers gana.** Es más probable: 57.1 % contra 50.6 %; valor esperado -4.0 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.76.
 
 **Predicciones**
-- Marcador esperado: Cleveland Cavaliers 110.5, Charlotte Hornets 107.0 (total 217.5)
+- Marcador esperado: Cleveland Cavaliers 110.0, Charlotte Hornets 107.5 (total 217.5)
 - Ganador: Cleveland Cavaliers, 57.1 % (línea de la casa sin comisión)
 - Total: Under 217.5, 50.6 % (línea de la casa sin comisión)
-- Hándicap: Charlotte Hornets +3.5, 51.5 % (línea de la casa sin comisión)
+- Hándicap: Cleveland Cavaliers -2.5, 50.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Cleveland Cavaliers 51.1 %, marcador 108.7 a 109.9 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -253,7 +253,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Charlotte Hornets: récord 14-19, racha L1, últimos 10: 8-2 (anota 111.9, recibe 104.7). Osciladores: forma +0.38, ataque +0.03, defensa -0.04, diferencia últimos 5 +7.5, subiendo, RSI10 76.
 - Entre ellos: Charlotte Hornets ganó 5 de 16.
 - Bajas. Cleveland Cavaliers: Jaylon Tyson (Out), Jarrett Allen (Day-To-Day), Ernest Udeh Jr. (Day-To-Day), Nae'Qwan Tomlin (Out). Charlotte Hornets: Kon Knueppel (Out), Coby White (Out).
-- Mercado: Charlotte Hornets pasó de 43.6 % a 42.9 % desde la apertura; total de 220.5 a 217.5; 78 % de los boletos al ganador van con Cleveland Cavaliers; 88 % de los boletos del total van al Over.
+- Mercado: Charlotte Hornets pasó de 43.6 % a 42.9 % desde la apertura; total de 220.5 a 217.5; 77 % de los boletos al ganador van con Cleveland Cavaliers; 87 % de los boletos del total van al Over.
 - Ángulos. A favor de Charlotte Hornets: Charlotte Hornets perdió su último juego y Cleveland Cavaliers no (1.1 pp); Charlotte Hornets perdió su último juego por 20 o más (0.7 pp); Cleveland Cavaliers ha ganado más juegos cerrados que Charlotte Hornets (0.6 pp); Cleveland Cavaliers llega con mejor racha que Charlotte Hornets: 1 victoria contra 1 derrota (0.4 pp); Cleveland Cavaliers perdió el último cruce contra Charlotte Hornets (0.2 pp); a Charlotte Hornets le acaban de cortar una racha de victorias (0.0 pp).
 - Ángulos. A favor de Cleveland Cavaliers: Charlotte Hornets viene con mejor conversión que Cleveland Cavaliers (2.2 pp); Charlotte Hornets ha rendido más de lo que esperaba el modelo que Cleveland Cavaliers en sus últimos 10 (1.9 pp); Charlotte Hornets trae más victorias de las que dice su diferencial que Cleveland Cavaliers (0.7 pp).
 - Ángulos. Del total: tras paliza (-0.46 puntos); triples en sus juegos contra su temporada (+0.24 puntos); posesiones en sus juegos (-3.18 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos contra lo normal (+0.31 puntos).
@@ -291,7 +291,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Denver Nuggets: récord 19-13, racha W1, últimos 10: 7-3 (anota 120.1, recibe 110.5). Osciladores: forma +0.05, ataque +0.02, defensa -0.05, diferencia últimos 5 +8.1, estable, RSI10 82.
 - Entre ellos: Denver Nuggets ganó 1 de 8.
 - Bajas. New York Knicks: Landry Shamet (Day-To-Day), Jordan Clarkson (Out), OG Anunoby (Day-To-Day), Miles McBride (Out), Mohamed Diawara (Out). Denver Nuggets: Kris Dunn (Suspension), Derrick Jones Jr. (Out), Rui Hachimura (Out), Spencer Jones (Out).
-- Mercado: Denver Nuggets pasó de 61.2 % a 63.0 % desde la apertura; total de 222.5 a 225.5; 83 % de los boletos al ganador van con Denver Nuggets; 80 % de los boletos del total van al Over.
+- Mercado: Denver Nuggets pasó de 61.2 % a 63.0 % desde la apertura; total de 222.5 a 225.5; 82 % de los boletos al ganador van con Denver Nuggets; 79 % de los boletos del total van al Over.
 - Ángulos. A favor de Denver Nuggets: tercer juego de New York Knicks en 4 noches (3.1 pp).
 - Ángulos. A favor de New York Knicks: Denver Nuggets trae más minutos fuera por lesión que New York Knicks (3.7 pp); New York Knicks juega su partido 3 seguido de visita (3.6 pp); Denver Nuggets trae más victorias de las que dice su diferencial que New York Knicks (2.2 pp); Denver Nuggets viene con mejor conversión que New York Knicks (1.9 pp); Denver Nuggets ha rendido más de lo que esperaba el modelo que New York Knicks en sus últimos 10 (1.9 pp); Denver Nuggets ha ganado más juegos cerrados que New York Knicks (1.2 pp); New York Knicks perdió su último juego y Denver Nuggets no (1.1 pp); Denver Nuggets juega en su altitud (0.7 pp); Denver Nuggets llega con mejor racha que New York Knicks: 1 victoria contra 1 derrota (0.4 pp).
 - Ángulos. Del total: tercer juego en 4 noches (+0.45 puntos); altitud (Denver, Utah) (+2.53 puntos); gira del visitante 3+ (+0.99 puntos); triples en sus juegos contra su temporada (-0.11 puntos); posesiones en sus juegos (-1.35 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos contra lo normal (+0.28 puntos).
@@ -329,7 +329,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Indiana Pacers: récord 15-19, racha L1, últimos 10: 6-4 (anota 115.2, recibe 112.9). Osciladores: forma +0.28, ataque +0.01, defensa -0.04, diferencia últimos 5 -2.3, subiendo, RSI10 58.
 - Entre ellos: Indiana Pacers ganó 2 de 8.
 - Bajas. Minnesota Timberwolves: Terrence Shannon Jr. (Out), Bones Hyland (Out), Jaylen Clark (Out), Jonathan Kuminga (Out), Joan Beringer (Out). Indiana Pacers: Quenton Jackson (Out), Tyrese Haliburton (Out), Ben Sheppard (Out).
-- Mercado: Indiana Pacers pasó de 45.5 % a 42.9 % desde la apertura; total de 227.5 a 226.5; 85 % de los boletos al ganador van con Minnesota Timberwolves; 81 % de los boletos del total van al Over.
+- Mercado: Indiana Pacers pasó de 45.5 % a 42.9 % desde la apertura; total de 227.5 a 226.5; 84 % de los boletos al ganador van con Minnesota Timberwolves; 79 % de los boletos del total van al Over.
 - Ángulos. A favor de Indiana Pacers: Indiana Pacers perdió su último juego por 20 o más (0.7 pp); el modelo eligió a Minnesota Timberwolves, perdió y hoy lo vuelve a elegir (0.1 pp).
 - Ángulos. A favor de Minnesota Timberwolves: Indiana Pacers viene con mejor conversión que Minnesota Timberwolves (2.1 pp); Indiana Pacers ha rendido más de lo que esperaba el modelo que Minnesota Timberwolves en sus últimos 10 (1.9 pp); Indiana Pacers ha ganado más juegos cerrados que Minnesota Timberwolves (0.6 pp); Indiana Pacers trae más victorias de las que dice su diferencial que Minnesota Timberwolves (0.1 pp).
 - Ángulos. Del total: tras paliza (-0.46 puntos); triples en sus juegos contra su temporada (-0.12 puntos); posesiones en sus juegos (-0.12 puntos); tasa de triples de los dos (-0.09 puntos); choque de ritmos contra lo normal (+0.04 puntos).
@@ -351,15 +351,15 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 230.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1, total: **Under 231.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 - Pick 2, moneyline: **Miami Heat gana**: 68.5 % de probabilidad, momio 1.40 (-249) en DraftKings, EV -4.0 %. Conviene desde 1.46 (-217). Monto: 1,000 MXN solo a 1.46 (-217) o mejor.
-- **El mejor de los dos: Over 230.5.** Aunque es menos probable: 51.1 % contra 68.5 %; el otro paga muy poco (1.40); valor esperado -4.5 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.96.
+- **El mejor de los dos: Under 231.5.** Aunque es menos probable: 51.1 % contra 68.5 %; el otro paga muy poco (1.40); valor esperado -4.5 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.96.
 
 **Predicciones**
-- Marcador esperado: Miami Heat 118.5, New Orleans Pelicans 112.0 (total 230.5)
+- Marcador esperado: Miami Heat 119.0, New Orleans Pelicans 112.5 (total 231.5)
 - Ganador: Miami Heat, 68.5 % (línea de la casa sin comisión)
-- Total: Over 230.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: New Orleans Pelicans +6.5, 50.0 % (línea de la casa sin comisión)
+- Total: Under 231.5, 51.1 % (línea de la casa sin comisión)
+- Hándicap: Miami Heat -6.5, 51.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Miami Heat 74.4 %, marcador 118.3 a 110.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -367,14 +367,14 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - New Orleans Pelicans: récord 8-28, racha L10, últimos 10: 0-10 (anota 102.5, recibe 111.9). Osciladores: forma -0.30, ataque -0.11, defensa -0.07, diferencia últimos 5 -2.5, bajando, RSI10 0.
 - Entre ellos: New Orleans Pelicans ganó 1 de 8.
 - Bajas. Miami Heat: Pelle Larsson (Day-To-Day), Tim Hardaway Jr. (Day-To-Day). New Orleans Pelicans: Herbert Jones (Day-To-Day), Saddiq Bey (Day-To-Day), Zion Williamson (Day-To-Day), Michael Porter Jr. (Day-To-Day).
-- Mercado: New Orleans Pelicans pasó de 33.1 % a 31.5 % desde la apertura; total de 231.5 a 230.5; 97 % de los boletos al ganador van con Miami Heat; 59 % de los boletos del total van al Over.
+- Mercado: New Orleans Pelicans pasó de 33.1 % a 31.5 % desde la apertura; total quieto en 231.5; 96 % de los boletos al ganador van con Miami Heat; 58 % de los boletos del total van al Over.
 - Ángulos. A favor de Miami Heat: Miami Heat juega su partido 3 seguido de visita (3.6 pp); tercer juego de New Orleans Pelicans en 4 noches (3.1 pp); cuarto juego de New Orleans Pelicans en 6 noches (2.6 pp); New Orleans Pelicans viene con mejor conversión que Miami Heat (0.2 pp).
 - Ángulos. A favor de New Orleans Pelicans: Miami Heat ha ganado más juegos cerrados que New Orleans Pelicans (2.4 pp); Miami Heat trae más victorias de las que dice su diferencial que New Orleans Pelicans (2.4 pp); Miami Heat ha rendido más de lo que esperaba el modelo que New Orleans Pelicans en sus últimos 10 (0.5 pp).
 - Ángulos. Del total: tercer juego en 4 noches (+0.45 puntos); gira del visitante 3+ (+0.99 puntos); los dos frios (+2.35 puntos); triples en sus juegos contra su temporada (+0.38 puntos); posesiones en sus juegos (-2.54 puntos); tasa de triples de los dos (+0.14 puntos); choque de ritmos contra lo normal (-0.27 puntos).
 
-**Por qué Over 230.5**
-- A favor: los ángulos del total suman +1.50.
-- En contra: nuestro modelo por su cuenta le da 46.5 %; sus últimos 10 juegos promedian 223.2 en total; la línea del total pasó de 231.5 a 230.5; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
+**Por qué Under 231.5**
+- A favor: nuestro modelo por su cuenta le da 55.5 %; sus últimos 10 juegos promedian 223.2 en total.
+- En contra: los ángulos del total suman +1.50; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 **Por qué Miami Heat gana**
 - A favor: nuestro modelo por su cuenta le da 74.4 %; últimos 10: 4 ganados contra 0 del rival; la suma de ángulos va a favor (+1.6 pp); la línea se movió 1.6 puntos hacia este lado.
@@ -387,7 +387,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Dallas Mavericks @ Atlanta Hawks
 2027-01-02, 18:30 h CDMX · State Farm Arena
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): falta el resultado de Dallas Mavericks contra Houston Rockets del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 224.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 - Pick 2, moneyline: **Atlanta Hawks gana**: 67.5 % de probabilidad, momio 1.42 (-237) en DraftKings, EV -3.9 %. Conviene desde 1.49 (-204). Monto: 1,000 MXN solo a 1.49 (-204) o mejor.
@@ -405,7 +405,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Atlanta Hawks: récord 20-13, racha W2, últimos 10: 6-4 (anota 113.0, recibe 113.1). Osciladores: forma +0.03, ataque -0.01, defensa +0.00, diferencia últimos 5 +1.0, estable, RSI10 50.
 - Entre ellos: Atlanta Hawks ganó 4 de 8.
 - Bajas. Dallas Mavericks: Daniel Gafford (Day-To-Day), Caleb Martin (Day-To-Day), Cooper Flagg (Day-To-Day), Tobi Lawal (Out), Kyrie Irving (Out). Atlanta Hawks: Jock Landale (Out), Mouhamed Gueye (Out), Aaron Wiggins (Out), Jalen Johnson (Out), Asa Newell (Out).
-- Mercado: la línea del ganador no se ha movido; total de 225.5 a 224.5; 59 % de los boletos al ganador van con Atlanta Hawks; 85 % de los boletos del total van al Over.
+- Mercado: la línea del ganador no se ha movido; total de 225.5 a 224.5; 59 % de los boletos al ganador van con Atlanta Hawks; 84 % de los boletos del total van al Over.
 - Ángulos. A favor de Atlanta Hawks: Dallas Mavericks ha rendido más de lo que esperaba el modelo que Atlanta Hawks en sus últimos 10 (1.4 pp); Dallas Mavericks viene con mejor conversión que Atlanta Hawks (1.2 pp).
 - Ángulos. A favor de Dallas Mavericks: Atlanta Hawks ha ganado más juegos cerrados que Dallas Mavericks (2.4 pp); Atlanta Hawks trae más victorias de las que dice su diferencial que Dallas Mavericks (0.0 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.38 puntos); posesiones en sus juegos (-2.66 puntos); tasa de triples de los dos (+0.34 puntos); choque de ritmos contra lo normal (+0.05 puntos).
@@ -443,7 +443,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Chicago Bulls: récord 13-20, racha L3, últimos 10: 4-6 (anota 116.6, recibe 114.3). Osciladores: forma +0.07, ataque +0.00, defensa -0.07, diferencia últimos 5 +6.3, estable, RSI10 58.
 - Entre ellos: Chicago Bulls ganó 4 de 8.
 - Bajas. Los Angeles Lakers: Walker Kessler (Day-To-Day), Chris Manon (Day-To-Day). Chicago Bulls: Josh Giddey (Day-To-Day), Tobe Awaka (Day-To-Day), Jalen Smith (Out).
-- Mercado: Chicago Bulls pasó de 27.1 % a 29.0 % desde la apertura; total de 232.5 a 233.5; 96 % de los boletos al ganador van con Los Angeles Lakers; 74 % de los boletos del total van al Over.
+- Mercado: Chicago Bulls pasó de 27.1 % a 29.0 % desde la apertura; total de 232.5 a 233.5; 95 % de los boletos al ganador van con Los Angeles Lakers; 73 % de los boletos del total van al Over.
 - Ángulos. A favor de Chicago Bulls: Chicago Bulls descansó más que Los Angeles Lakers (3.2 pp); Los Angeles Lakers trae más victorias de las que dice su diferencial que Chicago Bulls (2.4 pp); Los Angeles Lakers llega con mejor racha que Chicago Bulls: 3 victorias contra 3 derrotas (1.3 pp); Chicago Bulls perdió su último juego y Los Angeles Lakers no (1.1 pp); Chicago Bulls viene frío y Los Angeles Lakers caliente (0.7 pp); Los Angeles Lakers ha rendido más de lo que esperaba el modelo que Chicago Bulls en sus últimos 10 (0.6 pp); Los Angeles Lakers viene con mejor conversión que Chicago Bulls (0.5 pp).
 - Ángulos. A favor de Los Angeles Lakers: Los Angeles Lakers juega su partido 2 seguido de visita (1.8 pp); Chicago Bulls ha ganado más juegos cerrados que Los Angeles Lakers (0.0 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.15 puntos); posesiones en sus juegos (+0.37 puntos); tasa de triples de los dos (+0.19 puntos); choque de ritmos contra lo normal (+0.07 puntos).
@@ -463,7 +463,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Utah Jazz @ Oklahoma City Thunder
 2027-01-02, 19:00 h CDMX · Paycom Center
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): falta el resultado de Utah Jazz contra Boston Celtics del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Under 230.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 - Pick 2, moneyline: **Oklahoma City Thunder gana**: 82.6 % de probabilidad, momio 1.16 (-621) en DraftKings, EV -4.0 %. Conviene desde 1.22 (-455). Monto: 1,000 MXN solo a 1.22 (-455) o mejor.
@@ -481,7 +481,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Oklahoma City Thunder: récord 20-14, racha W5, últimos 10: 8-2 (anota 114.6, recibe 109.0). Osciladores: forma +0.23, ataque +0.01, defensa -0.01, diferencia últimos 5 +7.7, subiendo, RSI10 78.
 - Entre ellos: Oklahoma City Thunder ganó 14 de 16.
 - Bajas. Utah Jazz: Jaxson Hayes (Day-To-Day), Ace Bailey (Day-To-Day), Josh Green (Out), Jusuf Nurkic (Out), Chucky Hepburn (Day-To-Day). Oklahoma City Thunder: Chet Holmgren (Out), Ajay Mitchell (Out), Jalen Williams (Out), Thomas Sorber (Out), Cason Wallace (Out).
-- Mercado: Oklahoma City Thunder pasó de 81.8 % a 82.6 % desde la apertura; total de 231.5 a 230.5; 97 % de los boletos al ganador van con Oklahoma City Thunder; 66 % de los boletos del total van al Over.
+- Mercado: Oklahoma City Thunder pasó de 81.8 % a 82.6 % desde la apertura; total de 231.5 a 230.5; 97 % de los boletos al ganador van con Oklahoma City Thunder; 64 % de los boletos del total van al Over.
 - Ángulos. A favor de Oklahoma City Thunder: Utah Jazz ha ganado más juegos cerrados que Oklahoma City Thunder (1.2 pp).
 - Ángulos. A favor de Utah Jazz: Oklahoma City Thunder viene con mejor conversión que Utah Jazz (1.6 pp); Oklahoma City Thunder trae más victorias de las que dice su diferencial que Utah Jazz (1.6 pp); Oklahoma City Thunder ha rendido más de lo que esperaba el modelo que Utah Jazz en sus últimos 10 (1.5 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (+0.28 puntos); posesiones en sus juegos (-3.14 puntos); tasa de triples de los dos (+0.27 puntos); choque de ritmos contra lo normal (+0.04 puntos).
@@ -504,14 +504,14 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 225.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
-- Pick 2, moneyline: **Golden State Warriors gana**: 73.9 % de probabilidad, momio 1.30 (-334) en DraftKings, EV -4.0 %. Conviene desde 1.36 (-278). Monto: 1,000 MXN solo a 1.36 (-278) o mejor.
-- **El mejor de los dos: Over 225.5.** Aunque es menos probable: 51.1 % contra 73.9 %; el otro paga muy poco (1.30); valor esperado -4.5 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.96.
+- Pick 2, moneyline: **Golden State Warriors gana**: 73.3 % de probabilidad, momio 1.31 (-322) en DraftKings, EV -3.9 %. Conviene desde 1.37 (-270). Monto: 1,000 MXN solo a 1.37 (-270) o mejor.
+- **El mejor de los dos: Over 225.5.** Aunque es menos probable: 51.1 % contra 73.3 %; el otro paga muy poco (1.31); valor esperado -4.5 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.96.
 
 **Predicciones**
-- Marcador esperado: Brooklyn Nets 108.5, Golden State Warriors 117.0 (total 225.5)
-- Ganador: Golden State Warriors, 73.9 % (línea de la casa sin comisión)
+- Marcador esperado: Brooklyn Nets 109.0, Golden State Warriors 116.5 (total 225.5)
+- Ganador: Golden State Warriors, 73.3 % (línea de la casa sin comisión)
 - Total: Over 225.5, 51.1 % (línea de la casa sin comisión)
-- Hándicap: Brooklyn Nets +8.5, 50.4 % (línea de la casa sin comisión)
+- Hándicap: Golden State Warriors -7.5, 51.3 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Golden State Warriors 61.6 %, marcador 109.0 a 111.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -519,7 +519,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Golden State Warriors: récord 17-17, racha W1, últimos 10: 3-7 (anota 111.6, recibe 115.7). Osciladores: forma -0.17, ataque -0.01, defensa +0.01, diferencia últimos 5 -0.8, estable, RSI10 23.
 - Entre ellos: Golden State Warriors ganó 5 de 8.
 - Bajas. Brooklyn Nets: Nolan Traore (Out). Golden State Warriors: De'Anthony Melton (Out), Gary Payton II (Out), Stephen Curry (Day-To-Day), Brandin Podziemski (Out), Jimmy Butler III (Out).
-- Mercado: Golden State Warriors pasó de 74.6 % a 73.9 % desde la apertura; total quieto en 225.5; 95 % de los boletos al ganador van con Golden State Warriors; 77 % de los boletos del total van al Over.
+- Mercado: Golden State Warriors pasó de 74.6 % a 73.3 % desde la apertura; total quieto en 225.5; 95 % de los boletos al ganador van con Golden State Warriors; 74 % de los boletos del total van al Over.
 - Ángulos. A favor de Brooklyn Nets: Golden State Warriors trae más minutos fuera por lesión que Brooklyn Nets (5.6 pp); Brooklyn Nets juega su partido 4 seguido de visita (5.3 pp); Brooklyn Nets ganó su último juego por mucho (1.4 pp); Golden State Warriors ha ganado más juegos cerrados que Brooklyn Nets (1.2 pp); Golden State Warriors trae más victorias de las que dice su diferencial que Brooklyn Nets (0.7 pp).
 - Ángulos. A favor de Golden State Warriors: Golden State Warriors descansó más que Brooklyn Nets (3.2 pp); Brooklyn Nets ha rendido más de lo que esperaba el modelo que Golden State Warriors en sus últimos 10 (1.9 pp); Brooklyn Nets viene con mejor conversión que Golden State Warriors (1.6 pp); Golden State Warriors viene de ganarle a un fuerte y hoy enfrenta a un débil (1.5 pp).
 - Ángulos. Del total: gira del visitante 3+ (+0.99 puntos); tras paliza (-0.46 puntos); triples en sus juegos contra su temporada (-0.37 puntos); posesiones en sus juegos (-2.87 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos contra lo normal (+0.09 puntos).
@@ -530,7 +530,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Golden State Warriors gana**
 - A favor: nuestro modelo por su cuenta le da 61.6 %.
-- En contra: últimos 10: 3 ganados contra 5 del rival; la línea se movió 0.7 puntos hacia el rival; al momio de hoy (1.30) el valor esperado es -4.0 %.
+- En contra: últimos 10: 3 ganados contra 5 del rival; la línea se movió 1.3 puntos hacia el rival; al momio de hoy (1.31) el valor esperado es -3.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -557,7 +557,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Phoenix Suns: récord 18-16, racha W3, últimos 10: 8-2 (anota 113.2, recibe 109.0). Osciladores: forma +0.40, ataque +0.01, defensa -0.05, diferencia últimos 5 -0.0, subiendo, RSI10 68.
 - Entre ellos: Phoenix Suns ganó 12 de 19.
 - Bajas. Sacramento Kings: De'Andre Hunter (Day-To-Day), Leaky Black (Out), Gabe Vincent (Out), Ben Simmons (Out). Phoenix Suns: Koa Peat (Out), Dillon Brooks (Out), Mark Williams (Out).
-- Mercado: Phoenix Suns pasó de 84.5 % a 83.5 % desde la apertura; total de 224.5 a 225.5; 98 % de los boletos al ganador van con Phoenix Suns; 76 % de los boletos del total van al Over.
+- Mercado: Phoenix Suns pasó de 84.5 % a 83.5 % desde la apertura; total de 224.5 a 225.5; 98 % de los boletos al ganador van con Phoenix Suns; 73 % de los boletos del total van al Over.
 - Ángulos. A favor de Phoenix Suns: Phoenix Suns enfrenta hoy a un débil y después a un fuerte (1.6 pp); Sacramento Kings perdió el último cruce contra Phoenix Suns (0.2 pp); Sacramento Kings ha ganado más juegos cerrados que Phoenix Suns (0.0 pp).
 - Ángulos. A favor de Sacramento Kings: tercer juego de Phoenix Suns en 4 noches (3.1 pp); cuarto juego de Phoenix Suns en 6 noches (2.6 pp); Phoenix Suns trae más victorias de las que dice su diferencial que Sacramento Kings (2.4 pp); Phoenix Suns ha rendido más de lo que esperaba el modelo que Sacramento Kings en sus últimos 10 (1.9 pp); Phoenix Suns viene con mejor conversión que Sacramento Kings (1.4 pp); Phoenix Suns llega con mejor racha que Sacramento Kings: 3 victorias contra 5 o más derrotas (1.3 pp); Sacramento Kings perdió su último juego y Phoenix Suns no (1.1 pp); Sacramento Kings perdió su último juego por 20 o más (0.7 pp); Sacramento Kings viene frío y Phoenix Suns caliente (0.7 pp); Sacramento Kings trae 5 o más derrotas seguidas (0.2 pp).
 - Ángulos. Del total: tercer juego en 4 noches (+0.45 puntos); tras paliza (-0.46 puntos); triples en sus juegos contra su temporada (+0.12 puntos); posesiones en sus juegos (-3.04 puntos); tasa de triples de los dos (-0.23 puntos); choque de ritmos contra lo normal (+0.31 puntos).
@@ -577,7 +577,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Boston Celtics @ Portland Trail Blazers
 2027-01-02, 21:00 h CDMX · Moda Center
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): falta el resultado de Boston Celtics contra Utah Jazz del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Boston Celtics gana**: 53.0 % de probabilidad, momio 1.81 (-124) en DraftKings, EV -4.2 %. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
 - Pick 2, total: **Over 221.5**: 50.6 % de probabilidad, momio 1.89 (-113) en DraftKings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
@@ -595,7 +595,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Portland Trail Blazers: récord 18-15, racha W1, últimos 10: 3-7 (anota 108.8, recibe 114.2). Osciladores: forma -0.30, ataque -0.04, defensa +0.05, diferencia últimos 5 -6.5, bajando, RSI10 28.
 - Entre ellos: Portland Trail Blazers ganó 1 de 9.
 - Bajas. Boston Celtics: Paul George (Day-To-Day), Jayson Tatum (Day-To-Day), Mitchell Robinson (Day-To-Day), Devin Carter (Day-To-Day). Portland Trail Blazers: Ja Morant (Day-To-Day), Chris Youngblood (Day-To-Day), Vit Krejci (Out), Shaedon Sharpe (Out).
-- Mercado: Portland Trail Blazers pasó de 43.6 % a 47.0 % desde la apertura; total de 215.5 a 221.5; 87 % de los boletos al ganador van con Boston Celtics; 87 % de los boletos del total van al Over.
+- Mercado: Portland Trail Blazers pasó de 43.6 % a 47.0 % desde la apertura; total de 215.5 a 221.5; 86 % de los boletos al ganador van con Boston Celtics; 83 % de los boletos del total van al Over.
 - Ángulos. A favor de Boston Celtics: Portland Trail Blazers trae más victorias de las que dice su diferencial que Boston Celtics (0.2 pp); Portland Trail Blazers perdió el último cruce contra Boston Celtics (0.2 pp).
 - Ángulos. A favor de Portland Trail Blazers: Boston Celtics viene con mejor conversión que Portland Trail Blazers (2.2 pp); Boston Celtics ha rendido más de lo que esperaba el modelo que Portland Trail Blazers en sus últimos 10 (1.9 pp); Boston Celtics ha ganado más juegos cerrados que Portland Trail Blazers (1.2 pp).
 - Ángulos. Del total: triples en sus juegos contra su temporada (-0.06 puntos); posesiones en sus juegos (+2.41 puntos); tasa de triples de los dos (+0.43 puntos); choque de ritmos contra lo normal (-0.05 puntos).
@@ -615,7 +615,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Detroit Pistons @ Denver Nuggets
 2027-01-03, 16:00 h CDMX · Ball Arena
 
-**EN REVISIÓN: no jugar todavía Detroit Pistons gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Detroit Pistons gana.** Falta el resultado de Detroit Pistons contra Orlando Magic del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Detroit Pistons gana**: 51.6 % de probabilidad, sin momio todavía. Conviene desde 1.94 (-106). Monto: 0 MXN hasta que se corrija el dato.
 - Total: todavía no hay línea; nuestro modelo espera 222.9: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
@@ -644,7 +644,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Charlotte Hornets @ Milwaukee Bucks
 2027-01-03, 16:30 h CDMX · Fiserv Forum
 
-**EN REVISIÓN: no jugar todavía Charlotte Hornets gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Charlotte Hornets gana.** Falta el resultado de Milwaukee Bucks contra Philadelphia 76ers del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Charlotte Hornets gana**: 68.9 % de probabilidad, sin momio todavía. Conviene desde 1.46 (-217). Monto: 0 MXN hasta que se corrija el dato.
 - Total: todavía no hay línea; nuestro modelo espera 215.1: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
@@ -674,7 +674,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Memphis Grizzlies @ Orlando Magic
 2027-01-03, 17:00 h CDMX · Kia Center
 
-**EN REVISIÓN: no jugar todavía Orlando Magic gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Orlando Magic gana.** Falta el resultado de Orlando Magic contra Detroit Pistons del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Orlando Magic gana**: 51.5 % de probabilidad, sin momio todavía. Conviene desde 1.95 (-105). Monto: 0 MXN hasta que se corrija el dato.
 - Total: todavía no hay línea; nuestro modelo espera 214.5: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
@@ -704,7 +704,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Los Angeles Lakers @ Toronto Raptors
 2027-01-03, 18:00 h CDMX · Scotiabank Arena
 
-**EN REVISIÓN: no jugar todavía Los Angeles Lakers gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Los Angeles Lakers gana.** Falta el resultado de Toronto Raptors contra LA Clippers del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Los Angeles Lakers gana**: 63.5 % de probabilidad, sin momio todavía. Conviene desde 1.58 (-172). Monto: 0 MXN hasta que se corrija el dato.
 - Total: todavía no hay línea; nuestro modelo espera 219.2: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
@@ -734,7 +734,7 @@ _Lectura preliminar: se fija el día del partido._
 ### LA Clippers @ Washington Wizards
 2027-01-03, 18:00 h CDMX · Capital One Arena
 
-**EN REVISIÓN: no jugar todavía Washington Wizards gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Washington Wizards gana.** Falta el resultado de LA Clippers contra Toronto Raptors del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Washington Wizards gana**: 56.0 % de probabilidad, sin momio todavía. Conviene desde 1.79 (-127). Monto: 0 MXN hasta que se corrija el dato.
 - Total: todavía no hay línea; nuestro modelo espera 224.8: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
@@ -763,7 +763,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Cleveland Cavaliers @ Houston Rockets
 2027-01-03, 18:00 h CDMX · Toyota Center (Houston)
 
-**EN REVISIÓN: no jugar todavía Houston Rockets gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Houston Rockets gana.** Falta el resultado de Houston Rockets contra Dallas Mavericks del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Houston Rockets gana**: 71.0 % de probabilidad, sin momio todavía. Conviene desde 1.41 (-244). Monto: 0 MXN hasta que se corrija el dato.
 - Total: todavía no hay línea; nuestro modelo espera 227.6: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.

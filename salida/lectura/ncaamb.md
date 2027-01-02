@@ -52,7 +52,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Arizona Wildcats: récord 12-2, racha W4, últimos 10: 9-1 (anota 90.3, recibe 72.2). Osciladores: forma +0.00, ataque +0.05, defensa +0.03, diferencia últimos 5 +4.3, estable, RSI10 99.
 - Iowa State Cyclones: récord 11-3, racha W7, últimos 10: 8-2 (anota 79.2, recibe 56.7). Osciladores: forma +0.03, ataque -0.03, defensa -0.13, diferencia últimos 5 +16.1, estable, RSI10 94.
 - Entre ellos: Iowa State Cyclones ganó 1 de 4.
-- Mercado: Iowa State Cyclones pasó de 51.7 % a 58.6 % desde la apertura; total quieto en 149.5; 66 % de los boletos al ganador van con Iowa State Cyclones; 80 % de los boletos del total van al Over.
+- Mercado: Iowa State Cyclones pasó de 51.7 % a 58.6 % desde la apertura; total quieto en 149.5; 67 % de los boletos al ganador van con Iowa State Cyclones; 79 % de los boletos del total van al Over.
 - Ángulos. A favor de Arizona Wildcats: Arizona Wildcats ha rendido más de lo que esperaba el modelo que Iowa State Cyclones en sus últimos 10 (3.2 pp); Iowa State Cyclones ha ganado más juegos cerrados que Arizona Wildcats (0.2 pp).
 - Ángulos. A favor de Iowa State Cyclones: Arizona Wildcats trae más victorias de las que dice su diferencial que Iowa State Cyclones (3.4 pp); Iowa State Cyclones llega con mejor racha que Arizona Wildcats: 5 o más victorias contra 4 victorias (0.7 pp); Iowa State Cyclones viene con mejor conversión que Arizona Wildcats (0.3 pp); Arizona Wildcats descansó más que Iowa State Cyclones (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (-0.02 puntos); posesiones en sus juegos (+0.86 puntos); tasa de triples de los dos (+0.13 puntos); choque de ritmos contra lo normal (+0.25 puntos).
@@ -74,13 +74,13 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Cincinnati Bearcats gana**: 52.6 % de probabilidad, momio 1.82 (-122) en DraftKings, EV -4.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
+- Pick 1, moneyline: **Cincinnati Bearcats gana**: 51.6 % de probabilidad, momio 1.85 (-117) en DraftKings, EV -4.3 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
 - Pick 2, total: **Under 138.5**: 50.6 % de probabilidad, momio 1.89 (-113) en DraftKings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
-- **El mejor de los dos: Cincinnati Bearcats gana.** Es más probable: 52.6 % contra 50.6 %; valor esperado -4.3 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.91.
+- **El mejor de los dos: Cincinnati Bearcats gana.** Es más probable: 51.6 % contra 50.6 %; valor esperado -4.3 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.94.
 
 **Predicciones**
 - Marcador esperado: Texas Tech Red Raiders 68.5, Cincinnati Bearcats 70.0 (total 138.5)
-- Ganador: Cincinnati Bearcats, 52.6 % (línea de la casa sin comisión)
+- Ganador: Cincinnati Bearcats, 51.6 % (línea de la casa sin comisión)
 - Total: Under 138.5, 50.6 % (línea de la casa sin comisión)
 - Hándicap: Texas Tech Red Raiders +1.5, 50.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Cincinnati Bearcats 52.6 %, marcador 65.6 a 71.4 (visita, local). Es referencia, no otro pick.
@@ -89,14 +89,14 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Texas Tech Red Raiders: récord 10-3, racha W1, últimos 10: 7-3 (anota 74.0, recibe 54.9). Osciladores: forma +0.00, ataque -0.08, defensa -0.24, diferencia últimos 5 +11.0, estable, RSI10 87.
 - Cincinnati Bearcats: récord 13-1, racha W11, últimos 10: 10-0 (anota 81.1, recibe 62.4). Osciladores: forma +0.45, ataque +0.10, defensa -0.08, diferencia últimos 5 +13.8, subiendo, RSI10 100.
 - Entre ellos: Cincinnati Bearcats ganó 1 de 3.
-- Mercado: Cincinnati Bearcats pasó de 52.0 % a 52.5 % desde la apertura; total de 137.5 a 138.5; 59 % de los boletos al ganador van con Cincinnati Bearcats; 83 % de los boletos del total van al Over.
+- Mercado: Cincinnati Bearcats pasó de 52.0 % a 51.5 % desde la apertura; total de 137.5 a 138.5; 61 % de los boletos al ganador van con Cincinnati Bearcats; 83 % de los boletos del total van al Over.
 - Ángulos. A favor de Cincinnati Bearcats: Cincinnati Bearcats llega con mejor racha que Texas Tech Red Raiders: 5 o más victorias contra 1 victoria (2.6 pp); Texas Tech Red Raiders ha ganado más juegos cerrados que Cincinnati Bearcats (0.3 pp); Texas Tech Red Raiders descansó más que Cincinnati Bearcats (0.3 pp); Cincinnati Bearcats viene con mejor conversión que Texas Tech Red Raiders (0.1 pp).
 - Ángulos. A favor de Texas Tech Red Raiders: Cincinnati Bearcats trae más victorias de las que dice su diferencial que Texas Tech Red Raiders (4.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+2.07 puntos); triples en sus juegos contra su temporada (+0.04 puntos); posesiones en sus juegos (-1.62 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos contra lo normal (+0.25 puntos).
 
 **Por qué Cincinnati Bearcats gana**
 - A favor: nuestro modelo por su cuenta le da 52.6 %; últimos 10: 10 ganados contra 7 del rival.
-- En contra: al momio de hoy (1.82) el valor esperado es -4.3 %; es casi un volado: 52.6 %.
+- En contra: la línea se movió 0.5 puntos hacia el rival; al momio de hoy (1.85) el valor esperado es -4.3 %; es casi un volado: 51.6 %.
 
 **Por qué Under 138.5**
 - A favor: nuestro modelo por su cuenta le da 54.3 %; sus últimos 10 juegos promedian 136.2 en total.
@@ -126,7 +126,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Georgia Bulldogs: récord 11-3, racha W4, últimos 10: 7-3 (anota 84.2, recibe 68.8). Osciladores: forma +0.03, ataque -0.04, defensa -0.13, diferencia últimos 5 +14.6, estable, RSI10 88.
 - Ole Miss Rebels: récord 13-1, racha W7, últimos 10: 9-1 (anota 83.5, recibe 64.0). Osciladores: forma +0.42, ataque +0.08, defensa -0.13, diferencia últimos 5 +27.1, subiendo, RSI10 95.
 - Entre ellos: Ole Miss Rebels ganó 3 de 4.
-- Mercado: Ole Miss Rebels pasó de 76.8 % a 78.1 % desde la apertura; total de 147.5 a 150.5; 97 % de los boletos al ganador van con Ole Miss Rebels; 73 % de los boletos del total van al Over.
+- Mercado: Ole Miss Rebels pasó de 76.8 % a 78.1 % desde la apertura; total de 147.5 a 150.5; 97 % de los boletos al ganador van con Ole Miss Rebels; 74 % de los boletos del total van al Over.
 - Ángulos. A favor de Georgia Bulldogs: Ole Miss Rebels trae más victorias de las que dice su diferencial que Georgia Bulldogs (1.5 pp); Georgia Bulldogs viene con mejor conversión que Ole Miss Rebels (0.4 pp); Ole Miss Rebels descansó más que Georgia Bulldogs (0.3 pp); Ole Miss Rebels ha ganado más juegos cerrados que Georgia Bulldogs (0.2 pp).
 - Ángulos. A favor de Ole Miss Rebels: Ole Miss Rebels llega con mejor racha que Georgia Bulldogs: 5 o más victorias contra 4 victorias (0.7 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.08 puntos); posesiones en sus juegos (-0.84 puntos); tasa de triples de los dos (+0.23 puntos); choque de ritmos contra lo normal (-0.16 puntos).
@@ -163,7 +163,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - West Virginia Mountaineers: récord 12-2, racha W8, últimos 10: 8-2 (anota 81.3, recibe 63.9). Osciladores: forma +0.17, ataque +0.14, defensa -0.02, diferencia últimos 5 +20.2, subiendo, RSI10 92.
 - Kansas Jayhawks: récord 12-2, racha W3, últimos 10: 8-2 (anota 84.6, recibe 69.7). Osciladores: forma +0.10, ataque +0.10, defensa +0.01, diferencia últimos 5 +12.3, estable, RSI10 91.
 - Entre ellos: Kansas Jayhawks ganó 1 de 4.
-- Mercado: Kansas Jayhawks pasó de 73.9 % a 75.7 % desde la apertura; total quieto en 146.5; 97 % de los boletos al ganador van con Kansas Jayhawks; 72 % de los boletos del total van al Over.
+- Mercado: Kansas Jayhawks pasó de 73.9 % a 75.7 % desde la apertura; total quieto en 146.5; 98 % de los boletos al ganador van con Kansas Jayhawks; 73 % de los boletos del total van al Over.
 - Ángulos. A favor de Kansas Jayhawks: West Virginia Mountaineers descansó más que Kansas Jayhawks (0.5 pp); Kansas Jayhawks ha rendido más de lo que esperaba el modelo que West Virginia Mountaineers en sus últimos 10 (0.4 pp).
 - Ángulos. A favor de West Virginia Mountaineers: West Virginia Mountaineers llega con mejor racha que Kansas Jayhawks: 5 o más victorias contra 3 victorias (1.3 pp); Kansas Jayhawks trae más victorias de las que dice su diferencial que West Virginia Mountaineers (0.4 pp); West Virginia Mountaineers viene con mejor conversión que Kansas Jayhawks (0.1 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (-1.92 puntos); tasa de triples de los dos (+0.03 puntos); choque de ritmos contra lo normal (+0.25 puntos).
@@ -200,7 +200,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Miami Hurricanes: récord 12-3, racha W3, últimos 10: 8-2 (anota 94.5, recibe 70.3). Osciladores: forma +0.05, ataque +0.15, defensa +0.01, diferencia últimos 5 +15.0, estable, RSI10 94.
 - Pittsburgh Panthers: récord 13-1, racha W3, últimos 10: 9-1 (anota 80.0, recibe 66.5). Osciladores: forma +0.45, ataque +0.12, defensa -0.06, diferencia últimos 5 +10.6, subiendo, RSI10 83.
 - Entre ellos: Pittsburgh Panthers ganó 1 de 3.
-- Mercado: la línea del ganador no se ha movido; total de 150.5 a 151.5; 94 % de los boletos al ganador van con Miami Hurricanes; 64 % de los boletos del total van al Over.
+- Mercado: la línea del ganador no se ha movido; total de 150.5 a 151.5; 94 % de los boletos al ganador van con Miami Hurricanes; 66 % de los boletos del total van al Over.
 - Ángulos. A favor de Miami Hurricanes: Pittsburgh Panthers trae más victorias de las que dice su diferencial que Miami Hurricanes (4.3 pp); Pittsburgh Panthers descansó más que Miami Hurricanes (0.5 pp); Miami Hurricanes viene con mejor conversión que Pittsburgh Panthers (0.4 pp).
 - Ángulos. A favor de Pittsburgh Panthers: Pittsburgh Panthers ganó su último juego por mucho (3.8 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+1.03 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (+0.35 puntos); tasa de triples de los dos (-0.09 puntos); choque de ritmos contra lo normal (-0.23 puntos).
@@ -237,7 +237,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - USC Trojans: récord 13-2, racha L1, últimos 10: 8-2 (anota 77.5, recibe 66.7). Osciladores: forma +0.20, ataque -0.04, defensa -0.11, diferencia últimos 5 +10.4, subiendo, RSI10 93.
 - Indiana Hoosiers: récord 14-0, racha W14, últimos 10: 10-0 (anota 86.8, recibe 66.0). Osciladores: forma +0.40, ataque +0.11, defensa -0.07, diferencia últimos 5 +15.8, subiendo, RSI10 100.
 - Entre ellos: Indiana Hoosiers ganó 1 de 2.
-- Mercado: Indiana Hoosiers pasó de 70.2 % a 71.5 % desde la apertura; total quieto en 154.5; 95 % de los boletos al ganador van con Indiana Hoosiers; 85 % de los boletos del total van al Over.
+- Mercado: Indiana Hoosiers pasó de 70.2 % a 71.5 % desde la apertura; total quieto en 154.5; 95 % de los boletos al ganador van con Indiana Hoosiers; 84 % de los boletos del total van al Over.
 - Ángulos. A favor de Indiana Hoosiers: Indiana Hoosiers llega con mejor racha que USC Trojans: 5 o más victorias contra 1 derrota (3.9 pp); Indiana Hoosiers ganó su último juego por mucho (3.8 pp); USC Trojans perdió su último juego y Indiana Hoosiers no (2.3 pp); USC Trojans juega su partido 2 seguido de visita (1.9 pp); Indiana Hoosiers ha rendido más de lo que esperaba el modelo que USC Trojans en sus últimos 10 (1.8 pp); Indiana Hoosiers trae 4 días o más de descanso (1.1 pp); Indiana Hoosiers viene con mejor conversión que USC Trojans (0.2 pp).
 - Ángulos. A favor de USC Trojans: Indiana Hoosiers trae más victorias de las que dice su diferencial que USC Trojans (3.2 pp); a USC Trojans le acaban de cortar una racha de victorias (2.0 pp); Indiana Hoosiers descansó más que USC Trojans (0.5 pp); Indiana Hoosiers ha ganado más juegos cerrados que USC Trojans (0.2 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+1.03 puntos); triples en sus juegos contra su temporada (+0.02 puntos); posesiones en sus juegos (-1.44 puntos); tasa de triples de los dos (-0.21 puntos); choque de ritmos contra lo normal (-0.02 puntos).
@@ -274,7 +274,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - California Golden Bears: récord 11-4, racha L1, últimos 10: 8-2 (anota 79.9, recibe 65.0). Osciladores: forma +0.17, ataque +0.02, defensa -0.12, diferencia últimos 5 +10.3, subiendo, RSI10 84.
 - Duke Blue Devils: récord 12-2, racha W9, últimos 10: 9-1 (anota 78.6, recibe 64.9). Osciladores: forma +0.00, ataque -0.04, defensa +0.03, diferencia últimos 5 +4.4, estable, RSI10 88.
 - Entre ellos: Duke Blue Devils ganó 2 de 2.
-- Mercado: Duke Blue Devils pasó de 90.8 % a 92.3 % desde la apertura; total de 145.5 a 147.5; 99 % de los boletos al ganador van con Duke Blue Devils; 61 % de los boletos del total van al Over.
+- Mercado: Duke Blue Devils pasó de 90.8 % a 92.3 % desde la apertura; total de 145.5 a 147.5; 99 % de los boletos al ganador van con Duke Blue Devils; 62 % de los boletos del total van al Over.
 - Ángulos. A favor de California Golden Bears: Duke Blue Devils trae más victorias de las que dice su diferencial que California Golden Bears (0.4 pp); California Golden Bears ha rendido más de lo que esperaba el modelo que Duke Blue Devils en sus últimos 10 (0.1 pp).
 - Ángulos. A favor de Duke Blue Devils: Duke Blue Devils llega con mejor racha que California Golden Bears: 5 o más victorias contra 1 derrota (3.9 pp); Duke Blue Devils ganó su último juego por mucho (3.8 pp); California Golden Bears perdió su último juego y Duke Blue Devils no (2.3 pp); California Golden Bears juega su partido 2 seguido de visita (1.9 pp); Duke Blue Devils viene con mejor conversión que California Golden Bears (0.1 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+1.03 puntos); triples en sus juegos contra su temporada (-0.01 puntos); posesiones en sus juegos (-2.08 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos contra lo normal (+0.12 puntos).
@@ -311,7 +311,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - South Carolina Gamecocks: récord 12-2, racha W3, últimos 10: 8-2 (anota 77.0, recibe 66.5). Osciladores: forma +0.35, ataque +0.03, defensa -0.10, diferencia últimos 5 +15.1, subiendo, RSI10 91.
 - LSU Tigers: récord 14-0, racha W14, últimos 10: 10-0 (anota 90.2, recibe 72.9). Osciladores: forma +0.53, ataque +0.12, defensa -0.05, diferencia últimos 5 +17.0, subiendo, RSI10 100.
 - Entre ellos: LSU Tigers ganó 3 de 4.
-- Mercado: LSU Tigers pasó de 87.1 % a 86.9 % desde la apertura; total quieto en 149.5; 99 % de los boletos al ganador van con LSU Tigers; 93 % de los boletos del total van al Over.
+- Mercado: LSU Tigers pasó de 87.1 % a 86.9 % desde la apertura; total quieto en 149.5; 99 % de los boletos al ganador van con LSU Tigers; 92 % de los boletos del total van al Over.
 - Ángulos. A favor de LSU Tigers: LSU Tigers llega con mejor racha que South Carolina Gamecocks: 5 o más victorias contra 3 victorias (1.3 pp); LSU Tigers viene con mejor conversión que South Carolina Gamecocks (0.4 pp).
 - Ángulos. A favor de South Carolina Gamecocks: LSU Tigers trae más victorias de las que dice su diferencial que South Carolina Gamecocks (2.4 pp); LSU Tigers ha ganado más juegos cerrados que South Carolina Gamecocks (0.4 pp); LSU Tigers descansó más que South Carolina Gamecocks (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.05 puntos); posesiones en sus juegos (-1.42 puntos); tasa de triples de los dos (-0.39 puntos); choque de ritmos contra lo normal (-0.23 puntos).
@@ -333,29 +333,29 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Nebraska Cornhuskers gana**: 60.7 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -3.7 %. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
+- Pick 1, moneyline: **Nebraska Cornhuskers gana**: 61.9 % de probabilidad, momio 1.56 (-179) en DraftKings, EV -3.5 %. Conviene desde 1.62 (-161). Monto: 1,000 MXN solo a 1.62 (-161) o mejor.
 - Pick 2, total: **Over 149.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
-- **El mejor de los dos: Nebraska Cornhuskers gana.** Es más probable: 60.7 % contra 50.0 %; valor esperado -3.7 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.65.
+- **El mejor de los dos: Nebraska Cornhuskers gana.** Es más probable: 61.9 % contra 50.0 %; valor esperado -3.5 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.62.
 
 **Predicciones**
-- Marcador esperado: Michigan State Spartans 73.0, Nebraska Cornhuskers 76.5 (total 149.5)
-- Ganador: Nebraska Cornhuskers, 60.7 % (línea de la casa sin comisión)
+- Marcador esperado: Michigan State Spartans 72.5, Nebraska Cornhuskers 77.0 (total 149.5)
+- Ganador: Nebraska Cornhuskers, 61.9 % (línea de la casa sin comisión)
 - Total: Over 149.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: Nebraska Cornhuskers -3.5, 51.8 % (línea de la casa sin comisión)
+- Hándicap: Michigan State Spartans +4.5, 50.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Nebraska Cornhuskers 62.7 %, marcador 74.4 a 76.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Michigan State Spartans: récord 13-1, racha W9, últimos 10: 9-1 (anota 81.0, recibe 64.9). Osciladores: forma +0.12, ataque +0.01, defensa -0.05, diferencia últimos 5 +14.2, estable, RSI10 92.
 - Nebraska Cornhuskers: récord 13-1, racha W6, últimos 10: 9-1 (anota 88.1, recibe 65.2). Osciladores: forma +0.07, ataque +0.12, defensa -0.01, diferencia últimos 5 +24.0, estable, RSI10 96.
 - Entre ellos: Nebraska Cornhuskers ganó 2 de 3.
-- Mercado: Nebraska Cornhuskers pasó de 55.8 % a 60.2 % desde la apertura; total de 150.5 a 149.5; 66 % de los boletos al ganador van con Nebraska Cornhuskers; 93 % de los boletos del total van al Over.
+- Mercado: Nebraska Cornhuskers pasó de 55.8 % a 61.4 % desde la apertura; total de 150.5 a 149.5; 68 % de los boletos al ganador van con Nebraska Cornhuskers; 92 % de los boletos del total van al Over.
 - Ángulos. A favor de Michigan State Spartans: Michigan State Spartans trae 4 días o más de descanso (1.1 pp); Michigan State Spartans ha rendido más de lo que esperaba el modelo que Nebraska Cornhuskers en sus últimos 10 (0.5 pp); Michigan State Spartans viene con mejor conversión que Nebraska Cornhuskers (0.0 pp).
 - Ángulos. A favor de Nebraska Cornhuskers: Michigan State Spartans trae más victorias de las que dice su diferencial que Nebraska Cornhuskers (0.6 pp); Michigan State Spartans descansó más que Nebraska Cornhuskers (0.3 pp); Michigan State Spartans ha ganado más juegos cerrados que Nebraska Cornhuskers (0.2 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.02 puntos); posesiones en sus juegos (+0.51 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos contra lo normal (-0.13 puntos).
 
 **Por qué Nebraska Cornhuskers gana**
-- A favor: nuestro modelo por su cuenta le da 62.7 %; la línea se movió 4.4 puntos hacia este lado.
-- En contra: al momio de hoy (1.59) el valor esperado es -3.7 %.
+- A favor: nuestro modelo por su cuenta le da 62.7 %; la línea se movió 5.7 puntos hacia este lado.
+- En contra: al momio de hoy (1.56) el valor esperado es -3.5 %.
 
 **Por qué Over 149.5**
 - A favor: nuestro modelo por su cuenta le da 51.5 %; sus últimos 10 juegos promedian 149.6 en total; los ángulos del total suman +2.72.
@@ -385,7 +385,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Kentucky Wildcats: récord 11-3, racha W7, últimos 10: 8-2 (anota 79.9, recibe 66.8). Osciladores: forma +0.17, ataque -0.01, defensa -0.10, diferencia últimos 5 +16.5, subiendo, RSI10 90.
 - Oklahoma Sooners: récord 9-5, racha W1, últimos 10: 6-4 (anota 72.6, recibe 65.6). Osciladores: forma +0.03, ataque -0.11, defensa -0.14, diferencia últimos 5 +10.8, estable, RSI10 73.
 - Entre ellos: Oklahoma Sooners ganó 0 de 3.
-- Mercado: la línea del ganador no se ha movido; total de 141.5 a 144.5; 79 % de los boletos al ganador van con Kentucky Wildcats; 77 % de los boletos del total van al Over.
+- Mercado: la línea del ganador no se ha movido; total de 141.5 a 144.5; 79 % de los boletos al ganador van con Kentucky Wildcats; 78 % de los boletos del total van al Over.
 - Ángulos. A favor de Kentucky Wildcats: Kentucky Wildcats llega con mejor racha que Oklahoma Sooners: 5 o más victorias contra 1 victoria (2.6 pp); Kentucky Wildcats viene con mejor conversión que Oklahoma Sooners (0.0 pp).
 - Ángulos. A favor de Oklahoma Sooners: Kentucky Wildcats trae más victorias de las que dice su diferencial que Oklahoma Sooners (2.8 pp); Kentucky Wildcats ha ganado más juegos cerrados que Oklahoma Sooners (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); triples en sus juegos contra su temporada (-0.01 puntos); posesiones en sus juegos (-2.51 puntos); tasa de triples de los dos (+0.36 puntos); choque de ritmos contra lo normal (-0.20 puntos).
@@ -422,7 +422,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Florida Gators: récord 12-2, racha W5, últimos 10: 8-2 (anota 84.3, recibe 68.5). Osciladores: forma +0.00, ataque -0.02, defensa -0.03, diferencia últimos 5 +15.2, estable, RSI10 90.
 - Texas Longhorns: récord 14-0, racha W14, últimos 10: 10-0 (anota 90.4, recibe 66.7). Osciladores: forma +0.38, ataque +0.08, defensa -0.11, diferencia últimos 5 +21.7, subiendo, RSI10 100.
 - Entre ellos: Texas Longhorns ganó 0 de 2.
-- Mercado: Texas Longhorns pasó de 53.8 % a 52.9 % desde la apertura; total quieto en 152.5; 74 % de los boletos al ganador van con Texas Longhorns; 61 % de los boletos del total van al Over.
+- Mercado: Texas Longhorns pasó de 53.8 % a 52.9 % desde la apertura; total quieto en 152.5; 74 % de los boletos al ganador van con Texas Longhorns; 64 % de los boletos del total van al Over.
 - Ángulos. A favor de Florida Gators: Texas Longhorns trae más victorias de las que dice su diferencial que Florida Gators (2.4 pp); Texas Longhorns ha ganado más juegos cerrados que Florida Gators (0.3 pp).
 - Ángulos. A favor de Texas Longhorns: Texas Longhorns ha rendido más de lo que esperaba el modelo que Florida Gators en sus últimos 10 (3.1 pp); Texas Longhorns viene con mejor conversión que Florida Gators (0.1 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.06 puntos); posesiones en sus juegos (+0.21 puntos); tasa de triples de los dos (-0.45 puntos); choque de ritmos contra lo normal (+0.13 puntos).
@@ -533,7 +533,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Vanderbilt Commodores: récord 14-0, racha W14, últimos 10: 10-0 (anota 93.1, recibe 64.1). Osciladores: forma +0.23, ataque +0.08, defensa -0.13, diferencia últimos 5 +19.8, subiendo, RSI10 100.
 - Tennessee Volunteers: récord 11-3, racha W3, últimos 10: 7-3 (anota 74.1, recibe 64.3). Osciladores: forma +0.00, ataque -0.06, defensa -0.06, diferencia últimos 5 +4.8, estable, RSI10 75.
 - Entre ellos: Tennessee Volunteers ganó 4 de 7.
-- Mercado: Tennessee Volunteers pasó de 47.2 % a 42.1 % desde la apertura; total de 145.5 a 146.5; 79 % de los boletos al ganador van con Vanderbilt Commodores; 98 % de los boletos del total van al Over.
+- Mercado: Tennessee Volunteers pasó de 47.2 % a 42.1 % desde la apertura; total de 145.5 a 146.5; 80 % de los boletos al ganador van con Vanderbilt Commodores; 98 % de los boletos del total van al Over.
 - Ángulos. A favor de Tennessee Volunteers: Vanderbilt Commodores trae más victorias de las que dice su diferencial que Tennessee Volunteers (3.0 pp); Vanderbilt Commodores ha ganado más juegos cerrados que Tennessee Volunteers (0.2 pp).
 - Ángulos. A favor de Vanderbilt Commodores: Vanderbilt Commodores ganó su último juego por mucho (3.8 pp); Vanderbilt Commodores ha rendido más de lo que esperaba el modelo que Tennessee Volunteers en sus últimos 10 (2.0 pp); Vanderbilt Commodores llega con mejor racha que Tennessee Volunteers: 5 o más victorias contra 3 victorias (1.3 pp); Vanderbilt Commodores viene con mejor conversión que Tennessee Volunteers (0.2 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+1.03 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (-1.42 puntos); tasa de triples de los dos (+0.18 puntos); choque de ritmos contra lo normal (+0.25 puntos).
@@ -570,7 +570,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Illinois Fighting Illini: récord 12-1, racha W10, últimos 10: 10-0 (anota 106.8, recibe 75.0). Osciladores: forma +0.25, ataque +0.26, defensa +0.09, diferencia últimos 5 +6.6, subiendo, RSI10 100.
 - Wisconsin Badgers: récord 9-5, racha W3, últimos 10: 5-5 (anota 67.5, recibe 64.2). Osciladores: forma -0.20, ataque -0.19, defensa -0.15, diferencia últimos 5 +3.7, bajando, RSI10 60.
 - Entre ellos: Wisconsin Badgers ganó 3 de 6.
-- Mercado: Wisconsin Badgers pasó de 11.7 % a 11.9 % desde la apertura; total de 167.5 a 166.5; 99 % de los boletos al ganador van con Illinois Fighting Illini.
+- Mercado: Wisconsin Badgers pasó de 11.7 % a 11.9 % desde la apertura; total de 167.5 a 166.5; 99 % de los boletos al ganador van con Illinois Fighting Illini; 56 % de los boletos del total van al Over.
 - Ángulos. A favor de Illinois Fighting Illini: Illinois Fighting Illini ganó su último juego por mucho (3.8 pp); Illinois Fighting Illini llega con mejor racha que Wisconsin Badgers: 5 o más victorias contra 3 victorias (1.3 pp); Illinois Fighting Illini trae 4 días o más de descanso (1.1 pp).
 - Ángulos. A favor de Wisconsin Badgers: Illinois Fighting Illini trae más victorias de las que dice su diferencial que Wisconsin Badgers (1.9 pp); Illinois Fighting Illini descansó más que Wisconsin Badgers (0.3 pp); Illinois Fighting Illini ha ganado más juegos cerrados que Wisconsin Badgers (0.2 pp); Wisconsin Badgers viene con mejor conversión que Illinois Fighting Illini (0.0 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+1.03 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (-0.06 puntos); posesiones en sus juegos (+0.12 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos contra lo normal (+0.25 puntos).
@@ -644,7 +644,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Auburn Tigers: récord 10-4, racha W2, últimos 10: 8-2 (anota 86.5, recibe 62.3). Osciladores: forma +0.25, ataque +0.06, defensa -0.20, diferencia últimos 5 +22.3, subiendo, RSI10 93.
 - Texas A&M Aggies: récord 13-1, racha W7, últimos 10: 9-1 (anota 95.0, recibe 74.2). Osciladores: forma +0.23, ataque +0.09, defensa -0.05, diferencia últimos 5 +25.0, subiendo, RSI10 98.
 - Entre ellos: Texas A&M Aggies ganó 2 de 3.
-- Mercado: Texas A&M Aggies pasó de 62.6 % a 61.7 % desde la apertura; total de 165.5 a 163.5; 90 % de los boletos al ganador van con Texas A&M Aggies.
+- Mercado: Texas A&M Aggies pasó de 62.6 % a 61.7 % desde la apertura; total de 165.5 a 163.5; 91 % de los boletos al ganador van con Texas A&M Aggies; 52 % de los boletos del total van al Over.
 - Ángulos. A favor de Auburn Tigers: Texas A&M Aggies trae más victorias de las que dice su diferencial que Auburn Tigers (4.3 pp); Auburn Tigers viene con mejor conversión que Texas A&M Aggies (0.4 pp); Texas A&M Aggies ha ganado más juegos cerrados que Auburn Tigers (0.3 pp).
 - Ángulos. A favor de Texas A&M Aggies: Texas A&M Aggies llega con mejor racha que Auburn Tigers: 5 o más victorias contra 2 victorias (2.0 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+2.07 puntos); triples en sus juegos contra su temporada (-0.04 puntos); posesiones en sus juegos (+2.96 puntos); tasa de triples de los dos (+0.04 puntos); choque de ritmos contra lo normal (+0.25 puntos).

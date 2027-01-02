@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-02T09:45:42",
- "escrito": "2027-01-02T09:52:02Z",
+ "generado": "2027-01-02T11:17:02",
+ "escrito": "2027-01-02T11:24:23Z",
  "fechas": [
   "2027-01-02",
   "2027-01-03"
@@ -110,30 +110,6 @@
   "2027-01-03": [
    {
     "liga": "nfl",
-    "id": "401873169",
-    "fecha": "2027-01-03",
-    "hora": "15:25",
-    "home": "Chicago Bears",
-    "away": "Detroit Lions",
-    "n": 1,
-    "nivel": "modelo",
-    "mercado": "Total 49.5",
-    "lado": "under",
-    "pick": "Under 49.5",
-    "p": 0.5683,
-    "fuente": "casa y angulos",
-    "decimal": 1.87,
-    "cuota": -115,
-    "casa": "DraftKings",
-    "ev": 0.0627,
-    "cuota_min": 1.76,
-    "cuota_min_americana": -132,
-    "monto_mxn": 1000,
-    "stake": "1,000 MXN",
-    "fija": false
-   },
-   {
-    "liga": "nfl",
     "id": "401873163",
     "fecha": "2027-01-03",
     "hora": "12:00",
@@ -179,14 +155,38 @@
     "monto_mxn": 1000,
     "stake": "1,000 MXN",
     "fija": false
+   },
+   {
+    "liga": "nfl",
+    "id": "401873165",
+    "fecha": "2027-01-03",
+    "hora": "12:00",
+    "home": "Dallas Cowboys",
+    "away": "New York Giants",
+    "n": 2,
+    "nivel": "modelo",
+    "mercado": "Total 53.5",
+    "lado": "under",
+    "pick": "Under 53.5",
+    "p": 0.5423,
+    "fuente": "casa y angulos",
+    "decimal": 1.833,
+    "cuota": -120,
+    "casa": "DraftKings",
+    "ev": -0.006,
+    "cuota_min": 1.85,
+    "cuota_min_americana": -118,
+    "monto_mxn": 1000,
+    "stake": "1,000 MXN solo a 1.85 (-118) o mejor",
+    "fija": false
    }
   ]
  },
  "ligas": {
   "abl": {
-   "partidos": 4,
+   "partidos": 2,
    "con_modelo": 0,
-   "kb": 112,
+   "kb": 58,
    "archivo": "abl.json"
   },
   "ahl": {
@@ -196,20 +196,20 @@
    "archivo": "ahl.json"
   },
   "atp": {
-   "partidos": 34,
-   "con_modelo": 23,
-   "kb": 908,
+   "partidos": 46,
+   "con_modelo": 27,
+   "kb": 1124,
    "archivo": "atp.json",
    "por_dia": {
     "2027-01-02": {
      "archivo": "atp_2027-01-02.json",
-     "partidos": 7,
-     "kb": 203
+     "partidos": 13,
+     "kb": 345
     },
     "2027-01-03": {
      "archivo": "atp_2027-01-03.json",
-     "partidos": 27,
-     "kb": 706
+     "partidos": 33,
+     "kb": 780
     }
    }
   },
@@ -264,7 +264,7 @@
     "2027-01-02": {
      "archivo": "nba_2027-01-02.json",
      "partidos": 10,
-     "kb": 438
+     "kb": 439
     },
     "2027-01-03": {
      "archivo": "nba_2027-01-03.json",
@@ -274,9 +274,9 @@
    }
   },
   "ncaafb": {
-   "partidos": 4,
-   "con_modelo": 4,
-   "kb": 117,
+   "partidos": 5,
+   "con_modelo": 5,
+   "kb": 146,
    "archivo": "ncaafb.json"
   },
   "ncaamb": {
@@ -311,7 +311,7 @@
     "2027-01-03": {
      "archivo": "nfl_2027-01-03.json",
      "partidos": 12,
-     "kb": 737
+     "kb": 736
     }
    }
   },
@@ -324,7 +324,7 @@
     "2027-01-02": {
      "archivo": "nhl_2027-01-02.json",
      "partidos": 14,
-     "kb": 602
+     "kb": 603
     },
     "2027-01-03": {
      "archivo": "nhl_2027-01-03.json",
@@ -342,7 +342,7 @@
   "seriea": {
    "partidos": 10,
    "con_modelo": 10,
-   "kb": 432,
+   "kb": 434,
    "archivo": "seriea.json"
   },
   "shl": {

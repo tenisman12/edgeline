@@ -26,8 +26,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Jacksonville Jaguars: récord 11-4, racha W3, últimos 10: 7-3 (anota 28.3, recibe 18.7). Osciladores: forma -0.07, ataque -0.00, defensa +0.02, diferencia últimos 5 -8.2, estable, RSI10 82.
 - Entre ellos: Jacksonville Jaguars ganó 0 de 2.
 - Bajas. Washington Commanders: Stefon Diggs (Questionable), Treylon Burks (Out), Quan Martin (Out), Percy Butler (Out), Lucas Patrick (Questionable). Jacksonville Jaguars: Travis Hunter (Questionable), Zach Durfee (Injured Reserve), Wyatt Milum (Out), Jessie Bates III (Questionable), Ventrell Miller (Questionable).
-- Clima: 16 °C, viento 6 km/h, lluvia 0 %.
-- Mercado: Jacksonville Jaguars pasó de 63.1 % a 72.6 % desde la apertura; total de 48.5 a 43.5; 93 % de los boletos al ganador van con Jacksonville Jaguars; 64 % de los boletos del total van al Over.
+- Clima: 16 °C, viento 7 km/h, lluvia 0 %.
+- Mercado: Jacksonville Jaguars pasó de 63.1 % a 72.6 % desde la apertura; total de 48.5 a 43.5; 93 % de los boletos al ganador van con Jacksonville Jaguars; 65 % de los boletos del total van al Over.
 - Ángulos. A favor de Jacksonville Jaguars: Jacksonville Jaguars llega con mejor racha que Washington Commanders: 3 victorias contra 1 victoria (2.0 pp); Jacksonville Jaguars domina más que Washington Commanders en tiros o yardas (0.6 pp); Washington Commanders viene con mejor conversión que Jacksonville Jaguars (0.4 pp); segundo juego seguido de visita de Washington Commanders (0.1 pp); Washington Commanders trae más victorias de las que dice su diferencial que Jacksonville Jaguars (0.0 pp); Jacksonville Jaguars ha ganado más juegos cerrados que Washington Commanders (0.0 pp).
 - Ángulos. A favor de Washington Commanders: Washington Commanders ha rendido más de lo que esperaba el modelo que Jacksonville Jaguars en sus últimos 10 (2.4 pp).
 - Ángulos. Del total, ya sumados a su probabilidad: nivel de la liga; juntos dan +1.9 puntos al Over.
@@ -50,8 +50,8 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 43.5**: 50.8 % de probabilidad, momio 1.82 (-122) en DraftKings, EV -7.6 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
-- Pick 2, moneyline: **Kansas City Chiefs gana**: 75.9 % de probabilidad, momio 1.27 (-375) en DraftKings, EV -3.8 %. Conviene desde 1.32 (-312). Monto: 1,000 MXN solo a 1.32 (-312) o mejor.
-- **El mejor de los dos: Over 43.5.** Aunque es menos probable: 50.8 % contra 75.9 %; el otro paga muy poco (1.27); valor esperado -7.6 % contra -3.8 %. A su momio de hoy no conviene: solo desde 1.97.
+- Pick 2, moneyline: **Kansas City Chiefs gana**: 75.9 % de probabilidad, momio 1.27 (-375) en DraftKings, EV -3.9 %. Conviene desde 1.32 (-312). Monto: 1,000 MXN solo a 1.32 (-312) o mejor.
+- **El mejor de los dos: Over 43.5.** Aunque es menos probable: 50.8 % contra 75.9 %; el otro paga muy poco (1.27); valor esperado -7.6 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.97.
 
 **Predicciones**
 - Marcador esperado: Kansas City Chiefs 24.0, Los Angeles Chargers 17.0 (total 41.1)
@@ -66,7 +66,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Los Angeles Chargers: récord 3-12, racha W1, últimos 10: 3-7 (anota 19.0, recibe 26.1). Osciladores: forma -0.11, ataque -0.01, defensa +0.23, diferencia últimos 5 +1.8, estable, RSI10 22.
 - Entre ellos: Los Angeles Chargers ganó 5 de 19.
 - Bajas. Kansas City Chiefs: Omarr Norman-Lott (Injured Reserve), Bryson Eason (Out), Harrison Butker (Out), Xavier Worthy (Out), Jadon Canady (Out). Los Angeles Chargers: Isaiah World (Out), Daiyan Henley (Out), Tre' Harris (Questionable), Alec Ingold (Injured Reserve), Brenen Thompson (Injured Reserve).
-- Clima: 10 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 11 °C, viento 12 km/h, lluvia 0 %.
 - Mercado: Los Angeles Chargers pasó de 53.2 % a 24.1 % desde la apertura; total de 45.5 a 43.5; 98 % de los boletos al ganador van con Kansas City Chiefs; 61 % de los boletos del total van al Over.
 - Ángulos. A favor de Kansas City Chiefs: Kansas City Chiefs domina más que Los Angeles Chargers en tiros o yardas (4.0 pp); Los Angeles Chargers es local en partido divisional (1.3 pp); Kansas City Chiefs ha rendido más de lo que esperaba el modelo que Los Angeles Chargers en sus últimos 10 (0.6 pp); Los Angeles Chargers perdió el último cruce contra Kansas City Chiefs (0.5 pp); Kansas City Chiefs ha ganado más juegos cerrados que Los Angeles Chargers (0.0 pp).
 - Ángulos. A favor de Los Angeles Chargers: Kansas City Chiefs viene con mejor conversión que Los Angeles Chargers (0.7 pp); Los Angeles Chargers es el no favorito en partido divisional (0.5 pp); Kansas City Chiefs viene de ganarle a un fuerte y hoy enfrenta a un débil (0.3 pp); Kansas City Chiefs trae más victorias de las que dice su diferencial que Los Angeles Chargers (0.1 pp).
@@ -79,7 +79,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Kansas City Chiefs gana**
 - A favor: nuestro modelo por su cuenta le da 74.5 %; últimos 10: 5 ganados contra 3 del rival; la suma de ángulos va a favor (+4.9 pp); la línea se movió 29.1 puntos hacia este lado.
-- En contra: al momio de hoy (1.27) el valor esperado es -3.8 %.
+- En contra: al momio de hoy (1.27) el valor esperado es -3.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -391,6 +391,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Carolina Panthers: récord 9-6, racha W3, últimos 10: 6-4 (anota 27.6, recibe 25.7). Osciladores: forma +0.13, ataque +0.32, defensa +0.12, diferencia últimos 5 +14.0, estable, RSI10 57.
 - Entre ellos: Carolina Panthers ganó 3 de 8.
 - Bajas. Seattle Seahawks: Julian Neal (Injured Reserve), DeMarcus Lawrence (Out), Josh Jobe (Out), George Holani (Injured Reserve), Jalen Milroe (Questionable). Carolina Panthers: Torricelli Simpkins III (Out), Damien Lewis (Out), Jaycee Horn (Injured Reserve), Darren Waller (Out), Feleipe Franks (Injured Reserve).
+- Clima: 7 °C, viento 9 km/h, lluvia 0 %.
 - Mercado: Carolina Panthers pasó de 31.9 % a 36.1 % desde la apertura; total de 42.5 a 45.5; 84 % de los boletos al ganador van con Seattle Seahawks; 73 % de los boletos del total van al Over.
 - Ángulos. A favor de Carolina Panthers: Carolina Panthers ha rendido más de lo que esperaba el modelo que Seattle Seahawks en sus últimos 10 (2.7 pp); Carolina Panthers ha ganado más juegos cerrados que Seattle Seahawks (0.1 pp).
 - Ángulos. A favor de Seattle Seahawks: Seattle Seahawks es de la costa oeste y juega a la 1 pm en el este (1.7 pp); Seattle Seahawks llega con mejor racha que Carolina Panthers: 4 victorias contra 3 victorias (1.0 pp); Seattle Seahawks domina más que Carolina Panthers en tiros o yardas (0.9 pp); Carolina Panthers viene con mejor conversión que Seattle Seahawks (0.4 pp); Carolina Panthers trae más victorias de las que dice su diferencial que Seattle Seahawks (0.1 pp).
@@ -454,14 +455,14 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, total: **Under 49.5**: 56.8 % de probabilidad, momio 1.87 (-115) en DraftKings, EV +6.3 %. Conviene desde 1.76 (-132). Monto: 1,000 MXN.
+- Pick 1, total: **Over 49.5**: 50.8 % de probabilidad, momio 1.95 (-105) en DraftKings, EV -0.9 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
 - Pick 2, moneyline: **Chicago Bears gana**: 67.3 % de probabilidad, momio 1.43 (-233) en DraftKings, EV -3.8 %. Conviene desde 1.49 (-204). Monto: 1,000 MXN solo a 1.49 (-204) o mejor.
-- **El mejor de los dos: Under 49.5.** Aunque es menos probable: 56.8 % contra 67.3 %; el otro paga muy poco (1.43); valor esperado +6.3 % contra -3.8 %.
+- **El mejor de los dos: Over 49.5.** Aunque es menos probable: 50.8 % contra 67.3 %; el otro paga muy poco (1.43); valor esperado -0.9 % contra -3.8 %. A su momio de hoy no conviene: solo desde 1.97.
 
 **Predicciones**
 - Marcador esperado: Detroit Lions 22.2, Chicago Bears 28.2 (total 50.3)
 - Ganador: Chicago Bears, 67.3 % (línea de la casa sin comisión)
-- Total: Under 49.5, 56.8 % (línea de la casa sin comisión más los ángulos medidos)
+- Total: Over 49.5, 50.8 % (línea de la casa sin comisión más los ángulos medidos)
 - Hándicap: Detroit Lions +6, 51.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Chicago Bears 61.0 %, marcador 23.2 a 27.1 (visita, local). Es referencia, no otro pick.
 
@@ -471,16 +472,15 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Chicago Bears: récord 12-3, racha W1, últimos 10: 9-1 (anota 28.7, recibe 22.1). Osciladores: forma +0.25, ataque +0.11, defensa +0.01, diferencia últimos 5 -0.3, subiendo, RSI10 92.
 - Entre ellos: Chicago Bears ganó 10 de 23.
 - Bajas. Detroit Lions: Giovanni Manu (Out), Larry Borom (Questionable), Kelvin Beachum (Out), Thomas Harper (Injured Reserve), Jack Campbell (Injured Reserve). Chicago Bears: Buddy Johnson (Out), Zavier Scott (Injured Reserve), Coby Bryant (Injured Reserve), Kyler Gordon (Out), Sam Roush (Out).
-- Clima: 6 °C, viento 22 km/h, lluvia 0 %.
 - Mercado: Chicago Bears pasó de 53.2 % a 67.3 % desde la apertura; total quieto en 49.5; 77 % de los boletos al ganador van con Chicago Bears; 66 % de los boletos del total van al Over.
 - Ángulos. A favor de Chicago Bears: Chicago Bears ha rendido más de lo que esperaba el modelo que Detroit Lions en sus últimos 10 (1.0 pp); Detroit Lions perdió el último cruce contra Chicago Bears (0.5 pp); Detroit Lions jugó el lunes (0.2 pp); Detroit Lions viene con mejor conversión que Chicago Bears (0.2 pp).
 - Ángulos. A favor de Detroit Lions: Detroit Lions llega con mejor racha que Chicago Bears: 4 victorias contra 1 victoria (3.0 pp); Detroit Lions domina más que Chicago Bears en tiros o yardas (2.6 pp); Chicago Bears es local en partido divisional (1.3 pp); Detroit Lions es el no favorito en partido divisional (0.5 pp); Detroit Lions ha ganado más juegos cerrados que Chicago Bears (0.1 pp); Detroit Lions trae más victorias de las que dice su diferencial que Chicago Bears (0.0 pp).
-- Ángulos. Del total, ya sumados a su probabilidad: viento de 10 a 20 mph; juntos dan +5.8 puntos al Under.
+- Ángulos. Del total, ya sumados a su probabilidad: nivel de la liga; juntos dan +1.9 puntos al Over.
 - Ángulos. Del total: partido divisional (-0.36 puntos).
 
-**Por qué Under 49.5**
-- A favor: sus últimos 10 juegos promedian 47.1 en total; los ángulos medidos le dan +5.8 puntos; los ángulos del total suman -0.36.
-- En contra: nuestro modelo por su cuenta le da 49.7 %.
+**Por qué Over 49.5**
+- A favor: nuestro modelo por su cuenta le da 50.3 %; los ángulos medidos le dan +1.9 puntos.
+- En contra: sus últimos 10 juegos promedian 47.1 en total; los ángulos del total suman -0.36; al momio de hoy (1.95) el valor esperado es -0.9 %; es casi un volado: 50.8 %.
 
 **Por qué Chicago Bears gana**
 - A favor: nuestro modelo por su cuenta le da 61.0 %; la línea se movió 14.0 puntos hacia este lado.

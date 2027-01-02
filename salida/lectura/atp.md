@@ -333,7 +333,7 @@ _Lectura fija desde 2027-01-01 20:54: ya no cambia._
 ### Bu Yunchaokete @ Stefano Travaglia
 2027-01-02, 19:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Bu Yunchaokete gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Bu Yunchaokete gana ni Over 22.5.** Falta el resultado de Stefano Travaglia contra Toby Samuel del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Bu Yunchaokete gana**: 59.1 % de probabilidad, sin momio todavía. Conviene desde 1.70 (-143). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Over 22.5**: 52.9 % de probabilidad, sin momio todavía. Conviene desde 1.90 (-111). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -348,7 +348,7 @@ _Lectura fija desde 2027-01-01 20:54: ya no cambia._
 **Análisis**
 - Bu Yunchaokete: récord sin dato, racha L1. Osciladores: forma -0.04, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Stefano Travaglia: récord sin dato, racha L1. Osciladores: forma -0.27, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 27 °C, viento 10 km/h, lluvia 54 %.
+- Clima: 27 °C, viento 10 km/h, lluvia 29 %.
 
 **Por qué Bu Yunchaokete gana**
 - A favor: nuestro modelo por su cuenta le da 59.1 %.
@@ -365,7 +365,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Henrique Rocha @ Max Purcell
 2027-01-02, 19:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Max Purcell gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Max Purcell gana ni Over 22.5.** Falta el resultado de Max Purcell contra Marco Trungelliti del 2027-01-01; falta el resultado de Henrique Rocha contra SoonWoo Kwon del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Max Purcell gana**: 51.2 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Over 22.5**: 51.2 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -380,7 +380,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Henrique Rocha: récord sin dato, racha L3. Osciladores: forma +0.20, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Max Purcell: récord sin dato, racha L1. Osciladores: forma +0.40, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
-- Clima: 27 °C, viento 10 km/h, lluvia 54 %.
+- Clima: 27 °C, viento 10 km/h, lluvia 29 %.
 
 **Por qué Max Purcell gana**
 - A favor: nuestro modelo por su cuenta le da 51.2 %.
@@ -397,7 +397,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Benjamin Bonzi @ Jacob Fearnley
 2027-01-02, 20:30 h CDMX
 
-**EN REVISIÓN: no jugar todavía Benjamin Bonzi gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Benjamin Bonzi gana ni Over 22.5.** Falta el resultado de Jacob Fearnley contra Alexandre Muller del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Benjamin Bonzi gana**: 61.5 % de probabilidad, sin momio todavía. Conviene desde 1.63 (-159). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Over 22.5**: 50.6 % de probabilidad, sin momio todavía. Conviene desde 1.98 (-102). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -413,7 +413,7 @@ _Lectura preliminar: se fija el día del partido._
 - Benjamin Bonzi: récord sin dato, racha L2. Osciladores: forma +0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Jacob Fearnley: récord sin dato, racha L2. Osciladores: forma +0.05, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Jacob Fearnley ganó 1 de 1.
-- Clima: 28 °C, viento 10 km/h, lluvia 63 %.
+- Clima: 28 °C, viento 10 km/h, lluvia 39 %.
 
 **Por qué Benjamin Bonzi gana**
 - A favor: nuestro modelo por su cuenta le da 61.5 %.
@@ -430,7 +430,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Lloyd Harris @ Grigor Dimitrov
 2027-01-02, 20:30 h CDMX
 
-**EN REVISIÓN: no jugar todavía Lloyd Harris gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Lloyd Harris gana ni Over 22.5.** Falta el resultado de Grigor Dimitrov contra Zachary Svajda del 2027-01-01; falta el resultado de Lloyd Harris contra Dane Sweeny del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Lloyd Harris gana**: 50.6 % de probabilidad, sin momio todavía. Conviene desde 1.98 (-102). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Over 22.5**: 55.2 % de probabilidad, sin momio todavía. Conviene desde 1.82 (-122). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -446,7 +446,7 @@ _Lectura preliminar: se fija el día del partido._
 - Lloyd Harris: récord sin dato, racha L1. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Grigor Dimitrov: récord sin dato, racha L2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Grigor Dimitrov ganó 0 de 1.
-- Clima: 28 °C, viento 10 km/h, lluvia 63 %.
+- Clima: 28 °C, viento 10 km/h, lluvia 39 %.
 
 **Por qué Lloyd Harris gana**
 - A favor: nuestro modelo por su cuenta le da 50.6 %.
@@ -472,7 +472,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Jaime Faria: récord sin dato, racha L3. Osciladores: forma -0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Diego Dedura: sin dato de forma.
-- Clima: 27 °C, viento 11 km/h, lluvia 71 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 60 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -481,7 +481,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Otto Virtanen @ Ethan Quinn
 2027-01-02, 22:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Otto Virtanen gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Otto Virtanen gana ni Over 22.5.** Falta el resultado de Otto Virtanen contra Borna Gojo del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Otto Virtanen gana**: 56.1 % de probabilidad, sin momio todavía. Conviene desde 1.79 (-127). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Over 22.5**: 54.3 % de probabilidad, sin momio todavía. Conviene desde 1.85 (-118). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -496,7 +496,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Otto Virtanen: récord sin dato, racha L1. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Ethan Quinn: récord sin dato, racha L1. Osciladores: forma -0.21, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 27 °C, viento 11 km/h, lluvia 71 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 60 %.
 
 **Por qué Otto Virtanen gana**
 - A favor: nuestro modelo por su cuenta le da 56.1 %.
@@ -510,10 +510,64 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
+### Dylan Dietrich @ Roman Andres Burruchaga
+2027-01-02, 22:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Dylan Dietrich: récord sin dato, racha L1. Osciladores: sin señal.
+- Roman Andres Burruchaga: récord sin dato, racha L4. Osciladores: forma +0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 18 °C, viento 9 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Clement Chidekh @ Christopher O'Connell
+2027-01-02, 22:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Clement Chidekh: récord sin dato, racha L1. Osciladores: forma -0.27, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
+- Christopher O'Connell: récord sin dato, racha L1. Osciladores: sin señal.
+- Clima: 18 °C, viento 9 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Michael Zheng @ Kai Thompson
+2027-01-02, 22:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Michael Zheng: récord sin dato, racha L4. Osciladores: sin señal.
+- Kai Thompson: sin dato de forma.
+- Clima: 18 °C, viento 9 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
 ### Nishesh Basavareddy @ Titouan Droguet
 2027-01-02, 22:30 h CDMX
 
-**EN REVISIÓN: no jugar todavía Nishesh Basavareddy gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Nishesh Basavareddy gana ni Over 22.5.** Falta el resultado de Nishesh Basavareddy contra Sho Shimabukuro del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Nishesh Basavareddy gana**: 53.5 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Over 22.5**: 54.0 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -528,7 +582,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Nishesh Basavareddy: récord sin dato, racha L3. Osciladores: sin señal.
 - Titouan Droguet: récord sin dato, racha L4. Osciladores: forma -0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 27 °C, viento 11 km/h, lluvia 71 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 60 %.
 
 **Por qué Nishesh Basavareddy gana**
 - A favor: nuestro modelo por su cuenta le da 53.5 %.
@@ -537,6 +591,153 @@ _Lectura preliminar: se fija el día del partido._
 **Por qué Over 22.5**
 - A favor: nuestro modelo por su cuenta le da 54.0 %.
 - En contra: es casi un volado: 54.0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Francesco Passaro @ Kyrian Jacquet
+2027-01-02, 23:30 h CDMX
+
+**EN REVISIÓN: no jugar todavía Kyrian Jacquet gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Kyrian Jacquet gana**: 61.1 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Over 22.5**: 53.0 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Kyrian Jacquet gana.** Es más probable: 61.1 % contra 53.0 %; la línea del otro todavía no la cotiza una casa.
+
+**Predicciones**
+- Ganador: Kyrian Jacquet, 61.1 % (nuestro modelo)
+- Total: Over 22.5, 53.0 % (nuestro modelo)
+- Hándicap: Francesco Passaro +2.5, 50.1 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Kyrian Jacquet 61.1 %. Es referencia, no otro pick.
+
+**Análisis**
+- Francesco Passaro: récord sin dato, racha L3. Osciladores: sin señal.
+- Kyrian Jacquet: récord sin dato, racha L2. Osciladores: forma +0.15, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
+- Clima: 18 °C, viento 10 km/h, lluvia 0 %.
+
+**Por qué Kyrian Jacquet gana**
+- A favor: nuestro modelo por su cuenta le da 61.1 %.
+- En contra: nada medido.
+
+**Por qué Over 22.5**
+- A favor: nuestro modelo por su cuenta le da 53.0 %.
+- En contra: es casi un volado: 53.0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Marcos Giron @ Thijs Boogaard
+2027-01-02, 23:30 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Marcos Giron: récord sin dato, racha L7. Osciladores: forma -0.16, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
+- Thijs Boogaard: récord sin dato, racha L1. Osciladores: sin señal.
+- Clima: 18 °C, viento 10 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Stefanos Sakellaridis @ Aleksandar Kovacevic
+2027-01-02, 23:30 h CDMX
+
+**EN REVISIÓN: no jugar todavía Aleksandar Kovacevic gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Aleksandar Kovacevic gana**: 59.6 % de probabilidad, sin momio todavía. Conviene desde 1.68 (-147). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Over 22.5**: 55.5 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Aleksandar Kovacevic gana.** Es más probable: 59.6 % contra 55.5 %; la línea del otro todavía no la cotiza una casa.
+
+**Predicciones**
+- Ganador: Aleksandar Kovacevic, 59.6 % (nuestro modelo)
+- Total: Over 22.5, 55.5 % (nuestro modelo)
+- Hándicap: Aleksandar Kovacevic -1.5, 53.4 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Aleksandar Kovacevic 59.6 %. Es referencia, no otro pick.
+
+**Análisis**
+- Stefanos Sakellaridis: récord sin dato, racha L4. Osciladores: forma +0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Aleksandar Kovacevic: récord sin dato, racha L6. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 18 °C, viento 10 km/h, lluvia 0 %.
+
+**Por qué Aleksandar Kovacevic gana**
+- A favor: nuestro modelo por su cuenta le da 59.6 %.
+- En contra: nada medido.
+
+**Por qué Over 22.5**
+- A favor: nuestro modelo por su cuenta le da 55.5 %.
+- En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Lorenzo Sonego @ Rei Sakamoto
+2027-01-03, 01:00 h CDMX
+
+**EN REVISIÓN: no jugar todavía Rei Sakamoto gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Rei Sakamoto gana**: 53.3 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Over 22.5**: 62.7 % de probabilidad, sin momio todavía. Conviene desde 1.60 (-167). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Rei Sakamoto gana.** Aunque es menos probable: 53.3 % contra 62.7 %; la línea del otro todavía no la cotiza una casa.
+
+**Predicciones**
+- Ganador: Rei Sakamoto, 53.3 % (nuestro modelo)
+- Total: Over 22.5, 62.7 % (nuestro modelo)
+- Hándicap: Rei Sakamoto -0.5, 51.1 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Rei Sakamoto 53.3 %. Es referencia, no otro pick.
+
+**Análisis**
+- Lorenzo Sonego: récord sin dato, racha W1. Osciladores: forma -0.01, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Rei Sakamoto: récord sin dato, racha L1. Osciladores: forma +0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Entre ellos: Rei Sakamoto ganó 0 de 1.
+- Clima: 18 °C, viento 11 km/h, lluvia 0 %.
+
+**Por qué Rei Sakamoto gana**
+- A favor: nuestro modelo por su cuenta le da 53.3 %.
+- En contra: es casi un volado: 53.3 %.
+
+**Por qué Over 22.5**
+- A favor: nuestro modelo por su cuenta le da 62.7 %.
+- En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Michael Mmoh @ Jenson Brooksby
+2027-01-03, 01:00 h CDMX
+
+**EN REVISIÓN: no jugar todavía Jenson Brooksby gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Jenson Brooksby gana**: 59.2 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 22.5**: 51.4 % de probabilidad, sin momio todavía. Conviene desde 1.95 (-105). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Jenson Brooksby gana.** Es más probable: 59.2 % contra 51.4 %; la línea del otro todavía no la cotiza una casa.
+
+**Predicciones**
+- Ganador: Jenson Brooksby, 59.2 % (nuestro modelo)
+- Total: Under 22.5, 51.4 % (nuestro modelo)
+- Hándicap: Michael Mmoh +2.5, 50.3 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Jenson Brooksby 59.2 %. Es referencia, no otro pick.
+
+**Análisis**
+- Michael Mmoh: récord sin dato, racha L1. Osciladores: forma -0.17, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
+- Jenson Brooksby: récord sin dato, racha L1. Osciladores: forma +0.01, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 18 °C, viento 11 km/h, lluvia 0 %.
+
+**Por qué Jenson Brooksby gana**
+- A favor: nuestro modelo por su cuenta le da 59.2 %.
+- En contra: nada medido.
+
+**Por qué Under 22.5**
+- A favor: nuestro modelo por su cuenta le da 51.4 %.
+- En contra: es casi un volado: 51.4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -560,7 +761,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Adolfo Daniel Vallejo: récord sin dato, racha L3. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Alexander Zverev: récord sin dato, racha L1. Osciladores: forma -0.09, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Alexander Zverev gana**
 - A favor: nuestro modelo por su cuenta le da 85.9 %.
@@ -593,7 +794,7 @@ _Lectura preliminar: se fija el día del partido._
 - Sebastian Baez: récord sin dato, racha L3. Osciladores: forma -0.28, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
 - Nuno Borges: récord sin dato, racha L1. Osciladores: forma +0.16, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Entre ellos: Nuno Borges ganó 0 de 1.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Nuno Borges gana**
 - A favor: nuestro modelo por su cuenta le da 74.8 %.
@@ -626,7 +827,7 @@ _Lectura preliminar: se fija el día del partido._
 - Alexei Popyrin: récord sin dato, racha L1. Osciladores: forma +0.11, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Taylor Fritz: récord sin dato, racha W4. Osciladores: forma +0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Taylor Fritz ganó 1 de 3.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Taylor Fritz gana**
 - A favor: nuestro modelo por su cuenta le da 76.0 %.
@@ -659,7 +860,7 @@ _Lectura preliminar: se fija el día del partido._
 - Daniil Medvedev: récord sin dato, racha L1. Osciladores: forma -0.04, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Denis Shapovalov: récord sin dato, racha L2. Osciladores: forma +0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Denis Shapovalov ganó 2 de 6.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Daniil Medvedev gana**
 - A favor: nuestro modelo por su cuenta le da 69.5 %.
@@ -692,7 +893,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ignacio Buse: récord sin dato, racha L1. Osciladores: forma -0.14, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Ugo Humbert: récord sin dato, racha W2. Osciladores: forma -0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Ugo Humbert ganó 0 de 1.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Ugo Humbert gana**
 - A favor: nuestro modelo por su cuenta le da 64.1 %.
@@ -718,7 +919,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -743,7 +944,7 @@ _Lectura preliminar: se fija el día del partido._
 - Arthur Rinderknech: récord sin dato, racha L2. Osciladores: forma -0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Quentin Halys: récord sin dato, racha L2. Osciladores: forma -0.04, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Quentin Halys ganó 0 de 1.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Quentin Halys gana**
 - A favor: nuestro modelo por su cuenta le da 50.5 %.
@@ -769,7 +970,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - Matteo Arnaldi: récord sin dato, racha L5. Osciladores: forma -0.17, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -794,7 +995,7 @@ _Lectura preliminar: se fija el día del partido._
 - Learner Tien: récord sin dato, racha L1. Osciladores: forma -0.21, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
 - Tomas Machac: récord sin dato, racha W1. Osciladores: forma -0.09, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Tomas Machac ganó 2 de 2.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Learner Tien gana**
 - A favor: nuestro modelo por su cuenta le da 64.8 %.
@@ -826,7 +1027,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Adrian Mannarino: récord sin dato, racha L3. Osciladores: forma +0.11, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Facundo Diaz Acosta: récord sin dato, racha W1. Osciladores: sin señal.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Adrian Mannarino gana**
 - A favor: nuestro modelo por su cuenta le da 50.9 %.
@@ -852,7 +1053,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Adam Walton: récord sin dato, racha L3. Osciladores: forma -0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -870,7 +1071,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - Raphael Collignon: récord sin dato, racha L1. Osciladores: forma -0.23, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -894,7 +1095,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - James Duckworth: récord sin dato, racha L2. Osciladores: forma -0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Brandon Nakashima: récord sin dato, racha L3. Osciladores: forma -0.20, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Brandon Nakashima gana**
 - A favor: nuestro modelo por su cuenta le da 75.1 %.
@@ -927,7 +1128,7 @@ _Lectura preliminar: se fija el día del partido._
 - Alex de Minaur: récord sin dato, racha L2. Osciladores: forma +0.03, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Thiago Agustin Tirante: récord sin dato, racha L1. Osciladores: forma -0.00, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Thiago Agustin Tirante ganó 0 de 1.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Alex de Minaur gana**
 - A favor: nuestro modelo por su cuenta le da 74.8 %.
@@ -953,7 +1154,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1344,5 +1545,77 @@ _Lectura preliminar: se fija el día del partido._
 **Por qué Over 22.5**
 - A favor: nuestro modelo por su cuenta le da 50.0 %.
 - En contra: es casi un volado: 50.0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### TBD @ TBD
+2027-01-03, 23:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- TBD: sin dato de forma.
+- TBD: sin dato de forma.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### TBD @ TBD
+2027-01-03, 23:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- TBD: sin dato de forma.
+- TBD: sin dato de forma.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### TBD @ TBD
+2027-01-03, 23:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- TBD: sin dato de forma.
+- TBD: sin dato de forma.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### TBD @ TBD
+2027-01-03, 23:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- TBD: sin dato de forma.
+- TBD: sin dato de forma.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._

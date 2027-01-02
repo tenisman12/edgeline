@@ -59,7 +59,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Lazio: récord 13-3-0, racha W2, últimos 10: 8-0, 2 empates (anota 2.9, recibe 1.1). Osciladores: forma +0.25, ataque +1.23, defensa +0.05, diferencia últimos 5 +1.0, subiendo, RSI10 100.
 - Fiorentina: récord 3-3-10, racha L2, últimos 10: 2-6, 2 empates (anota 1.4, recibe 2.0). Osciladores: forma -0.23, ataque +0.33, defensa +0.54, diferencia últimos 5 -0.6, bajando, RSI10 29.
 - Entre ellos: Fiorentina ganó 4 de 10.
-- Clima: 14 °C, viento 18 km/h, lluvia 100 %.
+- Clima: 13 °C, viento 16 km/h, lluvia 100 %.
 - Mercado: Fiorentina pasó de 48.5 % a 37.2 % desde la apertura; total de 2.5 a 3.5.
 - Ángulos. A favor de Fiorentina: Fiorentina domina más que Lazio en tiros o yardas (3.0 pp); Lazio descansó más que Fiorentina (1.1 pp); Lazio viene con mejor conversión que Fiorentina (0.8 pp).
 - Ángulos. A favor de Lazio: Fiorentina viene frío y Lazio caliente (3.2 pp); Lazio ganó su último juego por mucho (2.1 pp); Lazio llega con mejor racha que Fiorentina: 2 victorias contra 2 derrotas (2.0 pp); Fiorentina perdió su último juego y Lazio no (0.9 pp); Lazio viene de ganarle a un fuerte y hoy enfrenta a un débil (0.8 pp); Lazio ha ganado más juegos cerrados que Fiorentina (0.4 pp); Lazio trae más victorias de las que dice su diferencial que Fiorentina (0.0 pp).
@@ -73,7 +73,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - A favor: nuestro modelo por su cuenta le da 51.4 %; últimos 10: 8 ganados contra 2 del rival; la suma de ángulos va a favor (+1.6 pp); la línea se movió 11.3 puntos hacia este lado.
 - En contra: al momio de hoy (1.95) el valor esperado es -6.2 %; es casi un volado: 48.1 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 05:27: ya no cambia._
 
 ---
 
@@ -90,7 +90,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Marcador esperado: Venezia 1.2, Torino 1.4 (total 2.6)
 - Ganador: Torino, 41.6 % (línea de la casa sin comisión)
 - Total: Under 2.5, 51.6 % (línea de la casa sin comisión)
-- Hándicap: Venezia +0.5, 57.8 % (línea de la casa sin comisión)
+- Hándicap: Venezia +0.5, 58.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Torino 52.9 %, marcador 0.9 a 1.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -111,7 +111,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - A favor: nuestro modelo por su cuenta le da 52.9 %; la suma de ángulos va a favor (+2.1 pp); la línea se movió 1.6 puntos hacia este lado.
 - En contra: al momio de hoy (2.25) el valor esperado es -6.3 %; es casi un volado: 41.6 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 05:27: ya no cambia._
 
 ---
 
@@ -135,7 +135,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Frosinone: récord 8-3-5, racha L1, últimos 10: 5-3, 2 empates (anota 2.8, recibe 2.5). Osciladores: forma +0.17, ataque +1.67, defensa +0.85, diferencia últimos 5 -1.1, subiendo, RSI10 57.
 - AS Roma: récord 10-3-3, racha L3, últimos 10: 6-3, 1 empate (anota 2.7, recibe 1.4). Osciladores: forma -0.07, ataque +0.23, defensa +0.40, diferencia últimos 5 -1.1, estable, RSI10 78.
 - Entre ellos: AS Roma ganó 2 de 2.
-- Clima: 1 °C, viento 5 km/h, lluvia 0 %.
+- Clima: 1 °C, viento 4 km/h, lluvia 0 %.
 - Mercado: AS Roma pasó de 79.9 % a 80.7 % desde la apertura; total de 3.5 a 4.5.
 - Ángulos. A favor de AS Roma: Frosinone descansó más que AS Roma (0.6 pp).
 - Ángulos. A favor de Frosinone: el modelo eligió a AS Roma, perdió y hoy lo vuelve a elegir (1.4 pp); Frosinone llega con mejor racha que AS Roma: 1 derrota contra 3 derrotas (1.0 pp); Frosinone domina más que AS Roma en tiros o yardas (0.7 pp); AS Roma viene con mejor conversión que Frosinone (0.7 pp); Frosinone ha ganado más juegos cerrados que AS Roma (0.1 pp); Frosinone trae más victorias de las que dice su diferencial que AS Roma (0.0 pp).
@@ -158,34 +158,33 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **AC Milan gana**: 51.4 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -5.9 %. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
-- Pick 2, total: **Over 2.5**: 50.5 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -5.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
-- **El mejor de los dos: AC Milan gana.** Es más probable: 51.4 % contra 50.5 %; valor esperado -5.9 % contra -5.5 %. A su momio de hoy no conviene: solo desde 1.95.
+- Pick 1, total: **Over 2.5**: 50.5 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -5.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 2, moneyline: **AC Milan gana**: 50.3 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -5.9 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- **El mejor de los dos: Over 2.5.** Es más probable: 50.5 % contra 50.3 %; valor esperado -5.5 % contra -5.9 %. A su momio de hoy no conviene: solo desde 1.98.
 
 **Predicciones**
 - Marcador esperado: AC Milan 1.7, Monza 1.0 (total 2.7)
-- Ganador: AC Milan, 51.4 % (línea de la casa sin comisión)
+- Ganador: AC Milan, 50.3 % (línea de la casa sin comisión)
 - Total: Over 2.5, 50.5 % (línea de la casa sin comisión)
-- Hándicap: AC Milan -0.5, 51.5 % (línea de la casa sin comisión)
+- Hándicap: AC Milan -0.5, 50.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: AC Milan 59.3 %, marcador 1.9 a 1.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - AC Milan: récord 10-5-1, racha D2, últimos 10: 7-1, 2 empates (anota 2.1, recibe 1.1). Osciladores: forma +0.28, ataque +0.75, defensa +0.00, diferencia últimos 5 +0.9, subiendo, RSI10 86.
 - Monza: récord 6-1-9, racha W3, últimos 10: 5-5 (anota 1.7, recibe 1.6). Osciladores: forma +0.33, ataque +1.12, defensa -0.29, diferencia últimos 5 +1.8, subiendo, RSI10 52.
 - Entre ellos: Monza ganó 1 de 6.
-- Clima: 5 °C, viento 10 km/h, lluvia 0 %.
-- Mercado: Monza pasó de 27.2 % a 31.7 % desde la apertura; total quieto en 2.5.
+- Mercado: Monza pasó de 27.2 % a 32.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AC Milan: AC Milan domina más que Monza en tiros o yardas (5.2 pp); AC Milan ha ganado más juegos cerrados que Monza (0.4 pp); Monza viene con mejor conversión que AC Milan (0.3 pp); AC Milan trae más victorias de las que dice su diferencial que Monza (0.0 pp).
 - Ángulos. A favor de Monza: Monza llega con mejor racha que AC Milan: 3 victorias contra sin racha (empató) (1.5 pp); AC Milan descansó más que Monza (0.6 pp).
 - Ángulos. Del total: volumen de tiros a puerta en sus juegos (+0.02 goles).
 
-**Por qué AC Milan gana**
-- A favor: nuestro modelo por su cuenta le da 59.3 %; últimos 10: 7 ganados contra 5 del rival; la suma de ángulos va a favor (+3.9 pp).
-- En contra: la línea se movió 4.5 puntos hacia el rival; al momio de hoy (1.83) el valor esperado es -5.9 %; es casi un volado: 51.4 %.
-
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 55.5 %; sus últimos 10 juegos promedian 3.2 en total.
 - En contra: al momio de hoy (1.87) el valor esperado es -5.5 %; es casi un volado: 50.5 %.
+
+**Por qué AC Milan gana**
+- A favor: nuestro modelo por su cuenta le da 59.3 %; últimos 10: 7 ganados contra 5 del rival; la suma de ángulos va a favor (+3.9 pp).
+- En contra: la línea se movió 5.5 puntos hacia el rival; al momio de hoy (1.87) el valor esperado es -5.9 %; es casi un volado: 50.3 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -211,7 +210,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Sassuolo: récord 4-3-9, racha W2, últimos 10: 2-7, 1 empate (anota 1.2, recibe 2.4). Osciladores: forma -0.25, ataque -0.17, defensa +0.85, diferencia últimos 5 +0.8, bajando, RSI10 20.
 - Internazionale: récord 11-4-1, racha W1, últimos 10: 6-1, 3 empates (anota 3.0, recibe 1.7). Osciladores: forma -0.05, ataque +0.20, defensa +0.42, diferencia últimos 5 +0.2, estable, RSI10 88.
 - Entre ellos: Internazionale ganó 5 de 8.
-- Clima: 18 °C, viento 26 km/h, lluvia 6 %.
+- Clima: 18 °C, viento 26 km/h, lluvia 3 %.
 - Mercado: Internazionale pasó de 88.9 % a 88.0 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Internazionale: Internazionale domina más que Sassuolo en tiros o yardas (1.4 pp); Internazionale ha ganado más juegos cerrados que Sassuolo (0.2 pp); Internazionale trae más victorias de las que dice su diferencial que Sassuolo (0.0 pp).
 - Ángulos. A favor de Sassuolo: Internazionale descansó más que Sassuolo (0.6 pp); Sassuolo llega con mejor racha que Internazionale: 2 victorias contra 1 victoria (0.5 pp); Internazionale viene con mejor conversión que Sassuolo (0.4 pp).
@@ -249,7 +248,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Atalanta: récord 6-5-5, racha D1, últimos 10: 3-2, 5 empates (anota 2.2, recibe 2.1). Osciladores: forma +0.03, ataque +0.63, defensa +0.83, diferencia últimos 5 +0.8, estable, RSI10 56.
 - Udinese: récord 3-3-10, racha W1, últimos 10: 2-6, 2 empates (anota 0.9, recibe 2.0). Osciladores: forma -0.10, ataque -0.33, defensa +0.60, diferencia últimos 5 -0.1, estable, RSI10 18.
 - Entre ellos: Udinese ganó 1 de 10.
-- Clima: 6 °C, viento 6 km/h, lluvia 0 %.
+- Clima: 6 °C, viento 9 km/h, lluvia 0 %.
 - Mercado: Udinese pasó de 40.2 % a 38.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Atalanta: Atalanta domina más que Udinese en tiros o yardas (3.3 pp); Atalanta ha ganado más juegos cerrados que Udinese (0.3 pp); Atalanta trae más victorias de las que dice su diferencial que Udinese (0.0 pp).
 - Ángulos. A favor de Udinese: Udinese llega con mejor racha que Atalanta: 1 victoria contra sin racha (empató) (0.5 pp); Atalanta viene con mejor conversión que Udinese (0.1 pp).
@@ -280,14 +279,14 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Marcador esperado: Lecce 0.7, Como 2.6 (total 3.4)
 - Ganador: Como, 77.4 % (línea de la casa sin comisión)
 - Total: Under 3.5, 56.9 % (línea de la casa sin comisión)
-- Hándicap: Como -1.5, 53.8 % (línea de la casa sin comisión)
+- Hándicap: Como -1.5, 54.8 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Como 69.6 %, marcador 0.6 a 2.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Lecce: récord 4-1-11, racha L2, últimos 10: 2-7, 1 empate (anota 0.9, recibe 2.1). Osciladores: forma -0.15, ataque -0.05, defensa +0.35, diferencia últimos 5 -0.9, estable, RSI10 20.
 - Como: récord 10-3-3, racha D1, últimos 10: 7-2, 1 empate (anota 1.7, recibe 0.8). Osciladores: forma +0.03, ataque -0.06, defensa -0.06, diferencia últimos 5 -0.1, estable, RSI10 76.
 - Entre ellos: Como ganó 4 de 4.
-- Clima: 24 °C, viento 4 km/h, lluvia 87 %.
+- Clima: 24 °C, viento 4 km/h, lluvia 100 %.
 - Mercado: Como pasó de 86.5 % a 88.5 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Como: Como domina más que Lecce en tiros o yardas (3.9 pp); Como llega con mejor racha que Lecce: sin racha (empató) contra 2 derrotas (1.0 pp); Lecce perdió su último juego y Como no (0.9 pp); Lecce perdió su último partido por 3 o más (0.8 pp); Lecce descansó más que Como (0.6 pp); Como ha ganado más juegos cerrados que Lecce (0.4 pp); Como trae más victorias de las que dice su diferencial que Lecce (0.0 pp).
 - Ángulos. A favor de Lecce: Como viene con mejor conversión que Lecce (0.8 pp).
@@ -318,14 +317,14 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Marcador esperado: Napoli 2.2, Parma 0.8 (total 3.0)
 - Ganador: Napoli, 68.5 % (línea de la casa sin comisión)
 - Total: Over 2.5, 57.2 % (línea de la casa sin comisión)
-- Hándicap: Parma +1.5, 55.2 % (línea de la casa sin comisión)
+- Hándicap: Parma +1.5, 55.8 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Napoli 52.1 %, marcador 1.5 a 0.7 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Napoli: récord 5-6-5, racha D2, últimos 10: 2-3, 5 empates (anota 1.2, recibe 1.2). Osciladores: forma -0.20, ataque -0.25, defensa +0.26, diferencia últimos 5 -0.6, bajando, RSI10 50.
 - Parma: récord 3-2-11, racha L1, últimos 10: 2-7, 1 empate (anota 0.8, recibe 2.0). Osciladores: forma -0.17, ataque +0.00, defensa +0.54, diferencia últimos 5 -1.4, bajando, RSI10 20.
 - Entre ellos: Parma ganó 0 de 4.
-- Clima: 4 °C, viento 4 km/h, lluvia 3 %.
+- Clima: 3 °C, viento 3 km/h, lluvia 3 %.
 - Mercado: Parma pasó de 17.4 % a 16.6 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Napoli: Napoli domina más que Parma en tiros o yardas (5.6 pp); Parma perdió su último juego y Napoli no (0.9 pp); Parma perdió su último partido por 3 o más (0.8 pp); Parma descansó más que Napoli (0.6 pp); Napoli llega con mejor racha que Parma: sin racha (empató) contra 1 derrota (0.5 pp); Napoli ha ganado más juegos cerrados que Parma (0.1 pp).
 - Ángulos. A favor de Parma: Napoli viene con mejor conversión que Parma (0.1 pp); Parma trae más victorias de las que dice su diferencial que Napoli (0.0 pp).
@@ -363,7 +362,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Juventus: récord 8-3-5, racha W1, últimos 10: 5-4, 1 empate (anota 1.8, recibe 1.2). Osciladores: forma -0.07, ataque +0.24, defensa +0.26, diferencia últimos 5 +1.1, estable, RSI10 62.
 - Bologna: récord 7-4-5, racha W1, últimos 10: 6-2, 2 empates (anota 1.7, recibe 1.1). Osciladores: forma +0.15, ataque +0.55, defensa +0.00, diferencia últimos 5 +0.3, estable, RSI10 75.
 - Entre ellos: Bologna ganó 0 de 10.
-- Clima: 4 °C, viento 7 km/h, lluvia 3 %.
+- Clima: 4 °C, viento 6 km/h, lluvia 3 %.
 - Mercado: Bologna pasó de 38.9 % a 33.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Bologna: Juventus descansó más que Bologna (0.6 pp); Juventus viene con mejor conversión que Bologna (0.2 pp); Bologna ha ganado más juegos cerrados que Juventus (0.1 pp); Bologna trae más victorias de las que dice su diferencial que Juventus (0.0 pp).
 - Ángulos. A favor de Juventus: Juventus domina más que Bologna en tiros o yardas (2.9 pp); Juventus ganó su último juego por mucho (2.1 pp).

@@ -1,14 +1,14 @@
 {
- "generado": "2027-01-02T03:53",
+ "generado": "2027-01-02T05:26",
  "ligas": [
   {
    "liga": "abl",
-   "partidos": 4,
-   "ultimo_resultado": "2027-01-01",
+   "partidos": 2,
+   "ultimo_resultado": "2027-01-02",
    "atrasada": [
     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
    ],
-   "partidos_con_falla": 4
+   "partidos_con_falla": 2
   },
   {
    "liga": "ahl",
@@ -21,12 +21,12 @@
   },
   {
    "liga": "atp",
-   "partidos": 34,
+   "partidos": 46,
    "ultimo_resultado": null,
    "atrasada": [
     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
    ],
-   "partidos_con_falla": 34
+   "partidos_con_falla": 46
   },
   {
    "liga": "del",
@@ -102,12 +102,12 @@
   },
   {
    "liga": "ncaafb",
-   "partidos": 4,
+   "partidos": 5,
    "ultimo_resultado": "2027-01-01",
    "atrasada": [
     "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
    ],
-   "partidos_con_falla": 4
+   "partidos_con_falla": 5
   },
   {
    "liga": "ncaamb",
@@ -174,44 +174,6 @@
   }
  ],
  "partidos": [
-  {
-   "liga": "abl",
-   "id": "mlbapi-851217",
-   "partido": "Brisbane Bandits @ Sydney Blue Sox",
-   "fallas": [
-    {
-     "tipo": "modelo",
-     "motivo": "el partido no tiene modelo"
-    },
-    {
-     "tipo": "total",
-     "motivo": "doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas"
-    },
-    {
-     "tipo": "modelo",
-     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
-    }
-   ]
-  },
-  {
-   "liga": "abl",
-   "id": "mlbapi-851278",
-   "partido": "Perth Heat @ Adelaide Giants",
-   "fallas": [
-    {
-     "tipo": "modelo",
-     "motivo": "el partido no tiene modelo"
-    },
-    {
-     "tipo": "total",
-     "motivo": "doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas"
-    },
-    {
-     "tipo": "modelo",
-     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
-    }
-   ]
-  },
   {
    "liga": "seriea",
    "id": "401875057",
@@ -437,6 +399,10 @@
    "id": "401879178",
    "partido": "Hull City @ Sunderland",
    "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "el total del modelo (2.2) esta muy lejos de la linea (1.5)"
+    },
     {
      "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
@@ -819,6 +785,25 @@
   },
   {
    "liga": "ncaafb",
+   "id": "401874321",
+   "partido": "Texas Longhorns @ Wake Forest Demon Deacons",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "falta el resultado de Wake Forest Demon Deacons contra Texas Longhorns del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
+     "motivo": "falta el resultado de Texas Longhorns contra Wake Forest Demon Deacons del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "ncaafb",
    "id": "401874433",
    "partido": "Memphis Tigers @ Louisiana Tech Bulldogs",
    "fallas": [
@@ -890,6 +875,10 @@
    "fallas": [
     {
      "tipo": "modelo",
+     "motivo": "falta el resultado de Elizabeth Mandlik contra Veronika Erjavec del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
      "motivo": "el partido no tiene modelo"
     },
     {
@@ -903,6 +892,10 @@
    "id": "188998",
    "partido": "Anna Siskova @ Mary Stoiana",
    "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "falta el resultado de Mary Stoiana contra Ekaterine Gorgodze del 2027-01-01"
+    },
     {
      "tipo": "modelo",
      "motivo": "el partido no tiene modelo"
@@ -1268,6 +1261,10 @@
    "fallas": [
     {
      "tipo": "modelo",
+     "motivo": "falta el resultado de Dallas Mavericks contra Houston Rockets del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
     }
    ]
@@ -1291,10 +1288,6 @@
     {
      "tipo": "modelo",
      "motivo": "el partido no tiene modelo"
-    },
-    {
-     "tipo": "total",
-     "motivo": "doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas"
     },
     {
      "tipo": "modelo",
@@ -1331,6 +1324,10 @@
    "fallas": [
     {
      "tipo": "modelo",
+     "motivo": "falta el resultado de Stefano Travaglia contra Toby Samuel del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
     }
    ]
@@ -1340,6 +1337,14 @@
    "id": "189015",
    "partido": "Henrique Rocha @ Max Purcell",
    "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "falta el resultado de Max Purcell contra Marco Trungelliti del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
+     "motivo": "falta el resultado de Henrique Rocha contra SoonWoo Kwon del 2027-01-01"
+    },
     {
      "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
@@ -1409,6 +1414,10 @@
    "fallas": [
     {
      "tipo": "modelo",
+     "motivo": "falta el resultado de Utah Jazz contra Boston Celtics del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
     }
    ]
@@ -1475,6 +1484,10 @@
    "fallas": [
     {
      "tipo": "modelo",
+     "motivo": "falta el resultado de Noma Noha Akugue contra Olivia Gadecki del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
     }
    ]
@@ -1495,6 +1508,10 @@
    "id": "188997",
    "partido": "TBD @ Nadia Podoroska",
    "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "falta el resultado de Nadia Podoroska contra Robin Montgomery del 2027-01-01"
+    },
     {
      "tipo": "modelo",
      "motivo": "el partido no tiene modelo"
@@ -1649,6 +1666,10 @@
    "fallas": [
     {
      "tipo": "modelo",
+     "motivo": "falta el resultado de Jacob Fearnley contra Alexandre Muller del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
     }
    ]
@@ -1658,6 +1679,14 @@
    "id": "189013",
    "partido": "Lloyd Harris @ Grigor Dimitrov",
    "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "falta el resultado de Grigor Dimitrov contra Zachary Svajda del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
+     "motivo": "falta el resultado de Lloyd Harris contra Dane Sweeny del 2027-01-01"
+    },
     {
      "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
@@ -1727,6 +1756,10 @@
    "fallas": [
     {
      "tipo": "modelo",
+     "motivo": "falta el resultado de Boston Celtics contra Utah Jazz del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
     }
    ]
@@ -1785,10 +1818,6 @@
      "motivo": "el partido no tiene modelo"
     },
     {
-     "tipo": "total",
-     "motivo": "doble cartelera: puede jugarse a 7 entradas; revisar que la linea de la casa sea a las mismas entradas"
-    },
-    {
      "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
     }
@@ -1816,6 +1845,55 @@
    "fallas": [
     {
      "tipo": "modelo",
+     "motivo": "falta el resultado de Otto Virtanen contra Borna Gojo del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "189049",
+   "partido": "Michael Zheng @ Kai Thompson",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "el partido no tiene modelo"
+    },
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "189045",
+   "partido": "Clement Chidekh @ Christopher O'Connell",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "el partido no tiene modelo"
+    },
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "189044",
+   "partido": "Dylan Dietrich @ Roman Andres Burruchaga",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "el partido no tiene modelo"
+    },
+    {
+     "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
     }
    ]
@@ -1827,7 +1905,7 @@
    "fallas": [
     {
      "tipo": "modelo",
-     "motivo": "falta el resultado de Aliaksandra Sasnovich contra Maddison Inglis del 2026-12-31"
+     "motivo": "falta el resultado de Aliaksandra Sasnovich contra Lizette Cabrera del 2027-01-01"
     },
     {
      "tipo": "modelo",
@@ -1909,6 +1987,47 @@
    "fallas": [
     {
      "tipo": "modelo",
+     "motivo": "falta el resultado de Nishesh Basavareddy contra Sho Shimabukuro del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "189048",
+   "partido": "Stefanos Sakellaridis @ Aleksandar Kovacevic",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "189047",
+   "partido": "Marcos Giron @ Thijs Boogaard",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "el partido no tiene modelo"
+    },
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "189046",
+   "partido": "Francesco Passaro @ Kyrian Jacquet",
+   "fallas": [
+    {
+     "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
     }
    ]
@@ -1970,13 +2089,35 @@
    ]
   },
   {
+   "liga": "atp",
+   "id": "189043",
+   "partido": "Michael Mmoh @ Jenson Brooksby",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "189042",
+   "partido": "Lorenzo Sonego @ Rei Sakamoto",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
    "liga": "wta",
    "id": "187960",
    "partido": "Daria Snigur @ Jil Teichmann",
    "fallas": [
     {
      "tipo": "modelo",
-     "motivo": "falta el resultado de Jil Teichmann contra Katarzyna Kawa del 2026-12-31"
+     "motivo": "falta el resultado de Jil Teichmann contra Maria Timofeeva del 2027-01-01"
     },
     {
      "tipo": "modelo",
@@ -2454,6 +2595,10 @@
    "fallas": [
     {
      "tipo": "modelo",
+     "motivo": "falta el resultado de Detroit Pistons contra Orlando Magic del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
     }
    ]
@@ -2474,6 +2619,10 @@
    "id": "401910252",
    "partido": "Charlotte Hornets @ Milwaukee Bucks",
    "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "falta el resultado de Milwaukee Bucks contra Philadelphia 76ers del 2027-01-01"
+    },
     {
      "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
@@ -2518,6 +2667,10 @@
    "id": "401910253",
    "partido": "Memphis Grizzlies @ Orlando Magic",
    "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "falta el resultado de Orlando Magic contra Detroit Pistons del 2027-01-01"
+    },
     {
      "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
@@ -2606,6 +2759,10 @@
    "fallas": [
     {
      "tipo": "modelo",
+     "motivo": "falta el resultado de Toronto Raptors contra LA Clippers del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
     }
    ]
@@ -2617,6 +2774,10 @@
    "fallas": [
     {
      "tipo": "modelo",
+     "motivo": "falta el resultado de LA Clippers contra Toronto Raptors del 2027-01-01"
+    },
+    {
+     "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
     }
    ]
@@ -2626,6 +2787,10 @@
    "id": "401910256",
    "partido": "Cleveland Cavaliers @ Houston Rockets",
    "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "falta el resultado de Houston Rockets contra Dallas Mavericks del 2027-01-01"
+    },
     {
      "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
@@ -2911,13 +3076,9 @@
   },
   {
    "liga": "atp",
-   "id": "187829",
-   "partido": "Mattia Bellucci @ TBD",
+   "id": "187841",
+   "partido": "Jaume Munar @ Miomir Kecmanovic",
    "fallas": [
-    {
-     "tipo": "modelo",
-     "motivo": "el partido no tiene modelo"
-    },
     {
      "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
@@ -2937,9 +3098,58 @@
   },
   {
    "liga": "atp",
-   "id": "187841",
-   "partido": "Jaume Munar @ Miomir Kecmanovic",
+   "id": "189050",
+   "partido": "TBD @ TBD",
    "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "el partido no tiene modelo"
+    },
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "189051",
+   "partido": "TBD @ TBD",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "el partido no tiene modelo"
+    },
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "189052",
+   "partido": "TBD @ TBD",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "el partido no tiene modelo"
+    },
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "189053",
+   "partido": "TBD @ TBD",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "el partido no tiene modelo"
+    },
     {
      "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
@@ -2959,72 +3169,13 @@
   },
   {
    "liga": "atp",
-   "id": "187835",
-   "partido": "Vit Kopriva @ TBD",
+   "id": "187822",
+   "partido": "Arthur Gea @ TBD",
    "fallas": [
     {
      "tipo": "modelo",
      "motivo": "el partido no tiene modelo"
     },
-    {
-     "tipo": "modelo",
-     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
-    }
-   ]
-  },
-  {
-   "liga": "atp",
-   "id": "187833",
-   "partido": "Martin Landaluce @ Chak Lam Coleman Wong",
-   "fallas": [
-    {
-     "tipo": "modelo",
-     "motivo": "el partido no tiene modelo"
-    },
-    {
-     "tipo": "modelo",
-     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
-    }
-   ]
-  },
-  {
-   "liga": "atp",
-   "id": "187832",
-   "partido": "Shang Juncheng @ Zhang Zhizhen",
-   "fallas": [
-    {
-     "tipo": "modelo",
-     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
-    }
-   ]
-  },
-  {
-   "liga": "atp",
-   "id": "187830",
-   "partido": "Tallon Griekspoor @ Alex Michelsen",
-   "fallas": [
-    {
-     "tipo": "modelo",
-     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
-    }
-   ]
-  },
-  {
-   "liga": "atp",
-   "id": "187828",
-   "partido": "Valentin Vacherot @ Alex Molcan",
-   "fallas": [
-    {
-     "tipo": "modelo",
-     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
-    }
-   ]
-  },
-  {
-   "liga": "atp",
-   "id": "187825",
-   "partido": "Roman Safiullin @ Zizou Bergs",
-   "fallas": [
     {
      "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
@@ -3048,8 +3199,82 @@
   },
   {
    "liga": "atp",
-   "id": "187822",
-   "partido": "Arthur Gea @ TBD",
+   "id": "187825",
+   "partido": "Roman Safiullin @ Zizou Bergs",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "187828",
+   "partido": "Valentin Vacherot @ Alex Molcan",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "187829",
+   "partido": "Mattia Bellucci @ TBD",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "el partido no tiene modelo"
+    },
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "187830",
+   "partido": "Tallon Griekspoor @ Alex Michelsen",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "187832",
+   "partido": "Shang Juncheng @ Zhang Zhizhen",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "187833",
+   "partido": "Martin Landaluce @ Chak Lam Coleman Wong",
+   "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "el partido no tiene modelo"
+    },
+    {
+     "tipo": "modelo",
+     "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"
+    }
+   ]
+  },
+  {
+   "liga": "atp",
+   "id": "187835",
+   "partido": "Vit Kopriva @ TBD",
    "fallas": [
     {
      "tipo": "modelo",
@@ -3140,6 +3365,10 @@
    "id": "187968",
    "partido": "Lucia Bronzetti @ Yuliia Starodubtseva",
    "fallas": [
+    {
+     "tipo": "modelo",
+     "motivo": "falta el resultado de Lucia Bronzetti contra Rebecca Sramkova del 2027-01-01"
+    },
     {
      "tipo": "modelo",
      "motivo": "LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)"

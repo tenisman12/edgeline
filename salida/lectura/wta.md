@@ -417,7 +417,7 @@ _Lectura fija desde 2027-01-01 20:54: ya no cambia._
 ### Elizabeth Mandlik @ Yeonwoo Ku
 2027-01-02, 16:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): falta el resultado de Elizabeth Mandlik contra Veronika Erjavec del 2027-01-01; el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -434,7 +434,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Anna Siskova @ Mary Stoiana
 2027-01-02, 16:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): falta el resultado de Mary Stoiana contra Ekaterine Gorgodze del 2027-01-01; el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -584,7 +584,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Noma Noha Akugue @ Anastasia Potapova
 2027-01-02, 19:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Anastasia Potapova gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Anastasia Potapova gana ni Under 22.5.** Falta el resultado de Noma Noha Akugue contra Olivia Gadecki del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Anastasia Potapova gana**: 64.4 % de probabilidad, sin momio todavía. Conviene desde 1.56 (-179). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 22.5**: 61.0 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -599,7 +599,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Noma Noha Akugue: récord sin dato, racha L1. Osciladores: forma +0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Anastasia Potapova: récord sin dato, racha L3. Osciladores: forma -0.18, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 27 °C, viento 10 km/h, lluvia 54 %.
+- Clima: 27 °C, viento 10 km/h, lluvia 29 %.
 
 **Por qué Anastasia Potapova gana**
 - A favor: nuestro modelo por su cuenta le da 64.4 %.
@@ -632,7 +632,7 @@ _Lectura preliminar: se fija el día del partido._
 - Daria Kasatkina: récord sin dato, racha L8. Osciladores: forma -0.25, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
 - Kamilla Rakhimova: récord sin dato, racha L1. Osciladores: forma +0.09, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Kamilla Rakhimova ganó 0 de 1.
-- Clima: 27 °C, viento 10 km/h, lluvia 54 %.
+- Clima: 27 °C, viento 10 km/h, lluvia 29 %.
 
 **Por qué Kamilla Rakhimova gana**
 - A favor: nuestro modelo por su cuenta le da 57.4 %.
@@ -649,7 +649,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ Nadia Podoroska
 2027-01-02, 19:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): falta el resultado de Nadia Podoroska contra Robin Montgomery del 2027-01-01; el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -735,7 +735,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Kimberly Birrell: récord sin dato, racha L3. Osciladores: forma +0.21, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Ashlyn Krueger: récord sin dato, racha W1. Osciladores: forma +0.16, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
-- Clima: 28 °C, viento 10 km/h, lluvia 63 %.
+- Clima: 28 °C, viento 10 km/h, lluvia 39 %.
 
 **Por qué Ashlyn Krueger gana**
 - A favor: nuestro modelo por su cuenta le da 64.8 %.
@@ -767,7 +767,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Cristina Bucsa: récord sin dato, racha L1. Osciladores: forma -0.11, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Emerson Jones: récord sin dato, racha L2. Osciladores: sin señal.
-- Clima: 28 °C, viento 10 km/h, lluvia 63 %.
+- Clima: 28 °C, viento 10 km/h, lluvia 39 %.
 
 **Por qué Cristina Bucsa gana**
 - A favor: nuestro modelo por su cuenta le da 58.8 %.
@@ -838,7 +838,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Aliaksandra Sasnovich @ Maya Joint
 2027-01-02, 22:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Maya Joint gana ni Under 22.5.** Falta el resultado de Aliaksandra Sasnovich contra Maddison Inglis del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Maya Joint gana ni Under 22.5.** Falta el resultado de Aliaksandra Sasnovich contra Lizette Cabrera del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Maya Joint gana**: 51.9 % de probabilidad, sin momio todavía. Conviene desde 1.93 (-108). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 22.5**: 58.1 % de probabilidad, sin momio todavía. Conviene desde 1.73 (-137). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -853,7 +853,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Aliaksandra Sasnovich: récord sin dato, racha L1. Osciladores: forma +0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Maya Joint: récord sin dato, racha W2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 27 °C, viento 11 km/h, lluvia 71 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 60 %.
 
 **Por qué Maya Joint gana**
 - A favor: nuestro modelo por su cuenta le da 51.9 %.
@@ -886,7 +886,7 @@ _Lectura preliminar: se fija el día del partido._
 - Elena-Gabriela Ruse: récord sin dato, racha L1. Osciladores: forma +0.03, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Alycia Parks: récord sin dato, racha L1. Osciladores: forma -0.05, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Alycia Parks ganó 0 de 1.
-- Clima: 27 °C, viento 11 km/h, lluvia 71 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 60 %.
 
 **Por qué Elena-Gabriela Ruse gana**
 - A favor: nuestro modelo por su cuenta le da 59.3 %.
@@ -1005,7 +1005,7 @@ _Lectura preliminar: se fija el día del partido._
 - Magdalena Frech: récord sin dato, racha L1. Osciladores: forma -0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Nikola Bartunkova: récord sin dato, racha L2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Nikola Bartunkova ganó 3 de 3.
-- Clima: 27 °C, viento 11 km/h, lluvia 69 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 70 %.
 
 **Por qué Nikola Bartunkova gana**
 - A favor: nuestro modelo por su cuenta le da 62.3 %.
@@ -1076,7 +1076,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Daria Snigur @ Jil Teichmann
 2027-01-03, 01:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Daria Snigur gana ni Under 22.5.** Falta el resultado de Jil Teichmann contra Katarzyna Kawa del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Daria Snigur gana ni Under 22.5.** Falta el resultado de Jil Teichmann contra Maria Timofeeva del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Daria Snigur gana**: 59.7 % de probabilidad, sin momio todavía. Conviene desde 1.68 (-147). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 22.5**: 57.3 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -1091,7 +1091,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Daria Snigur: récord sin dato, racha L3. Osciladores: forma -0.18, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
 - Jil Teichmann: récord sin dato, racha L4. Osciladores: forma -0.11, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 26 °C, viento 11 km/h, lluvia 43 %.
+- Clima: 26 °C, viento 11 km/h, lluvia 54 %.
 
 **Por qué Daria Snigur gana**
 - A favor: nuestro modelo por su cuenta le da 59.7 %.
@@ -1123,7 +1123,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Zeynep Sonmez: récord sin dato, racha L1. Osciladores: forma -0.09, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Peyton Stearns: récord sin dato, racha L3. Osciladores: forma -0.04, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Peyton Stearns gana**
 - A favor: nuestro modelo por su cuenta le da 60.1 %.
@@ -1156,7 +1156,7 @@ _Lectura preliminar: se fija el día del partido._
 - Katie Boulter: récord sin dato, racha L1. Osciladores: forma -0.01, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Tatjana Maria: récord sin dato, racha L3. Osciladores: forma +0.04, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Tatjana Maria ganó 0 de 3.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Katie Boulter gana**
 - A favor: nuestro modelo por su cuenta le da 67.2 %.
@@ -1189,7 +1189,7 @@ _Lectura preliminar: se fija el día del partido._
 - Liudmila Samsonova: récord sin dato, racha L3. Osciladores: forma +0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Ann Li: récord sin dato, racha W1. Osciladores: forma +0.09, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Ann Li ganó 1 de 3.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Ann Li gana**
 - A favor: nuestro modelo por su cuenta le da 58.8 %.
@@ -1221,7 +1221,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Taylah Preston: récord sin dato, racha L1. Osciladores: forma -0.03, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Kayla Day: récord sin dato, racha L1. Osciladores: forma -0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Taylah Preston gana**
 - A favor: nuestro modelo por su cuenta le da 53.6 %.
@@ -1254,7 +1254,7 @@ _Lectura preliminar: se fija el día del partido._
 - Anhelina Kalinina: récord sin dato, racha L4. Osciladores: forma -0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Jasmine Paolini: récord sin dato, racha L2. Osciladores: forma -0.14, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Jasmine Paolini ganó 1 de 1.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Jasmine Paolini gana**
 - A favor: nuestro modelo por su cuenta le da 64.0 %.
@@ -1286,7 +1286,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Lilli Tagger: récord sin dato, racha L1. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Zhang Shuai: récord sin dato, racha L2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Lilli Tagger gana**
 - A favor: nuestro modelo por su cuenta le da 74.9 %.
@@ -1303,7 +1303,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Lucia Bronzetti @ Yuliia Starodubtseva
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Yuliia Starodubtseva gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Yuliia Starodubtseva gana ni Under 22.5.** Falta el resultado de Lucia Bronzetti contra Rebecca Sramkova del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Yuliia Starodubtseva gana**: 60.3 % de probabilidad, sin momio todavía. Conviene desde 1.66 (-152). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 22.5**: 57.4 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -1318,7 +1318,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Lucia Bronzetti: récord sin dato, racha L2. Osciladores: forma +0.19, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Yuliia Starodubtseva: récord sin dato, racha L3. Osciladores: forma -0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Yuliia Starodubtseva gana**
 - A favor: nuestro modelo por su cuenta le da 60.3 %.
@@ -1351,7 +1351,7 @@ _Lectura preliminar: se fija el día del partido._
 - Sara Bejlek: récord sin dato, racha L1. Osciladores: forma -0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Ekaterina Alexandrova: récord sin dato, racha W4. Osciladores: forma +0.28, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Entre ellos: Ekaterina Alexandrova ganó 0 de 2.
-- Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
 
 **Por qué Ekaterina Alexandrova gana**
 - A favor: nuestro modelo por su cuenta le da 59.0 %.
