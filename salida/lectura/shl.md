@@ -139,7 +139,7 @@ _Lectura preliminar: se fija el día del partido._
 - Frölunda HC: récord 16-11, racha L3, últimos 10: 4-6 (anota 2.3, recibe 1.9). Osciladores: forma -0.12, ataque -0.25, defensa -0.27, diferencia últimos 5 -0.7, estable, RSI10 60.
 - Linköping HC: récord 7-20, racha L6, últimos 10: 1-9 (anota 1.4, recibe 3.2). Osciladores: forma -0.28, ataque -0.42, defensa -0.01, diferencia últimos 5 -1.2, bajando, RSI10 12.
 - Entre ellos: Linköping HC ganó 2 de 6.
-- Ángulos. A favor de Frölunda HC: Frölunda HC juega su partido 4 seguido de visita (0.9 pp); Frölunda HC regresa de una pausa de 7 días o más (0.4 pp); Linköping HC trae 5 o más derrotas seguidas (0.0 pp).
+- Ángulos. A favor de Frölunda HC: Frölunda HC juega su partido 4 seguido de visita (0.9 pp); Frölunda HC regresa de una pausa de 7 días o más (0.4 pp); último juego de la gira de Frölunda HC (0.2 pp); Linköping HC trae 5 o más derrotas seguidas (0.0 pp).
 - Ángulos. A favor de Linköping HC: Frölunda HC viene de tiempo extra o shootout (1.2 pp); Linköping HC perdió el último cruce contra Frölunda HC (1.0 pp); Linköping HC trae más juegos que Frölunda HC en los últimos 7 días (0.7 pp); Frölunda HC perdió su último juego en tiempo extra o shootout (0.6 pp); Linköping HC trae sequía de anotación (0.6 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.10 goles); prorroga en el anterior (-0.02 goles); gira del visitante 3+ (-0.02 goles); descanso largo de los dos (3+ dias) (+0.03 goles).
 

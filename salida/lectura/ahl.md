@@ -2,7 +2,7 @@
 
 Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el pick.
 
-Acierto de estas lecturas en AHL: 28 de 40 (70 %).
+Acierto de estas lecturas en AHL: 29 de 42 (69 %).
 
 ### Abbotsford Canucks @ Manitoba Moose
 2026-12-31, 15:00 h CDMX · Canada Life Centre
@@ -339,7 +339,7 @@ _Lectura fija desde 2027-01-01 08:15: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 59.9 %; sus últimos 10 juegos promedian 6.3 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
 
 ---
 
@@ -377,7 +377,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 56.7 %; sus últimos 10 juegos promedian 6.1 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
 
 ---
 
@@ -458,33 +458,36 @@ _Lectura preliminar: se fija el día del partido._
 ### Charlotte Checkers @ Toronto Marlies
 2027-01-02, 15:00 h CDMX · Coca-Cola Coliseum
 
-**EN REVISIÓN: no jugar todavía Toronto Marlies gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Charlotte Checkers gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Toronto Marlies gana**: 51.3 % de probabilidad, sin momio todavía. Conviene desde 1.95 (-105). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Charlotte Checkers gana**: 51.0 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
-- **El mejor de los dos: Toronto Marlies gana.** Aunque es menos probable: 51.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
+- **El mejor de los dos: Charlotte Checkers gana.** Aunque es menos probable: 51.0 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
 
 **Predicciones**
-- Marcador esperado: Charlotte Checkers 3.0, Toronto Marlies 3.1 (total 6.1)
-- Ganador: Toronto Marlies, 51.3 % (nuestro modelo)
+- Marcador esperado: Charlotte Checkers 3.1, Toronto Marlies 3.0 (total 6.1)
+- Ganador: Charlotte Checkers, 51.0 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
-- Hándicap: Charlotte Checkers +1.5, 70.0 % (promedio histórico de la liga)
-- Goles por equipo: Toronto Marlies: Under 3.5, 62.7 % (nuestro modelo recalibrado)
-- Goles por equipo: Charlotte Checkers: Under 3.5, 64.3 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Toronto Marlies 51.3 %, marcador 2.9 a 3.2 (visita, local). Es referencia, no otro pick.
+- Hándicap: Toronto Marlies +1.5, 74.5 % (nuestro modelo)
+- Goles por equipo: Toronto Marlies: Under 3.5, 63.7 % (nuestro modelo recalibrado)
+- Goles por equipo: Charlotte Checkers: Under 3.5, 62.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Charlotte Checkers 51.0 %, marcador 3.0 a 3.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Charlotte Checkers: récord 18-16, racha W2, últimos 10: 5-5 (anota 2.9, recibe 3.1). Osciladores: forma -0.10, ataque +0.00, defensa +0.29, diferencia últimos 5 +0.3, estable, RSI10 46.
-- Toronto Marlies: récord 16-15, racha W1, últimos 10: 5-5 (anota 3.5, recibe 3.7). Osciladores: forma -0.03, ataque +0.02, defensa +0.30, diferencia últimos 5 -1.8, estable, RSI10 46.
-- Entre ellos: Toronto Marlies ganó 3 de 8.
+- Charlotte Checkers: récord 19-16, racha W3, últimos 10: 5-5 (anota 2.8, recibe 2.7). Osciladores: forma -0.10, ataque -0.05, defensa +0.08, diferencia últimos 5 +1.4, estable, RSI10 52.
+- Toronto Marlies: récord 16-16, racha L1, últimos 10: 4-6 (anota 3.0, recibe 3.8). Osciladores: forma -0.12, ataque -0.11, defensa +0.34, diferencia últimos 5 -1.8, estable, RSI10 36.
+- Entre ellos: Toronto Marlies ganó 3 de 9.
+- Ángulos. A favor de Charlotte Checkers: Charlotte Checkers juega su partido 4 seguido de visita (5.3 pp); último juego de la gira de Charlotte Checkers (1.9 pp).
+- Ángulos. A favor de Toronto Marlies: Toronto Marlies perdió su último juego por 4 o más (2.9 pp); Charlotte Checkers ganó su último juego por mucho (0.5 pp); Toronto Marlies perdió el último cruce contra Charlotte Checkers (0.3 pp); cuarto juego de Charlotte Checkers en 6 noches (0.2 pp).
+- Ángulos. Del total: segunda noche (+0.16 goles); juegos de los dos en 7 dias contra lo normal (+0.01 goles); gira del visitante 3+ (-0.04 goles); tras paliza (-0.02 goles).
 
-**Por qué Toronto Marlies gana**
-- A favor: nuestro modelo por su cuenta le da 51.3 %.
-- En contra: es casi un volado: 51.3 %.
+**Por qué Charlotte Checkers gana**
+- A favor: nuestro modelo por su cuenta le da 51.0 %; últimos 10: 5 ganados contra 4 del rival; la suma de ángulos va a favor (+2.0 pp).
+- En contra: es casi un volado: 51.0 %.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 59.3 %.
-- En contra: sus últimos 10 juegos promedian 6.6 en total.
+- A favor: nuestro modelo por su cuenta le da 59.6 %; sus últimos 10 juegos promedian 6.2 en total.
+- En contra: los ángulos del total suman +0.11.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -512,13 +515,11 @@ _Lectura preliminar: se fija el día del partido._
 - Lehigh Valley Phantoms: récord 10-21, racha L1, últimos 10: 4-6 (anota 2.9, recibe 3.3). Osciladores: forma +0.07, ataque +0.10, defensa -0.14, diferencia últimos 5 +0.9, estable, RSI10 38.
 - Syracuse Crunch: récord 13-18, racha W1, últimos 10: 4-6 (anota 3.0, recibe 2.9). Osciladores: forma -0.05, ataque +0.03, defensa -0.02, diferencia últimos 5 +0.2, estable, RSI10 52.
 - Entre ellos: Syracuse Crunch ganó 6 de 9.
-- Ángulos. A favor de Lehigh Valley Phantoms: Lehigh Valley Phantoms juega su partido 2 seguido de visita (2.7 pp); Syracuse Crunch vuelve a casa tras una gira de 3 o más (2.4 pp); Lehigh Valley Phantoms perdió el último cruce contra Syracuse Crunch (0.3 pp).
-- Ángulos. A favor de Syracuse Crunch: Lehigh Valley Phantoms juega en noches seguidas y Syracuse Crunch descansó (0.4 pp).
-- Ángulos. Del total: segunda noche (+0.08 goles); juegos de los dos en 7 dias contra lo normal (+0.01 goles).
+- Ángulos. A favor de Lehigh Valley Phantoms: Lehigh Valley Phantoms perdió el último cruce contra Syracuse Crunch (0.3 pp).
 
 **Por qué Syracuse Crunch gana**
 - A favor: nuestro modelo por su cuenta le da 60.6 %.
-- En contra: la suma de ángulos va en contra (-2.6 pp).
+- En contra: nada medido.
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 60.2 %; sus últimos 10 juegos promedian 6.0 en total.
@@ -597,7 +598,7 @@ _Lectura preliminar: se fija el día del partido._
 - En contra: la suma de ángulos va en contra (-2.4 pp).
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 54.8 %.
+- A favor: nuestro modelo por su cuenta le da 54.9 %.
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -626,7 +627,7 @@ _Lectura preliminar: se fija el día del partido._
 - Providence Bruins: récord 16-16, racha L5, últimos 10: 2-8 (anota 2.3, recibe 3.5). Osciladores: forma -0.45, ataque -0.34, defensa +0.33, diferencia últimos 5 -3.1, bajando, RSI10 23.
 - Springfield Thunderbirds: récord 14-16, racha W3, últimos 10: 8-2 (anota 3.7, recibe 2.2). Osciladores: forma +0.35, ataque +0.29, defensa -0.27, diferencia últimos 5 +1.8, subiendo, RSI10 80.
 - Entre ellos: Springfield Thunderbirds ganó 17 de 31.
-- Ángulos. A favor de Providence Bruins: Providence Bruins juega su partido 4 seguido de visita (5.3 pp); Providence Bruins viene frío y Springfield Thunderbirds caliente (1.4 pp); Providence Bruins trae 5 o más derrotas seguidas (0.4 pp); Providence Bruins perdió el último cruce contra Springfield Thunderbirds (0.3 pp).
+- Ángulos. A favor de Providence Bruins: Providence Bruins juega su partido 4 seguido de visita (5.3 pp); último juego de la gira de Providence Bruins (1.9 pp); Providence Bruins viene frío y Springfield Thunderbirds caliente (1.4 pp); Providence Bruins trae 5 o más derrotas seguidas (0.4 pp); Providence Bruins perdió el último cruce contra Springfield Thunderbirds (0.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.01 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
 
 **Por qué Providence Bruins gana**
@@ -654,16 +655,16 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Belleville Senators 3.0, Hamilton Hammers 3.0 (total 6.0)
 - Ganador: Belleville Senators, 50.4 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
-- Hándicap: Hamilton Hammers +1.5, 75.2 % (nuestro modelo)
-- Goles por equipo: Hamilton Hammers: Under 3.5, 63.9 % (nuestro modelo recalibrado)
+- Hándicap: Hamilton Hammers +1.5, 75.3 % (nuestro modelo)
+- Goles por equipo: Hamilton Hammers: Under 3.5, 63.8 % (nuestro modelo recalibrado)
 - Goles por equipo: Belleville Senators: Under 3.5, 64.0 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Belleville Senators 50.4 %, marcador 2.9 a 3.0 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Belleville Senators 50.4 %, marcador 2.9 a 3.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Belleville Senators: récord 16-16, racha W3, últimos 10: 7-3 (anota 3.7, recibe 3.1). Osciladores: forma +0.30, ataque +0.28, defensa -0.10, diferencia últimos 5 +0.8, subiendo, RSI10 64.
 - Hamilton Hammers: récord 14-20, racha L1, últimos 10: 6-4 (anota 2.6, recibe 2.5). Osciladores: forma +0.27, ataque +0.01, defensa -0.29, diferencia últimos 5 +0.3, subiendo, RSI10 52.
 - Entre ellos: Hamilton Hammers ganó 2 de 3.
-- Ángulos. A favor de Belleville Senators: Belleville Senators juega su partido 3 seguido de visita (5.3 pp); Belleville Senators perdió el último cruce contra Hamilton Hammers (0.3 pp).
+- Ángulos. A favor de Belleville Senators: Belleville Senators juega su partido 3 seguido de visita (5.3 pp); último juego de la gira de Belleville Senators (1.9 pp); Belleville Senators perdió el último cruce contra Hamilton Hammers (0.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.01 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
 
 **Por qué Belleville Senators gana**
@@ -719,7 +720,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **EN REVISIÓN: no jugar todavía Chicago Wolves gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Chicago Wolves gana**: 53.8 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **Chicago Wolves gana**: 53.8 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Chicago Wolves gana.** Aunque es menos probable: 53.8 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
@@ -761,7 +762,7 @@ _Lectura preliminar: se fija el día del partido._
 - **El mejor de los dos: Texas Stars gana.** Aunque es menos probable: 52.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
-- Marcador esperado: Rockford IceHogs 2.9, Texas Stars 3.1 (total 6.0)
+- Marcador esperado: Rockford IceHogs 2.9, Texas Stars 3.0 (total 6.0)
 - Ganador: Texas Stars, 52.3 % (nuestro modelo)
 - Total: Under 6.5, 56.9 % (promedio histórico de la liga)
 - Hándicap: Rockford IceHogs +1.5, 69.7 % (promedio histórico de la liga)

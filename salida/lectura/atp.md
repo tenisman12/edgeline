@@ -30,7 +30,7 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 - A favor: nuestro modelo por su cuenta le da 52.1 %.
 - En contra: es casi un volado: 52.1 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
 
 ---
 
@@ -62,7 +62,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 51.6 %.
 - En contra: es casi un volado: 51.6 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
 
 ---
 
@@ -94,7 +94,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 55.0 %.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
 
 ---
 
@@ -198,7 +198,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Lloyd Harris: récord sin dato, racha L1. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Dane Sweeny: récord sin dato, racha L2. Osciladores: forma -0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 11 km/h, lluvia 8 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 8 %.
 
 **Por qué Lloyd Harris gana**
 - A favor: nuestro modelo por su cuenta le da 62.2 %.
@@ -224,7 +224,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Benjamin Bonzi: récord sin dato, racha L2. Osciladores: forma +0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Aidan Mayo: récord sin dato, racha L1. Osciladores: sin señal.
-- Clima: 28 °C, viento 11 km/h, lluvia 8 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 8 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -248,7 +248,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Otto Virtanen: récord sin dato, racha L1. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Borna Gojo: récord sin dato, racha L1. Osciladores: forma -0.20, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 28 °C, viento 12 km/h, lluvia 13 %.
+- Clima: 27 °C, viento 13 km/h, lluvia 16 %.
 
 **Por qué Otto Virtanen gana**
 - A favor: nuestro modelo por su cuenta le da 53.1 %.
@@ -280,7 +280,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Nishesh Basavareddy: récord sin dato, racha L3. Osciladores: sin señal.
 - Sho Shimabukuro: récord sin dato, racha L1. Osciladores: forma +0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 12 km/h, lluvia 13 %.
+- Clima: 27 °C, viento 13 km/h, lluvia 16 %.
 
 **Por qué Nishesh Basavareddy gana**
 - A favor: nuestro modelo por su cuenta le da 67.9 %.
@@ -306,7 +306,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Casey Hoole: sin dato de forma.
 - Ethan Quinn: récord sin dato, racha L1. Osciladores: forma -0.21, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 28 °C, viento 12 km/h, lluvia 13 %.
+- Clima: 27 °C, viento 13 km/h, lluvia 16 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -324,7 +324,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Philip Sekulic: récord sin dato, racha L2. Osciladores: forma +0.33, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Titouan Droguet: récord sin dato, racha L4. Osciladores: forma -0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 12 km/h, lluvia 13 %.
+- Clima: 27 °C, viento 13 km/h, lluvia 16 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -342,7 +342,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 27 °C, viento 13 km/h, lluvia 44 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -360,7 +360,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 27 °C, viento 13 km/h, lluvia 44 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -378,7 +378,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 27 °C, viento 13 km/h, lluvia 44 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -396,7 +396,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 27 °C, viento 13 km/h, lluvia 44 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -414,7 +414,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 27 °C, viento 13 km/h, lluvia 44 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -432,6 +432,6 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 27 °C, viento 13 km/h, lluvia 44 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 _Lectura preliminar: se fija el día del partido._

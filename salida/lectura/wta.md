@@ -345,7 +345,7 @@ _Lectura fija desde 2026-12-31 21:04: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 58.0 %.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
 
 ---
 
@@ -362,7 +362,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 - Anna Siskova: récord sin dato, racha L4. Osciladores: forma +0.38, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Anna-Lena Friedsam: récord sin dato, racha L1. Osciladores: forma -0.05, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
 
 ---
 
@@ -379,7 +379,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 - Elyse Tse: récord sin dato, racha L2. Osciladores: sin señal.
 - Guiomar Maristany Zuleta De Reales: récord sin dato, racha L1. Osciladores: forma +0.05, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
 
 ---
 
@@ -411,7 +411,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 61.0 %.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
 
 ---
 
@@ -428,7 +428,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 - Yeonwoo Ku: récord sin dato, racha L1. Osciladores: sin señal.
 - Julia Grabher: récord sin dato, racha L1. Osciladores: forma +0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
 
 ---
 
@@ -445,7 +445,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 - Mai Hontama: récord sin dato, racha W1. Osciladores: forma -0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Irene Burillo: récord sin dato, racha L1. Osciladores: sin señal.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
 
 ---
 
@@ -477,7 +477,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 58.0 %.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
 
 ---
 
@@ -509,12 +509,46 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 67.0 %.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
+
+---
+
+### Monique Barry @ Oksana Selekhmeteva
+2027-01-01, 19:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Monique Barry: récord sin dato, racha L2. Osciladores: sin señal.
+- Oksana Selekhmeteva: récord sin dato, racha L1. Osciladores: forma +0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
+
+---
+
+### Ayla Aksu Kahraman @ Caroline Dolehide
+2027-01-01, 19:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Ayla Aksu Kahraman: sin dato de forma.
+- Caroline Dolehide: récord sin dato, racha L1. Osciladores: forma -0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+
+_Lectura fija desde 2027-01-01 15:55: ya no cambia._
 
 ---
 
 ### Nadia Podoroska @ Robin Montgomery
-2027-01-01, 19:00 h CDMX
+2027-01-01, 19:20 h CDMX
 
 **EN REVISIÓN: no jugar todavía Nadia Podoroska gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
@@ -539,40 +573,6 @@ _Lectura preliminar: se fija el día del partido._
 **Por qué Under 22.5**
 - A favor: nuestro modelo por su cuenta le da 56.7 %.
 - En contra: nada medido.
-
-_Lectura preliminar: se fija el día del partido._
-
----
-
-### Monique Barry @ Oksana Selekhmeteva
-2027-01-01, 19:00 h CDMX
-
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
-
-- Pick: pendiente, todavía no hay modelo ni momio.
-
-**Predicciones**
-
-**Análisis**
-- Monique Barry: récord sin dato, racha L2. Osciladores: sin señal.
-- Oksana Selekhmeteva: récord sin dato, racha L1. Osciladores: forma +0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-
-_Lectura preliminar: se fija el día del partido._
-
----
-
-### Ayla Aksu Kahraman @ Caroline Dolehide
-2027-01-01, 19:00 h CDMX
-
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
-
-- Pick: pendiente, todavía no hay modelo ni momio.
-
-**Predicciones**
-
-**Análisis**
-- Ayla Aksu Kahraman: sin dato de forma.
-- Caroline Dolehide: récord sin dato, racha L1. Osciladores: forma -0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -698,7 +698,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Jil Teichmann: récord sin dato, racha L4. Osciladores: forma -0.11, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Maria Timofeeva: récord sin dato, racha L3. Osciladores: forma +0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 11 km/h, lluvia 8 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 8 %.
 
 **Por qué Maria Timofeeva gana**
 - A favor: nuestro modelo por su cuenta le da 65.1 %.
@@ -724,7 +724,7 @@ Aviso de datos (no frena el pick): falta el resultado de Zhang Shuai contra Stor
 **Análisis**
 - Elizara Yaneva: sin dato de forma.
 - Zhang Shuai: récord sin dato, racha L2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 11 km/h, lluvia 8 %.
+- Clima: 28 °C, viento 13 km/h, lluvia 8 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -742,7 +742,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Daria Snigur: récord sin dato, racha L3. Osciladores: forma -0.18, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
 - TBD: sin dato de forma.
-- Clima: 27 °C, viento 13 km/h, lluvia 44 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -766,7 +766,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Kimberly Birrell: récord sin dato, racha L3. Osciladores: forma +0.21, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Ashlyn Krueger: récord sin dato, racha W1. Osciladores: forma +0.16, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
-- Clima: 27 °C, viento 13 km/h, lluvia 44 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 **Por qué Ashlyn Krueger gana**
 - A favor: nuestro modelo por su cuenta le da 64.8 %.
@@ -792,7 +792,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - Anastasia Potapova: récord sin dato, racha L3. Osciladores: forma -0.18, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 27 °C, viento 13 km/h, lluvia 44 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -817,7 +817,7 @@ _Lectura preliminar: se fija el día del partido._
 - Magdalena Frech: récord sin dato, racha L1. Osciladores: forma -0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Nikola Bartunkova: récord sin dato, racha L2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Nikola Bartunkova ganó 3 de 3.
-- Clima: 27 °C, viento 13 km/h, lluvia 44 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 **Por qué Nikola Bartunkova gana**
 - A favor: nuestro modelo por su cuenta le da 62.3 %.
@@ -843,7 +843,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - Maya Joint: récord sin dato, racha W2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 27 °C, viento 13 km/h, lluvia 44 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -868,7 +868,7 @@ _Lectura preliminar: se fija el día del partido._
 - Daria Kasatkina: récord sin dato, racha L8. Osciladores: forma -0.25, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
 - Kamilla Rakhimova: récord sin dato, racha L1. Osciladores: forma +0.09, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Kamilla Rakhimova ganó 0 de 1.
-- Clima: 27 °C, viento 13 km/h, lluvia 44 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 **Por qué Kamilla Rakhimova gana**
 - A favor: nuestro modelo por su cuenta le da 57.4 %.
@@ -901,7 +901,7 @@ _Lectura preliminar: se fija el día del partido._
 - Elena-Gabriela Ruse: récord sin dato, racha L1. Osciladores: forma +0.03, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Alycia Parks: récord sin dato, racha L1. Osciladores: forma -0.05, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Alycia Parks ganó 0 de 1.
-- Clima: 27 °C, viento 13 km/h, lluvia 44 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 **Por qué Elena-Gabriela Ruse gana**
 - A favor: nuestro modelo por su cuenta le da 59.3 %.
@@ -933,7 +933,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Cristina Bucsa: récord sin dato, racha L1. Osciladores: forma -0.11, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Emerson Jones: récord sin dato, racha L2. Osciladores: sin señal.
-- Clima: 27 °C, viento 13 km/h, lluvia 44 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 55 %.
 
 **Por qué Cristina Bucsa gana**
 - A favor: nuestro modelo por su cuenta le da 58.8 %.

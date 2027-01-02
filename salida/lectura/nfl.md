@@ -51,12 +51,12 @@ _Lectura fija desde 2026-12-31 09:43: ya no cambia._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 43.5**: 51.3 % de probabilidad, momio 1.94 (-107) en DraftKings, EV -0.7 %. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
-- Pick 2, moneyline: **Jacksonville Jaguars gana**: 72.9 % de probabilidad, momio 1.32 (-313) en DraftKings, EV -3.9 %. Conviene desde 1.38 (-263). Monto: 1,000 MXN solo a 1.38 (-263) o mejor.
-- **El mejor de los dos: Over 43.5.** Aunque es menos probable: 51.3 % contra 72.9 %; el otro paga muy poco (1.32); valor esperado -0.7 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.95.
+- Pick 2, moneyline: **Jacksonville Jaguars gana**: 73.0 % de probabilidad, momio 1.32 (-316) en DraftKings, EV -3.9 %. Conviene desde 1.37 (-270). Monto: 1,000 MXN solo a 1.37 (-270) o mejor.
+- **El mejor de los dos: Over 43.5.** Aunque es menos probable: 51.3 % contra 73.0 %; el otro paga muy poco (1.32); valor esperado -0.7 % contra -3.9 %. A su momio de hoy no conviene: solo desde 1.95.
 
 **Predicciones**
 - Marcador esperado: Washington Commanders 19.1, Jacksonville Jaguars 25.6 (total 44.6)
-- Ganador: Jacksonville Jaguars, 72.9 % (línea de la casa sin comisión)
+- Ganador: Jacksonville Jaguars, 73.0 % (línea de la casa sin comisión)
 - Total: Over 43.5, 51.3 % (línea de la casa sin comisión más los ángulos medidos)
 - Hándicap: Jacksonville Jaguars -6.5, 50.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Jacksonville Jaguars 75.3 %, marcador 17.9 a 26.6 (visita, local). Es referencia, no otro pick.
@@ -68,7 +68,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Entre ellos: Jacksonville Jaguars ganó 0 de 2.
 - Bajas. Washington Commanders: Stefon Diggs (Questionable), Treylon Burks (Out), Quan Martin (Out), Percy Butler (Out), Lucas Patrick (Questionable). Jacksonville Jaguars: Travis Hunter (Questionable), Zach Durfee (Injured Reserve), Wyatt Milum (Out), Jessie Bates III (Questionable), Ventrell Miller (Questionable).
 - Clima: 16 °C, viento 8 km/h, lluvia 0 %.
-- Mercado: Jacksonville Jaguars pasó de 63.1 % a 72.9 % desde la apertura; total de 48.5 a 43.5; 93 % de los boletos al ganador van con Jacksonville Jaguars; 62 % de los boletos del total van al Over.
+- Mercado: Jacksonville Jaguars pasó de 63.1 % a 73.0 % desde la apertura; total de 48.5 a 43.5; 93 % de los boletos al ganador van con Jacksonville Jaguars; 62 % de los boletos del total van al Over.
 - Ángulos. A favor de Jacksonville Jaguars: Jacksonville Jaguars llega con mejor racha que Washington Commanders: 3 victorias contra 1 victoria (2.0 pp); Jacksonville Jaguars domina más que Washington Commanders en tiros o yardas (0.6 pp); Washington Commanders viene con mejor conversión que Jacksonville Jaguars (0.4 pp); segundo juego seguido de visita de Washington Commanders (0.1 pp); Washington Commanders trae más victorias de las que dice su diferencial que Jacksonville Jaguars (0.0 pp); Jacksonville Jaguars ha ganado más juegos cerrados que Washington Commanders (0.0 pp).
 - Ángulos. A favor de Washington Commanders: Washington Commanders ha rendido más de lo que esperaba el modelo que Jacksonville Jaguars en sus últimos 10 (2.4 pp).
 - Ángulos. Del total, ya sumados a su probabilidad: nivel de la liga; juntos dan +1.9 puntos al Over.
@@ -78,7 +78,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: la línea del total pasó de 48.5 a 43.5; al momio de hoy (1.94) el valor esperado es -0.7 %; es casi un volado: 51.3 %.
 
 **Por qué Jacksonville Jaguars gana**
-- A favor: nuestro modelo por su cuenta le da 75.3 %; últimos 10: 7 ganados contra 6 del rival; la línea se movió 9.8 puntos hacia este lado.
+- A favor: nuestro modelo por su cuenta le da 75.3 %; últimos 10: 7 ganados contra 6 del rival; la línea se movió 9.9 puntos hacia este lado.
 - En contra: al momio de hoy (1.32) el valor esperado es -3.9 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -98,7 +98,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Marcador esperado: Kansas City Chiefs 24.0, Los Angeles Chargers 17.0 (total 41.1)
 - Ganador: Kansas City Chiefs, 76.6 % (línea de la casa sin comisión)
 - Total: Over 43.5, 50.8 % (línea de la casa sin comisión más los ángulos medidos)
-- Hándicap: Kansas City Chiefs -7, 51.3 % (línea de la casa sin comisión)
+- Hándicap: Kansas City Chiefs -7, 51.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Kansas City Chiefs 74.5 %, marcador 24.3 a 16.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -106,7 +106,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Kansas City Chiefs: récord 10-5, racha W1, últimos 10: 5-5 (anota 21.8, recibe 16.5). Osciladores: forma -0.03, ataque -0.02, defensa -0.08, diferencia últimos 5 -3.7, estable, RSI10 71.
 - Los Angeles Chargers: récord 3-12, racha W1, últimos 10: 3-7 (anota 19.0, recibe 26.1). Osciladores: forma -0.11, ataque -0.01, defensa +0.23, diferencia últimos 5 +1.8, estable, RSI10 22.
 - Entre ellos: Los Angeles Chargers ganó 5 de 19.
-- Bajas. Kansas City Chiefs: Xavier Worthy (Out), Harrison Butker (Out), Bryson Eason (Out), Omarr Norman-Lott (Injured Reserve), Jadon Canady (Out). Los Angeles Chargers: Isaiah World (Out), Daiyan Henley (Out), Tre' Harris (Questionable), Alec Ingold (Injured Reserve), Brenen Thompson (Injured Reserve).
+- Bajas. Kansas City Chiefs: Harrison Butker (Out), Xavier Worthy (Out), Bryson Eason (Out), Omarr Norman-Lott (Injured Reserve), Jadon Canady (Out). Los Angeles Chargers: Isaiah World (Out), Daiyan Henley (Out), Tre' Harris (Questionable), Alec Ingold (Injured Reserve), Brenen Thompson (Injured Reserve).
 - Clima: 11 °C, viento 9 km/h, lluvia 0 %.
 - Mercado: Los Angeles Chargers pasó de 53.2 % a 23.4 % desde la apertura; total de 45.5 a 43.5; 98 % de los boletos al ganador van con Kansas City Chiefs; 60 % de los boletos del total van al Over.
 - Ángulos. A favor de Kansas City Chiefs: Kansas City Chiefs domina más que Los Angeles Chargers en tiros o yardas (4.0 pp); Los Angeles Chargers es local en partido divisional (1.3 pp); Kansas City Chiefs ha rendido más de lo que esperaba el modelo que Los Angeles Chargers en sus últimos 10 (0.6 pp); Los Angeles Chargers perdió el último cruce contra Kansas City Chiefs (0.5 pp); Kansas City Chiefs ha ganado más juegos cerrados que Los Angeles Chargers (0.0 pp).

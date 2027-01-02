@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-01T21:48:52",
- "escrito": "2027-01-01T21:53:17Z",
+ "generado": "2027-01-02T01:10:25",
+ "escrito": "2027-01-02T01:14:43Z",
  "fechas": [
   "2027-01-01",
   "2027-01-02"
@@ -109,6 +109,30 @@
   ],
   "2027-01-02": [
    {
+    "liga": "ncaafb",
+    "id": "401874432",
+    "fecha": "2027-01-02",
+    "hora": "11:00",
+    "home": "Wisconsin Badgers",
+    "away": "Oklahoma Sooners",
+    "n": 1,
+    "nivel": "modelo",
+    "mercado": "Ganador",
+    "lado": "away",
+    "pick": "Oklahoma Sooners gana",
+    "p": 0.5339,
+    "fuente": "casa",
+    "decimal": 1.8,
+    "cuota": -125,
+    "casa": "DraftKings",
+    "ev": -0.039,
+    "cuota_min": 1.88,
+    "cuota_min_americana": -114,
+    "monto_mxn": 1000,
+    "stake": "1,000 MXN solo a 1.88 (-114) o mejor",
+    "fija": false
+   },
+   {
     "liga": "nhl",
     "id": "401893049",
     "fecha": "2027-01-02",
@@ -155,30 +179,6 @@
     "monto_mxn": 1000,
     "stake": "1,000 MXN solo a 1.88 (-114) o mejor",
     "fija": false
-   },
-   {
-    "liga": "nhl",
-    "id": "401893060",
-    "fecha": "2027-01-02",
-    "hora": "21:00",
-    "home": "Seattle Kraken",
-    "away": "New York Islanders",
-    "n": 2,
-    "nivel": "modelo",
-    "mercado": "Ganador",
-    "lado": "away",
-    "pick": "New York Islanders gana",
-    "p": 0.5325,
-    "fuente": "casa",
-    "decimal": 1.8,
-    "cuota": -125,
-    "casa": "DraftKings",
-    "ev": -0.0415,
-    "cuota_min": 1.88,
-    "cuota_min_americana": -114,
-    "monto_mxn": 1000,
-    "stake": "1,000 MXN solo a 1.88 (-114) o mejor",
-    "fija": false
    }
   ]
  },
@@ -186,13 +186,13 @@
   "abl": {
    "partidos": 4,
    "con_modelo": 0,
-   "kb": 112,
+   "kb": 115,
    "archivo": "abl.json"
   },
   "ahl": {
-   "partidos": 16,
-   "con_modelo": 16,
-   "kb": 391,
+   "partidos": 14,
+   "con_modelo": 14,
+   "kb": 351,
    "archivo": "ahl.json"
   },
   "atp": {
@@ -228,7 +228,7 @@
   "liiga": {
    "partidos": 8,
    "con_modelo": 8,
-   "kb": 194,
+   "kb": 196,
    "archivo": "liiga.json"
   },
   "lmp": {
@@ -244,39 +244,27 @@
    "archivo": "lvbp.json"
   },
   "nba": {
-   "partidos": 16,
-   "con_modelo": 16,
-   "kb": 685,
-   "archivo": "nba.json",
-   "por_dia": {
-    "2027-01-01": {
-     "archivo": "nba_2027-01-01.json",
-     "partidos": 6,
-     "kb": 293
-    },
-    "2027-01-02": {
-     "archivo": "nba_2027-01-02.json",
-     "partidos": 10,
-     "kb": 392
-    }
-   }
+   "partidos": 13,
+   "con_modelo": 13,
+   "kb": 573,
+   "archivo": "nba.json"
   },
   "ncaafb": {
    "partidos": 5,
    "con_modelo": 5,
-   "kb": 145,
+   "kb": 144,
    "archivo": "ncaafb.json"
   },
   "ncaamb": {
    "partidos": 17,
    "con_modelo": 17,
-   "kb": 692,
+   "kb": 694,
    "archivo": "ncaamb.json",
    "por_dia": {
     "2027-01-02": {
      "archivo": "ncaamb_2027-01-02.json",
      "partidos": 17,
-     "kb": 692
+     "kb": 694
     }
    }
   },
@@ -287,15 +275,15 @@
    "archivo": "nfl.json"
   },
   "nhl": {
-   "partidos": 15,
-   "con_modelo": 15,
-   "kb": 590,
+   "partidos": 14,
+   "con_modelo": 14,
+   "kb": 592,
    "archivo": "nhl.json"
   },
   "premier": {
    "partidos": 7,
    "con_modelo": 7,
-   "kb": 311,
+   "kb": 312,
    "archivo": "premier.json"
   },
   "seriea": {
@@ -307,26 +295,14 @@
   "shl": {
    "partidos": 7,
    "con_modelo": 7,
-   "kb": 186,
+   "kb": 187,
    "archivo": "shl.json"
   },
   "wta": {
-   "partidos": 32,
-   "con_modelo": 12,
-   "kb": 601,
-   "archivo": "wta.json",
-   "por_dia": {
-    "2027-01-01": {
-     "archivo": "wta_2027-01-01.json",
-     "partidos": 18,
-     "kb": 385
-    },
-    "2027-01-02": {
-     "archivo": "wta_2027-01-02.json",
-     "partidos": 14,
-     "kb": 216
-    }
-   }
+   "partidos": 24,
+   "con_modelo": 8,
+   "kb": 419,
+   "archivo": "wta.json"
   },
   "bundesliga": {
    "partidos": 0,
