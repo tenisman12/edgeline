@@ -513,7 +513,7 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ Nadia Podoroska
+### Melisa Ercan @ Yuan Yue
 2027-01-02, 17:30 h CDMX
 
 Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
@@ -523,15 +523,48 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Predicciones**
 
 **Análisis**
-- TBD: sin dato de forma.
-- Nadia Podoroska: récord sin dato, racha L1. Osciladores: forma +0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Melisa Ercan: sin dato de forma.
+- Yuan Yue: récord sin dato, racha L1. Osciladores: forma -0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 21 °C, viento 5 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ Anastasia Potapova
-2027-01-02, 19:00 h CDMX
+### Katherine Sebov @ Suzan Lamens
+2027-01-02, 17:30 h CDMX
+
+**EN REVISIÓN: no jugar todavía Suzan Lamens gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Suzan Lamens gana**: 64.0 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 22.5**: 64.2 % de probabilidad, sin momio todavía. Conviene desde 1.56 (-179). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Suzan Lamens gana.** Aunque es menos probable: 64.0 % contra 64.2 %; la línea del otro todavía no la cotiza una casa.
+
+**Predicciones**
+- Ganador: Suzan Lamens, 64.0 % (nuestro modelo)
+- Total: Under 22.5, 64.2 % (nuestro modelo)
+- Hándicap: Suzan Lamens -3.5, 50.5 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Suzan Lamens 64.0 %. Es referencia, no otro pick.
+
+**Análisis**
+- Katherine Sebov: récord sin dato, racha L2. Osciladores: forma +0.05, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Suzan Lamens: récord sin dato, racha L3. Osciladores: forma +0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 21 °C, viento 5 km/h, lluvia 0 %.
+
+**Por qué Suzan Lamens gana**
+- A favor: nuestro modelo por su cuenta le da 64.0 %.
+- En contra: nada medido.
+
+**Por qué Under 22.5**
+- A favor: nuestro modelo por su cuenta le da 64.2 %.
+- En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Reese Brantmeier @ You Xiaodi
+2027-01-02, 17:30 h CDMX
 
 Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
@@ -540,9 +573,41 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Predicciones**
 
 **Análisis**
-- TBD: sin dato de forma.
+- Reese Brantmeier: récord sin dato, racha L1. Osciladores: sin señal.
+- You Xiaodi: récord sin dato, racha L5. Osciladores: forma +0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 21 °C, viento 5 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Noma Noha Akugue @ Anastasia Potapova
+2027-01-02, 19:00 h CDMX
+
+**EN REVISIÓN: no jugar todavía Anastasia Potapova gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Anastasia Potapova gana**: 64.4 % de probabilidad, sin momio todavía. Conviene desde 1.56 (-179). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 22.5**: 61.0 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Anastasia Potapova gana.** Es más probable: 64.4 % contra 61.0 %; la línea del otro todavía no la cotiza una casa.
+
+**Predicciones**
+- Ganador: Anastasia Potapova, 64.4 % (nuestro modelo)
+- Total: Under 22.5, 61.0 % (nuestro modelo)
+- Hándicap: Anastasia Potapova -3.5, 50.8 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Anastasia Potapova 64.4 %. Es referencia, no otro pick.
+
+**Análisis**
+- Noma Noha Akugue: récord sin dato, racha L1. Osciladores: forma +0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Anastasia Potapova: récord sin dato, racha L3. Osciladores: forma -0.18, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
 - Clima: 27 °C, viento 10 km/h, lluvia 54 %.
+
+**Por qué Anastasia Potapova gana**
+- A favor: nuestro modelo por su cuenta le da 64.4 %.
+- En contra: nada medido.
+
+**Por qué Under 22.5**
+- A favor: nuestro modelo por su cuenta le da 61.0 %.
+- En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -581,6 +646,77 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
+### TBD @ Nadia Podoroska
+2027-01-02, 19:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- TBD: sin dato de forma.
+- Nadia Podoroska: récord sin dato, racha L1. Osciladores: forma +0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Kyoka Okamura @ Tyra Caterina Grant
+2027-01-02, 19:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Kyoka Okamura: récord sin dato, racha L2. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Tyra Caterina Grant: récord sin dato, racha L3. Osciladores: forma -0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 26 °C, viento 13 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Madison Brengle @ Renee Alame
+2027-01-02, 19:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Madison Brengle: récord sin dato, racha L2. Osciladores: forma +0.30, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
+- Renee Alame: sin dato de forma.
+- Clima: 26 °C, viento 13 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Darya Astakhova @ Sayaka Ishii
+2027-01-02, 19:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Darya Astakhova: récord sin dato, racha L1. Osciladores: sin señal.
+- Sayaka Ishii: récord sin dato, racha L2. Osciladores: forma +0.40, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
+- Clima: 26 °C, viento 13 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
 ### Kimberly Birrell @ Ashlyn Krueger
 2027-01-02, 20:00 h CDMX
 
@@ -599,7 +735,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Kimberly Birrell: récord sin dato, racha L3. Osciladores: forma +0.21, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Ashlyn Krueger: récord sin dato, racha W1. Osciladores: forma +0.16, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
-- Clima: 27 °C, viento 10 km/h, lluvia 63 %.
+- Clima: 28 °C, viento 10 km/h, lluvia 63 %.
 
 **Por qué Ashlyn Krueger gana**
 - A favor: nuestro modelo por su cuenta le da 64.8 %.
@@ -631,7 +767,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Cristina Bucsa: récord sin dato, racha L1. Osciladores: forma -0.11, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Emerson Jones: récord sin dato, racha L2. Osciladores: sin señal.
-- Clima: 27 °C, viento 10 km/h, lluvia 63 %.
+- Clima: 28 °C, viento 10 km/h, lluvia 63 %.
 
 **Por qué Cristina Bucsa gana**
 - A favor: nuestro modelo por su cuenta le da 58.8 %.
@@ -645,8 +781,8 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ Maya Joint
-2027-01-02, 22:00 h CDMX
+### Ma YeXin @ Aliona Falei
+2027-01-02, 20:30 h CDMX
 
 Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
@@ -655,9 +791,77 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Predicciones**
 
 **Análisis**
-- TBD: sin dato de forma.
+- Ma YeXin: récord sin dato, racha L2. Osciladores: sin señal.
+- Aliona Falei: récord sin dato, racha L1. Osciladores: sin señal.
+- Clima: 27 °C, viento 14 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Julia Avdeeva @ Dalma Galfi
+2027-01-02, 20:30 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Julia Avdeeva: récord sin dato, racha L2. Osciladores: sin señal.
+- Dalma Galfi: récord sin dato, racha L3. Osciladores: forma +0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 27 °C, viento 14 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Alevtina Ibragimova @ Harmony Tan
+2027-01-02, 20:30 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Alevtina Ibragimova: récord sin dato, racha L6. Osciladores: sin señal.
+- Harmony Tan: récord sin dato, racha L1. Osciladores: forma -0.30, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
+- Clima: 27 °C, viento 14 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Aliaksandra Sasnovich @ Maya Joint
+2027-01-02, 22:00 h CDMX
+
+**EN REVISIÓN: no jugar todavía Maya Joint gana ni Under 22.5.** Falta el resultado de Aliaksandra Sasnovich contra Maddison Inglis del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Maya Joint gana**: 51.9 % de probabilidad, sin momio todavía. Conviene desde 1.93 (-108). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 22.5**: 58.1 % de probabilidad, sin momio todavía. Conviene desde 1.73 (-137). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Maya Joint gana.** Aunque es menos probable: 51.9 % contra 58.1 %; la línea del otro todavía no la cotiza una casa. Es casi un volado.
+
+**Predicciones**
+- Ganador: Maya Joint, 51.9 % (nuestro modelo)
+- Total: Under 22.5, 58.1 % (nuestro modelo)
+- Hándicap: Maya Joint -0.5, 50.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Maya Joint 51.9 %. Es referencia, no otro pick.
+
+**Análisis**
+- Aliaksandra Sasnovich: récord sin dato, racha L1. Osciladores: forma +0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Maya Joint: récord sin dato, racha W2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 27 °C, viento 10 km/h, lluvia 71 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 71 %.
+
+**Por qué Maya Joint gana**
+- A favor: nuestro modelo por su cuenta le da 51.9 %.
+- En contra: es casi un volado: 51.9 %.
+
+**Por qué Under 22.5**
+- A favor: nuestro modelo por su cuenta le da 58.1 %.
+- En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -682,7 +886,7 @@ _Lectura preliminar: se fija el día del partido._
 - Elena-Gabriela Ruse: récord sin dato, racha L1. Osciladores: forma +0.03, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Alycia Parks: récord sin dato, racha L1. Osciladores: forma -0.05, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Alycia Parks ganó 0 de 1.
-- Clima: 27 °C, viento 10 km/h, lluvia 71 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 71 %.
 
 **Por qué Elena-Gabriela Ruse gana**
 - A favor: nuestro modelo por su cuenta le da 59.3 %.
@@ -690,6 +894,92 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Under 22.5**
 - A favor: nuestro modelo por su cuenta le da 57.9 %.
+- En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Francesca Curmi @ Fiona Crawley
+2027-01-02, 22:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Francesca Curmi: récord sin dato, racha L1. Osciladores: sin señal.
+- Fiona Crawley: récord sin dato, racha L1. Osciladores: forma -0.12, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 28 °C, viento 15 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Sofya Lansere @ Linda Fruhvirtova
+2027-01-02, 22:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Sofya Lansere: récord sin dato, racha W3. Osciladores: forma -0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Linda Fruhvirtova: récord sin dato, racha L2. Osciladores: forma -0.09, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 28 °C, viento 15 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Akasha Urhobo @ Belle Thompson
+2027-01-02, 22:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Akasha Urhobo: récord sin dato, racha L2. Osciladores: forma -0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Belle Thompson: sin dato de forma.
+- Clima: 28 °C, viento 15 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Elena Pridankina @ Heather Watson
+2027-01-02, 22:00 h CDMX
+
+**EN REVISIÓN: no jugar todavía Elena Pridankina gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Elena Pridankina gana**: 53.6 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 22.5**: 62.3 % de probabilidad, sin momio todavía. Conviene desde 1.61 (-164). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Elena Pridankina gana.** Aunque es menos probable: 53.6 % contra 62.3 %; la línea del otro todavía no la cotiza una casa.
+
+**Predicciones**
+- Ganador: Elena Pridankina, 53.6 % (nuestro modelo)
+- Total: Under 22.5, 62.3 % (nuestro modelo)
+- Hándicap: Heather Watson +1.5, 50.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Elena Pridankina 53.6 %. Es referencia, no otro pick.
+
+**Análisis**
+- Elena Pridankina: récord sin dato, racha L1. Osciladores: forma -0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Heather Watson: récord sin dato, racha L3. Osciladores: forma +0.20, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
+- Clima: 28 °C, viento 15 km/h, lluvia 0 %.
+
+**Por qué Elena Pridankina gana**
+- A favor: nuestro modelo por su cuenta le da 53.6 %.
+- En contra: es casi un volado: 53.6 %.
+
+**Por qué Under 22.5**
+- A favor: nuestro modelo por su cuenta le da 62.3 %.
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -729,8 +1019,8 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### Daria Snigur @ TBD
-2027-01-03, 01:00 h CDMX
+### Jizelle Sibai @ Vendula Valdmannova
+2027-01-02, 23:30 h CDMX
 
 Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
@@ -739,9 +1029,77 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Predicciones**
 
 **Análisis**
+- Jizelle Sibai: sin dato de forma.
+- Vendula Valdmannova: récord sin dato, racha L2. Osciladores: sin señal.
+- Clima: 29 °C, viento 15 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Polina Iatcenko @ Alicia Dudeney
+2027-01-02, 23:30 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Polina Iatcenko: récord sin dato, racha L4. Osciladores: forma -0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Alicia Dudeney: récord sin dato, racha L1. Osciladores: sin señal.
+- Clima: 29 °C, viento 15 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Samira De Stefano @ Joanna Garland
+2027-01-02, 23:30 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Samira De Stefano: sin dato de forma.
+- Joanna Garland: récord sin dato, racha L1. Osciladores: forma -0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 29 °C, viento 15 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Daria Snigur @ Jil Teichmann
+2027-01-03, 01:00 h CDMX
+
+**EN REVISIÓN: no jugar todavía Daria Snigur gana ni Under 22.5.** Falta el resultado de Jil Teichmann contra Katarzyna Kawa del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Daria Snigur gana**: 59.7 % de probabilidad, sin momio todavía. Conviene desde 1.68 (-147). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 22.5**: 57.3 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Daria Snigur gana.** Es más probable: 59.7 % contra 57.3 %; la línea del otro todavía no la cotiza una casa.
+
+**Predicciones**
+- Ganador: Daria Snigur, 59.7 % (nuestro modelo)
+- Total: Under 22.5, 57.3 % (nuestro modelo)
+- Hándicap: Daria Snigur -2.5, 51.6 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Daria Snigur 59.7 %. Es referencia, no otro pick.
+
+**Análisis**
 - Daria Snigur: récord sin dato, racha L3. Osciladores: forma -0.18, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- TBD: sin dato de forma.
+- Jil Teichmann: récord sin dato, racha L4. Osciladores: forma -0.11, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Clima: 26 °C, viento 11 km/h, lluvia 43 %.
+
+**Por qué Daria Snigur gana**
+- A favor: nuestro modelo por su cuenta le da 59.7 %.
+- En contra: nada medido.
+
+**Por qué Under 22.5**
+- A favor: nuestro modelo por su cuenta le da 57.3 %.
+- En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -845,19 +1203,33 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### Taylah Preston @ TBD
+### Taylah Preston @ Kayla Day
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Taylah Preston gana ni Under 22.5.** Falta el resultado de Kayla Day contra Jodie Burrage del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick: pendiente, todavía no hay modelo ni momio.
+- Pick 1, moneyline: **Taylah Preston gana**: 53.6 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 22.5**: 62.2 % de probabilidad, sin momio todavía. Conviene desde 1.61 (-164). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Taylah Preston gana.** Aunque es menos probable: 53.6 % contra 62.2 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
+- Ganador: Taylah Preston, 53.6 % (nuestro modelo)
+- Total: Under 22.5, 62.2 % (nuestro modelo)
+- Hándicap: Kayla Day +1.5, 50.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Taylah Preston 53.6 %. Es referencia, no otro pick.
 
 **Análisis**
 - Taylah Preston: récord sin dato, racha L1. Osciladores: forma -0.03, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- TBD: sin dato de forma.
+- Kayla Day: récord sin dato, racha L1. Osciladores: forma -0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+
+**Por qué Taylah Preston gana**
+- A favor: nuestro modelo por su cuenta le da 53.6 %.
+- En contra: es casi un volado: 53.6 %.
+
+**Por qué Under 22.5**
+- A favor: nuestro modelo por su cuenta le da 62.2 %.
+- En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -896,37 +1268,65 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### Lilli Tagger @ TBD
+### Lilli Tagger @ Zhang Shuai
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Lilli Tagger gana ni Under 22.5.** Falta el resultado de Zhang Shuai contra Storm Hunter del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick: pendiente, todavía no hay modelo ni momio.
+- Pick 1, moneyline: **Lilli Tagger gana**: 74.9 % de probabilidad, sin momio todavía. Conviene desde 1.34 (-294). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 22.5**: 60.8 % de probabilidad, sin momio todavía. Conviene desde 1.65 (-154). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Lilli Tagger gana.** Es más probable: 74.9 % contra 60.8 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
+- Ganador: Lilli Tagger, 74.9 % (nuestro modelo)
+- Total: Under 22.5, 60.8 % (nuestro modelo)
+- Hándicap: Lilli Tagger -4.5, 50.8 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Lilli Tagger 74.9 %. Es referencia, no otro pick.
 
 **Análisis**
 - Lilli Tagger: récord sin dato, racha L1. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- TBD: sin dato de forma.
+- Zhang Shuai: récord sin dato, racha L2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+
+**Por qué Lilli Tagger gana**
+- A favor: nuestro modelo por su cuenta le da 74.9 %.
+- En contra: nada medido.
+
+**Por qué Under 22.5**
+- A favor: nuestro modelo por su cuenta le da 60.8 %.
+- En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ Yuliia Starodubtseva
+### Lucia Bronzetti @ Yuliia Starodubtseva
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Yuliia Starodubtseva gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick: pendiente, todavía no hay modelo ni momio.
+- Pick 1, moneyline: **Yuliia Starodubtseva gana**: 60.3 % de probabilidad, sin momio todavía. Conviene desde 1.66 (-152). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 22.5**: 57.4 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Yuliia Starodubtseva gana.** Es más probable: 60.3 % contra 57.4 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
+- Ganador: Yuliia Starodubtseva, 60.3 % (nuestro modelo)
+- Total: Under 22.5, 57.4 % (nuestro modelo)
+- Hándicap: Yuliia Starodubtseva -2.5, 52.0 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Yuliia Starodubtseva 60.3 %. Es referencia, no otro pick.
 
 **Análisis**
-- TBD: sin dato de forma.
+- Lucia Bronzetti: récord sin dato, racha L2. Osciladores: forma +0.19, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Yuliia Starodubtseva: récord sin dato, racha L3. Osciladores: forma -0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Clima: 28 °C, viento 13 km/h, lluvia 4 %.
+
+**Por qué Yuliia Starodubtseva gana**
+- A favor: nuestro modelo por su cuenta le da 60.3 %.
+- En contra: nada medido.
+
+**Por qué Under 22.5**
+- A favor: nuestro modelo por su cuenta le da 57.4 %.
+- En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1395,7 +1795,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1413,7 +1813,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1431,7 +1831,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1449,7 +1849,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1467,7 +1867,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1485,7 +1885,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1503,7 +1903,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1521,7 +1921,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1539,7 +1939,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1557,7 +1957,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1575,7 +1975,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1593,7 +1993,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1611,7 +2011,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1629,7 +2029,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1647,7 +2047,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1665,6 +2065,24 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 31 °C, viento 12 km/h, lluvia 0 %.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### TBD @ TBD
+2027-01-03, 23:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- TBD: sin dato de forma.
+- TBD: sin dato de forma.
+- Clima: 31 °C, viento 11 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._

@@ -7,34 +7,34 @@ Horas de Ciudad de México. Se entrega tal cual; no se recalcula ni se cambia el
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Atlético Madrid gana**: 58.7 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -3.4 %. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
-- Pick 2, total: **Over 2.5**: 54.7 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.8 %. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
-- **El mejor de los dos: Atlético Madrid gana.** Es más probable: 58.7 % contra 54.7 %; valor esperado -3.4 % contra -4.8 %. A su momio de hoy no conviene: solo desde 1.71.
+- Pick 1, moneyline: **Atlético Madrid gana**: 58.0 % de probabilidad, momio 1.67 (-150) en DraftKings, EV -3.3 %. Conviene desde 1.73 (-137). Monto: 1,000 MXN solo a 1.73 (-137) o mejor.
+- Pick 2, total: **Over 2.5**: 55.6 % de probabilidad, momio 1.71 (-140) en DraftKings, EV -4.6 %. Conviene desde 1.80 (-125). Monto: 1,000 MXN solo a 1.80 (-125) o mejor.
+- **El mejor de los dos: Atlético Madrid gana.** Es más probable: 58.0 % contra 55.6 %; valor esperado -3.3 % contra -4.6 %. A su momio de hoy no conviene: solo desde 1.73.
 
 **Predicciones**
 - Marcador esperado: Atlético Madrid 1.9, Rayo Vallecano 1.0 (total 2.9)
-- Ganador: Atlético Madrid, 58.7 % (línea de la casa sin comisión)
-- Total: Over 2.5, 54.7 % (línea de la casa sin comisión)
-- Hándicap: Atlético Madrid -0.5, 58.1 % (línea de la casa sin comisión)
+- Ganador: Atlético Madrid, 58.0 % (línea de la casa sin comisión)
+- Total: Over 2.5, 55.6 % (línea de la casa sin comisión)
+- Hándicap: Atlético Madrid -0.5, 57.8 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Atlético Madrid 47.2 %, marcador 1.6 a 1.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Atlético Madrid: récord 12-2-4, racha W1, últimos 10: 6-3, 1 empate (anota 2.1, recibe 1.4). Osciladores: forma +0.03, ataque +0.14, defensa -0.03, diferencia últimos 5 -0.6, estable, RSI10 77.
 - Rayo Vallecano: récord 6-3-8, racha W1, últimos 10: 4-5, 1 empate (anota 1.0, recibe 1.6). Osciladores: forma -0.12, ataque -0.31, defensa +0.14, diferencia últimos 5 +0.4, estable, RSI10 33.
 - Entre ellos: Rayo Vallecano ganó 1 de 10.
-- Clima: 11 °C, viento 22 km/h, lluvia 10 %.
-- Mercado: Rayo Vallecano pasó de 29.8 % a 24.8 % desde la apertura; total quieto en 2.5.
+- Clima: 11 °C, viento 22 km/h, lluvia 3 %.
+- Mercado: Rayo Vallecano pasó de 29.8 % a 25.0 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Atlético Madrid: Rayo Vallecano es el no favorito del derbi (0.3 pp).
 - Ángulos. A favor de Rayo Vallecano: Rayo Vallecano domina más que Atlético Madrid en tiros o yardas (1.9 pp); Atlético Madrid viene con mejor conversión que Rayo Vallecano (0.4 pp); Rayo Vallecano trae más victorias de las que dice su diferencial que Atlético Madrid (0.0 pp); Rayo Vallecano ha ganado más juegos cerrados que Atlético Madrid (0.0 pp).
 - Ángulos. Del total: derbi (misma ciudad) (-0.15 goles); goles por tiro a puerta en sus juegos (-0.06 goles); volumen de tiros a puerta en sus juegos (+0.09 goles).
 
 **Por qué Atlético Madrid gana**
-- A favor: últimos 10: 6 ganados contra 4 del rival; la línea se movió 5.0 puntos hacia este lado.
-- En contra: nuestro modelo por su cuenta le da 47.2 %; la suma de ángulos va en contra (-2.0 pp); al momio de hoy (1.65) el valor esperado es -3.4 %.
+- A favor: últimos 10: 6 ganados contra 4 del rival; la línea se movió 4.8 puntos hacia este lado.
+- En contra: nuestro modelo por su cuenta le da 47.2 %; la suma de ángulos va en contra (-2.0 pp); al momio de hoy (1.67) el valor esperado es -3.3 %.
 
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 52.1 %; sus últimos 10 juegos promedian 3.0 en total.
-- En contra: los ángulos del total suman -0.12; al momio de hoy (1.74) el valor esperado es -4.8 %; es casi un volado: 54.7 %.
+- En contra: los ángulos del total suman -0.12; al momio de hoy (1.71) el valor esperado es -4.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -46,14 +46,14 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Under 2.5**: 54.7 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.8 %. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
-- Pick 2, moneyline: **Levante gana**: 35.2 % de probabilidad, momio 2.70 (+170) en DraftKings, EV -4.9 %. Conviene desde 2.84 (+184). Monto: 1,000 MXN solo a 2.84 (+184) o mejor.
-- **El mejor de los dos: Under 2.5.** Es más probable: 54.7 % contra 35.2 %. A su momio de hoy no conviene: solo desde 1.83.
+- Pick 2, moneyline: **Valencia gana**: 36.1 % de probabilidad, momio 2.65 (+165) en DraftKings, EV -4.2 %. Conviene desde 2.77 (+177). Monto: 1,000 MXN solo a 2.77 (+177) o mejor.
+- **El mejor de los dos: Under 2.5.** Es más probable: 54.7 % contra 36.1 %; valor esperado -4.8 % contra -4.2 %. A su momio de hoy no conviene: solo desde 1.83.
 
 **Predicciones**
-- Marcador esperado: Valencia 1.2, Levante 1.2 (total 2.5)
-- Ganador: Levante, 35.2 % (línea de la casa sin comisión)
+- Marcador esperado: Valencia 1.3, Levante 1.2 (total 2.5)
+- Ganador: Valencia, 36.1 % (línea de la casa sin comisión)
 - Total: Under 2.5, 54.7 % (línea de la casa sin comisión)
-- Hándicap: Levante +0.5, 63.0 % (línea de la casa sin comisión)
+- Hándicap: Levante +0.5, 62.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Levante 39.6 %, marcador 1.3 a 1.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -61,18 +61,18 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Levante: récord 2-7-8, racha L1, últimos 10: 1-5, 4 empates (anota 1.1, recibe 1.6). Osciladores: forma -0.25, ataque -0.31, defensa +0.00, diferencia últimos 5 -0.7, bajando, RSI10 22.
 - Entre ellos: Levante ganó 0 de 4.
 - Clima: 19 °C, viento 24 km/h, lluvia 0 %.
-- Mercado: Levante pasó de 51.0 % a 50.0 % desde la apertura; total quieto en 2.5.
+- Mercado: Levante pasó de 51.0 % a 48.6 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Levante: Valencia viene con mejor conversión que Levante (0.8 pp); Valencia descansó más que Levante (0.6 pp); Levante domina más que Valencia en tiros o yardas (0.1 pp).
-- Ángulos. A favor de Valencia: Valencia ha ganado más juegos cerrados que Levante (0.1 pp); Levante perdió cerrado su último juego (0.1 pp); Valencia trae más victorias de las que dice su diferencial que Levante (0.0 pp).
+- Ángulos. A favor de Valencia: Levante es el no favorito del derbi (0.3 pp); Valencia ha ganado más juegos cerrados que Levante (0.1 pp); Levante perdió cerrado su último juego (0.1 pp); Valencia trae más victorias de las que dice su diferencial que Levante (0.0 pp).
 - Ángulos. Del total: derbi (misma ciudad) (-0.15 goles); goles por tiro a puerta en sus juegos (-0.05 goles); volumen de tiros a puerta en sus juegos (-0.05 goles).
 
 **Por qué Under 2.5**
 - A favor: los ángulos del total suman -0.25.
 - En contra: nuestro modelo por su cuenta le da 46.1 %; al momio de hoy (1.74) el valor esperado es -4.8 %; es casi un volado: 54.7 %.
 
-**Por qué Levante gana**
-- A favor: la suma de ángulos va a favor (+1.3 pp).
-- En contra: nuestro modelo por su cuenta le da 39.6 %; últimos 10: 1 ganados contra 3 del rival; la línea se movió 1.0 puntos hacia el rival; al momio de hoy (2.70) el valor esperado es -4.9 %; es casi un volado: 35.2 %.
+**Por qué Valencia gana**
+- A favor: últimos 10: 3 ganados contra 1 del rival; la línea se movió 2.3 puntos hacia este lado.
+- En contra: nuestro modelo por su cuenta le da 33.7 %; al momio de hoy (2.65) el valor esperado es -4.2 %; es casi un volado: 36.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -83,14 +83,14 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 2.5**: 60.2 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -4.4 %. Conviene desde 1.67 (-149). Monto: 1,000 MXN solo a 1.67 (-149) o mejor.
+- Pick 1, total: **Over 2.5**: 59.4 % de probabilidad, momio 1.61 (-165) en DraftKings, EV -4.6 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
 - Pick 2, moneyline: **Real Sociedad gana**: 58.8 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -3.3 %. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
-- **El mejor de los dos: Over 2.5.** Es más probable: 60.2 % contra 58.8 %; valor esperado -4.4 % contra -3.3 %. A su momio de hoy no conviene: solo desde 1.67.
+- **El mejor de los dos: Over 2.5.** Es más probable: 59.4 % contra 58.8 %; valor esperado -4.6 % contra -3.3 %. A su momio de hoy no conviene: solo desde 1.69.
 
 **Predicciones**
 - Marcador esperado: Osasuna 1.1, Real Sociedad 2.0 (total 3.1)
 - Ganador: Real Sociedad, 58.8 % (línea de la casa sin comisión)
-- Total: Over 2.5, 60.2 % (línea de la casa sin comisión)
+- Total: Over 2.5, 59.4 % (línea de la casa sin comisión)
 - Hándicap: Real Sociedad -0.5, 58.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Real Sociedad 50.0 %, marcador 1.2 a 1.8 (visita, local). Es referencia, no otro pick.
 
@@ -106,7 +106,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 58.2 %; sus últimos 10 juegos promedian 3.4 en total.
-- En contra: al momio de hoy (1.59) el valor esperado es -4.4 %.
+- En contra: al momio de hoy (1.61) el valor esperado es -4.6 %.
 
 **Por qué Real Sociedad gana**
 - A favor: últimos 10: 4 ganados contra 3 del rival; la línea se movió 4.2 puntos hacia este lado.
@@ -122,12 +122,12 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 3.5**: 56.6 % de probabilidad, momio 1.69 (-145) en DraftKings, EV -4.4 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
-- Pick 2, moneyline: **Barcelona gana**: 82.1 % de probabilidad, momio 1.19 (-526) en DraftKings, EV -2.3 %. Conviene desde 1.22 (-455). Monto: 1,000 MXN solo a 1.22 (-455) o mejor.
-- **El mejor de los dos: Over 3.5.** Aunque es menos probable: 56.6 % contra 82.1 %; el otro paga muy poco (1.19); valor esperado -4.4 % contra -2.3 %. A su momio de hoy no conviene: solo desde 1.77.
+- Pick 2, moneyline: **Barcelona gana**: 81.8 % de probabilidad, momio 1.19 (-526) en DraftKings, EV -2.6 %. Conviene desde 1.23 (-435). Monto: 1,000 MXN solo a 1.23 (-435) o mejor.
+- **El mejor de los dos: Over 3.5.** Aunque es menos probable: 56.6 % contra 81.8 %; el otro paga muy poco (1.19); valor esperado -4.4 % contra -2.6 %. A su momio de hoy no conviene: solo desde 1.77.
 
 **Predicciones**
-- Marcador esperado: Barcelona 3.2, Espanyol 0.8 (total 4.0)
-- Ganador: Barcelona, 82.1 % (línea de la casa sin comisión)
+- Marcador esperado: Barcelona 3.1, Espanyol 0.9 (total 4.0)
+- Ganador: Barcelona, 81.8 % (línea de la casa sin comisión)
 - Total: Over 3.5, 56.6 % (línea de la casa sin comisión)
 - Hándicap: Espanyol +2.5, 57.8 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Barcelona 68.0 %, marcador 2.4 a 1.0 (visita, local). Es referencia, no otro pick.
@@ -136,8 +136,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Barcelona: récord 17-0-1, racha W8, últimos 10: 9-1 (anota 3.7, recibe 1.1). Osciladores: forma +0.00, ataque +0.28, defensa +0.29, diferencia últimos 5 +1.4, estable, RSI10 96.
 - Espanyol: récord 5-6-6, racha W1, últimos 10: 3-2, 5 empates (anota 0.9, recibe 0.7). Osciladores: forma +0.20, ataque -0.18, defensa -0.50, diferencia últimos 5 +0.8, subiendo, RSI10 67.
 - Entre ellos: Espanyol ganó 0 de 8.
-- Clima: 13 °C, viento 14 km/h, lluvia 10 %.
-- Mercado: Espanyol pasó de 14.7 % a 8.4 % desde la apertura; total quieto en 3.5.
+- Clima: 13 °C, viento 14 km/h, lluvia 5 %.
+- Mercado: Espanyol pasó de 14.7 % a 9.0 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Barcelona: Barcelona domina más que Espanyol en tiros o yardas (4.4 pp); Barcelona ganó su último juego por mucho (2.1 pp); Barcelona llega con mejor racha que Espanyol: 5 o más victorias contra 1 victoria (2.0 pp); Barcelona trae 5 o más victorias seguidas (1.2 pp); Barcelona ha ganado más juegos cerrados que Espanyol (0.3 pp); Espanyol es el no favorito del derbi (0.3 pp); Barcelona trae más victorias de las que dice su diferencial que Espanyol (0.0 pp).
 - Ángulos. A favor de Espanyol: Barcelona viene con mejor conversión que Espanyol (0.5 pp).
 - Ángulos. Del total: derbi (misma ciudad) (-0.15 goles); tras paliza (-0.06 goles); goles por tiro a puerta en sus juegos (+0.03 goles); volumen de tiros a puerta en sus juegos (+0.09 goles).
@@ -147,8 +147,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: nuestro modelo por su cuenta le da 40.5 %; sus últimos 10 juegos promedian 3.2 en total; al momio de hoy (1.69) el valor esperado es -4.4 %.
 
 **Por qué Barcelona gana**
-- A favor: nuestro modelo por su cuenta le da 68.0 %; últimos 10: 9 ganados contra 3 del rival; la suma de ángulos va a favor (+8.7 pp); la línea se movió 6.3 puntos hacia este lado.
-- En contra: al momio de hoy (1.19) el valor esperado es -2.3 %.
+- A favor: nuestro modelo por su cuenta le da 68.0 %; últimos 10: 9 ganados contra 3 del rival; la suma de ángulos va a favor (+8.7 pp); la línea se movió 5.7 puntos hacia este lado.
+- En contra: al momio de hoy (1.19) el valor esperado es -2.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -212,7 +212,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Getafe: récord 4-4-9, racha W1, últimos 10: 2-6, 2 empates (anota 0.5, recibe 1.9). Osciladores: forma -0.23, ataque -0.38, defensa +1.38, diferencia últimos 5 -0.8, bajando, RSI10 15.
 - Real Madrid: récord 14-1-3, racha W2, últimos 10: 8-1, 1 empate (anota 2.8, recibe 0.6). Osciladores: forma +0.10, ataque +0.33, defensa -0.43, diferencia últimos 5 +0.8, estable, RSI10 96.
 - Entre ellos: Real Madrid ganó 8 de 10.
-- Clima: 8 °C, viento 13 km/h, lluvia 80 %.
+- Clima: 8 °C, viento 13 km/h, lluvia 70 %.
 - Mercado: Real Madrid pasó de 93.9 % a 95.5 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Getafe: Real Madrid viene con mejor conversión que Getafe (0.8 pp); Getafe trae más victorias de las que dice su diferencial que Real Madrid (0.0 pp).
 - Ángulos. A favor de Real Madrid: Real Madrid domina más que Getafe en tiros o yardas (5.6 pp); Real Madrid ganó su último juego por mucho (2.1 pp); Real Madrid llega con mejor racha que Getafe: 2 victorias contra 1 victoria (0.5 pp); Getafe es el no favorito del derbi (0.3 pp); Real Madrid ha ganado más juegos cerrados que Getafe (0.1 pp).
@@ -323,7 +323,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Deportivo: récord 4-7-6, racha L1, últimos 10: 2-5, 3 empates (anota 1.0, recibe 1.9). Osciladores: forma -0.22, ataque -0.30, defensa +0.66, diferencia últimos 5 -1.7, estable, RSI10 15.
 - Celta Vigo: récord 2-8-7, racha L1, últimos 10: 1-5, 4 empates (anota 0.6, recibe 1.5). Osciladores: forma -0.15, ataque -0.56, defensa +0.11, diferencia últimos 5 -1.3, estable, RSI10 9.
-- Clima: 14 °C, viento 22 km/h, lluvia 98 %.
+- Clima: 14 °C, viento 22 km/h, lluvia 95 %.
 - Mercado: Celta Vigo pasó de 71.3 % a 67.2 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Celta Vigo: Celta Vigo domina más que Deportivo en tiros o yardas (1.5 pp); Deportivo perdió su último partido por 3 o más (0.8 pp); Deportivo viene con mejor conversión que Celta Vigo (0.2 pp).
 - Ángulos. A favor de Deportivo: Deportivo ha ganado más juegos cerrados que Celta Vigo (0.1 pp); Deportivo trae más victorias de las que dice su diferencial que Celta Vigo (0.0 pp).

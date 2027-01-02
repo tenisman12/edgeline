@@ -413,7 +413,7 @@ _Lectura preliminar: se fija el día del partido._
 - Benjamin Bonzi: récord sin dato, racha L2. Osciladores: forma +0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Jacob Fearnley: récord sin dato, racha L2. Osciladores: forma +0.05, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Jacob Fearnley ganó 1 de 1.
-- Clima: 27 °C, viento 10 km/h, lluvia 63 %.
+- Clima: 28 °C, viento 10 km/h, lluvia 63 %.
 
 **Por qué Benjamin Bonzi gana**
 - A favor: nuestro modelo por su cuenta le da 61.5 %.
@@ -446,7 +446,7 @@ _Lectura preliminar: se fija el día del partido._
 - Lloyd Harris: récord sin dato, racha L1. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Grigor Dimitrov: récord sin dato, racha L2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Grigor Dimitrov ganó 0 de 1.
-- Clima: 27 °C, viento 10 km/h, lluvia 63 %.
+- Clima: 28 °C, viento 10 km/h, lluvia 63 %.
 
 **Por qué Lloyd Harris gana**
 - A favor: nuestro modelo por su cuenta le da 50.6 %.
@@ -472,43 +472,71 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Jaime Faria: récord sin dato, racha L3. Osciladores: forma -0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Diego Dedura: sin dato de forma.
-- Clima: 27 °C, viento 10 km/h, lluvia 71 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 71 %.
 
 _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ TBD
+### Otto Virtanen @ Ethan Quinn
 2027-01-02, 22:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Otto Virtanen gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick: pendiente, todavía no hay modelo ni momio.
-
-**Predicciones**
-
-**Análisis**
-- TBD: sin dato de forma.
-- TBD: sin dato de forma.
-- Clima: 27 °C, viento 10 km/h, lluvia 71 %.
-
-_Lectura preliminar: se fija el día del partido._
-
----
-
-### TBD @ Ethan Quinn
-2027-01-02, 22:00 h CDMX
-
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick: pendiente, todavía no hay modelo ni momio.
+- Pick 1, moneyline: **Otto Virtanen gana**: 56.1 % de probabilidad, sin momio todavía. Conviene desde 1.79 (-127). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Over 22.5**: 54.3 % de probabilidad, sin momio todavía. Conviene desde 1.85 (-118). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Otto Virtanen gana.** Es más probable: 56.1 % contra 54.3 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
+- Ganador: Otto Virtanen, 56.1 % (nuestro modelo)
+- Total: Over 22.5, 54.3 % (nuestro modelo)
+- Hándicap: Otto Virtanen -1.5, 50.7 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Otto Virtanen 56.1 %. Es referencia, no otro pick.
 
 **Análisis**
-- TBD: sin dato de forma.
+- Otto Virtanen: récord sin dato, racha L1. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Ethan Quinn: récord sin dato, racha L1. Osciladores: forma -0.21, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 27 °C, viento 10 km/h, lluvia 71 %.
+- Clima: 27 °C, viento 11 km/h, lluvia 71 %.
+
+**Por qué Otto Virtanen gana**
+- A favor: nuestro modelo por su cuenta le da 56.1 %.
+- En contra: nada medido.
+
+**Por qué Over 22.5**
+- A favor: nuestro modelo por su cuenta le da 54.3 %.
+- En contra: es casi un volado: 54.3 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Nishesh Basavareddy @ Titouan Droguet
+2027-01-02, 22:30 h CDMX
+
+**EN REVISIÓN: no jugar todavía Nishesh Basavareddy gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Nishesh Basavareddy gana**: 53.5 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Over 22.5**: 54.0 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Nishesh Basavareddy gana.** Aunque es menos probable: 53.5 % contra 54.0 %; la línea del otro todavía no la cotiza una casa.
+
+**Predicciones**
+- Ganador: Nishesh Basavareddy, 53.5 % (nuestro modelo)
+- Total: Over 22.5, 54.0 % (nuestro modelo)
+- Hándicap: Nishesh Basavareddy -0.5, 51.6 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Nishesh Basavareddy 53.5 %. Es referencia, no otro pick.
+
+**Análisis**
+- Nishesh Basavareddy: récord sin dato, racha L3. Osciladores: sin señal.
+- Titouan Droguet: récord sin dato, racha L4. Osciladores: forma -0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 27 °C, viento 11 km/h, lluvia 71 %.
+
+**Por qué Nishesh Basavareddy gana**
+- A favor: nuestro modelo por su cuenta le da 53.5 %.
+- En contra: es casi un volado: 53.5 %.
+
+**Por qué Over 22.5**
+- A favor: nuestro modelo por su cuenta le da 54.0 %.
+- En contra: es casi un volado: 54.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -949,7 +977,25 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ TBD
+### Arthur Gea @ TBD
+2027-01-03, 23:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Arthur Gea: récord sin dato, racha L2. Osciladores: forma -0.14, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- TBD: sin dato de forma.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### TBD @ Luca Van Assche
 2027-01-03, 23:00 h CDMX
 
 Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
@@ -960,8 +1006,8 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 
 **Análisis**
 - TBD: sin dato de forma.
-- TBD: sin dato de forma.
-- Clima: 20 °C, viento 10 km/h, lluvia 0 %.
+- Luca Van Assche: récord sin dato, racha L1. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -985,7 +1031,71 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ TBD
+### Roman Safiullin @ Zizou Bergs
+2027-01-03, 23:00 h CDMX
+
+**EN REVISIÓN: no jugar todavía Zizou Bergs gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Zizou Bergs gana**: 50.6 % de probabilidad, sin momio todavía. Conviene desde 1.98 (-102). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Over 22.5**: 53.9 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Zizou Bergs gana.** Aunque es menos probable: 50.6 % contra 53.9 %; la línea del otro todavía no la cotiza una casa. Es casi un volado.
+
+**Predicciones**
+- Ganador: Zizou Bergs, 50.6 % (nuestro modelo)
+- Total: Over 22.5, 53.9 % (nuestro modelo)
+- Hándicap: Roman Safiullin +0.5, 51.3 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Zizou Bergs 50.6 %. Es referencia, no otro pick.
+
+**Análisis**
+- Roman Safiullin: récord sin dato, racha L2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Zizou Bergs: récord sin dato, racha L4. Osciladores: forma +0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
+
+**Por qué Zizou Bergs gana**
+- A favor: nuestro modelo por su cuenta le da 50.6 %.
+- En contra: es casi un volado: 50.6 %.
+
+**Por qué Over 22.5**
+- A favor: nuestro modelo por su cuenta le da 53.9 %.
+- En contra: es casi un volado: 53.9 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Valentin Vacherot @ Alex Molcan
+2027-01-03, 23:00 h CDMX
+
+**EN REVISIÓN: no jugar todavía Valentin Vacherot gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Valentin Vacherot gana**: 61.6 % de probabilidad, sin momio todavía. Conviene desde 1.63 (-159). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Over 22.5**: 51.8 % de probabilidad, sin momio todavía. Conviene desde 1.94 (-106). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Valentin Vacherot gana.** Es más probable: 61.6 % contra 51.8 %; la línea del otro todavía no la cotiza una casa.
+
+**Predicciones**
+- Ganador: Valentin Vacherot, 61.6 % (nuestro modelo)
+- Total: Over 22.5, 51.8 % (nuestro modelo)
+- Hándicap: Alex Molcan +2.5, 50.6 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Valentin Vacherot 61.6 %. Es referencia, no otro pick.
+
+**Análisis**
+- Valentin Vacherot: récord sin dato, racha L1. Osciladores: sin señal.
+- Alex Molcan: récord sin dato, racha W1. Osciladores: forma -0.19, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
+
+**Por qué Valentin Vacherot gana**
+- A favor: nuestro modelo por su cuenta le da 61.6 %.
+- En contra: nada medido.
+
+**Por qué Over 22.5**
+- A favor: nuestro modelo por su cuenta le da 51.8 %.
+- En contra: es casi un volado: 51.8 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Mattia Bellucci @ TBD
 2027-01-03, 23:00 h CDMX
 
 Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
@@ -995,9 +1105,42 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Predicciones**
 
 **Análisis**
+- Mattia Bellucci: récord sin dato, racha L1. Osciladores: forma +0.04, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - TBD: sin dato de forma.
-- TBD: sin dato de forma.
-- Clima: 20 °C, viento 10 km/h, lluvia 0 %.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Tallon Griekspoor @ Alex Michelsen
+2027-01-03, 23:00 h CDMX
+
+**EN REVISIÓN: no jugar todavía Alex Michelsen gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Alex Michelsen gana**: 68.6 % de probabilidad, sin momio todavía. Conviene desde 1.46 (-217). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Over 22.5**: 57.5 % de probabilidad, sin momio todavía. Conviene desde 1.74 (-135). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Alex Michelsen gana.** Es más probable: 68.6 % contra 57.5 %; la línea del otro todavía no la cotiza una casa.
+
+**Predicciones**
+- Ganador: Alex Michelsen, 68.6 % (nuestro modelo)
+- Total: Over 22.5, 57.5 % (nuestro modelo)
+- Hándicap: Tallon Griekspoor +3.5, 54.9 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Alex Michelsen 68.6 %. Es referencia, no otro pick.
+
+**Análisis**
+- Tallon Griekspoor: récord sin dato, racha L1. Osciladores: forma +0.14, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Alex Michelsen: récord sin dato, racha L1. Osciladores: forma +0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Entre ellos: Alex Michelsen ganó 1 de 2.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
+
+**Por qué Alex Michelsen gana**
+- A favor: nuestro modelo por su cuenta le da 68.6 %.
+- En contra: nada medido.
+
+**Por qué Over 22.5**
+- A favor: nuestro modelo por su cuenta le da 57.5 %.
+- En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1021,7 +1164,39 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ TBD
+### Shang Juncheng @ Zhang Zhizhen
+2027-01-03, 23:00 h CDMX
+
+**EN REVISIÓN: no jugar todavía Shang Juncheng gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Shang Juncheng gana**: 61.9 % de probabilidad, sin momio todavía. Conviene desde 1.62 (-161). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Over 22.5**: 56.4 % de probabilidad, sin momio todavía. Conviene desde 1.78 (-128). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Shang Juncheng gana.** Es más probable: 61.9 % contra 56.4 %; la línea del otro todavía no la cotiza una casa.
+
+**Predicciones**
+- Ganador: Shang Juncheng, 61.9 % (nuestro modelo)
+- Total: Over 22.5, 56.4 % (nuestro modelo)
+- Hándicap: Shang Juncheng -2.5, 50.3 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Shang Juncheng 61.9 %. Es referencia, no otro pick.
+
+**Análisis**
+- Shang Juncheng: récord sin dato, racha L1. Osciladores: forma -0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Zhang Zhizhen: récord sin dato, racha L8. Osciladores: forma -0.14, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
+
+**Por qué Shang Juncheng gana**
+- A favor: nuestro modelo por su cuenta le da 61.9 %.
+- En contra: nada medido.
+
+**Por qué Over 22.5**
+- A favor: nuestro modelo por su cuenta le da 56.4 %.
+- En contra: nada medido.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Martin Landaluce @ Chak Lam Coleman Wong
 2027-01-03, 23:00 h CDMX
 
 Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
@@ -1031,9 +1206,27 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Predicciones**
 
 **Análisis**
+- Martin Landaluce: récord sin dato, racha W4. Osciladores: forma -0.03, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Chak Lam Coleman Wong: récord sin dato, racha L2. Osciladores: forma -0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
+
+_Lectura preliminar: se fija el día del partido._
+
+---
+
+### Vit Kopriva @ TBD
+2027-01-03, 23:00 h CDMX
+
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick: pendiente, todavía no hay modelo ni momio.
+
+**Predicciones**
+
+**Análisis**
+- Vit Kopriva: récord sin dato, racha L2. Osciladores: forma -0.27, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
 - TBD: sin dato de forma.
-- TBD: sin dato de forma.
-- Clima: 20 °C, viento 10 km/h, lluvia 0 %.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1057,162 +1250,99 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ TBD
+### Lorenzo Musetti @ Terence Atmane
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Lorenzo Musetti gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick: pendiente, todavía no hay modelo ni momio.
+- Pick 1, moneyline: **Lorenzo Musetti gana**: 70.1 % de probabilidad, sin momio todavía. Conviene desde 1.43 (-233). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 22.5**: 51.0 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Lorenzo Musetti gana.** Es más probable: 70.1 % contra 51.0 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
+- Ganador: Lorenzo Musetti, 70.1 % (nuestro modelo)
+- Total: Under 22.5, 51.0 % (nuestro modelo)
+- Hándicap: Terence Atmane +3.5, 52.8 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Lorenzo Musetti 70.1 %. Es referencia, no otro pick.
 
 **Análisis**
-- TBD: sin dato de forma.
-- TBD: sin dato de forma.
-- Clima: 20 °C, viento 10 km/h, lluvia 0 %.
+- Lorenzo Musetti: récord sin dato, racha W3. Osciladores: forma +0.01, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Terence Atmane: récord sin dato, racha L1. Osciladores: forma +0.04, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Entre ellos: Terence Atmane ganó 1 de 1.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
+
+**Por qué Lorenzo Musetti gana**
+- A favor: nuestro modelo por su cuenta le da 70.1 %.
+- En contra: nada medido.
+
+**Por qué Under 22.5**
+- A favor: nuestro modelo por su cuenta le da 51.0 %.
+- En contra: es casi un volado: 51.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ TBD
+### Jaume Munar @ Miomir Kecmanovic
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Jaume Munar gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick: pendiente, todavía no hay modelo ni momio.
+- Pick 1, moneyline: **Jaume Munar gana**: 60.9 % de probabilidad, sin momio todavía. Conviene desde 1.65 (-154). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Over 22.5**: 50.3 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Jaume Munar gana.** Es más probable: 60.9 % contra 50.3 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
+- Ganador: Jaume Munar, 60.9 % (nuestro modelo)
+- Total: Over 22.5, 50.3 % (nuestro modelo)
+- Hándicap: Jaume Munar -2.5, 51.1 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Jaume Munar 60.9 %. Es referencia, no otro pick.
 
 **Análisis**
-- TBD: sin dato de forma.
-- TBD: sin dato de forma.
-- Clima: 20 °C, viento 10 km/h, lluvia 0 %.
+- Jaume Munar: récord sin dato, racha L2. Osciladores: forma +0.01, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Miomir Kecmanovic: récord sin dato, racha W1. Osciladores: forma +0.01, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Entre ellos: Miomir Kecmanovic ganó 1 de 1.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
+
+**Por qué Jaume Munar gana**
+- A favor: nuestro modelo por su cuenta le da 60.9 %.
+- En contra: nada medido.
+
+**Por qué Over 22.5**
+- A favor: nuestro modelo por su cuenta le da 50.3 %.
+- En contra: es casi un volado: 50.3 %.
 
 _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ TBD
+### Botic Van De Zandschulp @ Sebastian Korda
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Sebastian Korda gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick: pendiente, todavía no hay modelo ni momio.
-
-**Predicciones**
-
-**Análisis**
-- TBD: sin dato de forma.
-- TBD: sin dato de forma.
-- Clima: 20 °C, viento 10 km/h, lluvia 0 %.
-
-_Lectura preliminar: se fija el día del partido._
-
----
-
-### TBD @ TBD
-2027-01-03, 23:00 h CDMX
-
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick: pendiente, todavía no hay modelo ni momio.
+- Pick 1, moneyline: **Sebastian Korda gana**: 63.8 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Over 22.5**: 50.0 % de probabilidad, sin momio todavía. Conviene desde 2.00 (+100). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- **El mejor de los dos: Sebastian Korda gana.** Es más probable: 63.8 % contra 50.0 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
+- Ganador: Sebastian Korda, 63.8 % (nuestro modelo)
+- Total: Over 22.5, 50.0 % (nuestro modelo)
+- Hándicap: Sebastian Korda -2.5, 53.8 % (nuestro modelo)
+- Nuestro modelo sin mirar a la casa: Sebastian Korda 63.8 %. Es referencia, no otro pick.
 
 **Análisis**
-- TBD: sin dato de forma.
-- TBD: sin dato de forma.
-- Clima: 20 °C, viento 10 km/h, lluvia 0 %.
+- Botic Van De Zandschulp: récord sin dato, racha L4. Osciladores: forma -0.16, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
+- Sebastian Korda: récord sin dato, racha L1. Osciladores: forma +0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Entre ellos: Sebastian Korda ganó 2 de 4.
+- Clima: 21 °C, viento 10 km/h, lluvia 0 %.
 
-_Lectura preliminar: se fija el día del partido._
+**Por qué Sebastian Korda gana**
+- A favor: nuestro modelo por su cuenta le da 63.8 %.
+- En contra: nada medido.
 
----
-
-### TBD @ TBD
-2027-01-03, 23:00 h CDMX
-
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick: pendiente, todavía no hay modelo ni momio.
-
-**Predicciones**
-
-**Análisis**
-- TBD: sin dato de forma.
-- TBD: sin dato de forma.
-- Clima: 20 °C, viento 10 km/h, lluvia 0 %.
-
-_Lectura preliminar: se fija el día del partido._
-
----
-
-### TBD @ TBD
-2027-01-03, 23:00 h CDMX
-
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick: pendiente, todavía no hay modelo ni momio.
-
-**Predicciones**
-
-**Análisis**
-- TBD: sin dato de forma.
-- TBD: sin dato de forma.
-- Clima: 20 °C, viento 10 km/h, lluvia 0 %.
-
-_Lectura preliminar: se fija el día del partido._
-
----
-
-### TBD @ TBD
-2027-01-03, 23:00 h CDMX
-
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick: pendiente, todavía no hay modelo ni momio.
-
-**Predicciones**
-
-**Análisis**
-- TBD: sin dato de forma.
-- TBD: sin dato de forma.
-- Clima: 20 °C, viento 10 km/h, lluvia 0 %.
-
-_Lectura preliminar: se fija el día del partido._
-
----
-
-### TBD @ TBD
-2027-01-03, 23:00 h CDMX
-
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick: pendiente, todavía no hay modelo ni momio.
-
-**Predicciones**
-
-**Análisis**
-- TBD: sin dato de forma.
-- TBD: sin dato de forma.
-- Clima: 20 °C, viento 10 km/h, lluvia 0 %.
-
-_Lectura preliminar: se fija el día del partido._
-
----
-
-### TBD @ TBD
-2027-01-03, 23:00 h CDMX
-
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick: pendiente, todavía no hay modelo ni momio.
-
-**Predicciones**
-
-**Análisis**
-- TBD: sin dato de forma.
-- TBD: sin dato de forma.
-- Clima: 20 °C, viento 10 km/h, lluvia 0 %.
+**Por qué Over 22.5**
+- A favor: nuestro modelo por su cuenta le da 50.0 %.
+- En contra: es casi un volado: 50.0 %.
 
 _Lectura preliminar: se fija el día del partido._

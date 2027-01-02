@@ -94,8 +94,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Oklahoma Sooners: récord 8-4, racha W4, últimos 10: 7-3 (anota 22.4, recibe 21.1). Osciladores: forma +0.05, ataque -0.13, defensa +0.30, diferencia últimos 5 +1.0, estable, RSI10 56.
 - Wisconsin Badgers: récord 8-4, racha W2, últimos 10: 7-3 (anota 26.2, recibe 13.6). Osciladores: forma +0.41, ataque +0.80, defensa -0.41, diferencia últimos 5 +12.8, subiendo, RSI10 80.
-- Clima: 18 °C, viento 8 km/h, lluvia 0 %.
-- Mercado: Wisconsin Badgers pasó de 33.6 % a 48.9 % desde la apertura; total de 37.5 a 38.5; 88 % de los boletos al ganador van con Oklahoma Sooners; 86 % de los boletos del total van al Over.
+- Clima: 18 °C, viento 9 km/h, lluvia 0 %.
+- Mercado: Wisconsin Badgers pasó de 33.6 % a 48.9 % desde la apertura; total de 37.5 a 38.5; 87 % de los boletos al ganador van con Oklahoma Sooners; 86 % de los boletos del total van al Over.
 - Ángulos. A favor de Oklahoma Sooners: Oklahoma Sooners llega con mejor racha que Wisconsin Badgers: 4 victorias contra 2 victorias (1.4 pp); Oklahoma Sooners ha rendido más de lo que esperaba el modelo que Wisconsin Badgers en sus últimos 10 (0.7 pp).
 
 **Por qué Oklahoma Sooners gana**
@@ -164,7 +164,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Memphis Tigers: récord 8-4, racha L2, últimos 10: 6-4 (anota 38.6, recibe 28.1). Osciladores: forma -0.11, ataque +0.16, defensa +0.17, diferencia últimos 5 -0.5, estable, RSI10 78.
 - Louisiana Tech Bulldogs: récord 9-4, racha L2, últimos 10: 8-2 (anota 32.0, recibe 21.3). Osciladores: forma +0.27, ataque +0.15, defensa -0.06, diferencia últimos 5 +0.4, subiendo, RSI10 73.
-- Clima: 22 °C, viento 20 km/h, lluvia 0 %.
+- Clima: 22 °C, viento 23 km/h, lluvia 1 %.
 - Mercado: Louisiana Tech Bulldogs pasó de 55.1 % a 20.0 % desde la apertura; total de 59.5 a 54.5; 96 % de los boletos al ganador van con Memphis Tigers; 52 % de los boletos del total van al Over.
 - Ángulos. A favor de Louisiana Tech Bulldogs: el modelo eligió a Memphis Tigers, perdió y hoy lo vuelve a elegir (3.0 pp); Louisiana Tech Bulldogs ha rendido más de lo que esperaba el modelo que Memphis Tigers en sus últimos 10 (1.0 pp).
 - Ángulos. A favor de Memphis Tigers: Louisiana Tech Bulldogs perdió su último juego por 20 o más (4.9 pp).
@@ -200,7 +200,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Ohio Bobcats: récord 8-4, racha L1, últimos 10: 7-3 (anota 29.8, recibe 21.5). Osciladores: forma -0.01, ataque +0.06, defensa -0.07, diferencia últimos 5 -9.5, estable, RSI10 81.
 - North Dakota State Bison: récord 10-3, racha L1, últimos 10: 7-3 (anota 26.1, recibe 16.7). Osciladores: forma -0.24, ataque -0.35, defensa +0.18, diferencia últimos 5 -10.9, bajando, RSI10 88.
-- Clima: 11 °C, viento 25 km/h, lluvia 27 %.
+- Clima: 12 °C, viento 18 km/h, lluvia 33 %.
 - Mercado: la línea del ganador no se ha movido; total de 44.5 a 43.5; 97 % de los boletos al ganador van con North Dakota State Bison; 75 % de los boletos del total van al Over.
 - Ángulos. A favor de Ohio Bobcats: Ohio Bobcats ha rendido más de lo que esperaba el modelo que North Dakota State Bison en sus últimos 10 (0.2 pp).
 
@@ -235,7 +235,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Iowa State Cyclones: récord 6-6, racha W1, últimos 10: 5-5 (anota 30.8, recibe 31.5). Osciladores: forma -0.15, ataque +0.11, defensa +0.43, diferencia últimos 5 -1.6, estable, RSI10 48.
 - LSU Tigers: récord 7-5, racha W1, últimos 10: 5-5 (anota 29.7, recibe 19.4). Osciladores: forma -0.15, ataque +0.07, defensa -0.00, diferencia últimos 5 -9.9, estable, RSI10 78.
-- Clima: 15 °C, viento 12 km/h, lluvia 1 %.
+- Clima: 14 °C, viento 12 km/h, lluvia 1 %.
 - Mercado: LSU Tigers pasó de 68.1 % a 69.1 % desde la apertura; total de 52.5 a 53.5; 98 % de los boletos al ganador van con LSU Tigers; 52 % de los boletos del total van al Over.
 - Ángulos. A favor de Iowa State Cyclones: Iowa State Cyclones ha rendido más de lo que esperaba el modelo que LSU Tigers en sus últimos 10 (0.9 pp).
 
