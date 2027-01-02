@@ -76,7 +76,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - A favor: nuestro modelo por su cuenta le da 53.5 %; últimos 10: 5 ganados contra 3 del rival.
 - En contra: la línea se movió 5.5 puntos hacia el rival; al momio de hoy (1.77) el valor esperado es -3.6 %; es casi un volado: 54.5 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 03:32: ya no cambia._
 
 ---
 

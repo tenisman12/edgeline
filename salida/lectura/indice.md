@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2027-01-02 02:12 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2027-01-02 03:32 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): 95 partidos en revisión, no jugarlos todavía.
 
@@ -103,7 +103,7 @@ Actualizado 2027-01-02 02:12 CDMX. El análisis completo de cada partido está e
 
 **Todos los partidos, con todos sus mercados**
 - ABL 01:00, Brisbane Bandits @ Sydney Blue Sox: pendiente (fija)
-- ABL 02:30, Perth Heat @ Adelaide Giants: pendiente (preliminar)
+- ABL 02:30, Perth Heat @ Adelaide Giants: pendiente (fija)
 - ABL 19:00, Brisbane Bandits @ Sydney Blue Sox: pendiente (preliminar)
 - ABL 21:30, Perth Heat @ Adelaide Giants: pendiente (preliminar)
 - AHL 14:00, Hartford Wolf Pack @ Laval Rocket: Laval Rocket gana 59.3 % + Under 6.5 56.9 % (EN REVISIÓN)
@@ -289,7 +289,7 @@ Actualizado 2027-01-02 02:12 CDMX. El análisis completo de cada partido está e
   - Mercados: Colorado Avalanche gana 55.1 % a 1.74 · Under 6.5 51.7 % a 1.85 · Vegas Golden Knights +1.5 66.4 % a 1.44 · Vegas Golden Knights: Under 3.5 64.1 % · Colorado Avalanche: Under 3.5 52.1 %
 - NHL 21:00, New York Islanders @ Seattle Kraken: New York Islanders gana 54.3 % + Under 6.5 54.3 % (preliminar)
   - Mercados: New York Islanders gana 54.3 % a 1.77 · Under 6.5 54.3 % a 1.77 · Seattle Kraken +1.5 66.9 % a 1.44 · Seattle Kraken: Under 3.5 64.7 % · New York Islanders: Under 3.5 55.2 %
-- PREMIER 06:30, Manchester United @ Brighton & Hove Albion: Under 3.5 56.9 % + Brighton & Hove Albion gana 54.5 % (preliminar)
+- PREMIER 06:30, Manchester United @ Brighton & Hove Albion: Under 3.5 56.9 % + Brighton & Hove Albion gana 54.5 % (fija)
   - Mercados: Brighton & Hove Albion gana 54.5 % a 1.77 · Under 3.5 56.9 % a 1.67 · Brighton & Hove Albion -0.5 53.8 % a 1.71
 - PREMIER 09:00, Hull City @ Sunderland: Over 1.5 62.1 % + Sunderland gana 48.3 % (preliminar)
   - Mercados: Sunderland gana 48.3 % a 2.00 · Over 1.5 62.1 % a 1.53 · Hull City +0.5 52.5 % a 1.77
@@ -303,7 +303,7 @@ Actualizado 2027-01-02 02:12 CDMX. El análisis completo de cada partido está e
   - Mercados: Arsenal gana 84.5 % a 1.15 · Under 3.5 55.6 % a 1.71 · Ipswich Town +2.5 58.1 % a 1.59
 - PREMIER 11:30, Aston Villa @ AFC Bournemouth: Under 3.5 59.7 % + AFC Bournemouth gana 43.6 % (preliminar)
   - Mercados: AFC Bournemouth gana 43.6 % a 2.20 · Under 3.5 59.7 % a 1.59 · Aston Villa +0.5 56.6 % a 1.65
-- SERIEA 05:30, Genoa @ Cagliari: Under 2.5 60.7 % + Cagliari gana 35.1 % (preliminar)
+- SERIEA 05:30, Genoa @ Cagliari: Under 2.5 60.7 % + Cagliari gana 35.1 % (fija)
   - Mercados: Cagliari gana 35.1 % a 2.65 · Under 2.5 60.7 % a 1.56 · Genoa +0.5 63.8 % a 1.44
 - SERIEA 08:00, Lazio @ Fiorentina: Under 3.5 58.1 % + Lazio gana 48.2 % (preliminar)
   - Mercados: Lazio gana 48.2 % a 1.95 · Under 3.5 58.1 % a 1.62 · Fiorentina +0.5 51.5 % a 1.80

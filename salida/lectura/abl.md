@@ -88,7 +88,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; doble cartelera: 
 - Ángulos. A favor de Perth Heat: a Adelaide Giants le acaban de cortar una racha de victorias (1.1 pp); Adelaide Giants viene con mejor conversión que Perth Heat (0.3 pp); Perth Heat trae más victorias de las que dice su diferencial que Adelaide Giants (0.2 pp); Adelaide Giants ha ganado más juegos cerrados que Perth Heat (0.2 pp).
 - Ángulos. Del total: BABIP en sus juegos (-0.06 carreras); ponches esperados del juego (-0.02 carreras).
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 02:12: ya no cambia._
 
 ---
 
