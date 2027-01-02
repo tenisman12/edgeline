@@ -574,7 +574,7 @@ _Lectura fija desde 2027-01-01 15:55: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 56.7 %.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 19:16: ya no cambia._
 
 ---
 
@@ -607,7 +607,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 57.0 %.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 19:16: ya no cambia._
 
 ---
 
@@ -625,7 +625,7 @@ Aviso de datos (no frena el pick): falta el resultado de Kayla Day contra Jodie 
 - Irina-Camelia Begu-Crivoi: sin dato de forma.
 - Clima: 28 °C, viento 10 km/h, lluvia 2 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 19:16: ya no cambia._
 
 ---
 
@@ -947,7 +947,7 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ TBD
+### TBD @ Yeonwoo Ku
 2027-01-02, 23:00 h CDMX
 
 Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
@@ -958,7 +958,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 
 **Análisis**
 - TBD: sin dato de forma.
-- TBD: sin dato de forma.
+- Yeonwoo Ku: récord sin dato, racha L1. Osciladores: sin señal.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1015,7 +1015,7 @@ _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ TBD
+### Anna Siskova @ Mary Stoiana
 2027-01-02, 23:00 h CDMX
 
 Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
@@ -1025,14 +1025,14 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Predicciones**
 
 **Análisis**
-- TBD: sin dato de forma.
-- TBD: sin dato de forma.
+- Anna Siskova: récord sin dato, racha L4. Osciladores: forma +0.38, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
+- Mary Stoiana: récord sin dato, racha L1. Osciladores: forma +0.12, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 
 _Lectura preliminar: se fija el día del partido._
 
 ---
 
-### TBD @ TBD
+### Mai Hontama @ Guiomar Maristany Zuleta De Reales
 2027-01-02, 23:00 h CDMX
 
 Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
@@ -1042,7 +1042,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Predicciones**
 
 **Análisis**
-- TBD: sin dato de forma.
-- TBD: sin dato de forma.
+- Mai Hontama: récord sin dato, racha W1. Osciladores: forma -0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
+- Guiomar Maristany Zuleta De Reales: récord sin dato, racha L1. Osciladores: forma +0.05, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 
 _Lectura preliminar: se fija el día del partido._

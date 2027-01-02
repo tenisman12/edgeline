@@ -709,7 +709,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Entre ellos: New Orleans Pelicans ganó 1 de 8.
 - Bajas. Miami Heat: Pelle Larsson (Day-To-Day), Tim Hardaway Jr. (Day-To-Day). New Orleans Pelicans: Herbert Jones (Day-To-Day), Saddiq Bey (Day-To-Day), Zion Williamson (Day-To-Day), Michael Porter Jr. (Day-To-Day).
 - Mercado: New Orleans Pelicans pasó de 33.1 % a 33.6 % desde la apertura; total quieto en 231.5; 95 % de los boletos al ganador van con Miami Heat.
-- Ángulos. A favor de Miami Heat: Miami Heat juega su partido 3 seguido de visita (3.6 pp); tercer juego de New Orleans Pelicans en 4 noches (3.1 pp); cuarto juego de New Orleans Pelicans en 6 noches (2.6 pp); Miami Heat enfrenta hoy a un débil y después a un fuerte (1.6 pp); New Orleans Pelicans viene con mejor conversión que Miami Heat (0.2 pp).
+- Ángulos. A favor de Miami Heat: Miami Heat juega su partido 3 seguido de visita (3.6 pp); tercer juego de New Orleans Pelicans en 4 noches (3.1 pp); cuarto juego de New Orleans Pelicans en 6 noches (2.6 pp); New Orleans Pelicans viene con mejor conversión que Miami Heat (0.2 pp).
 - Ángulos. A favor de New Orleans Pelicans: Miami Heat ha ganado más juegos cerrados que New Orleans Pelicans (2.4 pp); Miami Heat trae más victorias de las que dice su diferencial que New Orleans Pelicans (2.4 pp); Miami Heat ha rendido más de lo que esperaba el modelo que New Orleans Pelicans en sus últimos 10 (0.5 pp).
 - Ángulos. Del total: tercer juego en 4 noches (+0.45 puntos); gira del visitante 3+ (+0.99 puntos); los dos frios (+2.35 puntos); triples en sus juegos contra su temporada (+0.38 puntos); posesiones en sus juegos (-2.54 puntos); tasa de triples de los dos (+0.14 puntos); choque de ritmos contra lo normal (-0.27 puntos).
 
@@ -718,7 +718,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: nuestro modelo por su cuenta le da 44.5 %; sus últimos 10 juegos promedian 223.2 en total; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
 **Por qué Miami Heat gana**
-- A favor: nuestro modelo por su cuenta le da 74.6 %; últimos 10: 4 ganados contra 0 del rival; la suma de ángulos va a favor (+3.2 pp).
+- A favor: nuestro modelo por su cuenta le da 74.6 %; últimos 10: 4 ganados contra 0 del rival; la suma de ángulos va a favor (+1.6 pp).
 - En contra: al momio de hoy (1.44) el valor esperado es -4.1 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -761,12 +761,12 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 232.5**: 50.9 % de probabilidad, momio 1.88 (-114) en DraftKings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
-- Pick 2, moneyline: **Los Angeles Lakers gana**: 72.9 % de probabilidad, momio 1.32 (-315) en DraftKings, EV -4.0 %. Conviene desde 1.38 (-263). Monto: 1,000 MXN solo a 1.38 (-263) o mejor.
-- **El mejor de los dos: Over 232.5.** Aunque es menos probable: 50.9 % contra 72.9 %; el otro paga muy poco (1.32); valor esperado -4.5 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.97.
+- Pick 2, moneyline: **Los Angeles Lakers gana**: 73.0 % de probabilidad, momio 1.32 (-316) en DraftKings, EV -4.0 %. Conviene desde 1.38 (-263). Monto: 1,000 MXN solo a 1.38 (-263) o mejor.
+- **El mejor de los dos: Over 232.5.** Aunque es menos probable: 50.9 % contra 73.0 %; el otro paga muy poco (1.32); valor esperado -4.5 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.97.
 
 **Predicciones**
 - Marcador esperado: Los Angeles Lakers 119.5, Chicago Bulls 113.0 (total 232.5)
-- Ganador: Los Angeles Lakers, 72.9 % (línea de la casa sin comisión)
+- Ganador: Los Angeles Lakers, 73.0 % (línea de la casa sin comisión)
 - Total: Over 232.5, 50.9 % (línea de la casa sin comisión)
 - Hándicap: Los Angeles Lakers -6.5, 51.3 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Los Angeles Lakers 66.4 %, marcador 117.9 a 112.1 (visita, local). Es referencia, no otro pick.
@@ -875,7 +875,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Entre ellos: Phoenix Suns ganó 12 de 19.
 - Bajas. Sacramento Kings: De'Andre Hunter (Day-To-Day), Leaky Black (Out), Gabe Vincent (Out), Ben Simmons (Out). Phoenix Suns: Koa Peat (Out), Dillon Brooks (Out), Mark Williams (Out).
 - Mercado: la línea del ganador no se ha movido; total quieto en 224.5.
-- Ángulos. A favor de Phoenix Suns: Phoenix Suns enfrenta hoy a un débil y después a un fuerte (1.6 pp); Sacramento Kings perdió el último cruce contra Phoenix Suns (0.2 pp); Sacramento Kings ha ganado más juegos cerrados que Phoenix Suns (0.0 pp).
+- Ángulos. A favor de Phoenix Suns: Sacramento Kings perdió el último cruce contra Phoenix Suns (0.2 pp); Sacramento Kings ha ganado más juegos cerrados que Phoenix Suns (0.0 pp).
 - Ángulos. A favor de Sacramento Kings: tercer juego de Phoenix Suns en 4 noches (3.1 pp); cuarto juego de Phoenix Suns en 6 noches (2.6 pp); Phoenix Suns trae más victorias de las que dice su diferencial que Sacramento Kings (2.4 pp); Phoenix Suns ha rendido más de lo que esperaba el modelo que Sacramento Kings en sus últimos 10 (1.9 pp); Phoenix Suns viene con mejor conversión que Sacramento Kings (1.4 pp); Phoenix Suns llega con mejor racha que Sacramento Kings: 3 victorias contra 5 o más derrotas (1.3 pp); Sacramento Kings perdió su último juego y Phoenix Suns no (1.1 pp); Sacramento Kings perdió su último juego por 20 o más (0.7 pp); Sacramento Kings viene frío y Phoenix Suns caliente (0.7 pp); Sacramento Kings trae 5 o más derrotas seguidas (0.2 pp).
 - Ángulos. Del total: tercer juego en 4 noches (+0.45 puntos); tras paliza (-0.46 puntos); triples en sus juegos contra su temporada (+0.12 puntos); posesiones en sus juegos (-3.04 puntos); tasa de triples de los dos (-0.23 puntos); choque de ritmos contra lo normal (+0.31 puntos).
 
@@ -885,7 +885,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Phoenix Suns gana**
 - A favor: nuestro modelo por su cuenta le da 85.4 %; últimos 10: 8 ganados contra 2 del rival.
-- En contra: la suma de ángulos va en contra (-9.3 pp); al momio de hoy (1.14) el valor esperado es -4.0 %.
+- En contra: la suma de ángulos va en contra (-10.9 pp); al momio de hoy (1.14) el valor esperado es -4.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 

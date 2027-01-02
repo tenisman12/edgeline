@@ -126,7 +126,7 @@ _Lectura fija desde 2027-01-01 15:55: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 50.2 %.
 - En contra: es casi un volado: 50.2 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 19:16: ya no cambia._
 
 ---
 
@@ -158,7 +158,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 55.7 %.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 19:16: ya no cambia._
 
 ---
 
@@ -176,7 +176,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 - Cruz Hewitt: récord sin dato, racha L1. Osciladores: sin señal.
 - Clima: 28 °C, viento 10 km/h, lluvia 2 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 19:16: ya no cambia._
 
 ---
 

@@ -334,21 +334,21 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, total: **Under 150.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
-- Pick 2, moneyline: **LSU Tigers gana**: 87.7 % de probabilidad, momio 1.12 (-847) en DraftKings, EV -2.0 %. Conviene desde 1.15 (-667). Monto: 1,000 MXN solo a 1.15 (-667) o mejor.
-- **El mejor de los dos: Under 150.5.** Aunque es menos probable: 50.4 % contra 87.7 %; el otro paga muy poco (1.12); valor esperado -4.5 % contra -2.0 %. A su momio de hoy no conviene: solo desde 1.99.
+- Pick 2, moneyline: **LSU Tigers gana**: 88.2 % de probabilidad, momio 1.11 (-893) en DraftKings, EV -1.9 %. Conviene desde 1.14 (-714). Monto: 1,000 MXN solo a 1.14 (-714) o mejor.
+- **El mejor de los dos: Under 150.5.** Aunque es menos probable: 50.4 % contra 88.2 %; el otro paga muy poco (1.11); valor esperado -4.5 % contra -1.9 %. A su momio de hoy no conviene: solo desde 1.99.
 
 **Predicciones**
-- Marcador esperado: South Carolina Gamecocks 68.5, LSU Tigers 82.0 (total 150.5)
-- Ganador: LSU Tigers, 87.7 % (línea de la casa sin comisión)
+- Marcador esperado: South Carolina Gamecocks 69.0, LSU Tigers 81.5 (total 150.5)
+- Ganador: LSU Tigers, 88.2 % (línea de la casa sin comisión)
 - Total: Under 150.5, 50.4 % (línea de la casa sin comisión)
-- Hándicap: South Carolina Gamecocks +13.5, 51.6 % (línea de la casa sin comisión)
+- Hándicap: LSU Tigers -12.5, 51.3 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: LSU Tigers 80.4 %, marcador 70.9 a 81.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - South Carolina Gamecocks: récord 12-2, racha W3, últimos 10: 8-2 (anota 77.0, recibe 66.5). Osciladores: forma +0.35, ataque +0.03, defensa -0.10, diferencia últimos 5 +15.1, subiendo, RSI10 91.
 - LSU Tigers: récord 14-0, racha W14, últimos 10: 10-0 (anota 90.2, recibe 72.9). Osciladores: forma +0.53, ataque +0.12, defensa -0.05, diferencia últimos 5 +17.0, subiendo, RSI10 100.
 - Entre ellos: LSU Tigers ganó 3 de 4.
-- Mercado: LSU Tigers pasó de 87.1 % a 86.4 % desde la apertura; total de 149.5 a 150.5; 98 % de los boletos al ganador van con LSU Tigers; 95 % de los boletos del total van al Over.
+- Mercado: LSU Tigers pasó de 87.1 % a 86.9 % desde la apertura; total de 149.5 a 150.5; 98 % de los boletos al ganador van con LSU Tigers; 95 % de los boletos del total van al Over.
 - Ángulos. A favor de LSU Tigers: LSU Tigers llega con mejor racha que South Carolina Gamecocks: 5 o más victorias contra 3 victorias (1.3 pp); LSU Tigers viene con mejor conversión que South Carolina Gamecocks (0.4 pp).
 - Ángulos. A favor de South Carolina Gamecocks: LSU Tigers trae más victorias de las que dice su diferencial que South Carolina Gamecocks (2.4 pp); LSU Tigers ha ganado más juegos cerrados que South Carolina Gamecocks (0.4 pp); LSU Tigers descansó más que South Carolina Gamecocks (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.05 puntos); posesiones en sus juegos (-1.42 puntos); tasa de triples de los dos (-0.39 puntos); choque de ritmos contra lo normal (-0.23 puntos).
@@ -359,7 +359,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué LSU Tigers gana**
 - A favor: nuestro modelo por su cuenta le da 80.4 %; últimos 10: 10 ganados contra 8 del rival.
-- En contra: la suma de ángulos va en contra (-1.3 pp); la línea se movió 0.7 puntos hacia el rival; al momio de hoy (1.12) el valor esperado es -2.0 %.
+- En contra: la suma de ángulos va en contra (-1.3 pp); al momio de hoy (1.11) el valor esperado es -1.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -371,13 +371,13 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Nebraska Cornhuskers gana**: 60.7 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -3.7 %. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
-- Pick 2, total: **Under 150.5**: 51.2 % de probabilidad, momio 1.86 (-116) en DraftKings, EV -4.7 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
-- **El mejor de los dos: Nebraska Cornhuskers gana.** Es más probable: 60.7 % contra 51.2 %; valor esperado -3.7 % contra -4.7 %. A su momio de hoy no conviene: solo desde 1.65.
+- Pick 2, total: **Over 149.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- **El mejor de los dos: Nebraska Cornhuskers gana.** Es más probable: 60.7 % contra 50.0 %; valor esperado -3.7 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.65.
 
 **Predicciones**
-- Marcador esperado: Michigan State Spartans 73.5, Nebraska Cornhuskers 77.0 (total 150.5)
+- Marcador esperado: Michigan State Spartans 73.0, Nebraska Cornhuskers 76.5 (total 149.5)
 - Ganador: Nebraska Cornhuskers, 60.7 % (línea de la casa sin comisión)
-- Total: Under 150.5, 51.2 % (línea de la casa sin comisión)
+- Total: Over 149.5, 50.0 % (línea de la casa sin comisión)
 - Hándicap: Nebraska Cornhuskers -3.5, 50.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Nebraska Cornhuskers 62.7 %, marcador 74.4 a 76.2 (visita, local). Es referencia, no otro pick.
 
@@ -385,7 +385,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Michigan State Spartans: récord 13-1, racha W9, últimos 10: 9-1 (anota 81.0, recibe 64.9). Osciladores: forma +0.12, ataque +0.01, defensa -0.05, diferencia últimos 5 +14.2, estable, RSI10 92.
 - Nebraska Cornhuskers: récord 13-1, racha W6, últimos 10: 9-1 (anota 88.1, recibe 65.2). Osciladores: forma +0.07, ataque +0.12, defensa -0.01, diferencia últimos 5 +24.0, estable, RSI10 96.
 - Entre ellos: Nebraska Cornhuskers ganó 2 de 3.
-- Mercado: Nebraska Cornhuskers pasó de 55.8 % a 60.2 % desde la apertura; total quieto en 150.5; 60 % de los boletos al ganador van con Nebraska Cornhuskers; 95 % de los boletos del total van al Over.
+- Mercado: Nebraska Cornhuskers pasó de 55.8 % a 60.2 % desde la apertura; total de 150.5 a 149.5; 60 % de los boletos al ganador van con Nebraska Cornhuskers; 95 % de los boletos del total van al Over.
 - Ángulos. A favor de Michigan State Spartans: Michigan State Spartans trae 4 días o más de descanso (1.1 pp); Michigan State Spartans ha rendido más de lo que esperaba el modelo que Nebraska Cornhuskers en sus últimos 10 (0.5 pp); Michigan State Spartans viene con mejor conversión que Nebraska Cornhuskers (0.0 pp).
 - Ángulos. A favor de Nebraska Cornhuskers: Michigan State Spartans trae más victorias de las que dice su diferencial que Nebraska Cornhuskers (0.6 pp); Michigan State Spartans descansó más que Nebraska Cornhuskers (0.3 pp); Michigan State Spartans ha ganado más juegos cerrados que Nebraska Cornhuskers (0.2 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.02 puntos); posesiones en sus juegos (+0.51 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos contra lo normal (-0.13 puntos).
@@ -394,9 +394,9 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - A favor: nuestro modelo por su cuenta le da 62.7 %; la línea se movió 4.4 puntos hacia este lado.
 - En contra: al momio de hoy (1.59) el valor esperado es -3.7 %.
 
-**Por qué Under 150.5**
-- A favor: nuestro modelo por su cuenta le da 51.0 %; sus últimos 10 juegos promedian 149.6 en total.
-- En contra: los ángulos del total suman +2.72; al momio de hoy (1.86) el valor esperado es -4.7 %; es casi un volado: 51.2 %.
+**Por qué Over 149.5**
+- A favor: nuestro modelo por su cuenta le da 51.5 %; sus últimos 10 juegos promedian 149.6 en total; los ángulos del total suman +2.72.
+- En contra: la línea del total pasó de 150.5 a 149.5; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -482,12 +482,12 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 148.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
-- Pick 2, moneyline: **Virginia Cavaliers gana**: 89.7 % de probabilidad, momio 1.09 (-1064) en DraftKings, EV -1.9 %. Conviene desde 1.12 (-833). Monto: 1,000 MXN solo a 1.12 (-833) o mejor.
-- **El mejor de los dos: Over 148.5.** Aunque es menos probable: 50.4 % contra 89.7 %; el otro paga muy poco (1.09); valor esperado -4.5 % contra -1.9 %. A su momio de hoy no conviene: solo desde 1.99.
+- Pick 2, moneyline: **Virginia Cavaliers gana**: 89.2 % de probabilidad, momio 1.10 (-1000) en DraftKings, EV -1.9 %. Conviene desde 1.13 (-769). Monto: 1,000 MXN solo a 1.13 (-769) o mejor.
+- **El mejor de los dos: Over 148.5.** Aunque es menos probable: 50.4 % contra 89.2 %; el otro paga muy poco (1.10); valor esperado -4.5 % contra -1.9 %. A su momio de hoy no conviene: solo desde 1.99.
 
 **Predicciones**
 - Marcador esperado: SMU Mustangs 67.5, Virginia Cavaliers 81.0 (total 148.5)
-- Ganador: Virginia Cavaliers, 89.7 % (línea de la casa sin comisión)
+- Ganador: Virginia Cavaliers, 89.2 % (línea de la casa sin comisión)
 - Total: Over 148.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: SMU Mustangs +13.5, 51.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Virginia Cavaliers 85.5 %, marcador 69.9 a 80.4 (visita, local). Es referencia, no otro pick.
@@ -496,7 +496,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - SMU Mustangs: récord 12-2, racha W6, últimos 10: 8-2 (anota 81.5, recibe 71.3). Osciladores: forma +0.17, ataque -0.04, defensa -0.07, diferencia últimos 5 +10.9, subiendo, RSI10 77.
 - Virginia Cavaliers: récord 13-1, racha W4, últimos 10: 9-1 (anota 79.7, recibe 63.0). Osciladores: forma +0.05, ataque -0.02, defensa -0.08, diferencia últimos 5 +4.4, estable, RSI10 98.
 - Entre ellos: Virginia Cavaliers ganó 1 de 3.
-- Mercado: la línea del ganador no se ha movido; total de 150.5 a 148.5.
+- Mercado: Virginia Cavaliers pasó de 88.3 % a 87.9 % desde la apertura; total de 150.5 a 148.5.
 - Ángulos. A favor de SMU Mustangs: SMU Mustangs ganó su último juego por mucho (3.8 pp); SMU Mustangs llega con mejor racha que Virginia Cavaliers: 5 o más victorias contra 4 victorias (0.7 pp); SMU Mustangs viene con mejor conversión que Virginia Cavaliers (0.3 pp); Virginia Cavaliers trae más victorias de las que dice su diferencial que SMU Mustangs (0.2 pp).
 - Ángulos. A favor de Virginia Cavaliers: SMU Mustangs descansó más que Virginia Cavaliers (0.5 pp); SMU Mustangs ha ganado más juegos cerrados que Virginia Cavaliers (0.3 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+1.03 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (-0.09 puntos); posesiones en sus juegos (-1.58 puntos); tasa de triples de los dos (+0.41 puntos); choque de ritmos contra lo normal (-0.06 puntos).
@@ -507,7 +507,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Virginia Cavaliers gana**
 - A favor: nuestro modelo por su cuenta le da 85.5 %; últimos 10: 9 ganados contra 8 del rival.
-- En contra: la suma de ángulos va en contra (-4.2 pp); al momio de hoy (1.09) el valor esperado es -1.9 %.
+- En contra: la suma de ángulos va en contra (-4.2 pp); al momio de hoy (1.10) el valor esperado es -1.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -519,12 +519,12 @@ _Lectura preliminar: se fija el día del partido._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 146.5**: 50.6 % de probabilidad, momio 1.89 (-113) en DraftKings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
-- Pick 2, moneyline: **UCLA Bruins gana**: 67.1 % de probabilidad, momio 1.44 (-226) en DraftKings, EV -3.2 %. Conviene desde 1.49 (-204). Monto: 1,000 MXN solo a 1.49 (-204) o mejor.
-- **El mejor de los dos: Over 146.5.** Aunque es menos probable: 50.6 % contra 67.1 %; el otro paga muy poco (1.44); valor esperado -4.5 % contra -3.2 %. A su momio de hoy no conviene: solo desde 1.98.
+- Pick 2, moneyline: **UCLA Bruins gana**: 66.2 % de probabilidad, momio 1.46 (-217) en DraftKings, EV -3.3 %. Conviene desde 1.52 (-192). Monto: 1,000 MXN solo a 1.52 (-192) o mejor.
+- **El mejor de los dos: Over 146.5.** Aunque es menos probable: 50.6 % contra 66.2 %; el otro paga muy poco (1.46); valor esperado -4.5 % contra -3.3 %. A su momio de hoy no conviene: solo desde 1.98.
 
 **Predicciones**
 - Marcador esperado: UCLA Bruins 75.5, Maryland Terrapins 71.0 (total 146.5)
-- Ganador: UCLA Bruins, 67.1 % (línea de la casa sin comisión)
+- Ganador: UCLA Bruins, 66.2 % (línea de la casa sin comisión)
 - Total: Over 146.5, 50.6 % (línea de la casa sin comisión)
 - Hándicap: UCLA Bruins -4.5, 50.2 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: UCLA Bruins 76.1 %, marcador 76.3 a 71.7 (visita, local). Es referencia, no otro pick.
@@ -533,7 +533,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - UCLA Bruins: récord 13-1, racha W7, últimos 10: 9-1 (anota 85.4, recibe 67.9). Osciladores: forma +0.20, ataque +0.07, defensa -0.03, diferencia últimos 5 +15.1, subiendo, RSI10 93.
 - Maryland Terrapins: récord 7-7, racha W1, últimos 10: 5-5 (anota 72.2, recibe 68.1). Osciladores: forma +0.10, ataque -0.00, defensa -0.10, diferencia últimos 5 +12.8, estable, RSI10 65.
 - Entre ellos: Maryland Terrapins ganó 2 de 3.
-- Mercado: la línea del ganador no se ha movido; total de 147.5 a 146.5; 92 % de los boletos al ganador van con UCLA Bruins.
+- Mercado: Maryland Terrapins pasó de 33.6 % a 34.5 % desde la apertura; total de 147.5 a 146.5; 92 % de los boletos al ganador van con UCLA Bruins.
 - Ángulos. A favor de Maryland Terrapins: UCLA Bruins trae más victorias de las que dice su diferencial que Maryland Terrapins (4.3 pp).
 - Ángulos. A favor de UCLA Bruins: UCLA Bruins llega con mejor racha que Maryland Terrapins: 5 o más victorias contra 1 victoria (2.6 pp); UCLA Bruins viene con mejor conversión que Maryland Terrapins (0.1 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); triples en sus juegos contra su temporada (-0.03 puntos); posesiones en sus juegos (+0.18 puntos); tasa de triples de los dos (-0.07 puntos); choque de ritmos contra lo normal (+0.25 puntos).
@@ -544,7 +544,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué UCLA Bruins gana**
 - A favor: nuestro modelo por su cuenta le da 76.1 %; últimos 10: 9 ganados contra 5 del rival.
-- En contra: la suma de ángulos va en contra (-1.6 pp); al momio de hoy (1.44) el valor esperado es -3.2 %.
+- En contra: la suma de ángulos va en contra (-1.6 pp); la línea se movió 0.9 puntos hacia el rival; al momio de hoy (1.46) el valor esperado es -3.3 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -592,33 +592,33 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 166.5**: 50.3 % de probabilidad, momio 1.90 (-111) en DraftKings, EV -4.3 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
-- Pick 2, moneyline: **Illinois Fighting Illini gana**: 89.6 % de probabilidad, momio 1.10 (-1042) en DraftKings, EV -1.8 %. Conviene desde 1.12 (-833). Monto: 1,000 MXN solo a 1.12 (-833) o mejor.
-- **El mejor de los dos: Over 166.5.** Aunque es menos probable: 50.3 % contra 89.6 %; el otro paga muy poco (1.10); valor esperado -4.3 % contra -1.8 %. A su momio de hoy no conviene: solo desde 1.99.
+- Pick 1, total: **Over 166.5**: 51.3 % de probabilidad, momio 1.86 (-116) en DraftKings, EV -4.5 %. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
+- Pick 2, moneyline: **Illinois Fighting Illini gana**: 89.2 % de probabilidad, momio 1.10 (-1000) en DraftKings, EV -1.9 %. Conviene desde 1.13 (-769). Monto: 1,000 MXN solo a 1.13 (-769) o mejor.
+- **El mejor de los dos: Over 166.5.** Aunque es menos probable: 51.3 % contra 89.2 %; el otro paga muy poco (1.10); valor esperado -4.5 % contra -1.9 %. A su momio de hoy no conviene: solo desde 1.95.
 
 **Predicciones**
 - Marcador esperado: Illinois Fighting Illini 90.0, Wisconsin Badgers 76.5 (total 166.5)
-- Ganador: Illinois Fighting Illini, 89.6 % (línea de la casa sin comisión)
-- Total: Over 166.5, 50.3 % (línea de la casa sin comisión)
-- Hándicap: Wisconsin Badgers +13.5, 51.7 % (línea de la casa sin comisión)
+- Ganador: Illinois Fighting Illini, 89.2 % (línea de la casa sin comisión)
+- Total: Over 166.5, 51.3 % (línea de la casa sin comisión)
+- Hándicap: Wisconsin Badgers +13.5, 50.0 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Illinois Fighting Illini 88.0 %, marcador 83.3 a 80.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Illinois Fighting Illini: récord 12-1, racha W10, últimos 10: 10-0 (anota 106.8, recibe 75.0). Osciladores: forma +0.25, ataque +0.26, defensa +0.09, diferencia últimos 5 +6.6, subiendo, RSI10 100.
 - Wisconsin Badgers: récord 9-5, racha W3, últimos 10: 5-5 (anota 67.5, recibe 64.2). Osciladores: forma -0.20, ataque -0.19, defensa -0.15, diferencia últimos 5 +3.7, bajando, RSI10 60.
 - Entre ellos: Wisconsin Badgers ganó 3 de 6.
-- Mercado: la línea del ganador no se ha movido; total de 167.5 a 166.5; 98 % de los boletos al ganador van con Illinois Fighting Illini.
+- Mercado: Wisconsin Badgers pasó de 11.7 % a 12.1 % desde la apertura; total de 167.5 a 166.5; 98 % de los boletos al ganador van con Illinois Fighting Illini.
 - Ángulos. A favor de Illinois Fighting Illini: Illinois Fighting Illini ganó su último juego por mucho (3.8 pp); Illinois Fighting Illini llega con mejor racha que Wisconsin Badgers: 5 o más victorias contra 3 victorias (1.3 pp); Illinois Fighting Illini trae 4 días o más de descanso (1.1 pp).
 - Ángulos. A favor de Wisconsin Badgers: Illinois Fighting Illini trae más victorias de las que dice su diferencial que Wisconsin Badgers (1.9 pp); Illinois Fighting Illini descansó más que Wisconsin Badgers (0.3 pp); Illinois Fighting Illini ha ganado más juegos cerrados que Wisconsin Badgers (0.2 pp); Wisconsin Badgers viene con mejor conversión que Illinois Fighting Illini (0.0 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+1.03 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (-0.06 puntos); posesiones en sus juegos (+0.12 puntos); tasa de triples de los dos (+0.50 puntos); choque de ritmos contra lo normal (+0.25 puntos).
 
 **Por qué Over 166.5**
 - A favor: los ángulos del total suman +1.61.
-- En contra: nuestro modelo por su cuenta le da 41.8 %; sus últimos 10 juegos promedian 156.8 en total; la línea del total pasó de 167.5 a 166.5; al momio de hoy (1.90) el valor esperado es -4.3 %; es casi un volado: 50.3 %.
+- En contra: nuestro modelo por su cuenta le da 41.8 %; sus últimos 10 juegos promedian 156.8 en total; la línea del total pasó de 167.5 a 166.5; al momio de hoy (1.86) el valor esperado es -4.5 %; es casi un volado: 51.3 %.
 
 **Por qué Illinois Fighting Illini gana**
 - A favor: nuestro modelo por su cuenta le da 88.0 %; últimos 10: 10 ganados contra 5 del rival; la suma de ángulos va a favor (+3.9 pp).
-- En contra: al momio de hoy (1.10) el valor esperado es -1.8 %.
+- En contra: al momio de hoy (1.10) el valor esperado es -1.9 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -629,29 +629,29 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 143.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1, total: **Over 142.5**: 51.3 % de probabilidad, momio 1.86 (-116) en DraftKings, EV -4.5 %. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
 - Pick 2, moneyline: **Houston Cougars gana**: 89.5 % de probabilidad, momio 1.10 (-1042) en DraftKings, EV -1.9 %. Conviene desde 1.12 (-833). Monto: 1,000 MXN solo a 1.12 (-833) o mejor.
-- **El mejor de los dos: Over 143.5.** Aunque es menos probable: 50.0 % contra 89.5 %; el otro paga muy poco (1.10); valor esperado -4.5 % contra -1.9 %. A su momio de hoy no conviene: solo desde 2.00.
+- **El mejor de los dos: Over 142.5.** Aunque es menos probable: 51.3 % contra 89.5 %; el otro paga muy poco (1.10); valor esperado -4.5 % contra -1.9 %. A su momio de hoy no conviene: solo desde 1.95.
 
 **Predicciones**
-- Marcador esperado: TCU Horned Frogs 65.0, Houston Cougars 78.5 (total 143.5)
+- Marcador esperado: TCU Horned Frogs 64.5, Houston Cougars 78.0 (total 142.5)
 - Ganador: Houston Cougars, 89.5 % (línea de la casa sin comisión)
-- Total: Over 143.5, 50.0 % (línea de la casa sin comisión)
-- Hándicap: TCU Horned Frogs +13.5, 50.1 % (línea de la casa sin comisión)
+- Total: Over 142.5, 51.3 % (línea de la casa sin comisión)
+- Hándicap: TCU Horned Frogs +13.5, 50.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Houston Cougars 88.6 %, marcador 66.7 a 79.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - TCU Horned Frogs: récord 12-2, racha W7, últimos 10: 8-2 (anota 85.1, recibe 72.2). Osciladores: forma +0.12, ataque +0.08, defensa +0.01, diferencia últimos 5 +14.6, estable, RSI10 92.
 - Houston Cougars: récord 13-1, racha W2, últimos 10: 9-1 (anota 82.3, recibe 63.6). Osciladores: forma +0.07, ataque +0.05, defensa +0.02, diferencia últimos 5 -3.9, estable, RSI10 94.
 - Entre ellos: Houston Cougars ganó 3 de 4.
-- Mercado: la línea del ganador no se ha movido; total quieto en 143.5; 99 % de los boletos al ganador van con Houston Cougars; 98 % de los boletos del total van al Over.
+- Mercado: la línea del ganador no se ha movido; total de 143.5 a 142.5; 99 % de los boletos al ganador van con Houston Cougars; 98 % de los boletos del total van al Over.
 - Ángulos. A favor de Houston Cougars: Houston Cougars ganó su último juego por mucho (3.8 pp); TCU Horned Frogs ha ganado más juegos cerrados que Houston Cougars (0.2 pp); Houston Cougars viene con mejor conversión que TCU Horned Frogs (0.0 pp).
 - Ángulos. A favor de TCU Horned Frogs: TCU Horned Frogs llega con mejor racha que Houston Cougars: 5 o más victorias contra 2 victorias (2.0 pp); Houston Cougars trae más victorias de las que dice su diferencial que TCU Horned Frogs (0.7 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+1.03 puntos); triples en sus juegos contra su temporada (-0.06 puntos); posesiones en sus juegos (-1.19 puntos); tasa de triples de los dos (-0.04 puntos); choque de ritmos contra lo normal (-0.11 puntos).
 
-**Por qué Over 143.5**
-- A favor: nuestro modelo por su cuenta le da 54.9 %; sus últimos 10 juegos promedian 151.6 en total; los ángulos del total suman +0.29.
-- En contra: al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
+**Por qué Over 142.5**
+- A favor: nuestro modelo por su cuenta le da 56.9 %; sus últimos 10 juegos promedian 151.6 en total; los ángulos del total suman +0.29.
+- En contra: la línea del total pasó de 143.5 a 142.5; al momio de hoy (1.86) el valor esperado es -4.5 %; es casi un volado: 51.3 %.
 
 **Por qué Houston Cougars gana**
 - A favor: nuestro modelo por su cuenta le da 88.6 %; últimos 10: 9 ganados contra 8 del rival; la suma de ángulos va a favor (+1.4 pp).

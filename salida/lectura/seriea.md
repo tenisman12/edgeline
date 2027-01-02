@@ -60,10 +60,10 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Lazio: récord 13-3-0, racha W2, últimos 10: 8-0, 2 empates (anota 2.9, recibe 1.1). Osciladores: forma +0.25, ataque +1.23, defensa +0.05, diferencia últimos 5 +1.0, subiendo, RSI10 100.
 - Fiorentina: récord 3-3-10, racha L2, últimos 10: 2-6, 2 empates (anota 1.4, recibe 2.0). Osciladores: forma -0.23, ataque +0.33, defensa +0.54, diferencia últimos 5 -0.6, bajando, RSI10 29.
 - Entre ellos: Fiorentina ganó 4 de 10.
-- Clima: 14 °C, viento 17 km/h, lluvia 100 %.
+- Clima: 14 °C, viento 16 km/h, lluvia 100 %.
 - Mercado: Fiorentina pasó de 48.5 % a 38.1 % desde la apertura; total quieto en 2.5.
-- Ángulos. A favor de Fiorentina: Fiorentina domina más que Lazio en tiros o yardas (3.0 pp); Lazio enfrenta a un débil entre dos fuertes (1.3 pp); Lazio descansó más que Fiorentina (1.1 pp); Lazio viene con mejor conversión que Fiorentina (0.8 pp).
-- Ángulos. A favor de Lazio: Fiorentina viene frío y Lazio caliente (3.2 pp); Lazio ganó su último juego por mucho (2.1 pp); Lazio llega con mejor racha que Fiorentina: 2 victorias contra 2 derrotas (2.0 pp); Fiorentina perdió su último juego y Lazio no (0.9 pp); Lazio viene de ganarle a un fuerte y hoy enfrenta a un débil (0.8 pp); Lazio enfrenta hoy a un débil y después a un fuerte (0.7 pp); Lazio ha ganado más juegos cerrados que Fiorentina (0.4 pp); Lazio trae más victorias de las que dice su diferencial que Fiorentina (0.0 pp).
+- Ángulos. A favor de Fiorentina: Fiorentina domina más que Lazio en tiros o yardas (3.0 pp); Lazio descansó más que Fiorentina (1.1 pp); Lazio viene con mejor conversión que Fiorentina (0.8 pp).
+- Ángulos. A favor de Lazio: Fiorentina viene frío y Lazio caliente (3.2 pp); Lazio ganó su último juego por mucho (2.1 pp); Lazio llega con mejor racha que Fiorentina: 2 victorias contra 2 derrotas (2.0 pp); Fiorentina perdió su último juego y Lazio no (0.9 pp); Lazio viene de ganarle a un fuerte y hoy enfrenta a un débil (0.8 pp); Lazio ha ganado más juegos cerrados que Fiorentina (0.4 pp); Lazio trae más victorias de las que dice su diferencial que Fiorentina (0.0 pp).
 - Ángulos. Del total: tras paliza (-0.06 goles); goles por tiro a puerta en sus juegos (-0.01 goles); volumen de tiros a puerta en sus juegos (+0.09 goles).
 
 **Por qué Over 2.5**
@@ -71,7 +71,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: al momio de hoy (1.59) el valor esperado es -5.2 %.
 
 **Por qué Lazio gana**
-- A favor: nuestro modelo por su cuenta le da 51.4 %; últimos 10: 8 ganados contra 2 del rival; la línea se movió 10.4 puntos hacia este lado.
+- A favor: nuestro modelo por su cuenta le da 51.4 %; últimos 10: 8 ganados contra 2 del rival; la suma de ángulos va a favor (+1.6 pp); la línea se movió 10.4 puntos hacia este lado.
 - En contra: al momio de hoy (2.00) el valor esperado es -5.7 %; es casi un volado: 47.1 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -98,7 +98,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Venezia: récord 3-2-11, racha L1, últimos 10: 3-5, 2 empates (anota 0.6, recibe 1.2). Osciladores: forma +0.12, ataque -0.20, defensa -0.27, diferencia últimos 5 +0.1, estable, RSI10 25.
 - Torino: récord 5-4-7, racha W1, últimos 10: 3-4, 3 empates (anota 1.5, recibe 1.6). Osciladores: forma +0.00, ataque +0.11, defensa +0.07, diferencia últimos 5 -0.1, estable, RSI10 46.
 - Entre ellos: Torino ganó 1 de 4.
-- Clima: 7 °C, viento 4 km/h, lluvia 0 %.
+- Clima: 7 °C, viento 2 km/h, lluvia 0 %.
 - Mercado: Torino pasó de 56.3 % a 59.3 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Torino: Torino llega con mejor racha que Venezia: 1 victoria contra 1 derrota (1.0 pp); Venezia perdió su último juego y Torino no (0.9 pp); Torino domina más que Venezia en tiros o yardas (0.6 pp); Torino ha ganado más juegos cerrados que Venezia (0.1 pp); Venezia perdió cerrado su último juego (0.1 pp).
 - Ángulos. A favor de Venezia: Torino viene con mejor conversión que Venezia (0.4 pp); Venezia trae más victorias de las que dice su diferencial que Torino (0.0 pp).
@@ -174,7 +174,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - AC Milan: récord 10-5-1, racha D2, últimos 10: 7-1, 2 empates (anota 2.1, recibe 1.1). Osciladores: forma +0.28, ataque +0.75, defensa +0.00, diferencia últimos 5 +0.9, subiendo, RSI10 86.
 - Monza: récord 6-1-9, racha W3, últimos 10: 5-5 (anota 1.7, recibe 1.6). Osciladores: forma +0.33, ataque +1.12, defensa -0.29, diferencia últimos 5 +1.8, subiendo, RSI10 52.
 - Entre ellos: Monza ganó 1 de 6.
-- Clima: 4 °C, viento 6 km/h, lluvia 0 %.
+- Clima: 4 °C, viento 7 km/h, lluvia 0 %.
 - Mercado: Monza pasó de 27.2 % a 31.0 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AC Milan: AC Milan domina más que Monza en tiros o yardas (5.2 pp); AC Milan ha ganado más juegos cerrados que Monza (0.4 pp); Monza viene con mejor conversión que AC Milan (0.3 pp); AC Milan trae más victorias de las que dice su diferencial que Monza (0.0 pp).
 - Ángulos. A favor de Monza: Monza llega con mejor racha que AC Milan: 3 victorias contra sin racha (empató) (1.5 pp); AC Milan descansó más que Monza (0.6 pp).

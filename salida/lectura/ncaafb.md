@@ -259,13 +259,13 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Texas Longhorns gana**: 62.1 % de probabilidad, momio 1.56 (-180) en DraftKings, EV -3.3 %. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor.
+- Pick 1, moneyline: **Texas Longhorns gana**: 62.8 % de probabilidad, momio 1.54 (-185) en DraftKings, EV -3.3 %. Conviene desde 1.60 (-167). Monto: 1,000 MXN solo a 1.60 (-167) o mejor.
 - Pick 2, total: **Over 49.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
-- **El mejor de los dos: Texas Longhorns gana.** Es más probable: 62.1 % contra 50.4 %; valor esperado -3.3 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.61.
+- **El mejor de los dos: Texas Longhorns gana.** Es más probable: 62.8 % contra 50.4 %; valor esperado -3.3 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.60.
 
 **Predicciones**
 - Marcador esperado: Texas Longhorns 26.2, Wake Forest Demon Deacons 23.2 (total 49.5)
-- Ganador: Texas Longhorns, 62.1 % (línea de la casa sin comisión)
+- Ganador: Texas Longhorns, 62.8 % (línea de la casa sin comisión)
 - Total: Over 49.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: Texas Longhorns -3, 51.7 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Texas Longhorns 59.4 %, marcador 23.7 a 27.5 (visita, local). Es referencia, no otro pick.
@@ -274,12 +274,12 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Texas Longhorns: récord 11-3, racha W1, últimos 10: 7-3 (anota 29.1, recibe 18.6). Osciladores: forma -0.12, ataque -0.07, defensa -0.00, diferencia últimos 5 +2.6, estable, RSI10 85.
 - Wake Forest Demon Deacons: récord 12-1, racha W10, últimos 10: 10-0 (anota 45.8, recibe 13.2). Osciladores: forma +0.35, ataque +0.63, defensa -0.43, diferencia últimos 5 +20.1, subiendo, RSI10 100.
 - Clima: 24 °C, viento 22 km/h, lluvia 0 %.
-- Mercado: Wake Forest Demon Deacons pasó de 40.0 % a 38.4 % desde la apertura; total de 51.5 a 49.5; 79 % de los boletos al ganador van con Texas Longhorns; 70 % de los boletos del total van al Over.
+- Mercado: Wake Forest Demon Deacons pasó de 40.0 % a 37.8 % desde la apertura; total de 51.5 a 49.5; 79 % de los boletos al ganador van con Texas Longhorns; 70 % de los boletos del total van al Over.
 - Ángulos. A favor de Wake Forest Demon Deacons: Wake Forest Demon Deacons ha rendido más de lo que esperaba el modelo que Texas Longhorns en sus últimos 10 (1.1 pp).
 
 **Por qué Texas Longhorns gana**
-- A favor: nuestro modelo por su cuenta le da 59.4 %; la línea se movió 1.7 puntos hacia este lado.
-- En contra: últimos 10: 7 ganados contra 10 del rival; la suma de ángulos va en contra (-1.1 pp); al momio de hoy (1.56) el valor esperado es -3.3 %.
+- A favor: nuestro modelo por su cuenta le da 59.4 %; la línea se movió 2.3 puntos hacia este lado.
+- En contra: últimos 10: 7 ganados contra 10 del rival; la suma de ángulos va en contra (-1.1 pp); al momio de hoy (1.54) el valor esperado es -3.3 %.
 
 **Por qué Over 49.5**
 - A favor: nuestro modelo por su cuenta le da 51.8 %; sus últimos 10 juegos promedian 53.4 en total.
@@ -308,7 +308,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Memphis Tigers: récord 8-4, racha L2, últimos 10: 6-4 (anota 38.6, recibe 28.1). Osciladores: forma -0.11, ataque +0.16, defensa +0.17, diferencia últimos 5 -0.5, estable, RSI10 78.
 - Louisiana Tech Bulldogs: récord 9-4, racha L2, últimos 10: 8-2 (anota 32.0, recibe 21.3). Osciladores: forma +0.27, ataque +0.15, defensa -0.06, diferencia últimos 5 +0.4, subiendo, RSI10 73.
-- Clima: 22 °C, viento 19 km/h, lluvia 1 %.
+- Clima: 22 °C, viento 19 km/h, lluvia 0 %.
 - Mercado: Louisiana Tech Bulldogs pasó de 55.1 % a 20.9 % desde la apertura; total de 59.5 a 54.5; 96 % de los boletos al ganador van con Memphis Tigers; 51 % de los boletos del total van al Over.
 - Ángulos. A favor de Louisiana Tech Bulldogs: el modelo eligió a Memphis Tigers, perdió y hoy lo vuelve a elegir (3.0 pp); Louisiana Tech Bulldogs ha rendido más de lo que esperaba el modelo que Memphis Tigers en sus últimos 10 (1.0 pp).
 - Ángulos. A favor de Memphis Tigers: Louisiana Tech Bulldogs perdió su último juego por 20 o más (4.9 pp).
@@ -344,7 +344,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Ohio Bobcats: récord 8-4, racha L1, últimos 10: 7-3 (anota 29.8, recibe 21.5). Osciladores: forma -0.01, ataque +0.06, defensa -0.07, diferencia últimos 5 -9.5, estable, RSI10 81.
 - North Dakota State Bison: récord 10-3, racha L1, últimos 10: 7-3 (anota 26.1, recibe 16.7). Osciladores: forma -0.24, ataque -0.35, defensa +0.18, diferencia últimos 5 -10.9, bajando, RSI10 88.
-- Clima: 11 °C, viento 21 km/h, lluvia 31 %.
+- Clima: 11 °C, viento 21 km/h, lluvia 30 %.
 - Mercado: North Dakota State Bison pasó de 77.1 % a 76.6 % desde la apertura; total de 44.5 a 43.5; 97 % de los boletos al ganador van con North Dakota State Bison; 75 % de los boletos del total van al Over.
 - Ángulos. A favor de Ohio Bobcats: Ohio Bobcats ha rendido más de lo que esperaba el modelo que North Dakota State Bison en sus últimos 10 (0.2 pp).
 

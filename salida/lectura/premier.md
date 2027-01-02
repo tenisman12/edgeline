@@ -137,6 +137,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Fulham: récord 2-7-9, racha L4, últimos 10: 0-5, 5 empates (anota 0.8, recibe 1.9). Osciladores: forma -0.23, ataque -0.20, defensa +0.81, diferencia últimos 5 -1.7, bajando, RSI10 0.
 - Nottingham Forest: récord 4-7-7, racha D1, últimos 10: 3-3, 4 empates (anota 1.3, recibe 1.5). Osciladores: forma +0.05, ataque -0.10, defensa +0.30, diferencia últimos 5 -0.4, estable, RSI10 40.
 - Entre ellos: Nottingham Forest ganó 1 de 8.
+- Clima: 4 °C, viento 12 km/h, lluvia 4 %.
 - Mercado: Nottingham Forest pasó de 66.9 % a 70.2 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Fulham: Nottingham Forest viene con mejor conversión que Fulham (0.1 pp).
 - Ángulos. A favor de Nottingham Forest: Nottingham Forest domina más que Fulham en tiros o yardas (5.6 pp); Nottingham Forest llega con mejor racha que Fulham: sin racha (empató) contra 4 derrotas (2.0 pp); Fulham perdió su último juego y Nottingham Forest no (0.9 pp); Nottingham Forest ha ganado más juegos cerrados que Fulham (0.3 pp); Fulham perdió cerrado su último juego (0.1 pp); Nottingham Forest trae más victorias de las que dice su diferencial que Fulham (0.0 pp).
@@ -213,12 +214,12 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Entre ellos: Brentford ganó 2 de 10.
 - Clima: 1 °C, viento 20 km/h, lluvia 0 %.
 - Mercado: Brentford pasó de 75.3 % a 77.8 % desde la apertura; total de 3.5 a 2.5.
-- Ángulos. A favor de Brentford: Brentford domina más que Crystal Palace en tiros o yardas (2.7 pp); Brentford llega con mejor racha que Crystal Palace: 1 victoria contra 1 derrota (1.0 pp); Crystal Palace perdió su último juego y Brentford no (0.9 pp); Brentford enfrenta hoy a un débil y después a un fuerte (0.7 pp); Crystal Palace viene con mejor conversión que Brentford (0.4 pp); Crystal Palace es el no favorito del derbi (0.3 pp); Brentford ha ganado más juegos cerrados que Crystal Palace (0.1 pp).
+- Ángulos. A favor de Brentford: Brentford domina más que Crystal Palace en tiros o yardas (2.7 pp); Brentford llega con mejor racha que Crystal Palace: 1 victoria contra 1 derrota (1.0 pp); Crystal Palace perdió su último juego y Brentford no (0.9 pp); Crystal Palace viene con mejor conversión que Brentford (0.4 pp); Crystal Palace es el no favorito del derbi (0.3 pp); Brentford ha ganado más juegos cerrados que Crystal Palace (0.1 pp).
 - Ángulos. A favor de Crystal Palace: Crystal Palace trae más victorias de las que dice su diferencial que Brentford (0.0 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (+0.04 goles); derbi (misma ciudad) (-0.15 goles); goles por tiro a puerta en sus juegos (+0.01 goles); volumen de tiros a puerta en sus juegos (+0.04 goles).
 
 **Por qué Brentford gana**
-- A favor: nuestro modelo por su cuenta le da 58.9 %; últimos 10: 5 ganados contra 1 del rival; la suma de ángulos va a favor (+6.1 pp); la línea se movió 2.5 puntos hacia este lado.
+- A favor: nuestro modelo por su cuenta le da 58.9 %; últimos 10: 5 ganados contra 1 del rival; la suma de ángulos va a favor (+5.4 pp); la línea se movió 2.5 puntos hacia este lado.
 - En contra: al momio de hoy (1.57) el valor esperado es -3.2 %.
 
 **Por qué Over 2.5**
@@ -251,7 +252,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Entre ellos: Arsenal ganó 2 de 2.
 - Clima: 5 °C, viento 12 km/h, lluvia 0 %.
 - Mercado: Arsenal pasó de 91.0 % a 93.6 % desde la apertura; total quieto en 3.5.
-- Ángulos. A favor de Arsenal: Arsenal domina más que Ipswich Town en tiros o yardas (5.6 pp); Arsenal llega con mejor racha que Ipswich Town: 1 victoria contra 1 derrota (1.0 pp); Ipswich Town perdió su último juego y Arsenal no (0.9 pp); Ipswich Town perdió su último partido por 3 o más (0.8 pp); Arsenal enfrenta hoy a un débil y después a un fuerte (0.7 pp); Ipswich Town trae sequía de anotación (0.7 pp); Arsenal ha ganado más juegos cerrados que Ipswich Town (0.4 pp); Arsenal trae más victorias de las que dice su diferencial que Ipswich Town (0.0 pp).
+- Ángulos. A favor de Arsenal: Arsenal domina más que Ipswich Town en tiros o yardas (5.6 pp); Arsenal llega con mejor racha que Ipswich Town: 1 victoria contra 1 derrota (1.0 pp); Ipswich Town perdió su último juego y Arsenal no (0.9 pp); Ipswich Town perdió su último partido por 3 o más (0.8 pp); Ipswich Town trae sequía de anotación (0.7 pp); Arsenal ha ganado más juegos cerrados que Ipswich Town (0.4 pp); Arsenal trae más victorias de las que dice su diferencial que Ipswich Town (0.0 pp).
 - Ángulos. A favor de Ipswich Town: Arsenal viene con mejor conversión que Ipswich Town (0.7 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (+0.04 goles); tras paliza (-0.06 goles); sequia de anotacion (+0.02 goles); goles por tiro a puerta en sus juegos (-0.04 goles); volumen de tiros a puerta en sus juegos (-0.02 goles).
 
@@ -260,7 +261,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: al momio de hoy (1.74) el valor esperado es -5.9 %; es casi un volado: 54.1 %.
 
 **Por qué Arsenal gana**
-- A favor: nuestro modelo por su cuenta le da 83.0 %; últimos 10: 5 ganados contra 0 del rival; la suma de ángulos va a favor (+8.6 pp); la línea se movió 2.7 puntos hacia este lado.
+- A favor: nuestro modelo por su cuenta le da 83.0 %; últimos 10: 5 ganados contra 0 del rival; la suma de ángulos va a favor (+7.9 pp); la línea se movió 2.7 puntos hacia este lado.
 - En contra: al momio de hoy (1.15) el valor esperado es -2.3 %.
 
 _Lectura preliminar: se fija el día del partido._

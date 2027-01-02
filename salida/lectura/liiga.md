@@ -27,12 +27,12 @@ Acierto de estas lecturas en LIIGA: 7 de 14 (50 %).
 - HIFK: récord 18-17, racha L1, últimos 10: 5-5 (anota 3.1, recibe 2.5). Osciladores: forma -0.05, ataque +0.11, defensa -0.05, diferencia últimos 5 +0.4, estable, RSI10 65.
 - Entre ellos: HIFK ganó 7 de 9.
 - Ángulos. A favor de HIFK: Tappara perdió el último cruce contra HIFK (3.0 pp); HIFK vuelve a casa tras una gira de 3 o más (1.0 pp); Tappara trae más juegos que HIFK en los últimos 7 días (1.0 pp); Tappara juega su partido 3 seguido de visita (0.9 pp).
-- Ángulos. A favor de Tappara: HIFK perdió su último juego en tiempo extra o shootout (1.6 pp); último juego de la gira de Tappara (0.6 pp).
+- Ángulos. A favor de Tappara: HIFK perdió su último juego en tiempo extra o shootout (1.6 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.01 goles); prorroga en el anterior (-0.24 goles); gira del visitante 3+ (+0.01 goles); descanso largo de los dos (3+ dias) (+0.04 goles).
 
 **Por qué Tappara gana**
 - A favor: nuestro modelo por su cuenta le da 53.5 %; últimos 10: 7 ganados contra 5 del rival.
-- En contra: la suma de ángulos va en contra (-2.8 pp); es casi un volado: 53.5 %.
+- En contra: la suma de ángulos va en contra (-3.4 pp); es casi un volado: 53.5 %.
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 69.3 %; sus últimos 10 juegos promedian 5.8 en total; los ángulos del total suman -0.20.

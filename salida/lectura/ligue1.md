@@ -135,6 +135,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Nice: récord 6-2-6, racha L2, últimos 10: 6-4 (anota 2.1, recibe 1.4). Osciladores: forma +0.25, ataque +1.47, defensa -0.07, diferencia últimos 5 +0.8, subiendo, RSI10 73.
 - AS Monaco: récord 6-5-3, racha L1, últimos 10: 3-3, 4 empates (anota 1.5, recibe 1.6). Osciladores: forma -0.23, ataque -0.21, defensa +0.39, diferencia últimos 5 -0.1, bajando, RSI10 44.
 - Entre ellos: AS Monaco ganó 4 de 10.
+- Clima: 12 °C, viento 19 km/h, lluvia 3 %.
 - Mercado: AS Monaco pasó de 64.8 % a 65.1 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AS Monaco: Nice descansó más que AS Monaco (0.6 pp); AS Monaco llega con mejor racha que Nice: 1 derrota contra 2 derrotas (0.5 pp); AS Monaco ha ganado más juegos cerrados que Nice (0.4 pp); Nice perdió cerrado su último juego (0.1 pp); AS Monaco trae más victorias de las que dice su diferencial que Nice (0.0 pp).
 - Ángulos. A favor de Nice: Nice domina más que AS Monaco en tiros o yardas (1.1 pp); AS Monaco viene con mejor conversión que Nice (0.1 pp).
@@ -172,7 +173,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - AJ Auxerre: récord 3-4-7, racha D2, últimos 10: 2-4, 4 empates (anota 1.1, recibe 1.8). Osciladores: forma -0.07, ataque -0.12, defensa +0.33, diferencia últimos 5 -0.4, estable, RSI10 23.
 - Lorient: récord 6-4-4, racha W2, últimos 10: 5-3, 2 empates (anota 1.0, recibe 0.7). Osciladores: forma +0.07, ataque -0.31, defensa -0.44, diferencia últimos 5 +0.8, estable, RSI10 62.
 - Entre ellos: Lorient ganó 1 de 4.
-- Clima: 5 °C, viento 2 km/h, lluvia 0 %.
+- Clima: 5 °C, viento 8 km/h, lluvia 0 %.
 - Mercado: Lorient pasó de 72.1 % a 78.9 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AJ Auxerre: Lorient viene con mejor conversión que AJ Auxerre (0.7 pp); AJ Auxerre trae más victorias de las que dice su diferencial que Lorient (0.0 pp).
 - Ángulos. A favor de Lorient: Lorient domina más que AJ Auxerre en tiros o yardas (1.9 pp); AJ Auxerre descansó más que Lorient (1.1 pp); Lorient llega con mejor racha que AJ Auxerre: 2 victorias contra sin racha (empató) (1.0 pp); Lorient viene de ganarle a un fuerte y hoy enfrenta a un débil (0.8 pp).

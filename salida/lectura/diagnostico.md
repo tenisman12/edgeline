@@ -1,6 +1,6 @@
 # Diagnóstico de la corrida
 
-2027-01-01 19:16 CDMX. Se hace antes de escribir la lectura.
+2027-01-01 19:33 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - ABL: 4 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
@@ -13,7 +13,7 @@
 - LIIGA: 8 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - LMP: 4 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - LVBP: 2 partidos, último resultado 2026-12-29. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- NBA: 13 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- NBA: 12 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NCAAFB: 5 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NCAAMB: 17 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NFL: 2 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
@@ -21,22 +21,19 @@
 - PREMIER: 7 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - SERIEA: 5 partidos, último resultado 2026-12-20. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - SHL: 7 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- WTA: 24 partidos, último resultado sin dato. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- WTA: 22 partidos, último resultado sin dato. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 
 **Partidos con algo por revisar**
 - ATP, Stefano Travaglia @ Toby Samuel: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - ATP, Max Purcell @ Marco Trungelliti: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - ATP, Henrique Rocha @ SoonWoo Kwon: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- NBA, Philadelphia 76ers @ Milwaukee Bucks: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- WTA, Monique Barry @ Oksana Selekhmeteva: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- WTA, Ayla Aksu Kahraman @ Caroline Dolehide: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- WTA, Nadia Podoroska @ Robin Montgomery: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - ATP, Alexandre Muller @ Jacob Fearnley: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - ATP, Grigor Dimitrov @ Zachary Svajda: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - ATP, Bu Yunchaokete @ Cruz Hewitt: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NBA, Dallas Mavericks @ Houston Rockets: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - WTA, Lucia Bronzetti @ Rebecca Sramkova: falta el resultado de Rebecca Sramkova contra Polina Kudermetova del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - WTA, Kayla Day @ Irina-Camelia Begu-Crivoi: falta el resultado de Kayla Day contra Jodie Burrage del 2026-12-31; el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- WTA, Nadia Podoroska @ Robin Montgomery: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - NBA, Boston Celtics @ Utah Jazz: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - WTA, Sara Sorribes Tormo @ Lisa Pigato: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - WTA, Gabriela Knutson @ Aishi Das: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
@@ -176,12 +173,12 @@
 - WTA, Daria Kasatkina @ Kamilla Rakhimova: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - WTA, Elena-Gabriela Ruse @ Alycia Parks: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - WTA, Cristina Bucsa @ Emerson Jones: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- WTA, TBD @ Yeonwoo Ku: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 - WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
-- WTA, TBD @ TBD: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- WTA, Anna Siskova @ Mary Stoiana: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
+- WTA, Mai Hontama @ Guiomar Maristany Zuleta De Reales: el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (18 dias de atraso, tope 16)
 
 **Mercados donde no se le cree al modelo** (la probabilidad sale de la línea de la casa)
 - Total de NBA: el modelo promete 59 % y acierta 46 % en 507 casos

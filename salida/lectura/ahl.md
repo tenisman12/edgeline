@@ -477,7 +477,7 @@ _Lectura preliminar: se fija el día del partido._
 - Charlotte Checkers: récord 19-16, racha W3, últimos 10: 5-5 (anota 2.8, recibe 2.7). Osciladores: forma -0.10, ataque -0.05, defensa +0.08, diferencia últimos 5 +1.4, estable, RSI10 52.
 - Toronto Marlies: récord 16-16, racha L1, últimos 10: 4-6 (anota 3.0, recibe 3.8). Osciladores: forma -0.12, ataque -0.11, defensa +0.34, diferencia últimos 5 -1.8, estable, RSI10 36.
 - Entre ellos: Toronto Marlies ganó 3 de 9.
-- Ángulos. A favor de Charlotte Checkers: Charlotte Checkers juega su partido 4 seguido de visita (5.3 pp); último juego de la gira de Charlotte Checkers (1.9 pp).
+- Ángulos. A favor de Charlotte Checkers: Charlotte Checkers juega su partido 4 seguido de visita (5.3 pp).
 - Ángulos. A favor de Toronto Marlies: Toronto Marlies perdió su último juego por 4 o más (2.9 pp); Charlotte Checkers ganó su último juego por mucho (0.5 pp); Toronto Marlies perdió el último cruce contra Charlotte Checkers (0.3 pp); cuarto juego de Charlotte Checkers en 6 noches (0.2 pp).
 - Ángulos. Del total: segunda noche (+0.16 goles); juegos de los dos en 7 dias contra lo normal (+0.01 goles); gira del visitante 3+ (-0.04 goles); tras paliza (-0.02 goles).
 
@@ -627,7 +627,7 @@ _Lectura preliminar: se fija el día del partido._
 - Providence Bruins: récord 16-16, racha L5, últimos 10: 2-8 (anota 2.3, recibe 3.5). Osciladores: forma -0.45, ataque -0.34, defensa +0.33, diferencia últimos 5 -3.1, bajando, RSI10 23.
 - Springfield Thunderbirds: récord 14-16, racha W3, últimos 10: 8-2 (anota 3.7, recibe 2.2). Osciladores: forma +0.35, ataque +0.29, defensa -0.27, diferencia últimos 5 +1.8, subiendo, RSI10 80.
 - Entre ellos: Springfield Thunderbirds ganó 17 de 31.
-- Ángulos. A favor de Providence Bruins: Providence Bruins juega su partido 4 seguido de visita (5.3 pp); último juego de la gira de Providence Bruins (1.9 pp); Providence Bruins viene frío y Springfield Thunderbirds caliente (1.4 pp); Providence Bruins trae 5 o más derrotas seguidas (0.4 pp); Providence Bruins perdió el último cruce contra Springfield Thunderbirds (0.3 pp).
+- Ángulos. A favor de Providence Bruins: Providence Bruins juega su partido 4 seguido de visita (5.3 pp); Providence Bruins viene frío y Springfield Thunderbirds caliente (1.4 pp); Providence Bruins trae 5 o más derrotas seguidas (0.4 pp); Providence Bruins perdió el último cruce contra Springfield Thunderbirds (0.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.01 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
 
 **Por qué Providence Bruins gana**
@@ -664,7 +664,7 @@ _Lectura preliminar: se fija el día del partido._
 - Belleville Senators: récord 16-16, racha W3, últimos 10: 7-3 (anota 3.7, recibe 3.1). Osciladores: forma +0.30, ataque +0.28, defensa -0.10, diferencia últimos 5 +0.8, subiendo, RSI10 64.
 - Hamilton Hammers: récord 14-20, racha L1, últimos 10: 6-4 (anota 2.6, recibe 2.5). Osciladores: forma +0.27, ataque +0.01, defensa -0.29, diferencia últimos 5 +0.3, subiendo, RSI10 52.
 - Entre ellos: Hamilton Hammers ganó 2 de 3.
-- Ángulos. A favor de Belleville Senators: Belleville Senators juega su partido 3 seguido de visita (5.3 pp); último juego de la gira de Belleville Senators (1.9 pp); Belleville Senators perdió el último cruce contra Hamilton Hammers (0.3 pp).
+- Ángulos. A favor de Belleville Senators: Belleville Senators juega su partido 3 seguido de visita (5.3 pp); Belleville Senators perdió el último cruce contra Hamilton Hammers (0.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.01 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
 
 **Por qué Belleville Senators gana**
