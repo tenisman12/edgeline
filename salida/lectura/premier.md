@@ -271,6 +271,8 @@ _Lectura fija desde 2027-01-02 06:55: ya no cambia._
 ### Aston Villa @ AFC Bournemouth
 2027-01-02, 11:30 h CDMX · Vitality Stadium
 
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
 - Pick 1, total: **Over 2.5**: 57.8 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -5.0 %. Conviene desde 1.74 (-135). Monto: 1,000 MXN solo a 1.74 (-135) o mejor.
 - Pick 2, moneyline: **AFC Bournemouth gana**: 44.9 % de probabilidad, momio 2.15 (+115) en DraftKings, EV -3.6 %. Conviene desde 2.23 (+123). Monto: 1,000 MXN solo a 2.23 (+123) o mejor.
 - **El mejor de los dos: Over 2.5.** Es más probable: 57.8 % contra 44.9 %; valor esperado -5.0 % contra -3.6 %. A su momio de hoy no conviene: solo desde 1.74.
@@ -307,6 +309,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Newcastle United @ Chelsea
 2027-01-03, 08:00 h CDMX · Stamford Bridge
 
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
 - Pick 1, total: **Under 3.5**: 60.2 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -4.4 %. Conviene desde 1.67 (-149). Monto: 1,000 MXN solo a 1.67 (-149) o mejor.
 - Pick 2, moneyline: **Chelsea gana**: 53.9 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -3.0 %. Conviene desde 1.86 (-116). Monto: 1,000 MXN solo a 1.86 (-116) o mejor.
 - **El mejor de los dos: Under 3.5.** Es más probable: 60.2 % contra 53.9 %; valor esperado -4.4 % contra -3.0 %. A su momio de hoy no conviene: solo desde 1.67.
@@ -322,7 +326,7 @@ _Lectura preliminar: se fija el día del partido._
 - Newcastle United: récord 7-5-6, racha D1, últimos 10: 4-3, 3 empates (anota 1.6, recibe 1.1). Osciladores: forma +0.12, ataque +0.14, defensa -0.31, diferencia últimos 5 +0.9, estable, RSI10 73.
 - Chelsea: récord 9-2-7, racha W2, últimos 10: 5-4, 1 empate (anota 2.0, recibe 1.5). Osciladores: forma +0.17, ataque +0.43, defensa -0.19, diferencia últimos 5 +1.9, subiendo, RSI10 63.
 - Entre ellos: Chelsea ganó 4 de 10.
-- Clima: 4 °C, viento 13 km/h, lluvia 93 %.
+- Clima: 4 °C, viento 10 km/h, lluvia 93 %.
 - Mercado: Chelsea pasó de 67.7 % a 70.0 % desde la apertura; total de 2.5 a 3.5.
 - Ángulos. A favor de Chelsea: Chelsea domina más que Newcastle United en tiros o yardas (3.7 pp); Chelsea ganó su último juego por mucho (2.1 pp); Chelsea llega con mejor racha que Newcastle United: 2 victorias contra sin racha (empató) (1.0 pp); Newcastle United viene con mejor conversión que Chelsea (0.3 pp); Chelsea ha ganado más juegos cerrados que Newcastle United (0.1 pp).
 - Ángulos. A favor de Newcastle United: Newcastle United trae más victorias de las que dice su diferencial que Chelsea (0.0 pp).
@@ -343,6 +347,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Tottenham Hotspur @ Manchester City
 2027-01-03, 10:30 h CDMX · Etihad Stadium
 
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
 - Pick 1, total: **Over 2.5**: 58.6 % de probabilidad, momio 1.62 (-160) en DraftKings, EV -4.8 %. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 - Pick 2, moneyline: **Manchester City gana**: 57.1 % de probabilidad, momio 1.69 (-145) en DraftKings, EV -3.5 %. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
 - **El mejor de los dos: Over 2.5.** Es más probable: 58.6 % contra 57.1 %; valor esperado -4.8 % contra -3.5 %. A su momio de hoy no conviene: solo desde 1.71.
@@ -358,7 +364,7 @@ _Lectura preliminar: se fija el día del partido._
 - Tottenham Hotspur: récord 6-6-6, racha D1, últimos 10: 4-3, 3 empates (anota 1.1, recibe 0.8). Osciladores: forma +0.15, ataque +0.10, defensa -0.47, diferencia últimos 5 -0.6, estable, RSI10 64.
 - Manchester City: récord 10-5-3, racha D1, últimos 10: 3-2, 5 empates (anota 1.4, recibe 1.3). Osciladores: forma -0.25, ataque -0.35, defensa +0.30, diferencia últimos 5 -0.5, bajando, RSI10 57.
 - Entre ellos: Manchester City ganó 3 de 10.
-- Clima: 1 °C, viento 9 km/h, lluvia 14 %.
+- Clima: 1 °C, viento 7 km/h, lluvia 14 %.
 - Mercado: Manchester City pasó de 74.5 % a 73.1 % desde la apertura; total de 3.5 a 2.5.
 - Ángulos. A favor de Manchester City: Manchester City domina más que Tottenham Hotspur en tiros o yardas (1.8 pp); Manchester City ha ganado más juegos cerrados que Tottenham Hotspur (0.4 pp); Manchester City trae más victorias de las que dice su diferencial que Tottenham Hotspur (0.0 pp).
 - Ángulos. A favor de Tottenham Hotspur: Manchester City viene con mejor conversión que Tottenham Hotspur (0.2 pp).

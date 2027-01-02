@@ -38,7 +38,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 72.1 %; sus últimos 10 juegos promedian 4.7 en total; los ángulos del total suman -0.55.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 07:19: ya no cambia._
 
 ---
 
@@ -75,7 +75,7 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 68.9 %; sus últimos 10 juegos promedian 5.9 en total; los ángulos del total suman -0.17.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 07:19: ya no cambia._
 
 ---
 
@@ -113,17 +113,17 @@ Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, ig
 - A favor: nuestro modelo por su cuenta le da 71.6 %; sus últimos 10 juegos promedian 5.2 en total; los ángulos del total suman -0.17.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 07:19: ya no cambia._
 
 ---
 
 ### Frölunda HC @ Linköping HC
 2027-01-02, 11:00 h CDMX · Saab Arena
 
-Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
+**EN REVISIÓN: no jugar todavía Linköping HC gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16); la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
 
-- Pick 1, moneyline: **Linköping HC gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
-- Pick 2, total: **Under 6.5**: 78.6 % de probabilidad, sin momio todavía. Conviene desde 1.28 (-357). Monto: 1,000 MXN solo a 1.28 (-357) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Linköping HC gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 78.6 % de probabilidad, sin momio todavía. Conviene desde 1.28 (-357). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Linköping HC gana.** Aunque es menos probable: 58.8 % contra 78.6 %; el otro va a pagar muy poco; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -158,10 +158,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Brynäs IF @ Rögle BK
 2027-01-02, 11:00 h CDMX · Catena Arena
 
-Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
+**EN REVISIÓN: no jugar todavía Rögle BK gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16); la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
 
-- Pick 1, moneyline: **Rögle BK gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
-- Pick 2, total: **Under 6.5**: 78.5 % de probabilidad, sin momio todavía. Conviene desde 1.28 (-357). Monto: 1,000 MXN solo a 1.28 (-357) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Rögle BK gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 78.5 % de probabilidad, sin momio todavía. Conviene desde 1.28 (-357). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Rögle BK gana.** Aunque es menos probable: 58.8 % contra 78.5 %; el otro va a pagar muy poco; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -196,10 +196,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Örebro HK @ Skellefteå AIK
 2027-01-02, 11:00 h CDMX · Skellefteå Kraft Arena
 
-Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
+**EN REVISIÓN: no jugar todavía Skellefteå AIK gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16); la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
 
-- Pick 1, moneyline: **Skellefteå AIK gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
-- Pick 2, total: **Under 6.5**: 78.5 % de probabilidad, sin momio todavía. Conviene desde 1.28 (-357). Monto: 1,000 MXN solo a 1.28 (-357) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Skellefteå AIK gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 78.5 % de probabilidad, sin momio todavía. Conviene desde 1.28 (-357). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Skellefteå AIK gana.** Aunque es menos probable: 58.8 % contra 78.5 %; el otro va a pagar muy poco; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -234,10 +234,10 @@ _Lectura preliminar: se fija el día del partido._
 ### HV 71 @ Växjö Lakers HC
 2027-01-02, 11:00 h CDMX · Vida Arena
 
-Aviso de datos (no frena el pick): la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
+**EN REVISIÓN: no jugar todavía Växjö Lakers HC gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16); la probabilidad es el promedio de la liga, igual para todos sus partidos; no distingue a estos dos equipos.
 
-- Pick 1, moneyline: **Växjö Lakers HC gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
-- Pick 2, total: **Under 6.5**: 78.5 % de probabilidad, sin momio todavía. Conviene desde 1.28 (-357). Monto: 1,000 MXN solo a 1.28 (-357) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Växjö Lakers HC gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 78.5 % de probabilidad, sin momio todavía. Conviene desde 1.28 (-357). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Växjö Lakers HC gana.** Aunque es menos probable: 58.8 % contra 78.5 %; el otro va a pagar muy poco; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**

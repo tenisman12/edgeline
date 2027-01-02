@@ -36,15 +36,17 @@ Acierto de estas lecturas en LIIGA: 7 de 14 (50 %).
 - A favor: nuestro modelo por su cuenta le da 69.3 %; sus últimos 10 juegos promedian 5.8 en total; los ángulos del total suman -0.20.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 07:19: ya no cambia._
 
 ---
 
 ### TPS @ Ilves
 2027-01-02, 09:00 h CDMX · Tampereen Kansi Areena
 
-- Pick 1, moneyline: **Ilves gana**: 64.0 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 1,000 MXN solo a 1.57 (-175) o mejor.
-- Pick 2, total: **Under 6.5**: 70.5 % de probabilidad, sin momio todavía. Conviene desde 1.42 (-238). Monto: 1,000 MXN solo a 1.42 (-238) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Ilves gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Ilves gana**: 64.0 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 70.5 % de probabilidad, sin momio todavía. Conviene desde 1.42 (-238). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Ilves gana.** Aunque es menos probable: 64.0 % contra 70.5 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -79,8 +81,10 @@ _Lectura preliminar: se fija el día del partido._
 ### JYP @ K-Espoo
 2027-01-02, 09:00 h CDMX · Tapiolan monitoimiareena
 
-- Pick 1, moneyline: **JYP gana**: 50.3 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
-- Pick 2, total: **Under 6.5**: 67.5 % de probabilidad, sin momio todavía. Conviene desde 1.49 (-204). Monto: 1,000 MXN solo a 1.49 (-204) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía JYP gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **JYP gana**: 50.3 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 67.5 % de probabilidad, sin momio todavía. Conviene desde 1.49 (-204). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: JYP gana.** Aunque es menos probable: 50.3 % contra 67.5 %; la línea del otro todavía no la cotiza una casa. Es casi un volado.
 
 **Predicciones**
@@ -114,8 +118,10 @@ _Lectura preliminar: se fija el día del partido._
 ### HPK @ Kärpät
 2027-01-02, 09:00 h CDMX · Oulun jäähalli
 
-- Pick 1, moneyline: **Kärpät gana**: 53.9 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 1,000 MXN solo a 1.86 (-116) o mejor.
-- Pick 2, total: **Under 6.5**: 70.2 % de probabilidad, sin momio todavía. Conviene desde 1.43 (-233). Monto: 1,000 MXN solo a 1.43 (-233) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Kärpät gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Kärpät gana**: 53.9 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 70.2 % de probabilidad, sin momio todavía. Conviene desde 1.43 (-233). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Kärpät gana.** Aunque es menos probable: 53.9 % contra 70.2 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -150,8 +156,10 @@ _Lectura preliminar: se fija el día del partido._
 ### KooKoo @ Lukko
 2027-01-02, 09:00 h CDMX · Rauman jäähalli / Äijänsuo Areena
 
-- Pick 1, moneyline: **Lukko gana**: 65.9 % de probabilidad, sin momio todavía. Conviene desde 1.52 (-192). Monto: 1,000 MXN solo a 1.52 (-192) o mejor.
-- Pick 2, total: **Under 6.5**: 66.3 % de probabilidad, sin momio todavía. Conviene desde 1.51 (-196). Monto: 1,000 MXN solo a 1.51 (-196) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Lukko gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Lukko gana**: 65.9 % de probabilidad, sin momio todavía. Conviene desde 1.52 (-192). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 66.3 % de probabilidad, sin momio todavía. Conviene desde 1.51 (-196). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Lukko gana.** Aunque es menos probable: 65.9 % contra 66.3 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -186,8 +194,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Jukurit @ Pelicans
 2027-01-02, 09:00 h CDMX · Lahden jäähalli
 
-- Pick 1, moneyline: **Pelicans gana**: 61.5 % de probabilidad, sin momio todavía. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
-- Pick 2, total: **Under 6.5**: 74.0 % de probabilidad, sin momio todavía. Conviene desde 1.36 (-278). Monto: 1,000 MXN solo a 1.36 (-278) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Pelicans gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Pelicans gana**: 61.5 % de probabilidad, sin momio todavía. Conviene desde 1.63 (-159). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 74.0 % de probabilidad, sin momio todavía. Conviene desde 1.36 (-278). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Pelicans gana.** Aunque es menos probable: 61.5 % contra 74.0 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -222,8 +232,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Sport @ Ässät
 2027-01-02, 09:00 h CDMX · Porin jäähalli I
 
-- Pick 1, moneyline: **Ässät gana**: 62.7 % de probabilidad, sin momio todavía. Conviene desde 1.60 (-167). Monto: 1,000 MXN solo a 1.60 (-167) o mejor.
-- Pick 2, total: **Under 6.5**: 69.9 % de probabilidad, sin momio todavía. Conviene desde 1.44 (-227). Monto: 1,000 MXN solo a 1.44 (-227) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Ässät gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Ässät gana**: 62.7 % de probabilidad, sin momio todavía. Conviene desde 1.60 (-167). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 69.9 % de probabilidad, sin momio todavía. Conviene desde 1.44 (-227). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Ässät gana.** Aunque es menos probable: 62.7 % contra 69.9 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -258,8 +270,10 @@ _Lectura preliminar: se fija el día del partido._
 ### KalPa @ Jokerit
 2027-01-02, 09:00 h CDMX · Helsinki Areena
 
-- Pick 1, moneyline: **Jokerit gana**: 58.1 % de probabilidad, sin momio todavía. Conviene desde 1.73 (-137). Monto: 1,000 MXN solo a 1.73 (-137) o mejor.
-- Pick 2, total: **Under 6.5**: 69.2 % de probabilidad, sin momio todavía. Conviene desde 1.45 (-222). Monto: 1,000 MXN solo a 1.45 (-222) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Jokerit gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Jokerit gana**: 58.1 % de probabilidad, sin momio todavía. Conviene desde 1.73 (-137). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 69.2 % de probabilidad, sin momio todavía. Conviene desde 1.45 (-222). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Jokerit gana.** Aunque es menos probable: 58.1 % contra 69.2 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**

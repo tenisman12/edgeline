@@ -7,7 +7,7 @@ Acierto de estas lecturas en LIDOM: 4 de 6 (67 %).
 ### Leones del Escogido @ Estrellas Orientales
 2027-01-02, 17:30 h CDMX · Estadio Tetelo Vargas
 
-Aviso de datos (no frena el pick): el partido no tiene modelo.
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -29,7 +29,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Aguilas Cibaenas @ Tigres del Licey
 2027-01-02, 17:30 h CDMX · Estadio Quisqueya Juan Marichal
 
-Aviso de datos (no frena el pick): el partido no tiene modelo.
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -51,7 +51,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Tigres del Licey @ Leones del Escogido
 2027-01-03, 15:00 h CDMX · Estadio Quisqueya Juan Marichal
 
-Aviso de datos (no frena el pick): el partido no tiene modelo.
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -73,7 +73,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Estrellas Orientales @ Aguilas Cibaenas
 2027-01-03, 15:00 h CDMX · Estadio Cibao
 
-Aviso de datos (no frena el pick): el partido no tiene modelo.
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 

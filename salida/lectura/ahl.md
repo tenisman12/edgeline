@@ -121,8 +121,10 @@ _Lectura fija desde 2027-01-01 15:55: ya no cambia._
 ### Hartford Wolf Pack @ Laval Rocket
 2027-01-02, 14:00 h CDMX · Place Bell
 
-- Pick 1, moneyline: **Laval Rocket gana**: 59.3 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Laval Rocket gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Laval Rocket gana**: 59.3 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Laval Rocket gana.** Es más probable: 59.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -156,8 +158,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Colorado Eagles @ San Jose Barracuda
 2027-01-02, 15:00 h CDMX · Tech CU Arena
 
-- Pick 1, moneyline: **San Jose Barracuda gana**: 52.2 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía San Jose Barracuda gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **San Jose Barracuda gana**: 52.2 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: San Jose Barracuda gana.** Aunque es menos probable: 52.2 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -191,8 +195,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Charlotte Checkers @ Toronto Marlies
 2027-01-02, 15:00 h CDMX · Coca-Cola Coliseum
 
-- Pick 1, moneyline: **Charlotte Checkers gana**: 51.0 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Charlotte Checkers gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Charlotte Checkers gana**: 51.0 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Charlotte Checkers gana.** Aunque es menos probable: 51.0 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
 
 **Predicciones**
@@ -208,7 +214,7 @@ _Lectura preliminar: se fija el día del partido._
 - Charlotte Checkers: récord 19-16, racha W3, últimos 10: 5-5 (anota 2.8, recibe 2.7). Osciladores: forma -0.10, ataque -0.05, defensa +0.08, diferencia últimos 5 +1.4, estable, RSI10 52.
 - Toronto Marlies: récord 16-16, racha L1, últimos 10: 4-6 (anota 3.0, recibe 3.8). Osciladores: forma -0.12, ataque -0.11, defensa +0.34, diferencia últimos 5 -1.8, estable, RSI10 36.
 - Entre ellos: Toronto Marlies ganó 3 de 9.
-- Ángulos. A favor de Charlotte Checkers: Charlotte Checkers juega su partido 4 seguido de visita (5.3 pp); último juego de la gira de Charlotte Checkers (1.9 pp).
+- Ángulos. A favor de Charlotte Checkers: Charlotte Checkers juega su partido 4 seguido de visita (5.3 pp).
 - Ángulos. A favor de Toronto Marlies: Toronto Marlies perdió su último juego por 4 o más (2.9 pp); Charlotte Checkers ganó su último juego por mucho (0.5 pp); Toronto Marlies perdió el último cruce contra Charlotte Checkers (0.3 pp); cuarto juego de Charlotte Checkers en 6 noches (0.2 pp).
 - Ángulos. Del total: segunda noche (+0.16 goles); juegos de los dos en 7 dias contra lo normal (+0.01 goles); gira del visitante 3+ (-0.04 goles); tras paliza (-0.02 goles).
 
@@ -227,8 +233,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Lehigh Valley Phantoms @ Syracuse Crunch
 2027-01-02, 16:00 h CDMX · Upstate Medical University Arena
 
-- Pick 1, moneyline: **Syracuse Crunch gana**: 61.2 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 1,000 MXN solo a 1.64 (-156) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Syracuse Crunch gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Syracuse Crunch gana**: 61.2 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Syracuse Crunch gana.** Es más probable: 61.2 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -263,8 +271,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Utica Comets @ Rochester Americans
 2027-01-02, 16:05 h CDMX · Blue Cross Arena
 
-- Pick 1, moneyline: **Rochester Americans gana**: 53.1 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Rochester Americans gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Rochester Americans gana**: 53.1 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Rochester Americans gana.** Aunque es menos probable: 53.1 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -299,8 +309,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Cleveland Monsters @ Hershey Bears
 2027-01-02, 17:00 h CDMX · Giant Center
 
-- Pick 1, moneyline: **Hershey Bears gana**: 60.3 % de probabilidad, sin momio todavía. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Hershey Bears gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Hershey Bears gana**: 60.3 % de probabilidad, sin momio todavía. Conviene desde 1.66 (-152). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Hershey Bears gana.** Es más probable: 60.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -335,8 +347,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Providence Bruins @ Springfield Thunderbirds
 2027-01-02, 17:05 h CDMX · MassMutual Center
 
-- Pick 1, moneyline: **Providence Bruins gana**: 52.3 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Providence Bruins gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Providence Bruins gana**: 52.3 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Providence Bruins gana.** Aunque es menos probable: 52.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -352,7 +366,7 @@ _Lectura preliminar: se fija el día del partido._
 - Providence Bruins: récord 16-16, racha L5, últimos 10: 2-8 (anota 2.3, recibe 3.5). Osciladores: forma -0.45, ataque -0.34, defensa +0.33, diferencia últimos 5 -3.1, bajando, RSI10 23.
 - Springfield Thunderbirds: récord 14-16, racha W3, últimos 10: 8-2 (anota 3.7, recibe 2.2). Osciladores: forma +0.35, ataque +0.29, defensa -0.27, diferencia últimos 5 +1.8, subiendo, RSI10 80.
 - Entre ellos: Springfield Thunderbirds ganó 17 de 31.
-- Ángulos. A favor de Providence Bruins: Providence Bruins juega su partido 4 seguido de visita (5.3 pp); último juego de la gira de Providence Bruins (1.9 pp); Providence Bruins viene frío y Springfield Thunderbirds caliente (1.4 pp); Providence Bruins trae 5 o más derrotas seguidas (0.4 pp); Providence Bruins perdió el último cruce contra Springfield Thunderbirds (0.3 pp).
+- Ángulos. A favor de Providence Bruins: Providence Bruins juega su partido 4 seguido de visita (5.3 pp); Providence Bruins viene frío y Springfield Thunderbirds caliente (1.4 pp); Providence Bruins trae 5 o más derrotas seguidas (0.4 pp); Providence Bruins perdió el último cruce contra Springfield Thunderbirds (0.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.01 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
 
 **Por qué Providence Bruins gana**
@@ -370,8 +384,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Belleville Senators @ Hamilton Hammers
 2027-01-02, 18:00 h CDMX · TD Coliseum
 
-- Pick 1, moneyline: **Belleville Senators gana**: 50.4 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Belleville Senators gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Belleville Senators gana**: 50.4 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Belleville Senators gana.** Aunque es menos probable: 50.4 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
 
 **Predicciones**
@@ -387,7 +403,7 @@ _Lectura preliminar: se fija el día del partido._
 - Belleville Senators: récord 16-16, racha W3, últimos 10: 7-3 (anota 3.7, recibe 3.1). Osciladores: forma +0.30, ataque +0.28, defensa -0.10, diferencia últimos 5 +0.8, subiendo, RSI10 64.
 - Hamilton Hammers: récord 14-20, racha L1, últimos 10: 6-4 (anota 2.6, recibe 2.5). Osciladores: forma +0.27, ataque +0.01, defensa -0.29, diferencia últimos 5 +0.3, subiendo, RSI10 52.
 - Entre ellos: Hamilton Hammers ganó 2 de 3.
-- Ángulos. A favor de Belleville Senators: Belleville Senators juega su partido 3 seguido de visita (5.3 pp); último juego de la gira de Belleville Senators (1.9 pp); Belleville Senators perdió el último cruce contra Hamilton Hammers (0.3 pp).
+- Ángulos. A favor de Belleville Senators: Belleville Senators juega su partido 3 seguido de visita (5.3 pp); Belleville Senators perdió el último cruce contra Hamilton Hammers (0.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.01 goles); gira del visitante 3+ (-0.04 goles); descanso largo de los dos (3+ dias) (-0.03 goles).
 
 **Por qué Belleville Senators gana**
@@ -405,8 +421,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Grand Rapids Griffins @ Milwaukee Admirals
 2027-01-02, 18:00 h CDMX · UW-Milwaukee Panther Arena
 
-- Pick 1, moneyline: **Grand Rapids Griffins gana**: 53.4 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Grand Rapids Griffins gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Grand Rapids Griffins gana**: 53.4 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Grand Rapids Griffins gana.** Aunque es menos probable: 53.4 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -439,8 +457,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Iowa Wild @ Chicago Wolves
 2027-01-02, 19:00 h CDMX · Allstate Arena
 
-- Pick 1, moneyline: **Chicago Wolves gana**: 53.8 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 1,000 MXN solo a 1.86 (-116) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Chicago Wolves gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Chicago Wolves gana**: 53.8 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Chicago Wolves gana.** Aunque es menos probable: 53.8 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -474,8 +494,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Rockford IceHogs @ Texas Stars
 2027-01-02, 19:00 h CDMX · H-E-B Center at Cedar Park
 
-- Pick 1, moneyline: **Texas Stars gana**: 52.3 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Texas Stars gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Texas Stars gana**: 52.3 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Texas Stars gana.** Aunque es menos probable: 52.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -510,8 +532,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Henderson Silver Knights @ Abbotsford Canucks
 2027-01-02, 20:00 h CDMX · Rogers Forum
 
-- Pick 1, moneyline: **Henderson Silver Knights gana**: 56.6 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Henderson Silver Knights gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Henderson Silver Knights gana**: 56.6 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Henderson Silver Knights gana.** Aunque es menos probable: 56.6 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -546,8 +570,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Tucson Roadrunners @ San Diego Gulls
 2027-01-02, 20:00 h CDMX · Pechanga Arena San Diego
 
-- Pick 1, moneyline: **Tucson Roadrunners gana**: 54.8 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Tucson Roadrunners gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Tucson Roadrunners gana**: 54.8 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Tucson Roadrunners gana.** Aunque es menos probable: 54.8 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -582,8 +608,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Ontario Reign @ Bakersfield Condors
 2027-01-02, 21:10 h CDMX · Dignity Health Arena
 
-- Pick 1, moneyline: **Ontario Reign gana**: 57.5 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Ontario Reign gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Ontario Reign gana**: 57.5 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Ontario Reign gana.** Es más probable: 57.5 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -617,8 +645,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Calgary Wranglers @ Manitoba Moose
 2027-01-03, 13:00 h CDMX · Canada Life Centre
 
-- Pick 1, moneyline: **Manitoba Moose gana**: 50.9 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Manitoba Moose gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Manitoba Moose gana**: 50.9 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Manitoba Moose gana.** Aunque es menos probable: 50.9 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
 
 **Predicciones**
@@ -652,8 +682,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Cleveland Monsters @ Hershey Bears
 2027-01-03, 14:00 h CDMX · Giant Center
 
-- Pick 1, moneyline: **Hershey Bears gana**: 60.3 % de probabilidad, sin momio todavía. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Hershey Bears gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Hershey Bears gana**: 60.3 % de probabilidad, sin momio todavía. Conviene desde 1.66 (-152). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Hershey Bears gana.** Es más probable: 60.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -687,8 +719,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Hartford Wolf Pack @ Laval Rocket
 2027-01-03, 14:00 h CDMX · Place Bell
 
-- Pick 1, moneyline: **Laval Rocket gana**: 59.3 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Laval Rocket gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Laval Rocket gana**: 59.3 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Laval Rocket gana.** Es más probable: 59.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -704,7 +738,7 @@ _Lectura preliminar: se fija el día del partido._
 - Hartford Wolf Pack: récord 16-17, racha L2, últimos 10: 4-6 (anota 2.8, recibe 3.0). Osciladores: forma +0.00, ataque +0.09, defensa -0.08, diferencia últimos 5 +0.6, estable, RSI10 45.
 - Laval Rocket: récord 18-15, racha L1, últimos 10: 4-6 (anota 3.1, recibe 3.1). Osciladores: forma -0.12, ataque -0.08, defensa +0.12, diferencia últimos 5 -1.1, estable, RSI10 50.
 - Entre ellos: Laval Rocket ganó 6 de 7.
-- Ángulos. A favor de Hartford Wolf Pack: Hartford Wolf Pack juega su partido 4 seguido de visita (5.3 pp); último juego de la gira de Hartford Wolf Pack (1.9 pp).
+- Ángulos. A favor de Hartford Wolf Pack: Hartford Wolf Pack juega su partido 4 seguido de visita (5.3 pp).
 - Ángulos. Del total: segunda noche (+0.16 goles); juegos de los dos en 7 dias contra lo normal (+0.01 goles); gira del visitante 3+ (-0.04 goles).
 
 **Por qué Laval Rocket gana**
@@ -722,8 +756,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Syracuse Crunch @ Utica Comets
 2027-01-03, 14:00 h CDMX · NBT Bank Arena
 
-- Pick 1, moneyline: **Utica Comets gana**: 50.4 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Utica Comets gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Utica Comets gana**: 50.4 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Utica Comets gana.** Aunque es menos probable: 50.4 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
 
 **Predicciones**
@@ -758,8 +794,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Wilkes-Barre/Scranton Penguins @ Springfield Thunderbirds
 2027-01-03, 14:05 h CDMX · MassMutual Center
 
-- Pick 1, moneyline: **Wilkes-Barre/Scranton Penguins gana**: 53.0 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Wilkes-Barre/Scranton Penguins gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Wilkes-Barre/Scranton Penguins gana**: 53.0 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Wilkes-Barre/Scranton Penguins gana.** Aunque es menos probable: 53.0 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -794,8 +832,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Henderson Silver Knights @ Abbotsford Canucks
 2027-01-03, 17:00 h CDMX · Rogers Forum
 
-- Pick 1, moneyline: **Henderson Silver Knights gana**: 56.6 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Henderson Silver Knights gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Henderson Silver Knights gana**: 56.6 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Henderson Silver Knights gana.** Aunque es menos probable: 56.6 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -811,7 +851,7 @@ _Lectura preliminar: se fija el día del partido._
 - Henderson Silver Knights: récord 20-11, racha W1, últimos 10: 6-4 (anota 2.7, recibe 2.1). Osciladores: forma -0.12, ataque -0.27, defensa -0.16, diferencia últimos 5 -0.8, estable, RSI10 65.
 - Abbotsford Canucks: récord 16-16, racha W1, últimos 10: 6-4 (anota 2.9, recibe 2.4). Osciladores: forma +0.12, ataque +0.01, defensa -0.20, diferencia últimos 5 +0.9, estable, RSI10 62.
 - Entre ellos: Abbotsford Canucks ganó 7 de 16.
-- Ángulos. A favor de Henderson Silver Knights: Henderson Silver Knights juega su partido 4 seguido de visita (5.3 pp); último juego de la gira de Henderson Silver Knights (1.9 pp); tercer juego de Abbotsford Canucks en 4 noches (1.5 pp); cuarto juego de Abbotsford Canucks en 6 noches (0.2 pp).
+- Ángulos. A favor de Henderson Silver Knights: Henderson Silver Knights juega su partido 4 seguido de visita (5.3 pp); tercer juego de Abbotsford Canucks en 4 noches (1.5 pp); cuarto juego de Abbotsford Canucks en 6 noches (0.2 pp).
 - Ángulos. Del total: segunda noche (+0.16 goles); juegos de los dos en 7 dias contra lo normal (+0.01 goles); gira del visitante 3+ (-0.04 goles).
 
 **Por qué Henderson Silver Knights gana**
@@ -829,8 +869,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Coachella Valley Firebirds @ Ontario Reign
 2027-01-03, 17:00 h CDMX · Toyota Arena
 
-- Pick 1, moneyline: **Coachella Valley Firebirds gana**: 50.2 % de probabilidad, sin momio todavía. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Coachella Valley Firebirds gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Coachella Valley Firebirds gana**: 50.2 % de probabilidad, sin momio todavía. Conviene desde 2.00 (+100). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Coachella Valley Firebirds gana.** Aunque es menos probable: 50.2 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
 
 **Predicciones**
@@ -865,8 +907,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Rockford IceHogs @ Texas Stars
 2027-01-03, 17:00 h CDMX · H-E-B Center at Cedar Park
 
-- Pick 1, moneyline: **Texas Stars gana**: 52.3 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Texas Stars gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Texas Stars gana**: 52.3 % de probabilidad, sin momio todavía. Conviene desde 1.92 (-109). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Texas Stars gana.** Aunque es menos probable: 52.3 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -901,8 +945,10 @@ _Lectura preliminar: se fija el día del partido._
 ### Colorado Eagles @ Bakersfield Condors
 2027-01-03, 19:10 h CDMX · Dignity Health Arena
 
-- Pick 1, moneyline: **Colorado Eagles gana**: 55.5 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor.
-- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+**EN REVISIÓN: no jugar todavía Colorado Eagles gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, moneyline: **Colorado Eagles gana**: 55.5 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 2, total: **Under 6.5**: 56.9 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Colorado Eagles gana.** Aunque es menos probable: 55.5 % contra 56.9 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -918,12 +964,12 @@ _Lectura preliminar: se fija el día del partido._
 - Colorado Eagles: récord 12-21, racha L3, últimos 10: 3-7 (anota 3.2, recibe 3.6). Osciladores: forma -0.12, ataque +0.02, defensa +0.12, diferencia últimos 5 -1.0, estable, RSI10 39.
 - Bakersfield Condors: récord 6-24, racha L2, últimos 10: 1-9 (anota 2.5, recibe 4.0). Osciladores: forma -0.25, ataque -0.10, defensa +0.13, diferencia últimos 5 +0.2, bajando, RSI10 6.
 - Entre ellos: Bakersfield Condors ganó 9 de 20.
-- Ángulos. A favor de Bakersfield Condors: tercer juego de Colorado Eagles en 4 noches (1.5 pp); Colorado Eagles trae más juegos que Bakersfield Condors en los últimos 7 días (0.3 pp); Bakersfield Condors perdió el último cruce contra Colorado Eagles (0.3 pp); Bakersfield Condors enfrenta hoy a un débil y después a un fuerte (0.3 pp); cuarto juego de Colorado Eagles en 6 noches (0.2 pp).
+- Ángulos. A favor de Bakersfield Condors: tercer juego de Colorado Eagles en 4 noches (1.5 pp); Colorado Eagles trae más juegos que Bakersfield Condors en los últimos 7 días (0.3 pp); Bakersfield Condors perdió el último cruce contra Colorado Eagles (0.3 pp); cuarto juego de Colorado Eagles en 6 noches (0.2 pp).
 - Ángulos. A favor de Colorado Eagles: Colorado Eagles juega su partido 4 seguido de visita (5.3 pp).
 - Ángulos. Del total: segunda noche (+0.16 goles); gira del visitante 3+ (-0.04 goles).
 
 **Por qué Colorado Eagles gana**
-- A favor: nuestro modelo por su cuenta le da 55.5 %; últimos 10: 3 ganados contra 1 del rival; la suma de ángulos va a favor (+3.3 pp).
+- A favor: nuestro modelo por su cuenta le da 55.5 %; últimos 10: 3 ganados contra 1 del rival; la suma de ángulos va a favor (+3.5 pp).
 - En contra: nada medido.
 
 **Por qué Under 6.5**

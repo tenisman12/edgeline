@@ -41,6 +41,8 @@ _Lectura fija desde 2027-01-02 07:19: ya no cambia._
 ### Stade Rennais @ Troyes
 2027-01-02, 14:00 h CDMX · Stade de l'Aube
 
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
 - Pick 1, total: **Under 3.5**: 58.1 % de probabilidad, momio 1.62 (-160) en DraftKings, EV -5.7 %. Conviene desde 1.73 (-137). Monto: 1,000 MXN solo a 1.73 (-137) o mejor.
 - Pick 2, moneyline: **Stade Rennais gana**: 49.2 % de probabilidad, momio 1.95 (-105) en DraftKings, EV -4.0 %. Conviene desde 2.04 (+104). Monto: 1,000 MXN solo a 2.04 (+104) o mejor.
 - **El mejor de los dos: Under 3.5.** Es más probable: 58.1 % contra 49.2 %; valor esperado -5.7 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.73.
@@ -76,6 +78,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Angers @ Toulouse
 2027-01-02, 14:00 h CDMX · Stadium Municipal de Toulouse
 
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
 - Pick 1, moneyline: **Toulouse gana**: 64.2 % de probabilidad, momio 1.51 (-195) en DraftKings, EV -2.8 %. Conviene desde 1.56 (-179). Monto: 1,000 MXN solo a 1.56 (-179) o mejor.
 - Pick 2, total: **Over 2.5**: 59.7 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -5.2 %. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
 - **El mejor de los dos: Toulouse gana.** Es más probable: 64.2 % contra 59.7 %; valor esperado -2.8 % contra -5.2 %. A su momio de hoy no conviene: solo desde 1.56.
@@ -91,7 +95,7 @@ _Lectura preliminar: se fija el día del partido._
 - Angers: récord 3-2-9, racha W1, últimos 10: 2-7, 1 empate (anota 0.9, recibe 2.5). Osciladores: forma -0.10, ataque +0.39, defensa +0.79, diferencia últimos 5 -0.8, estable, RSI10 14.
 - Toulouse: récord 4-6-4, racha D1, últimos 10: 4-2, 4 empates (anota 1.6, recibe 1.3). Osciladores: forma +0.20, ataque +0.46, defensa -0.13, diferencia últimos 5 +0.5, subiendo, RSI10 64.
 - Entre ellos: Toulouse ganó 3 de 6.
-- Clima: 7 °C, viento 14 km/h, lluvia 48 %.
+- Clima: 7 °C, viento 13 km/h, lluvia 48 %.
 - Mercado: Toulouse pasó de 79.3 % a 79.9 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Angers: Toulouse viene con mejor conversión que Angers (0.6 pp); Toulouse descansó más que Angers (0.6 pp); Angers llega con mejor racha que Toulouse: 1 victoria contra sin racha (empató) (0.5 pp); Angers trae más victorias de las que dice su diferencial que Toulouse (0.0 pp).
 - Ángulos. A favor de Toulouse: Toulouse domina más que Angers en tiros o yardas (3.8 pp); Angers acaba de cortar una racha de derrotas (2.0 pp); Toulouse ha ganado más juegos cerrados que Angers (0.2 pp).
@@ -112,15 +116,17 @@ _Lectura preliminar: se fija el día del partido._
 ### Nice @ AS Monaco
 2027-01-02, 14:00 h CDMX · Stade Louis II
 
-- Pick 1, total: **Over 2.5**: 54.7 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.8 %. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
+- Pick 1, total: **Over 2.5**: 54.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -5.9 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 - Pick 2, moneyline: **AS Monaco gana**: 46.8 % de probabilidad, momio 2.05 (+105) en DraftKings, EV -4.2 %. Conviene desde 2.14 (+114). Monto: 1,000 MXN solo a 2.14 (+114) o mejor.
-- **El mejor de los dos: Over 2.5.** Es más probable: 54.7 % contra 46.8 %; valor esperado -4.8 % contra -4.2 %. A su momio de hoy no conviene: solo desde 1.83.
+- **El mejor de los dos: Over 2.5.** Es más probable: 54.1 % contra 46.8 %; valor esperado -5.9 % contra -4.2 %. A su momio de hoy no conviene: solo desde 1.85.
 
 **Predicciones**
-- Marcador esperado: Nice 1.2, AS Monaco 1.7 (total 2.9)
+- Marcador esperado: Nice 1.2, AS Monaco 1.6 (total 2.8)
 - Ganador: AS Monaco, 46.8 % (línea de la casa sin comisión)
-- Total: Over 2.5, 54.7 % (línea de la casa sin comisión)
-- Hándicap: Nice +0.5, 52.9 % (línea de la casa sin comisión)
+- Total: Over 2.5, 54.1 % (línea de la casa sin comisión)
+- Hándicap: Nice +0.5, 53.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: AS Monaco 52.1 %, marcador 1.3 a 1.9 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -135,7 +141,7 @@ _Lectura preliminar: se fija el día del partido._
 
 **Por qué Over 2.5**
 - A favor: nuestro modelo por su cuenta le da 60.3 %; sus últimos 10 juegos promedian 3.3 en total.
-- En contra: al momio de hoy (1.74) el valor esperado es -4.8 %; es casi un volado: 54.7 %.
+- En contra: al momio de hoy (1.74) el valor esperado es -5.9 %; es casi un volado: 54.1 %.
 
 **Por qué AS Monaco gana**
 - A favor: nuestro modelo por su cuenta le da 52.1 %.
@@ -148,6 +154,8 @@ _Lectura preliminar: se fija el día del partido._
 ### AJ Auxerre @ Lorient
 2027-01-02, 14:00 h CDMX · Stade du Moustoir - Yves Allainmat
 
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
 - Pick 1, moneyline: **Lorient gana**: 58.8 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -3.2 %. Conviene desde 1.70 (-143). Monto: 1,000 MXN solo a 1.70 (-143) o mejor.
 - Pick 2, total: **Under 2.5**: 53.1 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -6.1 %. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
 - **El mejor de los dos: Lorient gana.** Es más probable: 58.8 % contra 53.1 %; valor esperado -3.2 % contra -6.1 %. A su momio de hoy no conviene: solo desde 1.70.
@@ -156,14 +164,13 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: AJ Auxerre 0.8, Lorient 1.7 (total 2.6)
 - Ganador: Lorient, 58.8 % (línea de la casa sin comisión)
 - Total: Under 2.5, 53.1 % (línea de la casa sin comisión)
-- Hándicap: Lorient -0.5, 58.1 % (línea de la casa sin comisión)
+- Hándicap: Lorient -0.5, 58.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Lorient 48.4 %, marcador 1.0 a 1.5 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - AJ Auxerre: récord 3-4-7, racha D2, últimos 10: 2-4, 4 empates (anota 1.1, recibe 1.8). Osciladores: forma -0.07, ataque -0.12, defensa +0.33, diferencia últimos 5 -0.4, estable, RSI10 23.
 - Lorient: récord 6-4-4, racha W2, últimos 10: 5-3, 2 empates (anota 1.0, recibe 0.7). Osciladores: forma +0.07, ataque -0.31, defensa -0.44, diferencia últimos 5 +0.8, estable, RSI10 62.
 - Entre ellos: Lorient ganó 1 de 4.
-- Clima: 4 °C, viento 8 km/h, lluvia 0 %.
 - Mercado: Lorient pasó de 72.1 % a 77.0 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AJ Auxerre: Lorient viene con mejor conversión que AJ Auxerre (0.7 pp); AJ Auxerre trae más victorias de las que dice su diferencial que Lorient (0.0 pp).
 - Ángulos. A favor de Lorient: Lorient domina más que AJ Auxerre en tiros o yardas (1.9 pp); AJ Auxerre descansó más que Lorient (1.1 pp); Lorient llega con mejor racha que AJ Auxerre: 2 victorias contra sin racha (empató) (1.0 pp); Lorient viene de ganarle a un fuerte y hoy enfrenta a un débil (0.8 pp).
@@ -184,6 +191,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Lyon @ Le Mans
 2027-01-03, 08:00 h CDMX · Stade Marie-Marvingt
 
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
 - Pick 1, total: **Under 2.5**: 50.5 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -5.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 - Pick 2, moneyline: **Lyon gana**: 48.3 % de probabilidad, momio 2.00 (+100) en DraftKings, EV -3.3 %. Conviene desde 2.07 (+107). Monto: 1,000 MXN solo a 2.07 (+107) o mejor.
 - **El mejor de los dos: Under 2.5.** Es más probable: 50.5 % contra 48.3 %; valor esperado -5.5 % contra -3.3 %. A su momio de hoy no conviene: solo desde 1.98.
@@ -198,7 +207,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Lyon: récord 7-2-5, racha L1, últimos 10: 5-5 (anota 1.4, recibe 1.3). Osciladores: forma -0.12, ataque -0.12, defensa +0.08, diferencia últimos 5 -0.9, estable, RSI10 53.
 - Le Mans: récord 3-6-5, racha L1, últimos 10: 3-4, 3 empates (anota 1.0, recibe 1.6). Osciladores: forma +0.02, ataque -0.18, defensa -0.07, diferencia últimos 5 +0.8, estable, RSI10 25.
-- Clima: 5 °C, viento 8 km/h, lluvia 0 %.
+- Clima: 6 °C, viento 11 km/h, lluvia 0 %.
 - Mercado: Le Mans pasó de 33.4 % a 34.5 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Le Mans: el modelo eligió a Lyon, perdió y hoy lo vuelve a elegir (1.4 pp); Le Mans domina más que Lyon en tiros o yardas (0.3 pp); Le Mans ha ganado más juegos cerrados que Lyon (0.1 pp); Lyon perdió cerrado su último juego (0.1 pp); Le Mans trae más victorias de las que dice su diferencial que Lyon (0.0 pp).
 - Ángulos. A favor de Lyon: Le Mans trae sequía de anotación (0.7 pp); Le Mans descansó más que Lyon (0.6 pp); Le Mans viene con mejor conversión que Lyon (0.3 pp).
@@ -219,6 +228,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Le Havre AC @ Paris FC
 2027-01-03, 10:15 h CDMX · Stade Jean Bouin
 
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
 - Pick 1, total: **Under 3.5**: 59.7 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -5.2 %. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
 - Pick 2, moneyline: **Paris FC gana**: 72.5 % de probabilidad, momio 1.34 (-290) en DraftKings, EV -2.5 %. Conviene desde 1.38 (-263). Monto: 1,000 MXN solo a 1.38 (-263) o mejor.
 - **El mejor de los dos: Under 3.5.** Aunque es menos probable: 59.7 % contra 72.5 %; el otro paga muy poco (1.34); valor esperado -5.2 % contra -2.5 %. A su momio de hoy no conviene: solo desde 1.68.
@@ -227,14 +238,14 @@ _Lectura preliminar: se fija el día del partido._
 - Marcador esperado: Le Havre AC 0.8, Paris FC 2.4 (total 3.2)
 - Ganador: Paris FC, 72.5 % (línea de la casa sin comisión)
 - Total: Under 3.5, 59.7 % (línea de la casa sin comisión)
-- Hándicap: Le Havre AC +1.5, 50.9 % (línea de la casa sin comisión)
+- Hándicap: Le Havre AC +1.5, 51.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Paris FC 59.7 %, marcador 0.9 a 1.8 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Le Havre AC: récord 2-2-10, racha W2, últimos 10: 2-8 (anota 1.2, recibe 2.4). Osciladores: forma -0.17, ataque +0.33, defensa +1.00, diferencia últimos 5 +0.1, bajando, RSI10 17.
 - Paris FC: récord 7-3-4, racha L1, últimos 10: 5-4, 1 empate (anota 1.5, recibe 1.1). Osciladores: forma -0.07, ataque +0.03, defensa +0.10, diferencia últimos 5 -0.4, estable, RSI10 64.
 - Entre ellos: Paris FC ganó 1 de 2.
-- Clima: 5 °C, viento 13 km/h, lluvia 0 %.
+- Clima: 5 °C, viento 14 km/h, lluvia 0 %.
 - Mercado: Paris FC pasó de 85.7 % a 86.3 % desde la apertura; total de 2.5 a 3.5.
 - Ángulos. A favor de Le Havre AC: Le Havre AC llega con mejor racha que Paris FC: 2 victorias contra 1 derrota (1.5 pp); Paris FC perdió su último juego y Le Havre AC no (0.9 pp); Paris FC trae sequía de anotación (0.7 pp).
 - Ángulos. A favor de Paris FC: Paris FC domina más que Le Havre AC en tiros o yardas (5.6 pp); Le Havre AC viene con mejor conversión que Paris FC (0.4 pp); Paris FC ha ganado más juegos cerrados que Le Havre AC (0.4 pp); Paris FC trae más victorias de las que dice su diferencial que Le Havre AC (0.0 pp).
@@ -255,6 +266,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Strasbourg @ Lille
 2027-01-03, 10:15 h CDMX · Decathlon Arena - Stade Pierre-Mauroy
 
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
 - Pick 1, moneyline: **Lille gana**: 50.6 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -3.4 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 - Pick 2, total: **Over 2.5**: 50.5 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -5.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 - **El mejor de los dos: Lille gana.** Es más probable: 50.6 % contra 50.5 %; valor esperado -3.4 % contra -5.5 %. A su momio de hoy no conviene: solo desde 1.98.
@@ -270,7 +283,7 @@ _Lectura preliminar: se fija el día del partido._
 - Strasbourg: récord 4-1-9, racha L2, últimos 10: 2-8 (anota 1.2, recibe 1.9). Osciladores: forma -0.40, ataque -0.39, defensa +0.15, diferencia últimos 5 -0.8, bajando, RSI10 32.
 - Lille: récord 6-4-4, racha L1, últimos 10: 3-4, 3 empates (anota 0.9, recibe 1.1). Osciladores: forma -0.25, ataque -0.31, defensa +0.57, diferencia últimos 5 -1.4, bajando, RSI10 38.
 - Entre ellos: Lille ganó 5 de 10.
-- Clima: 5 °C, viento 17 km/h, lluvia 20 %.
+- Clima: 5 °C, viento 15 km/h, lluvia 20 %.
 - Mercado: Lille pasó de 69.5 % a 67.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Lille: Strasbourg trae sequía de anotación (0.7 pp); Strasbourg descansó más que Lille (0.6 pp); Lille llega con mejor racha que Strasbourg: 1 derrota contra 2 derrotas (0.5 pp); Lille ha ganado más juegos cerrados que Strasbourg (0.3 pp); Strasbourg perdió cerrado su último juego (0.1 pp); Lille trae más victorias de las que dice su diferencial que Strasbourg (0.0 pp).
 - Ángulos. A favor de Strasbourg: Strasbourg domina más que Lille en tiros o yardas (5.6 pp); el modelo eligió a Lille, perdió y hoy lo vuelve a elegir (1.4 pp); Lille viene con mejor conversión que Strasbourg (0.8 pp).
@@ -291,6 +304,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Paris Saint-Germain @ Lens
 2027-01-03, 13:45 h CDMX · Stade Bollaert-Delelis
 
+Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+
 - Pick 1, moneyline: **Paris Saint-Germain gana**: 61.7 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -3.1 %. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
 - Pick 2, total: **Under 3.5**: 51.6 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -5.5 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
 - **El mejor de los dos: Paris Saint-Germain gana.** Es más probable: 61.7 % contra 51.6 %; valor esperado -3.1 % contra -5.5 %. A su momio de hoy no conviene: solo desde 1.63.
@@ -306,7 +321,7 @@ _Lectura preliminar: se fija el día del partido._
 - Paris Saint-Germain: récord 11-2-1, racha W11, últimos 10: 10-0 (anota 2.5, recibe 0.6). Osciladores: forma +0.33, ataque +0.25, defensa -0.40, diferencia últimos 5 +0.5, subiendo, RSI10 100.
 - Lens: récord 6-2-6, racha W1, últimos 10: 5-4, 1 empate (anota 1.7, recibe 1.3). Osciladores: forma +0.00, ataque -0.19, defensa -0.10, diferencia últimos 5 -0.1, estable, RSI10 67.
 - Entre ellos: Lens ganó 1 de 10.
-- Clima: 3 °C, viento 18 km/h, lluvia 82 %.
+- Clima: 3 °C, viento 19 km/h, lluvia 82 %.
 - Mercado: Lens pasó de 26.3 % a 23.9 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Lens: Paris Saint-Germain viene con mejor conversión que Lens (0.5 pp).
 - Ángulos. A favor de Paris Saint-Germain: Paris Saint-Germain domina más que Lens en tiros o yardas (3.3 pp); Paris Saint-Germain llega con mejor racha que Lens: 5 o más victorias contra 1 victoria (2.0 pp); Paris Saint-Germain trae 5 o más victorias seguidas (1.2 pp); Paris Saint-Germain ha ganado más juegos cerrados que Lens (0.4 pp); Paris Saint-Germain trae más victorias de las que dice su diferencial que Lens (0.0 pp).

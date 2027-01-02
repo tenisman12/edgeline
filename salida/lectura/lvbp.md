@@ -7,7 +7,7 @@ Acierto de estas lecturas en LVBP: 1 de 1 (100 %).
 ### Tigres de Aragua @ Cardenales de Lara
 2027-01-02, 17:00 h CDMX · Estadio Antonio Herrera Gutierrez
 
-Aviso de datos (no frena el pick): el partido no tiene modelo.
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -29,7 +29,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Tiburones de La Guaira @ Leones del Caracas
 2027-01-02, 17:00 h CDMX · Monumental Simon Bolivar
 
-Aviso de datos (no frena el pick): falta el resultado de Tiburones de La Guaira contra Navegantes del Magallanes del 2026-12-30; el partido no tiene modelo.
+Aviso de datos (no frena el pick): falta el resultado de Tiburones de La Guaira contra Navegantes del Magallanes del 2026-12-30; el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -51,7 +51,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Aguilas del Zulia @ Leones del Caracas
 2027-01-03, 15:00 h CDMX · Monumental Simon Bolivar
 
-Aviso de datos (no frena el pick): el partido no tiene modelo.
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -73,7 +73,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Tiburones de La Guaira @ Tigres de Aragua
 2027-01-03, 17:30 h CDMX · Estadio Jose Perez Colmenares
 
-Aviso de datos (no frena el pick): falta el resultado de Tiburones de La Guaira contra Navegantes del Magallanes del 2026-12-30; el partido no tiene modelo.
+Aviso de datos (no frena el pick): falta el resultado de Tiburones de La Guaira contra Navegantes del Magallanes del 2026-12-30; el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 

@@ -7,7 +7,7 @@ Acierto de estas lecturas en LMP: 17 de 25 (68 %).
 ### Venados de Mazatlan @ Naranjeros de Hermosillo
 2027-01-02, 19:00 h CDMX · Estadio Fernando Valenzuela
 
-Aviso de datos (no frena el pick): el partido no tiene modelo.
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -29,7 +29,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Yaquis de Obregon @ Caneros de los Mochis
 2027-01-02, 19:00 h CDMX · Chevron Park
 
-Aviso de datos (no frena el pick): el partido no tiene modelo.
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -51,7 +51,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Aguilas de Mexicali @ Algodoneros de Guasave
 2027-01-02, 19:00 h CDMX · Kuroda Park
 
-Aviso de datos (no frena el pick): el partido no tiene modelo.
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -73,7 +73,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Charros de Jalisco @ Tomateros de Culiacan
 2027-01-02, 19:05 h CDMX · Estadio Juan Ley Fong
 
-Aviso de datos (no frena el pick): el partido no tiene modelo.
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -95,7 +95,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Yaquis de Obregon @ Caneros de los Mochis
 2027-01-03, 18:00 h CDMX · Chevron Park
 
-Aviso de datos (no frena el pick): el partido no tiene modelo.
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -117,7 +117,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Venados de Mazatlan @ Naranjeros de Hermosillo
 2027-01-03, 18:00 h CDMX · Estadio Fernando Valenzuela
 
-Aviso de datos (no frena el pick): el partido no tiene modelo.
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -139,7 +139,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Aguilas de Mexicali @ Algodoneros de Guasave
 2027-01-03, 18:00 h CDMX · Kuroda Park
 
-Aviso de datos (no frena el pick): el partido no tiene modelo.
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -161,7 +161,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Charros de Jalisco @ Tomateros de Culiacan
 2027-01-03, 18:05 h CDMX · Estadio Juan Ley Fong
 
-Aviso de datos (no frena el pick): el partido no tiene modelo.
+Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
