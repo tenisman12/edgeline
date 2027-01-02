@@ -1,16 +1,15 @@
 # Diagnóstico de la corrida
 
-2027-01-02 08:23 CDMX. Se hace antes de escribir la lectura.
+2027-01-02 09:50 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - ABL: 2 partidos, último resultado 2027-01-02. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - AHL: 23 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - ATP: 46 partidos, último resultado sin dato. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - DEL: 7 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- LALIGA: 8 partidos, último resultado 2026-12-21. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
+- LALIGA: 7 partidos, último resultado 2026-12-21. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - LIDOM: 4 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - LIGUE1: 9 partidos, último resultado 2026-12-13. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- LIIGA: 7 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - LMP: 8 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - LVBP: 4 partidos, último resultado 2026-12-29. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - NBA: 18 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
@@ -18,7 +17,7 @@
 - NCAAMB: 19 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - NFL: 14 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - NHL: 19 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- PREMIER: 8 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
+- PREMIER: 3 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - SERIEA: 7 partidos, último resultado 2026-12-20. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - SHL: 7 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - WTA: 72 partidos, último resultado sin dato. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
@@ -27,19 +26,6 @@
 - SHL, IF Malmö Redhawks @ Djurgårdens IF: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - SHL, Timrå IK @ Färjestad BK: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - SHL, IF Björklöven @ Luleå HF: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- LIIGA, TPS @ Ilves: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- LIIGA, JYP @ K-Espoo: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- LIIGA, HPK @ Kärpät: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- LIIGA, KooKoo @ Lukko: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- LIIGA, Jukurit @ Pelicans: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- LIIGA, Sport @ Ässät: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- LIIGA, KalPa @ Jokerit: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- PREMIER, Ipswich Town @ Arsenal: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- PREMIER, Crystal Palace @ Brentford: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- PREMIER, Coventry City @ Liverpool: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- PREMIER, Fulham @ Nottingham Forest: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- PREMIER, Hull City @ Sunderland: el total del modelo (2.2) esta muy lejos de la linea (1.5); LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- LALIGA, Valencia @ Levante: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - LIGUE1, Marseille @ Brest: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - DEL, Kölner Haie @ Iserlohn Roosters: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - NCAAFB, Oklahoma Sooners @ Wisconsin Badgers: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)

@@ -187,7 +187,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - A favor: nuestro modelo por su cuenta le da 59.3 %; últimos 10: 7 ganados contra 5 del rival; la suma de ángulos va a favor (+3.9 pp).
 - En contra: la línea se movió 5.5 puntos hacia el rival; al momio de hoy (1.87) el valor esperado es -5.9 %; es casi un volado: 50.3 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 09:50: ya no cambia._
 
 ---
 
@@ -249,7 +249,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Atalanta: récord 6-5-5, racha D1, últimos 10: 3-2, 5 empates (anota 2.2, recibe 2.1). Osciladores: forma +0.03, ataque +0.63, defensa +0.83, diferencia últimos 5 +0.8, estable, RSI10 56.
 - Udinese: récord 3-3-10, racha W1, últimos 10: 2-6, 2 empates (anota 0.9, recibe 2.0). Osciladores: forma -0.10, ataque -0.33, defensa +0.60, diferencia últimos 5 -0.1, estable, RSI10 18.
 - Entre ellos: Udinese ganó 1 de 10.
-- Clima: 6 °C, viento 7 km/h, lluvia 0 %.
+- Clima: 5 °C, viento 8 km/h, lluvia 0 %.
 - Mercado: Udinese pasó de 40.2 % a 38.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Atalanta: Atalanta domina más que Udinese en tiros o yardas (3.3 pp); Atalanta ha ganado más juegos cerrados que Udinese (0.3 pp); Atalanta trae más victorias de las que dice su diferencial que Udinese (0.0 pp).
 - Ángulos. A favor de Udinese: Udinese llega con mejor racha que Atalanta: 1 victoria contra sin racha (empató) (0.5 pp); Atalanta viene con mejor conversión que Udinese (0.1 pp).
@@ -287,7 +287,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Lecce: récord 4-1-11, racha L2, últimos 10: 2-7, 1 empate (anota 0.9, recibe 2.1). Osciladores: forma -0.15, ataque -0.05, defensa +0.35, diferencia últimos 5 -0.9, estable, RSI10 20.
 - Como: récord 10-3-3, racha D1, últimos 10: 7-2, 1 empate (anota 1.7, recibe 0.8). Osciladores: forma +0.03, ataque -0.06, defensa -0.06, diferencia últimos 5 -0.1, estable, RSI10 76.
 - Entre ellos: Como ganó 4 de 4.
-- Clima: 22 °C, viento 3 km/h, lluvia 100 %.
+- Clima: 22 °C, viento 3 km/h, lluvia 85 %.
 - Mercado: Como pasó de 86.5 % a 88.5 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Como: Como domina más que Lecce en tiros o yardas (3.9 pp); Como llega con mejor racha que Lecce: sin racha (empató) contra 2 derrotas (1.0 pp); Lecce perdió su último juego y Como no (0.9 pp); Lecce perdió su último partido por 3 o más (0.8 pp); Lecce descansó más que Como (0.6 pp); Como ha ganado más juegos cerrados que Lecce (0.4 pp); Como trae más victorias de las que dice su diferencial que Lecce (0.0 pp).
 - Ángulos. A favor de Lecce: Como viene con mejor conversión que Lecce (0.8 pp).
@@ -325,7 +325,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Napoli: récord 5-6-5, racha D2, últimos 10: 2-3, 5 empates (anota 1.2, recibe 1.2). Osciladores: forma -0.20, ataque -0.25, defensa +0.26, diferencia últimos 5 -0.6, bajando, RSI10 50.
 - Parma: récord 3-2-11, racha L1, últimos 10: 2-7, 1 empate (anota 0.8, recibe 2.0). Osciladores: forma -0.17, ataque +0.00, defensa +0.54, diferencia últimos 5 -1.4, bajando, RSI10 20.
 - Entre ellos: Parma ganó 0 de 4.
-- Clima: 3 °C, viento 4 km/h, lluvia 3 %.
+- Clima: 3 °C, viento 4 km/h, lluvia 0 %.
 - Mercado: Parma pasó de 17.4 % a 16.6 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Napoli: Napoli domina más que Parma en tiros o yardas (5.6 pp); Parma perdió su último juego y Napoli no (0.9 pp); Parma perdió su último partido por 3 o más (0.8 pp); Parma descansó más que Napoli (0.6 pp); Napoli llega con mejor racha que Parma: sin racha (empató) contra 1 derrota (0.5 pp); Napoli ha ganado más juegos cerrados que Parma (0.1 pp).
 - Ángulos. A favor de Parma: Napoli viene con mejor conversión que Parma (0.1 pp); Parma trae más victorias de las que dice su diferencial que Napoli (0.0 pp).

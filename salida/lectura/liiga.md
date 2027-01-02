@@ -74,7 +74,7 @@ _Lectura fija desde 2027-01-02 07:19: ya no cambia._
 - A favor: nuestro modelo por su cuenta le da 70.5 %; sus últimos 10 juegos promedian 5.2 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 08:23: ya no cambia._
 
 ---
 
@@ -111,7 +111,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 67.5 %; sus últimos 10 juegos promedian 5.0 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 08:23: ya no cambia._
 
 ---
 
@@ -149,7 +149,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 70.2 %; sus últimos 10 juegos promedian 5.0 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 08:23: ya no cambia._
 
 ---
 
@@ -187,7 +187,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 66.3 %; sus últimos 10 juegos promedian 5.4 en total; los ángulos del total suman -0.20.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 08:23: ya no cambia._
 
 ---
 
@@ -225,7 +225,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 74.0 %; sus últimos 10 juegos promedian 5.8 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 08:23: ya no cambia._
 
 ---
 
@@ -263,7 +263,7 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 69.9 %; sus últimos 10 juegos promedian 5.2 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 08:23: ya no cambia._
 
 ---
 
@@ -301,4 +301,4 @@ _Lectura preliminar: se fija el día del partido._
 - A favor: nuestro modelo por su cuenta le da 69.2 %; sus últimos 10 juegos promedian 5.6 en total.
 - En contra: nada medido.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 08:23: ya no cambia._

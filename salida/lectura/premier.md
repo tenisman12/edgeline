@@ -274,12 +274,12 @@ _Lectura fija desde 2027-01-02 06:55: ya no cambia._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 2.5**: 57.8 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -5.0 %. Conviene desde 1.74 (-135). Monto: 1,000 MXN solo a 1.74 (-135) o mejor.
-- Pick 2, moneyline: **AFC Bournemouth gana**: 44.9 % de probabilidad, momio 2.15 (+115) en DraftKings, EV -3.6 %. Conviene desde 2.23 (+123). Monto: 1,000 MXN solo a 2.23 (+123) o mejor.
-- **El mejor de los dos: Over 2.5.** Es más probable: 57.8 % contra 44.9 %; valor esperado -5.0 % contra -3.6 %. A su momio de hoy no conviene: solo desde 1.74.
+- Pick 2, moneyline: **AFC Bournemouth gana**: 44.0 % de probabilidad, momio 2.20 (+120) en DraftKings, EV -3.2 %. Conviene desde 2.28 (+128). Monto: 1,000 MXN solo a 2.28 (+128) o mejor.
+- **El mejor de los dos: Over 2.5.** Es más probable: 57.8 % contra 44.0 %; valor esperado -5.0 % contra -3.2 %. A su momio de hoy no conviene: solo desde 1.74.
 
 **Predicciones**
 - Marcador esperado: Aston Villa 1.3, AFC Bournemouth 1.7 (total 3.0)
-- Ganador: AFC Bournemouth, 44.9 % (línea de la casa sin comisión)
+- Ganador: AFC Bournemouth, 44.0 % (línea de la casa sin comisión)
 - Total: Over 2.5, 57.8 % (línea de la casa sin comisión)
 - Hándicap: Aston Villa +0.5, 54.8 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: AFC Bournemouth 40.1 %, marcador 1.4 a 1.5 (visita, local). Es referencia, no otro pick.
@@ -289,7 +289,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - AFC Bournemouth: récord 7-5-6, racha W1, últimos 10: 5-3, 2 empates (anota 1.2, recibe 1.0). Osciladores: forma +0.03, ataque -0.11, defensa -0.09, diferencia últimos 5 -1.4, estable, RSI10 57.
 - Entre ellos: AFC Bournemouth ganó 1 de 8.
 - Clima: 4 °C, viento 10 km/h, lluvia 1 %.
-- Mercado: AFC Bournemouth pasó de 58.7 % a 60.6 % desde la apertura; total quieto en 2.5.
+- Mercado: AFC Bournemouth pasó de 58.7 % a 59.3 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AFC Bournemouth: AFC Bournemouth llega con mejor racha que Aston Villa: 1 victoria contra 1 derrota (1.0 pp); Aston Villa perdió su último juego y AFC Bournemouth no (0.9 pp); Aston Villa viene con mejor conversión que AFC Bournemouth (0.8 pp); Aston Villa perdió su último partido por 3 o más (0.8 pp); AFC Bournemouth domina más que Aston Villa en tiros o yardas (0.2 pp).
 - Ángulos. A favor de Aston Villa: a Aston Villa le acaban de cortar una racha de victorias (0.8 pp); Aston Villa ha ganado más juegos cerrados que AFC Bournemouth (0.2 pp); Aston Villa trae más victorias de las que dice su diferencial que AFC Bournemouth (0.0 pp).
 - Ángulos. Del total: descanso corto, 3 dias o menos (+0.04 goles); tras paliza (-0.06 goles); goles por tiro a puerta en sus juegos (-0.01 goles); volumen de tiros a puerta en sus juegos (+0.07 goles).
@@ -299,10 +299,10 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: al momio de hoy (1.65) el valor esperado es -5.0 %.
 
 **Por qué AFC Bournemouth gana**
-- A favor: últimos 10: 5 ganados contra 4 del rival; la suma de ángulos va a favor (+1.9 pp); la línea se movió 1.9 puntos hacia este lado.
-- En contra: nuestro modelo por su cuenta le da 40.1 %; al momio de hoy (2.15) el valor esperado es -3.6 %; es casi un volado: 44.9 %.
+- A favor: últimos 10: 5 ganados contra 4 del rival; la suma de ángulos va a favor (+1.9 pp); la línea se movió 0.6 puntos hacia este lado.
+- En contra: nuestro modelo por su cuenta le da 40.1 %; al momio de hoy (2.20) el valor esperado es -3.2 %; es casi un volado: 44.0 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 09:50: ya no cambia._
 
 ---
 
@@ -326,7 +326,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Newcastle United: récord 7-5-6, racha D1, últimos 10: 4-3, 3 empates (anota 1.6, recibe 1.1). Osciladores: forma +0.12, ataque +0.14, defensa -0.31, diferencia últimos 5 +0.9, estable, RSI10 73.
 - Chelsea: récord 9-2-7, racha W2, últimos 10: 5-4, 1 empate (anota 2.0, recibe 1.5). Osciladores: forma +0.17, ataque +0.43, defensa -0.19, diferencia últimos 5 +1.9, subiendo, RSI10 63.
 - Entre ellos: Chelsea ganó 4 de 10.
-- Clima: 4 °C, viento 10 km/h, lluvia 93 %.
+- Clima: 4 °C, viento 10 km/h, lluvia 94 %.
 - Mercado: Chelsea pasó de 67.7 % a 70.0 % desde la apertura; total de 2.5 a 3.5.
 - Ángulos. A favor de Chelsea: Chelsea domina más que Newcastle United en tiros o yardas (3.7 pp); Chelsea ganó su último juego por mucho (2.1 pp); Chelsea llega con mejor racha que Newcastle United: 2 victorias contra sin racha (empató) (1.0 pp); Newcastle United viene con mejor conversión que Chelsea (0.3 pp); Chelsea ha ganado más juegos cerrados que Newcastle United (0.1 pp).
 - Ángulos. A favor de Newcastle United: Newcastle United trae más victorias de las que dice su diferencial que Chelsea (0.0 pp).
@@ -364,7 +364,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Tottenham Hotspur: récord 6-6-6, racha D1, últimos 10: 4-3, 3 empates (anota 1.1, recibe 0.8). Osciladores: forma +0.15, ataque +0.10, defensa -0.47, diferencia últimos 5 -0.6, estable, RSI10 64.
 - Manchester City: récord 10-5-3, racha D1, últimos 10: 3-2, 5 empates (anota 1.4, recibe 1.3). Osciladores: forma -0.25, ataque -0.35, defensa +0.30, diferencia últimos 5 -0.5, bajando, RSI10 57.
 - Entre ellos: Manchester City ganó 3 de 10.
-- Clima: 1 °C, viento 7 km/h, lluvia 14 %.
+- Clima: 1 °C, viento 7 km/h, lluvia 15 %.
 - Mercado: Manchester City pasó de 74.5 % a 73.1 % desde la apertura; total de 3.5 a 2.5.
 - Ángulos. A favor de Manchester City: Manchester City domina más que Tottenham Hotspur en tiros o yardas (1.8 pp); Manchester City ha ganado más juegos cerrados que Tottenham Hotspur (0.4 pp); Manchester City trae más victorias de las que dice su diferencial que Tottenham Hotspur (0.0 pp).
 - Ángulos. A favor de Tottenham Hotspur: Manchester City viene con mejor conversión que Tottenham Hotspur (0.2 pp).

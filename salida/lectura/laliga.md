@@ -112,7 +112,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - A favor: últimos 10: 4 ganados contra 3 del rival; la línea se movió 4.2 puntos hacia este lado.
 - En contra: nuestro modelo por su cuenta le da 50.0 %; al momio de hoy (1.65) el valor esperado es -3.3 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 09:50: ya no cambia._
 
 ---
 
@@ -150,7 +150,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - A favor: nuestro modelo por su cuenta le da 68.0 %; últimos 10: 9 ganados contra 3 del rival; la suma de ángulos va a favor (+8.7 pp); la línea se movió 5.7 puntos hacia este lado.
 - En contra: al momio de hoy (1.19) el valor esperado es -2.6 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 09:50: ya no cambia._
 
 ---
 
@@ -212,7 +212,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Getafe: récord 4-4-9, racha W1, últimos 10: 2-6, 2 empates (anota 0.5, recibe 1.9). Osciladores: forma -0.23, ataque -0.38, defensa +1.38, diferencia últimos 5 -0.8, bajando, RSI10 15.
 - Real Madrid: récord 14-1-3, racha W2, últimos 10: 8-1, 1 empate (anota 2.8, recibe 0.6). Osciladores: forma +0.10, ataque +0.33, defensa -0.43, diferencia últimos 5 +0.8, estable, RSI10 96.
 - Entre ellos: Real Madrid ganó 8 de 10.
-- Clima: 8 °C, viento 12 km/h, lluvia 70 %.
+- Clima: 8 °C, viento 12 km/h, lluvia 45 %.
 - Mercado: Real Madrid pasó de 93.9 % a 95.5 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Getafe: Real Madrid viene con mejor conversión que Getafe (0.8 pp); Getafe trae más victorias de las que dice su diferencial que Real Madrid (0.0 pp).
 - Ángulos. A favor de Real Madrid: Real Madrid domina más que Getafe en tiros o yardas (5.6 pp); Real Madrid ganó su último juego por mucho (2.1 pp); Real Madrid llega con mejor racha que Getafe: 2 victorias contra 1 victoria (0.5 pp); Getafe es el no favorito del derbi (0.3 pp); Real Madrid ha ganado más juegos cerrados que Getafe (0.1 pp).
@@ -323,7 +323,6 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Deportivo: récord 4-7-6, racha L1, últimos 10: 2-5, 3 empates (anota 1.0, recibe 1.9). Osciladores: forma -0.22, ataque -0.30, defensa +0.66, diferencia últimos 5 -1.7, estable, RSI10 15.
 - Celta Vigo: récord 2-8-7, racha L1, últimos 10: 1-5, 4 empates (anota 0.6, recibe 1.5). Osciladores: forma -0.15, ataque -0.56, defensa +0.11, diferencia últimos 5 -1.3, estable, RSI10 9.
-- Clima: 14 °C, viento 20 km/h, lluvia 95 %.
 - Mercado: Celta Vigo pasó de 71.3 % a 67.2 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Celta Vigo: Celta Vigo domina más que Deportivo en tiros o yardas (1.5 pp); Deportivo perdió su último partido por 3 o más (0.8 pp); Deportivo viene con mejor conversión que Celta Vigo (0.2 pp).
 - Ángulos. A favor de Deportivo: Deportivo ha ganado más juegos cerrados que Celta Vigo (0.1 pp); Deportivo trae más victorias de las que dice su diferencial que Celta Vigo (0.0 pp).

@@ -1,6 +1,6 @@
 {
- "generado": "2027-01-02T14:14:28",
- "escrito": "2027-01-02T14:21:07Z",
+ "generado": "2027-01-02T15:42:29",
+ "escrito": "2027-01-02T15:49:05Z",
  "fechas": [
   "2027-01-02",
   "2027-01-03"
@@ -35,52 +35,28 @@
   ],
   "2027-01-02": [
    {
-    "liga": "nhl",
-    "id": "401893054",
-    "fecha": "2027-01-02",
-    "hora": "18:00",
-    "home": "Winnipeg Jets",
-    "away": "Calgary Flames",
-    "n": 2,
-    "nivel": "modelo",
-    "mercado": "Total 6.5",
-    "lado": "under",
-    "pick": "Under 6.5",
-    "p": 0.5325,
-    "fuente": "casa",
-    "decimal": 1.8,
-    "cuota": -125,
-    "casa": "DraftKings",
-    "ev": -0.0415,
-    "cuota_min": 1.88,
-    "cuota_min_americana": -114,
-    "monto_mxn": 1000,
-    "stake": "1,000 MXN solo a 1.88 (-114) o mejor",
-    "fija": false
-   },
-   {
-    "liga": "nhl",
-    "id": "401893056",
+    "liga": "nfl",
+    "id": "401873158",
     "fecha": "2027-01-02",
     "hora": "19:00",
-    "home": "Dallas Stars",
-    "away": "Chicago Blackhawks",
+    "home": "Los Angeles Chargers",
+    "away": "Kansas City Chiefs",
     "n": 1,
     "nivel": "modelo",
-    "mercado": "Total 5.5",
-    "lado": "over",
-    "pick": "Over 5.5",
-    "p": 0.5325,
-    "fuente": "casa",
-    "decimal": 1.8,
-    "cuota": -125,
+    "mercado": "Total 43.5",
+    "lado": "under",
+    "pick": "Under 43.5",
+    "p": 0.5611,
+    "fuente": "casa y angulos",
+    "decimal": 2.02,
+    "cuota": 102,
     "casa": "DraftKings",
-    "ev": -0.0415,
-    "cuota_min": 1.88,
-    "cuota_min_americana": -114,
+    "ev": 0.1334,
+    "cuota_min": 1.79,
+    "cuota_min_americana": -127,
     "monto_mxn": 1000,
-    "stake": "1,000 MXN solo a 1.88 (-114) o mejor",
-    "fija": false
+    "stake": "1,000 MXN",
+    "fija": true
    },
    {
     "liga": "ncaamb",
@@ -104,7 +80,31 @@
     "cuota_min_americana": -112,
     "monto_mxn": 1000,
     "stake": "1,000 MXN solo a 1.89 (-112) o mejor",
-    "fija": false
+    "fija": true
+   },
+   {
+    "liga": "nhl",
+    "id": "401893053",
+    "fecha": "2027-01-02",
+    "hora": "18:00",
+    "home": "Minnesota Wild",
+    "away": "St. Louis Blues",
+    "n": 2,
+    "nivel": "modelo",
+    "mercado": "Total 6.5",
+    "lado": "under",
+    "pick": "Under 6.5",
+    "p": 0.5261,
+    "fuente": "casa",
+    "decimal": 1.82,
+    "cuota": -122,
+    "casa": "DraftKings",
+    "ev": -0.0425,
+    "cuota_min": 1.91,
+    "cuota_min_americana": -110,
+    "monto_mxn": 1000,
+    "stake": "1,000 MXN solo a 1.91 (-110) o mejor",
+    "fija": true
    }
   ],
   "2027-01-03": [
@@ -198,7 +198,7 @@
   "atp": {
    "partidos": 46,
    "con_modelo": 27,
-   "kb": 1124,
+   "kb": 1125,
    "archivo": "atp.json",
    "por_dia": {
     "2027-01-02": {
@@ -220,9 +220,9 @@
    "archivo": "del.json"
   },
   "laliga": {
-   "partidos": 8,
-   "con_modelo": 8,
-   "kb": 338,
+   "partidos": 7,
+   "con_modelo": 7,
+   "kb": 295,
    "archivo": "laliga.json"
   },
   "lidom": {
@@ -236,12 +236,6 @@
    "con_modelo": 9,
    "kb": 393,
    "archivo": "ligue1.json"
-  },
-  "liiga": {
-   "partidos": 7,
-   "con_modelo": 7,
-   "kb": 170,
-   "archivo": "liiga.json"
   },
   "lmp": {
    "partidos": 8,
@@ -264,7 +258,7 @@
     "2027-01-02": {
      "archivo": "nba_2027-01-02.json",
      "partidos": 10,
-     "kb": 457
+     "kb": 458
     },
     "2027-01-03": {
      "archivo": "nba_2027-01-03.json",
@@ -282,13 +276,13 @@
   "ncaamb": {
    "partidos": 19,
    "con_modelo": 19,
-   "kb": 773,
+   "kb": 775,
    "archivo": "ncaamb.json",
    "por_dia": {
     "2027-01-02": {
      "archivo": "ncaamb_2027-01-02.json",
      "partidos": 17,
-     "kb": 700
+     "kb": 703
     },
     "2027-01-03": {
      "archivo": "ncaamb_2027-01-03.json",
@@ -318,7 +312,7 @@
   "nhl": {
    "partidos": 19,
    "con_modelo": 19,
-   "kb": 790,
+   "kb": 791,
    "archivo": "nhl.json",
    "por_dia": {
     "2027-01-02": {
@@ -334,15 +328,15 @@
    }
   },
   "premier": {
-   "partidos": 8,
-   "con_modelo": 8,
-   "kb": 350,
+   "partidos": 3,
+   "con_modelo": 3,
+   "kb": 129,
    "archivo": "premier.json"
   },
   "seriea": {
    "partidos": 7,
    "con_modelo": 7,
-   "kb": 302,
+   "kb": 301,
    "archivo": "seriea.json"
   },
   "shl": {
@@ -392,6 +386,12 @@
    "con_modelo": 0,
    "kb": 0,
    "archivo": "ligamx.json"
+  },
+  "liiga": {
+   "partidos": 0,
+   "con_modelo": 0,
+   "kb": 0,
+   "archivo": "liiga.json"
   },
   "mlb": {
    "partidos": 0,

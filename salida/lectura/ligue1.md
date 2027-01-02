@@ -71,7 +71,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - A favor: nuestro modelo por su cuenta le da 54.9 %; últimos 10: 4 ganados contra 3 del rival; la suma de ángulos va a favor (+8.2 pp); la línea se movió 1.6 puntos hacia este lado.
 - En contra: al momio de hoy (1.95) el valor esperado es -4.0 %; es casi un volado: 49.2 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 09:50: ya no cambia._
 
 ---
 
@@ -95,7 +95,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Angers: récord 3-2-9, racha W1, últimos 10: 2-7, 1 empate (anota 0.9, recibe 2.5). Osciladores: forma -0.10, ataque +0.39, defensa +0.79, diferencia últimos 5 -0.8, estable, RSI10 14.
 - Toulouse: récord 4-6-4, racha D1, últimos 10: 4-2, 4 empates (anota 1.6, recibe 1.3). Osciladores: forma +0.20, ataque +0.46, defensa -0.13, diferencia últimos 5 +0.5, subiendo, RSI10 64.
 - Entre ellos: Toulouse ganó 3 de 6.
-- Clima: 7 °C, viento 13 km/h, lluvia 48 %.
+- Clima: 7 °C, viento 14 km/h, lluvia 53 %.
 - Mercado: Toulouse pasó de 79.3 % a 79.9 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Angers: Toulouse viene con mejor conversión que Angers (0.6 pp); Toulouse descansó más que Angers (0.6 pp); Angers llega con mejor racha que Toulouse: 1 victoria contra sin racha (empató) (0.5 pp); Angers trae más victorias de las que dice su diferencial que Toulouse (0.0 pp).
 - Ángulos. A favor de Toulouse: Toulouse domina más que Angers en tiros o yardas (3.8 pp); Angers acaba de cortar una racha de derrotas (2.0 pp); Toulouse ha ganado más juegos cerrados que Angers (0.2 pp).
@@ -109,7 +109,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - A favor: sus últimos 10 juegos promedian 3.2 en total.
 - En contra: nuestro modelo por su cuenta le da 48.8 %; al momio de hoy (1.59) el valor esperado es -5.2 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 09:50: ya no cambia._
 
 ---
 
@@ -147,7 +147,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - A favor: nuestro modelo por su cuenta le da 52.1 %.
 - En contra: últimos 10: 3 ganados contra 6 del rival; la línea se movió 2.1 puntos hacia el rival; al momio de hoy (2.05) el valor esperado es -4.2 %; es casi un volado: 46.8 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 09:50: ya no cambia._
 
 ---
 
@@ -156,13 +156,13 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Lorient gana**: 58.8 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -3.2 %. Conviene desde 1.70 (-143). Monto: 1,000 MXN solo a 1.70 (-143) o mejor.
+- Pick 1, moneyline: **Lorient gana**: 59.6 % de probabilidad, momio 1.62 (-160) en DraftKings, EV -3.2 %. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
 - Pick 2, total: **Under 2.5**: 53.1 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -6.1 %. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
-- **El mejor de los dos: Lorient gana.** Es más probable: 58.8 % contra 53.1 %; valor esperado -3.2 % contra -6.1 %. A su momio de hoy no conviene: solo desde 1.70.
+- **El mejor de los dos: Lorient gana.** Es más probable: 59.6 % contra 53.1 %; valor esperado -3.2 % contra -6.1 %. A su momio de hoy no conviene: solo desde 1.68.
 
 **Predicciones**
-- Marcador esperado: AJ Auxerre 0.8, Lorient 1.7 (total 2.6)
-- Ganador: Lorient, 58.8 % (línea de la casa sin comisión)
+- Marcador esperado: AJ Auxerre 0.8, Lorient 1.8 (total 2.6)
+- Ganador: Lorient, 59.6 % (línea de la casa sin comisión)
 - Total: Under 2.5, 53.1 % (línea de la casa sin comisión)
 - Hándicap: Lorient -0.5, 58.6 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Lorient 48.4 %, marcador 1.0 a 1.5 (visita, local). Es referencia, no otro pick.
@@ -171,20 +171,21 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - AJ Auxerre: récord 3-4-7, racha D2, últimos 10: 2-4, 4 empates (anota 1.1, recibe 1.8). Osciladores: forma -0.07, ataque -0.12, defensa +0.33, diferencia últimos 5 -0.4, estable, RSI10 23.
 - Lorient: récord 6-4-4, racha W2, últimos 10: 5-3, 2 empates (anota 1.0, recibe 0.7). Osciladores: forma +0.07, ataque -0.31, defensa -0.44, diferencia últimos 5 +0.8, estable, RSI10 62.
 - Entre ellos: Lorient ganó 1 de 4.
-- Mercado: Lorient pasó de 72.1 % a 77.0 % desde la apertura; total quieto en 2.5.
+- Clima: 5 °C, viento 11 km/h, lluvia 0 %.
+- Mercado: Lorient pasó de 72.1 % a 78.0 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AJ Auxerre: Lorient viene con mejor conversión que AJ Auxerre (0.7 pp); AJ Auxerre trae más victorias de las que dice su diferencial que Lorient (0.0 pp).
 - Ángulos. A favor de Lorient: Lorient domina más que AJ Auxerre en tiros o yardas (1.9 pp); AJ Auxerre descansó más que Lorient (1.1 pp); Lorient llega con mejor racha que AJ Auxerre: 2 victorias contra sin racha (empató) (1.0 pp); Lorient viene de ganarle a un fuerte y hoy enfrenta a un débil (0.8 pp).
 - Ángulos. Del total: goles por tiro a puerta en sus juegos (+0.07 goles); volumen de tiros a puerta en sus juegos (-0.02 goles).
 
 **Por qué Lorient gana**
-- A favor: últimos 10: 5 ganados contra 2 del rival; la suma de ángulos va a favor (+4.1 pp); la línea se movió 4.9 puntos hacia este lado.
-- En contra: nuestro modelo por su cuenta le da 48.4 %; al momio de hoy (1.65) el valor esperado es -3.2 %.
+- A favor: últimos 10: 5 ganados contra 2 del rival; la suma de ángulos va a favor (+4.1 pp); la línea se movió 5.9 puntos hacia este lado.
+- En contra: nuestro modelo por su cuenta le da 48.4 %; al momio de hoy (1.62) el valor esperado es -3.2 %.
 
 **Por qué Under 2.5**
 - A favor: nuestro modelo por su cuenta le da 53.3 %; sus últimos 10 juegos promedian 2.3 en total.
 - En contra: al momio de hoy (1.77) el valor esperado es -6.1 %; es casi un volado: 53.1 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 09:50: ya no cambia._
 
 ---
 
@@ -207,7 +208,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Lyon: récord 7-2-5, racha L1, últimos 10: 5-5 (anota 1.4, recibe 1.3). Osciladores: forma -0.12, ataque -0.12, defensa +0.08, diferencia últimos 5 -0.9, estable, RSI10 53.
 - Le Mans: récord 3-6-5, racha L1, últimos 10: 3-4, 3 empates (anota 1.0, recibe 1.6). Osciladores: forma +0.02, ataque -0.18, defensa -0.07, diferencia últimos 5 +0.8, estable, RSI10 25.
-- Clima: 6 °C, viento 11 km/h, lluvia 0 %.
+- Clima: 6 °C, viento 10 km/h, lluvia 0 %.
 - Mercado: Le Mans pasó de 33.4 % a 34.5 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Le Mans: el modelo eligió a Lyon, perdió y hoy lo vuelve a elegir (1.4 pp); Le Mans domina más que Lyon en tiros o yardas (0.3 pp); Le Mans ha ganado más juegos cerrados que Lyon (0.1 pp); Lyon perdió cerrado su último juego (0.1 pp); Le Mans trae más victorias de las que dice su diferencial que Lyon (0.0 pp).
 - Ángulos. A favor de Lyon: Le Mans trae sequía de anotación (0.7 pp); Le Mans descansó más que Lyon (0.6 pp); Le Mans viene con mejor conversión que Lyon (0.3 pp).
@@ -245,7 +246,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Le Havre AC: récord 2-2-10, racha W2, últimos 10: 2-8 (anota 1.2, recibe 2.4). Osciladores: forma -0.17, ataque +0.33, defensa +1.00, diferencia últimos 5 +0.1, bajando, RSI10 17.
 - Paris FC: récord 7-3-4, racha L1, últimos 10: 5-4, 1 empate (anota 1.5, recibe 1.1). Osciladores: forma -0.07, ataque +0.03, defensa +0.10, diferencia últimos 5 -0.4, estable, RSI10 64.
 - Entre ellos: Paris FC ganó 1 de 2.
-- Clima: 5 °C, viento 14 km/h, lluvia 0 %.
+- Clima: 5 °C, viento 12 km/h, lluvia 0 %.
 - Mercado: Paris FC pasó de 85.7 % a 86.3 % desde la apertura; total de 2.5 a 3.5.
 - Ángulos. A favor de Le Havre AC: Le Havre AC llega con mejor racha que Paris FC: 2 victorias contra 1 derrota (1.5 pp); Paris FC perdió su último juego y Le Havre AC no (0.9 pp); Paris FC trae sequía de anotación (0.7 pp).
 - Ángulos. A favor de Paris FC: Paris FC domina más que Le Havre AC en tiros o yardas (5.6 pp); Le Havre AC viene con mejor conversión que Paris FC (0.4 pp); Paris FC ha ganado más juegos cerrados que Le Havre AC (0.4 pp); Paris FC trae más victorias de las que dice su diferencial que Le Havre AC (0.0 pp).
@@ -283,7 +284,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Strasbourg: récord 4-1-9, racha L2, últimos 10: 2-8 (anota 1.2, recibe 1.9). Osciladores: forma -0.40, ataque -0.39, defensa +0.15, diferencia últimos 5 -0.8, bajando, RSI10 32.
 - Lille: récord 6-4-4, racha L1, últimos 10: 3-4, 3 empates (anota 0.9, recibe 1.1). Osciladores: forma -0.25, ataque -0.31, defensa +0.57, diferencia últimos 5 -1.4, bajando, RSI10 38.
 - Entre ellos: Lille ganó 5 de 10.
-- Clima: 5 °C, viento 15 km/h, lluvia 20 %.
+- Clima: 5 °C, viento 18 km/h, lluvia 21 %.
 - Mercado: Lille pasó de 69.5 % a 67.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Lille: Strasbourg trae sequía de anotación (0.7 pp); Strasbourg descansó más que Lille (0.6 pp); Lille llega con mejor racha que Strasbourg: 1 derrota contra 2 derrotas (0.5 pp); Lille ha ganado más juegos cerrados que Strasbourg (0.3 pp); Strasbourg perdió cerrado su último juego (0.1 pp); Lille trae más victorias de las que dice su diferencial que Strasbourg (0.0 pp).
 - Ángulos. A favor de Strasbourg: Strasbourg domina más que Lille en tiros o yardas (5.6 pp); el modelo eligió a Lille, perdió y hoy lo vuelve a elegir (1.4 pp); Lille viene con mejor conversión que Strasbourg (0.8 pp).
@@ -321,7 +322,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Paris Saint-Germain: récord 11-2-1, racha W11, últimos 10: 10-0 (anota 2.5, recibe 0.6). Osciladores: forma +0.33, ataque +0.25, defensa -0.40, diferencia últimos 5 +0.5, subiendo, RSI10 100.
 - Lens: récord 6-2-6, racha W1, últimos 10: 5-4, 1 empate (anota 1.7, recibe 1.3). Osciladores: forma +0.00, ataque -0.19, defensa -0.10, diferencia últimos 5 -0.1, estable, RSI10 67.
 - Entre ellos: Lens ganó 1 de 10.
-- Clima: 3 °C, viento 19 km/h, lluvia 82 %.
+- Clima: 3 °C, viento 17 km/h, lluvia 74 %.
 - Mercado: Lens pasó de 26.3 % a 23.9 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Lens: Paris Saint-Germain viene con mejor conversión que Lens (0.5 pp).
 - Ángulos. A favor de Paris Saint-Germain: Paris Saint-Germain domina más que Lens en tiros o yardas (3.3 pp); Paris Saint-Germain llega con mejor racha que Lens: 5 o más victorias contra 1 victoria (2.0 pp); Paris Saint-Germain trae 5 o más victorias seguidas (1.2 pp); Paris Saint-Germain ha ganado más juegos cerrados que Lens (0.4 pp); Paris Saint-Germain trae más victorias de las que dice su diferencial que Lens (0.0 pp).
