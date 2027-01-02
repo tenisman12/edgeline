@@ -1,102 +1,8 @@
 # Lectura única de Edgeline
 
-Actualizado 2027-01-01 20:54 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2027-01-02 02:12 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
-**Diagnóstico de datos** (detalle en `diagnostico.md`): 44 partidos en revisión, no jugarlos todavía.
-
-## 2026-12-31
-
-**Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)
-1. NCAAFB, 11:00 h, Florida Gators @ Nebraska Cornhuskers. **Florida Gators gana**: 53.4 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -3.9 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
-2. NHL, 17:00 h, Colorado Avalanche @ Utah Mammoth. **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
-3. NHL, 19:00 h, Winnipeg Jets @ Calgary Flames. **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
-
-**Todos los partidos, con todos sus mercados**
-- ABL 02:00, Brisbane Bandits @ Sydney Blue Sox: Brisbane Bandits gana 65.6 % (EN REVISIÓN)
-  - Mercados: Brisbane Bandits gana 65.6 % · Sydney Blue Sox +1.5 51.3 %
-- ABL 02:30, Perth Heat @ Adelaide Giants: Adelaide Giants gana 60.3 % (EN REVISIÓN)
-  - Mercados: Adelaide Giants gana 60.3 % · Adelaide Giants -1.5 52.5 %
-- AHL 15:00, Abbotsford Canucks @ Manitoba Moose: Manitoba Moose gana 52.3 % + Under 6.5 56.9 % (EN REVISIÓN)
-  - Mercados: Manitoba Moose gana 52.3 % · Under 6.5 56.9 % · Abbotsford Canucks +1.5 69.8 % · Manitoba Moose: Under 3.5 63.7 % · Abbotsford Canucks: Over 2.5 54.2 %
-- AHL 16:00, Chicago Wolves @ Rockford IceHogs: Chicago Wolves gana 53.4 % + Under 6.5 56.9 % (EN REVISIÓN)
-  - Mercados: Chicago Wolves gana 53.4 % · Under 6.5 56.9 % · Rockford IceHogs +1.5 71.6 % · Rockford IceHogs: Under 3.5 63.6 % · Chicago Wolves: Over 2.5 63.9 %
-- AHL 17:00, Milwaukee Admirals @ Grand Rapids Griffins: Grand Rapids Griffins gana 56.7 % + Under 6.5 56.9 % (EN REVISIÓN)
-  - Mercados: Grand Rapids Griffins gana 56.7 % · Under 6.5 56.9 % · Milwaukee Admirals +1.5 68.0 % · Grand Rapids Griffins: Under 3.5 62.0 % · Milwaukee Admirals: Over 2.5 50.5 %
-- AHL 17:00, Colorado Eagles @ Tucson Roadrunners: Tucson Roadrunners gana 57.2 % + Under 6.5 56.9 % (EN REVISIÓN)
-  - Mercados: Tucson Roadrunners gana 57.2 % · Under 6.5 56.9 % · Colorado Eagles +1.5 67.6 % · Tucson Roadrunners: Under 3.5 60.4 % · Colorado Eagles: Over 2.5 53.4 %
-- AHL 18:00, Texas Stars @ Iowa Wild: Iowa Wild gana 53.0 % + Under 6.5 56.9 % (EN REVISIÓN)
-  - Mercados: Iowa Wild gana 53.0 % · Under 6.5 56.9 % · Texas Stars +1.5 69.7 % · Iowa Wild: Under 3.5 64.3 % · Texas Stars: Over 2.5 51.9 %
-- AHL 19:00, San Diego Gulls @ Coachella Valley Firebirds: Coachella Valley Firebirds gana 52.9 % + Under 6.5 56.9 % (EN REVISIÓN)
-  - Mercados: Coachella Valley Firebirds gana 52.9 % · Under 6.5 56.9 % · San Diego Gulls +1.5 69.1 % · Coachella Valley Firebirds: Under 3.5 60.4 % · San Diego Gulls: Over 2.5 60.7 %
-- AHL 19:00, San Jose Barracuda @ Ontario Reign: Ontario Reign gana 54.8 % + Under 6.5 56.9 % (EN REVISIÓN)
-  - Mercados: Ontario Reign gana 54.8 % · Under 6.5 56.9 % · San Jose Barracuda +1.5 68.5 % · Ontario Reign: Under 3.5 60.5 % · San Jose Barracuda: Over 2.5 57.4 %
-- DEL 06:00, Pinguins Bremerhaven @ Kölner Haie: Kölner Haie gana 59.8 % + Under 6.5 58.3 % (EN REVISIÓN)
-  - Mercados: Kölner Haie gana 59.8 % · Under 6.5 58.3 % · Pinguins Bremerhaven +1.5 62.3 % · Kölner Haie: Under 3.5 54.5 % · Pinguins Bremerhaven: Over 2.5 54.7 %
-- NBA 12:00, San Antonio Spurs @ Charlotte Hornets: Under 206.5 51.1 % + San Antonio Spurs gana 75.2 % (fija)
-  - Mercados: San Antonio Spurs gana 75.2 % a 1.28 · Under 206.5 51.1 % a 1.87 · Charlotte Hornets +9.5 51.5 % a 1.85
-- NBA 14:00, Milwaukee Bucks @ Atlanta Hawks: Under 229.5 51.1 % + Atlanta Hawks gana 78.2 % (fija)
-  - Mercados: Atlanta Hawks gana 78.2 % a 1.23 · Under 229.5 51.1 % a 1.87 · Atlanta Hawks -10.5 50.4 % a 1.89
-- NBA 14:00, LA Clippers @ Cleveland Cavaliers: Under 229.5 51.1 % + Cleveland Cavaliers gana 80.6 % (fija)
-  - Mercados: Cleveland Cavaliers gana 80.6 % a 1.19 · Under 229.5 51.1 % a 1.87 · Cleveland Cavaliers -11.5 50.0 % a 1.91
-- NBA 14:00, Orlando Magic @ Indiana Pacers: Indiana Pacers gana 54.1 % + Under 217.5 51.1 % (fija)
-  - Mercados: Indiana Pacers gana 54.1 % a 1.77 · Under 217.5 51.1 % a 1.87 · Orlando Magic +2.5 50.6 % a 1.89
-- NBA 15:00, Denver Nuggets @ Minnesota Timberwolves: Denver Nuggets gana 54.3 % + Over 230.5 50.4 % (fija)
-  - Mercados: Denver Nuggets gana 54.3 % a 1.77 · Over 230.5 50.4 % a 1.89 · Minnesota Timberwolves +2.5 51.5 % a 1.85
-- NBA 17:00, Brooklyn Nets @ Sacramento Kings: Brooklyn Nets gana 63.6 % + Over 224.5 51.1 % (fija)
-  - Mercados: Brooklyn Nets gana 63.6 % a 1.51 · Over 224.5 51.1 % a 1.87 · Brooklyn Nets -4.5 51.8 % a 1.84
-- NBA 19:00, Los Angeles Lakers @ New Orleans Pelicans: Over 226.5 50.6 % + Los Angeles Lakers gana 81.6 % (fija)
-  - Mercados: Los Angeles Lakers gana 81.6 % a 1.18 · Over 226.5 50.6 % a 1.89 · New Orleans Pelicans +10.5 50.0 % a 1.91
-- NBA 19:00, Miami Heat @ Oklahoma City Thunder: Oklahoma City Thunder gana 54.9 % + Under 228.5 50.4 % (fija)
-  - Mercados: Oklahoma City Thunder gana 54.9 % a 1.75 · Under 228.5 50.4 % a 1.89 · Miami Heat +2.5 50.4 % a 1.89
-- NBA 20:00, New York Knicks @ Phoenix Suns: New York Knicks gana 55.1 % + Over 213.5 50.2 % (fija)
-  - Mercados: New York Knicks gana 55.1 % a 1.74 · Over 213.5 50.2 % a 1.90 · Phoenix Suns +2.5 50.4 % a 1.89
-- NCAAFB 11:00, Florida Gators @ Nebraska Cornhuskers: Florida Gators gana 53.4 % + Under 47.5 50.4 % (fija)
-  - Mercados: Florida Gators gana 53.4 % a 1.80 · Under 47.5 50.4 % a 1.89 · Florida Gators -1.5 51.1 % a 1.87
-- NCAAFB 13:00, SMU Mustangs @ UCLA Bruins: Over 48.5 51.1 % + UCLA Bruins gana 76.8 % (fija)
-  - Mercados: UCLA Bruins gana 76.8 % a 1.27 · Over 48.5 51.1 % a 1.87 · UCLA Bruins -10.5 51.1 % a 1.87
-- NCAAFB 14:45, USC Trojans @ Ole Miss Rebels: Ole Miss Rebels gana 62.8 % + Over 69.5 50.0 % (fija)
-  - Mercados: Ole Miss Rebels gana 62.8 % a 1.54 · Over 69.5 50.0 % a 1.91 · Ole Miss Rebels -4 50.4 % a 1.89
-- NCAAFB 18:30, Baylor Bears @ Missouri Tigers: Missouri Tigers gana 56.6 % + Over 43.5 50.4 % (fija)
-  - Mercados: Missouri Tigers gana 56.6 % a 1.70 · Over 43.5 50.4 % a 1.89 · Missouri Tigers -2.5 51.1 % a 1.87
-- NCAAMB 18:00, UConn Huskies @ Butler Bulldogs: Over 143.5 50.4 % + UConn Huskies gana 77.9 % (fija)
-  - Mercados: UConn Huskies gana 77.9 % a 1.25 · Over 143.5 50.4 % a 1.89 · Butler Bulldogs +8.5 51.3 % a 1.86
-- NFL 19:15, Baltimore Ravens @ Cincinnati Bengals: Under 51.5 50.9 % + Cincinnati Bengals gana 82.8 % (fija)
-  - Mercados: Cincinnati Bengals gana 82.8 % a 1.16 · Under 51.5 50.9 % a 1.95 · Baltimore Ravens +11.5 50.5 % a 1.89
-- NHL 13:00, Pittsburgh Penguins @ Ottawa Senators: Under 6.5 52.2 % + Ottawa Senators gana 64.5 % (fija)
-  - Mercados: Ottawa Senators gana 64.5 % a 1.49 · Under 6.5 52.2 % a 1.83 · Pittsburgh Penguins +1.5 57.2 % a 1.68 · Ottawa Senators: Over 3.5 50.4 % · Pittsburgh Penguins: Under 3.5 68.0 %
-- NHL 13:00, Carolina Hurricanes @ Detroit Red Wings: Under 6.5 52.6 % + Carolina Hurricanes gana 70.5 % (fija)
-  - Mercados: Carolina Hurricanes gana 70.5 % a 1.36 · Under 6.5 52.6 % a 1.82 · Detroit Red Wings +1.5 50.0 % a 1.91 · Detroit Red Wings: Under 3.5 72.3 % · Carolina Hurricanes: Over 3.5 55.0 %
-- NHL 13:00, Montreal Canadiens @ Tampa Bay Lightning: Under 5.5 51.1 % + Montreal Canadiens gana 50.4 % (fija)
-  - Mercados: Montreal Canadiens gana 50.4 % a 1.89 · Under 5.5 51.1 % a 1.87 · Tampa Bay Lightning +1.5 71.4 % a 1.34 · Tampa Bay Lightning: Under 3.5 55.3 % · Montreal Canadiens: Under 3.5 62.3 %
-- NHL 13:00, Washington Capitals @ Columbus Blue Jackets: Over 6.5 52.6 % + Washington Capitals gana 50.4 % (fija)
-  - Mercados: Washington Capitals gana 50.4 % a 1.89 · Over 6.5 52.6 % a 1.82 · Columbus Blue Jackets +1.5 69.1 % a 1.39 · Columbus Blue Jackets: Under 3.5 59.8 % · Washington Capitals: Under 3.5 53.6 %
-- NHL 14:00, St. Louis Blues @ Vegas Golden Knights: Vegas Golden Knights gana 58.3 % + Under 6.5 51.1 % (fija)
-  - Mercados: Vegas Golden Knights gana 58.3 % a 1.65 · Under 6.5 51.1 % a 1.87 · St. Louis Blues +1.5 63.7 % a 1.50 · Vegas Golden Knights: Under 3.5 52.5 % · St. Louis Blues: Under 3.5 63.2 %
-- NHL 17:00, Colorado Avalanche @ Utah Mammoth: Colorado Avalanche gana 54.3 % + Under 6.5 53.2 % (fija)
-  - Mercados: Colorado Avalanche gana 54.3 % a 1.77 · Under 6.5 53.2 % a 1.80 · Utah Mammoth +1.5 66.9 % a 1.44 · Utah Mammoth: Under 3.5 60.5 % · Colorado Avalanche: Under 3.5 54.7 %
-- NHL 19:00, Winnipeg Jets @ Calgary Flames: Winnipeg Jets gana 55.1 % + Under 6.5 53.2 % (fija)
-  - Mercados: Winnipeg Jets gana 55.1 % a 1.74 · Under 6.5 53.2 % a 1.80 · Calgary Flames +1.5 66.9 % a 1.44 · Calgary Flames: Under 3.5 61.4 % · Winnipeg Jets: Under 3.5 53.4 %
-- NHL 20:00, New York Rangers @ Dallas Stars: Dallas Stars gana 59.3 % + Over 5.5 52.6 % (fija)
-  - Mercados: Dallas Stars gana 59.3 % a 1.62 · Over 5.5 52.6 % a 1.82 · New York Rangers +1.5 64.5 % a 1.49 · Dallas Stars: Under 3.5 55.3 % · New York Rangers: Under 3.5 64.7 %
-- WTA 18:00, Maddison Inglis @ Aliaksandra Sasnovich: Aliaksandra Sasnovich gana 67.7 % + Under 22.5 63.0 % (EN REVISIÓN)
-  - Mercados: Aliaksandra Sasnovich gana 67.7 % · Under 22.5 63.0 % · Aliaksandra Sasnovich -3.5 53.6 %
-- WTA 18:00, Kristina Liutova @ Lizette Cabrera: pendiente (fija)
-- WTA 18:00, Irina-Camelia Begu-Crivoi @ Anastasia Zakharova: pendiente (fija)
-- WTA 18:00, Kayla Day @ Jodie Burrage: Kayla Day gana 62.9 % + Under 22.5 56.0 % (EN REVISIÓN)
-  - Mercados: Kayla Day gana 62.9 % · Under 22.5 56.0 % · Jodie Burrage +3.5 51.9 %
-- WTA 19:30, Rebecca Sramkova @ Polina Kudermetova: Polina Kudermetova gana 55.9 % + Under 22.5 57.9 % (EN REVISIÓN)
-  - Mercados: Polina Kudermetova gana 55.9 % · Under 22.5 57.9 % · Polina Kudermetova -1.5 51.6 %
-- WTA 19:30, Lucia Bronzetti @ Tahlia Kokkinis: pendiente (fija)
-- WTA 19:30, Noma Noha Akugue @ Anastasiia Sobolieva: pendiente (fija)
-- WTA 19:30, Olivia Gadecki @ Oleksandra Oliynykova: Olivia Gadecki gana 50.9 % + Under 22.5 58.1 % (EN REVISIÓN)
-  - Mercados: Olivia Gadecki gana 50.9 % · Under 22.5 58.1 % · Oleksandra Oliynykova +0.5 50.2 %
-- WTA 21:00, Storm Hunter @ Zhang Shuai: Zhang Shuai gana 54.2 % + Under 22.5 59.4 % (EN REVISIÓN)
-  - Mercados: Zhang Shuai gana 54.2 % · Under 22.5 59.4 % · Storm Hunter +1.5 50.1 %
-- WTA 21:20, Elizara Yaneva @ Mia Wan: pendiente (fija)
-- WTA 21:20, Katarzyna Kawa @ Jil Teichmann: Jil Teichmann gana 53.5 % + Under 22.5 59.4 % (EN REVISIÓN)
-  - Mercados: Jil Teichmann gana 53.5 % · Under 22.5 59.4 % · Katarzyna Kawa +1.5 50.8 %
-- WTA 22:00, Teodora Kostovic @ Maria Timofeeva: Maria Timofeeva gana 71.6 % + Under 22.5 64.9 % (EN REVISIÓN)
-  - Mercados: Maria Timofeeva gana 71.6 % · Under 22.5 64.9 % · Teodora Kostovic +4.5 50.9 %
+**Diagnóstico de datos** (detalle en `diagnostico.md`): 95 partidos en revisión, no jugarlos todavía.
 
 ## 2027-01-01
 
@@ -125,13 +31,13 @@ Actualizado 2027-01-01 20:54 CDMX. El análisis completo de cada partido está e
 - ATP 19:30, Bu Yunchaokete @ Cruz Hewitt: pendiente (fija)
 - ATP 21:00, Lloyd Harris @ Dane Sweeny: Lloyd Harris gana 62.2 % + Over 22.5 50.4 % (EN REVISIÓN)
   - Mercados: Lloyd Harris gana 62.2 % · Over 22.5 50.4 % · Lloyd Harris -2.5 51.1 %
-- ATP 21:00, Benjamin Bonzi @ Aidan Mayo: pendiente (preliminar)
+- ATP 21:00, Benjamin Bonzi @ Aidan Mayo: pendiente (fija)
 - ATP 22:30, Otto Virtanen @ Borna Gojo: Otto Virtanen gana 53.1 % + Over 22.5 56.9 % (EN REVISIÓN)
   - Mercados: Otto Virtanen gana 53.1 % · Over 22.5 56.9 % · Otto Virtanen -0.5 51.2 %
 - ATP 22:30, Nishesh Basavareddy @ Sho Shimabukuro: Nishesh Basavareddy gana 67.9 % + Over 22.5 55.1 % (EN REVISIÓN)
   - Mercados: Nishesh Basavareddy gana 67.9 % · Over 22.5 55.1 % · Sho Shimabukuro +3.5 53.8 %
-- ATP 22:30, Casey Hoole @ Ethan Quinn: pendiente (preliminar)
-- ATP 22:30, Philip Sekulic @ Titouan Droguet: pendiente (preliminar)
+- ATP 22:30, Casey Hoole @ Ethan Quinn: pendiente (fija)
+- ATP 22:30, Philip Sekulic @ Titouan Droguet: pendiente (fija)
 - NBA 16:00, San Antonio Spurs @ Washington Wizards: Over 216.5 50.4 % + San Antonio Spurs gana 80.9 % (fija)
   - Mercados: San Antonio Spurs gana 80.9 % a 1.19 · Over 216.5 50.4 % a 1.89 · San Antonio Spurs -11.5 51.3 % a 1.86
 - NBA 18:30, Orlando Magic @ Detroit Pistons: Under 213.5 50.6 % + Detroit Pistons gana 69.2 % (fija)
@@ -186,17 +92,17 @@ Actualizado 2027-01-01 20:54 CDMX. El análisis completo de cada partido está e
 - WTA 20:30, Emiliana Arango @ Justina Mikulskyte: pendiente (fija)
 - WTA 21:00, Jil Teichmann @ Maria Timofeeva: Maria Timofeeva gana 65.1 % + Under 22.5 57.6 % (EN REVISIÓN)
   - Mercados: Maria Timofeeva gana 65.1 % · Under 22.5 57.6 % · Maria Timofeeva -3.5 51.4 %
-- WTA 21:00, Elizara Yaneva @ Zhang Shuai: pendiente (preliminar)
+- WTA 21:00, Elizara Yaneva @ Zhang Shuai: pendiente (fija)
 
 ## 2027-01-02
 
 **Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)
-1. NCAAFB, 11:00 h, Oklahoma Sooners @ Wisconsin Badgers. **Oklahoma Sooners gana**: 53.4 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -3.9 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. _(preliminar)_
-2. NHL, 18:00 h, Buffalo Sabres @ Tampa Bay Lightning. **Tampa Bay Lightning gana**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. _(preliminar)_
-3. NHL, 19:00 h, Chicago Blackhawks @ Dallas Stars. **Over 5.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. _(preliminar)_
+1. NHL, 18:00 h, Calgary Flames @ Winnipeg Jets. **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. _(preliminar)_
+2. NHL, 19:00 h, Chicago Blackhawks @ Dallas Stars. **Over 5.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. _(preliminar)_
+3. PREMIER, 09:00 h, Fulham @ Nottingham Forest. **Under 2.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor. _(preliminar)_
 
 **Todos los partidos, con todos sus mercados**
-- ABL 01:00, Brisbane Bandits @ Sydney Blue Sox: pendiente (preliminar)
+- ABL 01:00, Brisbane Bandits @ Sydney Blue Sox: pendiente (fija)
 - ABL 02:30, Perth Heat @ Adelaide Giants: pendiente (preliminar)
 - ABL 19:00, Brisbane Bandits @ Sydney Blue Sox: pendiente (preliminar)
 - ABL 21:30, Perth Heat @ Adelaide Giants: pendiente (preliminar)
@@ -206,14 +112,14 @@ Actualizado 2027-01-01 20:54 CDMX. El análisis completo de cada partido está e
   - Mercados: San Jose Barracuda gana 52.2 % · Under 6.5 56.9 % · Colorado Eagles +1.5 69.2 % · San Jose Barracuda: Under 3.5 59.3 % · Colorado Eagles: Under 3.5 57.7 %
 - AHL 15:00, Charlotte Checkers @ Toronto Marlies: Charlotte Checkers gana 51.0 % + Under 6.5 56.9 % (EN REVISIÓN)
   - Mercados: Charlotte Checkers gana 51.0 % · Under 6.5 56.9 % · Toronto Marlies +1.5 74.5 % · Toronto Marlies: Under 3.5 63.7 % · Charlotte Checkers: Under 3.5 62.7 %
-- AHL 16:00, Lehigh Valley Phantoms @ Syracuse Crunch: Syracuse Crunch gana 60.6 % + Under 6.5 56.9 % (EN REVISIÓN)
-  - Mercados: Syracuse Crunch gana 60.6 % · Under 6.5 56.9 % · Lehigh Valley Phantoms +1.5 66.4 % · Syracuse Crunch: Under 3.5 60.1 % · Lehigh Valley Phantoms: Under 3.5 73.5 %
+- AHL 16:00, Lehigh Valley Phantoms @ Syracuse Crunch: Syracuse Crunch gana 61.2 % + Under 6.5 56.9 % (EN REVISIÓN)
+  - Mercados: Syracuse Crunch gana 61.2 % · Under 6.5 56.9 % · Lehigh Valley Phantoms +1.5 66.2 % · Syracuse Crunch: Under 3.5 60.2 % · Lehigh Valley Phantoms: Under 3.5 74.3 %
 - AHL 16:05, Utica Comets @ Rochester Americans: Rochester Americans gana 53.1 % + Under 6.5 56.9 % (EN REVISIÓN)
   - Mercados: Rochester Americans gana 53.1 % · Under 6.5 56.9 % · Utica Comets +1.5 69.5 % · Rochester Americans: Under 3.5 63.5 % · Utica Comets: Under 3.5 69.2 %
 - AHL 17:00, Cleveland Monsters @ Hershey Bears: Hershey Bears gana 60.3 % + Under 6.5 56.9 % (EN REVISIÓN)
-  - Mercados: Hershey Bears gana 60.3 % · Under 6.5 56.9 % · Cleveland Monsters +1.5 66.1 % · Hershey Bears: Under 3.5 57.1 % · Cleveland Monsters: Under 3.5 66.7 %
+  - Mercados: Hershey Bears gana 60.3 % · Under 6.5 56.9 % · Cleveland Monsters +1.5 66.1 % · Hershey Bears: Under 3.5 57.1 % · Cleveland Monsters: Under 3.5 66.5 %
 - AHL 17:05, Providence Bruins @ Springfield Thunderbirds: Providence Bruins gana 52.3 % + Under 6.5 56.9 % (EN REVISIÓN)
-  - Mercados: Providence Bruins gana 52.3 % · Under 6.5 56.9 % · Springfield Thunderbirds +1.5 73.7 % · Springfield Thunderbirds: Under 3.5 65.1 % · Providence Bruins: Under 3.5 64.0 %
+  - Mercados: Providence Bruins gana 52.3 % · Under 6.5 56.9 % · Springfield Thunderbirds +1.5 73.5 % · Springfield Thunderbirds: Under 3.5 65.1 % · Providence Bruins: Under 3.5 63.8 %
 - AHL 18:00, Belleville Senators @ Hamilton Hammers: Belleville Senators gana 50.4 % + Under 6.5 56.9 % (EN REVISIÓN)
   - Mercados: Belleville Senators gana 50.4 % · Under 6.5 56.9 % · Hamilton Hammers +1.5 75.3 % · Hamilton Hammers: Under 3.5 63.8 % · Belleville Senators: Under 3.5 64.0 %
 - AHL 18:00, Grand Rapids Griffins @ Milwaukee Admirals: Grand Rapids Griffins gana 53.4 % + Under 6.5 56.9 % (EN REVISIÓN)
@@ -228,39 +134,43 @@ Actualizado 2027-01-01 20:54 CDMX. El análisis completo de cada partido está e
   - Mercados: Tucson Roadrunners gana 54.8 % · Under 6.5 56.9 % · San Diego Gulls +1.5 70.5 % · San Diego Gulls: Under 3.5 64.8 % · Tucson Roadrunners: Under 3.5 58.9 %
 - AHL 21:10, Ontario Reign @ Bakersfield Condors: Ontario Reign gana 57.5 % + Under 6.5 56.9 % (EN REVISIÓN)
   - Mercados: Ontario Reign gana 57.5 % · Under 6.5 56.9 % · Bakersfield Condors +1.5 67.5 % · Bakersfield Condors: Under 3.5 65.8 % · Ontario Reign: Under 3.5 56.7 %
+- ATP 19:00, Bu Yunchaokete @ Stefano Travaglia: Bu Yunchaokete gana 59.1 % + Over 22.5 52.9 % (EN REVISIÓN)
+  - Mercados: Bu Yunchaokete gana 59.1 % · Over 22.5 52.9 % · Stefano Travaglia +2.5 52.4 %
+- ATP 19:00, Henrique Rocha @ Max Purcell: Max Purcell gana 51.2 % + Over 22.5 51.2 % (EN REVISIÓN)
+  - Mercados: Max Purcell gana 51.2 % · Over 22.5 51.2 % · Henrique Rocha +0.5 50.8 %
+- ATP 20:30, Benjamin Bonzi @ Jacob Fearnley: Benjamin Bonzi gana 61.5 % + Over 22.5 50.6 % (EN REVISIÓN)
+  - Mercados: Benjamin Bonzi gana 61.5 % · Over 22.5 50.6 % · Benjamin Bonzi -2.5 52.2 %
+- ATP 20:30, Lloyd Harris @ Grigor Dimitrov: Lloyd Harris gana 50.6 % + Over 22.5 55.2 % (EN REVISIÓN)
+  - Mercados: Lloyd Harris gana 50.6 % · Over 22.5 55.2 % · Grigor Dimitrov +0.5 51.5 %
 - ATP 22:00, Jaime Faria @ Diego Dedura: pendiente (preliminar)
-- ATP 23:00, TBD @ TBD: pendiente (preliminar)
-- ATP 23:00, TBD @ TBD: pendiente (preliminar)
-- ATP 23:00, TBD @ TBD: pendiente (preliminar)
-- ATP 23:00, TBD @ TBD: pendiente (preliminar)
-- ATP 23:00, TBD @ TBD: pendiente (preliminar)
-- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 22:00, TBD @ TBD: pendiente (preliminar)
+- ATP 22:00, TBD @ Ethan Quinn: pendiente (preliminar)
 - DEL 11:00, Kölner Haie @ Iserlohn Roosters: Kölner Haie gana 51.1 % + Under 6.5 58.3 % (EN REVISIÓN)
   - Mercados: Kölner Haie gana 51.1 % · Under 6.5 58.3 % · Iserlohn Roosters +1.5 69.4 % · Iserlohn Roosters: Under 3.5 56.3 % · Kölner Haie: Over 2.5 64.0 %
 - DEL 13:00, Schwenninger Wild Wings @ Augsburger Panther: Augsburger Panther gana 62.1 % + Under 6.5 58.3 % (EN REVISIÓN)
   - Mercados: Augsburger Panther gana 62.1 % · Under 6.5 58.3 % · Schwenninger Wild Wings +1.5 59.8 % · Augsburger Panther: Under 3.5 51.8 % · Schwenninger Wild Wings: Over 2.5 57.0 %
 - DEL 13:00, Krefeld Pinguine @ Eisbären Berlin: Eisbären Berlin gana 76.0 % + Under 6.5 58.3 % (EN REVISIÓN)
   - Mercados: Eisbären Berlin gana 76.0 % · Under 6.5 58.3 % · Eisbären Berlin -1.5 51.8 % · Eisbären Berlin: Over 3.5 51.1 % · Krefeld Pinguine: Under 2.5 56.5 %
-- LALIGA 07:00, Atlético Madrid @ Rayo Vallecano: Atlético Madrid gana 57.2 % + Over 2.5 54.7 % (preliminar)
-  - Mercados: Atlético Madrid gana 57.2 % a 1.69 · Over 2.5 54.7 % a 1.74 · Atlético Madrid -0.5 57.0 % a 1.62
-- LALIGA 09:15, Valencia @ Levante: Under 2.5 53.7 % + Levante gana 36.3 % (preliminar)
-  - Mercados: Levante gana 36.3 % a 2.65 · Under 2.5 53.7 % a 1.77 · Valencia +0.5 62.2 % a 1.49
-- LALIGA 11:30, Osasuna @ Real Sociedad: Over 2.5 60.2 % + Real Sociedad gana 59.6 % (preliminar)
-  - Mercados: Real Sociedad gana 59.6 % a 1.62 · Over 2.5 60.2 % a 1.59 · Real Sociedad -0.5 58.1 % a 1.59
-- LALIGA 14:00, Barcelona @ Espanyol: Over 3.5 57.8 % + Barcelona gana 84.3 % (preliminar)
-  - Mercados: Barcelona gana 84.3 % a 1.15 · Over 3.5 57.8 % a 1.65 · Espanyol +2.5 54.8 % a 1.69
+- LALIGA 07:00, Atlético Madrid @ Rayo Vallecano: Atlético Madrid gana 58.7 % + Over 2.5 54.7 % (preliminar)
+  - Mercados: Atlético Madrid gana 58.7 % a 1.65 · Over 2.5 54.7 % a 1.74 · Atlético Madrid -0.5 58.1 % a 1.59
+- LALIGA 09:15, Valencia @ Levante: Under 2.5 54.7 % + Levante gana 35.2 % (preliminar)
+  - Mercados: Levante gana 35.2 % a 2.70 · Under 2.5 54.7 % a 1.74 · Levante +0.5 63.0 % a 1.47
+- LALIGA 11:30, Osasuna @ Real Sociedad: Over 2.5 60.2 % + Real Sociedad gana 58.8 % (preliminar)
+  - Mercados: Real Sociedad gana 58.8 % a 1.65 · Over 2.5 60.2 % a 1.59 · Real Sociedad -0.5 58.1 % a 1.59
+- LALIGA 14:00, Barcelona @ Espanyol: Over 3.5 56.6 % + Barcelona gana 82.1 % (preliminar)
+  - Mercados: Barcelona gana 82.1 % a 1.19 · Over 3.5 56.6 % a 1.69 · Espanyol +2.5 57.8 % a 1.61
 - LIDOM 17:30, Leones del Escogido @ Estrellas Orientales: pendiente (preliminar)
 - LIDOM 17:30, Aguilas Cibaenas @ Tigres del Licey: pendiente (preliminar)
 - LIGUE1 10:00, Marseille @ Brest: Over 2.5 56.9 % + Marseille gana 39.1 % (preliminar)
   - Mercados: Marseille gana 39.1 % a 2.45 · Over 2.5 56.9 % a 1.67 · Brest +0.5 59.9 % a 1.54
-- LIGUE1 14:00, Stade Rennais @ Troyes: Under 3.5 60.7 % + Stade Rennais gana 49.2 % (preliminar)
-  - Mercados: Stade Rennais gana 49.2 % a 1.95 · Under 3.5 60.7 % a 1.56 · Troyes +0.5 51.5 % a 1.80
+- LIGUE1 14:00, Stade Rennais @ Troyes: Under 3.5 58.1 % + Stade Rennais gana 49.2 % (preliminar)
+  - Mercados: Stade Rennais gana 49.2 % a 1.95 · Under 3.5 58.1 % a 1.62 · Troyes +0.5 50.5 % a 1.83
 - LIGUE1 14:00, Angers @ Toulouse: Toulouse gana 64.6 % + Over 2.5 57.2 % (preliminar)
   - Mercados: Toulouse gana 64.6 % a 1.50 · Over 2.5 57.2 % a 1.65 · Angers +1.5 58.1 % a 1.59
-- LIGUE1 14:00, Nice @ AS Monaco: Over 2.5 57.8 % + AS Monaco gana 49.4 % (preliminar)
-  - Mercados: AS Monaco gana 49.4 % a 1.95 · Over 2.5 57.8 % a 1.65 · Nice +0.5 50.5 % a 1.83
-- LIGUE1 14:00, AJ Auxerre @ Lorient: Lorient gana 60.6 % + Under 2.5 53.1 % (preliminar)
-  - Mercados: Lorient gana 60.6 % a 1.61 · Under 2.5 53.1 % a 1.77 · Lorient -0.5 59.9 % a 1.54
+- LIGUE1 14:00, Nice @ AS Monaco: Over 2.5 54.1 % + AS Monaco gana 49.2 % (preliminar)
+  - Mercados: AS Monaco gana 49.2 % a 1.95 · Over 2.5 54.1 % a 1.74 · Nice +0.5 50.9 % a 1.80
+- LIGUE1 14:00, AJ Auxerre @ Lorient: Lorient gana 58.2 % + Under 2.5 54.1 % (preliminar)
+  - Mercados: Lorient gana 58.2 % a 1.67 · Under 2.5 54.1 % a 1.74 · Lorient -0.5 57.8 % a 1.61
 - LIIGA 08:00, Tappara @ HIFK: Tappara gana 53.5 % + Under 6.5 69.3 % (EN REVISIÓN)
   - Mercados: Tappara gana 53.5 % · Under 6.5 69.3 % · HIFK +1.5 71.4 % · HIFK: Under 2.5 50.7 % · Tappara: Over 2.5 54.9 %
 - LIIGA 09:00, TPS @ Ilves: Ilves gana 64.0 % + Under 6.5 70.5 % (EN REVISIÓN)
@@ -283,80 +193,80 @@ Actualizado 2027-01-01 20:54 CDMX. El análisis completo de cada partido está e
 - LMP 19:05, Charros de Jalisco @ Tomateros de Culiacan: pendiente (preliminar)
 - LVBP 17:00, Tigres de Aragua @ Cardenales de Lara: pendiente (preliminar)
 - LVBP 17:00, Tiburones de La Guaira @ Leones del Caracas: pendiente (preliminar)
-- NBA 12:00, Cleveland Cavaliers @ Charlotte Hornets: Cleveland Cavaliers gana 55.1 % + Over 218.5 50.4 % (preliminar)
-  - Mercados: Cleveland Cavaliers gana 55.1 % a 1.74 · Over 218.5 50.4 % a 1.89 · Charlotte Hornets +2.5 50.0 % a 1.91
-- NBA 16:00, New York Knicks @ Denver Nuggets: Denver Nuggets gana 63.0 % + Under 224.5 50.6 % (preliminar)
-  - Mercados: Denver Nuggets gana 63.0 % a 1.52 · Under 224.5 50.6 % a 1.89 · Denver Nuggets -4.5 50.4 % a 1.89
-- NBA 18:00, Minnesota Timberwolves @ Indiana Pacers: Minnesota Timberwolves gana 57.1 % + Over 226.5 50.0 % (preliminar)
-  - Mercados: Minnesota Timberwolves gana 57.1 % a 1.68 · Over 226.5 50.0 % a 1.91 · Minnesota Timberwolves -2.5 51.1 % a 1.87
-- NBA 18:00, Miami Heat @ New Orleans Pelicans: Over 231.5 50.4 % + Miami Heat gana 66.4 % (preliminar)
-  - Mercados: Miami Heat gana 66.4 % a 1.44 · Over 231.5 50.4 % a 1.89 · New Orleans Pelicans +6.5 51.6 % a 1.85
-- NBA 18:30, Dallas Mavericks @ Atlanta Hawks: Atlanta Hawks gana 69.2 % (EN REVISIÓN)
-  - Mercados: Atlanta Hawks gana 69.2 %
-- NBA 19:00, Los Angeles Lakers @ Chicago Bulls: Over 232.5 50.9 % + Los Angeles Lakers gana 71.8 % (preliminar)
-  - Mercados: Los Angeles Lakers gana 71.8 % a 1.34 · Over 232.5 50.9 % a 1.88 · Chicago Bulls +7.5 51.1 % a 1.87
-- NBA 19:00, Utah Jazz @ Oklahoma City Thunder: Oklahoma City Thunder gana 85.1 % (EN REVISIÓN)
-  - Mercados: Oklahoma City Thunder gana 85.1 %
-- NBA 19:30, Brooklyn Nets @ Golden State Warriors: Under 226.5 50.9 % + Golden State Warriors gana 73.3 % (preliminar)
-  - Mercados: Golden State Warriors gana 73.3 % a 1.31 · Under 226.5 50.9 % a 1.88 · Golden State Warriors -8.5 50.2 % a 1.90
+- NBA 12:00, Cleveland Cavaliers @ Charlotte Hornets: Cleveland Cavaliers gana 57.1 % + Under 217.5 50.6 % (preliminar)
+  - Mercados: Cleveland Cavaliers gana 57.1 % a 1.68 · Under 217.5 50.6 % a 1.89 · Charlotte Hornets +3.5 51.5 % a 1.85
+- NBA 16:00, New York Knicks @ Denver Nuggets: Denver Nuggets gana 63.0 % + Over 225.5 50.6 % (preliminar)
+  - Mercados: Denver Nuggets gana 63.0 % a 1.52 · Over 225.5 50.6 % a 1.89 · Denver Nuggets -4.5 50.4 % a 1.89
+- NBA 18:00, Minnesota Timberwolves @ Indiana Pacers: Minnesota Timberwolves gana 57.1 % + Under 227.5 51.1 % (preliminar)
+  - Mercados: Minnesota Timberwolves gana 57.1 % a 1.68 · Under 227.5 51.1 % a 1.87 · Minnesota Timberwolves -2.5 51.7 % a 1.85
+- NBA 18:00, Miami Heat @ New Orleans Pelicans: Under 231.5 51.1 % + Miami Heat gana 68.5 % (preliminar)
+  - Mercados: Miami Heat gana 68.5 % a 1.40 · Under 231.5 51.1 % a 1.87 · New Orleans Pelicans +6.5 50.0 % a 1.91
+- NBA 18:30, Dallas Mavericks @ Atlanta Hawks: Over 224.5 50.0 % + Atlanta Hawks gana 67.5 % (preliminar)
+  - Mercados: Atlanta Hawks gana 67.5 % a 1.42 · Over 224.5 50.0 % a 1.91 · Atlanta Hawks -6.5 51.1 % a 1.87
+- NBA 19:00, Los Angeles Lakers @ Chicago Bulls: Under 233.5 51.1 % + Los Angeles Lakers gana 71.0 % (preliminar)
+  - Mercados: Los Angeles Lakers gana 71.0 % a 1.35 · Under 233.5 51.1 % a 1.87 · Chicago Bulls +7.5 51.1 % a 1.87
+- NBA 19:00, Utah Jazz @ Oklahoma City Thunder: Under 230.5 51.1 % + Oklahoma City Thunder gana 82.6 % (preliminar)
+  - Mercados: Oklahoma City Thunder gana 82.6 % a 1.16 · Under 230.5 51.1 % a 1.87 · Oklahoma City Thunder -11.5 51.0 % a 1.87
+- NBA 19:30, Brooklyn Nets @ Golden State Warriors: Under 226.5 50.9 % + Golden State Warriors gana 73.9 % (preliminar)
+  - Mercados: Golden State Warriors gana 73.9 % a 1.30 · Under 226.5 50.9 % a 1.88 · Brooklyn Nets +8.5 50.4 % a 1.89
 - NBA 20:00, Sacramento Kings @ Phoenix Suns: Under 225.5 50.4 % + Phoenix Suns gana 83.5 % (preliminar)
   - Mercados: Phoenix Suns gana 83.5 % a 1.15 · Under 225.5 50.4 % a 1.89 · Sacramento Kings +13.5 51.2 % a 1.86
-- NBA 21:00, Boston Celtics @ Portland Trail Blazers: Boston Celtics gana 62.6 % (EN REVISIÓN)
-  - Mercados: Boston Celtics gana 62.6 %
-- NCAAFB 11:00, Oklahoma Sooners @ Wisconsin Badgers: Oklahoma Sooners gana 53.4 % + Under 38.5 51.1 % (preliminar)
-  - Mercados: Oklahoma Sooners gana 53.4 % a 1.80 · Under 38.5 51.1 % a 1.87 · Oklahoma Sooners -1.5 50.4 % a 1.89
+- NBA 21:00, Boston Celtics @ Portland Trail Blazers: Boston Celtics gana 53.0 % + Over 221.5 50.6 % (preliminar)
+  - Mercados: Boston Celtics gana 53.0 % a 1.81 · Over 221.5 50.6 % a 1.89 · Boston Celtics -1.5 50.1 % a 1.91
+- NCAAFB 11:00, Oklahoma Sooners @ Wisconsin Badgers: Oklahoma Sooners gana 51.1 % + Under 38.5 51.1 % (preliminar)
+  - Mercados: Oklahoma Sooners gana 51.1 % a 1.87 · Under 38.5 51.1 % a 1.87 · Wisconsin Badgers +1.5 51.7 % a 1.85
 - NCAAFB 15:00, Texas Longhorns @ Wake Forest Demon Deacons: Texas Longhorns gana 62.8 % + Over 49.5 50.4 % (preliminar)
   - Mercados: Texas Longhorns gana 62.8 % a 1.54 · Over 49.5 50.4 % a 1.89 · Wake Forest Demon Deacons +3.5 51.7 % a 1.85
-- NCAAFB 15:00, Memphis Tigers @ Louisiana Tech Bulldogs: Over 54.5 51.1 % + Memphis Tigers gana 80.4 % (preliminar)
-  - Mercados: Memphis Tigers gana 80.4 % a 1.21 · Over 54.5 51.1 % a 1.87 · Memphis Tigers -12.5 50.4 % a 1.89
-- NCAAFB 15:30, Ohio Bobcats @ North Dakota State Bison: Over 43.5 50.4 % + North Dakota State Bison gana 77.7 % (preliminar)
-  - Mercados: North Dakota State Bison gana 77.7 % a 1.25 · Over 43.5 50.4 % a 1.89 · North Dakota State Bison -10 50.4 % a 1.89
-- NCAAFB 18:30, Iowa State Cyclones @ LSU Tigers: Over 52.5 51.1 % + LSU Tigers gana 69.9 % (preliminar)
-  - Mercados: LSU Tigers gana 69.9 % a 1.39 · Over 52.5 51.1 % a 1.87 · LSU Tigers -6.5 50.4 % a 1.89
-- NCAAMB 11:00, Arizona Wildcats @ Iowa State Cyclones: Iowa State Cyclones gana 59.8 % + Under 150.5 50.6 % (preliminar)
-  - Mercados: Iowa State Cyclones gana 59.8 % a 1.61 · Under 150.5 50.6 % a 1.89 · Iowa State Cyclones -3.5 50.2 % a 1.90
-- NCAAMB 11:00, Texas Tech Red Raiders @ Cincinnati Bearcats: Cincinnati Bearcats gana 53.5 % + Under 138.5 50.6 % (preliminar)
-  - Mercados: Cincinnati Bearcats gana 53.5 % a 1.79 · Under 138.5 50.6 % a 1.89 · Cincinnati Bearcats -1.5 50.0 % a 1.91
-- NCAAMB 12:00, Georgia Bulldogs @ Ole Miss Rebels: Over 150.5 51.1 % + Ole Miss Rebels gana 78.6 % (preliminar)
-  - Mercados: Ole Miss Rebels gana 78.6 % a 1.24 · Over 150.5 51.1 % a 1.87 · Georgia Bulldogs +9.5 51.4 % a 1.85
-- NCAAMB 12:30, West Virginia Mountaineers @ Kansas Jayhawks: Over 147.5 50.0 % + Kansas Jayhawks gana 75.4 % (preliminar)
-  - Mercados: Kansas Jayhawks gana 75.4 % a 1.29 · Over 147.5 50.0 % a 1.91 · West Virginia Mountaineers +8.5 50.9 % a 1.88
+- NCAAFB 15:00, Memphis Tigers @ Louisiana Tech Bulldogs: Over 54.5 51.1 % + Memphis Tigers gana 81.2 % (preliminar)
+  - Mercados: Memphis Tigers gana 81.2 % a 1.20 · Over 54.5 51.1 % a 1.87 · Memphis Tigers -13.5 51.1 % a 1.87
+- NCAAFB 15:30, Ohio Bobcats @ North Dakota State Bison: Over 43.5 50.4 % + North Dakota State Bison gana 78.3 % (preliminar)
+  - Mercados: North Dakota State Bison gana 78.3 % a 1.24 · Over 43.5 50.4 % a 1.89 · North Dakota State Bison -10 50.0 % a 1.91
+- NCAAFB 18:30, Iowa State Cyclones @ LSU Tigers: Under 53.5 51.1 % + LSU Tigers gana 69.9 % (preliminar)
+  - Mercados: LSU Tigers gana 69.9 % a 1.39 · Under 53.5 51.1 % a 1.87 · LSU Tigers -6.5 50.4 % a 1.89
+- NCAAMB 11:00, Arizona Wildcats @ Iowa State Cyclones: Iowa State Cyclones gana 59.0 % + Over 149.5 50.6 % (preliminar)
+  - Mercados: Iowa State Cyclones gana 59.0 % a 1.63 · Over 149.5 50.6 % a 1.89 · Arizona Wildcats +3.5 50.9 % a 1.88
+- NCAAMB 11:00, Texas Tech Red Raiders @ Cincinnati Bearcats: Cincinnati Bearcats gana 52.6 % + Under 138.5 50.6 % (preliminar)
+  - Mercados: Cincinnati Bearcats gana 52.6 % a 1.82 · Under 138.5 50.6 % a 1.89 · Texas Tech Red Raiders +1.5 50.9 % a 1.88
+- NCAAMB 12:00, Georgia Bulldogs @ Ole Miss Rebels: Over 150.5 50.2 % + Ole Miss Rebels gana 79.2 % (preliminar)
+  - Mercados: Ole Miss Rebels gana 79.2 % a 1.23 · Over 150.5 50.2 % a 1.90 · Georgia Bulldogs +9.5 50.6 % a 1.89
+- NCAAMB 12:30, West Virginia Mountaineers @ Kansas Jayhawks: Under 146.5 50.2 % + Kansas Jayhawks gana 76.8 % (preliminar)
+  - Mercados: Kansas Jayhawks gana 76.8 % a 1.27 · Under 146.5 50.2 % a 1.90 · Kansas Jayhawks -8.5 50.4 % a 1.89
 - NCAAMB 13:00, Miami Hurricanes @ Pittsburgh Panthers: Over 151.5 50.2 % + Miami Hurricanes gana 69.5 % (preliminar)
-  - Mercados: Miami Hurricanes gana 69.5 % a 1.39 · Over 151.5 50.2 % a 1.90 · Miami Hurricanes -5.5 50.6 % a 1.89
-- NCAAMB 13:00, USC Trojans @ Indiana Hoosiers: Over 154.5 50.4 % + Indiana Hoosiers gana 72.5 % (preliminar)
-  - Mercados: Indiana Hoosiers gana 72.5 % a 1.34 · Over 154.5 50.4 % a 1.89 · Indiana Hoosiers -6.5 51.1 % a 1.87
-- NCAAMB 13:15, California Golden Bears @ Duke Blue Devils: Over 146.5 50.0 % + Duke Blue Devils gana 93.5 % (preliminar)
-  - Mercados: Duke Blue Devils gana 93.5 % a 1.05 · Over 146.5 50.0 % a 1.91 · Duke Blue Devils -16.5 50.0 % a 1.91
+  - Mercados: Miami Hurricanes gana 69.5 % a 1.39 · Over 151.5 50.2 % a 1.90 · Miami Hurricanes -5.5 51.4 % a 1.85
+- NCAAMB 13:00, USC Trojans @ Indiana Hoosiers: Under 154.5 50.4 % + Indiana Hoosiers gana 72.5 % (preliminar)
+  - Mercados: Indiana Hoosiers gana 72.5 % a 1.34 · Under 154.5 50.4 % a 1.89 · Indiana Hoosiers -6.5 51.1 % a 1.87
+- NCAAMB 13:15, California Golden Bears @ Duke Blue Devils: Under 147.5 51.3 % + Duke Blue Devils gana 93.5 % (preliminar)
+  - Mercados: Duke Blue Devils gana 93.5 % a 1.05 · Under 147.5 51.3 % a 1.86 · Duke Blue Devils -16.5 50.0 % a 1.91
 - NCAAMB 14:30, South Carolina Gamecocks @ LSU Tigers: Over 149.5 50.4 % + LSU Tigers gana 88.2 % (preliminar)
   - Mercados: LSU Tigers gana 88.2 % a 1.11 · Over 149.5 50.4 % a 1.89 · LSU Tigers -12.5 50.0 % a 1.91
 - NCAAMB 14:45, Michigan State Spartans @ Nebraska Cornhuskers: Nebraska Cornhuskers gana 60.7 % + Over 149.5 50.0 % (preliminar)
-  - Mercados: Nebraska Cornhuskers gana 60.7 % a 1.59 · Over 149.5 50.0 % a 1.91 · Nebraska Cornhuskers -3.5 50.9 % a 1.88
-- NCAAMB 15:00, Kentucky Wildcats @ Oklahoma Sooners: Kentucky Wildcats gana 52.1 % + Over 143.5 50.4 % (preliminar)
-  - Mercados: Kentucky Wildcats gana 52.1 % a 1.83 · Over 143.5 50.4 % a 1.89 · Oklahoma Sooners +1.5 50.4 % a 1.89
-- NCAAMB 17:00, Florida Gators @ Texas Longhorns: Texas Longhorns gana 53.0 % + Over 153.5 50.0 % (preliminar)
-  - Mercados: Texas Longhorns gana 53.0 % a 1.81 · Over 153.5 50.0 % a 1.91 · Florida Gators +1.5 50.9 % a 1.88
+  - Mercados: Nebraska Cornhuskers gana 60.7 % a 1.59 · Over 149.5 50.0 % a 1.91 · Nebraska Cornhuskers -3.5 51.8 % a 1.84
+- NCAAMB 15:00, Kentucky Wildcats @ Oklahoma Sooners: Kentucky Wildcats gana 52.1 % + Under 144.5 50.6 % (preliminar)
+  - Mercados: Kentucky Wildcats gana 52.1 % a 1.83 · Under 144.5 50.6 % a 1.89 · Oklahoma Sooners +1.5 50.4 % a 1.89
+- NCAAMB 17:00, Florida Gators @ Texas Longhorns: Texas Longhorns gana 53.0 % + Under 152.5 50.6 % (preliminar)
+  - Mercados: Texas Longhorns gana 53.0 % a 1.81 · Under 152.5 50.6 % a 1.89 · Florida Gators +1.5 50.9 % a 1.88
 - NCAAMB 17:00, SMU Mustangs @ Virginia Cavaliers: Over 148.5 50.3 % + Virginia Cavaliers gana 89.2 % (preliminar)
   - Mercados: Virginia Cavaliers gana 89.2 % a 1.10 · Over 148.5 50.3 % a 1.90 · SMU Mustangs +13.5 51.1 % a 1.87
-- NCAAMB 17:00, UCLA Bruins @ Maryland Terrapins: Over 146.5 50.6 % + UCLA Bruins gana 66.2 % (preliminar)
-  - Mercados: UCLA Bruins gana 66.2 % a 1.46 · Over 146.5 50.6 % a 1.89 · Maryland Terrapins +5.5 51.8 % a 1.84
-- NCAAMB 19:00, Vanderbilt Commodores @ Tennessee Volunteers: Vanderbilt Commodores gana 57.1 % + Under 146.5 50.4 % (preliminar)
-  - Mercados: Vanderbilt Commodores gana 57.1 % a 1.68 · Under 146.5 50.4 % a 1.89 · Vanderbilt Commodores -2.5 51.4 % a 1.85
-- NCAAMB 19:00, Illinois Fighting Illini @ Wisconsin Badgers: Under 167.5 51.3 % + Illinois Fighting Illini gana 89.2 % (preliminar)
-  - Mercados: Illinois Fighting Illini gana 89.2 % a 1.10 · Under 167.5 51.3 % a 1.86 · Wisconsin Badgers +13.5 50.0 % a 1.91
-- NCAAMB 19:00, TCU Horned Frogs @ Houston Cougars: Over 142.5 51.3 % + Houston Cougars gana 89.5 % (preliminar)
-  - Mercados: Houston Cougars gana 89.5 % a 1.10 · Over 142.5 51.3 % a 1.86 · TCU Horned Frogs +13.5 50.4 % a 1.89
-- NCAAMB 19:30, Auburn Tigers @ Texas A&M Aggies: Texas A&M Aggies gana 62.3 % + Over 164.5 50.4 % (preliminar)
-  - Mercados: Texas A&M Aggies gana 62.3 % a 1.55 · Over 164.5 50.4 % a 1.89 · Texas A&M Aggies -4.5 50.0 % a 1.91
-- NFL 15:30, Washington Commanders @ Jacksonville Jaguars: Over 43.5 51.3 % + Jacksonville Jaguars gana 73.0 % (preliminar)
-  - Mercados: Jacksonville Jaguars gana 73.0 % a 1.32 · Over 43.5 51.3 % a 1.94 · Jacksonville Jaguars -6.5 50.1 % a 1.91
+- NCAAMB 17:00, UCLA Bruins @ Maryland Terrapins: Over 146.5 50.6 % + UCLA Bruins gana 67.4 % (preliminar)
+  - Mercados: UCLA Bruins gana 67.4 % a 1.44 · Over 146.5 50.6 % a 1.89 · Maryland Terrapins +5.5 50.0 % a 1.91
+- NCAAMB 19:00, Vanderbilt Commodores @ Tennessee Volunteers: Vanderbilt Commodores gana 58.2 % + Under 146.5 50.2 % (preliminar)
+  - Mercados: Vanderbilt Commodores gana 58.2 % a 1.65 · Under 146.5 50.2 % a 1.90 · Vanderbilt Commodores -2.5 51.4 % a 1.85
+- NCAAMB 19:00, Illinois Fighting Illini @ Wisconsin Badgers: Over 166.5 50.6 % + Illinois Fighting Illini gana 89.4 % (preliminar)
+  - Mercados: Illinois Fighting Illini gana 89.4 % a 1.10 · Over 166.5 50.6 % a 1.89 · Illinois Fighting Illini -13.5 51.6 % a 1.85
+- NCAAMB 19:00, TCU Horned Frogs @ Houston Cougars: Over 142.5 50.4 % + Houston Cougars gana 89.1 % (preliminar)
+  - Mercados: Houston Cougars gana 89.1 % a 1.10 · Over 142.5 50.4 % a 1.89 · TCU Horned Frogs +13.5 51.3 % a 1.86
+- NCAAMB 19:30, Auburn Tigers @ Texas A&M Aggies: Texas A&M Aggies gana 62.3 % + Over 163.5 50.6 % (preliminar)
+  - Mercados: Texas A&M Aggies gana 62.3 % a 1.55 · Over 163.5 50.6 % a 1.89 · Texas A&M Aggies -4.5 50.0 % a 1.91
+- NFL 15:30, Washington Commanders @ Jacksonville Jaguars: Over 43.5 51.3 % + Jacksonville Jaguars gana 72.8 % (preliminar)
+  - Mercados: Jacksonville Jaguars gana 72.8 % a 1.32 · Over 43.5 51.3 % a 1.94 · Jacksonville Jaguars -6.5 50.1 % a 1.91
 - NFL 19:00, Kansas City Chiefs @ Los Angeles Chargers: Over 43.5 50.8 % + Kansas City Chiefs gana 75.8 % (preliminar)
   - Mercados: Kansas City Chiefs gana 75.8 % a 1.27 · Over 43.5 50.8 % a 1.82 · Kansas City Chiefs -7 50.5 % a 1.89
 - NHL 12:00, Montreal Canadiens @ Florida Panthers: Florida Panthers gana 55.1 % + Under 6.5 54.3 % (preliminar)
   - Mercados: Florida Panthers gana 55.1 % a 1.74 · Under 6.5 54.3 % a 1.77 · Montreal Canadiens +1.5 65.8 % a 1.46 · Florida Panthers: Under 3.5 53.4 % · Montreal Canadiens: Under 3.5 61.8 %
 - NHL 14:30, Edmonton Oilers @ Detroit Red Wings: Edmonton Oilers gana 56.4 % + Over 5.5 55.1 % (preliminar)
   - Mercados: Edmonton Oilers gana 56.4 % a 1.70 · Over 5.5 55.1 % a 1.74 · Detroit Red Wings +1.5 65.8 % a 1.46 · Detroit Red Wings: Under 3.5 66.7 % · Edmonton Oilers: Under 3.5 54.7 %
-- NHL 18:00, Buffalo Sabres @ Tampa Bay Lightning: Under 6.5 55.1 % + Tampa Bay Lightning gana 53.2 % (preliminar)
-  - Mercados: Tampa Bay Lightning gana 53.2 % a 1.80 · Under 6.5 55.1 % a 1.74 · Buffalo Sabres +1.5 68.5 % a 1.40 · Tampa Bay Lightning: Under 3.5 51.9 % · Buffalo Sabres: Under 3.5 62.5 %
+- NHL 18:00, Buffalo Sabres @ Tampa Bay Lightning: Under 6.5 54.3 % + Tampa Bay Lightning gana 52.2 % (preliminar)
+  - Mercados: Tampa Bay Lightning gana 52.2 % a 1.83 · Under 6.5 54.3 % a 1.77 · Buffalo Sabres +1.5 68.5 % a 1.40 · Tampa Bay Lightning: Under 3.5 51.9 % · Buffalo Sabres: Under 3.5 62.5 %
 - NHL 18:00, Ottawa Senators @ Washington Capitals: Washington Capitals gana 55.1 % + Over 5.5 55.1 % (preliminar)
   - Mercados: Washington Capitals gana 55.1 % a 1.74 · Over 5.5 55.1 % a 1.74 · Ottawa Senators +1.5 67.5 % a 1.42 · Washington Capitals: Under 3.5 54.2 % · Ottawa Senators: Under 3.5 60.7 %
 - NHL 18:00, Nashville Predators @ Carolina Hurricanes: Over 6.5 50.4 % + Carolina Hurricanes gana 75.1 % (preliminar)
@@ -365,44 +275,44 @@ Actualizado 2027-01-01 20:54 CDMX. El análisis completo de cada partido está e
   - Mercados: Columbus Blue Jackets gana 56.4 % a 1.70 · Over 6.5 50.0 % a 1.91 · Boston Bruins +1.5 64.5 % a 1.49 · Columbus Blue Jackets: Under 3.5 55.1 % · Boston Bruins: Under 3.5 61.4 %
 - NHL 18:00, St. Louis Blues @ Minnesota Wild: Minnesota Wild gana 58.3 % + Under 6.5 52.6 % (preliminar)
   - Mercados: Minnesota Wild gana 58.3 % a 1.65 · Under 6.5 52.6 % a 1.82 · St. Louis Blues +1.5 63.1 % a 1.52 · Minnesota Wild: Under 3.5 54.4 % · St. Louis Blues: Under 3.5 64.5 %
-- NHL 18:00, Calgary Flames @ Winnipeg Jets: Winnipeg Jets gana 60.9 % + Under 6.5 54.3 % (preliminar)
-  - Mercados: Winnipeg Jets gana 60.9 % a 1.57 · Under 6.5 54.3 % a 1.77 · Calgary Flames +1.5 61.6 % a 1.56 · Winnipeg Jets: Over 3.5 51.9 % · Calgary Flames: Under 3.5 64.4 %
-- NHL 18:00, Toronto Maple Leafs @ San Jose Sharks: Toronto Maple Leafs gana 57.2 % + Under 6.5 51.1 % (preliminar)
-  - Mercados: Toronto Maple Leafs gana 57.2 % a 1.68 · Under 6.5 51.1 % a 1.87 · San Jose Sharks +1.5 64.5 % a 1.49 · San Jose Sharks: Under 3.5 62.9 % · Toronto Maple Leafs: Under 3.5 53.8 %
-- NHL 19:00, Chicago Blackhawks @ Dallas Stars: Over 5.5 53.2 % + Dallas Stars gana 72.6 % (preliminar)
-  - Mercados: Dallas Stars gana 72.6 % a 1.32 · Over 5.5 53.2 % a 1.80 · Dallas Stars -1.5 50.4 % a 1.89 · Dallas Stars: Over 3.5 58.6 % · Chicago Blackhawks: Under 3.5 80.4 %
-- NHL 20:00, New Jersey Devils @ Los Angeles Kings: Los Angeles Kings gana 50.0 % + Over 6.5 50.0 % (preliminar)
-  - Mercados: Los Angeles Kings gana 50.0 % a 1.91 · Over 6.5 50.0 % a 1.91 · New Jersey Devils +1.5 70.0 % a 1.37 · Los Angeles Kings: Under 3.5 56.6 % · New Jersey Devils: Under 3.5 63.6 %
-- NHL 21:00, Vancouver Canucks @ Utah Mammoth: Under 6.5 54.3 % + Utah Mammoth gana 73.4 % (preliminar)
-  - Mercados: Utah Mammoth gana 73.4 % a 1.31 · Under 6.5 54.3 % a 1.77 · Utah Mammoth -1.5 52.2 % a 1.83 · Utah Mammoth: Over 3.5 63.9 % · Vancouver Canucks: Under 3.5 83.5 %
+- NHL 18:00, Calgary Flames @ Winnipeg Jets: Winnipeg Jets gana 60.9 % + Under 6.5 53.2 % (preliminar)
+  - Mercados: Winnipeg Jets gana 60.9 % a 1.57 · Under 6.5 53.2 % a 1.80 · Calgary Flames +1.5 61.6 % a 1.56 · Winnipeg Jets: Over 3.5 51.9 % · Calgary Flames: Under 3.5 64.4 %
+- NHL 18:00, Toronto Maple Leafs @ San Jose Sharks: Toronto Maple Leafs gana 56.4 % + Under 6.5 51.7 % (preliminar)
+  - Mercados: Toronto Maple Leafs gana 56.4 % a 1.70 · Under 6.5 51.7 % a 1.85 · San Jose Sharks +1.5 64.5 % a 1.49 · San Jose Sharks: Under 3.5 62.9 % · Toronto Maple Leafs: Under 3.5 53.8 %
+- NHL 19:00, Chicago Blackhawks @ Dallas Stars: Over 5.5 53.2 % + Dallas Stars gana 71.8 % (preliminar)
+  - Mercados: Dallas Stars gana 71.8 % a 1.34 · Over 5.5 53.2 % a 1.80 · Chicago Blackhawks +1.5 50.4 % a 1.89 · Dallas Stars: Over 3.5 58.6 % · Chicago Blackhawks: Under 3.5 80.4 %
+- NHL 20:00, New Jersey Devils @ Los Angeles Kings: Over 6.5 51.1 % + Los Angeles Kings gana 50.0 % (preliminar)
+  - Mercados: Los Angeles Kings gana 50.0 % a 1.91 · Over 6.5 51.1 % a 1.87 · New Jersey Devils +1.5 69.6 % a 1.38 · Los Angeles Kings: Under 3.5 56.6 % · New Jersey Devils: Under 3.5 63.6 %
+- NHL 21:00, Vancouver Canucks @ Utah Mammoth: Under 6.5 55.1 % + Utah Mammoth gana 74.1 % (preliminar)
+  - Mercados: Utah Mammoth gana 74.1 % a 1.29 · Under 6.5 55.1 % a 1.74 · Utah Mammoth -1.5 54.3 % a 1.77 · Utah Mammoth: Over 3.5 63.9 % · Vancouver Canucks: Under 3.5 83.5 %
 - NHL 21:00, Colorado Avalanche @ Vegas Golden Knights: Colorado Avalanche gana 55.1 % + Under 6.5 51.7 % (preliminar)
   - Mercados: Colorado Avalanche gana 55.1 % a 1.74 · Under 6.5 51.7 % a 1.85 · Vegas Golden Knights +1.5 66.4 % a 1.44 · Vegas Golden Knights: Under 3.5 64.1 % · Colorado Avalanche: Under 3.5 52.1 %
 - NHL 21:00, New York Islanders @ Seattle Kraken: New York Islanders gana 54.3 % + Under 6.5 54.3 % (preliminar)
   - Mercados: New York Islanders gana 54.3 % a 1.77 · Under 6.5 54.3 % a 1.77 · Seattle Kraken +1.5 66.9 % a 1.44 · Seattle Kraken: Under 3.5 64.7 % · New York Islanders: Under 3.5 55.2 %
-- PREMIER 06:30, Manchester United @ Brighton & Hove Albion: Under 3.5 58.6 % + Brighton & Hove Albion gana 54.5 % (preliminar)
-  - Mercados: Brighton & Hove Albion gana 54.5 % a 1.77 · Under 3.5 58.6 % a 1.62 · Brighton & Hove Albion -0.5 53.8 % a 1.71
-- PREMIER 09:00, Hull City @ Sunderland: Under 2.5 60.4 % + Sunderland gana 48.1 % (preliminar)
-  - Mercados: Sunderland gana 48.1 % a 2.00 · Under 2.5 60.4 % a 1.57 · Hull City +0.5 51.5 % a 1.80
-- PREMIER 09:00, Fulham @ Nottingham Forest: Under 2.5 52.6 % + Nottingham Forest gana 51.8 % (preliminar)
-  - Mercados: Nottingham Forest gana 51.8 % a 1.87 · Under 2.5 52.6 % a 1.80 · Nottingham Forest -0.5 51.9 % a 1.77
-- PREMIER 09:00, Coventry City @ Liverpool: Over 3.5 51.1 % + Liverpool gana 79.5 % (preliminar)
-  - Mercados: Liverpool gana 79.5 % a 1.22 · Over 3.5 51.1 % a 1.87 · Liverpool -1.5 58.6 % a 1.59
-- PREMIER 09:00, Crystal Palace @ Brentford: Brentford gana 61.6 % + Over 2.5 59.7 % (preliminar)
-  - Mercados: Brentford gana 61.6 % a 1.57 · Over 2.5 59.7 % a 1.59 · Brentford -0.5 60.6 % a 1.53
-- PREMIER 09:00, Ipswich Town @ Arsenal: Under 3.5 54.1 % + Arsenal gana 84.7 % (preliminar)
-  - Mercados: Arsenal gana 84.7 % a 1.15 · Under 3.5 54.1 % a 1.74 · Ipswich Town +2.5 55.8 % a 1.67
-- PREMIER 11:30, Aston Villa @ AFC Bournemouth: Over 2.5 60.2 % + AFC Bournemouth gana 43.6 % (preliminar)
-  - Mercados: AFC Bournemouth gana 43.6 % a 2.20 · Over 2.5 60.2 % a 1.59 · Aston Villa +0.5 55.8 % a 1.67
-- SERIEA 05:30, Genoa @ Cagliari: Under 2.5 60.4 % + Cagliari gana 35.7 % (preliminar)
-  - Mercados: Cagliari gana 35.7 % a 2.60 · Under 2.5 60.4 % a 1.57 · Genoa +0.5 63.7 % a 1.46
-- SERIEA 08:00, Lazio @ Fiorentina: Over 2.5 59.7 % + Lazio gana 47.1 % (preliminar)
-  - Mercados: Lazio gana 47.1 % a 2.00 · Over 2.5 59.7 % a 1.59 · Fiorentina +0.5 52.5 % a 1.77
+- PREMIER 06:30, Manchester United @ Brighton & Hove Albion: Under 3.5 56.9 % + Brighton & Hove Albion gana 54.5 % (preliminar)
+  - Mercados: Brighton & Hove Albion gana 54.5 % a 1.77 · Under 3.5 56.9 % a 1.67 · Brighton & Hove Albion -0.5 53.8 % a 1.71
+- PREMIER 09:00, Hull City @ Sunderland: Over 1.5 62.1 % + Sunderland gana 48.3 % (preliminar)
+  - Mercados: Sunderland gana 48.3 % a 2.00 · Over 1.5 62.1 % a 1.53 · Hull City +0.5 52.5 % a 1.77
+- PREMIER 09:00, Fulham @ Nottingham Forest: Under 2.5 53.2 % + Nottingham Forest gana 50.6 % (preliminar)
+  - Mercados: Nottingham Forest gana 50.6 % a 1.91 · Under 2.5 53.2 % a 1.80 · Nottingham Forest -0.5 50.9 % a 1.80
+- PREMIER 09:00, Coventry City @ Liverpool: Over 3.5 50.0 % + Liverpool gana 79.0 % (preliminar)
+  - Mercados: Liverpool gana 79.0 % a 1.24 · Over 3.5 50.0 % a 1.91 · Liverpool -1.5 57.8 % a 1.61
+- PREMIER 09:00, Crystal Palace @ Brentford: Brentford gana 62.3 % + Over 2.5 57.8 % (preliminar)
+  - Mercados: Brentford gana 62.3 % a 1.56 · Over 2.5 57.8 % a 1.65 · Brentford -0.5 61.3 % a 1.51
+- PREMIER 09:00, Ipswich Town @ Arsenal: Under 3.5 55.6 % + Arsenal gana 84.5 % (preliminar)
+  - Mercados: Arsenal gana 84.5 % a 1.15 · Under 3.5 55.6 % a 1.71 · Ipswich Town +2.5 58.1 % a 1.59
+- PREMIER 11:30, Aston Villa @ AFC Bournemouth: Under 3.5 59.7 % + AFC Bournemouth gana 43.6 % (preliminar)
+  - Mercados: AFC Bournemouth gana 43.6 % a 2.20 · Under 3.5 59.7 % a 1.59 · Aston Villa +0.5 56.6 % a 1.65
+- SERIEA 05:30, Genoa @ Cagliari: Under 2.5 60.7 % + Cagliari gana 35.1 % (preliminar)
+  - Mercados: Cagliari gana 35.1 % a 2.65 · Under 2.5 60.7 % a 1.56 · Genoa +0.5 63.8 % a 1.44
+- SERIEA 08:00, Lazio @ Fiorentina: Under 3.5 58.1 % + Lazio gana 48.2 % (preliminar)
+  - Mercados: Lazio gana 48.2 % a 1.95 · Under 3.5 58.1 % a 1.62 · Fiorentina +0.5 51.5 % a 1.80
 - SERIEA 08:00, Venezia @ Torino: Under 2.5 52.6 % + Torino gana 42.4 % (preliminar)
-  - Mercados: Torino gana 42.4 % a 2.20 · Under 2.5 52.6 % a 1.80 · Venezia +0.5 57.2 % a 1.61
-- SERIEA 11:00, Frosinone @ AS Roma: Under 4.5 53.7 % + AS Roma gana 66.5 % (preliminar)
-  - Mercados: AS Roma gana 66.5 % a 1.44 · Under 4.5 53.7 % a 1.77 · Frosinone +1.5 52.5 % a 1.77
-- SERIEA 13:45, AC Milan @ Monza: Over 2.5 53.7 % + AC Milan gana 52.5 % (preliminar)
-  - Mercados: AC Milan gana 52.5 % a 1.80 · Over 2.5 53.7 % a 1.77 · AC Milan -0.5 52.9 % a 1.74
+  - Mercados: Torino gana 42.4 % a 2.20 · Under 2.5 52.6 % a 1.80 · Venezia +0.5 57.8 % a 1.61
+- SERIEA 11:00, Frosinone @ AS Roma: Under 4.5 52.6 % + AS Roma gana 69.0 % (preliminar)
+  - Mercados: AS Roma gana 69.0 % a 1.39 · Under 4.5 52.6 % a 1.80 · Frosinone +1.5 50.5 % a 1.83
+- SERIEA 13:45, AC Milan @ Monza: AC Milan gana 51.4 % + Over 2.5 50.5 % (preliminar)
+  - Mercados: AC Milan gana 51.4 % a 1.83 · Over 2.5 50.5 % a 1.87 · AC Milan -0.5 51.5 % a 1.80
 - SHL 08:15, IF Malmö Redhawks @ Djurgårdens IF: Djurgårdens IF gana 58.8 % + Under 6.5 78.6 % (EN REVISIÓN)
   - Mercados: Djurgårdens IF gana 58.8 % · Under 6.5 78.6 % · IF Malmö Redhawks +1.5 65.1 % · Djurgårdens IF: Over 2.5 57.5 % · IF Malmö Redhawks: Under 2.5 54.9 %
 - SHL 08:15, Timrå IK @ Färjestad BK: Färjestad BK gana 58.8 % + Under 6.5 78.5 % (EN REVISIÓN)
@@ -417,22 +327,248 @@ Actualizado 2027-01-01 20:54 CDMX. El análisis completo de cada partido está e
   - Mercados: Skellefteå AIK gana 58.8 % · Under 6.5 78.5 % · Örebro HK +1.5 65.1 % · Skellefteå AIK: Over 2.5 57.5 % · Örebro HK: Under 2.5 54.9 %
 - SHL 11:00, HV 71 @ Växjö Lakers HC: Växjö Lakers HC gana 58.8 % + Under 6.5 78.5 % (EN REVISIÓN)
   - Mercados: Växjö Lakers HC gana 58.8 % · Under 6.5 78.5 % · HV 71 +1.5 65.1 % · Växjö Lakers HC: Over 2.5 57.5 % · HV 71: Under 2.5 54.9 %
+- WTA 16:00, Elizabeth Mandlik @ Yeonwoo Ku: pendiente (preliminar)
+- WTA 16:00, Anna Siskova @ Mary Stoiana: pendiente (preliminar)
+- WTA 16:00, Mai Hontama @ Guiomar Maristany Zuleta De Reales: pendiente (preliminar)
+- WTA 17:30, Caroline Dolehide @ Oksana Selekhmeteva: Caroline Dolehide gana 53.9 % + Under 22.5 57.1 % (EN REVISIÓN)
+  - Mercados: Caroline Dolehide gana 53.9 % · Under 22.5 57.1 % · Oksana Selekhmeteva +1.5 50.5 %
+- WTA 17:30, Aishi Das @ Lisa Pigato: pendiente (preliminar)
+- WTA 17:30, TBD @ Nadia Podoroska: pendiente (preliminar)
+- WTA 19:00, TBD @ Anastasia Potapova: pendiente (preliminar)
+- WTA 19:00, Daria Kasatkina @ Kamilla Rakhimova: Kamilla Rakhimova gana 57.4 % + Under 22.5 59.8 % (EN REVISIÓN)
+  - Mercados: Kamilla Rakhimova gana 57.4 % · Under 22.5 59.8 % · Daria Kasatkina +2.5 50.1 %
 - WTA 20:00, Kimberly Birrell @ Ashlyn Krueger: Ashlyn Krueger gana 64.8 % + Under 22.5 56.8 % (EN REVISIÓN)
   - Mercados: Ashlyn Krueger gana 64.8 % · Under 22.5 56.8 % · Ashlyn Krueger -3.5 50.4 %
-- WTA 23:00, Daria Snigur @ TBD: pendiente (preliminar)
-- WTA 23:00, TBD @ Anastasia Potapova: pendiente (preliminar)
-- WTA 23:00, Magdalena Frech @ Nikola Bartunkova: Nikola Bartunkova gana 62.3 % + Under 22.5 57.9 % (EN REVISIÓN)
-  - Mercados: Nikola Bartunkova gana 62.3 % · Under 22.5 57.9 % · Magdalena Frech +3.5 52.4 %
-- WTA 23:00, TBD @ Maya Joint: pendiente (preliminar)
-- WTA 23:00, Daria Kasatkina @ Kamilla Rakhimova: Kamilla Rakhimova gana 57.4 % + Under 22.5 59.8 % (EN REVISIÓN)
-  - Mercados: Kamilla Rakhimova gana 57.4 % · Under 22.5 59.8 % · Daria Kasatkina +2.5 50.1 %
-- WTA 23:00, Elena-Gabriela Ruse @ Alycia Parks: Elena-Gabriela Ruse gana 59.3 % + Under 22.5 57.9 % (EN REVISIÓN)
-  - Mercados: Elena-Gabriela Ruse gana 59.3 % · Under 22.5 57.9 % · Elena-Gabriela Ruse -2.5 50.9 %
-- WTA 23:00, Cristina Bucsa @ Emerson Jones: Cristina Bucsa gana 58.8 % + Under 22.5 62.1 % (EN REVISIÓN)
+- WTA 20:30, Cristina Bucsa @ Emerson Jones: Cristina Bucsa gana 58.8 % + Under 22.5 62.1 % (EN REVISIÓN)
   - Mercados: Cristina Bucsa gana 58.8 % · Under 22.5 62.1 % · Cristina Bucsa -2.5 50.7 %
-- WTA 23:00, Elizabeth Mandlik @ Yeonwoo Ku: pendiente (preliminar)
+- WTA 22:00, TBD @ Maya Joint: pendiente (preliminar)
+- WTA 22:00, Elena-Gabriela Ruse @ Alycia Parks: Elena-Gabriela Ruse gana 59.3 % + Under 22.5 57.9 % (EN REVISIÓN)
+  - Mercados: Elena-Gabriela Ruse gana 59.3 % · Under 22.5 57.9 % · Elena-Gabriela Ruse -2.5 50.9 %
+- WTA 23:30, Magdalena Frech @ Nikola Bartunkova: Nikola Bartunkova gana 62.3 % + Under 22.5 57.9 % (EN REVISIÓN)
+  - Mercados: Nikola Bartunkova gana 62.3 % · Under 22.5 57.9 % · Magdalena Frech +3.5 52.4 %
+
+## 2027-01-03
+
+**Los mejores del día** (1,000 MXN cada uno, tope 3,000 al día: si hay más de 3, van los primeros 3)
+1. NFL, 15:25 h, Detroit Lions @ Chicago Bears. **Under 49.5**: 56.8 % de probabilidad, momio 1.87 (-115) en DraftKings, EV +6.3 %. Conviene desde 1.76 (-132). Monto: 1,000 MXN. _(preliminar)_
+2. NFL, 12:00 h, Minnesota Vikings @ New York Jets. **Under 38.5**: 56.5 % de probabilidad, momio 1.89 (-113) en DraftKings, EV +6.5 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN. _(preliminar)_
+3. NFL, 19:20 h, Denver Broncos @ New England Patriots. **Under 38.5**: 54.5 % de probabilidad, momio 1.96 (-104) en DraftKings, EV +7.0 %. Conviene desde 1.84 (-119). Monto: 1,000 MXN. _(preliminar)_
+
+**Todos los partidos, con todos sus mercados**
+- AHL 13:00, Calgary Wranglers @ Manitoba Moose: Manitoba Moose gana 50.9 % + Under 6.5 56.9 % (EN REVISIÓN)
+  - Mercados: Manitoba Moose gana 50.9 % · Under 6.5 56.9 % · Calgary Wranglers +1.5 70.1 % · Manitoba Moose: Under 3.5 63.1 % · Calgary Wranglers: Under 3.5 64.5 %
+- AHL 14:00, Cleveland Monsters @ Hershey Bears: Hershey Bears gana 60.3 % + Under 6.5 56.9 % (EN REVISIÓN)
+  - Mercados: Hershey Bears gana 60.3 % · Under 6.5 56.9 % · Cleveland Monsters +1.5 66.1 % · Hershey Bears: Under 3.5 57.1 % · Cleveland Monsters: Under 3.5 66.5 %
+- AHL 14:00, Hartford Wolf Pack @ Laval Rocket: Laval Rocket gana 59.3 % + Under 6.5 56.9 % (EN REVISIÓN)
+  - Mercados: Laval Rocket gana 59.3 % · Under 6.5 56.9 % · Hartford Wolf Pack +1.5 67.0 % · Laval Rocket: Under 3.5 60.7 % · Hartford Wolf Pack: Under 3.5 72.8 %
+- AHL 14:00, Syracuse Crunch @ Utica Comets: Utica Comets gana 50.4 % + Under 6.5 56.9 % (EN REVISIÓN)
+  - Mercados: Utica Comets gana 50.4 % · Under 6.5 56.9 % · Syracuse Crunch +1.5 70.7 % · Utica Comets: Under 3.5 66.0 % · Syracuse Crunch: Under 3.5 70.3 %
+- AHL 14:05, Wilkes-Barre/Scranton Penguins @ Springfield Thunderbirds: Wilkes-Barre/Scranton Penguins gana 53.0 % + Under 6.5 56.9 % (EN REVISIÓN)
+  - Mercados: Wilkes-Barre/Scranton Penguins gana 53.0 % · Under 6.5 56.9 % · Springfield Thunderbirds +1.5 72.5 % · Springfield Thunderbirds: Under 3.5 64.4 % · Wilkes-Barre/Scranton Penguins: Under 3.5 61.1 %
+- AHL 17:00, Henderson Silver Knights @ Abbotsford Canucks: Henderson Silver Knights gana 56.6 % + Under 6.5 56.9 % (EN REVISIÓN)
+  - Mercados: Henderson Silver Knights gana 56.6 % · Under 6.5 56.9 % · Abbotsford Canucks +1.5 69.6 % · Abbotsford Canucks: Under 3.5 68.2 % · Henderson Silver Knights: Under 3.5 64.1 %
+- AHL 17:00, Coachella Valley Firebirds @ Ontario Reign: Coachella Valley Firebirds gana 50.2 % + Under 6.5 56.9 % (EN REVISIÓN)
+  - Mercados: Coachella Valley Firebirds gana 50.2 % · Under 6.5 56.9 % · Ontario Reign +1.5 75.4 % · Ontario Reign: Under 3.5 63.5 % · Coachella Valley Firebirds: Under 3.5 63.8 %
+- AHL 17:00, Rockford IceHogs @ Texas Stars: Texas Stars gana 52.3 % + Under 6.5 56.9 % (EN REVISIÓN)
+  - Mercados: Texas Stars gana 52.3 % · Under 6.5 56.9 % · Rockford IceHogs +1.5 69.7 % · Texas Stars: Under 3.5 63.4 % · Rockford IceHogs: Under 3.5 67.4 %
+- AHL 19:10, Colorado Eagles @ Bakersfield Condors: Colorado Eagles gana 55.5 % + Under 6.5 56.9 % (EN REVISIÓN)
+  - Mercados: Colorado Eagles gana 55.5 % · Under 6.5 56.9 % · Bakersfield Condors +1.5 69.2 % · Bakersfield Condors: Under 3.5 63.6 % · Colorado Eagles: Under 3.5 54.7 %
+- ATP 23:00, Adolfo Daniel Vallejo @ Alexander Zverev: Alexander Zverev gana 85.9 % + Under 22.5 63.8 % (EN REVISIÓN)
+  - Mercados: Alexander Zverev gana 85.9 % · Under 22.5 63.8 % · Alexander Zverev -4.5 51.9 %
+- ATP 23:00, Sebastian Baez @ Nuno Borges: Nuno Borges gana 74.8 % + Under 22.5 50.4 % (EN REVISIÓN)
+  - Mercados: Nuno Borges gana 74.8 % · Under 22.5 50.4 % · Sebastian Baez +4.5 54.9 %
+- ATP 23:00, Alexei Popyrin @ Taylor Fritz: Taylor Fritz gana 76.0 % + Over 22.5 54.7 % (EN REVISIÓN)
+  - Mercados: Taylor Fritz gana 76.0 % · Over 22.5 54.7 % · Taylor Fritz -3.5 50.8 %
+- ATP 23:00, Daniil Medvedev @ Denis Shapovalov: Daniil Medvedev gana 69.5 % + Under 22.5 50.8 % (EN REVISIÓN)
+  - Mercados: Daniil Medvedev gana 69.5 % · Under 22.5 50.8 % · Daniil Medvedev -3.5 52.3 %
+- ATP 23:00, Ignacio Buse @ Ugo Humbert: Ugo Humbert gana 64.1 % + Over 22.5 51.2 % (EN REVISIÓN)
+  - Mercados: Ugo Humbert gana 64.1 % · Over 22.5 51.2 % · Ugo Humbert -2.5 53.6 %
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, Arthur Rinderknech @ Quentin Halys: Quentin Halys gana 50.5 % + Over 22.5 64.4 % (EN REVISIÓN)
+  - Mercados: Quentin Halys gana 50.5 % · Over 22.5 64.4 % · Arthur Rinderknech +0.5 52.0 %
+- ATP 23:00, TBD @ Matteo Arnaldi: pendiente (preliminar)
+- ATP 23:00, Learner Tien @ Tomas Machac: Learner Tien gana 64.8 % + Over 22.5 50.8 % (EN REVISIÓN)
+  - Mercados: Learner Tien gana 64.8 % · Over 22.5 50.8 % · Tomas Machac +3.5 53.0 %
+- ATP 23:00, Adrian Mannarino @ Facundo Diaz Acosta: Adrian Mannarino gana 50.9 % + Over 22.5 50.2 % (EN REVISIÓN)
+  - Mercados: Adrian Mannarino gana 50.9 % · Over 22.5 50.2 % · Facundo Diaz Acosta +0.5 50.9 %
+- ATP 23:00, Adam Walton @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ Raphael Collignon: pendiente (preliminar)
+- ATP 23:00, James Duckworth @ Brandon Nakashima: Brandon Nakashima gana 75.1 % + Over 22.5 53.6 % (EN REVISIÓN)
+  - Mercados: Brandon Nakashima gana 75.1 % · Over 22.5 53.6 % · Brandon Nakashima -3.5 50.6 %
+- ATP 23:00, Alex de Minaur @ Thiago Agustin Tirante: Alex de Minaur gana 74.8 % + Under 22.5 52.4 % (EN REVISIÓN)
+  - Mercados: Alex de Minaur gana 74.8 % · Under 22.5 52.4 % · Alex de Minaur -3.5 55.6 %
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- ATP 23:00, TBD @ TBD: pendiente (preliminar)
+- DEL 07:00, Straubing Tigers @ EHC Red Bull München: EHC Red Bull München gana 70.2 % + Under 6.5 58.3 % (EN REVISIÓN)
+  - Mercados: EHC Red Bull München gana 70.2 % · Under 6.5 58.3 % · Straubing Tigers +1.5 53.8 % · EHC Red Bull München: Under 3.5 51.3 % · Straubing Tigers: Under 2.5 52.6 %
+- DEL 09:30, Pinguins Bremerhaven @ Adler Mannheim: Adler Mannheim gana 65.6 % + Under 6.5 58.3 % (EN REVISIÓN)
+  - Mercados: Adler Mannheim gana 65.6 % · Under 6.5 58.3 % · Pinguins Bremerhaven +1.5 58.0 % · Adler Mannheim: Under 3.5 53.8 % · Pinguins Bremerhaven: Under 2.5 51.4 %
+- DEL 09:30, ERC Ingolstadt @ Löwen Frankfurt: ERC Ingolstadt gana 56.0 % + Under 6.5 58.3 % (EN REVISIÓN)
+  - Mercados: ERC Ingolstadt gana 56.0 % · Under 6.5 58.3 % · Löwen Frankfurt +1.5 65.7 % · Löwen Frankfurt: Under 3.5 57.7 % · ERC Ingolstadt: Over 2.5 66.6 %
+- DEL 12:00, Nürnberg Ice Tigers @ Grizzlys Wolfsburg: Nürnberg Ice Tigers gana 52.6 % + Under 6.5 58.3 % (EN REVISIÓN)
+  - Mercados: Nürnberg Ice Tigers gana 52.6 % · Under 6.5 58.3 % · Grizzlys Wolfsburg +1.5 68.5 % · Grizzlys Wolfsburg: Under 3.5 57.2 % · Nürnberg Ice Tigers: Over 2.5 63.8 %
+- LALIGA 07:00, Sevilla @ Villarreal: Under 3.5 60.4 % + Villarreal gana 50.7 % (preliminar)
+  - Mercados: Villarreal gana 50.7 % a 1.91 · Under 3.5 60.4 % a 1.57 · Villarreal -0.5 50.5 % a 1.83
+- LALIGA 09:15, Getafe @ Real Madrid: Over 3.5 51.6 % + Real Madrid gana 90.0 % (preliminar)
+  - Mercados: Real Madrid gana 90.0 % a 1.08 · Over 3.5 51.6 % a 1.83 · Real Madrid -2.5 52.5 % a 1.77
+- LALIGA 11:30, Athletic Club @ Racing Santander: Athletic Club gana 56.6 % + Under 3.5 53.7 % (preliminar)
+  - Mercados: Athletic Club gana 56.6 % a 1.71 · Under 3.5 53.7 % a 1.77 · Athletic Club -0.5 56.1 % a 1.65
+- LALIGA 11:30, Elche @ Málaga: Over 2.5 55.1 % + Málaga gana 38.6 % (preliminar)
+  - Mercados: Málaga gana 38.6 % a 2.50 · Over 2.5 55.1 % a 1.71 · Elche +0.5 60.6 % a 1.53
+- LALIGA 14:00, Deportivo @ Celta Vigo: Under 2.5 53.7 % + Celta Vigo gana 49.4 % (preliminar)
+  - Mercados: Celta Vigo gana 49.4 % a 1.95 · Under 2.5 53.7 % a 1.77 · Celta Vigo -0.5 50.5 % a 1.83
+- LIDOM 15:00, Tigres del Licey @ Leones del Escogido: pendiente (preliminar)
+- LIDOM 15:00, Estrellas Orientales @ Aguilas Cibaenas: pendiente (preliminar)
+- LIGUE1 08:00, Lyon @ Le Mans: Under 2.5 50.5 % + Lyon gana 48.3 % (preliminar)
+  - Mercados: Lyon gana 48.3 % a 2.00 · Under 2.5 50.5 % a 1.87 · Le Mans +0.5 51.5 % a 1.80
+- LIGUE1 10:15, Le Havre AC @ Paris FC: Under 3.5 59.7 % + Paris FC gana 72.5 % (preliminar)
+  - Mercados: Paris FC gana 72.5 % a 1.34 · Under 3.5 59.7 % a 1.59 · Le Havre AC +1.5 50.9 % a 1.80
+- LIGUE1 10:15, Strasbourg @ Lille: Lille gana 50.6 % + Over 2.5 50.5 % (preliminar)
+  - Mercados: Lille gana 50.6 % a 1.91 · Over 2.5 50.5 % a 1.87 · Lille -0.5 50.5 % a 1.83
+- LIGUE1 13:45, Paris Saint-Germain @ Lens: Paris Saint-Germain gana 60.5 % + Under 3.5 54.7 % (preliminar)
+  - Mercados: Paris Saint-Germain gana 60.5 % a 1.61 · Under 3.5 54.7 % a 1.74 · Paris Saint-Germain -0.5 59.9 % a 1.54
+- LMP 18:00, Yaquis de Obregon @ Caneros de los Mochis: pendiente (preliminar)
+- LMP 18:00, Venados de Mazatlan @ Naranjeros de Hermosillo: pendiente (preliminar)
+- LMP 18:00, Aguilas de Mexicali @ Algodoneros de Guasave: pendiente (preliminar)
+- LMP 18:05, Charros de Jalisco @ Tomateros de Culiacan: pendiente (preliminar)
+- LVBP 15:00, Aguilas del Zulia @ Leones del Caracas: pendiente (preliminar)
+- LVBP 17:30, Tiburones de La Guaira @ Tigres de Aragua: pendiente (preliminar)
+- NBA 16:00, Detroit Pistons @ Denver Nuggets: Detroit Pistons gana 51.8 % (EN REVISIÓN)
+  - Mercados: Detroit Pistons gana 51.8 %
+- NBA 16:30, Charlotte Hornets @ Milwaukee Bucks: Charlotte Hornets gana 68.9 % (EN REVISIÓN)
+  - Mercados: Charlotte Hornets gana 68.9 %
+- NBA 17:00, Memphis Grizzlies @ Orlando Magic: Orlando Magic gana 51.3 % (EN REVISIÓN)
+  - Mercados: Orlando Magic gana 51.3 %
+- NBA 18:00, Los Angeles Lakers @ Toronto Raptors: Los Angeles Lakers gana 63.3 % (EN REVISIÓN)
+  - Mercados: Los Angeles Lakers gana 63.3 %
+- NBA 18:00, LA Clippers @ Washington Wizards: Washington Wizards gana 56.0 % (EN REVISIÓN)
+  - Mercados: Washington Wizards gana 56.0 %
+- NBA 18:00, Cleveland Cavaliers @ Houston Rockets: Houston Rockets gana 71.2 % (EN REVISIÓN)
+  - Mercados: Houston Rockets gana 71.2 %
+- NBA 18:00, San Antonio Spurs @ Minnesota Timberwolves: San Antonio Spurs gana 65.9 % (EN REVISIÓN)
+  - Mercados: San Antonio Spurs gana 65.9 %
+- NBA 19:00, Sacramento Kings @ Oklahoma City Thunder: Oklahoma City Thunder gana 91.3 % (EN REVISIÓN)
+  - Mercados: Oklahoma City Thunder gana 91.3 %
+- NCAAMB 13:00, UConn Huskies @ Creighton Bluejays: UConn Huskies gana 62.3 % (EN REVISIÓN)
+  - Mercados: UConn Huskies gana 62.3 %
+- NCAAMB 16:00, St. John's Red Storm @ Butler Bulldogs: St. John's Red Storm gana 75.3 % (EN REVISIÓN)
+  - Mercados: St. John's Red Storm gana 75.3 %
+- NFL 12:00, Los Angeles Rams @ Tampa Bay Buccaneers: Los Angeles Rams gana 62.9 % + Over 40.5 50.8 % (preliminar)
+  - Mercados: Los Angeles Rams gana 62.9 % a 1.53 · Over 40.5 50.8 % a 1.95 · Los Angeles Rams -3.5 51.5 % a 1.85
+- NFL 12:00, Buffalo Bills @ Miami Dolphins: Over 44.5 50.9 % + Buffalo Bills gana 90.8 % (preliminar)
+  - Mercados: Buffalo Bills gana 90.8 % a 1.06 · Over 44.5 50.9 % a 1.95 · Buffalo Bills -15.5 50.8 % a 1.89
+- NFL 12:00, Indianapolis Colts @ Cleveland Browns: Over 41.5 52.0 % + Cleveland Browns gana 71.5 % (preliminar)
+  - Mercados: Cleveland Browns gana 71.5 % a 1.34 · Over 41.5 52.0 % a 1.91 · Indianapolis Colts +6.5 50.1 % a 1.91
+- NFL 12:00, Minnesota Vikings @ New York Jets: Minnesota Vikings gana 62.2 % + Under 38.5 56.5 % (preliminar)
+  - Mercados: Minnesota Vikings gana 62.2 % a 1.54 · Under 38.5 56.5 % a 1.89 · Minnesota Vikings -3.5 50.5 % a 1.89
+- NFL 12:00, New Orleans Saints @ Atlanta Falcons: New Orleans Saints gana 54.5 % + Under 45.5 52.8 % (preliminar)
+  - Mercados: New Orleans Saints gana 54.5 % a 1.76 · Under 45.5 52.8 % a 1.89 · Atlanta Falcons +2.5 51.2 % a 1.87
+- NFL 12:00, New York Giants @ Dallas Cowboys: Dallas Cowboys gana 58.9 % + Under 53.5 54.2 % (preliminar)
+  - Mercados: Dallas Cowboys gana 58.9 % a 1.63 · Under 53.5 54.2 % a 1.83 · New York Giants +3 51.4 % a 1.86
+- NFL 12:00, Pittsburgh Steelers @ Tennessee Titans: Pittsburgh Steelers gana 57.2 % + Under 38.5 52.8 % (preliminar)
+  - Mercados: Pittsburgh Steelers gana 57.2 % a 1.68 · Under 38.5 52.8 % a 1.89 · Pittsburgh Steelers -2.5 51.7 % a 1.85
+- NFL 12:00, Seattle Seahawks @ Carolina Panthers: Seattle Seahawks gana 63.9 % + Over 45.5 51.7 % (preliminar)
+  - Mercados: Seattle Seahawks gana 63.9 % a 1.50 · Over 45.5 51.7 % a 1.92 · Seattle Seahawks -3.5 50.3 % a 1.90
+- NFL 15:05, Las Vegas Raiders @ Arizona Cardinals: Over 46.5 52.0 % + Las Vegas Raiders gana 68.1 % (preliminar)
+  - Mercados: Las Vegas Raiders gana 68.1 % a 1.41 · Over 46.5 52.0 % a 1.91 · Las Vegas Raiders -4.5 51.0 % a 1.88
+- NFL 15:25, Detroit Lions @ Chicago Bears: Under 49.5 56.8 % + Chicago Bears gana 67.3 % (preliminar)
+  - Mercados: Chicago Bears gana 67.3 % a 1.43 · Under 49.5 56.8 % a 1.87 · Detroit Lions +6 51.4 % a 1.86
+- NFL 15:25, Philadelphia Eagles @ San Francisco 49ers: Over 38.5 50.8 % + San Francisco 49ers gana 90.5 % (preliminar)
+  - Mercados: San Francisco 49ers gana 90.5 % a 1.06 · Over 38.5 50.8 % a 1.95 · San Francisco 49ers -15.5 51.2 % a 1.87
+- NFL 19:20, Denver Broncos @ New England Patriots: Denver Broncos gana 57.3 % + Under 38.5 54.5 % (preliminar)
+  - Mercados: Denver Broncos gana 57.3 % a 1.68 · Under 38.5 54.5 % a 1.96 · Denver Broncos -2.5 51.6 % a 1.85
+- NHL 14:00, Edmonton Oilers @ Pittsburgh Penguins: Edmonton Oilers gana 52.7 % + Under 6.5 55.3 % (EN REVISIÓN)
+  - Mercados: Edmonton Oilers gana 52.7 % · Under 6.5 55.3 % · Pittsburgh Penguins +1.5 69.7 % · Pittsburgh Penguins: Under 3.5 60.0 % · Edmonton Oilers: Under 3.5 55.4 %
+- NHL 17:00, Columbus Blue Jackets @ New York Rangers: New York Rangers gana 65.8 % + Under 6.5 55.3 % (EN REVISIÓN)
+  - Mercados: New York Rangers gana 65.8 % · Under 6.5 55.3 % · Columbus Blue Jackets +1.5 58.9 % · New York Rangers: Over 3.5 51.7 % · Columbus Blue Jackets: Under 3.5 70.4 %
+- NHL 18:00, Calgary Flames @ St. Louis Blues: St. Louis Blues gana 65.8 % + Under 6.5 55.3 % (EN REVISIÓN)
+  - Mercados: St. Louis Blues gana 65.8 % · Under 6.5 55.3 % · Calgary Flames +1.5 58.9 % · St. Louis Blues: Over 3.5 51.4 % · Calgary Flames: Under 3.5 70.6 %
+- NHL 19:00, Philadelphia Flyers @ Anaheim Ducks: Anaheim Ducks gana 60.8 % + Under 6.5 55.3 % (EN REVISIÓN)
+  - Mercados: Anaheim Ducks gana 60.8 % · Under 6.5 55.3 % · Philadelphia Flyers +1.5 64.0 % · Anaheim Ducks: Under 3.5 52.7 % · Philadelphia Flyers: Under 3.5 67.7 %
+- NHL 19:00, Vancouver Canucks @ Seattle Kraken: Seattle Kraken gana 63.6 % + Under 6.5 55.3 % (EN REVISIÓN)
+  - Mercados: Seattle Kraken gana 63.6 % · Under 6.5 55.3 % · Vancouver Canucks +1.5 61.5 % · Seattle Kraken: Under 3.5 52.1 % · Vancouver Canucks: Under 3.5 70.8 %
+- PREMIER 08:00, Newcastle United @ Chelsea: Under 3.5 60.2 % + Chelsea gana 54.7 % (preliminar)
+  - Mercados: Chelsea gana 54.7 % a 1.77 · Under 3.5 60.2 % a 1.59 · Chelsea -0.5 53.8 % a 1.71
+- PREMIER 10:30, Tottenham Hotspur @ Manchester City: Over 2.5 59.4 % + Manchester City gana 57.1 % (preliminar)
+  - Mercados: Manchester City gana 57.1 % a 1.69 · Over 2.5 59.4 % a 1.61 · Manchester City -0.5 56.6 % a 1.65
+- SERIEA 05:30, Sassuolo @ Internazionale: Over 3.5 52.0 % + Internazionale gana 78.1 % (preliminar)
+  - Mercados: Internazionale gana 78.1 % a 1.22 · Over 3.5 52.0 % a 1.80 · Internazionale -1.5 57.2 % a 1.61
+- SERIEA 08:00, Atalanta @ Udinese: Over 2.5 57.8 % + Atalanta gana 46.0 % (preliminar)
+  - Mercados: Atalanta gana 46.0 % a 2.05 · Over 2.5 57.8 % a 1.65 · Udinese +0.5 52.9 % a 1.74
+- SERIEA 08:00, Lecce @ Como: Under 3.5 56.9 % + Como gana 77.4 % (preliminar)
+  - Mercados: Como gana 77.4 % a 1.24 · Under 3.5 56.9 % a 1.67 · Como -1.5 53.8 % a 1.71
+- SERIEA 11:00, Napoli @ Parma: Over 2.5 57.2 % + Napoli gana 68.9 % (preliminar)
+  - Mercados: Napoli gana 68.9 % a 1.39 · Over 2.5 57.2 % a 1.65 · Parma +1.5 55.2 % a 1.67
+- SERIEA 13:45, Juventus @ Bologna: Under 2.5 55.1 % + Juventus gana 48.4 % (preliminar)
+  - Mercados: Juventus gana 48.4 % a 1.95 · Under 2.5 55.1 % a 1.71 · Bologna +0.5 51.5 % a 1.80
+- WTA 01:00, Daria Snigur @ TBD: pendiente (preliminar)
+- WTA 23:00, Zeynep Sonmez @ Peyton Stearns: Peyton Stearns gana 60.1 % + Under 22.5 58.7 % (EN REVISIÓN)
+  - Mercados: Peyton Stearns gana 60.1 % · Under 22.5 58.7 % · Peyton Stearns -2.5 52.0 %
+- WTA 23:00, Katie Boulter @ Tatjana Maria: Katie Boulter gana 67.2 % + Under 22.5 61.1 % (EN REVISIÓN)
+  - Mercados: Katie Boulter gana 67.2 % · Under 22.5 61.1 % · Katie Boulter -3.5 52.8 %
+- WTA 23:00, Liudmila Samsonova @ Ann Li: Ann Li gana 58.8 % + Under 22.5 55.2 % (EN REVISIÓN)
+  - Mercados: Ann Li gana 58.8 % · Under 22.5 55.2 % · Liudmila Samsonova +2.5 50.2 %
+- WTA 23:00, Taylah Preston @ TBD: pendiente (preliminar)
+- WTA 23:00, Anhelina Kalinina @ Jasmine Paolini: Jasmine Paolini gana 64.0 % + Under 22.5 60.1 % (EN REVISIÓN)
+  - Mercados: Jasmine Paolini gana 64.0 % · Under 22.5 60.1 % · Jasmine Paolini -3.5 50.5 %
+- WTA 23:00, Lilli Tagger @ TBD: pendiente (preliminar)
+- WTA 23:00, TBD @ Yuliia Starodubtseva: pendiente (preliminar)
+- WTA 23:00, Sara Bejlek @ Ekaterina Alexandrova: Ekaterina Alexandrova gana 59.0 % + Under 22.5 59.1 % (EN REVISIÓN)
+  - Mercados: Ekaterina Alexandrova gana 59.0 % · Under 22.5 59.1 % · Ekaterina Alexandrova -2.5 50.7 %
+- WTA 23:00, Sonay Kartal @ TBD: pendiente (preliminar)
+- WTA 23:00, Lanlana Tararudee @ Kaitlin Quevedo: Kaitlin Quevedo gana 52.9 % + Under 22.5 56.6 % (EN REVISIÓN)
+  - Mercados: Kaitlin Quevedo gana 52.9 % · Under 22.5 56.6 % · Lanlana Tararudee +1.5 51.5 %
+- WTA 23:00, Darja Vidmanova @ Sinja Kraus: Darja Vidmanova gana 50.7 % + Under 22.5 57.0 % (EN REVISIÓN)
+  - Mercados: Darja Vidmanova gana 50.7 % · Under 22.5 57.0 % · Sinja Kraus +0.5 50.5 %
+- WTA 23:00, Camila Osorio @ Catherine McNally: Catherine McNally gana 50.7 % + Under 22.5 58.3 % (EN REVISIÓN)
+  - Mercados: Catherine McNally gana 50.7 % · Under 22.5 58.3 % · Camila Osorio +0.5 50.4 %
+- WTA 23:00, TBD @ Janice Tjen: pendiente (preliminar)
+- WTA 23:00, Alexandra Eala @ TBD: pendiente (preliminar)
+- WTA 23:00, Tereza Valentova @ Antonia Ruzic: Tereza Valentova gana 58.1 % + Under 22.5 59.5 % (EN REVISIÓN)
+  - Mercados: Tereza Valentova gana 58.1 % · Under 22.5 59.5 % · Tereza Valentova -2.5 50.0 %
+- WTA 23:00, Anna Blinkova @ Sloane Stephens: Anna Blinkova gana 53.1 % + Under 22.5 59.4 % (EN REVISIÓN)
+  - Mercados: Anna Blinkova gana 53.1 % · Under 22.5 59.4 % · Sloane Stephens +1.5 51.1 %
+- WTA 23:00, TBD @ Alina Charaeva: pendiente (preliminar)
+- WTA 23:00, Julieta Pareja @ Wang Xinyu: Wang Xinyu gana 69.5 % + Under 22.5 57.0 % (EN REVISIÓN)
+  - Mercados: Wang Xinyu gana 69.5 % · Under 22.5 57.0 % · Wang Xinyu -3.5 54.6 %
+- WTA 23:00, Valentina Ivanov @ TBD: pendiente (preliminar)
+- WTA 23:00, Bianca Andreescu @ Elina Svitolina: Elina Svitolina gana 73.5 % + Under 22.5 58.5 % (EN REVISIÓN)
+  - Mercados: Elina Svitolina gana 73.5 % · Under 22.5 58.5 % · Elina Svitolina -4.5 50.1 %
+- WTA 23:00, Harriet Dart @ TBD: pendiente (preliminar)
+- WTA 23:00, Wang Xiyu @ Magda Linette: Wang Xiyu gana 59.0 % + Under 22.5 55.3 % (EN REVISIÓN)
+  - Mercados: Wang Xiyu gana 59.0 % · Under 22.5 55.3 % · Wang Xiyu -2.5 50.2 %
+- WTA 23:00, Iva Jovic @ Claire Liu: Iva Jovic gana 75.0 % + Under 22.5 70.1 % (EN REVISIÓN)
+  - Mercados: Iva Jovic gana 75.0 % · Under 22.5 70.1 % · Iva Jovic -4.5 52.0 %
+- WTA 23:00, Sofia Kenin @ Katie Volynets: Katie Volynets gana 59.7 % + Under 22.5 57.2 % (EN REVISIÓN)
+  - Mercados: Katie Volynets gana 59.7 % · Under 22.5 57.2 % · Katie Volynets -2.5 51.3 %
 - WTA 23:00, TBD @ TBD: pendiente (preliminar)
 - WTA 23:00, TBD @ TBD: pendiente (preliminar)
 - WTA 23:00, TBD @ TBD: pendiente (preliminar)
-- WTA 23:00, Anna Siskova @ Mary Stoiana: pendiente (preliminar)
-- WTA 23:00, Mai Hontama @ Guiomar Maristany Zuleta De Reales: pendiente (preliminar)
+- WTA 23:00, TBD @ TBD: pendiente (preliminar)
+- WTA 23:00, TBD @ TBD: pendiente (preliminar)
+- WTA 23:00, TBD @ TBD: pendiente (preliminar)
+- WTA 23:00, TBD @ TBD: pendiente (preliminar)
+- WTA 23:00, TBD @ TBD: pendiente (preliminar)
+- WTA 23:00, TBD @ TBD: pendiente (preliminar)
+- WTA 23:00, TBD @ TBD: pendiente (preliminar)
+- WTA 23:00, TBD @ TBD: pendiente (preliminar)
+- WTA 23:00, TBD @ TBD: pendiente (preliminar)
+- WTA 23:00, TBD @ TBD: pendiente (preliminar)
+- WTA 23:00, TBD @ TBD: pendiente (preliminar)
+- WTA 23:00, TBD @ TBD: pendiente (preliminar)
+- WTA 23:00, TBD @ TBD: pendiente (preliminar)
