@@ -1,6 +1,6 @@
 # Lectura única de Edgeline
 
-Actualizado 2027-01-01 19:33 CDMX. El análisis completo de cada partido está en `<liga>.md`.
+Actualizado 2027-01-01 20:35 CDMX. El análisis completo de cada partido está en `<liga>.md`.
 
 **Diagnóstico de datos** (detalle en `diagnostico.md`): 45 partidos en revisión, no jugarlos todavía.
 
@@ -181,9 +181,9 @@ Actualizado 2027-01-01 19:33 CDMX. El análisis completo de cada partido está e
 - WTA 19:30, Lucia Bronzetti @ Rebecca Sramkova: Rebecca Sramkova gana 52.5 % + Under 22.5 57.0 % (EN REVISIÓN)
   - Mercados: Rebecca Sramkova gana 52.5 % · Under 22.5 57.0 % · Rebecca Sramkova -0.5 51.4 %
 - WTA 19:30, Kayla Day @ Irina-Camelia Begu-Crivoi: pendiente (fija)
-- WTA 20:30, Sara Sorribes Tormo @ Lisa Pigato: pendiente (preliminar)
-- WTA 20:30, Gabriela Knutson @ Aishi Das: pendiente (preliminar)
-- WTA 20:30, Emiliana Arango @ Justina Mikulskyte: pendiente (preliminar)
+- WTA 20:30, Sara Sorribes Tormo @ Lisa Pigato: pendiente (fija)
+- WTA 20:30, Gabriela Knutson @ Aishi Das: pendiente (fija)
+- WTA 20:30, Emiliana Arango @ Justina Mikulskyte: pendiente (fija)
 - WTA 21:00, Jil Teichmann @ Maria Timofeeva: Maria Timofeeva gana 65.1 % + Under 22.5 57.6 % (EN REVISIÓN)
   - Mercados: Maria Timofeeva gana 65.1 % · Under 22.5 57.6 % · Maria Timofeeva -3.5 51.4 %
 - WTA 21:00, Elizara Yaneva @ Zhang Shuai: pendiente (preliminar)

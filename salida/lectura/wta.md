@@ -642,7 +642,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 - Sara Sorribes Tormo: récord sin dato, racha L1. Osciladores: forma -0.03, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Lisa Pigato: récord sin dato, racha L2. Osciladores: forma -0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 19:33: ya no cambia._
 
 ---
 
@@ -659,7 +659,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 - Gabriela Knutson: récord sin dato, racha L2. Osciladores: sin señal.
 - Aishi Das: sin dato de forma.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 19:33: ya no cambia._
 
 ---
 
@@ -676,7 +676,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 - Emiliana Arango: récord sin dato, racha L7. Osciladores: forma -0.17, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
 - Justina Mikulskyte: récord sin dato, racha L5. Osciladores: forma +0.40, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-01 19:33: ya no cambia._
 
 ---
 
