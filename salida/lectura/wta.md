@@ -417,7 +417,7 @@ _Lectura fija desde 2027-01-01 20:54: ya no cambia._
 ### Elizabeth Mandlik @ Yeonwoo Ku
 2027-01-02, 16:00 h CDMX
 
-Aviso de datos (no frena el pick): falta el resultado de Elizabeth Mandlik contra Veronika Erjavec del 2027-01-01; el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): falta el resultado de Elizabeth Mandlik contra Veronika Erjavec del 2027-01-01; el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -434,7 +434,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Anna Siskova @ Mary Stoiana
 2027-01-02, 16:00 h CDMX
 
-Aviso de datos (no frena el pick): falta el resultado de Mary Stoiana contra Ekaterine Gorgodze del 2027-01-01; el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): falta el resultado de Mary Stoiana contra Ekaterine Gorgodze del 2027-01-01; el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -451,7 +451,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Mai Hontama @ Guiomar Maristany Zuleta De Reales
 2027-01-02, 16:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -468,10 +468,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Caroline Dolehide @ Oksana Selekhmeteva
 2027-01-02, 17:30 h CDMX
 
-**EN REVISIÓN: no jugar todavía Caroline Dolehide gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Caroline Dolehide gana**: 53.9 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 57.1 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Caroline Dolehide gana**: 53.9 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 1,000 MXN solo a 1.86 (-116) o mejor.
+- Pick 2, total: **Under 22.5**: 57.1 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Caroline Dolehide gana.** Aunque es menos probable: 53.9 % contra 57.1 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -499,7 +497,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Aishi Das @ Lisa Pigato
 2027-01-02, 17:30 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -516,7 +514,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Melisa Ercan @ Yuan Yue
 2027-01-02, 17:30 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -534,10 +532,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Katherine Sebov @ Suzan Lamens
 2027-01-02, 17:30 h CDMX
 
-**EN REVISIÓN: no jugar todavía Suzan Lamens gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Suzan Lamens gana**: 64.0 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 64.2 % de probabilidad, sin momio todavía. Conviene desde 1.56 (-179). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Suzan Lamens gana**: 64.0 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 1,000 MXN solo a 1.57 (-175) o mejor.
+- Pick 2, total: **Under 22.5**: 64.2 % de probabilidad, sin momio todavía. Conviene desde 1.56 (-179). Monto: 1,000 MXN solo a 1.56 (-179) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Suzan Lamens gana.** Aunque es menos probable: 64.0 % contra 64.2 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -566,7 +562,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Reese Brantmeier @ You Xiaodi
 2027-01-02, 17:30 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -584,7 +580,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Noma Noha Akugue @ Anastasia Potapova
 2027-01-02, 19:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Anastasia Potapova gana ni Under 22.5.** Falta el resultado de Noma Noha Akugue contra Olivia Gadecki del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Anastasia Potapova gana ni Under 22.5.** Falta el resultado de Noma Noha Akugue contra Olivia Gadecki del 2027-01-01.
 
 - Pick 1, moneyline: **Anastasia Potapova gana**: 64.4 % de probabilidad, sin momio todavía. Conviene desde 1.56 (-179). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 22.5**: 61.0 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -616,10 +612,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Daria Kasatkina @ Kamilla Rakhimova
 2027-01-02, 19:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Kamilla Rakhimova gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Kamilla Rakhimova gana**: 57.4 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 59.8 % de probabilidad, sin momio todavía. Conviene desde 1.68 (-147). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Kamilla Rakhimova gana**: 57.4 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
+- Pick 2, total: **Under 22.5**: 59.8 % de probabilidad, sin momio todavía. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Kamilla Rakhimova gana.** Aunque es menos probable: 57.4 % contra 59.8 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -649,7 +643,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ Nadia Podoroska
 2027-01-02, 19:00 h CDMX
 
-Aviso de datos (no frena el pick): falta el resultado de Nadia Podoroska contra Robin Montgomery del 2027-01-01; el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): falta el resultado de Nadia Podoroska contra Robin Montgomery del 2027-01-01; el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -666,7 +660,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Kyoka Okamura @ Tyra Caterina Grant
 2027-01-02, 19:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -684,7 +678,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Madison Brengle @ Renee Alame
 2027-01-02, 19:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -702,7 +696,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Darya Astakhova @ Sayaka Ishii
 2027-01-02, 19:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -720,10 +714,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Kimberly Birrell @ Ashlyn Krueger
 2027-01-02, 20:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Ashlyn Krueger gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Ashlyn Krueger gana**: 64.8 % de probabilidad, sin momio todavía. Conviene desde 1.55 (-182). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 56.8 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Ashlyn Krueger gana**: 64.8 % de probabilidad, sin momio todavía. Conviene desde 1.55 (-182). Monto: 1,000 MXN solo a 1.55 (-182) o mejor.
+- Pick 2, total: **Under 22.5**: 56.8 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Ashlyn Krueger gana.** Es más probable: 64.8 % contra 56.8 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -752,10 +744,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Cristina Bucsa @ Emerson Jones
 2027-01-02, 20:30 h CDMX
 
-**EN REVISIÓN: no jugar todavía Cristina Bucsa gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Cristina Bucsa gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 62.1 % de probabilidad, sin momio todavía. Conviene desde 1.62 (-161). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Cristina Bucsa gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
+- Pick 2, total: **Under 22.5**: 62.1 % de probabilidad, sin momio todavía. Conviene desde 1.62 (-161). Monto: 1,000 MXN solo a 1.62 (-161) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Cristina Bucsa gana.** Aunque es menos probable: 58.8 % contra 62.1 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -784,7 +774,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Ma YeXin @ Aliona Falei
 2027-01-02, 20:30 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -802,7 +792,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Julia Avdeeva @ Dalma Galfi
 2027-01-02, 20:30 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -820,7 +810,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Alevtina Ibragimova @ Harmony Tan
 2027-01-02, 20:30 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -838,7 +828,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Aliaksandra Sasnovich @ Maya Joint
 2027-01-02, 22:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Maya Joint gana ni Under 22.5.** Falta el resultado de Aliaksandra Sasnovich contra Lizette Cabrera del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Maya Joint gana ni Under 22.5.** Falta el resultado de Aliaksandra Sasnovich contra Lizette Cabrera del 2027-01-01.
 
 - Pick 1, moneyline: **Maya Joint gana**: 51.9 % de probabilidad, sin momio todavía. Conviene desde 1.93 (-108). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 22.5**: 58.1 % de probabilidad, sin momio todavía. Conviene desde 1.73 (-137). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -870,10 +860,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Elena-Gabriela Ruse @ Alycia Parks
 2027-01-02, 22:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Elena-Gabriela Ruse gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Elena-Gabriela Ruse gana**: 59.3 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 57.9 % de probabilidad, sin momio todavía. Conviene desde 1.73 (-137). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Elena-Gabriela Ruse gana**: 59.3 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
+- Pick 2, total: **Under 22.5**: 57.9 % de probabilidad, sin momio todavía. Conviene desde 1.73 (-137). Monto: 1,000 MXN solo a 1.73 (-137) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Elena-Gabriela Ruse gana.** Es más probable: 59.3 % contra 57.9 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -903,7 +891,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Francesca Curmi @ Fiona Crawley
 2027-01-02, 22:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -921,7 +909,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Sofya Lansere @ Linda Fruhvirtova
 2027-01-02, 22:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -939,7 +927,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Akasha Urhobo @ Belle Thompson
 2027-01-02, 22:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -957,10 +945,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Elena Pridankina @ Heather Watson
 2027-01-02, 22:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Elena Pridankina gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Elena Pridankina gana**: 53.6 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 62.3 % de probabilidad, sin momio todavía. Conviene desde 1.61 (-164). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Elena Pridankina gana**: 53.6 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 1,000 MXN solo a 1.87 (-115) o mejor.
+- Pick 2, total: **Under 22.5**: 62.3 % de probabilidad, sin momio todavía. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Elena Pridankina gana.** Aunque es menos probable: 53.6 % contra 62.3 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -989,10 +975,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Magdalena Frech @ Nikola Bartunkova
 2027-01-02, 23:30 h CDMX
 
-**EN REVISIÓN: no jugar todavía Nikola Bartunkova gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Nikola Bartunkova gana**: 62.3 % de probabilidad, sin momio todavía. Conviene desde 1.61 (-164). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 57.9 % de probabilidad, sin momio todavía. Conviene desde 1.73 (-137). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Nikola Bartunkova gana**: 62.3 % de probabilidad, sin momio todavía. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor.
+- Pick 2, total: **Under 22.5**: 57.9 % de probabilidad, sin momio todavía. Conviene desde 1.73 (-137). Monto: 1,000 MXN solo a 1.73 (-137) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Nikola Bartunkova gana.** Es más probable: 62.3 % contra 57.9 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1022,7 +1006,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Jizelle Sibai @ Vendula Valdmannova
 2027-01-02, 23:30 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1040,7 +1024,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Polina Iatcenko @ Alicia Dudeney
 2027-01-02, 23:30 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1058,7 +1042,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Samira De Stefano @ Joanna Garland
 2027-01-02, 23:30 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1076,7 +1060,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Daria Snigur @ Jil Teichmann
 2027-01-03, 01:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Daria Snigur gana ni Under 22.5.** Falta el resultado de Jil Teichmann contra Maria Timofeeva del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Daria Snigur gana ni Under 22.5.** Falta el resultado de Jil Teichmann contra Maria Timofeeva del 2027-01-01.
 
 - Pick 1, moneyline: **Daria Snigur gana**: 59.7 % de probabilidad, sin momio todavía. Conviene desde 1.68 (-147). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 22.5**: 57.3 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -1108,10 +1092,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Zeynep Sonmez @ Peyton Stearns
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Peyton Stearns gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Peyton Stearns gana**: 60.1 % de probabilidad, sin momio todavía. Conviene desde 1.67 (-149). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 58.7 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Peyton Stearns gana**: 60.1 % de probabilidad, sin momio todavía. Conviene desde 1.67 (-149). Monto: 1,000 MXN solo a 1.67 (-149) o mejor.
+- Pick 2, total: **Under 22.5**: 58.7 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Peyton Stearns gana.** Es más probable: 60.1 % contra 58.7 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1140,10 +1122,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Katie Boulter @ Tatjana Maria
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Katie Boulter gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Katie Boulter gana**: 67.2 % de probabilidad, sin momio todavía. Conviene desde 1.49 (-204). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 61.1 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Katie Boulter gana**: 67.2 % de probabilidad, sin momio todavía. Conviene desde 1.49 (-204). Monto: 1,000 MXN solo a 1.49 (-204) o mejor.
+- Pick 2, total: **Under 22.5**: 61.1 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 1,000 MXN solo a 1.64 (-156) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Katie Boulter gana.** Es más probable: 67.2 % contra 61.1 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1173,10 +1153,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Liudmila Samsonova @ Ann Li
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Ann Li gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Ann Li gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 55.2 % de probabilidad, sin momio todavía. Conviene desde 1.82 (-122). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Ann Li gana**: 58.8 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
+- Pick 2, total: **Under 22.5**: 55.2 % de probabilidad, sin momio todavía. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Ann Li gana.** Es más probable: 58.8 % contra 55.2 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1206,7 +1184,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Taylah Preston @ Kayla Day
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Taylah Preston gana ni Under 22.5.** Falta el resultado de Kayla Day contra Jodie Burrage del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Taylah Preston gana ni Under 22.5.** Falta el resultado de Kayla Day contra Jodie Burrage del 2026-12-31.
 
 - Pick 1, moneyline: **Taylah Preston gana**: 53.6 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 22.5**: 62.2 % de probabilidad, sin momio todavía. Conviene desde 1.61 (-164). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -1238,10 +1216,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Anhelina Kalinina @ Jasmine Paolini
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Jasmine Paolini gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Jasmine Paolini gana**: 64.0 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 60.1 % de probabilidad, sin momio todavía. Conviene desde 1.67 (-149). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Jasmine Paolini gana**: 64.0 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 1,000 MXN solo a 1.57 (-175) o mejor.
+- Pick 2, total: **Under 22.5**: 60.1 % de probabilidad, sin momio todavía. Conviene desde 1.67 (-149). Monto: 1,000 MXN solo a 1.67 (-149) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Jasmine Paolini gana.** Es más probable: 64.0 % contra 60.1 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1271,7 +1247,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Lilli Tagger @ Zhang Shuai
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Lilli Tagger gana ni Under 22.5.** Falta el resultado de Zhang Shuai contra Storm Hunter del 2026-12-31; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Lilli Tagger gana ni Under 22.5.** Falta el resultado de Zhang Shuai contra Storm Hunter del 2026-12-31.
 
 - Pick 1, moneyline: **Lilli Tagger gana**: 74.9 % de probabilidad, sin momio todavía. Conviene desde 1.34 (-294). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 22.5**: 60.8 % de probabilidad, sin momio todavía. Conviene desde 1.65 (-154). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -1303,7 +1279,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Lucia Bronzetti @ Yuliia Starodubtseva
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Yuliia Starodubtseva gana ni Under 22.5.** Falta el resultado de Lucia Bronzetti contra Rebecca Sramkova del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Yuliia Starodubtseva gana ni Under 22.5.** Falta el resultado de Lucia Bronzetti contra Rebecca Sramkova del 2027-01-01.
 
 - Pick 1, moneyline: **Yuliia Starodubtseva gana**: 60.3 % de probabilidad, sin momio todavía. Conviene desde 1.66 (-152). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Under 22.5**: 57.4 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -1335,10 +1311,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Sara Bejlek @ Ekaterina Alexandrova
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Ekaterina Alexandrova gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Ekaterina Alexandrova gana**: 59.0 % de probabilidad, sin momio todavía. Conviene desde 1.70 (-143). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 59.1 % de probabilidad, sin momio todavía. Conviene desde 1.70 (-143). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Ekaterina Alexandrova gana**: 59.0 % de probabilidad, sin momio todavía. Conviene desde 1.70 (-143). Monto: 1,000 MXN solo a 1.70 (-143) o mejor.
+- Pick 2, total: **Under 22.5**: 59.1 % de probabilidad, sin momio todavía. Conviene desde 1.70 (-143). Monto: 1,000 MXN solo a 1.70 (-143) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Ekaterina Alexandrova gana.** Aunque es menos probable: 59.0 % contra 59.1 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1368,7 +1342,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Sonay Kartal @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1385,10 +1359,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Lanlana Tararudee @ Kaitlin Quevedo
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Kaitlin Quevedo gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Kaitlin Quevedo gana**: 52.9 % de probabilidad, sin momio todavía. Conviene desde 1.90 (-111). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 56.6 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Kaitlin Quevedo gana**: 52.9 % de probabilidad, sin momio todavía. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
+- Pick 2, total: **Under 22.5**: 56.6 % de probabilidad, sin momio todavía. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Kaitlin Quevedo gana.** Aunque es menos probable: 52.9 % contra 56.6 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1417,10 +1389,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Darja Vidmanova @ Sinja Kraus
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Darja Vidmanova gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Darja Vidmanova gana**: 50.7 % de probabilidad, sin momio todavía. Conviene desde 1.98 (-102). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 57.0 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Darja Vidmanova gana**: 50.7 % de probabilidad, sin momio todavía. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 2, total: **Under 22.5**: 57.0 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Darja Vidmanova gana.** Aunque es menos probable: 50.7 % contra 57.0 %; la línea del otro todavía no la cotiza una casa. Es casi un volado.
 
 **Predicciones**
@@ -1448,10 +1418,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Camila Osorio @ Catherine McNally
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Catherine McNally gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Catherine McNally gana**: 50.7 % de probabilidad, sin momio todavía. Conviene desde 1.98 (-102). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Catherine McNally gana**: 50.7 % de probabilidad, sin momio todavía. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 2, total: **Under 22.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Catherine McNally gana.** Aunque es menos probable: 50.7 % contra 58.3 %; la línea del otro todavía no la cotiza una casa. Es casi un volado.
 
 **Predicciones**
@@ -1479,7 +1447,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ Janice Tjen
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1496,7 +1464,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Alexandra Eala @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1513,10 +1481,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Tereza Valentova @ Antonia Ruzic
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Tereza Valentova gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Tereza Valentova gana**: 58.1 % de probabilidad, sin momio todavía. Conviene desde 1.73 (-137). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 59.5 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Tereza Valentova gana**: 58.1 % de probabilidad, sin momio todavía. Conviene desde 1.73 (-137). Monto: 1,000 MXN solo a 1.73 (-137) o mejor.
+- Pick 2, total: **Under 22.5**: 59.5 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Tereza Valentova gana.** Aunque es menos probable: 58.1 % contra 59.5 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1544,10 +1510,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Anna Blinkova @ Sloane Stephens
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Anna Blinkova gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Anna Blinkova gana**: 53.1 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 59.4 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Anna Blinkova gana**: 53.1 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
+- Pick 2, total: **Under 22.5**: 59.4 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Anna Blinkova gana.** Aunque es menos probable: 53.1 % contra 59.4 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1575,7 +1539,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ Alina Charaeva
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1592,10 +1556,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Julieta Pareja @ Wang Xinyu
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Wang Xinyu gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Wang Xinyu gana**: 69.5 % de probabilidad, sin momio todavía. Conviene desde 1.44 (-227). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 57.0 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Wang Xinyu gana**: 69.5 % de probabilidad, sin momio todavía. Conviene desde 1.44 (-227). Monto: 1,000 MXN solo a 1.44 (-227) o mejor.
+- Pick 2, total: **Under 22.5**: 57.0 % de probabilidad, sin momio todavía. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Wang Xinyu gana.** Es más probable: 69.5 % contra 57.0 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1624,7 +1586,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Valentina Ivanov @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1641,10 +1603,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Bianca Andreescu @ Elina Svitolina
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Elina Svitolina gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Elina Svitolina gana**: 73.5 % de probabilidad, sin momio todavía. Conviene desde 1.37 (-270). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 58.5 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Elina Svitolina gana**: 73.5 % de probabilidad, sin momio todavía. Conviene desde 1.37 (-270). Monto: 1,000 MXN solo a 1.37 (-270) o mejor.
+- Pick 2, total: **Under 22.5**: 58.5 % de probabilidad, sin momio todavía. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Elina Svitolina gana.** Es más probable: 73.5 % contra 58.5 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1674,7 +1634,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Harriet Dart @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1691,10 +1651,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Wang Xiyu @ Magda Linette
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Wang Xiyu gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Wang Xiyu gana**: 59.0 % de probabilidad, sin momio todavía. Conviene desde 1.70 (-143). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Wang Xiyu gana**: 59.0 % de probabilidad, sin momio todavía. Conviene desde 1.70 (-143). Monto: 1,000 MXN solo a 1.70 (-143) o mejor.
+- Pick 2, total: **Under 22.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Wang Xiyu gana.** Es más probable: 59.0 % contra 55.3 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1723,10 +1681,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Iva Jovic @ Claire Liu
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Iva Jovic gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Iva Jovic gana**: 75.0 % de probabilidad, sin momio todavía. Conviene desde 1.34 (-294). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 70.1 % de probabilidad, sin momio todavía. Conviene desde 1.43 (-233). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Iva Jovic gana**: 75.0 % de probabilidad, sin momio todavía. Conviene desde 1.34 (-294). Monto: 1,000 MXN solo a 1.34 (-294) o mejor.
+- Pick 2, total: **Under 22.5**: 70.1 % de probabilidad, sin momio todavía. Conviene desde 1.43 (-233). Monto: 1,000 MXN solo a 1.43 (-233) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Iva Jovic gana.** Es más probable: 75.0 % contra 70.1 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1754,10 +1710,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Sofia Kenin @ Katie Volynets
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Katie Volynets gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Katie Volynets gana**: 59.7 % de probabilidad, sin momio todavía. Conviene desde 1.68 (-147). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 57.2 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Katie Volynets gana**: 59.7 % de probabilidad, sin momio todavía. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
+- Pick 2, total: **Under 22.5**: 57.2 % de probabilidad, sin momio todavía. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Katie Volynets gana.** Es más probable: 59.7 % contra 57.2 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1786,7 +1740,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1804,7 +1758,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1822,7 +1776,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1840,7 +1794,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1858,7 +1812,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1876,7 +1830,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1894,7 +1848,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1912,7 +1866,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1930,7 +1884,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1948,7 +1902,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1966,7 +1920,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1984,7 +1938,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -2002,7 +1956,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -2020,7 +1974,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -2038,7 +1992,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -2056,7 +2010,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -2074,7 +2028,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 

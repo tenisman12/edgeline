@@ -118,8 +118,6 @@ _Lectura fija desde 2027-01-02 05:27: ya no cambia._
 ### Frosinone @ AS Roma
 2027-01-02, 11:00 h CDMX · Olimpico
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Under 4.5**: 56.9 % de probabilidad, momio 1.67 (-150) en DraftKings, EV -5.1 %. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
 - Pick 2, moneyline: **AS Roma gana**: 69.5 % de probabilidad, momio 1.38 (-265) en DraftKings, EV -4.3 %. Conviene desde 1.44 (-227). Monto: 1,000 MXN solo a 1.44 (-227) o mejor.
 - **El mejor de los dos: Under 4.5.** Aunque es menos probable: 56.9 % contra 69.5 %; el otro paga muy poco (1.38); valor esperado -5.1 % contra -4.3 %. A su momio de hoy no conviene: solo desde 1.76.
@@ -156,8 +154,6 @@ _Lectura preliminar: se fija el día del partido._
 ### AC Milan @ Monza
 2027-01-02, 13:45 h CDMX · U-Power Stadium
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Over 2.5**: 50.5 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -5.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 - Pick 2, moneyline: **AC Milan gana**: 50.3 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -5.9 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 - **El mejor de los dos: Over 2.5.** Es más probable: 50.5 % contra 50.3 %; valor esperado -5.5 % contra -5.9 %. A su momio de hoy no conviene: solo desde 1.98.
@@ -173,7 +169,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - AC Milan: récord 10-5-1, racha D2, últimos 10: 7-1, 2 empates (anota 2.1, recibe 1.1). Osciladores: forma +0.28, ataque +0.75, defensa +0.00, diferencia últimos 5 +0.9, subiendo, RSI10 86.
 - Monza: récord 6-1-9, racha W3, últimos 10: 5-5 (anota 1.7, recibe 1.6). Osciladores: forma +0.33, ataque +1.12, defensa -0.29, diferencia últimos 5 +1.8, subiendo, RSI10 52.
 - Entre ellos: Monza ganó 1 de 6.
-- Clima: 4 °C, viento 10 km/h, lluvia 0 %.
+- Clima: 4 °C, viento 11 km/h, lluvia 0 %.
 - Mercado: Monza pasó de 27.2 % a 32.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AC Milan: AC Milan domina más que Monza en tiros o yardas (5.2 pp); AC Milan ha ganado más juegos cerrados que Monza (0.4 pp); Monza viene con mejor conversión que AC Milan (0.3 pp); AC Milan trae más victorias de las que dice su diferencial que Monza (0.0 pp).
 - Ángulos. A favor de Monza: Monza llega con mejor racha que AC Milan: 3 victorias contra sin racha (empató) (1.5 pp); AC Milan descansó más que Monza (0.6 pp).
@@ -194,8 +190,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Sassuolo @ Internazionale
 2027-01-03, 05:30 h CDMX · San Siro
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Over 3.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 - Pick 2, moneyline: **Internazionale gana**: 78.1 % de probabilidad, momio 1.22 (-450) en DraftKings, EV -4.5 %. Conviene desde 1.28 (-357). Monto: 1,000 MXN solo a 1.28 (-357) o mejor.
 - **El mejor de los dos: Over 3.5.** Aunque es menos probable: 52.6 % contra 78.1 %; el otro paga muy poco (1.22); valor esperado -5.3 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.91.
@@ -212,7 +206,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Internazionale: récord 11-4-1, racha W1, últimos 10: 6-1, 3 empates (anota 3.0, recibe 1.7). Osciladores: forma -0.05, ataque +0.20, defensa +0.42, diferencia últimos 5 +0.2, estable, RSI10 88.
 - Entre ellos: Internazionale ganó 5 de 8.
 - Mercado: Internazionale pasó de 88.9 % a 88.0 % desde la apertura; total quieto en 3.5.
-- Ángulos. A favor de Internazionale: Internazionale domina más que Sassuolo en tiros o yardas (1.4 pp); Internazionale ha ganado más juegos cerrados que Sassuolo (0.2 pp); Internazionale trae más victorias de las que dice su diferencial que Sassuolo (0.0 pp).
+- Ángulos. A favor de Internazionale: Internazionale domina más que Sassuolo en tiros o yardas (1.4 pp); Internazionale enfrenta hoy a un débil y después a un fuerte (0.7 pp); Internazionale ha ganado más juegos cerrados que Sassuolo (0.2 pp); Internazionale trae más victorias de las que dice su diferencial que Sassuolo (0.0 pp).
 - Ángulos. A favor de Sassuolo: Internazionale descansó más que Sassuolo (0.6 pp); Sassuolo llega con mejor racha que Internazionale: 2 victorias contra 1 victoria (0.5 pp); Internazionale viene con mejor conversión que Sassuolo (0.4 pp).
 - Ángulos. Del total: tras paliza (-0.12 goles); goles por tiro a puerta en sus juegos (-0.03 goles); volumen de tiros a puerta en sus juegos (+0.09 goles).
 
@@ -231,8 +225,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Atalanta @ Udinese
 2027-01-03, 08:00 h CDMX · Stadio Friuli
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Over 2.5**: 57.8 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -5.0 %. Conviene desde 1.74 (-135). Monto: 1,000 MXN solo a 1.74 (-135) o mejor.
 - Pick 2, moneyline: **Atalanta gana**: 46.0 % de probabilidad, momio 2.05 (+105) en DraftKings, EV -5.8 %. Conviene desde 2.18 (+118). Monto: 1,000 MXN solo a 2.18 (+118) o mejor.
 - **El mejor de los dos: Over 2.5.** Es más probable: 57.8 % contra 46.0 %; valor esperado -5.0 % contra -5.8 %. A su momio de hoy no conviene: solo desde 1.74.
@@ -250,7 +242,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Entre ellos: Udinese ganó 1 de 10.
 - Clima: 6 °C, viento 8 km/h, lluvia 0 %.
 - Mercado: Udinese pasó de 40.2 % a 38.7 % desde la apertura; total quieto en 2.5.
-- Ángulos. A favor de Atalanta: Atalanta domina más que Udinese en tiros o yardas (3.3 pp); Atalanta ha ganado más juegos cerrados que Udinese (0.3 pp); Atalanta trae más victorias de las que dice su diferencial que Udinese (0.0 pp).
+- Ángulos. A favor de Atalanta: Atalanta domina más que Udinese en tiros o yardas (3.3 pp); Atalanta enfrenta hoy a un débil y después a un fuerte (0.7 pp); Atalanta ha ganado más juegos cerrados que Udinese (0.3 pp); Atalanta trae más victorias de las que dice su diferencial que Udinese (0.0 pp).
 - Ángulos. A favor de Udinese: Udinese llega con mejor racha que Atalanta: 1 victoria contra sin racha (empató) (0.5 pp); Atalanta viene con mejor conversión que Udinese (0.1 pp).
 - Ángulos. Del total: goles por tiro a puerta en sus juegos (-0.02 goles); volumen de tiros a puerta en sus juegos (+0.09 goles).
 
@@ -259,7 +251,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: al momio de hoy (1.65) el valor esperado es -5.0 %.
 
 **Por qué Atalanta gana**
-- A favor: últimos 10: 3 ganados contra 2 del rival; la suma de ángulos va a favor (+2.9 pp); la línea se movió 1.5 puntos hacia este lado.
+- A favor: últimos 10: 3 ganados contra 2 del rival; la suma de ángulos va a favor (+3.7 pp); la línea se movió 1.5 puntos hacia este lado.
 - En contra: nuestro modelo por su cuenta le da 48.4 %; al momio de hoy (2.05) el valor esperado es -5.8 %; es casi un volado: 46.0 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -268,8 +260,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Lecce @ Como
 2027-01-03, 08:00 h CDMX · Giuseppe Sinigaglia
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Under 3.5**: 56.9 % de probabilidad, momio 1.67 (-150) en DraftKings, EV -5.1 %. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
 - Pick 2, moneyline: **Como gana**: 77.4 % de probabilidad, momio 1.24 (-426) en DraftKings, EV -4.5 %. Conviene desde 1.30 (-333). Monto: 1,000 MXN solo a 1.30 (-333) o mejor.
@@ -307,8 +297,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Napoli @ Parma
 2027-01-03, 11:00 h CDMX · Ennio Tardini
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Over 2.5**: 57.2 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -5.9 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
 - Pick 2, moneyline: **Napoli gana**: 68.5 % de probabilidad, momio 1.39 (-255) en DraftKings, EV -4.6 %. Conviene desde 1.46 (-217). Monto: 1,000 MXN solo a 1.46 (-217) o mejor.
 - **El mejor de los dos: Over 2.5.** Aunque es menos probable: 57.2 % contra 68.5 %; el otro paga muy poco (1.39); valor esperado -5.9 % contra -4.6 %. A su momio de hoy no conviene: solo desde 1.75.
@@ -344,8 +332,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Juventus @ Bologna
 2027-01-03, 13:45 h CDMX · Renato Dall'Ara
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Under 2.5**: 55.1 % de probabilidad, momio 1.71 (-140) en DraftKings, EV -5.6 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
 - Pick 2, moneyline: **Juventus gana**: 48.4 % de probabilidad, momio 1.95 (-105) en DraftKings, EV -5.5 %. Conviene desde 2.07 (+107). Monto: 1,000 MXN solo a 2.07 (+107) o mejor.

@@ -271,8 +271,6 @@ _Lectura fija desde 2027-01-02 06:55: ya no cambia._
 ### Aston Villa @ AFC Bournemouth
 2027-01-02, 11:30 h CDMX · Vitality Stadium
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Over 2.5**: 57.8 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -5.0 %. Conviene desde 1.74 (-135). Monto: 1,000 MXN solo a 1.74 (-135) o mejor.
 - Pick 2, moneyline: **AFC Bournemouth gana**: 44.9 % de probabilidad, momio 2.15 (+115) en DraftKings, EV -3.6 %. Conviene desde 2.23 (+123). Monto: 1,000 MXN solo a 2.23 (+123) o mejor.
 - **El mejor de los dos: Over 2.5.** Es más probable: 57.8 % contra 44.9 %; valor esperado -5.0 % contra -3.6 %. A su momio de hoy no conviene: solo desde 1.74.
@@ -309,8 +307,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Newcastle United @ Chelsea
 2027-01-03, 08:00 h CDMX · Stamford Bridge
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Under 3.5**: 60.2 % de probabilidad, momio 1.59 (-170) en DraftKings, EV -4.4 %. Conviene desde 1.67 (-149). Monto: 1,000 MXN solo a 1.67 (-149) o mejor.
 - Pick 2, moneyline: **Chelsea gana**: 53.9 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -3.0 %. Conviene desde 1.86 (-116). Monto: 1,000 MXN solo a 1.86 (-116) o mejor.
 - **El mejor de los dos: Under 3.5.** Es más probable: 60.2 % contra 53.9 %; valor esperado -4.4 % contra -3.0 %. A su momio de hoy no conviene: solo desde 1.67.
@@ -346,8 +342,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Tottenham Hotspur @ Manchester City
 2027-01-03, 10:30 h CDMX · Etihad Stadium
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 2.5**: 58.6 % de probabilidad, momio 1.62 (-160) en DraftKings, EV -4.8 %. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 - Pick 2, moneyline: **Manchester City gana**: 57.1 % de probabilidad, momio 1.69 (-145) en DraftKings, EV -3.5 %. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.

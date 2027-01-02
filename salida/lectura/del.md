@@ -7,10 +7,8 @@ Acierto de estas lecturas en DEL: 4 de 9 (44 %).
 ### Kölner Haie @ Iserlohn Roosters
 2027-01-02, 11:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Kölner Haie gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Kölner Haie gana**: 51.1 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Kölner Haie gana**: 51.1 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Kölner Haie gana.** Aunque es menos probable: 51.1 % contra 58.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga. Es casi un volado.
 
 **Predicciones**
@@ -44,10 +42,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Schwenninger Wild Wings @ Augsburger Panther
 2027-01-02, 13:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Augsburger Panther gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Augsburger Panther gana**: 62.1 % de probabilidad, sin momio todavía. Conviene desde 1.62 (-161). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Augsburger Panther gana**: 62.1 % de probabilidad, sin momio todavía. Conviene desde 1.62 (-161). Monto: 1,000 MXN solo a 1.62 (-161) o mejor.
+- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Augsburger Panther gana.** Es más probable: 62.1 % contra 58.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -82,10 +78,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Krefeld Pinguine @ Eisbären Berlin
 2027-01-02, 13:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Eisbären Berlin gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Eisbären Berlin gana**: 76.0 % de probabilidad, sin momio todavía. Conviene desde 1.32 (-312). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Eisbären Berlin gana**: 76.0 % de probabilidad, sin momio todavía. Conviene desde 1.32 (-312). Monto: 1,000 MXN solo a 1.32 (-312) o mejor.
+- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Eisbären Berlin gana.** Es más probable: 76.0 % contra 58.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -119,10 +113,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Straubing Tigers @ EHC Red Bull München
 2027-01-03, 07:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía EHC Red Bull München gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **EHC Red Bull München gana**: 70.2 % de probabilidad, sin momio todavía. Conviene desde 1.43 (-233). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **EHC Red Bull München gana**: 70.2 % de probabilidad, sin momio todavía. Conviene desde 1.43 (-233). Monto: 1,000 MXN solo a 1.43 (-233) o mejor.
+- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: EHC Red Bull München gana.** Es más probable: 70.2 % contra 58.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -157,10 +149,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Pinguins Bremerhaven @ Adler Mannheim
 2027-01-03, 09:30 h CDMX
 
-**EN REVISIÓN: no jugar todavía Adler Mannheim gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Adler Mannheim gana**: 65.6 % de probabilidad, sin momio todavía. Conviene desde 1.53 (-189). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Adler Mannheim gana**: 65.6 % de probabilidad, sin momio todavía. Conviene desde 1.53 (-189). Monto: 1,000 MXN solo a 1.53 (-189) o mejor.
+- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Adler Mannheim gana.** Es más probable: 65.6 % contra 58.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -195,10 +185,8 @@ _Lectura preliminar: se fija el día del partido._
 ### ERC Ingolstadt @ Löwen Frankfurt
 2027-01-03, 09:30 h CDMX
 
-**EN REVISIÓN: no jugar todavía ERC Ingolstadt gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **ERC Ingolstadt gana**: 56.0 % de probabilidad, sin momio todavía. Conviene desde 1.79 (-127). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **ERC Ingolstadt gana**: 56.0 % de probabilidad, sin momio todavía. Conviene desde 1.79 (-127). Monto: 1,000 MXN solo a 1.79 (-127) o mejor.
+- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: ERC Ingolstadt gana.** Aunque es menos probable: 56.0 % contra 58.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -233,10 +221,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Nürnberg Ice Tigers @ Grizzlys Wolfsburg
 2027-01-03, 12:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Nürnberg Ice Tigers gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Nürnberg Ice Tigers gana**: 52.6 % de probabilidad, sin momio todavía. Conviene desde 1.91 (-110). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Nürnberg Ice Tigers gana**: 52.6 % de probabilidad, sin momio todavía. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
+- Pick 2, total: **Under 6.5**: 58.3 % de probabilidad, sin momio todavía. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Nürnberg Ice Tigers gana.** Aunque es menos probable: 52.6 % contra 58.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**

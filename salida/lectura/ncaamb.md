@@ -35,8 +35,6 @@ _Lectura fija desde 2027-01-01 14:26: ya no cambia._
 ### Arizona Wildcats @ Iowa State Cyclones
 2027-01-02, 11:00 h CDMX · Hilton Coliseum
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, moneyline: **Iowa State Cyclones gana**: 57.9 % de probabilidad, momio 1.66 (-151) en Draft Kings, EV -3.8 %. Conviene desde 1.73 (-137). Monto: 1,000 MXN solo a 1.73 (-137) o mejor.
 - Pick 2, total: **Over 149.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 - **El mejor de los dos: Iowa State Cyclones gana.** Es más probable: 57.9 % contra 50.6 %; valor esperado -3.8 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.73.
@@ -71,8 +69,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Texas Tech Red Raiders @ Cincinnati Bearcats
 2027-01-02, 11:00 h CDMX · Fifth Third Arena (OH)
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Cincinnati Bearcats gana**: 51.6 % de probabilidad, momio 1.85 (-117) en Draft Kings, EV -4.3 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
 - Pick 2, total: **Under 138.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
@@ -109,15 +105,13 @@ _Lectura preliminar: se fija el día del partido._
 ### Georgia Bulldogs @ Ole Miss Rebels
 2027-01-02, 12:00 h CDMX · The Sandy and John Black Pavilion at Ole Miss
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Over 150.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
-- Pick 2, moneyline: **Ole Miss Rebels gana**: 80.1 % de probabilidad, momio 1.22 (-457) en Draft Kings, EV -2.4 %. Conviene desde 1.25 (-400). Monto: 1,000 MXN solo a 1.25 (-400) o mejor.
-- **El mejor de los dos: Over 150.5.** Aunque es menos probable: 50.2 % contra 80.1 %; el otro paga muy poco (1.22); valor esperado -4.5 % contra -2.4 %. A su momio de hoy no conviene: solo desde 2.00.
+- Pick 2, moneyline: **Ole Miss Rebels gana**: 80.7 % de probabilidad, momio 1.21 (-478) en Draft Kings, EV -2.4 %. Conviene desde 1.24 (-417). Monto: 1,000 MXN solo a 1.24 (-417) o mejor.
+- **El mejor de los dos: Over 150.5.** Aunque es menos probable: 50.2 % contra 80.7 %; el otro paga muy poco (1.21); valor esperado -4.5 % contra -2.4 %. A su momio de hoy no conviene: solo desde 2.00.
 
 **Predicciones**
 - Marcador esperado: Georgia Bulldogs 70.5, Ole Miss Rebels 80.0 (total 150.5)
-- Ganador: Ole Miss Rebels, 80.1 % (línea de la casa sin comisión)
+- Ganador: Ole Miss Rebels, 80.7 % (línea de la casa sin comisión)
 - Total: Over 150.5, 50.2 % (línea de la casa sin comisión)
 - Hándicap: Ole Miss Rebels -9.5, 50.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Ole Miss Rebels 80.8 %, marcador 72.5 a 79.2 (visita, local). Es referencia, no otro pick.
@@ -126,7 +120,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Georgia Bulldogs: récord 11-3, racha W4, últimos 10: 7-3 (anota 84.2, recibe 68.8). Osciladores: forma +0.03, ataque -0.04, defensa -0.13, diferencia últimos 5 +14.6, estable, RSI10 88.
 - Ole Miss Rebels: récord 13-1, racha W7, últimos 10: 9-1 (anota 83.5, recibe 64.0). Osciladores: forma +0.42, ataque +0.08, defensa -0.13, diferencia últimos 5 +27.1, subiendo, RSI10 95.
 - Entre ellos: Ole Miss Rebels ganó 3 de 4.
-- Mercado: Ole Miss Rebels pasó de 76.8 % a 78.9 % desde la apertura; total de 147.5 a 150.5; 97 % de los boletos al ganador van con Ole Miss Rebels; 75 % de los boletos del total van al Over.
+- Mercado: Ole Miss Rebels pasó de 76.8 % a 79.6 % desde la apertura; total de 147.5 a 150.5; 97 % de los boletos al ganador van con Ole Miss Rebels; 75 % de los boletos del total van al Over.
 - Ángulos. A favor de Georgia Bulldogs: Ole Miss Rebels trae más victorias de las que dice su diferencial que Georgia Bulldogs (1.5 pp); Georgia Bulldogs viene con mejor conversión que Ole Miss Rebels (0.4 pp); Ole Miss Rebels descansó más que Georgia Bulldogs (0.3 pp); Ole Miss Rebels ha ganado más juegos cerrados que Georgia Bulldogs (0.2 pp).
 - Ángulos. A favor de Ole Miss Rebels: Ole Miss Rebels llega con mejor racha que Georgia Bulldogs: 5 o más victorias contra 4 victorias (0.7 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.08 puntos); posesiones en sus juegos (-0.84 puntos); tasa de triples de los dos (+0.23 puntos); choque de ritmos contra lo normal (-0.16 puntos).
@@ -136,8 +130,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: sus últimos 10 juegos promedian 150.2 en total; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
 
 **Por qué Ole Miss Rebels gana**
-- A favor: nuestro modelo por su cuenta le da 80.8 %; últimos 10: 9 ganados contra 7 del rival; la línea se movió 2.1 puntos hacia este lado.
-- En contra: la suma de ángulos va en contra (-1.7 pp); al momio de hoy (1.22) el valor esperado es -2.4 %.
+- A favor: nuestro modelo por su cuenta le da 80.8 %; últimos 10: 9 ganados contra 7 del rival; la línea se movió 2.8 puntos hacia este lado.
+- En contra: la suma de ángulos va en contra (-1.7 pp); al momio de hoy (1.21) el valor esperado es -2.4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -145,8 +139,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### West Virginia Mountaineers @ Kansas Jayhawks
 2027-01-02, 12:30 h CDMX · Allen Fieldhouse
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Under 147.5**: 50.9 % de probabilidad, momio 1.88 (-114) en Draft Kings, EV -4.5 %. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
 - Pick 2, moneyline: **Kansas Jayhawks gana**: 77.4 % de probabilidad, momio 1.26 (-386) en Draft Kings, EV -2.6 %. Conviene desde 1.30 (-333). Monto: 1,000 MXN solo a 1.30 (-333) o mejor.
@@ -183,16 +175,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Miami Hurricanes @ Pittsburgh Panthers
 2027-01-02, 13:00 h CDMX · Petersen Events Center
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, total: **Over 151.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1, total: **Under 151.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 - Pick 2, moneyline: **Miami Hurricanes gana**: 68.8 % de probabilidad, momio 1.41 (-245) en Draft Kings, EV -3.2 %. Conviene desde 1.46 (-217). Monto: 1,000 MXN solo a 1.46 (-217) o mejor.
-- **El mejor de los dos: Over 151.5.** Aunque es menos probable: 50.2 % contra 68.8 %; el otro paga muy poco (1.41); valor esperado -4.5 % contra -3.2 %. A su momio de hoy no conviene: solo desde 2.00.
+- **El mejor de los dos: Under 151.5.** Aunque es menos probable: 50.6 % contra 68.8 %; el otro paga muy poco (1.41); valor esperado -4.5 % contra -3.2 %. A su momio de hoy no conviene: solo desde 1.98.
 
 **Predicciones**
 - Marcador esperado: Miami Hurricanes 78.5, Pittsburgh Panthers 73.0 (total 151.5)
 - Ganador: Miami Hurricanes, 68.8 % (línea de la casa sin comisión)
-- Total: Over 151.5, 50.2 % (línea de la casa sin comisión)
+- Total: Under 151.5, 50.6 % (línea de la casa sin comisión)
 - Hándicap: Miami Hurricanes -5.5, 51.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Miami Hurricanes 72.3 %, marcador 74.8 a 75.8 (visita, local). Es referencia, no otro pick.
 
@@ -205,9 +195,9 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ángulos. A favor de Pittsburgh Panthers: Pittsburgh Panthers ganó su último juego por mucho (3.8 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+1.03 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.09 puntos); posesiones en sus juegos (+0.35 puntos); tasa de triples de los dos (-0.09 puntos); choque de ritmos contra lo normal (-0.23 puntos).
 
-**Por qué Over 151.5**
-- A favor: sus últimos 10 juegos promedian 155.7 en total; la línea del total pasó de 150.5 a 151.5; los ángulos del total suman +0.91.
-- En contra: nuestro modelo por su cuenta le da 47.1 %; al momio de hoy (1.90) el valor esperado es -4.5 %; es casi un volado: 50.2 %.
+**Por qué Under 151.5**
+- A favor: nuestro modelo por su cuenta le da 52.9 %.
+- En contra: sus últimos 10 juegos promedian 155.7 en total; la línea del total pasó de 150.5 a 151.5; los ángulos del total suman +0.91; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
 
 **Por qué Miami Hurricanes gana**
 - A favor: nuestro modelo por su cuenta le da 72.3 %; la suma de ángulos va a favor (+1.5 pp).
@@ -219,8 +209,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### USC Trojans @ Indiana Hoosiers
 2027-01-02, 13:00 h CDMX · Simon Skjodt Assembly Hall
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 153.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 - Pick 2, moneyline: **Indiana Hoosiers gana**: 72.5 % de probabilidad, momio 1.34 (-294) en Draft Kings, EV -2.9 %. Conviene desde 1.38 (-263). Monto: 1,000 MXN solo a 1.38 (-263) o mejor.
@@ -257,8 +245,6 @@ _Lectura preliminar: se fija el día del partido._
 ### California Golden Bears @ Duke Blue Devils
 2027-01-02, 13:15 h CDMX · Cameron Indoor Stadium
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Under 147.5**: 51.3 % de probabilidad, momio 1.86 (-116) en Draft Kings, EV -4.5 %. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor.
 - Pick 2, moneyline: **Duke Blue Devils gana**: 93.5 % de probabilidad, momio 1.05 (-1887) en Draft Kings, EV -1.5 %. Conviene desde 1.07 (-1429). Monto: 1,000 MXN solo a 1.07 (-1429) o mejor.
 - **El mejor de los dos: Under 147.5.** Aunque es menos probable: 51.3 % contra 93.5 %; el otro paga muy poco (1.05); valor esperado -4.5 % contra -1.5 %. A su momio de hoy no conviene: solo desde 1.95.
@@ -293,8 +279,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### South Carolina Gamecocks @ LSU Tigers
 2027-01-02, 14:30 h CDMX · Pete Maravich Assembly Center
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 149.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 - Pick 2, moneyline: **LSU Tigers gana**: 87.8 % de probabilidad, momio 1.12 (-862) en Draft Kings, EV -2.1 %. Conviene desde 1.14 (-714). Monto: 1,000 MXN solo a 1.14 (-714) o mejor.
@@ -331,8 +315,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Michigan State Spartans @ Nebraska Cornhuskers
 2027-01-02, 14:45 h CDMX · Pinnacle Bank Arena
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, moneyline: **Nebraska Cornhuskers gana**: 61.9 % de probabilidad, momio 1.56 (-179) en Draft Kings, EV -3.5 %. Conviene desde 1.62 (-161). Monto: 1,000 MXN solo a 1.62 (-161) o mejor.
 - Pick 2, total: **Over 149.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 - **El mejor de los dos: Nebraska Cornhuskers gana.** Es más probable: 61.9 % contra 50.0 %; valor esperado -3.5 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.62.
@@ -367,8 +349,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Kentucky Wildcats @ Oklahoma Sooners
 2027-01-02, 15:00 h CDMX · Lloyd Noble Center
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Kentucky Wildcats gana**: 52.1 % de probabilidad, momio 1.83 (-120) en Draft Kings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
 - Pick 2, total: **Under 144.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
@@ -405,16 +385,14 @@ _Lectura preliminar: se fija el día del partido._
 ### Florida Gators @ Texas Longhorns
 2027-01-02, 17:00 h CDMX · Moody Center
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, moneyline: **Texas Longhorns gana**: 53.0 % de probabilidad, momio 1.81 (-124) en Draft Kings, EV -4.2 %. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor.
-- Pick 2, total: **Under 152.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
-- **El mejor de los dos: Texas Longhorns gana.** Es más probable: 53.0 % contra 50.6 %; valor esperado -4.2 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.89.
+- Pick 2, total: **Over 151.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- **El mejor de los dos: Texas Longhorns gana.** Es más probable: 53.0 % contra 51.1 %; valor esperado -4.2 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.89.
 
 **Predicciones**
-- Marcador esperado: Florida Gators 75.5, Texas Longhorns 77.0 (total 152.5)
+- Marcador esperado: Florida Gators 75.0, Texas Longhorns 76.5 (total 151.5)
 - Ganador: Texas Longhorns, 53.0 % (línea de la casa sin comisión)
-- Total: Under 152.5, 50.6 % (línea de la casa sin comisión)
+- Total: Over 151.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Florida Gators +1.5, 50.9 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Texas Longhorns 59.9 %, marcador 76.2 a 78.0 (visita, local). Es referencia, no otro pick.
 
@@ -422,7 +400,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Florida Gators: récord 12-2, racha W5, últimos 10: 8-2 (anota 84.3, recibe 68.5). Osciladores: forma +0.00, ataque -0.02, defensa -0.03, diferencia últimos 5 +15.2, estable, RSI10 90.
 - Texas Longhorns: récord 14-0, racha W14, últimos 10: 10-0 (anota 90.4, recibe 66.7). Osciladores: forma +0.38, ataque +0.08, defensa -0.11, diferencia últimos 5 +21.7, subiendo, RSI10 100.
 - Entre ellos: Texas Longhorns ganó 0 de 2.
-- Mercado: Texas Longhorns pasó de 53.8 % a 52.9 % desde la apertura; total quieto en 152.5; 74 % de los boletos al ganador van con Texas Longhorns; 63 % de los boletos del total van al Over.
+- Mercado: Texas Longhorns pasó de 53.8 % a 52.9 % desde la apertura; total de 152.5 a 151.5; 74 % de los boletos al ganador van con Texas Longhorns; 63 % de los boletos del total van al Over.
 - Ángulos. A favor de Florida Gators: Texas Longhorns trae más victorias de las que dice su diferencial que Florida Gators (2.4 pp); Texas Longhorns ha ganado más juegos cerrados que Florida Gators (0.3 pp).
 - Ángulos. A favor de Texas Longhorns: Texas Longhorns ha rendido más de lo que esperaba el modelo que Florida Gators en sus últimos 10 (3.1 pp); Texas Longhorns viene con mejor conversión que Florida Gators (0.1 pp).
 - Ángulos. Del total: descanso largo de los dos (3+ dias) (+0.65 puntos); tras paliza (+2.07 puntos); los dos calientes (-0.90 puntos); triples en sus juegos contra su temporada (+0.06 puntos); posesiones en sus juegos (+0.21 puntos); tasa de triples de los dos (-0.45 puntos); choque de ritmos contra lo normal (+0.13 puntos).
@@ -431,9 +409,9 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - A favor: nuestro modelo por su cuenta le da 59.9 %; últimos 10: 10 ganados contra 8 del rival.
 - En contra: la línea se movió 0.9 puntos hacia el rival; al momio de hoy (1.81) el valor esperado es -4.2 %; es casi un volado: 53.0 %.
 
-**Por qué Under 152.5**
-- A favor: solo la probabilidad de la lectura.
-- En contra: nuestro modelo por su cuenta le da 46.7 %; sus últimos 10 juegos promedian 155.0 en total; los ángulos del total suman +1.77; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.6 %.
+**Por qué Over 151.5**
+- A favor: nuestro modelo por su cuenta le da 56.1 %; sus últimos 10 juegos promedian 155.0 en total; los ángulos del total suman +1.77.
+- En contra: la línea del total pasó de 152.5 a 151.5; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -441,8 +419,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### SMU Mustangs @ Virginia Cavaliers
 2027-01-02, 17:00 h CDMX · John Paul Jones Arena
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Under 148.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 - Pick 2, moneyline: **Virginia Cavaliers gana**: 88.7 % de probabilidad, momio 1.11 (-943) en Draft Kings, EV -1.9 %. Conviene desde 1.13 (-769). Monto: 1,000 MXN solo a 1.13 (-769) o mejor.
@@ -479,8 +455,6 @@ _Lectura preliminar: se fija el día del partido._
 ### UCLA Bruins @ Maryland Terrapins
 2027-01-02, 17:00 h CDMX · XFINITY Center
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Over 146.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 - Pick 2, moneyline: **UCLA Bruins gana**: 67.4 % de probabilidad, momio 1.44 (-229) en Draft Kings, EV -3.2 %. Conviene desde 1.49 (-204). Monto: 1,000 MXN solo a 1.49 (-204) o mejor.
 - **El mejor de los dos: Over 146.5.** Aunque es menos probable: 50.6 % contra 67.4 %; el otro paga muy poco (1.44); valor esperado -4.5 % contra -3.2 %. A su momio de hoy no conviene: solo desde 1.98.
@@ -515,8 +489,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Vanderbilt Commodores @ Tennessee Volunteers
 2027-01-02, 19:00 h CDMX · Food City Center
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Vanderbilt Commodores gana**: 58.2 % de probabilidad, momio 1.65 (-153) en Draft Kings, EV -3.7 %. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor.
 - Pick 2, total: **Under 146.5**: 50.2 % de probabilidad, momio 1.90 (-111) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
@@ -553,8 +525,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Illinois Fighting Illini @ Wisconsin Badgers
 2027-01-02, 19:00 h CDMX · Kohl Center
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Over 166.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 - Pick 2, moneyline: **Illinois Fighting Illini gana**: 90.0 % de probabilidad, momio 1.09 (-1099) en Draft Kings, EV -1.8 %. Conviene desde 1.12 (-833). Monto: 1,000 MXN solo a 1.12 (-833) o mejor.
 - **El mejor de los dos: Over 166.5.** Aunque es menos probable: 50.6 % contra 90.0 %; el otro paga muy poco (1.09); valor esperado -4.5 % contra -1.8 %. A su momio de hoy no conviene: solo desde 1.98.
@@ -590,17 +560,15 @@ _Lectura preliminar: se fija el día del partido._
 ### TCU Horned Frogs @ Houston Cougars
 2027-01-02, 19:00 h CDMX · Fertitta Center
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Over 142.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 - Pick 2, moneyline: **Houston Cougars gana**: 89.1 % de probabilidad, momio 1.10 (-990) en Draft Kings, EV -1.9 %. Conviene desde 1.13 (-769). Monto: 1,000 MXN solo a 1.13 (-769) o mejor.
 - **El mejor de los dos: Over 142.5.** Aunque es menos probable: 50.4 % contra 89.1 %; el otro paga muy poco (1.10); valor esperado -4.5 % contra -1.9 %. A su momio de hoy no conviene: solo desde 1.99.
 
 **Predicciones**
-- Marcador esperado: TCU Horned Frogs 64.5, Houston Cougars 78.0 (total 142.5)
+- Marcador esperado: TCU Horned Frogs 65.0, Houston Cougars 77.5 (total 142.5)
 - Ganador: Houston Cougars, 89.1 % (línea de la casa sin comisión)
 - Total: Over 142.5, 50.4 % (línea de la casa sin comisión)
-- Hándicap: TCU Horned Frogs +13.5, 51.3 % (línea de la casa sin comisión)
+- Hándicap: Houston Cougars -12.5, 51.4 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Houston Cougars 88.6 %, marcador 66.7 a 79.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -626,8 +594,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Auburn Tigers @ Texas A&M Aggies
 2027-01-02, 19:30 h CDMX · Reed Arena
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Texas A&M Aggies gana**: 62.3 % de probabilidad, momio 1.55 (-182) en Draft Kings, EV -3.5 %. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor.
 - Pick 2, total: **Over 163.5**: 50.6 % de probabilidad, momio 1.89 (-113) en Draft Kings, EV -4.5 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
@@ -664,9 +630,7 @@ _Lectura preliminar: se fija el día del partido._
 ### UConn Huskies @ Creighton Bluejays
 2027-01-03, 13:00 h CDMX · CHI Health Center Omaha
 
-**EN REVISIÓN: no jugar todavía UConn Huskies gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **UConn Huskies gana**: 62.2 % de probabilidad, sin momio todavía. Conviene desde 1.61 (-164). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **UConn Huskies gana**: 62.2 % de probabilidad, sin momio todavía. Conviene desde 1.61 (-164). Monto: 1,000 MXN solo a 1.61 (-164) o mejor.
 - Total: todavía no hay línea; nuestro modelo espera 147.9: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**
@@ -693,9 +657,7 @@ _Lectura preliminar: se fija el día del partido._
 ### St. John's Red Storm @ Butler Bulldogs
 2027-01-03, 16:00 h CDMX · Hinkle Fieldhouse
 
-**EN REVISIÓN: no jugar todavía St. John's Red Storm gana.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **St. John's Red Storm gana**: 75.3 % de probabilidad, sin momio todavía. Conviene desde 1.33 (-303). Monto: 0 MXN hasta que se corrija el dato.
+- Pick 1, moneyline: **St. John's Red Storm gana**: 75.3 % de probabilidad, sin momio todavía. Conviene desde 1.33 (-303). Monto: 1,000 MXN solo a 1.33 (-303) o mejor.
 - Total: todavía no hay línea; nuestro modelo espera 155.7: si la línea sale más alta va el Under y si sale más baja, el Over; el pick del total sale con ella.
 
 **Predicciones**

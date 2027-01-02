@@ -81,8 +81,6 @@ _Lectura fija desde 2027-01-02 06:55: ya no cambia._
 ### Osasuna @ Real Sociedad
 2027-01-02, 11:30 h CDMX · Reale Arena
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Over 2.5**: 59.4 % de probabilidad, momio 1.61 (-165) en DraftKings, EV -4.6 %. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
 - Pick 2, moneyline: **Real Sociedad gana**: 58.8 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -3.3 %. Conviene desde 1.71 (-141). Monto: 1,000 MXN solo a 1.71 (-141) o mejor.
 - **El mejor de los dos: Over 2.5.** Es más probable: 59.4 % contra 58.8 %; valor esperado -4.6 % contra -3.3 %. A su momio de hoy no conviene: solo desde 1.69.
@@ -118,8 +116,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Barcelona @ Espanyol
 2027-01-02, 14:00 h CDMX · RCDE Stadium
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 3.5**: 56.9 % de probabilidad, momio 1.67 (-150) en DraftKings, EV -5.1 %. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
 - Pick 2, moneyline: **Barcelona gana**: 81.8 % de probabilidad, momio 1.19 (-526) en DraftKings, EV -2.6 %. Conviene desde 1.23 (-435). Monto: 1,000 MXN solo a 1.23 (-435) o mejor.
@@ -157,8 +153,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Sevilla @ Villarreal
 2027-01-03, 07:00 h CDMX · Estadio de la Cerámica
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Under 3.5**: 60.4 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -5.1 %. Conviene desde 1.66 (-152). Monto: 1,000 MXN solo a 1.66 (-152) o mejor.
 - Pick 2, moneyline: **Villarreal gana**: 50.7 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -3.1 %. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
 - **El mejor de los dos: Under 3.5.** Es más probable: 60.4 % contra 50.7 %; valor esperado -5.1 % contra -3.1 %. A su momio de hoy no conviene: solo desde 1.66.
@@ -194,8 +188,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Getafe @ Real Madrid
 2027-01-03, 09:15 h CDMX · Santiago Bernabéu
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 3.5**: 51.6 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -5.5 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
 - Pick 2, moneyline: **Real Madrid gana**: 90.0 % de probabilidad, momio 1.08 (-1205) en DraftKings, EV -2.6 %. Conviene desde 1.12 (-833). Monto: 1,000 MXN solo a 1.12 (-833) o mejor.
@@ -233,8 +225,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Athletic Club @ Racing Santander
 2027-01-03, 11:30 h CDMX · El Sardineros
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, moneyline: **Athletic Club gana**: 56.6 % de probabilidad, momio 1.71 (-140) en DraftKings, EV -2.9 %. Conviene desde 1.77 (-130). Monto: 1,000 MXN solo a 1.77 (-130) o mejor.
 - Pick 2, total: **Under 3.5**: 53.7 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -5.0 %. Conviene desde 1.87 (-115). Monto: 1,000 MXN solo a 1.87 (-115) o mejor.
 - **El mejor de los dos: Athletic Club gana.** Es más probable: 56.6 % contra 53.7 %; valor esperado -2.9 % contra -5.0 %. A su momio de hoy no conviene: solo desde 1.77.
@@ -270,8 +260,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Elche @ Málaga
 2027-01-03, 11:30 h CDMX · La Rosaleda
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Over 2.5**: 55.1 % de probabilidad, momio 1.71 (-140) en DraftKings, EV -5.6 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
 - Pick 2, moneyline: **Málaga gana**: 38.6 % de probabilidad, momio 2.50 (+150) en DraftKings, EV -3.6 %. Conviene desde 2.60 (+160). Monto: 1,000 MXN solo a 2.60 (+160) o mejor.
 - **El mejor de los dos: Over 2.5.** Es más probable: 55.1 % contra 38.6 %; valor esperado -5.6 % contra -3.6 %. A su momio de hoy no conviene: solo desde 1.82.
@@ -306,8 +294,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Deportivo @ Celta Vigo
 2027-01-03, 14:00 h CDMX · Balaidos
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Under 2.5**: 53.7 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -5.0 %. Conviene desde 1.87 (-115). Monto: 1,000 MXN solo a 1.87 (-115) o mejor.
 - Pick 2, moneyline: **Celta Vigo gana**: 49.4 % de probabilidad, momio 1.95 (-105) en DraftKings, EV -3.5 %. Conviene desde 2.03 (+103). Monto: 1,000 MXN solo a 2.03 (+103) o mejor.

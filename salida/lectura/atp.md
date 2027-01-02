@@ -333,7 +333,7 @@ _Lectura fija desde 2027-01-01 20:54: ya no cambia._
 ### Bu Yunchaokete @ Stefano Travaglia
 2027-01-02, 19:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Bu Yunchaokete gana ni Over 22.5.** Falta el resultado de Stefano Travaglia contra Toby Samuel del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Bu Yunchaokete gana ni Over 22.5.** Falta el resultado de Stefano Travaglia contra Toby Samuel del 2027-01-01.
 
 - Pick 1, moneyline: **Bu Yunchaokete gana**: 59.1 % de probabilidad, sin momio todavía. Conviene desde 1.70 (-143). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Over 22.5**: 52.9 % de probabilidad, sin momio todavía. Conviene desde 1.90 (-111). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -365,7 +365,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Henrique Rocha @ Max Purcell
 2027-01-02, 19:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Max Purcell gana ni Over 22.5.** Falta el resultado de Max Purcell contra Marco Trungelliti del 2027-01-01; falta el resultado de Henrique Rocha contra SoonWoo Kwon del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Max Purcell gana ni Over 22.5.** Falta el resultado de Max Purcell contra Marco Trungelliti del 2027-01-01; falta el resultado de Henrique Rocha contra SoonWoo Kwon del 2027-01-01.
 
 - Pick 1, moneyline: **Max Purcell gana**: 51.2 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Over 22.5**: 51.2 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -397,7 +397,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Benjamin Bonzi @ Jacob Fearnley
 2027-01-02, 20:30 h CDMX
 
-**EN REVISIÓN: no jugar todavía Benjamin Bonzi gana ni Over 22.5.** Falta el resultado de Jacob Fearnley contra Alexandre Muller del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Benjamin Bonzi gana ni Over 22.5.** Falta el resultado de Jacob Fearnley contra Alexandre Muller del 2027-01-01.
 
 - Pick 1, moneyline: **Benjamin Bonzi gana**: 61.5 % de probabilidad, sin momio todavía. Conviene desde 1.63 (-159). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Over 22.5**: 50.6 % de probabilidad, sin momio todavía. Conviene desde 1.98 (-102). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -430,7 +430,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Lloyd Harris @ Grigor Dimitrov
 2027-01-02, 20:30 h CDMX
 
-**EN REVISIÓN: no jugar todavía Lloyd Harris gana ni Over 22.5.** Falta el resultado de Grigor Dimitrov contra Zachary Svajda del 2027-01-01; falta el resultado de Lloyd Harris contra Dane Sweeny del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Lloyd Harris gana ni Over 22.5.** Falta el resultado de Grigor Dimitrov contra Zachary Svajda del 2027-01-01; falta el resultado de Lloyd Harris contra Dane Sweeny del 2027-01-01.
 
 - Pick 1, moneyline: **Lloyd Harris gana**: 50.6 % de probabilidad, sin momio todavía. Conviene desde 1.98 (-102). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Over 22.5**: 55.2 % de probabilidad, sin momio todavía. Conviene desde 1.82 (-122). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -463,7 +463,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Jaime Faria @ Diego Dedura
 2027-01-02, 22:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -481,7 +481,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Otto Virtanen @ Ethan Quinn
 2027-01-02, 22:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Otto Virtanen gana ni Over 22.5.** Falta el resultado de Otto Virtanen contra Borna Gojo del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Otto Virtanen gana ni Over 22.5.** Falta el resultado de Otto Virtanen contra Borna Gojo del 2027-01-01.
 
 - Pick 1, moneyline: **Otto Virtanen gana**: 56.1 % de probabilidad, sin momio todavía. Conviene desde 1.79 (-127). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Over 22.5**: 54.3 % de probabilidad, sin momio todavía. Conviene desde 1.85 (-118). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -513,7 +513,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Dylan Dietrich @ Roman Andres Burruchaga
 2027-01-02, 22:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -531,7 +531,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Clement Chidekh @ Christopher O'Connell
 2027-01-02, 22:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -549,7 +549,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Michael Zheng @ Kai Thompson
 2027-01-02, 22:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -567,7 +567,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Nishesh Basavareddy @ Titouan Droguet
 2027-01-02, 22:30 h CDMX
 
-**EN REVISIÓN: no jugar todavía Nishesh Basavareddy gana ni Over 22.5.** Falta el resultado de Nishesh Basavareddy contra Sho Shimabukuro del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+**EN REVISIÓN: no jugar todavía Nishesh Basavareddy gana ni Over 22.5.** Falta el resultado de Nishesh Basavareddy contra Sho Shimabukuro del 2027-01-01.
 
 - Pick 1, moneyline: **Nishesh Basavareddy gana**: 53.5 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 0 MXN hasta que se corrija el dato.
 - Pick 2, total: **Over 22.5**: 54.0 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
@@ -599,10 +599,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Francesco Passaro @ Kyrian Jacquet
 2027-01-02, 23:30 h CDMX
 
-**EN REVISIÓN: no jugar todavía Kyrian Jacquet gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Kyrian Jacquet gana**: 61.1 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 53.0 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Kyrian Jacquet gana**: 61.1 % de probabilidad, sin momio todavía. Conviene desde 1.64 (-156). Monto: 1,000 MXN solo a 1.64 (-156) o mejor.
+- Pick 2, total: **Over 22.5**: 53.0 % de probabilidad, sin momio todavía. Conviene desde 1.89 (-112). Monto: 1,000 MXN solo a 1.89 (-112) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Kyrian Jacquet gana.** Es más probable: 61.1 % contra 53.0 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -631,7 +629,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Marcos Giron @ Thijs Boogaard
 2027-01-02, 23:30 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -649,10 +647,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Stefanos Sakellaridis @ Aleksandar Kovacevic
 2027-01-02, 23:30 h CDMX
 
-**EN REVISIÓN: no jugar todavía Aleksandar Kovacevic gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Aleksandar Kovacevic gana**: 59.6 % de probabilidad, sin momio todavía. Conviene desde 1.68 (-147). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 55.5 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Aleksandar Kovacevic gana**: 59.6 % de probabilidad, sin momio todavía. Conviene desde 1.68 (-147). Monto: 1,000 MXN solo a 1.68 (-147) o mejor.
+- Pick 2, total: **Over 22.5**: 55.5 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Aleksandar Kovacevic gana.** Es más probable: 59.6 % contra 55.5 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -681,10 +677,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Lorenzo Sonego @ Rei Sakamoto
 2027-01-03, 01:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Rei Sakamoto gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Rei Sakamoto gana**: 53.3 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 62.7 % de probabilidad, sin momio todavía. Conviene desde 1.60 (-167). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Rei Sakamoto gana**: 53.3 % de probabilidad, sin momio todavía. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 2, total: **Over 22.5**: 62.7 % de probabilidad, sin momio todavía. Conviene desde 1.60 (-167). Monto: 1,000 MXN solo a 1.60 (-167) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Rei Sakamoto gana.** Aunque es menos probable: 53.3 % contra 62.7 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -714,10 +708,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Michael Mmoh @ Jenson Brooksby
 2027-01-03, 01:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Jenson Brooksby gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Jenson Brooksby gana**: 59.2 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 51.4 % de probabilidad, sin momio todavía. Conviene desde 1.95 (-105). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Jenson Brooksby gana**: 59.2 % de probabilidad, sin momio todavía. Conviene desde 1.69 (-145). Monto: 1,000 MXN solo a 1.69 (-145) o mejor.
+- Pick 2, total: **Under 22.5**: 51.4 % de probabilidad, sin momio todavía. Conviene desde 1.95 (-105). Monto: 1,000 MXN solo a 1.95 (-105) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Jenson Brooksby gana.** Es más probable: 59.2 % contra 51.4 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -746,10 +738,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Adolfo Daniel Vallejo @ Alexander Zverev
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Alexander Zverev gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Alexander Zverev gana**: 85.9 % de probabilidad, sin momio todavía. Conviene desde 1.17 (-588). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 63.8 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Alexander Zverev gana**: 85.9 % de probabilidad, sin momio todavía. Conviene desde 1.17 (-588). Monto: 1,000 MXN solo a 1.17 (-588) o mejor.
+- Pick 2, total: **Under 22.5**: 63.8 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 1,000 MXN solo a 1.57 (-175) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Alexander Zverev gana.** Es más probable: 85.9 % contra 63.8 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -778,10 +768,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Sebastian Baez @ Nuno Borges
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Nuno Borges gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Nuno Borges gana**: 74.8 % de probabilidad, sin momio todavía. Conviene desde 1.34 (-294). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 50.4 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Nuno Borges gana**: 74.8 % de probabilidad, sin momio todavía. Conviene desde 1.34 (-294). Monto: 1,000 MXN solo a 1.34 (-294) o mejor.
+- Pick 2, total: **Under 22.5**: 50.4 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Nuno Borges gana.** Es más probable: 74.8 % contra 50.4 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -811,10 +799,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Alexei Popyrin @ Taylor Fritz
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Taylor Fritz gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Taylor Fritz gana**: 76.0 % de probabilidad, sin momio todavía. Conviene desde 1.32 (-312). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Taylor Fritz gana**: 76.0 % de probabilidad, sin momio todavía. Conviene desde 1.32 (-312). Monto: 1,000 MXN solo a 1.32 (-312) o mejor.
+- Pick 2, total: **Over 22.5**: 54.7 % de probabilidad, sin momio todavía. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Taylor Fritz gana.** Es más probable: 76.0 % contra 54.7 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -844,10 +830,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Daniil Medvedev @ Denis Shapovalov
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Daniil Medvedev gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Daniil Medvedev gana**: 69.5 % de probabilidad, sin momio todavía. Conviene desde 1.44 (-227). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 50.8 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Daniil Medvedev gana**: 69.5 % de probabilidad, sin momio todavía. Conviene desde 1.44 (-227). Monto: 1,000 MXN solo a 1.44 (-227) o mejor.
+- Pick 2, total: **Under 22.5**: 50.8 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Daniil Medvedev gana.** Es más probable: 69.5 % contra 50.8 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -877,10 +861,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Ignacio Buse @ Ugo Humbert
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Ugo Humbert gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Ugo Humbert gana**: 64.1 % de probabilidad, sin momio todavía. Conviene desde 1.56 (-179). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 51.2 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Ugo Humbert gana**: 64.1 % de probabilidad, sin momio todavía. Conviene desde 1.56 (-179). Monto: 1,000 MXN solo a 1.56 (-179) o mejor.
+- Pick 2, total: **Over 22.5**: 51.2 % de probabilidad, sin momio todavía. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Ugo Humbert gana.** Es más probable: 64.1 % contra 51.2 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -910,7 +892,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -928,10 +910,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Arthur Rinderknech @ Quentin Halys
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Quentin Halys gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Quentin Halys gana**: 50.5 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 64.4 % de probabilidad, sin momio todavía. Conviene desde 1.56 (-179). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Quentin Halys gana**: 50.5 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 2, total: **Over 22.5**: 64.4 % de probabilidad, sin momio todavía. Conviene desde 1.56 (-179). Monto: 1,000 MXN solo a 1.56 (-179) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Quentin Halys gana.** Aunque es menos probable: 50.5 % contra 64.4 %; la línea del otro todavía no la cotiza una casa. Es casi un volado.
 
 **Predicciones**
@@ -961,7 +941,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ Matteo Arnaldi
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -979,10 +959,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Learner Tien @ Tomas Machac
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Learner Tien gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Learner Tien gana**: 64.8 % de probabilidad, sin momio todavía. Conviene desde 1.55 (-182). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 50.8 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Learner Tien gana**: 64.8 % de probabilidad, sin momio todavía. Conviene desde 1.55 (-182). Monto: 1,000 MXN solo a 1.55 (-182) o mejor.
+- Pick 2, total: **Over 22.5**: 50.8 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Learner Tien gana.** Es más probable: 64.8 % contra 50.8 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1012,10 +990,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Adrian Mannarino @ Facundo Diaz Acosta
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Adrian Mannarino gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Adrian Mannarino gana**: 50.9 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 50.2 % de probabilidad, sin momio todavía. Conviene desde 2.00 (+100). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Adrian Mannarino gana**: 50.9 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor.
+- Pick 2, total: **Over 22.5**: 50.2 % de probabilidad, sin momio todavía. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Adrian Mannarino gana.** Es más probable: 50.9 % contra 50.2 %; la línea del otro todavía no la cotiza una casa. Es casi un volado.
 
 **Predicciones**
@@ -1044,7 +1020,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Adam Walton @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1062,7 +1038,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ Raphael Collignon
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1080,10 +1056,8 @@ _Lectura preliminar: se fija el día del partido._
 ### James Duckworth @ Brandon Nakashima
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Brandon Nakashima gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Brandon Nakashima gana**: 75.1 % de probabilidad, sin momio todavía. Conviene desde 1.34 (-294). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 53.6 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Brandon Nakashima gana**: 75.1 % de probabilidad, sin momio todavía. Conviene desde 1.34 (-294). Monto: 1,000 MXN solo a 1.34 (-294) o mejor.
+- Pick 2, total: **Over 22.5**: 53.6 % de probabilidad, sin momio todavía. Conviene desde 1.87 (-115). Monto: 1,000 MXN solo a 1.87 (-115) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Brandon Nakashima gana.** Es más probable: 75.1 % contra 53.6 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1112,10 +1086,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Alex de Minaur @ Thiago Agustin Tirante
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Alex de Minaur gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Alex de Minaur gana**: 74.8 % de probabilidad, sin momio todavía. Conviene desde 1.34 (-294). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 52.4 % de probabilidad, sin momio todavía. Conviene desde 1.91 (-110). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Alex de Minaur gana**: 74.8 % de probabilidad, sin momio todavía. Conviene desde 1.34 (-294). Monto: 1,000 MXN solo a 1.34 (-294) o mejor.
+- Pick 2, total: **Under 22.5**: 52.4 % de probabilidad, sin momio todavía. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Alex de Minaur gana.** Es más probable: 74.8 % contra 52.4 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1145,7 +1117,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1181,7 +1153,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Arthur Gea @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1199,7 +1171,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ Luca Van Assche
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1235,10 +1207,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Roman Safiullin @ Zizou Bergs
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Zizou Bergs gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Zizou Bergs gana**: 50.6 % de probabilidad, sin momio todavía. Conviene desde 1.98 (-102). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 53.9 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Zizou Bergs gana**: 50.6 % de probabilidad, sin momio todavía. Conviene desde 1.98 (-102). Monto: 1,000 MXN solo a 1.98 (-102) o mejor.
+- Pick 2, total: **Over 22.5**: 53.9 % de probabilidad, sin momio todavía. Conviene desde 1.86 (-116). Monto: 1,000 MXN solo a 1.86 (-116) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Zizou Bergs gana.** Aunque es menos probable: 50.6 % contra 53.9 %; la línea del otro todavía no la cotiza una casa. Es casi un volado.
 
 **Predicciones**
@@ -1267,10 +1237,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Valentin Vacherot @ Alex Molcan
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Valentin Vacherot gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Valentin Vacherot gana**: 61.6 % de probabilidad, sin momio todavía. Conviene desde 1.63 (-159). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 51.8 % de probabilidad, sin momio todavía. Conviene desde 1.94 (-106). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Valentin Vacherot gana**: 61.6 % de probabilidad, sin momio todavía. Conviene desde 1.63 (-159). Monto: 1,000 MXN solo a 1.63 (-159) o mejor.
+- Pick 2, total: **Over 22.5**: 51.8 % de probabilidad, sin momio todavía. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Valentin Vacherot gana.** Es más probable: 61.6 % contra 51.8 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1299,7 +1267,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Mattia Bellucci @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1317,10 +1285,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Tallon Griekspoor @ Alex Michelsen
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Alex Michelsen gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Alex Michelsen gana**: 68.6 % de probabilidad, sin momio todavía. Conviene desde 1.46 (-217). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 57.5 % de probabilidad, sin momio todavía. Conviene desde 1.74 (-135). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Alex Michelsen gana**: 68.6 % de probabilidad, sin momio todavía. Conviene desde 1.46 (-217). Monto: 1,000 MXN solo a 1.46 (-217) o mejor.
+- Pick 2, total: **Over 22.5**: 57.5 % de probabilidad, sin momio todavía. Conviene desde 1.74 (-135). Monto: 1,000 MXN solo a 1.74 (-135) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Alex Michelsen gana.** Es más probable: 68.6 % contra 57.5 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1368,10 +1334,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Shang Juncheng @ Zhang Zhizhen
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Shang Juncheng gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Shang Juncheng gana**: 61.9 % de probabilidad, sin momio todavía. Conviene desde 1.62 (-161). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 56.4 % de probabilidad, sin momio todavía. Conviene desde 1.78 (-128). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Shang Juncheng gana**: 61.9 % de probabilidad, sin momio todavía. Conviene desde 1.62 (-161). Monto: 1,000 MXN solo a 1.62 (-161) o mejor.
+- Pick 2, total: **Over 22.5**: 56.4 % de probabilidad, sin momio todavía. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Shang Juncheng gana.** Es más probable: 61.9 % contra 56.4 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1400,7 +1364,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Martin Landaluce @ Chak Lam Coleman Wong
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1418,7 +1382,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Vit Kopriva @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1454,10 +1418,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Lorenzo Musetti @ Terence Atmane
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Lorenzo Musetti gana ni Under 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Lorenzo Musetti gana**: 70.1 % de probabilidad, sin momio todavía. Conviene desde 1.43 (-233). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 22.5**: 51.0 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Lorenzo Musetti gana**: 70.1 % de probabilidad, sin momio todavía. Conviene desde 1.43 (-233). Monto: 1,000 MXN solo a 1.43 (-233) o mejor.
+- Pick 2, total: **Under 22.5**: 51.0 % de probabilidad, sin momio todavía. Conviene desde 1.97 (-103). Monto: 1,000 MXN solo a 1.97 (-103) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Lorenzo Musetti gana.** Es más probable: 70.1 % contra 51.0 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1487,10 +1449,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Jaume Munar @ Miomir Kecmanovic
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Jaume Munar gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Jaume Munar gana**: 60.9 % de probabilidad, sin momio todavía. Conviene desde 1.65 (-154). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 50.3 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Jaume Munar gana**: 60.9 % de probabilidad, sin momio todavía. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
+- Pick 2, total: **Over 22.5**: 50.3 % de probabilidad, sin momio todavía. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Jaume Munar gana.** Es más probable: 60.9 % contra 50.3 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1520,10 +1480,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Botic Van De Zandschulp @ Sebastian Korda
 2027-01-03, 23:00 h CDMX
 
-**EN REVISIÓN: no jugar todavía Sebastian Korda gana ni Over 22.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Sebastian Korda gana**: 63.8 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Over 22.5**: 50.0 % de probabilidad, sin momio todavía. Conviene desde 2.00 (+100). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Sebastian Korda gana**: 63.8 % de probabilidad, sin momio todavía. Conviene desde 1.57 (-175). Monto: 1,000 MXN solo a 1.57 (-175) o mejor.
+- Pick 2, total: **Over 22.5**: 50.0 % de probabilidad, sin momio todavía. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Sebastian Korda gana.** Es más probable: 63.8 % contra 50.0 %; la línea del otro todavía no la cotiza una casa.
 
 **Predicciones**
@@ -1553,7 +1511,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1571,7 +1529,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1589,7 +1547,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 
@@ -1607,7 +1565,7 @@ _Lectura preliminar: se fija el día del partido._
 ### TBD @ TBD
 2027-01-03, 23:00 h CDMX
 
-Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): el partido no tiene modelo.
 
 - Pick: pendiente, todavía no hay modelo ni momio.
 

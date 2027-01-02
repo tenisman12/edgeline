@@ -212,8 +212,6 @@ _Lectura fija desde 2027-01-01 14:26: ya no cambia._
 ### Montreal Canadiens @ Florida Panthers
 2027-01-02, 12:00 h CDMX · Amerant Bank Arena
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, moneyline: **Florida Panthers gana**: 56.4 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
 - Pick 2, total: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 - **El mejor de los dos: Florida Panthers gana.** Es más probable: 56.4 % contra 54.3 %. A su momio de hoy no conviene: solo desde 1.78.
@@ -243,7 +241,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: al momio de hoy (1.70) el valor esperado es -4.0 %.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 56.1 %; sus últimos 10 juegos promedian 6.4 en total; los ángulos del total suman -0.10.
+- A favor: nuestro modelo por su cuenta le da 56.0 %; sus últimos 10 juegos promedian 6.4 en total; los ángulos del total suman -0.10.
 - En contra: al momio de hoy (1.77) el valor esperado es -4.0 %; es casi un volado: 54.3 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -252,8 +250,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Edmonton Oilers @ Detroit Red Wings
 2027-01-02, 14:30 h CDMX · Little Caesars Arena
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Edmonton Oilers gana**: 56.4 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
 - Pick 2, total: **Over 5.5**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
@@ -294,8 +290,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Buffalo Sabres @ Tampa Bay Lightning
 2027-01-02, 18:00 h CDMX · Benchmark International Arena
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 - Pick 2, moneyline: **Tampa Bay Lightning gana**: 52.2 % de probabilidad, momio 1.83 (-120) en Draft Kings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
 - **El mejor de los dos: Under 6.5.** Es más probable: 54.3 % contra 52.2 %; valor esperado -4.0 % contra -4.4 %. A su momio de hoy no conviene: solo desde 1.85.
@@ -334,8 +328,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Ottawa Senators @ Washington Capitals
 2027-01-02, 18:00 h CDMX · Capital One Arena
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Washington Capitals gana**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
 - Pick 2, total: **Over 5.5**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
@@ -376,8 +368,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Nashville Predators @ Carolina Hurricanes
 2027-01-02, 18:00 h CDMX · Lenovo Center
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Over 6.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 - Pick 2, moneyline: **Carolina Hurricanes gana**: 75.1 % de probabilidad, momio 1.28 (-360) en Draft Kings, EV -4.0 %. Conviene desde 1.34 (-294). Monto: 1,000 MXN solo a 1.34 (-294) o mejor.
 - **El mejor de los dos: Over 6.5.** Aunque es menos probable: 50.4 % contra 75.1 %; el otro paga muy poco (1.28); valor esperado -4.5 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.99.
@@ -388,11 +378,11 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Total: Over 6.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: Carolina Hurricanes -1.5, 55.1 % (línea de la casa sin comisión)
 - Goles por equipo: Carolina Hurricanes: Over 3.5, 63.8 % (nuestro modelo)
-- Goles por equipo: Nashville Predators: Under 3.5, 78.1 % (nuestro modelo)
+- Goles por equipo: Nashville Predators: Under 3.5, 77.9 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Carolina Hurricanes 77.9 %, marcador 2.3 a 4.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Justus Annunen (Nashville Predators, sin confirmar, +0.06 goles evitados por juego) y Pyotr Kochetkov (Carolina Hurricanes, sin confirmar, +0.02 goles evitados por juego).
+- Porteros: Justus Annunen (Nashville Predators, sin confirmar, +0.08 goles evitados por juego) y Pyotr Kochetkov (Carolina Hurricanes, sin confirmar, +0.02 goles evitados por juego).
 - Nashville Predators: récord 22-19, racha W2, últimos 10: 7-3 (anota 3.4, recibe 2.8). Osciladores: forma +0.23, ataque +0.05, defensa -0.07, diferencia últimos 5 +0.2, subiendo, RSI10 64.
 - Carolina Hurricanes: récord 31-9, racha W4, últimos 10: 8-2 (anota 4.6, recibe 2.4). Osciladores: forma +0.03, ataque +0.13, defensa +0.10, diferencia últimos 5 +0.5, estable, RSI10 87.
 - Entre ellos: Carolina Hurricanes ganó 18 de 29.
@@ -403,7 +393,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Over 6.5**
 - A favor: sus últimos 10 juegos promedian 6.6 en total.
-- En contra: nuestro modelo por su cuenta le da 45.2 %; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
+- En contra: nuestro modelo por su cuenta le da 45.3 %; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
 **Por qué Carolina Hurricanes gana**
 - A favor: nuestro modelo por su cuenta le da 77.9 %; últimos 10: 8 ganados contra 7 del rival; la suma de ángulos va a favor (+5.1 pp); la línea se movió 1.7 puntos hacia este lado.
@@ -416,8 +406,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Boston Bruins @ Columbus Blue Jackets
 2027-01-02, 18:00 h CDMX · Nationwide Arena
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, moneyline: **Columbus Blue Jackets gana**: 56.4 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
 - Pick 2, total: **Over 6.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 - **El mejor de los dos: Columbus Blue Jackets gana.** Es más probable: 56.4 % contra 50.0 %; valor esperado -4.0 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.78.
@@ -427,12 +415,12 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ganador: Columbus Blue Jackets, 56.4 % (línea de la casa sin comisión)
 - Total: Over 6.5, 50.0 % (línea de la casa sin comisión)
 - Hándicap: Boston Bruins +1.5, 64.5 % (línea de la casa sin comisión)
-- Goles por equipo: Columbus Blue Jackets: Under 3.5, 55.1 % (nuestro modelo)
+- Goles por equipo: Columbus Blue Jackets: Under 3.5, 55.3 % (nuestro modelo)
 - Goles por equipo: Boston Bruins: Under 3.5, 61.4 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Columbus Blue Jackets 54.7 %, marcador 3.0 a 3.3 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Jeremy Swayman (Boston Bruins, sin confirmar, +0.00 goles evitados por juego) y Cam Talbot (Columbus Blue Jackets, sin confirmar, -0.11 goles evitados por juego).
+- Porteros: Jeremy Swayman (Boston Bruins, sin confirmar, +0.01 goles evitados por juego) y Cam Talbot (Columbus Blue Jackets, sin confirmar, -0.11 goles evitados por juego).
 - Boston Bruins: récord 21-20, racha L2, últimos 10: 3-7 (anota 2.5, recibe 3.6). Osciladores: forma -0.25, ataque -0.23, defensa +0.23, diferencia últimos 5 -0.1, bajando, RSI10 28.
 - Columbus Blue Jackets: récord 19-21, racha L1, últimos 10: 5-5 (anota 3.5, recibe 4.5). Osciladores: forma +0.10, ataque +0.39, defensa +0.42, diferencia últimos 5 -0.7, estable, RSI10 25.
 - Entre ellos: Columbus Blue Jackets ganó 8 de 26.
@@ -457,8 +445,6 @@ _Lectura preliminar: se fija el día del partido._
 ### St. Louis Blues @ Minnesota Wild
 2027-01-02, 18:00 h CDMX · Grand Casino Arena
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, moneyline: **Minnesota Wild gana**: 58.3 % de probabilidad, momio 1.65 (-155) en Draft Kings, EV -4.1 %. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor.
 - Pick 2, total: **Under 6.5**: 52.6 % de probabilidad, momio 1.82 (-122) en Draft Kings, EV -4.2 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 - **El mejor de los dos: Minnesota Wild gana.** Es más probable: 58.3 % contra 52.6 %; valor esperado -4.1 % contra -4.2 %. A su momio de hoy no conviene: solo desde 1.72.
@@ -481,14 +467,14 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 87 % de los boletos al ganador van con Minnesota Wild; 88 % de los boletos del total van al Over.
 - Ángulos. A favor de Minnesota Wild: Minnesota Wild domina más que St. Louis Blues en tiros o yardas (5.0 pp); St. Louis Blues viene con mejor conversión que Minnesota Wild (1.4 pp); St. Louis Blues ha rendido más de lo que esperaba el modelo que Minnesota Wild en sus últimos 10 (0.7 pp).
 - Ángulos. A favor de St. Louis Blues: Minnesota Wild juega en noches seguidas en casa y St. Louis Blues descansó (3.3 pp); St. Louis Blues descansó un día más que Minnesota Wild (1.7 pp); último juego de la gira de St. Louis Blues (1.1 pp); St. Louis Blues ha ganado más juegos cerrados que Minnesota Wild (0.8 pp); St. Louis Blues juega su partido 3 seguido de visita (0.6 pp); Minnesota Wild llega con mejor racha que St. Louis Blues: 2 victorias contra 1 victoria (0.2 pp); St. Louis Blues trae más victorias de las que dice su diferencial que Minnesota Wild (0.1 pp); St. Louis Blues perdió el último cruce contra Minnesota Wild (0.1 pp).
-- Ángulos. Del total: segunda noche (-0.02 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.04 goles).
+- Ángulos. Del total: segunda noche (-0.02 goles); castigos del partido anterior contra lo normal (+0.02 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.03 goles).
 
 **Por qué Minnesota Wild gana**
 - A favor: nuestro modelo por su cuenta le da 57.6 %; la suma de ángulos va a favor (+1.6 pp).
 - En contra: al momio de hoy (1.65) el valor esperado es -4.1 %.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 57.4 %; los ángulos del total suman -0.18.
+- A favor: nuestro modelo por su cuenta le da 57.4 %; los ángulos del total suman -0.15.
 - En contra: sus últimos 10 juegos promedian 7.2 en total; al momio de hoy (1.82) el valor esperado es -4.2 %; es casi un volado: 52.6 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -497,8 +483,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Calgary Flames @ Winnipeg Jets
 2027-01-02, 18:00 h CDMX · Canada Life Centre
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Winnipeg Jets gana**: 60.9 % de probabilidad, momio 1.57 (-175) en Draft Kings, EV -4.3 %. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
 - Pick 2, total: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
@@ -539,8 +523,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Toronto Maple Leafs @ San Jose Sharks
 2027-01-02, 18:00 h CDMX · SAP Center at San Jose
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, moneyline: **Toronto Maple Leafs gana**: 57.2 % de probabilidad, momio 1.68 (-148) en Draft Kings, EV -4.1 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
 - Pick 2, total: **Under 6.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 - **El mejor de los dos: Toronto Maple Leafs gana.** Es más probable: 57.2 % contra 51.1 %; valor esperado -4.1 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.75.
@@ -552,10 +534,10 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Hándicap: San Jose Sharks +1.5, 64.5 % (línea de la casa sin comisión)
 - Goles por equipo: San Jose Sharks: Under 3.5, 62.9 % (nuestro modelo)
 - Goles por equipo: Toronto Maple Leafs: Under 3.5, 53.8 % (nuestro modelo)
-- Nuestro modelo sin mirar a la casa: Toronto Maple Leafs 55.9 %, marcador 3.4 a 3.0 (visita, local). Es referencia, no otro pick.
+- Nuestro modelo sin mirar a la casa: Toronto Maple Leafs 55.8 %, marcador 3.4 a 3.0 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Sergei Bobrovsky (Toronto Maple Leafs, sin confirmar, -0.14 goles evitados por juego) y Alex Nedeljkovic (San Jose Sharks, sin confirmar, +0.04 goles evitados por juego).
+- Porteros: Sergei Bobrovsky (Toronto Maple Leafs, sin confirmar, -0.14 goles evitados por juego) y Alex Nedeljkovic (San Jose Sharks, sin confirmar, +0.07 goles evitados por juego).
 - Toronto Maple Leafs: récord 13-29, racha L1, últimos 10: 2-8 (anota 2.3, recibe 3.4). Osciladores: forma -0.10, ataque -0.21, defensa -0.07, diferencia últimos 5 -0.3, estable, RSI10 21.
 - San Jose Sharks: récord 21-23, racha L2, últimos 10: 7-3 (anota 3.5, recibe 2.6). Osciladores: forma +0.30, ataque +0.27, defensa -0.33, diferencia últimos 5 +1.5, subiendo, RSI10 68.
 - Entre ellos: San Jose Sharks ganó 7 de 15.
@@ -566,7 +548,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (-0.03 goles); castigos del partido anterior contra lo normal (+0.01 goles); volumen de tiros en sus juegos (-0.11 goles).
 
 **Por qué Toronto Maple Leafs gana**
-- A favor: nuestro modelo por su cuenta le da 55.9 %; la suma de ángulos va a favor (+5.5 pp); la línea se movió 2.1 puntos hacia este lado.
+- A favor: nuestro modelo por su cuenta le da 55.8 %; la suma de ángulos va a favor (+5.5 pp); la línea se movió 2.1 puntos hacia este lado.
 - En contra: últimos 10: 2 ganados contra 7 del rival; al momio de hoy (1.68) el valor esperado es -4.1 %.
 
 **Por qué Under 6.5**
@@ -579,8 +561,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Chicago Blackhawks @ Dallas Stars
 2027-01-02, 19:00 h CDMX · American Airlines Center
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 5.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 - Pick 2, moneyline: **Dallas Stars gana**: 71.8 % de probabilidad, momio 1.34 (-298) en Draft Kings, EV -4.1 %. Conviene desde 1.40 (-250). Monto: 1,000 MXN solo a 1.40 (-250) o mejor.
@@ -621,8 +601,6 @@ _Lectura preliminar: se fija el día del partido._
 ### New Jersey Devils @ Los Angeles Kings
 2027-01-02, 20:00 h CDMX · crypto.com Arena
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, moneyline: **Los Angeles Kings gana**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 - Pick 2, total: **Over 6.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 - **El mejor de los dos: Los Angeles Kings gana.** Aunque es menos probable: 50.0 % contra 50.4 %. A su momio de hoy no conviene: solo desde 2.00.
@@ -632,8 +610,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Ganador: Los Angeles Kings, 50.0 % (línea de la casa sin comisión)
 - Total: Over 6.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: New Jersey Devils +1.5, 69.6 % (línea de la casa sin comisión)
-- Goles por equipo: Los Angeles Kings: Under 3.5, 56.6 % (nuestro modelo)
-- Goles por equipo: New Jersey Devils: Under 3.5, 63.6 % (nuestro modelo)
+- Goles por equipo: Los Angeles Kings: Under 3.5, 56.4 % (nuestro modelo)
+- Goles por equipo: New Jersey Devils: Under 3.5, 63.4 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Los Angeles Kings 55.5 %, marcador 3.0 a 3.2 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
@@ -653,7 +631,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Over 6.5**
 - A favor: solo la probabilidad de la lectura.
-- En contra: nuestro modelo por su cuenta le da 42.1 %; sus últimos 10 juegos promedian 6.0 en total; los ángulos del total suman -0.15; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
+- En contra: nuestro modelo por su cuenta le da 42.2 %; sus últimos 10 juegos promedian 6.0 en total; los ángulos del total suman -0.15; al momio de hoy (1.89) el valor esperado es -4.5 %; es casi un volado: 50.4 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -661,8 +639,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Vancouver Canucks @ Utah Mammoth
 2027-01-02, 21:00 h CDMX · Delta Center
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Under 6.5**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
 - Pick 2, moneyline: **Utah Mammoth gana**: 74.1 % de probabilidad, momio 1.29 (-340) en Draft Kings, EV -4.1 %. Conviene desde 1.35 (-286). Monto: 1,000 MXN solo a 1.35 (-286) o mejor.
@@ -685,7 +661,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Bajas. Vancouver Canucks: Arshdeep Bains (Day-To-Day), Elias N. Pettersson (Day-To-Day), Cole Reinhardt (Injured Reserve), Elias Pettersson (Injured Reserve), Jake DeBrusk (Injured Reserve). Utah Mammoth: Michael Carcone (Injured Reserve), Maveric Lamoureux (Injured Reserve).
 - Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 96 % de los boletos al ganador van con Utah Mammoth; 79 % de los boletos del total van al Over.
 - Ángulos. A favor de Utah Mammoth: Utah Mammoth domina más que Vancouver Canucks en tiros o yardas (3.0 pp); Utah Mammoth viene de ganarle a un fuerte y hoy enfrenta a un débil (1.8 pp); Utah Mammoth ha ganado más juegos cerrados que Vancouver Canucks (1.4 pp); Utah Mammoth trae más victorias de las que dice su diferencial que Vancouver Canucks (0.7 pp); Utah Mammoth juega en su altitud (0.4 pp); Utah Mammoth perdió el último cruce contra Vancouver Canucks (0.1 pp).
-- Ángulos. A favor de Vancouver Canucks: Vancouver Canucks descansó un día más que Utah Mammoth (1.7 pp); Utah Mammoth ha rendido más de lo que esperaba el modelo que Vancouver Canucks en sus últimos 10 (1.7 pp); Utah Mammoth viene con mejor conversión que Vancouver Canucks (0.6 pp); Utah Mammoth llega con mejor racha que Vancouver Canucks: 2 victorias contra 1 victoria (0.2 pp); Vancouver Canucks trae más castigos que Utah Mammoth en su último partido (0.2 pp).
+- Ángulos. A favor de Vancouver Canucks: Vancouver Canucks descansó un día más que Utah Mammoth (1.7 pp); Utah Mammoth ha rendido más de lo que esperaba el modelo que Vancouver Canucks en sus últimos 10 (1.7 pp); Utah Mammoth viene con mejor conversión que Vancouver Canucks (0.6 pp); Utah Mammoth enfrenta a un débil entre dos fuertes (0.5 pp); Utah Mammoth llega con mejor racha que Vancouver Canucks: 2 victorias contra 1 victoria (0.2 pp); Utah Mammoth enfrenta hoy a un débil y después a un fuerte (0.2 pp); Vancouver Canucks trae más castigos que Utah Mammoth en su último partido (0.2 pp).
 - Ángulos. Del total: castigos del partido anterior contra lo normal (+0.01 goles); altitud (Colorado, Utah) (+0.19 goles); conversion de tiros en sus juegos (+0.12 goles); volumen de tiros en sus juegos (-0.18 goles).
 
 **Por qué Under 6.5**
@@ -693,7 +669,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: los ángulos del total suman +0.14; al momio de hoy (1.74) el valor esperado es -4.0 %.
 
 **Por qué Utah Mammoth gana**
-- A favor: nuestro modelo por su cuenta le da 81.8 %; últimos 10: 6 ganados contra 3 del rival; la suma de ángulos va a favor (+2.9 pp).
+- A favor: nuestro modelo por su cuenta le da 81.8 %; últimos 10: 6 ganados contra 3 del rival; la suma de ángulos va a favor (+2.3 pp).
 - En contra: al momio de hoy (1.29) el valor esperado es -4.1 %.
 
 _Lectura preliminar: se fija el día del partido._
@@ -702,8 +678,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Colorado Avalanche @ Vegas Golden Knights
 2027-01-02, 21:00 h CDMX · T-Mobile Arena
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, moneyline: **Colorado Avalanche gana**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
 - Pick 2, total: **Under 6.5**: 51.7 % de probabilidad, momio 1.85 (-118) en Draft Kings, EV -4.4 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
@@ -744,8 +718,6 @@ _Lectura preliminar: se fija el día del partido._
 ### New York Islanders @ Seattle Kraken
 2027-01-02, 21:00 h CDMX · Climate Pledge Arena
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, moneyline: **New York Islanders gana**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 - Pick 2, total: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 - **El mejor de los dos: New York Islanders gana.** Valor esperado -4.0 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.85.
@@ -785,37 +757,35 @@ _Lectura preliminar: se fija el día del partido._
 ### Edmonton Oilers @ Pittsburgh Penguins
 2027-01-03, 14:00 h CDMX · PPG Paints Arena
 
-**EN REVISIÓN: no jugar todavía Edmonton Oilers gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Edmonton Oilers gana**: 52.7 % de probabilidad, sin momio todavía. Conviene desde 1.90 (-111). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Edmonton Oilers gana**: 52.7 % de probabilidad, sin momio todavía. Conviene desde 1.90 (-111). Monto: 1,000 MXN solo a 1.90 (-111) o mejor.
+- Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Edmonton Oilers gana.** Aunque es menos probable: 52.7 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
 - Marcador esperado: Edmonton Oilers 3.2, Pittsburgh Penguins 3.1 (total 6.3)
 - Ganador: Edmonton Oilers, 52.7 % (nuestro modelo)
 - Total: Under 6.5, 55.3 % (promedio histórico de la liga)
-- Hándicap: Pittsburgh Penguins +1.5, 69.7 % (nuestro modelo)
-- Goles por equipo: Pittsburgh Penguins: Under 3.5, 60.0 % (nuestro modelo)
+- Hándicap: Pittsburgh Penguins +1.5, 69.9 % (nuestro modelo)
+- Goles por equipo: Pittsburgh Penguins: Under 3.5, 59.8 % (nuestro modelo)
 - Goles por equipo: Edmonton Oilers: Under 3.5, 55.4 % (nuestro modelo)
 - Nuestro modelo sin mirar a la casa: Edmonton Oilers 52.7 %, marcador 3.3 a 3.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Devon Levi (Edmonton Oilers, sin confirmar, +0.15 goles evitados por juego) y Sergei Murashov (Pittsburgh Penguins, sin confirmar, -0.11 goles evitados por juego).
+- Porteros: Devon Levi (Edmonton Oilers, sin confirmar, +0.15 goles evitados por juego) y Sergei Murashov (Pittsburgh Penguins, sin confirmar, -0.13 goles evitados por juego).
 - Edmonton Oilers: récord 29-13, racha W1, últimos 10: 8-2 (anota 3.1, recibe 1.9). Osciladores: forma +0.20, ataque -0.16, defensa -0.38, diferencia últimos 5 -0.0, subiendo, RSI10 77.
 - Pittsburgh Penguins: récord 15-26, racha L5, últimos 10: 3-7 (anota 2.9, recibe 4.2). Osciladores: forma -0.05, ataque +0.00, defensa +0.17, diferencia últimos 5 -2.9, estable, RSI10 24.
 - Entre ellos: Pittsburgh Penguins ganó 5 de 14.
 - Bajas. Edmonton Oilers: Shakir Mukhamadullin (Injured Reserve), Trent Frederic (Injured Reserve), Frederik Andersen (Injured Reserve), Zach Hyman (Injured Reserve), Filip Hallander (Injured Reserve). Pittsburgh Penguins: Evgeni Malkin (Out), Rickard Rakell (Injured Reserve), Blake Lizotte (Injured Reserve), Owen Pickering (Out), Egor Chinakhov (Injured Reserve).
-- Ángulos. A favor de Edmonton Oilers: Edmonton Oilers domina más que Pittsburgh Penguins en tiros o yardas (3.1 pp); tercer juego de Pittsburgh Penguins en 4 noches (1.9 pp); cuarto juego de Pittsburgh Penguins en 6 noches (1.6 pp); Edmonton Oilers juega su partido 5 seguido de visita (1.1 pp); Edmonton Oilers ha ganado más juegos cerrados que Pittsburgh Penguins (0.9 pp); Edmonton Oilers trae más victorias de las que dice su diferencial que Pittsburgh Penguins (0.7 pp).
+- Ángulos. A favor de Edmonton Oilers: Edmonton Oilers domina más que Pittsburgh Penguins en tiros o yardas (3.0 pp); tercer juego de Pittsburgh Penguins en 4 noches (1.9 pp); cuarto juego de Pittsburgh Penguins en 6 noches (1.6 pp); Edmonton Oilers juega su partido 5 seguido de visita (1.1 pp); Edmonton Oilers ha ganado más juegos cerrados que Pittsburgh Penguins (0.9 pp); Edmonton Oilers trae más victorias de las que dice su diferencial que Pittsburgh Penguins (0.7 pp).
 - Ángulos. A favor de Pittsburgh Penguins: Edmonton Oilers ha rendido más de lo que esperaba el modelo que Pittsburgh Penguins en sus últimos 10 (2.0 pp); Edmonton Oilers juega en noches seguidas y Pittsburgh Penguins descansó (1.9 pp); Pittsburgh Penguins descansó un día más que Edmonton Oilers (1.7 pp); Edmonton Oilers viene con mejor conversión que Pittsburgh Penguins (1.4 pp); Edmonton Oilers trae más juegos que Pittsburgh Penguins en los últimos 7 días (1.3 pp).
-- Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (-0.03 goles); conversion de tiros en sus juegos (-0.07 goles); volumen de tiros en sus juegos (-0.18 goles).
+- Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (-0.03 goles); conversion de tiros en sus juegos (-0.06 goles); volumen de tiros en sus juegos (-0.18 goles).
 
 **Por qué Edmonton Oilers gana**
-- A favor: nuestro modelo por su cuenta le da 52.7 %; últimos 10: 8 ganados contra 3 del rival; la suma de ángulos va a favor (+2.4 pp).
+- A favor: nuestro modelo por su cuenta le da 52.7 %; últimos 10: 8 ganados contra 3 del rival; la suma de ángulos va a favor (+2.3 pp).
 - En contra: es casi un volado: 52.7 %.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 56.1 %; sus últimos 10 juegos promedian 6.0 en total; los ángulos del total suman -0.29.
+- A favor: nuestro modelo por su cuenta le da 56.1 %; sus últimos 10 juegos promedian 6.0 en total; los ángulos del total suman -0.28.
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -825,10 +795,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Columbus Blue Jackets @ New York Rangers
 2027-01-03, 17:00 h CDMX · Madison Square Garden
 
-**EN REVISIÓN: no jugar todavía New York Rangers gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **New York Rangers gana**: 65.8 % de probabilidad, sin momio todavía. Conviene desde 1.52 (-192). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **New York Rangers gana**: 65.8 % de probabilidad, sin momio todavía. Conviene desde 1.52 (-192). Monto: 1,000 MXN solo a 1.52 (-192) o mejor.
+- Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: New York Rangers gana.** Es más probable: 65.8 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -865,10 +833,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Calgary Flames @ St. Louis Blues
 2027-01-03, 18:00 h CDMX · Enterprise Center
 
-**EN REVISIÓN: no jugar todavía St. Louis Blues gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **St. Louis Blues gana**: 65.8 % de probabilidad, sin momio todavía. Conviene desde 1.52 (-192). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **St. Louis Blues gana**: 65.8 % de probabilidad, sin momio todavía. Conviene desde 1.52 (-192). Monto: 1,000 MXN solo a 1.52 (-192) o mejor.
+- Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: St. Louis Blues gana.** Es más probable: 65.8 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -905,10 +871,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Philadelphia Flyers @ Anaheim Ducks
 2027-01-03, 19:00 h CDMX · Honda Center
 
-**EN REVISIÓN: no jugar todavía Anaheim Ducks gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Anaheim Ducks gana**: 60.8 % de probabilidad, sin momio todavía. Conviene desde 1.65 (-154). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Anaheim Ducks gana**: 60.8 % de probabilidad, sin momio todavía. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
+- Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Anaheim Ducks gana.** Es más probable: 60.8 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**
@@ -921,21 +885,21 @@ _Lectura preliminar: se fija el día del partido._
 - Nuestro modelo sin mirar a la casa: Anaheim Ducks 60.8 %, marcador 2.8 a 3.4 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
-- Porteros: Joseph Woll (Philadelphia Flyers, sin confirmar, -0.06 goles evitados por juego) y Laurent Brossoit (Anaheim Ducks, sin confirmar, +0.12 goles evitados por juego).
+- Porteros: Joseph Woll (Philadelphia Flyers, sin confirmar, +0.01 goles evitados por juego) y Laurent Brossoit (Anaheim Ducks, sin confirmar, +0.16 goles evitados por juego).
 - Philadelphia Flyers: récord 16-26, racha W1, últimos 10: 6-4 (anota 3.1, recibe 2.3). Osciladores: forma +0.30, ataque +0.29, defensa -0.29, diferencia últimos 5 +0.3, subiendo, RSI10 70.
 - Anaheim Ducks: récord 20-22, racha W1, últimos 10: 6-4 (anota 3.0, recibe 2.7). Osciladores: forma +0.17, ataque -0.13, defensa -0.28, diferencia últimos 5 +0.3, subiendo, RSI10 60.
 - Entre ellos: Anaheim Ducks ganó 4 de 15.
 - Bajas. Philadelphia Flyers: Travis Konecny (Day-To-Day), Owen Tippett (Injured Reserve). Anaheim Ducks: Alex Killorn (Day-To-Day), Ville Husso (Out), Troy Terry (Injured Reserve), Jeff Malott (Injured Reserve), Tim Washe (Injured Reserve).
 - Ángulos. A favor de Anaheim Ducks: Anaheim Ducks viene de ganarle a un fuerte y hoy enfrenta a un débil (1.8 pp); Anaheim Ducks domina más que Philadelphia Flyers en tiros o yardas (1.2 pp); Anaheim Ducks ha ganado más juegos cerrados que Philadelphia Flyers (1.2 pp); Philadelphia Flyers viene con mejor conversión que Anaheim Ducks (0.6 pp); Anaheim Ducks trae más victorias de las que dice su diferencial que Philadelphia Flyers (0.2 pp).
-- Ángulos. A favor de Philadelphia Flyers: Philadelphia Flyers juega su partido 4 seguido de visita (0.8 pp); Anaheim Ducks ha rendido más de lo que esperaba el modelo que Philadelphia Flyers en sus últimos 10 (0.1 pp); Philadelphia Flyers perdió el último cruce contra Anaheim Ducks (0.1 pp); Philadelphia Flyers trae más castigos que Anaheim Ducks en su último partido (0.1 pp).
+- Ángulos. A favor de Philadelphia Flyers: Philadelphia Flyers juega su partido 4 seguido de visita (0.8 pp); Anaheim Ducks enfrenta a un débil entre dos fuertes (0.5 pp); Anaheim Ducks enfrenta hoy a un débil y después a un fuerte (0.2 pp); Anaheim Ducks ha rendido más de lo que esperaba el modelo que Philadelphia Flyers en sus últimos 10 (0.1 pp); Philadelphia Flyers perdió el último cruce contra Anaheim Ducks (0.1 pp); Philadelphia Flyers trae más castigos que Anaheim Ducks en su último partido (0.1 pp).
 - Ángulos. Del total: castigos del partido anterior contra lo normal (+0.02 goles); conversion de tiros en sus juegos (+0.06 goles); volumen de tiros en sus juegos (-0.12 goles).
 
 **Por qué Anaheim Ducks gana**
-- A favor: nuestro modelo por su cuenta le da 60.8 %; la suma de ángulos va a favor (+3.9 pp).
+- A favor: nuestro modelo por su cuenta le da 60.8 %; la suma de ángulos va a favor (+3.3 pp).
 - En contra: nada medido.
 
 **Por qué Under 6.5**
-- A favor: nuestro modelo por su cuenta le da 57.9 %; sus últimos 10 juegos promedian 5.6 en total.
+- A favor: nuestro modelo por su cuenta le da 58.0 %; sus últimos 10 juegos promedian 5.6 en total.
 - En contra: nada medido.
 
 _Lectura preliminar: se fija el día del partido._
@@ -945,10 +909,8 @@ _Lectura preliminar: se fija el día del partido._
 ### Vancouver Canucks @ Seattle Kraken
 2027-01-03, 19:00 h CDMX · Climate Pledge Arena
 
-**EN REVISIÓN: no jugar todavía Seattle Kraken gana ni Under 6.5.** LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
-- Pick 1, moneyline: **Seattle Kraken gana**: 63.6 % de probabilidad, sin momio todavía. Conviene desde 1.58 (-172). Monto: 0 MXN hasta que se corrija el dato.
-- Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 0 MXN hasta que se corrija el dato. La línea es la de nuestro modelo, todavía no la cotiza una casa.
+- Pick 1, moneyline: **Seattle Kraken gana**: 63.6 % de probabilidad, sin momio todavía. Conviene desde 1.58 (-172). Monto: 1,000 MXN solo a 1.58 (-172) o mejor.
+- Pick 2, total: **Under 6.5**: 55.3 % de probabilidad, sin momio todavía. Conviene desde 1.81 (-123). Monto: 1,000 MXN solo a 1.81 (-123) o mejor. La línea es la de nuestro modelo, todavía no la cotiza una casa.
 - **El mejor de los dos: Seattle Kraken gana.** Es más probable: 63.6 % contra 55.3 %; la línea del otro todavía no la cotiza una casa; el otro solo tiene el promedio de la liga.
 
 **Predicciones**

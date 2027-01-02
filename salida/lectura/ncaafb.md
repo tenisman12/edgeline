@@ -78,8 +78,6 @@ _Lectura fija desde 2027-01-01 14:26: ya no cambia._
 ### Oklahoma Sooners @ Wisconsin Badgers
 2027-01-02, 11:00 h CDMX · Camping World Stadium
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, moneyline: **Oklahoma Sooners gana**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.4 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 - Pick 2, total: **Under 38.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 - **El mejor de los dos: Oklahoma Sooners gana.** Valor esperado -4.4 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.96.
@@ -94,7 +92,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Oklahoma Sooners: récord 8-4, racha W4, últimos 10: 7-3 (anota 22.4, recibe 21.1). Osciladores: forma +0.05, ataque -0.13, defensa +0.30, diferencia últimos 5 +1.0, estable, RSI10 56.
 - Wisconsin Badgers: récord 8-4, racha W2, últimos 10: 7-3 (anota 26.2, recibe 13.6). Osciladores: forma +0.41, ataque +0.80, defensa -0.41, diferencia últimos 5 +12.8, subiendo, RSI10 80.
-- Clima: 18 °C, viento 10 km/h, lluvia 0 %.
+- Clima: 18 °C, viento 9 km/h, lluvia 0 %.
 - Mercado: Wisconsin Badgers pasó de 33.6 % a 48.9 % desde la apertura; total de 37.5 a 38.5; 87 % de los boletos al ganador van con Oklahoma Sooners; 86 % de los boletos del total van al Over.
 - Ángulos. A favor de Oklahoma Sooners: Oklahoma Sooners llega con mejor racha que Wisconsin Badgers: 4 victorias contra 2 victorias (1.4 pp); Oklahoma Sooners ha rendido más de lo que esperaba el modelo que Wisconsin Badgers en sus últimos 10 (0.7 pp).
 
@@ -113,7 +111,7 @@ _Lectura preliminar: se fija el día del partido._
 ### Texas Longhorns @ Wake Forest Demon Deacons
 2027-01-02, 15:00 h CDMX · Rose Bowl
 
-Aviso de datos (no frena el pick): falta el resultado de Wake Forest Demon Deacons contra Texas Longhorns del 2027-01-01; falta el resultado de Texas Longhorns contra Wake Forest Demon Deacons del 2027-01-01; LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
+Aviso de datos (no frena el pick): falta el resultado de Wake Forest Demon Deacons contra Texas Longhorns del 2027-01-01; falta el resultado de Texas Longhorns contra Wake Forest Demon Deacons del 2027-01-01.
 
 - Pick 1, moneyline: **Texas Longhorns gana**: 62.8 % de probabilidad, momio 1.54 (-185) en Draft Kings, EV -3.3 %. Conviene desde 1.60 (-167). Monto: 1,000 MXN solo a 1.60 (-167) o mejor.
 - Pick 2, total: **Over 49.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
@@ -148,15 +146,13 @@ _Lectura preliminar: se fija el día del partido._
 ### Memphis Tigers @ Louisiana Tech Bulldogs
 2027-01-02, 15:00 h CDMX · Gerald J. Ford Stadium
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Over 54.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
-- Pick 2, moneyline: **Memphis Tigers gana**: 81.2 % de probabilidad, momio 1.20 (-500) en Draft Kings, EV -2.5 %. Conviene desde 1.24 (-417). Monto: 1,000 MXN solo a 1.24 (-417) o mejor.
-- **El mejor de los dos: Over 54.5.** Aunque es menos probable: 51.1 % contra 81.2 %; el otro paga muy poco (1.20); valor esperado -4.5 % contra -2.5 %. A su momio de hoy no conviene: solo desde 1.96.
+- Pick 2, moneyline: **Memphis Tigers gana**: 81.7 % de probabilidad, momio 1.19 (-521) en Draft Kings, EV -2.6 %. Conviene desde 1.23 (-435). Monto: 1,000 MXN solo a 1.23 (-435) o mejor.
+- **El mejor de los dos: Over 54.5.** Aunque es menos probable: 51.1 % contra 81.7 %; el otro paga muy poco (1.19); valor esperado -4.5 % contra -2.6 %. A su momio de hoy no conviene: solo desde 1.96.
 
 **Predicciones**
 - Marcador esperado: Memphis Tigers 34.0, Louisiana Tech Bulldogs 20.5 (total 54.5)
-- Ganador: Memphis Tigers, 81.2 % (línea de la casa sin comisión)
+- Ganador: Memphis Tigers, 81.7 % (línea de la casa sin comisión)
 - Total: Over 54.5, 51.1 % (línea de la casa sin comisión)
 - Hándicap: Memphis Tigers -13.5, 51.1 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Memphis Tigers 54.7 %, marcador 29.9 a 32.4 (visita, local). Es referencia, no otro pick.
@@ -164,8 +160,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Memphis Tigers: récord 8-4, racha L2, últimos 10: 6-4 (anota 38.6, recibe 28.1). Osciladores: forma -0.11, ataque +0.16, defensa +0.17, diferencia últimos 5 -0.5, estable, RSI10 78.
 - Louisiana Tech Bulldogs: récord 9-4, racha L2, últimos 10: 8-2 (anota 32.0, recibe 21.3). Osciladores: forma +0.27, ataque +0.15, defensa -0.06, diferencia últimos 5 +0.4, subiendo, RSI10 73.
-- Clima: 24 °C, viento 24 km/h, lluvia 0 %.
-- Mercado: Louisiana Tech Bulldogs pasó de 55.1 % a 20.0 % desde la apertura; total de 59.5 a 54.5; 96 % de los boletos al ganador van con Memphis Tigers; 52 % de los boletos del total van al Over.
+- Clima: 21 °C, viento 16 km/h, lluvia 0 %.
+- Mercado: Louisiana Tech Bulldogs pasó de 55.1 % a 19.6 % desde la apertura; total de 59.5 a 54.5; 96 % de los boletos al ganador van con Memphis Tigers; 52 % de los boletos del total van al Over.
 - Ángulos. A favor de Louisiana Tech Bulldogs: el modelo eligió a Memphis Tigers, perdió y hoy lo vuelve a elegir (3.0 pp); Louisiana Tech Bulldogs ha rendido más de lo que esperaba el modelo que Memphis Tigers en sus últimos 10 (1.0 pp).
 - Ángulos. A favor de Memphis Tigers: Louisiana Tech Bulldogs perdió su último juego por 20 o más (4.9 pp).
 
@@ -174,8 +170,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - En contra: la línea del total pasó de 59.5 a 54.5; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
 
 **Por qué Memphis Tigers gana**
-- A favor: nuestro modelo por su cuenta le da 54.7 %; la suma de ángulos va a favor (+2.0 pp); la línea se movió 35.1 puntos hacia este lado.
-- En contra: últimos 10: 6 ganados contra 8 del rival; al momio de hoy (1.20) el valor esperado es -2.5 %.
+- A favor: nuestro modelo por su cuenta le da 54.7 %; la suma de ángulos va a favor (+2.0 pp); la línea se movió 35.6 puntos hacia este lado.
+- En contra: últimos 10: 6 ganados contra 8 del rival; al momio de hoy (1.19) el valor esperado es -2.6 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -183,8 +179,6 @@ _Lectura preliminar: se fija el día del partido._
 
 ### Ohio Bobcats @ North Dakota State Bison
 2027-01-02, 15:30 h CDMX · Casino Del Sol Stadium
-
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Over 43.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
 - Pick 2, moneyline: **North Dakota State Bison gana**: 78.3 % de probabilidad, momio 1.24 (-410) en Draft Kings, EV -2.6 %. Conviene desde 1.28 (-357). Monto: 1,000 MXN solo a 1.28 (-357) o mejor.
@@ -200,7 +194,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Ohio Bobcats: récord 8-4, racha L1, últimos 10: 7-3 (anota 29.8, recibe 21.5). Osciladores: forma -0.01, ataque +0.06, defensa -0.07, diferencia últimos 5 -9.5, estable, RSI10 81.
 - North Dakota State Bison: récord 10-3, racha L1, últimos 10: 7-3 (anota 26.1, recibe 16.7). Osciladores: forma -0.24, ataque -0.35, defensa +0.18, diferencia últimos 5 -10.9, bajando, RSI10 88.
-- Clima: 13 °C, viento 18 km/h, lluvia 25 %.
+- Clima: 11 °C, viento 22 km/h, lluvia 25 %.
 - Mercado: la línea del ganador no se ha movido; total de 44.5 a 43.5; 97 % de los boletos al ganador van con North Dakota State Bison; 75 % de los boletos del total van al Over.
 - Ángulos. A favor de Ohio Bobcats: Ohio Bobcats ha rendido más de lo que esperaba el modelo que North Dakota State Bison en sus últimos 10 (0.2 pp).
 
@@ -219,8 +213,6 @@ _Lectura preliminar: se fija el día del partido._
 ### Iowa State Cyclones @ LSU Tigers
 2027-01-02, 18:30 h CDMX · Simmons Bank Liberty Stadium
 
-Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
-
 - Pick 1, total: **Under 53.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 - Pick 2, moneyline: **LSU Tigers gana**: 69.9 % de probabilidad, momio 1.39 (-258) en Draft Kings, EV -3.0 %. Conviene desde 1.44 (-227). Monto: 1,000 MXN solo a 1.44 (-227) o mejor.
 - **El mejor de los dos: Under 53.5.** Aunque es menos probable: 51.1 % contra 69.9 %; el otro paga muy poco (1.39); valor esperado -4.5 % contra -3.0 %. A su momio de hoy no conviene: solo desde 1.96.
@@ -235,7 +227,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Iowa State Cyclones: récord 6-6, racha W1, últimos 10: 5-5 (anota 30.8, recibe 31.5). Osciladores: forma -0.15, ataque +0.11, defensa +0.43, diferencia últimos 5 -1.6, estable, RSI10 48.
 - LSU Tigers: récord 7-5, racha W1, últimos 10: 5-5 (anota 29.7, recibe 19.4). Osciladores: forma -0.15, ataque +0.07, defensa -0.00, diferencia últimos 5 -9.9, estable, RSI10 78.
-- Clima: 14 °C, viento 8 km/h, lluvia 0 %.
+- Clima: 14 °C, viento 11 km/h, lluvia 0 %.
 - Mercado: LSU Tigers pasó de 68.1 % a 69.1 % desde la apertura; total de 52.5 a 53.5; 98 % de los boletos al ganador van con LSU Tigers; 52 % de los boletos del total van al Over.
 - Ángulos. A favor de Iowa State Cyclones: Iowa State Cyclones ha rendido más de lo que esperaba el modelo que LSU Tigers en sus últimos 10 (0.9 pp).
 
