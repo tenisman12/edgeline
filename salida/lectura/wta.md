@@ -525,7 +525,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Melisa Ercan: sin dato de forma.
 - Yuan Yue: récord sin dato, racha L1. Osciladores: forma -0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 21 °C, viento 5 km/h, lluvia 0 %.
+- Clima: 22 °C, viento 6 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -549,7 +549,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Katherine Sebov: récord sin dato, racha L2. Osciladores: forma +0.05, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Suzan Lamens: récord sin dato, racha L3. Osciladores: forma +0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 21 °C, viento 5 km/h, lluvia 0 %.
+- Clima: 22 °C, viento 6 km/h, lluvia 0 %.
 
 **Por qué Suzan Lamens gana**
 - A favor: nuestro modelo por su cuenta le da 64.0 %.
@@ -575,7 +575,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Reese Brantmeier: récord sin dato, racha L1. Osciladores: sin señal.
 - You Xiaodi: récord sin dato, racha L5. Osciladores: forma +0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 21 °C, viento 5 km/h, lluvia 0 %.
+- Clima: 22 °C, viento 6 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -853,7 +853,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Aliaksandra Sasnovich: récord sin dato, racha L1. Osciladores: forma +0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Maya Joint: récord sin dato, racha W2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 27 °C, viento 11 km/h, lluvia 60 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 60 %.
 
 **Por qué Maya Joint gana**
 - A favor: nuestro modelo por su cuenta le da 51.9 %.
@@ -886,7 +886,7 @@ _Lectura preliminar: se fija el día del partido._
 - Elena-Gabriela Ruse: récord sin dato, racha L1. Osciladores: forma +0.03, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Alycia Parks: récord sin dato, racha L1. Osciladores: forma -0.05, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Alycia Parks ganó 0 de 1.
-- Clima: 27 °C, viento 11 km/h, lluvia 60 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 60 %.
 
 **Por qué Elena-Gabriela Ruse gana**
 - A favor: nuestro modelo por su cuenta le da 59.3 %.
@@ -912,7 +912,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Francesca Curmi: récord sin dato, racha L1. Osciladores: sin señal.
 - Fiona Crawley: récord sin dato, racha L1. Osciladores: forma -0.12, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 15 km/h, lluvia 0 %.
+- Clima: 28 °C, viento 14 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -930,7 +930,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Sofya Lansere: récord sin dato, racha W3. Osciladores: forma -0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Linda Fruhvirtova: récord sin dato, racha L2. Osciladores: forma -0.09, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 15 km/h, lluvia 0 %.
+- Clima: 28 °C, viento 14 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -948,7 +948,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Akasha Urhobo: récord sin dato, racha L2. Osciladores: forma -0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Belle Thompson: sin dato de forma.
-- Clima: 28 °C, viento 15 km/h, lluvia 0 %.
+- Clima: 28 °C, viento 14 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -972,7 +972,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Elena Pridankina: récord sin dato, racha L1. Osciladores: forma -0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Heather Watson: récord sin dato, racha L3. Osciladores: forma +0.20, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
-- Clima: 28 °C, viento 15 km/h, lluvia 0 %.
+- Clima: 28 °C, viento 14 km/h, lluvia 0 %.
 
 **Por qué Elena Pridankina gana**
 - A favor: nuestro modelo por su cuenta le da 53.6 %.
@@ -1005,7 +1005,7 @@ _Lectura preliminar: se fija el día del partido._
 - Magdalena Frech: récord sin dato, racha L1. Osciladores: forma -0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Nikola Bartunkova: récord sin dato, racha L2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Nikola Bartunkova ganó 3 de 3.
-- Clima: 27 °C, viento 11 km/h, lluvia 70 %.
+- Clima: 27 °C, viento 12 km/h, lluvia 70 %.
 
 **Por qué Nikola Bartunkova gana**
 - A favor: nuestro modelo por su cuenta le da 62.3 %.
@@ -1031,7 +1031,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Jizelle Sibai: sin dato de forma.
 - Vendula Valdmannova: récord sin dato, racha L2. Osciladores: sin señal.
-- Clima: 29 °C, viento 15 km/h, lluvia 0 %.
+- Clima: 29 °C, viento 14 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1049,7 +1049,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Polina Iatcenko: récord sin dato, racha L4. Osciladores: forma -0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Alicia Dudeney: récord sin dato, racha L1. Osciladores: sin señal.
-- Clima: 29 °C, viento 15 km/h, lluvia 0 %.
+- Clima: 29 °C, viento 14 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1067,7 +1067,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Samira De Stefano: sin dato de forma.
 - Joanna Garland: récord sin dato, racha L1. Osciladores: forma -0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 29 °C, viento 15 km/h, lluvia 0 %.
+- Clima: 29 °C, viento 14 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1123,7 +1123,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Zeynep Sonmez: récord sin dato, racha L1. Osciladores: forma -0.09, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Peyton Stearns: récord sin dato, racha L3. Osciladores: forma -0.04, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Peyton Stearns gana**
 - A favor: nuestro modelo por su cuenta le da 60.1 %.
@@ -1156,7 +1156,7 @@ _Lectura preliminar: se fija el día del partido._
 - Katie Boulter: récord sin dato, racha L1. Osciladores: forma -0.01, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Tatjana Maria: récord sin dato, racha L3. Osciladores: forma +0.04, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Tatjana Maria ganó 0 de 3.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Katie Boulter gana**
 - A favor: nuestro modelo por su cuenta le da 67.2 %.
@@ -1189,7 +1189,7 @@ _Lectura preliminar: se fija el día del partido._
 - Liudmila Samsonova: récord sin dato, racha L3. Osciladores: forma +0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Ann Li: récord sin dato, racha W1. Osciladores: forma +0.09, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Ann Li ganó 1 de 3.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Ann Li gana**
 - A favor: nuestro modelo por su cuenta le da 58.8 %.
@@ -1221,7 +1221,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Taylah Preston: récord sin dato, racha L1. Osciladores: forma -0.03, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Kayla Day: récord sin dato, racha L1. Osciladores: forma -0.06, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Taylah Preston gana**
 - A favor: nuestro modelo por su cuenta le da 53.6 %.
@@ -1254,7 +1254,7 @@ _Lectura preliminar: se fija el día del partido._
 - Anhelina Kalinina: récord sin dato, racha L4. Osciladores: forma -0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Jasmine Paolini: récord sin dato, racha L2. Osciladores: forma -0.14, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Jasmine Paolini ganó 1 de 1.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Jasmine Paolini gana**
 - A favor: nuestro modelo por su cuenta le da 64.0 %.
@@ -1286,7 +1286,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Lilli Tagger: récord sin dato, racha L1. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Zhang Shuai: récord sin dato, racha L2. Osciladores: forma +0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Lilli Tagger gana**
 - A favor: nuestro modelo por su cuenta le da 74.9 %.
@@ -1318,7 +1318,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Lucia Bronzetti: récord sin dato, racha L2. Osciladores: forma +0.19, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Yuliia Starodubtseva: récord sin dato, racha L3. Osciladores: forma -0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Yuliia Starodubtseva gana**
 - A favor: nuestro modelo por su cuenta le da 60.3 %.
@@ -1351,7 +1351,7 @@ _Lectura preliminar: se fija el día del partido._
 - Sara Bejlek: récord sin dato, racha L1. Osciladores: forma -0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Ekaterina Alexandrova: récord sin dato, racha W4. Osciladores: forma +0.28, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Entre ellos: Ekaterina Alexandrova ganó 0 de 2.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Ekaterina Alexandrova gana**
 - A favor: nuestro modelo por su cuenta le da 59.0 %.

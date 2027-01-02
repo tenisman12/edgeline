@@ -214,13 +214,13 @@ _Lectura fija desde 2027-01-01 14:26: ya no cambia._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Florida Panthers gana**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
-- Pick 2, total: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
-- **El mejor de los dos: Florida Panthers gana.** Es más probable: 55.1 % contra 54.3 %. A su momio de hoy no conviene: solo desde 1.82.
+- Pick 1, moneyline: **Florida Panthers gana**: 56.4 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
+- Pick 2, total: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+- **El mejor de los dos: Florida Panthers gana.** Es más probable: 56.4 % contra 54.3 %. A su momio de hoy no conviene: solo desde 1.78.
 
 **Predicciones**
-- Marcador esperado: Montreal Canadiens 3.1, Florida Panthers 3.3 (total 6.4)
-- Ganador: Florida Panthers, 55.1 % (línea de la casa sin comisión)
+- Marcador esperado: Montreal Canadiens 3.0, Florida Panthers 3.4 (total 6.4)
+- Ganador: Florida Panthers, 56.4 % (línea de la casa sin comisión)
 - Total: Under 6.5, 54.3 % (línea de la casa sin comisión)
 - Hándicap: Montreal Canadiens +1.5, 65.8 % (línea de la casa sin comisión)
 - Goles por equipo: Florida Panthers: Under 3.5, 53.4 % (nuestro modelo)
@@ -232,15 +232,15 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Montreal Canadiens: récord 21-21, racha W1, últimos 10: 6-4 (anota 3.5, recibe 2.7). Osciladores: forma +0.15, ataque +0.25, defensa -0.16, diferencia últimos 5 +0.9, estable, RSI10 75.
 - Florida Panthers: récord 24-17, racha L1, últimos 10: 6-4 (anota 3.6, recibe 3.0). Osciladores: forma +0.03, ataque +0.05, defensa -0.01, diferencia últimos 5 -0.2, estable, RSI10 69.
 - Entre ellos: Florida Panthers ganó 13 de 27.
-- Bajas. Montreal Canadiens: Ivan Demidov (Injured Reserve), Dylan Larkin (Injured Reserve), Juraj Slafkovsky (Out), Kaiden Guhle (Injured Reserve). Florida Panthers: Jonah Gadjovich (Injured Reserve).
-- Mercado: Florida Panthers pasó de 52.6 % a 55.1 % desde la apertura; total quieto en 6.5; 71 % de los boletos al ganador van con Florida Panthers; 81 % de los boletos del total van al Over.
+- Bajas. Montreal Canadiens: Ivan Demidov (Injured Reserve), Dylan Larkin (Injured Reserve), Juraj Slafkovsky (Out), Kaiden Guhle (Injured Reserve).
+- Mercado: Florida Panthers pasó de 52.6 % a 56.4 % desde la apertura; total quieto en 6.5; 71 % de los boletos al ganador van con Florida Panthers; 79 % de los boletos del total van al Over.
 - Ángulos. A favor de Florida Panthers: Florida Panthers domina más que Montreal Canadiens en tiros o yardas (4.9 pp); Montreal Canadiens viene con mejor conversión que Florida Panthers (1.1 pp); Florida Panthers ha ganado más juegos cerrados que Montreal Canadiens (0.8 pp); Florida Panthers perdió su último juego y Montreal Canadiens no (0.8 pp); el modelo eligió a Florida Panthers, perdió y hoy lo vuelve a elegir (0.4 pp); Montreal Canadiens llega con mejor racha que Florida Panthers: 1 victoria contra 1 derrota (0.4 pp); Montreal Canadiens ha rendido más de lo que esperaba el modelo que Florida Panthers en sus últimos 10 (0.3 pp); Florida Panthers viene de tiempo extra o shootout (0.3 pp); Florida Panthers perdió cerrado su último juego (0.2 pp); Florida Panthers trae más victorias de las que dice su diferencial que Montreal Canadiens (0.1 pp); Florida Panthers perdió el último cruce contra Montreal Canadiens (0.1 pp).
 - Ángulos. A favor de Montreal Canadiens: Florida Panthers juega en noches seguidas en casa y Montreal Canadiens descansó (3.3 pp); tercer juego de Florida Panthers en 4 noches (1.9 pp); Montreal Canadiens descansó un día más que Florida Panthers (1.7 pp); cuarto juego de Florida Panthers en 6 noches (1.6 pp); Florida Panthers perdió su último juego en tiempo extra o shootout (1.1 pp); Montreal Canadiens juega su partido 2 seguido de visita (0.3 pp); Montreal Canadiens trae más castigos que Florida Panthers en su último partido (0.2 pp).
 - Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (-0.06 goles); castigos del partido anterior contra lo normal (-0.01 goles); conversion de tiros en sus juegos (-0.04 goles); volumen de tiros en sus juegos (+0.01 goles).
 
 **Por qué Florida Panthers gana**
-- A favor: nuestro modelo por su cuenta le da 56.3 %; la suma de ángulos va a favor (+4.0 pp); la línea se movió 2.5 puntos hacia este lado.
-- En contra: al momio de hoy (1.74) el valor esperado es -4.0 %.
+- A favor: nuestro modelo por su cuenta le da 56.3 %; la suma de ángulos va a favor (+4.0 pp); la línea se movió 3.7 puntos hacia este lado.
+- En contra: al momio de hoy (1.70) el valor esperado es -4.0 %.
 
 **Por qué Under 6.5**
 - A favor: nuestro modelo por su cuenta le da 56.1 %; sus últimos 10 juegos promedian 6.4 en total; los ángulos del total suman -0.10.
@@ -255,8 +255,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Edmonton Oilers gana**: 56.4 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
-- Pick 2, total: **Over 5.5**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+- Pick 1, moneyline: **Edmonton Oilers gana**: 56.4 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
+- Pick 2, total: **Over 5.5**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
 - **El mejor de los dos: Edmonton Oilers gana.** Es más probable: 56.4 % contra 55.1 %. A su momio de hoy no conviene: solo desde 1.78.
 
 **Predicciones**
@@ -274,7 +274,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Detroit Red Wings: récord 15-26, racha L2, últimos 10: 5-5 (anota 3.7, recibe 3.0). Osciladores: forma +0.20, ataque +0.42, defensa -0.14, diferencia últimos 5 +1.0, subiendo, RSI10 64.
 - Entre ellos: Detroit Red Wings ganó 7 de 15.
 - Bajas. Edmonton Oilers: Shakir Mukhamadullin (Injured Reserve), Trent Frederic (Injured Reserve), Frederik Andersen (Injured Reserve), Zach Hyman (Injured Reserve), Filip Hallander (Injured Reserve). Detroit Red Wings: Viktor Arvidsson (Injured Reserve), Mason Appleton (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total de 6.5 a 5.5; 94 % de los boletos al ganador van con Edmonton Oilers; 81 % de los boletos del total van al Over.
+- Mercado: la línea del ganador no se ha movido; total de 6.5 a 5.5; 94 % de los boletos al ganador van con Edmonton Oilers; 79 % de los boletos del total van al Over.
 - Ángulos. A favor de Detroit Red Wings: Edmonton Oilers ha rendido más de lo que esperaba el modelo que Detroit Red Wings en sus últimos 10 (1.7 pp); Detroit Red Wings perdió su último juego y Edmonton Oilers no (0.8 pp); Edmonton Oilers llega con mejor racha que Detroit Red Wings: 1 victoria contra 2 derrotas (0.6 pp); Edmonton Oilers viene con mejor conversión que Detroit Red Wings (0.5 pp).
 - Ángulos. A favor de Edmonton Oilers: Edmonton Oilers descansó un día más que Detroit Red Wings (1.7 pp); cuarto juego de Detroit Red Wings en 6 noches (1.6 pp); Edmonton Oilers ha ganado más juegos cerrados que Detroit Red Wings (1.4 pp); Detroit Red Wings trae más juegos que Edmonton Oilers en los últimos 7 días (1.3 pp); Edmonton Oilers juega su partido 4 seguido de visita (0.8 pp); Edmonton Oilers trae más victorias de las que dice su diferencial que Detroit Red Wings (0.7 pp); Edmonton Oilers trae más castigos que Detroit Red Wings en su último partido (0.3 pp); Edmonton Oilers domina más que Detroit Red Wings en tiros o yardas (0.2 pp); Edmonton Oilers perdió el último cruce contra Detroit Red Wings (0.1 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.03 goles); conversion de tiros en sus juegos (-0.01 goles); volumen de tiros en sus juegos (-0.17 goles).
@@ -296,8 +296,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, total: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
-- Pick 2, moneyline: **Tampa Bay Lightning gana**: 52.2 % de probabilidad, momio 1.83 (-120) en DraftKings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
+- Pick 1, total: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+- Pick 2, moneyline: **Tampa Bay Lightning gana**: 52.2 % de probabilidad, momio 1.83 (-120) en Draft Kings, EV -4.4 %. Conviene desde 1.92 (-109). Monto: 1,000 MXN solo a 1.92 (-109) o mejor.
 - **El mejor de los dos: Under 6.5.** Es más probable: 54.3 % contra 52.2 %; valor esperado -4.0 % contra -4.4 %. A su momio de hoy no conviene: solo desde 1.85.
 
 **Predicciones**
@@ -314,8 +314,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Buffalo Sabres: récord 20-20, racha L2, últimos 10: 7-3 (anota 3.5, recibe 3.0). Osciladores: forma +0.25, ataque +0.08, defensa -0.10, diferencia últimos 5 +0.8, subiendo, RSI10 63.
 - Tampa Bay Lightning: récord 20-21, racha L6, últimos 10: 3-7 (anota 2.8, recibe 3.7). Osciladores: forma -0.23, ataque -0.03, defensa +0.28, diferencia últimos 5 -2.5, bajando, RSI10 34.
 - Entre ellos: Tampa Bay Lightning ganó 16 de 28.
-- Bajas. Buffalo Sabres: Jack Quinn (Day-To-Day), Josh Norris (Injured Reserve), Mattias Samuelsson (Injured Reserve), Noah Ostlund (Injured Reserve), Matt Grzelcyk (Injured Reserve). Tampa Bay Lightning: Brandon Hagel (Out), Nikita Kucherov (Suspension), Sam O'Reilly (Injured Reserve), Yanni Gourde (Injured Reserve), Emil Lilleberg (Injured Reserve).
-- Mercado: Tampa Bay Lightning pasó de 52.6 % a 52.2 % desde la apertura; total quieto en 6.5; 51 % de los boletos al ganador van con Buffalo Sabres; 87 % de los boletos del total van al Over.
+- Bajas. Buffalo Sabres: Jack Quinn (Day-To-Day), Josh Norris (Injured Reserve), Mattias Samuelsson (Injured Reserve), Noah Ostlund (Injured Reserve). Tampa Bay Lightning: Brandon Hagel (Out), Nikita Kucherov (Suspension), Sam O'Reilly (Injured Reserve), Yanni Gourde (Injured Reserve), Emil Lilleberg (Injured Reserve).
+- Mercado: Tampa Bay Lightning pasó de 52.6 % a 52.2 % desde la apertura; total quieto en 6.5; 52 % de los boletos al ganador van con Buffalo Sabres; 88 % de los boletos del total van al Over.
 - Ángulos. A favor de Buffalo Sabres: Buffalo Sabres descansó un día más que Tampa Bay Lightning (1.7 pp); Tampa Bay Lightning trae 5 o más derrotas seguidas (1.6 pp); cuarto juego de Tampa Bay Lightning en 6 noches (1.6 pp); Tampa Bay Lightning trae más juegos que Buffalo Sabres en los últimos 7 días (1.3 pp); Buffalo Sabres domina más que Tampa Bay Lightning en tiros o yardas (1.3 pp); Buffalo Sabres viene de tiempo extra o shootout (0.3 pp); Buffalo Sabres ha ganado más juegos cerrados que Tampa Bay Lightning (0.3 pp); Buffalo Sabres juega su partido 2 seguido de visita (0.3 pp); Buffalo Sabres perdió cerrado su último juego (0.2 pp).
 - Ángulos. A favor de Tampa Bay Lightning: Buffalo Sabres ha rendido más de lo que esperaba el modelo que Tampa Bay Lightning en sus últimos 10 (2.0 pp); Buffalo Sabres perdió su último juego en tiempo extra o shootout (1.1 pp); Buffalo Sabres viene con mejor conversión que Tampa Bay Lightning (1.0 pp); Buffalo Sabres llega con mejor racha que Tampa Bay Lightning: 2 derrotas contra 5 o más derrotas (0.6 pp); el modelo eligió a Tampa Bay Lightning, perdió y hoy lo vuelve a elegir (0.4 pp); Tampa Bay Lightning trae más victorias de las que dice su diferencial que Buffalo Sabres (0.1 pp); Tampa Bay Lightning perdió el último cruce contra Buffalo Sabres (0.1 pp); Tampa Bay Lightning trae más castigos que Buffalo Sabres en su último partido (0.1 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.03 goles); conversion de tiros en sus juegos (-0.08 goles); volumen de tiros en sus juegos (-0.06 goles).
@@ -337,8 +337,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Washington Capitals gana**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
-- Pick 2, total: **Over 5.5**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+- Pick 1, moneyline: **Washington Capitals gana**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+- Pick 2, total: **Over 5.5**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
 - **El mejor de los dos: Washington Capitals gana.** Valor esperado -4.0 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.82.
 
 **Predicciones**
@@ -356,7 +356,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Washington Capitals: récord 23-15, racha W5, últimos 10: 8-2 (anota 3.9, recibe 2.4). Osciladores: forma +0.23, ataque +0.05, defensa -0.30, diferencia últimos 5 +2.5, subiendo, RSI10 78.
 - Entre ellos: Washington Capitals ganó 13 de 21.
 - Bajas. Ottawa Senators: William Eklund (Injured Reserve), Warren Foegele (Injured Reserve). Washington Capitals: Boone Jenner (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total de 6.5 a 5.5; 68 % de los boletos al ganador van con Washington Capitals; 92 % de los boletos del total van al Over.
+- Mercado: la línea del ganador no se ha movido; total de 6.5 a 5.5; 67 % de los boletos al ganador van con Washington Capitals; 93 % de los boletos del total van al Over.
 - Ángulos. A favor de Ottawa Senators: tercer juego de Washington Capitals en 4 noches (1.9 pp); Washington Capitals ha rendido más de lo que esperaba el modelo que Ottawa Senators en sus últimos 10 (1.8 pp); cuarto juego de Washington Capitals en 6 noches (1.6 pp); Washington Capitals trae más juegos que Ottawa Senators en los últimos 7 días (1.3 pp); Washington Capitals ganó su último juego por mucho (1.3 pp); Washington Capitals llega con mejor racha que Ottawa Senators: 5 o más victorias contra 2 victorias (0.6 pp); Ottawa Senators trae más castigos que Washington Capitals en su último partido (0.2 pp); Ottawa Senators perdió el último cruce contra Washington Capitals (0.1 pp).
 - Ángulos. A favor de Washington Capitals: Washington Capitals domina más que Ottawa Senators en tiros o yardas (5.0 pp); Ottawa Senators viene con mejor conversión que Washington Capitals (0.9 pp); Washington Capitals trae 5 o más victorias seguidas (0.2 pp); Washington Capitals trae más victorias de las que dice su diferencial que Ottawa Senators (0.1 pp); Washington Capitals ha ganado más juegos cerrados que Ottawa Senators (0.0 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.03 goles); conversion de tiros en sus juegos (-0.08 goles); volumen de tiros en sus juegos (-0.18 goles).
@@ -378,8 +378,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 6.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
-- Pick 2, moneyline: **Carolina Hurricanes gana**: 75.1 % de probabilidad, momio 1.28 (-360) en DraftKings, EV -4.0 %. Conviene desde 1.34 (-294). Monto: 1,000 MXN solo a 1.34 (-294) o mejor.
+- Pick 1, total: **Over 6.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- Pick 2, moneyline: **Carolina Hurricanes gana**: 75.1 % de probabilidad, momio 1.28 (-360) en Draft Kings, EV -4.0 %. Conviene desde 1.34 (-294). Monto: 1,000 MXN solo a 1.34 (-294) o mejor.
 - **El mejor de los dos: Over 6.5.** Aunque es menos probable: 50.4 % contra 75.1 %; el otro paga muy poco (1.28); valor esperado -4.5 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.99.
 
 **Predicciones**
@@ -396,7 +396,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Nashville Predators: récord 22-19, racha W2, últimos 10: 7-3 (anota 3.4, recibe 2.8). Osciladores: forma +0.23, ataque +0.05, defensa -0.07, diferencia últimos 5 +0.2, subiendo, RSI10 64.
 - Carolina Hurricanes: récord 31-9, racha W4, últimos 10: 8-2 (anota 4.6, recibe 2.4). Osciladores: forma +0.03, ataque +0.13, defensa +0.10, diferencia últimos 5 +0.5, estable, RSI10 87.
 - Entre ellos: Carolina Hurricanes ganó 18 de 29.
-- Mercado: Carolina Hurricanes pasó de 73.4 % a 75.1 % desde la apertura; total quieto en 6.5; 95 % de los boletos al ganador van con Carolina Hurricanes; 56 % de los boletos del total van al Over.
+- Mercado: Carolina Hurricanes pasó de 73.4 % a 75.1 % desde la apertura; total quieto en 6.5; 96 % de los boletos al ganador van con Carolina Hurricanes; 55 % de los boletos del total van al Under.
 - Ángulos. A favor de Carolina Hurricanes: Carolina Hurricanes domina más que Nashville Predators en tiros o yardas (3.8 pp); Nashville Predators juega en noches seguidas y Carolina Hurricanes descansó (1.9 pp); Carolina Hurricanes descansó un día más que Nashville Predators (1.7 pp); Carolina Hurricanes ha ganado más juegos cerrados que Nashville Predators (0.8 pp); Nashville Predators ha rendido más de lo que esperaba el modelo que Carolina Hurricanes en sus últimos 10 (0.1 pp); Carolina Hurricanes perdió el último cruce contra Nashville Predators (0.1 pp).
 - Ángulos. A favor de Nashville Predators: Carolina Hurricanes viene con mejor conversión que Nashville Predators (0.7 pp); Carolina Hurricanes llega con mejor racha que Nashville Predators: 4 victorias contra 2 victorias (0.4 pp); Nashville Predators viene de tiempo extra o shootout (0.3 pp); Nashville Predators trae más castigos que Carolina Hurricanes en su último partido (0.2 pp); Nashville Predators trae más victorias de las que dice su diferencial que Carolina Hurricanes (0.0 pp).
 - Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (-0.06 goles); conversion de tiros en sus juegos (-0.06 goles); volumen de tiros en sus juegos (+0.03 goles).
@@ -418,8 +418,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Columbus Blue Jackets gana**: 56.4 % de probabilidad, momio 1.70 (-142) en DraftKings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
-- Pick 2, total: **Over 6.5**: 50.0 % de probabilidad, momio 1.91 (-110) en DraftKings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 1, moneyline: **Columbus Blue Jackets gana**: 56.4 % de probabilidad, momio 1.70 (-142) en Draft Kings, EV -4.0 %. Conviene desde 1.78 (-128). Monto: 1,000 MXN solo a 1.78 (-128) o mejor.
+- Pick 2, total: **Over 6.5**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
 - **El mejor de los dos: Columbus Blue Jackets gana.** Es más probable: 56.4 % contra 50.0 %; valor esperado -4.0 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.78.
 
 **Predicciones**
@@ -437,7 +437,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Columbus Blue Jackets: récord 19-21, racha L1, últimos 10: 5-5 (anota 3.5, recibe 4.5). Osciladores: forma +0.10, ataque +0.39, defensa +0.42, diferencia últimos 5 -0.7, estable, RSI10 25.
 - Entre ellos: Columbus Blue Jackets ganó 8 de 26.
 - Bajas. Boston Bruins: Will Borgen (Injured Reserve), Hampus Lindholm (Injured Reserve), Nikita Zadorov (Injured Reserve), Elias Lindholm (Injured Reserve). Columbus Blue Jackets: Dmitri Voronkov (Out).
-- Mercado: Columbus Blue Jackets pasó de 58.3 % a 56.4 % desde la apertura; total quieto en 6.5; 78 % de los boletos al ganador van con Columbus Blue Jackets; 86 % de los boletos del total van al Over.
+- Mercado: Columbus Blue Jackets pasó de 58.3 % a 56.4 % desde la apertura; total quieto en 6.5; 77 % de los boletos al ganador van con Columbus Blue Jackets; 87 % de los boletos del total van al Over.
 - Ángulos. A favor de Boston Bruins: Columbus Blue Jackets ha rendido más de lo que esperaba el modelo que Boston Bruins en sus últimos 10 (1.2 pp); Boston Bruins juega su partido 2 seguido de visita (0.3 pp); Columbus Blue Jackets llega con mejor racha que Boston Bruins: 1 derrota contra 2 derrotas (0.2 pp); Boston Bruins perdió cerrado su último juego (0.2 pp); Columbus Blue Jackets viene con mejor conversión que Boston Bruins (0.1 pp).
 - Ángulos. A favor de Columbus Blue Jackets: Boston Bruins juega en noches seguidas y Columbus Blue Jackets descansó (1.9 pp); tercer juego de Boston Bruins en 4 noches (1.9 pp); Columbus Blue Jackets descansó un día más que Boston Bruins (1.7 pp); Columbus Blue Jackets perdió su último juego por 4 o más (1.0 pp); Columbus Blue Jackets ha ganado más juegos cerrados que Boston Bruins (0.8 pp); Columbus Blue Jackets domina más que Boston Bruins en tiros o yardas (0.7 pp); Columbus Blue Jackets trae más victorias de las que dice su diferencial que Boston Bruins (0.7 pp); el modelo eligió a Columbus Blue Jackets, perdió y hoy lo vuelve a elegir (0.4 pp); Columbus Blue Jackets trae más castigos que Boston Bruins en su último partido (0.1 pp).
 - Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (-0.06 goles); castigos del partido anterior contra lo normal (+0.02 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.06 goles).
@@ -459,8 +459,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Minnesota Wild gana**: 58.3 % de probabilidad, momio 1.65 (-155) en DraftKings, EV -4.1 %. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor.
-- Pick 2, total: **Under 6.5**: 52.6 % de probabilidad, momio 1.82 (-122) en DraftKings, EV -4.2 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
+- Pick 1, moneyline: **Minnesota Wild gana**: 58.3 % de probabilidad, momio 1.65 (-155) en Draft Kings, EV -4.1 %. Conviene desde 1.72 (-139). Monto: 1,000 MXN solo a 1.72 (-139) o mejor.
+- Pick 2, total: **Under 6.5**: 52.6 % de probabilidad, momio 1.82 (-122) en Draft Kings, EV -4.2 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 - **El mejor de los dos: Minnesota Wild gana.** Es más probable: 58.3 % contra 52.6 %; valor esperado -4.1 % contra -4.2 %. A su momio de hoy no conviene: solo desde 1.72.
 
 **Predicciones**
@@ -477,8 +477,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - St. Louis Blues: récord 22-20, racha W1, últimos 10: 5-5 (anota 3.5, recibe 3.9). Osciladores: forma -0.07, ataque -0.01, defensa +0.27, diferencia últimos 5 -0.0, estable, RSI10 42.
 - Minnesota Wild: récord 26-16, racha W2, últimos 10: 5-5 (anota 3.1, recibe 3.8). Osciladores: forma -0.12, ataque -0.14, defensa +0.42, diferencia últimos 5 -1.7, estable, RSI10 35.
 - Entre ellos: Minnesota Wild ganó 16 de 40.
-- Bajas. St. Louis Blues: Dillon Dube (Injured Reserve), Torey Krug (Injured Reserve). Minnesota Wild: Zach Bogosian (Injured Reserve), Yakov Trenin (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 87 % de los boletos al ganador van con Minnesota Wild; 87 % de los boletos del total van al Over.
+- Bajas. St. Louis Blues: Dillon Dube (Injured Reserve). Minnesota Wild: Zach Bogosian (Injured Reserve), Yakov Trenin (Injured Reserve).
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 87 % de los boletos al ganador van con Minnesota Wild; 88 % de los boletos del total van al Over.
 - Ángulos. A favor de Minnesota Wild: Minnesota Wild domina más que St. Louis Blues en tiros o yardas (5.0 pp); St. Louis Blues viene con mejor conversión que Minnesota Wild (1.4 pp); St. Louis Blues ha rendido más de lo que esperaba el modelo que Minnesota Wild en sus últimos 10 (0.7 pp).
 - Ángulos. A favor de St. Louis Blues: Minnesota Wild juega en noches seguidas en casa y St. Louis Blues descansó (3.3 pp); St. Louis Blues descansó un día más que Minnesota Wild (1.7 pp); último juego de la gira de St. Louis Blues (1.1 pp); St. Louis Blues ha ganado más juegos cerrados que Minnesota Wild (0.8 pp); St. Louis Blues juega su partido 3 seguido de visita (0.6 pp); Minnesota Wild llega con mejor racha que St. Louis Blues: 2 victorias contra 1 victoria (0.2 pp); St. Louis Blues trae más victorias de las que dice su diferencial que Minnesota Wild (0.1 pp); St. Louis Blues perdió el último cruce contra Minnesota Wild (0.1 pp).
 - Ángulos. Del total: segunda noche (-0.02 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.04 goles).
@@ -500,8 +500,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Winnipeg Jets gana**: 60.9 % de probabilidad, momio 1.57 (-175) en DraftKings, EV -4.3 %. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
-- Pick 2, total: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 1, moneyline: **Winnipeg Jets gana**: 60.9 % de probabilidad, momio 1.57 (-175) en Draft Kings, EV -4.3 %. Conviene desde 1.65 (-154). Monto: 1,000 MXN solo a 1.65 (-154) o mejor.
+- Pick 2, total: **Under 6.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
 - **El mejor de los dos: Winnipeg Jets gana.** Es más probable: 60.9 % contra 53.2 %; valor esperado -4.3 % contra -4.2 %. A su momio de hoy no conviene: solo desde 1.65.
 
 **Predicciones**
@@ -518,8 +518,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Calgary Flames: récord 17-24, racha W3, últimos 10: 5-5 (anota 3.0, recibe 3.2). Osciladores: forma +0.12, ataque +0.21, defensa -0.11, diferencia últimos 5 +1.4, estable, RSI10 46.
 - Winnipeg Jets: récord 20-22, racha L2, últimos 10: 6-4 (anota 2.7, recibe 3.0). Osciladores: forma +0.17, ataque -0.08, defensa -0.12, diferencia últimos 5 -1.3, subiendo, RSI10 43.
 - Entre ellos: Winnipeg Jets ganó 18 de 33.
-- Bajas. Calgary Flames: Adam Klapka (Injured Reserve), Devin Cooley (Day-To-Day), Kevin Bahl (Injured Reserve). Winnipeg Jets: Gabriel Vilardi (Injured Reserve), Nick Bjugstad (Injured Reserve).
-- Mercado: Winnipeg Jets pasó de 61.6 % a 60.9 % desde la apertura; total quieto en 6.5; 85 % de los boletos al ganador van con Winnipeg Jets; 86 % de los boletos del total van al Over.
+- Bajas. Calgary Flames: Adam Klapka (Injured Reserve), Devin Cooley (Day-To-Day), Kevin Bahl (Injured Reserve). Winnipeg Jets: Gabriel Vilardi (Injured Reserve).
+- Mercado: Winnipeg Jets pasó de 61.6 % a 60.9 % desde la apertura; total quieto en 6.5; 85 % de los boletos al ganador van con Winnipeg Jets; 87 % de los boletos del total van al Over.
 - Ángulos. A favor de Calgary Flames: Calgary Flames ha ganado más juegos cerrados que Winnipeg Jets (0.6 pp); Calgary Flames trae más victorias de las que dice su diferencial que Winnipeg Jets (0.4 pp); Winnipeg Jets ha rendido más de lo que esperaba el modelo que Calgary Flames en sus últimos 10 (0.1 pp); Calgary Flames domina más que Winnipeg Jets en tiros o yardas (0.1 pp); Calgary Flames trae más castigos que Winnipeg Jets en su último partido (0.1 pp).
 - Ángulos. A favor de Winnipeg Jets: Calgary Flames llega con mejor racha que Winnipeg Jets: 3 victorias contra 2 derrotas (1.0 pp); el modelo eligió a Winnipeg Jets, perdió y hoy lo vuelve a elegir (0.4 pp); Winnipeg Jets perdió el último cruce contra Calgary Flames (0.1 pp); Calgary Flames viene con mejor conversión que Winnipeg Jets (0.1 pp).
 - Ángulos. Del total: castigos del partido anterior contra lo normal (-0.02 goles); conversion de tiros en sus juegos (+0.09 goles); volumen de tiros en sus juegos (+0.13 goles).
@@ -541,8 +541,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Toronto Maple Leafs gana**: 57.2 % de probabilidad, momio 1.68 (-148) en DraftKings, EV -4.1 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
-- Pick 2, total: **Under 6.5**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
+- Pick 1, moneyline: **Toronto Maple Leafs gana**: 57.2 % de probabilidad, momio 1.68 (-148) en Draft Kings, EV -4.1 %. Conviene desde 1.75 (-133). Monto: 1,000 MXN solo a 1.75 (-133) o mejor.
+- Pick 2, total: **Under 6.5**: 51.1 % de probabilidad, momio 1.87 (-115) en Draft Kings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
 - **El mejor de los dos: Toronto Maple Leafs gana.** Es más probable: 57.2 % contra 51.1 %; valor esperado -4.1 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.75.
 
 **Predicciones**
@@ -559,8 +559,8 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Toronto Maple Leafs: récord 13-29, racha L1, últimos 10: 2-8 (anota 2.3, recibe 3.4). Osciladores: forma -0.10, ataque -0.21, defensa -0.07, diferencia últimos 5 -0.3, estable, RSI10 21.
 - San Jose Sharks: récord 21-23, racha L2, últimos 10: 7-3 (anota 3.5, recibe 2.6). Osciladores: forma +0.30, ataque +0.27, defensa -0.33, diferencia últimos 5 +1.5, subiendo, RSI10 68.
 - Entre ellos: San Jose Sharks ganó 7 de 15.
-- Bajas. Toronto Maple Leafs: Jake McCabe (Day-To-Day), Zack MacEwen (Out), Nick Paul (Injured Reserve), Miles Wood (Injured Reserve), Marshall Rifai (Injured Reserve). San Jose Sharks: Zack Ostapchuk (Injured Reserve).
-- Mercado: San Jose Sharks pasó de 44.9 % a 42.8 % desde la apertura; total quieto en 6.5; 71 % de los boletos al ganador van con Toronto Maple Leafs; 78 % de los boletos del total van al Over.
+- Bajas. Toronto Maple Leafs: Jake McCabe (Day-To-Day), Zack MacEwen (Out), Nick Paul (Injured Reserve), Marshall Rifai (Injured Reserve), Elvis Merzlikins (Injured Reserve). San Jose Sharks: Zack Ostapchuk (Injured Reserve).
+- Mercado: San Jose Sharks pasó de 44.9 % a 42.8 % desde la apertura; total quieto en 6.5; 69 % de los boletos al ganador van con Toronto Maple Leafs; 80 % de los boletos del total van al Over.
 - Ángulos. A favor de San Jose Sharks: San Jose Sharks ha ganado más juegos cerrados que Toronto Maple Leafs (1.4 pp); San Jose Sharks trae más victorias de las que dice su diferencial que Toronto Maple Leafs (0.7 pp); San Jose Sharks domina más que Toronto Maple Leafs en tiros o yardas (0.4 pp); Toronto Maple Leafs llega con mejor racha que San Jose Sharks: 1 derrota contra 2 derrotas (0.2 pp); San Jose Sharks perdió el último cruce contra Toronto Maple Leafs (0.1 pp).
 - Ángulos. A favor de Toronto Maple Leafs: San Jose Sharks juega en noches seguidas en casa y Toronto Maple Leafs descansó (3.3 pp); San Jose Sharks ha rendido más de lo que esperaba el modelo que Toronto Maple Leafs en sus últimos 10 (2.0 pp); cuarto juego de San Jose Sharks en 6 noches (1.6 pp); San Jose Sharks viene con mejor conversión que Toronto Maple Leafs (1.4 pp); San Jose Sharks trae más juegos que Toronto Maple Leafs en los últimos 7 días (1.3 pp); Toronto Maple Leafs juega su partido 5 seguido de visita (1.1 pp); San Jose Sharks enfrenta hoy a un débil y después a un fuerte (0.2 pp); Toronto Maple Leafs trae más castigos que San Jose Sharks en su último partido (0.2 pp).
 - Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (-0.03 goles); castigos del partido anterior contra lo normal (+0.01 goles); volumen de tiros en sus juegos (-0.11 goles).
@@ -582,8 +582,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 5.5**: 53.2 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
-- Pick 2, moneyline: **Dallas Stars gana**: 71.8 % de probabilidad, momio 1.34 (-298) en DraftKings, EV -4.1 %. Conviene desde 1.40 (-250). Monto: 1,000 MXN solo a 1.40 (-250) o mejor.
+- Pick 1, total: **Over 5.5**: 53.2 % de probabilidad, momio 1.80 (-125) en Draft Kings, EV -4.2 %. Conviene desde 1.88 (-114). Monto: 1,000 MXN solo a 1.88 (-114) o mejor.
+- Pick 2, moneyline: **Dallas Stars gana**: 71.8 % de probabilidad, momio 1.34 (-298) en Draft Kings, EV -4.1 %. Conviene desde 1.40 (-250). Monto: 1,000 MXN solo a 1.40 (-250) o mejor.
 - **El mejor de los dos: Over 5.5.** Aunque es menos probable: 53.2 % contra 71.8 %; el otro paga muy poco (1.34). A su momio de hoy no conviene: solo desde 1.88.
 
 **Predicciones**
@@ -601,7 +601,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Dallas Stars: récord 22-17, racha L3, últimos 10: 4-6 (anota 3.3, recibe 3.4). Osciladores: forma -0.23, ataque +0.07, defensa +0.19, diferencia últimos 5 -0.1, bajando, RSI10 48.
 - Entre ellos: Dallas Stars ganó 20 de 34.
 - Bajas. Chicago Blackhawks: Anton Frondell (Day-To-Day), Bowen Byram (Injured Reserve), Connor Bedard (Injured Reserve). Dallas Stars: Arttu Hyry (Day-To-Day), Jake Oettinger (Day-To-Day), Mikko Rantanen (Injured Reserve), Jason Robertson (Injured Reserve), Matt Duchene (Injured Reserve).
-- Mercado: Dallas Stars pasó de 74.1 % a 71.8 % desde la apertura; total quieto en 5.5; 95 % de los boletos al ganador van con Dallas Stars; 88 % de los boletos del total van al Over.
+- Mercado: Dallas Stars pasó de 74.1 % a 71.8 % desde la apertura; total quieto en 5.5; 95 % de los boletos al ganador van con Dallas Stars; 89 % de los boletos del total van al Over.
 - Ángulos. A favor de Chicago Blackhawks: Dallas Stars viene con mejor conversión que Chicago Blackhawks (0.9 pp); Chicago Blackhawks trae más victorias de las que dice su diferencial que Dallas Stars (0.5 pp); Chicago Blackhawks ha ganado más juegos cerrados que Dallas Stars (0.3 pp); Chicago Blackhawks perdió el último cruce contra Dallas Stars (0.1 pp).
 - Ángulos. A favor de Dallas Stars: Dallas Stars domina más que Chicago Blackhawks en tiros o yardas (2.1 pp); Chicago Blackhawks juega en noches seguidas y Dallas Stars descansó (1.9 pp); Dallas Stars descansó un día más que Chicago Blackhawks (1.7 pp); Chicago Blackhawks llega con mejor racha que Dallas Stars: 1 victoria contra 3 derrotas (0.8 pp); Dallas Stars perdió su último juego y Chicago Blackhawks no (0.8 pp); el modelo eligió a Dallas Stars, perdió y hoy lo vuelve a elegir (0.4 pp); Chicago Blackhawks ha rendido más de lo que esperaba el modelo que Dallas Stars en sus últimos 10 (0.4 pp); Dallas Stars perdió cerrado su último juego (0.2 pp).
 - Ángulos. Del total: segunda noche (-0.02 goles); castigos del partido anterior contra lo normal (+0.01 goles); conversion de tiros en sus juegos (-0.10 goles); volumen de tiros en sus juegos (-0.14 goles).
@@ -623,13 +623,13 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Los Angeles Kings gana**: 51.1 % de probabilidad, momio 1.87 (-115) en DraftKings, EV -4.5 %. Conviene desde 1.96 (-104). Monto: 1,000 MXN solo a 1.96 (-104) o mejor.
-- Pick 2, total: **Over 6.5**: 50.4 % de probabilidad, momio 1.89 (-112) en DraftKings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
-- **El mejor de los dos: Los Angeles Kings gana.** Es más probable: 51.1 % contra 50.4 %. A su momio de hoy no conviene: solo desde 1.96.
+- Pick 1, moneyline: **Los Angeles Kings gana**: 50.0 % de probabilidad, momio 1.91 (-110) en Draft Kings, EV -4.5 %. Conviene desde 2.00 (+100). Monto: 1,000 MXN solo a 2.00 (+100) o mejor.
+- Pick 2, total: **Over 6.5**: 50.4 % de probabilidad, momio 1.89 (-112) en Draft Kings, EV -4.5 %. Conviene desde 1.99 (-101). Monto: 1,000 MXN solo a 1.99 (-101) o mejor.
+- **El mejor de los dos: Los Angeles Kings gana.** Aunque es menos probable: 50.0 % contra 50.4 %. A su momio de hoy no conviene: solo desde 2.00.
 
 **Predicciones**
-- Marcador esperado: New Jersey Devils 3.3, Los Angeles Kings 3.4 (total 6.7)
-- Ganador: Los Angeles Kings, 51.1 % (línea de la casa sin comisión)
+- Marcador esperado: New Jersey Devils 3.3, Los Angeles Kings 3.3 (total 6.7)
+- Ganador: Los Angeles Kings, 50.0 % (línea de la casa sin comisión)
 - Total: Over 6.5, 50.4 % (línea de la casa sin comisión)
 - Hándicap: New Jersey Devils +1.5, 69.6 % (línea de la casa sin comisión)
 - Goles por equipo: Los Angeles Kings: Under 3.5, 56.6 % (nuestro modelo)
@@ -642,14 +642,14 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Los Angeles Kings: récord 18-20, racha W4, últimos 10: 5-5 (anota 3.3, recibe 3.1). Osciladores: forma +0.05, ataque +0.10, defensa -0.02, diferencia últimos 5 +2.3, estable, RSI10 54.
 - Entre ellos: Los Angeles Kings ganó 7 de 15.
 - Bajas. New Jersey Devils: Anthony Mantha (Out), Anton Silaev (Injured Reserve), Brett Pesce (Injured Reserve). Los Angeles Kings: Quinton Byfield (Day-To-Day), Mikey Anderson (Injured Reserve).
-- Mercado: Los Angeles Kings pasó de 52.2 % a 51.1 % desde la apertura; total quieto en 6.5; 62 % de los boletos al ganador van con New Jersey Devils; 73 % de los boletos del total van al Over.
+- Mercado: Los Angeles Kings pasó de 52.2 % a 50.0 % desde la apertura; total quieto en 6.5; 63 % de los boletos al ganador van con New Jersey Devils; 74 % de los boletos del total van al Over.
 - Ángulos. A favor de Los Angeles Kings: New Jersey Devils juega en noches seguidas y Los Angeles Kings descansó (1.9 pp); New Jersey Devils trae 5 o más derrotas seguidas (1.6 pp); New Jersey Devils trae más juegos que Los Angeles Kings en los últimos 7 días (1.3 pp); Los Angeles Kings trae más castigos que New Jersey Devils en su último partido (0.2 pp); Los Angeles Kings perdió el último cruce contra New Jersey Devils (0.1 pp); New Jersey Devils viene frío y Los Angeles Kings caliente (0.1 pp).
 - Ángulos. A favor de New Jersey Devils: Los Angeles Kings ha rendido más de lo que esperaba el modelo que New Jersey Devils en sus últimos 10 (1.6 pp); Los Angeles Kings llega con mejor racha que New Jersey Devils: 4 victorias contra 5 o más derrotas (1.2 pp); Los Angeles Kings viene con mejor conversión que New Jersey Devils (1.1 pp); New Jersey Devils perdió su último juego y Los Angeles Kings no (0.8 pp); New Jersey Devils ha ganado más juegos cerrados que Los Angeles Kings (0.7 pp); New Jersey Devils juega su partido 3 seguido de visita (0.6 pp); New Jersey Devils trae más victorias de las que dice su diferencial que Los Angeles Kings (0.4 pp); New Jersey Devils domina más que Los Angeles Kings en tiros o yardas (0.2 pp).
 - Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (-0.03 goles); castigos del partido anterior contra lo normal (+0.02 goles); conversion de tiros en sus juegos (-0.01 goles); volumen de tiros en sus juegos (-0.11 goles).
 
 **Por qué Los Angeles Kings gana**
 - A favor: nuestro modelo por su cuenta le da 55.5 %; últimos 10: 5 ganados contra 3 del rival.
-- En contra: la suma de ángulos va en contra (-2.7 pp); la línea se movió 1.1 puntos hacia el rival; al momio de hoy (1.87) el valor esperado es -4.5 %; es casi un volado: 51.1 %.
+- En contra: la suma de ángulos va en contra (-2.7 pp); la línea se movió 2.2 puntos hacia el rival; al momio de hoy (1.91) el valor esperado es -4.5 %; es casi un volado: 50.0 %.
 
 **Por qué Over 6.5**
 - A favor: solo la probabilidad de la lectura.
@@ -664,8 +664,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, total: **Under 6.5**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
-- Pick 2, moneyline: **Utah Mammoth gana**: 74.1 % de probabilidad, momio 1.29 (-340) en DraftKings, EV -4.1 %. Conviene desde 1.35 (-286). Monto: 1,000 MXN solo a 1.35 (-286) o mejor.
+- Pick 1, total: **Under 6.5**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+- Pick 2, moneyline: **Utah Mammoth gana**: 74.1 % de probabilidad, momio 1.29 (-340) en Draft Kings, EV -4.1 %. Conviene desde 1.35 (-286). Monto: 1,000 MXN solo a 1.35 (-286) o mejor.
 - **El mejor de los dos: Under 6.5.** Aunque es menos probable: 55.1 % contra 74.1 %; el otro paga muy poco (1.29); valor esperado -4.0 % contra -4.1 %. A su momio de hoy no conviene: solo desde 1.82.
 
 **Predicciones**
@@ -683,7 +683,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Utah Mammoth: récord 22-20, racha W2, últimos 10: 6-4 (anota 2.6, recibe 2.2). Osciladores: forma +0.12, ataque -0.21, defensa -0.40, diferencia últimos 5 -0.8, estable, RSI10 58.
 - Entre ellos: Utah Mammoth ganó 6 de 8.
 - Bajas. Vancouver Canucks: Arshdeep Bains (Day-To-Day), Elias N. Pettersson (Day-To-Day), Cole Reinhardt (Injured Reserve), Elias Pettersson (Injured Reserve), Jake DeBrusk (Injured Reserve). Utah Mammoth: Michael Carcone (Injured Reserve), Maveric Lamoureux (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 96 % de los boletos al ganador van con Utah Mammoth; 76 % de los boletos del total van al Over.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 96 % de los boletos al ganador van con Utah Mammoth; 79 % de los boletos del total van al Over.
 - Ángulos. A favor de Utah Mammoth: Utah Mammoth domina más que Vancouver Canucks en tiros o yardas (3.0 pp); Utah Mammoth viene de ganarle a un fuerte y hoy enfrenta a un débil (1.8 pp); Utah Mammoth ha ganado más juegos cerrados que Vancouver Canucks (1.4 pp); Utah Mammoth trae más victorias de las que dice su diferencial que Vancouver Canucks (0.7 pp); Utah Mammoth juega en su altitud (0.4 pp); Utah Mammoth perdió el último cruce contra Vancouver Canucks (0.1 pp).
 - Ángulos. A favor de Vancouver Canucks: Vancouver Canucks descansó un día más que Utah Mammoth (1.7 pp); Utah Mammoth ha rendido más de lo que esperaba el modelo que Vancouver Canucks en sus últimos 10 (1.7 pp); Utah Mammoth viene con mejor conversión que Vancouver Canucks (0.6 pp); Utah Mammoth llega con mejor racha que Vancouver Canucks: 2 victorias contra 1 victoria (0.2 pp); Vancouver Canucks trae más castigos que Utah Mammoth en su último partido (0.2 pp).
 - Ángulos. Del total: castigos del partido anterior contra lo normal (+0.01 goles); altitud (Colorado, Utah) (+0.19 goles); conversion de tiros en sus juegos (+0.12 goles); volumen de tiros en sus juegos (-0.18 goles).
@@ -705,8 +705,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **Colorado Avalanche gana**: 55.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
-- Pick 2, total: **Under 6.5**: 51.7 % de probabilidad, momio 1.85 (-118) en DraftKings, EV -4.4 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
+- Pick 1, moneyline: **Colorado Avalanche gana**: 55.1 % de probabilidad, momio 1.74 (-135) en Draft Kings, EV -4.0 %. Conviene desde 1.82 (-122). Monto: 1,000 MXN solo a 1.82 (-122) o mejor.
+- Pick 2, total: **Under 6.5**: 51.7 % de probabilidad, momio 1.85 (-118) en Draft Kings, EV -4.4 %. Conviene desde 1.94 (-106). Monto: 1,000 MXN solo a 1.94 (-106) o mejor.
 - **El mejor de los dos: Colorado Avalanche gana.** Es más probable: 55.1 % contra 51.7 %; valor esperado -4.0 % contra -4.4 %. A su momio de hoy no conviene: solo desde 1.82.
 
 **Predicciones**
@@ -724,7 +724,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Vegas Golden Knights: récord 21-21, racha L1, últimos 10: 2-8 (anota 2.8, recibe 3.4). Osciladores: forma -0.38, ataque -0.19, defensa +0.12, diferencia últimos 5 -0.8, bajando, RSI10 33.
 - Entre ellos: Vegas Golden Knights ganó 20 de 39.
 - Bajas. Colorado Avalanche: Mackenzie Blackwood (Injured Reserve), Trent Miner (Out). Vegas Golden Knights: Rasmus Andersson (Day-To-Day), Victor Olofsson (Day-To-Day), Brett Howden (Injured Reserve).
-- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 76 % de los boletos al ganador van con Colorado Avalanche; 86 % de los boletos del total van al Over.
+- Mercado: la línea del ganador no se ha movido; total quieto en 6.5; 75 % de los boletos al ganador van con Colorado Avalanche; 87 % de los boletos del total van al Over.
 - Ángulos. A favor de Colorado Avalanche: Colorado Avalanche domina más que Vegas Golden Knights en tiros o yardas (3.5 pp); cuarto juego de Vegas Golden Knights en 6 noches (1.6 pp); Vegas Golden Knights trae más juegos que Colorado Avalanche en los últimos 7 días (1.3 pp); el modelo eligió a Colorado Avalanche, perdió y hoy lo vuelve a elegir (0.4 pp); Colorado Avalanche juega su partido 2 seguido de visita (0.3 pp); Vegas Golden Knights viene con mejor conversión que Colorado Avalanche (0.2 pp); Colorado Avalanche perdió cerrado su último juego (0.2 pp); Colorado Avalanche trae más victorias de las que dice su diferencial que Vegas Golden Knights (0.0 pp).
 - Ángulos. A favor de Vegas Golden Knights: Colorado Avalanche ha rendido más de lo que esperaba el modelo que Vegas Golden Knights en sus últimos 10 (1.0 pp); Vegas Golden Knights trae más castigos que Colorado Avalanche en su último partido (0.1 pp); Vegas Golden Knights ha ganado más juegos cerrados que Colorado Avalanche (0.1 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (-0.03 goles); castigos del partido anterior contra lo normal (+0.02 goles); conversion de tiros en sus juegos (+0.01 goles); volumen de tiros en sus juegos (-0.02 goles).
@@ -746,8 +746,8 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, moneyline: **New York Islanders gana**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
-- Pick 2, total: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en DraftKings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+- Pick 1, moneyline: **New York Islanders gana**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
+- Pick 2, total: **Under 6.5**: 54.3 % de probabilidad, momio 1.77 (-130) en Draft Kings, EV -4.0 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
 - **El mejor de los dos: New York Islanders gana.** Valor esperado -4.0 % contra -4.0 %. A su momio de hoy no conviene: solo desde 1.85.
 
 **Predicciones**
@@ -765,7 +765,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Seattle Kraken: récord 16-22, racha L1, últimos 10: 2-8 (anota 3.4, recibe 3.9). Osciladores: forma -0.23, ataque +0.15, defensa +0.09, diferencia últimos 5 -0.6, bajando, RSI10 38.
 - Entre ellos: Seattle Kraken ganó 7 de 10.
 - Bajas. New York Islanders: Scott Mayfield (Day-To-Day), Ryan Pulock (Injured Reserve), Ben Hutton (Injured Reserve), Victor Eklund (Day-To-Day), Bo Horvat (Injured Reserve). Seattle Kraken: Ryker Evans (Injured Reserve), Berkly Catton (Injured Reserve).
-- Mercado: Seattle Kraken pasó de 46.8 % a 45.7 % desde la apertura; total quieto en 6.5; 83 % de los boletos al ganador van con New York Islanders; 79 % de los boletos del total van al Over.
+- Mercado: Seattle Kraken pasó de 46.8 % a 45.7 % desde la apertura; total quieto en 6.5; 82 % de los boletos al ganador van con New York Islanders; 80 % de los boletos del total van al Over.
 - Ángulos. A favor de New York Islanders: New York Islanders domina más que Seattle Kraken en tiros o yardas (1.8 pp); New York Islanders ha ganado más juegos cerrados que Seattle Kraken (0.8 pp); Seattle Kraken viene con mejor conversión que New York Islanders (0.1 pp); New York Islanders trae más victorias de las que dice su diferencial que Seattle Kraken (0.1 pp); New York Islanders trae más castigos que Seattle Kraken en su último partido (0.1 pp).
 - Ángulos. A favor de Seattle Kraken: New York Islanders ha rendido más de lo que esperaba el modelo que Seattle Kraken en sus últimos 10 (1.9 pp); New York Islanders trae más juegos que Seattle Kraken en los últimos 7 días (1.3 pp).
 - Ángulos. Del total: juegos de los dos en 7 dias contra lo normal (+0.03 goles); castigos del partido anterior contra lo normal (+0.01 goles); descanso largo de los dos (3+ dias) (+0.03 goles); conversion de tiros en sus juegos (-0.02 goles); volumen de tiros en sus juegos (+0.10 goles).
@@ -845,7 +845,7 @@ _Lectura preliminar: se fija el día del partido._
 - Columbus Blue Jackets: récord 19-21, racha L1, últimos 10: 5-5 (anota 3.5, recibe 4.5). Osciladores: forma +0.10, ataque +0.39, defensa +0.42, diferencia últimos 5 -0.7, estable, RSI10 25.
 - New York Rangers: récord 22-19, racha W4, últimos 10: 7-3 (anota 3.3, recibe 3.2). Osciladores: forma +0.20, ataque +0.13, defensa +0.10, diferencia últimos 5 +1.2, subiendo, RSI10 53.
 - Entre ellos: New York Rangers ganó 15 de 27.
-- Bajas. Columbus Blue Jackets: Dmitri Voronkov (Out). New York Rangers: Eeli Tolvanen (Injured Reserve), Oliver Bjorkstrand (Injured Reserve), Alberts Smits (Injured Reserve), Igor Shesterkin (Injured Reserve), Aidan Thompson (Injured Reserve).
+- Bajas. Columbus Blue Jackets: Dmitri Voronkov (Out). New York Rangers: Eeli Tolvanen (Injured Reserve), Alberts Smits (Injured Reserve), Aidan Thompson (Injured Reserve).
 - Ángulos. A favor de Columbus Blue Jackets: New York Rangers ha rendido más de lo que esperaba el modelo que Columbus Blue Jackets en sus últimos 10 (1.5 pp); New York Rangers viene con mejor conversión que Columbus Blue Jackets (0.8 pp); Columbus Blue Jackets ha ganado más juegos cerrados que New York Rangers (0.5 pp); Columbus Blue Jackets perdió el último cruce contra New York Rangers (0.1 pp).
 - Ángulos. A favor de New York Rangers: Columbus Blue Jackets juega en noches seguidas y New York Rangers descansó (1.9 pp); tercer juego de Columbus Blue Jackets en 4 noches (1.9 pp); cuarto juego de Columbus Blue Jackets en 6 noches (1.6 pp); Columbus Blue Jackets trae más juegos que New York Rangers en los últimos 7 días (1.3 pp); New York Rangers domina más que Columbus Blue Jackets en tiros o yardas (0.3 pp); New York Rangers trae más victorias de las que dice su diferencial que Columbus Blue Jackets (0.1 pp).
 - Ángulos. Del total: segunda noche (-0.02 goles); juegos de los dos en 7 dias contra lo normal (-0.03 goles); conversion de tiros en sus juegos (-0.13 goles); volumen de tiros en sus juegos (-0.15 goles).
@@ -885,7 +885,7 @@ _Lectura preliminar: se fija el día del partido._
 - Calgary Flames: récord 17-24, racha W3, últimos 10: 5-5 (anota 3.0, recibe 3.2). Osciladores: forma +0.12, ataque +0.21, defensa -0.11, diferencia últimos 5 +1.4, estable, RSI10 46.
 - St. Louis Blues: récord 22-20, racha W1, últimos 10: 5-5 (anota 3.5, recibe 3.9). Osciladores: forma -0.07, ataque -0.01, defensa +0.27, diferencia últimos 5 -0.0, estable, RSI10 42.
 - Entre ellos: St. Louis Blues ganó 17 de 21.
-- Bajas. Calgary Flames: Adam Klapka (Injured Reserve), Devin Cooley (Day-To-Day), Kevin Bahl (Injured Reserve). St. Louis Blues: Dillon Dube (Injured Reserve), Torey Krug (Injured Reserve).
+- Bajas. Calgary Flames: Adam Klapka (Injured Reserve), Devin Cooley (Day-To-Day), Kevin Bahl (Injured Reserve). St. Louis Blues: Dillon Dube (Injured Reserve).
 - Ángulos. A favor de Calgary Flames: St. Louis Blues trae más juegos que Calgary Flames en los últimos 7 días (1.3 pp); Calgary Flames trae más victorias de las que dice su diferencial que St. Louis Blues (0.4 pp); Calgary Flames juega su partido 2 seguido de visita (0.3 pp); Calgary Flames ha ganado más juegos cerrados que St. Louis Blues (0.2 pp).
 - Ángulos. A favor de St. Louis Blues: St. Louis Blues vuelve a casa tras una gira de 3 o más (0.5 pp); Calgary Flames ha rendido más de lo que esperaba el modelo que St. Louis Blues en sus últimos 10 (0.3 pp); St. Louis Blues domina más que Calgary Flames en tiros o yardas (0.2 pp); Calgary Flames viene con mejor conversión que St. Louis Blues (0.2 pp).
 - Ángulos. Del total: segunda noche (-0.03 goles); juegos de los dos en 7 dias contra lo normal (-0.03 goles); conversion de tiros en sus juegos (-0.08 goles); volumen de tiros en sus juegos (+0.07 goles).
@@ -925,7 +925,7 @@ _Lectura preliminar: se fija el día del partido._
 - Philadelphia Flyers: récord 16-26, racha W1, últimos 10: 6-4 (anota 3.1, recibe 2.3). Osciladores: forma +0.30, ataque +0.29, defensa -0.29, diferencia últimos 5 +0.3, subiendo, RSI10 70.
 - Anaheim Ducks: récord 20-22, racha W1, últimos 10: 6-4 (anota 3.0, recibe 2.7). Osciladores: forma +0.17, ataque -0.13, defensa -0.28, diferencia últimos 5 +0.3, subiendo, RSI10 60.
 - Entre ellos: Anaheim Ducks ganó 4 de 15.
-- Bajas. Philadelphia Flyers: Travis Konecny (Day-To-Day), Owen Tippett (Injured Reserve), Nikita Grebenkin (Injured Reserve). Anaheim Ducks: Alex Killorn (Day-To-Day), Ville Husso (Out), Troy Terry (Injured Reserve), Jeff Malott (Injured Reserve), Tim Washe (Injured Reserve).
+- Bajas. Philadelphia Flyers: Travis Konecny (Day-To-Day), Owen Tippett (Injured Reserve). Anaheim Ducks: Alex Killorn (Day-To-Day), Ville Husso (Out), Troy Terry (Injured Reserve), Jeff Malott (Injured Reserve), Tim Washe (Injured Reserve).
 - Ángulos. A favor de Anaheim Ducks: Anaheim Ducks viene de ganarle a un fuerte y hoy enfrenta a un débil (1.8 pp); Anaheim Ducks domina más que Philadelphia Flyers en tiros o yardas (1.2 pp); Anaheim Ducks ha ganado más juegos cerrados que Philadelphia Flyers (1.2 pp); Philadelphia Flyers viene con mejor conversión que Anaheim Ducks (0.6 pp); Anaheim Ducks trae más victorias de las que dice su diferencial que Philadelphia Flyers (0.2 pp).
 - Ángulos. A favor de Philadelphia Flyers: Philadelphia Flyers juega su partido 4 seguido de visita (0.8 pp); Anaheim Ducks ha rendido más de lo que esperaba el modelo que Philadelphia Flyers en sus últimos 10 (0.1 pp); Philadelphia Flyers perdió el último cruce contra Anaheim Ducks (0.1 pp); Philadelphia Flyers trae más castigos que Anaheim Ducks en su último partido (0.1 pp).
 - Ángulos. Del total: castigos del partido anterior contra lo normal (+0.02 goles); conversion de tiros en sus juegos (+0.06 goles); volumen de tiros en sus juegos (-0.12 goles).

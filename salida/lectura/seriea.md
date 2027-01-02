@@ -120,34 +120,34 @@ _Lectura fija desde 2027-01-02 05:27: ya no cambia._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, total: **Under 4.5**: 54.1 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -5.9 %. Conviene desde 1.85 (-118). Monto: 1,000 MXN solo a 1.85 (-118) o mejor.
-- Pick 2, moneyline: **AS Roma gana**: 69.2 % de probabilidad, momio 1.38 (-265) en DraftKings, EV -4.8 %. Conviene desde 1.45 (-222). Monto: 1,000 MXN solo a 1.45 (-222) o mejor.
-- **El mejor de los dos: Under 4.5.** Aunque es menos probable: 54.1 % contra 69.2 %; el otro paga muy poco (1.38); valor esperado -5.9 % contra -4.8 %. A su momio de hoy no conviene: solo desde 1.85.
+- Pick 1, total: **Under 4.5**: 56.9 % de probabilidad, momio 1.67 (-150) en DraftKings, EV -5.1 %. Conviene desde 1.76 (-132). Monto: 1,000 MXN solo a 1.76 (-132) o mejor.
+- Pick 2, moneyline: **AS Roma gana**: 69.5 % de probabilidad, momio 1.38 (-265) en DraftKings, EV -4.3 %. Conviene desde 1.44 (-227). Monto: 1,000 MXN solo a 1.44 (-227) o mejor.
+- **El mejor de los dos: Under 4.5.** Aunque es menos probable: 56.9 % contra 69.5 %; el otro paga muy poco (1.38); valor esperado -5.1 % contra -4.3 %. A su momio de hoy no conviene: solo desde 1.76.
 
 **Predicciones**
-- Marcador esperado: Frosinone 1.4, AS Roma 3.0 (total 4.5)
-- Ganador: AS Roma, 69.2 % (línea de la casa sin comisión)
-- Total: Under 4.5, 54.1 % (línea de la casa sin comisión)
-- Hándicap: Frosinone +1.5, 50.5 % (línea de la casa sin comisión)
+- Marcador esperado: Frosinone 1.3, AS Roma 3.0 (total 4.3)
+- Ganador: AS Roma, 69.5 % (línea de la casa sin comisión)
+- Total: Under 4.5, 56.9 % (línea de la casa sin comisión)
+- Hándicap: AS Roma -1.5, 50.5 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: AS Roma 67.3 %, marcador 1.1 a 2.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Frosinone: récord 8-3-5, racha L1, últimos 10: 5-3, 2 empates (anota 2.8, recibe 2.5). Osciladores: forma +0.17, ataque +1.67, defensa +0.85, diferencia últimos 5 -1.1, subiendo, RSI10 57.
 - AS Roma: récord 10-3-3, racha L3, últimos 10: 6-3, 1 empate (anota 2.7, recibe 1.4). Osciladores: forma -0.07, ataque +0.23, defensa +0.40, diferencia últimos 5 -1.1, estable, RSI10 78.
 - Entre ellos: AS Roma ganó 2 de 2.
-- Clima: 1 °C, viento 4 km/h, lluvia 0 %.
-- Mercado: AS Roma pasó de 79.9 % a 80.7 % desde la apertura; total de 3.5 a 4.5.
+- Clima: 0 °C, viento 4 km/h, lluvia 0 %.
+- Mercado: AS Roma pasó de 79.9 % a 81.3 % desde la apertura; total de 3.5 a 4.5.
 - Ángulos. A favor de AS Roma: Frosinone descansó más que AS Roma (0.6 pp).
 - Ángulos. A favor de Frosinone: el modelo eligió a AS Roma, perdió y hoy lo vuelve a elegir (1.4 pp); Frosinone llega con mejor racha que AS Roma: 1 derrota contra 3 derrotas (1.0 pp); Frosinone domina más que AS Roma en tiros o yardas (0.7 pp); AS Roma viene con mejor conversión que Frosinone (0.7 pp); Frosinone ha ganado más juegos cerrados que AS Roma (0.1 pp); Frosinone trae más victorias de las que dice su diferencial que AS Roma (0.0 pp).
 - Ángulos. Del total: tras paliza (-0.12 goles); goles por tiro a puerta en sus juegos (-0.03 goles); volumen de tiros a puerta en sus juegos (+0.09 goles).
 
 **Por qué Under 4.5**
 - A favor: nuestro modelo por su cuenta le da 67.9 %.
-- En contra: sus últimos 10 juegos promedian 4.7 en total; la línea del total pasó de 3.5 a 4.5; al momio de hoy (1.74) el valor esperado es -5.9 %; es casi un volado: 54.1 %.
+- En contra: sus últimos 10 juegos promedian 4.7 en total; la línea del total pasó de 3.5 a 4.5; al momio de hoy (1.67) el valor esperado es -5.1 %.
 
 **Por qué AS Roma gana**
-- A favor: nuestro modelo por su cuenta le da 67.3 %; últimos 10: 6 ganados contra 5 del rival; la línea se movió 0.8 puntos hacia este lado.
-- En contra: la suma de ángulos va en contra (-3.3 pp); al momio de hoy (1.38) el valor esperado es -4.8 %.
+- A favor: nuestro modelo por su cuenta le da 67.3 %; últimos 10: 6 ganados contra 5 del rival; la línea se movió 1.4 puntos hacia este lado.
+- En contra: la suma de ángulos va en contra (-3.3 pp); al momio de hoy (1.38) el valor esperado es -4.3 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -173,6 +173,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - AC Milan: récord 10-5-1, racha D2, últimos 10: 7-1, 2 empates (anota 2.1, recibe 1.1). Osciladores: forma +0.28, ataque +0.75, defensa +0.00, diferencia últimos 5 +0.9, subiendo, RSI10 86.
 - Monza: récord 6-1-9, racha W3, últimos 10: 5-5 (anota 1.7, recibe 1.6). Osciladores: forma +0.33, ataque +1.12, defensa -0.29, diferencia últimos 5 +1.8, subiendo, RSI10 52.
 - Entre ellos: Monza ganó 1 de 6.
+- Clima: 4 °C, viento 10 km/h, lluvia 0 %.
 - Mercado: Monza pasó de 27.2 % a 32.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de AC Milan: AC Milan domina más que Monza en tiros o yardas (5.2 pp); AC Milan ha ganado más juegos cerrados que Monza (0.4 pp); Monza viene con mejor conversión que AC Milan (0.3 pp); AC Milan trae más victorias de las que dice su diferencial que Monza (0.0 pp).
 - Ángulos. A favor de Monza: Monza llega con mejor racha que AC Milan: 3 victorias contra sin racha (empató) (1.5 pp); AC Milan descansó más que Monza (0.6 pp).
@@ -195,22 +196,21 @@ _Lectura preliminar: se fija el día del partido._
 
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
-- Pick 1, total: **Over 3.5**: 52.0 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -6.3 %. Conviene desde 1.93 (-108). Monto: 1,000 MXN solo a 1.93 (-108) o mejor.
+- Pick 1, total: **Over 3.5**: 52.6 % de probabilidad, momio 1.80 (-125) en DraftKings, EV -5.3 %. Conviene desde 1.91 (-110). Monto: 1,000 MXN solo a 1.91 (-110) o mejor.
 - Pick 2, moneyline: **Internazionale gana**: 78.1 % de probabilidad, momio 1.22 (-450) en DraftKings, EV -4.5 %. Conviene desde 1.28 (-357). Monto: 1,000 MXN solo a 1.28 (-357) o mejor.
-- **El mejor de los dos: Over 3.5.** Aunque es menos probable: 52.0 % contra 78.1 %; el otro paga muy poco (1.22); valor esperado -6.3 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.93.
+- **El mejor de los dos: Over 3.5.** Aunque es menos probable: 52.6 % contra 78.1 %; el otro paga muy poco (1.22); valor esperado -5.3 % contra -4.5 %. A su momio de hoy no conviene: solo desde 1.91.
 
 **Predicciones**
 - Marcador esperado: Sassuolo 0.9, Internazionale 2.9 (total 3.8)
 - Ganador: Internazionale, 78.1 % (línea de la casa sin comisión)
-- Total: Over 3.5, 52.0 % (línea de la casa sin comisión)
-- Hándicap: Internazionale -1.5, 57.2 % (línea de la casa sin comisión)
+- Total: Over 3.5, 52.6 % (línea de la casa sin comisión)
+- Hándicap: Internazionale -1.5, 57.8 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Internazionale 78.9 %, marcador 1.0 a 3.1 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Sassuolo: récord 4-3-9, racha W2, últimos 10: 2-7, 1 empate (anota 1.2, recibe 2.4). Osciladores: forma -0.25, ataque -0.17, defensa +0.85, diferencia últimos 5 +0.8, bajando, RSI10 20.
 - Internazionale: récord 11-4-1, racha W1, últimos 10: 6-1, 3 empates (anota 3.0, recibe 1.7). Osciladores: forma -0.05, ataque +0.20, defensa +0.42, diferencia últimos 5 +0.2, estable, RSI10 88.
 - Entre ellos: Internazionale ganó 5 de 8.
-- Clima: 18 °C, viento 26 km/h, lluvia 3 %.
 - Mercado: Internazionale pasó de 88.9 % a 88.0 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Internazionale: Internazionale domina más que Sassuolo en tiros o yardas (1.4 pp); Internazionale ha ganado más juegos cerrados que Sassuolo (0.2 pp); Internazionale trae más victorias de las que dice su diferencial que Sassuolo (0.0 pp).
 - Ángulos. A favor de Sassuolo: Internazionale descansó más que Sassuolo (0.6 pp); Sassuolo llega con mejor racha que Internazionale: 2 victorias contra 1 victoria (0.5 pp); Internazionale viene con mejor conversión que Sassuolo (0.4 pp).
@@ -218,7 +218,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 
 **Por qué Over 3.5**
 - A favor: nuestro modelo por su cuenta le da 58.8 %; sus últimos 10 juegos promedian 4.2 en total.
-- En contra: al momio de hoy (1.80) el valor esperado es -6.3 %; es casi un volado: 52.0 %.
+- En contra: al momio de hoy (1.80) el valor esperado es -5.3 %; es casi un volado: 52.6 %.
 
 **Por qué Internazionale gana**
 - A favor: nuestro modelo por su cuenta le da 78.9 %; últimos 10: 6 ganados contra 2 del rival.
@@ -248,7 +248,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Atalanta: récord 6-5-5, racha D1, últimos 10: 3-2, 5 empates (anota 2.2, recibe 2.1). Osciladores: forma +0.03, ataque +0.63, defensa +0.83, diferencia últimos 5 +0.8, estable, RSI10 56.
 - Udinese: récord 3-3-10, racha W1, últimos 10: 2-6, 2 empates (anota 0.9, recibe 2.0). Osciladores: forma -0.10, ataque -0.33, defensa +0.60, diferencia últimos 5 -0.1, estable, RSI10 18.
 - Entre ellos: Udinese ganó 1 de 10.
-- Clima: 6 °C, viento 9 km/h, lluvia 0 %.
+- Clima: 6 °C, viento 8 km/h, lluvia 0 %.
 - Mercado: Udinese pasó de 40.2 % a 38.7 % desde la apertura; total quieto en 2.5.
 - Ángulos. A favor de Atalanta: Atalanta domina más que Udinese en tiros o yardas (3.3 pp); Atalanta ha ganado más juegos cerrados que Udinese (0.3 pp); Atalanta trae más victorias de las que dice su diferencial que Udinese (0.0 pp).
 - Ángulos. A favor de Udinese: Udinese llega con mejor racha que Atalanta: 1 victoria contra sin racha (empató) (0.5 pp); Atalanta viene con mejor conversión que Udinese (0.1 pp).
@@ -286,7 +286,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Lecce: récord 4-1-11, racha L2, últimos 10: 2-7, 1 empate (anota 0.9, recibe 2.1). Osciladores: forma -0.15, ataque -0.05, defensa +0.35, diferencia últimos 5 -0.9, estable, RSI10 20.
 - Como: récord 10-3-3, racha D1, últimos 10: 7-2, 1 empate (anota 1.7, recibe 0.8). Osciladores: forma +0.03, ataque -0.06, defensa -0.06, diferencia últimos 5 -0.1, estable, RSI10 76.
 - Entre ellos: Como ganó 4 de 4.
-- Clima: 24 °C, viento 4 km/h, lluvia 100 %.
+- Clima: 22 °C, viento 3 km/h, lluvia 100 %.
 - Mercado: Como pasó de 86.5 % a 88.5 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Como: Como domina más que Lecce en tiros o yardas (3.9 pp); Como llega con mejor racha que Lecce: sin racha (empató) contra 2 derrotas (1.0 pp); Lecce perdió su último juego y Como no (0.9 pp); Lecce perdió su último partido por 3 o más (0.8 pp); Lecce descansó más que Como (0.6 pp); Como ha ganado más juegos cerrados que Lecce (0.4 pp); Como trae más victorias de las que dice su diferencial que Lecce (0.0 pp).
 - Ángulos. A favor de Lecce: Como viene con mejor conversión que Lecce (0.8 pp).

@@ -1,6 +1,6 @@
 # Diagnóstico de la corrida
 
-2027-01-02 05:26 CDMX. Se hace antes de escribir la lectura.
+2027-01-02 06:55 CDMX. Se hace antes de escribir la lectura.
 
 **Ligas de hoy y mañana**
 - ABL: 2 partidos, último resultado 2027-01-02. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
@@ -18,14 +18,12 @@
 - NCAAMB: 19 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - NFL: 14 partidos, último resultado 2026-12-31. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - NHL: 19 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- PREMIER: 9 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- SERIEA: 10 partidos, último resultado 2026-12-20. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
+- PREMIER: 8 partidos, último resultado 2027-01-01. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
+- SERIEA: 9 partidos, último resultado 2026-12-20. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - SHL: 7 partidos, último resultado 2026-12-30. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - WTA: 72 partidos, último resultado sin dato. ATRASADA: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 
 **Partidos con algo por revisar**
-- SERIEA, Genoa @ Cagliari: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
-- PREMIER, Manchester United @ Brighton & Hove Albion: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - LALIGA, Atlético Madrid @ Rayo Vallecano: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - LIIGA, Tappara @ HIFK: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)
 - SERIEA, Lazio @ Fiorentina: LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16)

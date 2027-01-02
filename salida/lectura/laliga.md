@@ -46,35 +46,35 @@ _Lectura fija desde 2027-01-02 05:27: ya no cambia._
 Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 2026-12-14 (19 dias de atraso, tope 16).
 
 - Pick 1, total: **Under 2.5**: 54.7 % de probabilidad, momio 1.74 (-135) en DraftKings, EV -4.8 %. Conviene desde 1.83 (-120). Monto: 1,000 MXN solo a 1.83 (-120) o mejor.
-- Pick 2, moneyline: **Valencia gana**: 36.1 % de probabilidad, momio 2.65 (+165) en DraftKings, EV -4.2 %. Conviene desde 2.77 (+177). Monto: 1,000 MXN solo a 2.77 (+177) o mejor.
-- **El mejor de los dos: Under 2.5.** Es más probable: 54.7 % contra 36.1 %; valor esperado -4.8 % contra -4.2 %. A su momio de hoy no conviene: solo desde 1.83.
+- Pick 2, moneyline: **Levante gana**: 35.5 % de probabilidad, momio 2.70 (+170) en DraftKings, EV -4.3 %. Conviene desde 2.83 (+183). Monto: 1,000 MXN solo a 2.83 (+183) o mejor.
+- **El mejor de los dos: Under 2.5.** Es más probable: 54.7 % contra 35.5 %; valor esperado -4.8 % contra -4.3 %. A su momio de hoy no conviene: solo desde 1.83.
 
 **Predicciones**
-- Marcador esperado: Valencia 1.3, Levante 1.2 (total 2.5)
-- Ganador: Valencia, 36.1 % (línea de la casa sin comisión)
+- Marcador esperado: Valencia 1.2, Levante 1.3 (total 2.5)
+- Ganador: Levante, 35.5 % (línea de la casa sin comisión)
 - Total: Under 2.5, 54.7 % (línea de la casa sin comisión)
-- Hándicap: Levante +0.5, 62.9 % (línea de la casa sin comisión)
+- Hándicap: Levante +0.5, 63.7 % (línea de la casa sin comisión)
 - Nuestro modelo sin mirar a la casa: Levante 39.6 %, marcador 1.3 a 1.6 (visita, local). Es referencia, no otro pick.
 
 **Análisis**
 - Valencia: récord 4-5-8, racha L1, últimos 10: 3-3, 4 empates (anota 1.1, recibe 1.2). Osciladores: forma +0.03, ataque -0.08, defensa -0.17, diferencia últimos 5 +0.9, estable, RSI10 46.
 - Levante: récord 2-7-8, racha L1, últimos 10: 1-5, 4 empates (anota 1.1, recibe 1.6). Osciladores: forma -0.25, ataque -0.31, defensa +0.00, diferencia últimos 5 -0.7, bajando, RSI10 22.
 - Entre ellos: Levante ganó 0 de 4.
-- Clima: 19 °C, viento 22 km/h, lluvia 0 %.
-- Mercado: Levante pasó de 51.0 % a 48.6 % desde la apertura; total quieto en 2.5.
-- Ángulos. A favor de Levante: Valencia viene con mejor conversión que Levante (0.8 pp); Valencia descansó más que Levante (0.6 pp); Levante domina más que Valencia en tiros o yardas (0.1 pp).
-- Ángulos. A favor de Valencia: Levante es el no favorito del derbi (0.3 pp); Valencia ha ganado más juegos cerrados que Levante (0.1 pp); Levante perdió cerrado su último juego (0.1 pp); Valencia trae más victorias de las que dice su diferencial que Levante (0.0 pp).
+- Clima: 20 °C, viento 20 km/h, lluvia 0 %.
+- Mercado: Levante pasó de 51.0 % a 50.5 % desde la apertura; total quieto en 2.5.
+- Ángulos. A favor de Levante: Valencia viene con mejor conversión que Levante (0.8 pp); Valencia descansó más que Levante (0.6 pp); Valencia es el no favorito del derbi (0.3 pp); Levante domina más que Valencia en tiros o yardas (0.1 pp).
+- Ángulos. A favor de Valencia: Valencia ha ganado más juegos cerrados que Levante (0.1 pp); Levante perdió cerrado su último juego (0.1 pp); Valencia trae más victorias de las que dice su diferencial que Levante (0.0 pp).
 - Ángulos. Del total: derbi (misma ciudad) (-0.15 goles); goles por tiro a puerta en sus juegos (-0.05 goles); volumen de tiros a puerta en sus juegos (-0.05 goles).
 
 **Por qué Under 2.5**
 - A favor: los ángulos del total suman -0.25.
 - En contra: nuestro modelo por su cuenta le da 46.1 %; al momio de hoy (1.74) el valor esperado es -4.8 %; es casi un volado: 54.7 %.
 
-**Por qué Valencia gana**
-- A favor: últimos 10: 3 ganados contra 1 del rival; la línea se movió 2.3 puntos hacia este lado.
-- En contra: nuestro modelo por su cuenta le da 33.7 %; al momio de hoy (2.65) el valor esperado es -4.2 %; es casi un volado: 36.1 %.
+**Por qué Levante gana**
+- A favor: la suma de ángulos va a favor (+1.6 pp).
+- En contra: nuestro modelo por su cuenta le da 39.6 %; últimos 10: 1 ganados contra 3 del rival; la línea se movió 0.5 puntos hacia el rival; al momio de hoy (2.70) el valor esperado es -4.3 %; es casi un volado: 35.5 %.
 
-_Lectura preliminar: se fija el día del partido._
+_Lectura fija desde 2027-01-02 06:55: ya no cambia._
 
 ---
 
@@ -136,6 +136,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Barcelona: récord 17-0-1, racha W8, últimos 10: 9-1 (anota 3.7, recibe 1.1). Osciladores: forma +0.00, ataque +0.28, defensa +0.29, diferencia últimos 5 +1.4, estable, RSI10 96.
 - Espanyol: récord 5-6-6, racha W1, últimos 10: 3-2, 5 empates (anota 0.9, recibe 0.7). Osciladores: forma +0.20, ataque -0.18, defensa -0.50, diferencia últimos 5 +0.8, subiendo, RSI10 67.
 - Entre ellos: Espanyol ganó 0 de 8.
+- Clima: 13 °C, viento 7 km/h, lluvia 5 %.
 - Mercado: Espanyol pasó de 14.7 % a 9.0 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Barcelona: Barcelona domina más que Espanyol en tiros o yardas (4.4 pp); Barcelona ganó su último juego por mucho (2.1 pp); Barcelona llega con mejor racha que Espanyol: 5 o más victorias contra 1 victoria (2.0 pp); Barcelona trae 5 o más victorias seguidas (1.2 pp); Barcelona ha ganado más juegos cerrados que Espanyol (0.3 pp); Espanyol es el no favorito del derbi (0.3 pp); Barcelona trae más victorias de las que dice su diferencial que Espanyol (0.0 pp).
 - Ángulos. A favor de Espanyol: Barcelona viene con mejor conversión que Espanyol (0.5 pp).
@@ -173,7 +174,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Sevilla: récord 8-5-4, racha W1, últimos 10: 4-2, 4 empates (anota 2.2, recibe 1.4). Osciladores: forma +0.12, ataque +0.83, defensa -0.07, diferencia últimos 5 +2.4, estable, RSI10 72.
 - Villarreal: récord 8-3-6, racha W4, últimos 10: 6-3, 1 empate (anota 1.6, recibe 0.9). Osciladores: forma +0.12, ataque -0.16, defensa -0.42, diferencia últimos 5 +0.8, estable, RSI10 77.
 - Entre ellos: Villarreal ganó 4 de 10.
-- Clima: 14 °C, viento 16 km/h, lluvia 0 %.
+- Clima: 15 °C, viento 15 km/h, lluvia 0 %.
 - Mercado: Villarreal pasó de 67.5 % a 66.3 % desde la apertura; total de 2.5 a 3.5.
 - Ángulos. A favor de Sevilla: Sevilla domina más que Villarreal en tiros o yardas (3.7 pp); Sevilla ganó su último juego por mucho (2.1 pp); Sevilla ha ganado más juegos cerrados que Villarreal (0.4 pp); Villarreal viene con mejor conversión que Sevilla (0.1 pp); Sevilla trae más victorias de las que dice su diferencial que Villarreal (0.0 pp).
 - Ángulos. A favor de Villarreal: Villarreal llega con mejor racha que Sevilla: 4 victorias contra 1 victoria (1.5 pp).
@@ -211,7 +212,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 - Getafe: récord 4-4-9, racha W1, últimos 10: 2-6, 2 empates (anota 0.5, recibe 1.9). Osciladores: forma -0.23, ataque -0.38, defensa +1.38, diferencia últimos 5 -0.8, bajando, RSI10 15.
 - Real Madrid: récord 14-1-3, racha W2, últimos 10: 8-1, 1 empate (anota 2.8, recibe 0.6). Osciladores: forma +0.10, ataque +0.33, defensa -0.43, diferencia últimos 5 +0.8, estable, RSI10 96.
 - Entre ellos: Real Madrid ganó 8 de 10.
-- Clima: 8 °C, viento 10 km/h, lluvia 70 %.
+- Clima: 8 °C, viento 12 km/h, lluvia 70 %.
 - Mercado: Real Madrid pasó de 93.9 % a 95.5 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Getafe: Real Madrid viene con mejor conversión que Getafe (0.8 pp); Getafe trae más victorias de las que dice su diferencial que Real Madrid (0.0 pp).
 - Ángulos. A favor de Real Madrid: Real Madrid domina más que Getafe en tiros o yardas (5.6 pp); Real Madrid ganó su último juego por mucho (2.1 pp); Real Madrid llega con mejor racha que Getafe: 2 victorias contra 1 victoria (0.5 pp); Getafe es el no favorito del derbi (0.3 pp); Real Madrid ha ganado más juegos cerrados que Getafe (0.1 pp).
@@ -248,7 +249,7 @@ Aviso de datos (no frena el pick): LIGAMX esta jugando y su ultimo juego es del 
 **Análisis**
 - Athletic Club: récord 7-6-4, racha W1, últimos 10: 4-2, 4 empates (anota 1.6, recibe 1.2). Osciladores: forma +0.20, ataque +0.23, defensa -0.17, diferencia últimos 5 -0.1, subiendo, RSI10 70.
 - Racing Santander: récord 6-3-8, racha L1, últimos 10: 4-4, 2 empates (anota 1.4, recibe 1.9). Osciladores: forma +0.14, ataque -0.11, defensa -0.37, diferencia últimos 5 +0.7, estable, RSI10 33.
-- Clima: 9 °C, viento 14 km/h, lluvia 100 %.
+- Clima: 9 °C, viento 17 km/h, lluvia 100 %.
 - Mercado: Racing Santander pasó de 29.8 % a 28.5 % desde la apertura; total quieto en 3.5.
 - Ángulos. A favor de Athletic Club: Athletic Club domina más que Racing Santander en tiros o yardas (3.9 pp); Racing Santander descansó más que Athletic Club (1.1 pp); Athletic Club llega con mejor racha que Racing Santander: 1 victoria contra 1 derrota (1.0 pp); Racing Santander perdió su último juego y Athletic Club no (0.9 pp); Racing Santander perdió su último partido por 3 o más (0.8 pp); Racing Santander viene con mejor conversión que Athletic Club (0.3 pp).
 - Ángulos. A favor de Racing Santander: Racing Santander trae más victorias de las que dice su diferencial que Athletic Club (0.0 pp).

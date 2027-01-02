@@ -472,7 +472,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Jaime Faria: récord sin dato, racha L3. Osciladores: forma -0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Diego Dedura: sin dato de forma.
-- Clima: 27 °C, viento 11 km/h, lluvia 60 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 60 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -496,7 +496,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Otto Virtanen: récord sin dato, racha L1. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Ethan Quinn: récord sin dato, racha L1. Osciladores: forma -0.21, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 27 °C, viento 11 km/h, lluvia 60 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 60 %.
 
 **Por qué Otto Virtanen gana**
 - A favor: nuestro modelo por su cuenta le da 56.1 %.
@@ -582,7 +582,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Nishesh Basavareddy: récord sin dato, racha L3. Osciladores: sin señal.
 - Titouan Droguet: récord sin dato, racha L4. Osciladores: forma -0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 27 °C, viento 11 km/h, lluvia 60 %.
+- Clima: 28 °C, viento 11 km/h, lluvia 60 %.
 
 **Por qué Nishesh Basavareddy gana**
 - A favor: nuestro modelo por su cuenta le da 53.5 %.
@@ -614,7 +614,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Francesco Passaro: récord sin dato, racha L3. Osciladores: sin señal.
 - Kyrian Jacquet: récord sin dato, racha L2. Osciladores: forma +0.15, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
-- Clima: 18 °C, viento 10 km/h, lluvia 0 %.
+- Clima: 18 °C, viento 9 km/h, lluvia 0 %.
 
 **Por qué Kyrian Jacquet gana**
 - A favor: nuestro modelo por su cuenta le da 61.1 %.
@@ -640,7 +640,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Marcos Giron: récord sin dato, racha L7. Osciladores: forma -0.16, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
 - Thijs Boogaard: récord sin dato, racha L1. Osciladores: sin señal.
-- Clima: 18 °C, viento 10 km/h, lluvia 0 %.
+- Clima: 18 °C, viento 9 km/h, lluvia 0 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -664,7 +664,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Stefanos Sakellaridis: récord sin dato, racha L4. Osciladores: forma +0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Aleksandar Kovacevic: récord sin dato, racha L6. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 18 °C, viento 10 km/h, lluvia 0 %.
+- Clima: 18 °C, viento 9 km/h, lluvia 0 %.
 
 **Por qué Aleksandar Kovacevic gana**
 - A favor: nuestro modelo por su cuenta le da 59.6 %.
@@ -761,7 +761,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Adolfo Daniel Vallejo: récord sin dato, racha L3. Osciladores: forma -0.10, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Alexander Zverev: récord sin dato, racha L1. Osciladores: forma -0.09, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Alexander Zverev gana**
 - A favor: nuestro modelo por su cuenta le da 85.9 %.
@@ -794,7 +794,7 @@ _Lectura preliminar: se fija el día del partido._
 - Sebastian Baez: récord sin dato, racha L3. Osciladores: forma -0.28, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
 - Nuno Borges: récord sin dato, racha L1. Osciladores: forma +0.16, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, subiendo.
 - Entre ellos: Nuno Borges ganó 0 de 1.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Nuno Borges gana**
 - A favor: nuestro modelo por su cuenta le da 74.8 %.
@@ -827,7 +827,7 @@ _Lectura preliminar: se fija el día del partido._
 - Alexei Popyrin: récord sin dato, racha L1. Osciladores: forma +0.11, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Taylor Fritz: récord sin dato, racha W4. Osciladores: forma +0.13, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Taylor Fritz ganó 1 de 3.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Taylor Fritz gana**
 - A favor: nuestro modelo por su cuenta le da 76.0 %.
@@ -860,7 +860,7 @@ _Lectura preliminar: se fija el día del partido._
 - Daniil Medvedev: récord sin dato, racha L1. Osciladores: forma -0.04, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Denis Shapovalov: récord sin dato, racha L2. Osciladores: forma +0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Denis Shapovalov ganó 2 de 6.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Daniil Medvedev gana**
 - A favor: nuestro modelo por su cuenta le da 69.5 %.
@@ -893,7 +893,7 @@ _Lectura preliminar: se fija el día del partido._
 - Ignacio Buse: récord sin dato, racha L1. Osciladores: forma -0.14, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Ugo Humbert: récord sin dato, racha W2. Osciladores: forma -0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Ugo Humbert ganó 0 de 1.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Ugo Humbert gana**
 - A favor: nuestro modelo por su cuenta le da 64.1 %.
@@ -919,7 +919,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -944,7 +944,7 @@ _Lectura preliminar: se fija el día del partido._
 - Arthur Rinderknech: récord sin dato, racha L2. Osciladores: forma -0.08, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Quentin Halys: récord sin dato, racha L2. Osciladores: forma -0.04, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Quentin Halys ganó 0 de 1.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Quentin Halys gana**
 - A favor: nuestro modelo por su cuenta le da 50.5 %.
@@ -970,7 +970,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - Matteo Arnaldi: récord sin dato, racha L5. Osciladores: forma -0.17, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -995,7 +995,7 @@ _Lectura preliminar: se fija el día del partido._
 - Learner Tien: récord sin dato, racha L1. Osciladores: forma -0.21, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
 - Tomas Machac: récord sin dato, racha W1. Osciladores: forma -0.09, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Tomas Machac ganó 2 de 2.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Learner Tien gana**
 - A favor: nuestro modelo por su cuenta le da 64.8 %.
@@ -1027,7 +1027,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - Adrian Mannarino: récord sin dato, racha L3. Osciladores: forma +0.11, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Facundo Diaz Acosta: récord sin dato, racha W1. Osciladores: sin señal.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Adrian Mannarino gana**
 - A favor: nuestro modelo por su cuenta le da 50.9 %.
@@ -1053,7 +1053,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - Adam Walton: récord sin dato, racha L3. Osciladores: forma -0.02, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1071,7 +1071,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - Raphael Collignon: récord sin dato, racha L1. Osciladores: forma -0.23, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
@@ -1095,7 +1095,7 @@ _Lectura preliminar: se fija el día del partido._
 **Análisis**
 - James Duckworth: récord sin dato, racha L2. Osciladores: forma -0.07, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Brandon Nakashima: récord sin dato, racha L3. Osciladores: forma -0.20, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, bajando.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Brandon Nakashima gana**
 - A favor: nuestro modelo por su cuenta le da 75.1 %.
@@ -1128,7 +1128,7 @@ _Lectura preliminar: se fija el día del partido._
 - Alex de Minaur: récord sin dato, racha L2. Osciladores: forma +0.03, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Thiago Agustin Tirante: récord sin dato, racha L1. Osciladores: forma -0.00, ataque +0.00, defensa +0.00, diferencia últimos 5 +0.0, estable.
 - Entre ellos: Thiago Agustin Tirante ganó 0 de 1.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 **Por qué Alex de Minaur gana**
 - A favor: nuestro modelo por su cuenta le da 74.8 %.
@@ -1154,7 +1154,7 @@ Aviso de datos (no frena el pick): el partido no tiene modelo; LIGAMX esta jugan
 **Análisis**
 - TBD: sin dato de forma.
 - TBD: sin dato de forma.
-- Clima: 28 °C, viento 13 km/h, lluvia 1 %.
+- Clima: 28 °C, viento 12 km/h, lluvia 1 %.
 
 _Lectura preliminar: se fija el día del partido._
 
